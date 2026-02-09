@@ -19,12 +19,12 @@
     "test:gemini": "tsx scripts/test-gemini-layout.ts"
   },
   "dependencies": {
-    "@sveltejs/kit": "^2.0.0",
+    "@sveltejs/kit": "^2.50.2",
     "dompurify": "^3.3.1",
-    "isomorphic-dompurify": "^2.35.0",
+    "isomorphic-dompurify": "^2.36.0",
     "jsonwebtoken": "^9.0.3",
-    "svelte": "^5.0.0",
-    "zod": "^4.3.5"
+    "svelte": "^5.50.0",
+    "zod": "^4.3.6"
   },
   "devDependencies": {
     "@google/generative-ai": "^0.21.0",
