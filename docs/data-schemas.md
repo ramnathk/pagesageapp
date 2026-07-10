@@ -19,7 +19,70 @@ PageSage uses plain-text JSON formats for all structured data to ensure:
 **Storage Locations:**
 
 - **GitHub repositories**: Annotations, metadata, version history, cost logs
-- **Google Drive**: Images (PDFs, page images)
+- **Cloudflare R2**: Images (PDFs, page images)
+
+---
+
+## Image Serving & Security: Presigned URLs
+
+**CRITICAL:** Cloudflare R2 bucket must remain **PRIVATE** (no public domain mapping).
+
+### Architecture
+
+All image access is controlled through temporary presigned URLs:
+
+1. **Frontend requests URL**: `GET /api/page/[pageIndex]/image?projectId={projectId}`
+2. **Backend validates access**: Checks user authentication + project permissions
+3. **Backend generates presigned URL**: Valid for 60 minutes (S3 `GetObject` signature)
+4. **Frontend receives temporary URL**: Cannot be reused after 60 minutes
+5. **Fresh URL on each page load**: Prevents URL leakage from becoming permanent
+
+### Security Benefits
+
+- ✅ **No bucket enumeration**: Can't list all files or discover URLs
+- ✅ **Time-limited access**: URLs auto-expire after 60 minutes
+- ✅ **Permission checks**: Only authenticated users with project access get URLs
+- ✅ **Audit trail**: Each request logged with user attribution
+- ✅ **Prevents scraping**: Leaked URLs become useless after timeout
+
+### Implementation
+
+```typescript
+// R2 Service (src/lib/services/r2.ts)
+export async function getPresignedImageUrl(
+  projectId: string,
+  pageIndex: number,
+  expiresIn: number = 3600, // 60 minutes
+): Promise<string> {
+  // Generates AWS S3-style presigned URL for GetObject
+  // URL includes cryptographic signature valid until expiration
+}
+
+// API Route (src/routes/api/page/[pageIndex]/image/+server.ts)
+export const GET: RequestHandler = async ({ params, url, locals }) => {
+  // 1. Validate user is authenticated
+  // 2. Validate user has access to project
+  // 3. Call getPresignedImageUrl()
+  // 4. Return URL with metadata (expiresAt, expiresIn)
+};
+```
+
+### Frontend Usage
+
+```svelte
+// Load a page image with presigned URL
+const response = await fetch(`/api/page/0/image?projectId=proj_abc123`);
+const { url, expiresAt } = await response.json();
+
+// Use URL to load image
+imageElement.src = url;
+
+// Monitor expiration - request fresh URL before it expires
+const expiresIn = new Date(expiresAt) - new Date();
+if (expiresIn < 300000) { // Less than 5 minutes left
+  // Request new presigned URL before current one expires
+}
+```
 
 ---
 
@@ -63,7 +126,7 @@ interface ProjectMetadata {
 
   // Source Document
   sourceDocument: {
-    driveFileId: string; // Google Drive ID for original PDF
+    r2Key: string; // Cloudflare R2 object key for original PDF
     fileName: string; // Original filename
     fileSizeBytes: number; // File size
     sha256: string; // Checksum for integrity
@@ -515,66 +578,164 @@ type OcrStatus =
 
 ---
 
-## 4. Bounding Box
+## 4. Annotation Block (SVG-Based)
 
-**Purpose:** Define structure for annotation boxes
+**Purpose:** Define structure for annotation blocks with semantic metadata and lineage tracking
+
+**Architecture:** Hierarchical block model with transparent audit trail. Each block separates **geometry** (where), **semantics** (what), and **lineage** (who changed it).
 
 ### TypeScript Interface
 
 ```typescript
-interface BoundingBox {
+interface AnnotationBlock {
   // Identity
-  boxId: string; // Unique ID (e.g., "box-001")
+  blockId: string; // Unique ID (e.g., "block-001")
 
-  // Position & Size
-  coordinates: BoxCoordinates;
+  // Geometry (SVG Coordinates)
+  geometry: BlockGeometry;
 
-  // Classification
-  contentType: ContentType; // What kind of content
-  language: Language; // Which language/script
-  readingOrder: number; // Sequence for reading (1-based)
-  confidence: number; // AI confidence score (0-1)
+  // Content & Semantics
+  content: BlockContent;
 
-  // Text Content
-  text: TextContent;
+  // Lineage (Audit Trail)
+  lineage: LineageEntry[]; // Complete change history
 
   // Relationships
-  linkedBoxes: string[]; // IDs of related boxes (e.g., footnote refs)
-  parentBox?: string; // Parent box ID (for hierarchical content)
+  linkedBlocks: string[]; // IDs of related blocks (footnotes, cross-refs)
+  parentBlock?: string; // Parent block ID (for hierarchical content)
 
   // Inline References (for footnotes embedded in text)
   inlineReferences?: InlineReference[];
 
-  // Metadata
-  notes: string; // User annotations
-  createdBy: "ai" | "user"; // Origin
-  lastModifiedBy: UserAttribution;
-  lastModifiedAt: string; // ISO 8601 timestamp
+  // User Notes
+  notes: string;
+}
+
+interface BlockGeometry {
+  // Normalized coordinates (0-1000 scale, image-size independent)
+  x: number; // Left edge (0-1000)
+  y: number; // Top edge (0-1000)
+  width: number; // Box width (0-1000)
+  height: number; // Box height (0-1000)
+  rotation?: number; // Rotation in degrees (0-360)
+
+  // Conversion helpers (for pixel coordinate conversion)
+  imageWidth?: number; // Original image width in pixels
+  imageHeight?: number; // Original image height in pixels
+}
+
+interface BlockContent {
+  // Text Content
+  text: {
+    ocr: string; // Original OCR output (immutable)
+    corrected: string; // Human-corrected text
+    ocrConfidence: number; // OCR confidence (0-1)
+    isCorrected: boolean; // Has human edited text?
+  };
+
+  // Semantic Classification (describes what this block represents)
+  role: BlockRole; // Type: verse, commentary, glossary_note, etc.
+  language: Language; // Language: sanskrit, hindi, english, iast
+  readingOrder: number; // Sequence for reading (1-based)
+
+  // AI Confidence (metadata from Gemini)
+  confidence: number; // AI confidence score (0-1)
+  confidenceReason?: string; // Why this confidence level
+
+  // Optional Metadata
+  metadata?: {
+    verseNumber?: string; // e.g., "1.1", "2.11"
+    chapterNumber?: number;
+    transliteration?: string; // IAST transliteration if available
+    [key: string]: unknown; // Extensible for future metadata
+  };
+}
+
+interface LineageEntry {
+  // When & Who
+  timestamp: string; // ISO 8601 timestamp
+  actor: {
+    type: "ai" | "user"; // Who made the change
+    id: string; // AI system ID or user ID
+    name: string; // Display name
+    username?: string; // GitHub username if user
+  };
+
+  // What Changed
+  action:
+    | "created"
+    | "modified_geometry"
+    | "modified_content"
+    | "modified_role"
+    | "deleted"
+    | "merged"
+    | "split";
+
+  // Change Details (varies by action)
+  details: {
+    // For geometry changes
+    before_geometry?: BlockGeometry;
+    after_geometry?: BlockGeometry;
+
+    // For content changes
+    before_text?: string;
+    after_text?: string;
+
+    // For role changes
+    before_role?: BlockRole;
+    after_role?: BlockRole;
+
+    // For split/merge operations
+    related_blocks?: string[];
+
+    // Additional context
+    reason?: string; // Why this change (e.g., "AI correction", "fixed OCR", "user adjustment")
+  };
+
+  // Git Integration
+  commitSha?: string; // GitHub commit SHA if saved
 }
 
 interface InlineReference {
   referenceId: string; // Unique ID for this reference
   type: "footnote" | "verse-number" | "citation";
   position: {
-    charOffset: number; // Character offset in text (0-based, relative to corrected text)
+    charOffset: number; // Character offset in text (0-based)
     length: number; // Length of reference text
   };
-  targetBoxId: string; // ID of box being referenced (can be on any page)
+  targetBlockId: string; // ID of block being referenced
   displayText: string; // The reference marker (e.g., "1", "2.11", "[5]")
-  sequenceInText: number; // Order of appearance in text (1-based)
-
-  // Optional: Cached location info for efficient lookup (denormalized)
-  targetPageId?: string; // Page containing target box (for cross-page refs)
+  sequenceInText: number; // Order of appearance (1-based)
+  targetPageId?: string; // For cross-page references
   targetPageNumber?: number; // User-friendly page number
 }
 
-interface BoxCoordinates {
-  x: number; // Left edge (pixels from top-left)
-  y: number; // Top edge (pixels from top-left)
-  width: number; // Box width (pixels)
-  height: number; // Box height (pixels)
-  rotation?: number; // Rotation in degrees (0-360)
+interface BlockGeometry {
+  // Normalized coordinates (0-1000 scale)
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+  rotation?: number;
 }
+
+type BlockRole =
+  | "verse" // Sanskrit verse
+  | "commentary" // Commentary text
+  | "glossary_note" // Glossary or explanatory note
+  | "margin_text" // Marginalia or side notes
+  | "translation" // Translation of text
+  | "transliteration" // IAST transliteration
+  | "footnote" // Footnote content
+  | "footnote_reference" // Footnote marker
+  | "heading" // Chapter/section heading
+  | "subheading" // Subsection heading
+  | "page_number" // Page number
+  | "verse_number" // Verse number
+  | "image" // Embedded image
+  | "table" // Table content
+  | "caption" // Image/table caption
+  | "other"; // Uncategorized
 
 type ContentType =
   | "verse" // Sanskrit verse
@@ -612,15 +773,40 @@ interface TextCorrection {
 
 ### Coordinate System
 
-**Origin:** Top-left corner of image
-**Units:** Pixels
-**Precision:** Integer pixels (no sub-pixel precision needed)
+**System:** Normalized 0-1000 scale (scale-independent, LLM-friendly)
+
+**Why normalized?**
+
+- Works with any image size (300 DPI to high-res)
+- Easy for Gemini API integration (returns normalized coords)
+- Git-diff friendly (no pixel-specific values)
+- Survives image resampling without recalculation
+
+**Conversion Formula:**
+
+```typescript
+// Pixel → Normalized (0-1000)
+const normalizedX = (pixelX / imageWidth) * 1000;
+const normalizedY = (pixelY / imageHeight) * 1000;
+
+// Normalized (0-1000) → Pixel
+const pixelX = (normalizedX / 1000) * imageWidth;
+const pixelY = (normalizedY / 1000) * imageHeight;
+```
+
+**Example:**
+
+- Image: 2400 × 3200 pixels
+- Box at pixels (240, 320, 480, 640) → width 240, height 320
+- Normalized: (100, 100, 200, 200) → width 100, height 100
+
 **Validation:**
 
-- `x >= 0 && x < imageWidth`
-- `y >= 0 && y < imageHeight`
-- `width > 0 && x + width <= imageWidth`
-- `height > 0 && y + height <= imageHeight`
+- `x >= 0 && x <= 1000`
+- `y >= 0 && y <= 1000`
+- `width > 0 && x + width <= 1000`
+- `height > 0 && y + height <= 1000`
+- `rotation >= 0 && rotation <= 360` (if present)
 
 ### Footnote Reference Handling
 

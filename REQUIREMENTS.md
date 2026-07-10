@@ -28,9 +28,17 @@
 
 **Value:** Split PDFs into pages, conditionally enhance images, compare before/after
 
-### Milestone 3: AI Integration + Annotation Editor (Weeks 5-6)
+### Milestone 3a: AI Integration + Read-Only View (Week 5)
 
-**Value:** Run AI layout detection, manually review and correct bounding boxes
+**Value:** Run AI layout detection, validate Gemini API, view annotations in read-only mode
+
+### Milestone 3b: Interactive Annotation Editor (Week 6)
+
+**Value:** Manually review and correct bounding boxes with full canvas editing capabilities
+
+**Note:** M3 has been split into two focused milestones to reduce schedule risk. M3a focuses on backend API integration and read-only UI. M3b focuses on the complex interactive editor.
+
+**See [MILESTONES.md](MILESTONES.md) for detailed acceptance criteria.**
 
 ---
 
@@ -60,11 +68,20 @@
 1. Sign up at https://cloudflare.com
 2. Navigate to R2 Object Storage
 3. Create bucket: `pagesage-storage`
-4. Generate R2 API token:
+4. **IMPORTANT: Bucket must remain PRIVATE** (no public domain mapping)
+   - This prevents unauthorized enumeration of your manuscript archive
+   - All image access via presigned URLs only (60-minute expiry)
+5. Generate R2 API token:
    - Go to R2 → Manage R2 API Tokens
-   - Create API Token with "Edit" permissions
+   - Create API Token with "Edit" permissions (required for upload + presigned URL generation)
    - Copy Access Key ID and Secret Access Key
-5. Note your Account ID (in R2 dashboard URL)
+6. Note your Account ID (in R2 dashboard URL)
+
+**Security:** Backend generates temporary presigned URLs (60-minute expiry) whenever a page is loaded. This prevents:
+
+- Unauthorized users from discovering image URLs
+- Bucket enumeration attacks (can't list all files)
+- Leaked URLs becoming permanently valid (auto-expires)
 
 #### Environment Variables
 
@@ -100,9 +117,9 @@ node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"
 
 ### Tasks
 
-- [ ] Create Google Cloud project (for Milestone 3)
 - [ ] Set up GitHub OAuth app
 - [ ] Create Cloudflare account + R2 bucket
+- [ ] Create Google Cloud project and enable Gemini API (for Milestone 3)
 - [ ] Create `.env.local` with all credentials
 - [ ] Verify environment with test script
 
@@ -731,6 +748,7 @@ interface PageMetadata {
 
 ### Features
 
+- Generate presigned URLs for page images (60-minute expiry)
 - Send page images to Document AI or Gemini
 - Parse bounding boxes from API response
 - Extract OCR text with confidence scores
@@ -742,6 +760,10 @@ interface PageMetadata {
 
 **Positive Tests:**
 
+- ✅ Backend generates presigned URL for page image (60-minute expiry)
+- ✅ Frontend receives URL via `/api/page/[pageIndex]/image` endpoint
+- ✅ Presigned URL valid only for authenticated users with project access
+- ✅ Page image downloaded via presigned URL (not public bucket)
 - ✅ Page image sent to AI API
 - ✅ Bounding boxes returned with coordinates
 - ✅ Text extracted (Devanagari preserved)
@@ -752,6 +774,7 @@ interface PageMetadata {
 - ✅ Results saved to `page-NNN.json` in GitHub
 - ✅ API cost logged to `costs.jsonl`
 - ✅ Version history entry created
+- ✅ Fresh presigned URL generated on each page load (prevents URL reuse)
 
 **Negative Tests:**
 

@@ -4,6 +4,9 @@
   "description": "Ancient Text OCR & Annotation Platform for digitizing Sanskrit, Hindi, and English multi-language books",
   "type": "module",
   "scripts": {
+    "bootstrap": "tsx scripts/bootstrap.ts",
+    "bootstrap:prod": "tsx scripts/bootstrap.ts --production",
+    "bootstrap:ci": "tsx scripts/bootstrap.ts --ci",
     "dev": "vite dev",
     "build": "vite build",
     "preview": "vite preview",

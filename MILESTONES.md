@@ -229,15 +229,133 @@
 
 ---
 
-## Milestone 3: AI Integration + Annotation Editor (Weeks 5-6)
+## Milestone 3a: AI Integration + Read-Only View (Week 5)
 
-**Goal:** Run AI layout detection, manually review and correct bounding boxes
+**Goal:** Run AI layout detection, validate Gemini API integration, view annotations securely via presigned URLs
 
 ### What You'll Be Able To Do
 
 - ✅ Click "Run AI Detection" on processed project
 - ✅ Watch AI process all 700 pages (progress bar with cost tracking)
 - ✅ See "AI Detection Complete - 700 pages analyzed"
+- ✅ Click "View Page 1" → backend generates presigned URL → page image loads
+- ✅ See page image with AI-detected bounding boxes overlaid (blue outlines)
+- ✅ See box text, type, language, and confidence score on hover
+- ✅ See confidence color coding (red <0.7, yellow 0.7-0.9, green >0.9)
+- ✅ Scroll through pages (Next/Prev buttons) - fresh presigned URL generated for each
+- ✅ See reading order numbers on boxes
+- ✅ Zoom and pan the page image (view only)
+- ✅ See cost tracker: "$2.45 / $100.00 (2.45%)" with breakdown
+- ✅ See devanagari/hindi text extracted correctly (no mojibake)
+- ✅ Know images are secure: presigned URLs expire in 60 minutes, can't be reused
+
+### Acceptance Criteria Summary
+
+#### Image Serving Security (Presigned URLs)
+
+**Pass if:**
+
+- Backend generates presigned URL for each page image (`GET /api/page/[pageIndex]/image`)
+- Presigned URL valid for exactly 60 minutes (S3 signature expires)
+- URL only returned after validating user authentication + project access
+- Fresh presigned URL generated on every page load (no URL caching)
+- R2 bucket remains PRIVATE (no public domain mapping)
+- Leaked URLs become invalid after 60 minutes
+- Cannot enumerate bucket contents (no listing enabled)
+- Each presigned URL request logged with user attribution
+
+**Fail if:**
+
+- Images served directly from public R2 domain (security issue)
+- Presigned URLs cached and reused (stale URL risk)
+- Unauthenticated users can guess URLs
+- No permission checks before generating URL
+- Bucket is public (enumeration possible)
+- URLs valid indefinitely (leaked URL risk)
+
+#### AI Integration
+
+**Pass if:**
+
+- Page images retrieved via presigned URL from R2
+- Bounding boxes returned with accurate coordinates
+- Devanagari text extracted correctly (no mojibake)
+- Content types detected (paragraph/heading/footnote OK)
+- Languages identified
+- Confidence scores provided (0-1 range)
+- Reading order determined (top→bottom, left→right for multi-column)
+- Results saved to page-NNN.json in GitHub
+- API costs logged to costs.jsonl
+- Version history entry created (changeType: 'ai_generated')
+
+**Fail if:**
+
+- Invalid API key not caught early
+- Rate limit causes failure without retry
+- Timeout >60s without error handling
+- Malformed response crashes parser
+- Devanagari text corrupted
+- Reading order incorrect for multi-column layouts
+- Presigned URL missing or invalid when calling AI API
+
+#### Read-Only Viewer
+
+**Pass if:**
+
+- Page image displays at correct aspect ratio
+- All bounding boxes render with correct positions
+- AI boxes are blue outlines
+- Hover shows box details (text, type, language, confidence)
+- Confidence colors accurate (red/yellow/green)
+- Next/Prev navigation works smoothly
+- Zoom and pan work without affecting data
+- 30-40 boxes render in <100ms
+- Text readable (font size appropriate)
+
+**Fail if:**
+
+- Boxes don't align with image
+- Hover details don't show
+- Performance degrades with 40+ boxes
+- Zoom/pan breaks coordinate display
+- Page navigation broken
+
+#### Cost Tracking
+
+**Pass if:**
+
+- Total cost displayed accurately
+- Budget progress bar shows percentage
+- Breakdown by operation type shown
+- Costs update in real-time during processing
+- Monthly budget tracked correctly
+- Warning shown at >80% budget
+
+**Fail if:**
+
+- Costs not logged (missing entries)
+- Aggregation incorrect
+- No budget warning
+- Cost display doesn't update
+
+### Definition of Done
+
+- [ ] All AI integration tests pass
+- [ ] Read-only viewer fully functional
+- [ ] Cost tracking accurate within $0.01
+- [ ] Performance <100ms confirmed with 40 boxes
+- [ ] Tested with real book (all 700 pages)
+- [ ] All Devanagari text extracted correctly
+- [ ] Version history tracking working
+
+---
+
+## Milestone 3b: Interactive Annotation Editor (Week 6)
+
+**Goal:** Enable manual review and correction of AI-detected bounding boxes
+
+### What You'll Be Able To Do
+
 - ✅ Click "Edit Page 1" → open annotation editor
 - ✅ See page image with AI-detected bounding boxes overlaid (blue outlines)
 - ✅ Click a box to select it (outline thickens, sidebar populates)
@@ -261,129 +379,108 @@
 - ✅ Press Delete → delete selected box
 - ✅ Press Ctrl+S → manual save
 - ✅ Press Escape → deselect box
-- ✅ See confidence color coding (red <0.7, yellow 0.7-0.9, green >0.9)
 - ✅ Hover box → outline brightens
 - ✅ Click "Version History" → see all edits with timestamps
-- ✅ See cost tracker: "$2.45 / $100.00 (2.45%)" with breakdown
 - ✅ Click "Export" → download markdown file
 
 ### Acceptance Criteria Summary
 
-#### AI Integration
-
-**Pass if:**
-
-- Page images sent to AI API successfully
-- Bounding boxes returned with accurate coordinates
-- Devanagari text extracted correctly (no mojibake)
-- Content types detected (even if not semantic - paragraph/heading/footnote OK)
-- Languages identified
-- Confidence scores provided (0-1 range)
-- Reading order determined (top→bottom, left→right for multi-column)
-- Results saved to page-NNN.json in GitHub
-- API costs logged to costs.jsonl
-- Version history entry created (changeType: 'ai_generated')
-
-**Fail if:**
-
-- Invalid API key not caught early
-- Rate limit causes failure without retry
-- Timeout >60s without error handling
-- Malformed response crashes parser
-- Devanagari text corrupted
-- Reading order incorrect for multi-column layouts
-
-#### Canvas Core
+#### SVG Glass Pane Rendering
 
 **Pass if:**
 
 - Page image displays at correct aspect ratio
-- All bounding boxes render with correct positions
-- AI boxes are blue, user-edited boxes are green
+- SVG overlay (glass pane) positioned exactly over image
+- All bounding boxes render as SVG `<rect>` elements
+- Confidence color coding works (red <0.7, yellow 0.7-0.9, green >0.9)
 - Click detection works (select correct box)
-- Drag to move works smoothly
-- Resize handles appear when box selected (8 handles)
-- Resize works by dragging handles
-- Coordinates stay accurate when zooming
+- Selected box shows resize handles (8 handles: 4 corners + 4 edges)
+- Hover effects work (outline brightens on hover)
+- DOM shows all box data as SVG attributes (LLM-readable)
+- Git diff shows box changes as text (not binary)
 - 30-40 boxes render in <100ms
 - No lag during interactions
 
 **Fail if:**
 
-- Boxes don't align with image
+- SVG doesn't align with image (coordinate mismatch)
 - Selection doesn't work (can't click boxes)
-- Dragging is laggy (>200ms delay)
-- Coordinates drift during zoom/pan
+- Dragging is laggy (>100ms delay)
 - Resize handles missing or non-functional
-- Canvas crashes with >50 boxes
+- Box data not visible in DOM
+- Confidence colors incorrect
 
-#### Metadata Panel
+#### Block Metadata Panel
 
 **Pass if:**
 
-- Selected box data populates panel
-- Text edits update box immediately
-- Content type dropdown works (all types available)
-- Language dropdown works (all languages available)
-- Delete button shows confirmation
-- Confidence score displayed with color
-- Box coordinates shown
+- Selected block data populates panel
+- Block role (verse/commentary/glossary_note/etc) dropdown shows all options
+- Language dropdown works (sanskrit/hindi/english/iast)
+- Text edits update block immediately
+- Confidence score displayed with color indicator
+- Normalized geometry values (0-1000) shown
+- Block ID visible for reference
+- Delete button shows confirmation dialog
+- Lineage array visible (who created, who modified)
 
 **Fail if:**
 
 - Panel doesn't sync with selection
-- Text edits don't update box
-- Dropdowns missing options
+- Text edits don't update block
+- Role/language dropdowns missing options
 - Delete without confirmation (accidental deletion)
-- No box selected → panel empty without message
+- Lineage array not visible
+- No block selected → panel shows placeholder without message
 
-#### Drawing & Operations
+#### Block Operations (Draw, Split, Merge)
 
 **Pass if:**
 
-- Draw mode creates new boxes by click-and-drag
-- Preview rectangle shown while drawing
-- Split horizontal creates 2 boxes (top/bottom 50/50)
-- Split vertical creates 2 boxes (left/right 50/50)
-- Shift+Click multi-selects boxes
-- Merge creates single box with bounding rectangle
-- Text concatenated in reading order
-- Reading order numbers draggable
+- "Draw Mode" toggle enables new box creation
+- Click-and-drag creates new SVG rectangle
+- Preview rectangle shown during drawing
+- New block created with default role ("other")
+- Split Horizontal creates 2 blocks (top/bottom 50/50 of geometry)
+- Split Vertical creates 2 blocks (left/right 50/50 of geometry)
+- Merge combines selected blocks into one bounding rectangle
+- Text concatenated in reading order for merged block
+- Both original blocks preserved in lineage of merged block
+- Reading order numbers update automatically after split/merge
+- Shift+Click multi-selects blocks (SVG elements get `selected` class)
 
 **Fail if:**
 
 - Draw mode: single click creates box (should need drag)
-- Split doesn't divide text properly
+- Preview rectangle doesn't appear during drawing
+- Split doesn't update geometry correctly
 - Merge loses text content
-- Reading order can't be changed
+- Merge doesn't record lineage
+- Reading order numbers don't update
 - Multi-select doesn't work
 
-#### Data Persistence
+#### Lineage & Version Tracking
 
 **Pass if:**
 
-- Page loads from GitHub with all data
-- Edits tracked in memory
-- Auto-save triggers after 30s
-- Manual save works immediately
-- Version history entry created with:
-  - Correct version number (incremental)
-  - Timestamp (ISO 8601)
-  - User attribution (from JWT)
-  - Change type and details
-  - GitHub commit SHA
-- GitHub commit created with proper message
-- "Saving..." indicator shown during save
-- "Last saved" timestamp accurate
+- Each block has `lineage` array with all changes
+- Lineage entries include: timestamp, actor, action, details
+- Action types: created, modified_geometry, modified_content, modified_role, deleted, split, merged
+- Before/after values captured for all changes
+- User attribution captured (name, username, GitHub ID)
+- "Created by AI" blocks show confidence + reason
+- Lineage visible in UI (Lineage Panel shows change history)
+- Hover any block shows "Created by: X, Modified by: Y" tooltip
+- Undo/Redo uses lineage array (reverts specific change, not whole file)
 
 **Fail if:**
 
-- Page load fails with no error
-- Edits lost on page reload (no save)
-- Auto-save doesn't trigger
-- Version history missing entries
-- No commit created in GitHub
-- Concurrent tab edits conflict badly
+- Lineage array not populated
+- Missing timestamp or actor info
+- Before/after values missing for geometry changes
+- No distinction between AI and user edits
+- Lineage not visible in UI
+- Undo reverts entire page instead of single change
 
 #### Navigation & Polish
 
@@ -410,34 +507,40 @@
 - Keyboard shortcuts conflict with text editing
 - Performance degrades with many boxes
 
-#### Cost Tracking
+#### Export & Markdown
 
 **Pass if:**
 
-- Total cost displayed accurately
-- Budget progress bar shows percentage
-- Breakdown by operation type shown
-- Costs update in real-time during processing
-- Monthly budget tracked correctly
-- Warning shown at >80% budget
+- Export button generates markdown file
+- Markdown includes all boxes with text, type, language
+- Reading order preserved in output
+- Coordinates included for reference
+- File downloads successfully
+- Format compatible with Quarto
 
 **Fail if:**
 
-- Costs not logged (missing entries)
-- Aggregation incorrect
-- No budget warning
-- Cost display doesn't update
+- Export fails without error message
+- Text content missing
+- Reading order lost
+- Generated markdown invalid
 
 ### Definition of Done
 
-- [ ] All AI integration tests pass
-- [ ] Annotation editor fully functional for all operations
+- [ ] SVG editor fully functional for all block operations
+- [ ] Glass Pane overlay renders correctly with image
+- [ ] Block lineage arrays tracking all changes
 - [ ] Auto-save and version tracking working reliably
-- [ ] Cost tracking accurate within $0.01
-- [ ] Performance <100ms confirmed with 40 boxes
+- [ ] Confidence color coding (red/yellow/green) accurate
+- [ ] Performance <100ms confirmed with 40 blocks
 - [ ] No memory leaks after 1 hour of editing
-- [ ] Tested with real book (all 700 pages)
+- [ ] Tested with real book (50+ pages, 100+ blocks)
 - [ ] Can export to markdown successfully
+- [ ] All keyboard shortcuts working (Delete, Escape, Ctrl+S)
+- [ ] Git diffs show block changes as readable text
+- [ ] Multi-select and operations (split/merge) working reliably
+- [ ] Lineage Panel shows change history for each block
+- [ ] Normalized coordinates (0-1000) used throughout
 
 ---
 
@@ -451,9 +554,19 @@ You can log in, create a project, upload a PDF, see it on the dashboard, and log
 
 You can trigger processing, watch it split 700 pages, see quality analysis, decide on preprocessing, compare before/after images, and see "Processing Complete" status.
 
-### ✅ Milestone 3 Complete When:
+### ✅ Milestone 3a Complete When:
 
-You can run AI detection, open the editor, see boxes, move/resize/edit/delete/draw/split/merge them, save changes with version history, navigate pages with zoom/pan, track costs, and export to markdown - all working smoothly.
+You can run AI detection on 700 pages, see boxes overlaid on page images in read-only viewer, view all box details, navigate pages, track costs - all working smoothly with no data loss.
+
+### ✅ Milestone 3b Complete When:
+
+You can open the editor, move/resize/edit/delete/draw/split/merge boxes, save changes with version history, navigate pages with zoom/pan, and export to markdown - all working smoothly.
+
+### ✅ Post-MVP (Future):
+
+- UC-13: Batch Process All Pages (process entire book at once)
+- UC-14: Cost Tracking Dashboard (detailed usage analytics)
+- UC-15: Export to Markdown (Quarto-compatible output)
 
 ---
 
@@ -461,17 +574,20 @@ You can run AI detection, open the editor, see boxes, move/resize/edit/delete/dr
 
 ### Performance
 
-- Annotation editor interaction: <100ms latency ✓
+- Annotation editor interaction (SVG): <100ms latency ✓
 - Page load time: <2s ✓
 - Auto-save debounce: 30s ✓
-- Canvas rendering: 30-40 boxes without lag ✓
+- SVG rendering: 30-40 blocks without lag ✓
+- Coordinate normalization (0-1000): No performance penalty ✓
 
 ### Reliability
 
 - All positive test cases pass ✓
 - All negative test cases handled gracefully ✓
 - No data loss scenarios ✓
-- Version history complete and accurate ✓
+- Lineage history complete and accurate ✓
+- Git diffs show block changes as readable text (not binary) ✓
+- Block role/language enums enforce semantic correctness ✓
 
 ### Cost
 

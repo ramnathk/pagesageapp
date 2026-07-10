@@ -8,23 +8,23 @@
 
 ## Use Case Index
 
-| UC#   | Title                                                                      | Value Delivered                         | Status         | Dependencies |
-| ----- | -------------------------------------------------------------------------- | --------------------------------------- | -------------- | ------------ |
-| UC-1  | [Environment Setup & Validation](#uc-1-environment-setup--validation)      | Verify all APIs configured correctly    | 🔴 Not Started | None         |
-| UC-2  | [GitHub Authentication](#uc-2-github-authentication)                       | User can log in with GitHub             | 🔴 Not Started | UC-1         |
-| UC-3  | [Create Project (No PDF)](#uc-3-create-project-no-pdf)                     | User can create a book project          | 🔴 Not Started | UC-2         |
-| UC-4  | [Upload PDF to Google Drive](#uc-4-upload-pdf-to-google-drive)             | User can upload PDF and see it in Drive | 🔴 Not Started | UC-1, UC-3   |
-| UC-5  | [View Project Dashboard](#uc-5-view-project-dashboard)                     | User sees project metadata and status   | 🔴 Not Started | UC-3, UC-4   |
-| UC-6  | [Split PDF into Pages](#uc-6-split-pdf-into-pages)                         | PDF becomes individual page images      | 🔴 Not Started | UC-4         |
-| UC-7  | [Quality Check Sample Pages](#uc-7-quality-check-sample-pages)             | User decides if preprocessing needed    | 🔴 Not Started | UC-6         |
-| UC-8  | [AI Layout Detection (Single Page)](#uc-8-ai-layout-detection-single-page) | Get bounding boxes for one page         | 🔴 Not Started | UC-1, UC-6   |
-| UC-9  | [View Page with AI Annotations](#uc-9-view-page-with-ai-annotations)       | User sees boxes overlaid on page image  | 🔴 Not Started | UC-8         |
-| UC-10 | [Manual Box Creation](#uc-10-manual-box-creation)                          | User can draw new bounding box          | 🔴 Not Started | UC-9         |
-| UC-11 | [Edit Box Properties](#uc-11-edit-box-properties)                          | User can move/resize/relabel boxes      | 🔴 Not Started | UC-10        |
-| UC-12 | [Save Annotations to GitHub](#uc-12-save-annotations-to-github)            | Changes saved with version history      | 🔴 Not Started | UC-11        |
-| UC-13 | [Batch Process All Pages](#uc-13-batch-process-all-pages)                  | AI processes entire book (700 pages)    | 🔴 Not Started | UC-8, UC-12  |
-| UC-14 | [Cost Tracking Display](#uc-14-cost-tracking-display)                      | User sees real-time API costs           | 🔴 Not Started | UC-8         |
-| UC-15 | [Export to Markdown](#uc-15-export-to-markdown)                            | User gets Quarto markdown file          | 🔴 Not Started | UC-13        |
+| UC#   | Title                                                                      | Value Delivered                        | Status         | Dependencies |
+| ----- | -------------------------------------------------------------------------- | -------------------------------------- | -------------- | ------------ |
+| UC-1  | [Environment Setup & Validation](#uc-1-environment-setup--validation)      | Verify all APIs configured correctly   | 🔴 Not Started | None         |
+| UC-2  | [GitHub Authentication](#uc-2-github-authentication)                       | User can log in with GitHub            | 🔴 Not Started | UC-1         |
+| UC-3  | [Create Project (No PDF)](#uc-3-create-project-no-pdf)                     | User can create a book project         | 🔴 Not Started | UC-2         |
+| UC-4  | [Upload PDF to R2](#uc-4-upload-pdf-to-r2)                                 | User can upload PDF to storage         | 🔴 Not Started | UC-1, UC-3   |
+| UC-5  | [View Project Dashboard](#uc-5-view-project-dashboard)                     | User sees project metadata and status  | 🔴 Not Started | UC-3, UC-4   |
+| UC-6  | [Split PDF into Pages](#uc-6-split-pdf-into-pages)                         | PDF becomes individual page images     | 🔴 Not Started | UC-4         |
+| UC-7  | [Quality Check Sample Pages](#uc-7-quality-check-sample-pages)             | User decides if preprocessing needed   | 🔴 Not Started | UC-6         |
+| UC-8  | [AI Layout Detection (Single Page)](#uc-8-ai-layout-detection-single-page) | Get bounding boxes for one page        | 🔴 Not Started | UC-1, UC-6   |
+| UC-9  | [View Page with AI Annotations](#uc-9-view-page-with-ai-annotations)       | User sees boxes overlaid on page image | 🔴 Not Started | UC-8         |
+| UC-10 | [Manual Box Creation](#uc-10-manual-box-creation)                          | User can draw new bounding box         | 🔴 Not Started | UC-9         |
+| UC-11 | [Edit Box Properties](#uc-11-edit-box-properties)                          | User can move/resize/relabel boxes     | 🔴 Not Started | UC-10        |
+| UC-12 | [Save Annotations to GitHub](#uc-12-save-annotations-to-github)            | Changes saved with version history     | 🔴 Not Started | UC-11        |
+| UC-13 | [Batch Process All Pages](#uc-13-batch-process-all-pages)                  | AI processes entire book (700 pages)   | 🔴 Not Started | UC-8, UC-12  |
+| UC-14 | [Cost Tracking Display](#uc-14-cost-tracking-display)                      | User sees real-time API costs          | 🔴 Not Started | UC-8         |
+| UC-15 | [Export to Markdown](#uc-15-export-to-markdown)                            | User gets Quarto markdown file         | 🔴 Not Started | UC-13        |
 
 ---
 
@@ -34,7 +34,7 @@
 
 ### Value Delivered
 
-All external API integrations (Google Drive, Gemini, GitHub) are configured and verified working BEFORE writing any application code.
+All external API integrations (Cloudflare R2, Gemini, GitHub) are configured and verified working BEFORE writing any application code.
 
 ### Prerequisites (Manual Setup Required)
 
@@ -44,34 +44,32 @@ All external API integrations (Google Drive, Gemini, GitHub) are configured and 
 # Steps:
 1. Go to https://console.cloud.google.com/
 2. Create new project: "PageSage Development"
-3. Enable APIs:
-   - Google Drive API
+3. Enable API:
    - Gemini API (generativelanguage.googleapis.com)
 4. Note your PROJECT_ID
 ```
 
-#### 1.2 Google Drive API Credentials
-
-```bash
-# Steps:
-1. Go to APIs & Services → Credentials
-2. Create Credentials → Service Account
-   - Name: "pagesage-worker"
-   - Role: Editor
-3. Create Key → JSON
-4. Download JSON file to project root as: google-service-account.json
-5. Create a Google Drive folder: "PageSage Projects"
-6. Share folder with service account email (found in JSON file)
-7. Copy folder ID from URL: https://drive.google.com/drive/folders/{FOLDER_ID}
-```
-
-#### 1.3 Gemini API Key
+#### 1.2 Gemini API Key
 
 ```bash
 # Steps:
 1. Go to https://aistudio.google.com/app/apikey
 2. Create API key
 3. Copy key (starts with "AIza...")
+```
+
+#### 1.3 Cloudflare R2 Bucket
+
+```bash
+# Steps:
+1. Go to https://dash.cloudflare.com/
+2. Navigate to R2 Object Storage
+3. Create bucket: "pagesage-storage"
+4. Generate R2 API token:
+   - Go to R2 → Settings → API tokens
+   - Create API Token with "Edit" permissions
+   - Copy Access Key ID and Secret Access Key
+5. Note your Account ID (in R2 dashboard URL: https://{account_id}.r2.cloudflarestorage.com)
 ```
 
 #### 1.4 GitHub Personal Access Token
@@ -92,9 +90,14 @@ All external API integrations (Google Drive, Gemini, GitHub) are configured and 
 # Create file: .env.local
 # Add these variables:
 
+# Cloudflare R2
+R2_ACCESS_KEY_ID=your_r2_access_key
+R2_SECRET_ACCESS_KEY=your_r2_secret_key
+R2_BUCKET_NAME=pagesage-storage
+R2_ACCOUNT_ID=your_account_id
+R2_ENDPOINT=https://{account_id}.r2.cloudflarestorage.com
+
 # Google Cloud
-GOOGLE_APPLICATION_CREDENTIALS=./google-service-account.json
-GOOGLE_DRIVE_FOLDER_ID=your_folder_id_here
 GOOGLE_AI_API_KEY=AIza...your_key_here
 
 # GitHub
@@ -119,11 +122,11 @@ node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"
 
 #### Positive Tests (Must Pass)
 
-✅ **AC-1.1:** Google Drive folder exists and service account has write access
+✅ **AC-1.1:** Cloudflare R2 bucket exists and credentials have write access
 
-- Test: Upload a test file to folder
-- Expected: File appears in Drive folder
-- Verify: Can list files in folder via API
+- Test: Upload a test file to bucket
+- Expected: File appears in R2 bucket
+- Verify: Can list files in bucket via API
 
 ✅ **AC-1.2:** Gemini API key is valid and has quota
 
@@ -151,11 +154,11 @@ node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"
 
 #### Negative Tests (Must Fail Gracefully)
 
-❌ **AC-1.6:** Invalid Google Drive folder ID
+❌ **AC-1.6:** Invalid R2 bucket credentials
 
-- Test: Use non-existent folder ID
+- Test: Use incorrect R2 credentials
 - Expected: Clear error message
-- Verify: "Folder not found or no access" error
+- Verify: "Authentication failed" or "Access Denied" error
 
 ❌ **AC-1.7:** Invalid Gemini API key
 
@@ -175,11 +178,11 @@ node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"
 - Expected: Clear error message
 - Verify: "Environment not configured" error
 
-❌ **AC-1.10:** Service account JSON file missing
+❌ **AC-1.10:** Missing R2 credentials
 
-- Test: Delete service account file
+- Test: Delete R2 credentials from .env
 - Expected: Clear error message
-- Verify: "Service account file not found" error
+- Verify: "R2 credentials not found" error
 
 ### Test Scenarios
 
@@ -238,8 +241,7 @@ describe("UC-1: Environment Setup & Validation", () => {
 ### Definition of Done
 
 - [ ] All environment variables documented
-- [ ] Service account JSON file configured
-- [ ] Google Drive folder created and shared
+- [ ] R2 bucket created with valid credentials
 - [ ] Gemini API key working
 - [ ] GitHub token created with correct scopes
 - [ ] All positive tests passing (AC-1.1 through AC-1.5)
@@ -250,7 +252,6 @@ describe("UC-1: Environment Setup & Validation", () => {
 ### Files Created/Modified
 
 - ✅ `.env.local` (git-ignored)
-- ✅ `google-service-account.json` (git-ignored)
 - ✅ `scripts/verify-setup.ts` (validation script)
 - ✅ `tests/uc-1-setup.test.ts` (test file)
 - ✅ `README.md` (setup instructions)
@@ -754,18 +755,18 @@ describe("UC-3: Create Project (No PDF)", () => {
 
 ---
 
-## UC-4: Upload PDF to Google Drive
+## UC-4: Upload PDF to R2
 
 **Status:** 🔴 Not Started
-**Dependencies:** UC-1 (Drive setup), UC-3 (Project exists)
+**Dependencies:** UC-1 (R2 setup), UC-3 (Project exists)
 
 ### Value Delivered
 
-User can upload a PDF file to an existing project. PDF is stored in Google Drive with checksum validation. Project status updates to "uploading" → "uploaded".
+User can upload a PDF file to an existing project. PDF is stored in Cloudflare R2 with checksum validation. Project status updates to "uploading" → "uploaded".
 
 ### Prerequisites (Manual Setup Required)
 
-**None** - All setup completed in UC-1 (Google Drive folder)
+**None** - All setup completed in UC-1 (R2 bucket)
 
 ### Acceptance Criteria
 
@@ -789,11 +790,11 @@ User can upload a PDF file to an existing project. PDF is stored in Google Drive
 - Expected: Progress bar shows 0-100%
 - Verify: Percentage updates during upload
 
-✅ **AC-4.4:** PDF is uploaded to Google Drive
+✅ **AC-4.4:** PDF is uploaded to R2
 
 - Test: Complete upload
-- Expected: File appears in Drive folder
-- Verify: Drive fileId returned
+- Expected: File appears in R2 bucket
+- Verify: R2 key/object ID returned
 
 ✅ **AC-4.5:** SHA-256 checksum is calculated
 
@@ -805,7 +806,7 @@ User can upload a PDF file to an existing project. PDF is stored in Google Drive
 
 - Test: Check metadata.json after upload
 - Expected: sourceDocument field populated
-- Verify: Contains driveFileId, fileName, sha256
+- Verify: Contains r2Key, fileName, sha256
 
 ✅ **AC-4.7:** Project status changes to "uploaded"
 
@@ -851,11 +852,11 @@ User can upload a PDF file to an existing project. PDF is stored in Google Drive
 - Expected: Upload paused/failed gracefully
 - Verify: "Upload failed, please retry" message
 
-❌ **AC-4.14:** Google Drive quota exceeded
+❌ **AC-4.14:** R2 quota or permission error
 
-- Test: Mock Drive quota error
+- Test: Mock R2 permission error
 - Expected: Error caught and displayed
-- Verify: "Storage quota exceeded" message
+- Verify: "Storage error" or "Access denied" message
 
 ❌ **AC-4.15:** Duplicate upload to same project
 
@@ -941,8 +942,8 @@ describe("UC-4: Upload PDF to Google Drive", () => {
       const pdf = readFileSync("test-samples/sample.pdf");
       const uploadResult = await uploadPdf(projectId, pdf);
 
-      // Download from Drive and verify
-      const downloaded = await downloadFromDrive(uploadResult.driveFileId);
+      // Download from R2 and verify
+      const downloaded = await downloadFromR2(uploadResult.r2Key);
       const downloadedHash = crypto
         .createHash("sha256")
         .update(downloaded)
@@ -971,11 +972,11 @@ describe("UC-4: Upload PDF to Google Drive", () => {
       expect(result.error).toContain("Invalid PDF");
     });
 
-    test("should handle Drive quota exceeded", async () => {
-      mockDriveQuotaError();
+    test("should handle R2 permission error", async () => {
+      mockR2PermissionError();
       const pdf = readFileSync("test-samples/sample.pdf");
       const result = await uploadPdf(projectId, pdf);
-      expect(result.error).toContain("Storage quota exceeded");
+      expect(result.error).toContain("Storage error");
     });
 
     test("should warn on duplicate upload", async () => {
@@ -1014,7 +1015,7 @@ describe("UC-4: Upload PDF to Google Drive", () => {
 - [ ] Client-side file size validation (500MB max)
 - [ ] Upload progress tracking implemented
 - [ ] Server-side PDF validation (format check)
-- [ ] Google Drive upload API integrated
+- [ ] Cloudflare R2 upload API integrated
 - [ ] SHA-256 checksum calculation implemented
 - [ ] Project metadata updated after upload
 - [ ] GitHub commit created for metadata update
@@ -1027,7 +1028,7 @@ describe("UC-4: Upload PDF to Google Drive", () => {
 
 - ✅ `src/routes/projects/[id]/+page.svelte` (add upload button)
 - ✅ `src/routes/api/projects/[id]/upload/+server.ts` (upload handler)
-- ✅ `src/lib/server/drive.ts` (Google Drive utilities)
+- ✅ `src/lib/server/r2.ts` (Cloudflare R2 utilities)
 - ✅ `src/lib/server/pdf-validator.ts` (PDF validation)
 - ✅ `src/lib/utils/checksum.ts` (SHA-256 calculation)
 - ✅ `src/lib/components/UploadProgress.svelte` (progress UI)
@@ -2052,11 +2053,18 @@ User can test AI layout detection on a single page before committing to batch pr
 - Expected: API call initiated
 - Verify: Loading indicator shown
 
+✅ **AC-8.1b:** Backend generates presigned URL for page image
+
+- Test: Before sending to AI API, backend calls `getPresignedImageUrl()`
+- Expected: S3-signed URL returned with 60-minute expiry
+- Verify: URL only valid for authenticated user with project access
+- Security: R2 bucket remains private, fresh URL generated for each page load
+
 ✅ **AC-8.2:** Page image is sent to Gemini API
 
 - Test: Monitor API request
-- Expected: Image data in request payload
-- Verify: Correct image format (base64 or URL)
+- Expected: Image retrieved via presigned URL from R2
+- Verify: Correct image format (base64 or URL), no permission errors
 
 ✅ **AC-8.3:** Gemini returns bounding boxes
 

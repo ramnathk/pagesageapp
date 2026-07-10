@@ -17,51 +17,69 @@ After exploring the codebase and discussing with the user, we're building:
 - Phase 2 (Week 3): Drawing new boxes + split/merge operations
 - Phase 3 (Week 4): Polish (zoom/pan, keyboard shortcuts, optimization)
 
-**Technology choice**: HTML5 Canvas (no library) for faster MVP development
+**Technology choice**: SVG with Svelte reactivity (Glass Pane pattern) for better maintainability and semantic richness
 
-**Key insight from exploration**:
+**Key insights from architecture review**:
 
-- Document AI Layout Parser ($7/book) provides accurate coordinates but lacks semantic classification
-- Gemini 2.5 Flash ($0.27/book) was tested and FAILED on complex layouts (30-40% content missed, coordinate inaccuracy)
-- User needs to: verify AI didn't miss content (visual boxes help), classify boxes semantically (verse/commentary/footnote), and occasionally fix spatial errors
+- Canvas was over-engineered for our use case (assumes 500+ boxes/page)
+- Reality: 30-60 boxes/page typical, 100-150 maximum (physically readable annotations)
+- SVG + Lineage model provides:
+  - Transparent audit trails (who changed what, when)
+  - Semantic metadata (verse vs commentary vs glossary_note)
+  - LLM-friendly code (readable `<rect>` tags in DOM)
+  - Git-friendly diffs (text-based coordinates, not binary)
+  - Better Svelte integration (reactive data → SVG updates automatically)
 
 ---
 
 ## Architecture Overview
 
-### Three Coordinate Systems
+### Glass Pane Pattern (SVG Overlay on Image)
 
 ```
-IMAGE COORDINATES (stored in page-NNN.json)
-  ↓ imageToCanvas()
-CANVAS COORDINATES (scaled for display)
-  ↓ screenToCanvas()
-SCREEN COORDINATES (mouse events)
+BOTTOM LAYER: Page image (PNG from R2)
+    ↓ (100% opacity match)
+TOP LAYER: SVG overlay (interactive blocks)
+    ↓ (toggle opacity to verify AI alignment)
+RESULT: Transparent editing surface with confidence color coding
 ```
 
-**Key principle**: Always store IMAGE coordinates (source of truth), convert only for display
+### Coordinate System (Normalized 0-1000)
+
+```
+Stored in JSON: Normalized (0-1000)  ← Scale-independent, LLM-friendly
+    ↓ (on load)
+Display in SVG: Pixel coordinates    ← Calculated from image size
+    ↓ (on edit)
+Stored back: Normalized (0-1000)     ← Always normalized in Git
+```
+
+**Key principle**: Always store normalized coordinates (source of truth), convert only for display
 
 ### Component Structure
 
 ```
 src/lib/components/AnnotationEditor/
   ├── AnnotationEditor.svelte          # Main container, orchestrates child components
-  ├── AnnotationCanvas.svelte          # Canvas with mouse handling (select, drag, resize, draw)
-  ├── BoxMetadataPanel.svelte          # Sidebar: edit text, select type/language, delete
+  ├── GlassPaneOverlay.svelte          # SVG overlay with mouse handling (select, drag, resize, draw)
+  ├── BlockMetadataPanel.svelte        # Sidebar: edit text, select role/language, delete
   ├── PageNavigation.svelte            # Prev/Next buttons, page jump
-  └── VersionHistoryPanel.svelte       # Show edit history, revert capability
+  └── LineagePanel.svelte              # Show block history, view who changed what
 
 src/lib/services/
   ├── annotationService.ts             # Load/save page-NNN.json from GitHub
-  ├── coordinateService.ts             # Coordinate transformation utilities
-  └── versionService.ts                # Create version history entries
+  ├── coordinateService.ts             # Normalize/denormalize coordinate conversions
+  └── lineageService.ts                # Create lineage entries for all changes
 
 src/lib/stores/
-  └── editorStore.ts                   # Canvas state (Svelte 5 runes: $state, $derived)
+  └── editorStore.ts                   # Editor state (Svelte 5 runes: $state, $derived)
 
 src/lib/utils/
-  ├── canvasRenderer.ts                # Drawing functions (boxes, handles, labels)
-  └── hitTest.ts                       # Click detection, hover detection
+  ├── svgRenderer.ts                   # SVG rendering helpers (not needed - native SVG)
+  └── blockValidator.ts                # Validate block geometry and content
+
+src/lib/types/
+  └── annotations.ts                   # AnnotationBlock, BlockGeometry, LineageEntry types
 
 src/routes/api/projects/[id]/pages/[page]/
   └── +server.ts                       # GET (load), PUT (save) page annotations
