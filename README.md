@@ -1,241 +1,128 @@
-# PageSage
+# PageSage — Collated Text Corpus
 
-**Ancient Text OCR & Annotation Platform**
+A personal corpus for reading ancient texts (Tantrāloka, Mahānirvāṇa, etc.) with
+**every layer collated in one place**: original verses, commentaries, and their
+translations — pulled from multiple printed editions and, where no English
+translation exists, machine-translated.
 
-A collaborative platform for digitizing Sanskrit, Hindi, and English multi-language historical texts with AI-assisted layout detection and human-in-the-loop correction.
+The goal: pick a verse, see *all* of it — mūla, every commentary, every
+translation — regardless of which book it came from.
 
-## 🎯 Overview
+---
 
-PageSage enables scholars, researchers, and volunteers to:
+## How it works
 
-- Upload PDF scans of ancient texts
-- Process with Google Document AI / Gemini for OCR and layout detection
-- Manually review and correct AI-generated annotations
-- Collaborate via GitHub-based storage with full version control
-- Export to various formats (HOCR, Plain Text, Markdown, JSON)
+Every meaningful chunk of text is captured as **one small Markdown file** with
+YAML frontmatter. One file = one *unit* (a verse, a commentary passage, or a
+translation). Files are grouped by work under `corpus/`.
 
-**Key Features:**
+The magic is a single field: **`canonical_id`**. It is a stable, hand-assigned
+identifier for a verse *in the work itself*, independent of any book's page or
+numbering. Two editions of the same verse get the **same `canonical_id`** — that
+is what lets everything be pulled together later ("collate by `canonical_id`").
 
-- Multi-language support (Sanskrit, Hindi, English)
-- Cost-aware API usage with transparency
-- Git-friendly plain-text storage
-- Human-in-the-loop annotation editor
-- Full attribution and collaboration tracking
+You read the corpus directly in **Obsidian** or on **GitHub**. Both render the
+Markdown and frontmatter cleanly. Obsidian's Dataview plugin can later query
+across files (e.g. "show every unit with `canonical_id: 1.21`") with no code.
 
-## 🚀 Quick Start
+---
 
-### Prerequisites
+## The `canonical_id` scheme
 
-- macOS (primary dev platform)
-- Node.js 18+
-- Homebrew
+This is the most important convention. **Decide it once, apply it everywhere.**
 
-### Setup
+- Format: `chapter.verse` → `1.21` (chapter 1, verse 21).
+- Sub-verses / split verses: append a letter → `1.21a`, `1.21b`.
+- Non-verse structural material: use a named slot →
+  - `1.intro` (chapter introduction / maṅgala)
+  - `1.colophon` (end-of-chapter colophon)
+- If two editions **number differently**, `canonical_id` follows *one chosen
+  reference edition* (pick your most authoritative book as the spine). Every
+  other edition maps onto it — capture that book's own number in
+  `verse_number_in_book`.
 
-```bash
-# Clone the repository
-git clone https://github.com/your-username/pagesageapp.git
-cd pagesageapp
+When in doubt, the rule is: **`canonical_id` identifies the verse as an abstract
+thing; `verse_number_in_book` records how a specific book printed it.**
 
-# Run automated setup
-./scripts/setup-dev-env.sh
+---
 
-# Configure environment variables
-cp .env.example .env.local
-# Edit .env.local with your tokens
+## Unit types
 
-# Add to ~/.zshrc
-export GITHUB_MCP_TOKEN="your_token"
-export CODACY_API_TOKEN="your_token"
+| `unit_type`   | What it is                                    | Anchored by      |
+| ------------- | --------------------------------------------- | ---------------- |
+| `mula`        | The original verse (root text)                | `canonical_id`   |
+| `commentary`  | A commentator's gloss on one or more verses   | `comments_on`    |
+| `translation` | A standalone translation from a *human* / book | `canonical_id` (+ `translated_from`) |
 
-# Reload shell
-source ~/.zshrc
+A verse and its *machine* translation can share one `mula` file (translation as
+a blockquote in the body). A *human* translation that came from a **different
+book** is its own `translation` unit, so it keeps its own source metadata.
 
-# Verify everything is set up
-npm run verify-setup
+**`comments_on` is always a list**, even for a single verse
+(`comments_on: ["1.21"]`). Commentaries often span a range; a list costs nothing
+now and avoids a painful migration later.
 
-# Start development server
-npm run dev
+---
+
+## Frontmatter fields
+
+```yaml
+work: tantraloka          # slug of the work (matches folder under corpus/)
+canonical_id: "1.21"      # THE join key — the verse's abstract id
+book_version: sharma-1987 # slug for the physical edition this came from
+unit_type: mula           # mula | commentary | translation
+language: sa              # ISO 639: sa=sanskrit, hi=hindi, en=english
+script: devanagari        # devanagari | iast | latin
+chapter: 1
+verse_number_in_book: 21  # how THIS book numbered it (may differ)
+source_page: 42           # page in the physical book
+translation_status: original  # original | human | machine
+translated_from: null     # canonical_id or unit this translates, else null
+commentator: null         # e.g. jayaratha  (commentary units only)
+comments_on: null         # list of canonical_ids  (commentary units only)
 ```
 
-Visit http://localhost:5173
+Not every field applies to every unit — leave inapplicable ones `null`.
 
-For detailed setup instructions, see [Development Setup Guide](docs/development-setup.md).
+---
 
-## 📚 Documentation
-
-### Requirements & Planning
-
-- **[REQUIREMENTS.md](REQUIREMENTS.md)** ⭐ - Complete requirements & implementation plan (START HERE)
-- **[docs/](docs/)** - Architecture, schemas, use cases, and detailed specs
-- **[docs/README.md](docs/README.md)** - Documentation index and navigation
-
-### Development
-
-- **[Development Setup](docs/development-setup.md)** - Environment setup guide
-- **[Quick Reference](docs/quick-reference.md)** - Commands and shortcuts
-- **[Coding Conventions](CLAUDE.md)** - Code style, testing, Git workflow
-
-## 🛠️ Tech Stack
-
-- **Frontend & Backend**: SvelteKit (Svelte 5) + TypeScript
-- **Deployment**: Cloudflare Pages + GitHub Actions (free tier)
-- **Storage**: Cloudflare R2 (binary) + GitHub (metadata)
-- **Authentication**: GitHub OAuth
-- **OCR/AI**: Google Document AI or Gemini 2.5 Flash
-- **Testing**: Vitest (90%+ coverage target)
-
-## 📦 Project Structure
+## File & folder layout
 
 ```
-pagesageapp/
-├── docs/              # Documentation
-├── scripts/           # Setup & utility scripts
-├── src/               # Source code (TBD)
-│   ├── lib/          # Reusable components & utilities
-│   └── routes/       # SvelteKit routes
-├── tests/            # Test files
-├── .env.example      # Environment variable template
-├── Brewfile          # Homebrew dependencies
-├── package.json      # npm dependencies
-└── README.md         # This file
+corpus/
+  tantraloka/
+    _work.md                        # work-level metadata (title, editions, notes)
+    1.21--mula--sharma-1987.md      # <canonical_id>--<unit_type>--<book_version>.md
+    1.21--commentary--jayaratha.md
+    1.21--translation--gnoli-en.md
 ```
 
-## 🧪 Development
-
-```bash
-# Development server
-npm run dev
-
-# Run tests
-npm test                 # Once
-npm run test:watch       # Watch mode
-npm run test:coverage    # With coverage
-
-# Code quality
-npm run lint             # Lint check
-npm run format           # Auto-format
-npm run check            # Type check
-npm run validate         # All checks + build
-```
-
-## 🤝 Contributing
-
-1. Read [CLAUDE.md](CLAUDE.md) for conventions
-2. Create a feature branch: `git checkout -b feat/your-feature`
-3. Write tests alongside code (80%+ coverage)
-4. Run `npm run validate` before committing
-5. Use conventional commits: `feat:`, `fix:`, `docs:`, etc.
-6. Create PR and request review
-
-## 🗺️ Version Roadmap
-
-PageSage development follows a version-as-theme approach:
-
-### **v1.0 - Solo User MVP** (Current)
-
-**Theme**: Personal OCR tool for single user
-**Status**: In Development
-
-**Core Features**:
-
-- Project management (create, organize books)
-- PDF upload & processing
-- AI-powered layout detection
-- Interactive annotation editor
-- **Wikipedia-style version tracking** (every edit tracked)
-- OCR text extraction & correction
-- Export to Quarto markdown
-- Cost tracking (global budget)
-
-**Focus**: Get core workflow perfect before adding collaboration
-
-See [REQUIREMENTS.md](REQUIREMENTS.md) for complete specifications.
+Filename convention: `<canonical_id>--<unit_type>--<book_version>.md`. This keeps
+every file for a verse sorted next to its siblings and makes the source obvious
+at a glance.
 
 ---
 
-### **v2.0 - Multi-User Collaboration** (Future)
+## Workflow
 
-**Theme**: Enable team-based digitization
-**Depends On**: v1.0 complete
-
-**Additions**:
-
-- User authentication (GitHub OAuth)
-- Role-based permissions (Admin, Editor, Reviewer, Viewer)
-- User provisioning (manual + invitation)
-- Per-user budget caps
-- Concurrent editing with conflict detection
-- Admin oversight dashboard
-- User activity monitoring
-
-See [REQUIREMENTS-v2.md](REQUIREMENTS-v2.md) for complete specifications.
+1. Pick your **reference edition** for a work → it defines `canonical_id`s.
+2. Capture 5–10 real units, then **stop and look** — real text reveals whether
+   the fields are right before you've made 200 files.
+3. Add a second edition: reuse the same `canonical_id`s; only `book_version`,
+   `source_page`, `verse_number_in_book`, language/translation fields change.
+4. Fill missing English via machine translation → set
+   `translation_status: machine` so you know to trust it less.
+5. (Later) Build queries / a reading UI on top of `canonical_id`.
 
 ---
 
-### **v3.0 - Advanced Features** (Conceptual)
+## Source material
 
-**Theme**: Analytics, optimization, integrations
-**Depends On**: v2.0 complete
+Printed editions to capture from live in `sample files/`.
 
-**Potential Features**:
+## History
 
-- Cross-book search
-- OCR quality dashboards
-- Cost optimization recommendations
-- Bulk import tools
-- External integrations
-
----
-
-## 📋 Current Status
-
-**Active Version**: v1.0 - Solo User MVP
-
-- [x] Project setup and documentation
-- [x] Requirements defined (v1 + v2)
-- [x] Module architecture planned
-- [ ] Application scaffold
-- [ ] PDF upload & processing
-- [ ] AI layout detection
-- [ ] Annotation editor UI
-- [ ] Version tracking system
-- [ ] OCR processing
-- [ ] Text correction interface
-- [ ] Export functionality
-- [ ] Cost tracking dashboard
-
-## 🔒 Security
-
-- All API keys and tokens in environment variables (never committed)
-- GitHub OAuth for authentication only
-- User permissions checked on every request
-- Input validation at all boundaries
-- Regular dependency security audits
-
-See [CLAUDE.md](CLAUDE.md) for detailed security practices.
-
-## 🌐 Deployment
-
-**Production:** https://pagesage.app (Cloudflare Pages)
-**Repository:** Public on GitHub (enables free CodeQL security scanning)
-**Status:** In development
-
----
-
-## 📄 License
-
-MIT License - See LICENSE file for details.
-
-All digitized book content is public domain.
-
-## 🙏 Acknowledgments
-
-- Built with [SvelteKit](https://kit.svelte.dev/)
-- Powered by [Google Document AI](https://cloud.google.com/document-ai)
-- Version control via [GitHub](https://github.com)
-- Developed with [Claude Code](https://claude.com/claude-code)
-
----
-
-For questions, see [docs/](docs/) or report issues at https://github.com/your-username/pagesageapp/issues
+The previous incarnation of this repo (an OCR + annotation pipeline for
+digitizing scanned books) is preserved on the **`archive/ocr-pipeline`** branch.
+Look there for inspiration on R2/GitHub storage, Gemini layout detection, and the
+annotation editor.
