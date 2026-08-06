@@ -1,0 +1,236 @@
+{
+  "index": 3,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1022,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9666531351035302,
+    "minimumPageConfidenceScore": 0.20047950311855242
+  },
+  "blocks": [
+    {
+      "topLeftX": 44,
+      "topLeftY": 55,
+      "bottomRightX": 62,
+      "bottomRightY": 72,
+      "content": "iv",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9926747614349458,
+        "minimumContentConfidenceScore": 0.9926747614349458,
+        "blockTypeConfidenceScore": 0.9999778278502136
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 624,
+      "topLeftY": 40,
+      "bottomRightX": 712,
+      "bottomRightY": 59,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963913960181667,
+        "minimumContentConfidenceScore": 0.9963913960181667,
+        "blockTypeConfidenceScore": 0.9999909218843004
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 94,
+      "bottomRightX": 373,
+      "bottomRightY": 454,
+      "content": "The purāṇas themselves speak about the voluminous purāṇa literature and their ever increasing nature. For instance we find a statement in the Bhaviṣyapurāṇa which describes the Skanda-purāṇa to contain one lakh verses and the Bhaviṣya-P. half of it. This simply suggests addition to, an interpolation in the original works. It is obvious that the compilation of purāṇa was a continuous process beginning with the earliest compilation some time before the fifth century A.D., which continued for centuries. P.V. Kane says \"the extant purāṇas are recasts made of the ancient purāṇas during the first century of the Christian era...\" Finally he is of the opinion that the compilation of extant purāṇas was completed by the 9th cen. A.D. and the upa-purāṇas were in the process of compilation from about 7th or 8th century A.D. The compilation of upa-purāṇas went on in different parts of the country till the 13th century or even later Then sprang up the sthala-purāṇas which were mainly confined to the locality of their origin.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954634859099436,
+        "minimumContentConfidenceScore": 0.6168937816563088,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 456,
+      "bottomRightX": 374,
+      "bottomRightY": 721,
+      "content": "1.6. It is not known when and why the number of purāṇas were restricted to eighteen. Moreover, the differential line between purāṇa and upa-purāṇa seems to be very indistinct. Except the traditional list of eighteen there is nothing positive or even negative which can debar certain upa-purāṇas being reckoned as purāṇa. Some of the upa-purāṇas are earlier, in point of compilation, than some of the purāṇas, and are richer in wealth of content than the latter. Kane, on consideration of a number of points has allowed a period of more than three hundred years, which saw the growth of the Purāṇa literature. Perhaps that much time may be allowed for the advent of the upa-purāṇas too.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994913121686536,
+        "minimumContentConfidenceScore": 0.9814771930493192,
+        "blockTypeConfidenceScore": 0.9997855884695626
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 723,
+      "bottomRightX": 375,
+      "bottomRightY": 770,
+      "content": "Kūrma-P. supplies us with a list of eighteen purāṇas,¹ and another list of eighteen upa-purāṇas². The purāṇas, as",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970563566443867,
+        "minimumContentConfidenceScore": 0.9760781442948411,
+        "blockTypeConfidenceScore": 0.9999513649749275
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 785,
+      "bottomRightX": 375,
+      "bottomRightY": 935,
+      "content": "1. brāhmam purāṇam prathamam pācmam vaiṣṇavameva ca / śaivam bhāgavataṃ caiva bhaviṣyam nāradiṣakam || mārkaṇḍeyamathajñeyam brahma-vaivarttam eva ca / laṅgāṃ tathā ca vārāham skāṇḍaṃ vāmanam eva ca || kaurmaṃ mātsyaṃ gāruḍam ca vāyaviṣamanantaram / aṣṭādaḷa samuddiṣṭam brahmāṇḍaṃ iti sammitam || —Kūrma-P. 1.1.13-15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8748644500579613,
+        "minimumContentConfidenceScore": 0.6158237370853952,
+        "blockTypeConfidenceScore": 0.5661492486540082
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 937,
+      "bottomRightX": 163,
+      "bottomRightY": 960,
+      "content": "2. Ibid, 1.1.17-23.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986590221118231,
+        "minimumContentConfidenceScore": 0.9962063641634743,
+        "blockTypeConfidenceScore": 0.9982623307352282
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 394,
+      "topLeftY": 85,
+      "bottomRightX": 708,
+      "bottomRightY": 197,
+      "content": "per the list of the Kūrma-P. are: (1) Brahma, (2) Padma, (3) Viṣṇu, (4) Śiva, (5) Bhāgavata, (6) Bhaviṣya, (7) Nāradiṣa, (8) Mārkaṇḍeya, (9) Agni, (10) Brahmavaivartta, (11) Liṅga, (12) Varāha, (13) Skanda, (14) Vāmana, (15) Kūrma, (16) Matsya, (17) Garuḍa, (18) Vāyu, and (19) Brahmāṇḍa.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960198094525193,
+        "minimumContentConfidenceScore": 0.9140515647137027,
+        "blockTypeConfidenceScore": 0.9283965732252939
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 394,
+      "topLeftY": 201,
+      "bottomRightX": 711,
+      "bottomRightY": 357,
+      "content": "The list of eighteen purāṇas given in the Kūrma-P. in fact, contains nineteen names, which are called purāṇas or mahā-purāṇas. Another list of 18 purāṇas with the number of verses in each of them given in the Bhāgavata omits the Vāyu-P. from the group¹. According to this the total number of verses in eighteen purāṇas is four lacs and together with the verses of the Mahābhārata the number stands at five lacs.²",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984559038841893,
+        "minimumContentConfidenceScore": 0.9640892812931703,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 359,
+      "bottomRightX": 711,
+      "bottomRightY": 405,
+      "content": "The Devi-bhāgavata gives the names of the purāṇas in mlecaitavacalpa (abbreviated form).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9755982529816176,
+        "minimumContentConfidenceScore": 0.8003622769999889,
+        "blockTypeConfidenceScore": 0.9999585168898854
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 410,
+      "bottomRightX": 702,
+      "bottomRightY": 456,
+      "content": "madvayam bha-dvayam caiva va-trayam bra-satuṣṭayam / anāpa-liṅga-kāskāni purāṇāni vinirdiśet ||",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.883968836700603,
+        "minimumContentConfidenceScore": 0.6072172499853176,
+        "blockTypeConfidenceScore": 0.9524061887795598
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 474,
+      "bottomRightX": 495,
+      "bottomRightY": 496,
+      "content": "# UPA-PURĀṆAS:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8214614006932925,
+        "minimumContentConfidenceScore": 0.6513532099519391,
+        "blockTypeConfidenceScore": 0.994686732721917
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 503,
+      "bottomRightX": 714,
+      "bottomRightY": 617,
+      "content": "The number of the purāṇas is traditionally eighteen, and in order to maintain the sanctity and credibility the number of upa-purāṇas is also restricted to eighteen though names under this category exceeds the given number of eighteen. On the number of upa-purāṇas R.C. Hazra observes:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999923957394517,
+        "minimumContentConfidenceScore": 0.9983306427431372,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 633,
+      "bottomRightX": 715,
+      "bottomRightY": 681,
+      "content": "\"Following the tradition of mahāpurāṇas, orthodox opinion tries to limit the number of upa-purāṇas rigidly to",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999727414801191,
+        "minimumContentConfidenceScore": 0.9968822244172898,
+        "blockTypeConfidenceScore": 0.9997959553400235
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 696,
+      "bottomRightX": 716,
+      "bottomRightY": 851,
+      "content": "1. 1. Brahma, 10,000; 2. Padma 55,000; 3. Viṣṇu 23,000; 4. Śiva 24,000; 5. Bhāgavata 18,000; 6. Nāradiṣa 25,000; 7. Mārkaṇḍeya 9,000; 8. Agni 1540; 9. Bhaviṣya 14,500; 10. Brahmavaivartta 18,000; 11. Liṅga 11,000; 12. Varāha 24,000; 13. Skanda 81,100; 14. Vāmana 10,000; 15. Kūrma 17,000; 16. Matsya 14,000; 17. Garuḍa 19,000; 18. Brahmāṇḍa 12,000.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9899651911785413,
+        "minimumContentConfidenceScore": 0.7310266034416151,
+        "blockTypeConfidenceScore": 0.9593746615259909
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 570,
+      "topLeftY": 851,
+      "bottomRightX": 716,
+      "bottomRightY": 873,
+      "content": "—Brah. V. Kp. Kr. Kha. 132.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9438289703673916,
+        "minimumContentConfidenceScore": 0.6796530449232827,
+        "blockTypeConfidenceScore": 0.6504056315787285
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 870,
+      "bottomRightX": 719,
+      "bottomRightY": 939,
+      "content": "2. Padma-P., Pāt. Kha. 71.\nFor details see, G. Bonazzali, 'The dynamic canons of the purāṇas PURĀṆA, Vol. XXI. (1979) No. 2.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9823276751897296,
+        "minimumContentConfidenceScore": 0.7769313006429945,
+        "blockTypeConfidenceScore": 0.9987438028066599
+      },
+      "type": "references"
+    }
+  ]
+}

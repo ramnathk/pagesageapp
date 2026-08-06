@@ -1,0 +1,301 @@
+{
+  "index": 0,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 788
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9606463881788877,
+    "minimumPageConfidenceScore": 0.16422785841488496
+  },
+  "blocks": [
+    {
+      "topLeftX": 170,
+      "topLeftY": 120,
+      "bottomRightX": 271,
+      "bottomRightY": 143,
+      "content": "# INTRODUCTION",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962102954763892,
+        "minimumContentConfidenceScore": 0.9924227367154145,
+        "blockTypeConfidenceScore": 0.9971519989470908
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 133,
+      "topLeftY": 160,
+      "bottomRightX": 310,
+      "bottomRightY": 185,
+      "content": "# I. PURĀṆA AND UPAPURĀṆA",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.921866400950336,
+        "minimumContentConfidenceScore": 0.7310582298606675,
+        "blockTypeConfidenceScore": 0.9998144255866991
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 205,
+      "bottomRightX": 380,
+      "bottomRightY": 348,
+      "content": "1.1 In the religious tradition of India śruti (Vedas) and smṛti (what is remembered by human teachers)¹ are the two main branches of Sanskrit literature which are considered to be the source and authority of the age old religion.² Both of them are described as the two commandments of God (śruti-smṛti mamaivājñe).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9907508141161158,
+        "minimumContentConfidenceScore": 0.6508319217583914,
+        "blockTypeConfidenceScore": 0.9998808049160824
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 361,
+      "bottomRightX": 380,
+      "bottomRightY": 430,
+      "content": "Manu, while declaring two more in addition to these two as the direct sources of dharma³ assigns the Vedas the first place, which is to be regarded as superior to all others.⁴",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987040630650154,
+        "minimumContentConfidenceScore": 0.959889113403053,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 439,
+      "bottomRightX": 380,
+      "bottomRightY": 537,
+      "content": "Smṛti in the widest acceptance of the term \"includes the six vedāṅgas, the sūtras, both śrauta and gṛhya, the law books of Manu and others, the itihāsa, i.e. the Mahābhārata, and the Rāmāyaṇa, the purāṇas, and the nītilāstras.\"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870058045908001,
+        "minimumContentConfidenceScore": 0.8051485049935265,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 548,
+      "bottomRightX": 380,
+      "bottomRightY": 743,
+      "content": "As the purāṇas come under smṛti they are next only to the Vedas in their authority to dharma. The purāṇas are also regarded as the soul of the Vedas. (aṃā purāṇaṃ vedānām). Both itihāsa and purāṇas are the supplement and complement to the Vedas, and as such, the real meaning of the Vedas is to be interpreted with the help of itihāsa and purāṇa², without the knowledge of which the meaning of the Vedas might be lost.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9927909054010335,
+        "minimumContentConfidenceScore": 0.6976230924199586,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 765,
+      "bottomRightX": 341,
+      "bottomRightY": 788,
+      "content": "1. śrutistu vedo vijñeyo dharma-śāstram tu vai smṛtiḥ /",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9375600310658532,
+        "minimumContentConfidenceScore": 0.6531446056403234,
+        "blockTypeConfidenceScore": 0.7604731304161192
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 302,
+      "topLeftY": 789,
+      "bottomRightX": 375,
+      "bottomRightY": 809,
+      "content": "-Manu. - 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8464086452523919,
+        "minimumContentConfidenceScore": 0.7641894819838263,
+        "blockTypeConfidenceScore": 0.9928766147251314
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 812,
+      "bottomRightX": 375,
+      "bottomRightY": 834,
+      "content": "2. vedodharma-nūlam/tadvidēm smṛtiśile Gaṇ. Dh.Sā.1.1.2.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8307717835062431,
+        "minimumContentConfidenceScore": 0.5067271644149004,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 836,
+      "bottomRightX": 360,
+      "bottomRightY": 905,
+      "content": "3. vedo'khilo dharma-mūlam smṛti-śile ca tadvidām / ācāricāiva sādhunām ātmana tuṣṭireva ca !! Manu. 2.6. See Yājñavalkya, 1.71 ; Kūrma-P. 11.24. 1-22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8999277236698711,
+        "minimumContentConfidenceScore": 0.5070641739047168,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 907,
+      "bottomRightX": 357,
+      "bottomRightY": 928,
+      "content": "4. śruti-smṛtyo' rvirodhe tu śrutireva gariyasi / -- Manu. 2.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8914701176955168,
+        "minimumContentConfidenceScore": 0.5820128137298494,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 930,
+      "bottomRightX": 384,
+      "bottomRightY": 955,
+      "content": "5. itihāsa-purāṇābhyāṃ vedam samup a bṛṭihayet/Vāyu.P. 1.181",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9011001716218947,
+        "minimumContentConfidenceScore": 0.7404127995819131,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 108,
+      "bottomRightX": 732,
+      "bottomRightY": 244,
+      "content": "Historically speaking all the purāṇas are of later origin, i.e. latter than the Vedas, and developed on what have been adumbrated in the Vedas. Thus, the purāṇas, in a wide sense, are the elaborate commentaries on the vedic tenets. It is why itihāsa and purāṇas are recommended for proper understanding the meaning of the saying of the Vedas.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996545862714651,
+        "minimumContentConfidenceScore": 0.9920400115677984,
+        "blockTypeConfidenceScore": 0.9997486508085994
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 251,
+      "bottomRightX": 732,
+      "bottomRightY": 517,
+      "content": "However, we come across with another traditional view which holds that the purāṇas are older than the Vedas, and these came out from the mouth of Brahmā before the Vedas were emanated forth from him.¹ Such an assertion, no doubt, goes against the traditionally accepted order and seems to be an anachronism. The significance of the saying may be traced in the fact that the oral tradition of the purāṇas is as old, or even older than the Vedas. Though the purāṇas were compiled in historic time the oral tradition was handed down in the society since time immemorial, which swelled with the passage of time. In fact, some purāṇas seem to preserve certain pre-Vedic traditions and rites.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998465696827322,
+        "minimumContentConfidenceScore": 0.9893760188442972,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 524,
+      "bottomRightX": 732,
+      "bottomRightY": 614,
+      "content": "The purāṇas are also regarded as the Vedas or the \"fifth Veda\".⁵ The Bṛhadāraṇyako paniṣad says that purāṇas sprang up from the remainder (ucchiṣṭa) of Brahmā after the destruction of tion the Universe.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742194981781231,
+        "minimumContentConfidenceScore": 0.5995265257617904,
+        "blockTypeConfidenceScore": 0.9999868871505255
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 618,
+      "bottomRightX": 697,
+      "bottomRightY": 664,
+      "content": "ṛcaḥ sāmāni chandāṃsi purāṇaṃ yajuṣā saha,\nucchiṣṭāj-jañtire sarve divi deva diviṣṭaḥ ||",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8915876342263189,
+        "minimumContentConfidenceScore": 0.46451096060732877,
+        "blockTypeConfidenceScore": 0.9235956179327489
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 669,
+      "bottomRightX": 732,
+      "bottomRightY": 717,
+      "content": "The Viṣṇu-P.², the Vāyu-P.⁴ and the Brahmāṇḍa-P.⁵ speak almost in the same tune that Vyāsa produced the purāṇa-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919998721346127,
+        "minimumContentConfidenceScore": 0.9454267283026003,
+        "blockTypeConfidenceScore": 0.9990648439694603
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 747,
+      "bottomRightX": 732,
+      "bottomRightY": 849,
+      "content": "1. purāṇaṃ sarva-śāstrānāṃ prathamaṃ brahmanā smṛtam / nityaṃ śabdamayaṃ puṇyaṃ śatakoti-praviṣṭaram || anantarāṃ ca vaktrebhyo vedāstasya viniṣṭāḥ / -Mats-P. 4. 3-4 See also, Vāyu-P. 45.20; Brahma-P. 161.27.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.908295359547025,
+        "minimumContentConfidenceScore": 0.5488786861362278,
+        "blockTypeConfidenceScore": 0.9996078360949902
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 852,
+      "bottomRightX": 732,
+      "bottomRightY": 887,
+      "content": "2. itihāsaṃ purāṇaṃ pañcamaṃ vedānāṃ veda... -Chand. UP. VII. 1.2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9413684879999649,
+        "minimumContentConfidenceScore": 0.7675555105230799,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 887,
+      "bottomRightX": 497,
+      "bottomRightY": 907,
+      "content": "3. Viṣṇu-P 2.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9780015978194937,
+        "minimumContentConfidenceScore": 0.9344367325605899,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 909,
+      "bottomRightX": 484,
+      "bottomRightY": 928,
+      "content": "4. Vāyu-P.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999602543975006,
+        "minimumContentConfidenceScore": 0.9999227737658681,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 930,
+      "bottomRightX": 513,
+      "bottomRightY": 952,
+      "content": "5. Brahmāṇḍa-P.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999946961605947,
+        "minimumContentConfidenceScore": 0.999897082247734,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "references"
+    }
+  ]
+}

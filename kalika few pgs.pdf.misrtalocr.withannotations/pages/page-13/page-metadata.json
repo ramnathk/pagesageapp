@@ -1,0 +1,69 @@
+{
+  "index": 12,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1020,
+    "width": 762
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9308441773494884,
+    "minimumPageConfidenceScore": 0.1499943832407242
+  },
+  "blocks": [
+    {
+      "topLeftX": 52,
+      "topLeftY": 77,
+      "bottomRightX": 84,
+      "bottomRightY": 95,
+      "content": "760",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999823839714983,
+        "minimumContentConfidenceScore": 0.999823839714983,
+        "blockTypeConfidenceScore": 0.9999830543951989
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 623,
+      "topLeftY": 75,
+      "bottomRightX": 722,
+      "bottomRightY": 100,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983622176912175,
+        "minimumContentConfidenceScore": 0.9983622176912175,
+        "blockTypeConfidenceScore": 0.9993123981894361
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 124,
+      "bottomRightX": 374,
+      "bottomRightY": 378,
+      "content": "|  इदयं निश्चले दत्ता | ५३.१५ | इदि शौर्यं शिखायां | ८०.१५२  |\n| --- | --- | --- | --- |\n|  इदयादिपदक्षानि दीर्घ | ७४.१६८ | इदि शूलेन निधिनं माहिरं | ६०.१२४  |\n|  इदयादिपदक्षेषु पूर्ववत् | ७३.१४ | इदिस्यां देवतां ध्यात्वा | ६९.९८  |\n|  इदयाग्रसपर्यन्तं पुनस्तानि | ८०.१५७ | हेमदण्डपशाकरयं | ३८.१३९  |\n|  इदयाभ्यन्तरे जीवितपातु | ७५.५४ | हेमदण्डसितच्छत्रच्छत्रच्छादितं | ३९.३८  |\n|  इदये घोरकन्दर्पमाघ | ७४.१६४ | होमकुण्डस्योत्तरस्यां | ८५.५३  |\n|  इदये वा स्नेहपात्रं विना | ६७.१६७ | होमं चतुर्गुणं कुर्याद् | ८६.२५  |\n|  इदये सर्वराजं तु पूजापित्वा | ६७.८१ | होमं च सतिलैराज्यमासैरपि | ६०.५१  |\n|  इदि शिखतु मे सेतुर्ज्ञानं | ५६.४० | होमानो मण्डलोदीर्घ्यां | ८६.९०  |\n|  इदि मास्तकाप्तायां देवी | ७५.५१ | इत्येकारश्चवर्गेण दीर्घं | ७३८  |\n|  इदि विदुष्वा त्रिपि | ८९.१०० |  |   |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8685536288934183,
+        "minimumContentConfidenceScore": 0.3464851704193938,
+        "blockTypeConfidenceScore": 0.9588276923584934
+      },
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 680,
+      "bottomRightX": 301,
+      "bottomRightY": 745,
+      "content": "![img-0.jpeg](img-0.jpeg)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.5104054933463769
+      },
+      "type": "image",
+      "imageId": "img-0.jpeg"
+    }
+  ]
+}
