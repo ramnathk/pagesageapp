@@ -27,7 +27,7 @@ Source scans to capture from live in `sample files/`.
 
 ## OCR viewer (`ocrapp/`) — planned, not yet built
 
-Design doc: `docs/superpowers/specs/2026-08-06-ocr-annotation-webapp-design.md`. Build plan (Phase 1, render-only): `docs/superpowers/plans/2026-08-06-ocr-viewer-phase1.md`.
+Design doc: `docs/superpowers/specs/2026-08-06-ocr-annotation-webapp-design.md`. Build plan (Phase 1, render-only): `docs/superpowers/plans/2026-08-06-ocr-viewer-phase1.md`. **OCR is run manually** (Mistral web UI) and the output dropped into the repo — the app never calls the Mistral API. Required OCR settings, expected folder/JSON shape, and a verification checklist: `docs/ocr-run-settings.md`.
 
 **Purpose:** books are run through Mistral OCR (per-page `page-metadata.json`: blocks with bounding boxes, semantic `type` — `title`/`text`/`references`/`table`/`image`/`header` — and Markdown content). This app renders that output side-by-side with the original scan and, in later phases, lets you annotate blocks (`unit_type`, `language`, `canonical_id`, …) for corpus export — turning OCR output directly into `corpus/**/*.md` instead of hand-authoring it.
 
