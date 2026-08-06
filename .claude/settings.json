@@ -5,7 +5,20 @@
     "superpowers@claude-plugins-official": true,
     "skill-creator@claude-plugins-official": true,
     "github@claude-plugins-official": true,
-    "claude-md-management@claude-plugins-official": true
+    "claude-md-management@claude-plugins-official": true,
+    "ponytail@ponytail": true
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "f=$(ls -d \"$HOME\"/.claude/plugins/cache/ponytail/ponytail/*/skills/ponytail/SKILL.md 2>/dev/null | sort -V | tail -1); [ -n \"$f\" ] && { echo '=== PONYTAIL (always active: prefer the laziest solution that works) ==='; cat \"$f\"; }"
+          }
+        ]
+      }
+    ]
   },
   "extraKnownMarketplaces": {
     "superpowers-dev": {
