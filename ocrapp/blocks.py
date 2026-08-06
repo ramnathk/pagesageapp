@@ -1,0 +1,74 @@
+from __future__ import annotations
+import hashlib
+import json
+from pathlib import Path
+
+from .layout import reading_order
+from .script_detect import detect_script
+
+
+def mint_id(book: str, page: int, seq: int) -> str:
+    return f"{book}-p{page}-{seq:03d}"
+
+
+def _content_hash(text: str) -> str:
+    return "sha1:" + hashlib.sha1(text.encode("utf-8")).hexdigest()[:12]
+
+
+def _confidence(block) -> float | None:
+    scores = block.get("confidenceScores") or {}
+    return scores.get("averageContentConfidenceScore")
+
+
+def build_page_records(book: str, page_num: int, meta) -> list[dict]:
+    blocks = meta["blocks"]
+    width = meta["dimensions"]["width"]
+    order = reading_order(blocks, width)
+    order_pos = {idx: pos for pos, idx in enumerate(order)}
+    records: list[dict] = []
+    for i, b in enumerate(blocks):
+        records.append({
+            "id": mint_id(book, page_num, i),
+            "page": page_num,
+            "source_index": i,
+            "type": b["type"],
+            "box": [b["topLeftX"], b["topLeftY"],
+                    b["bottomRightX"], b["bottomRightY"]],
+            "content": b["content"],
+            "content_hash": _content_hash(b["content"]),
+            "reading_order": order_pos[i],
+            "script": detect_script(b["content"]),
+            "confidence": _confidence(b),
+        })
+    return records
+
+
+def _page_number(meta_path: Path) -> int:
+    # meta_path is .../pages/page-N/page-metadata.json, so .parent is page-N
+    return int(meta_path.parent.name.split("-")[1])
+
+
+def build_registry(ocr_dir, book: str) -> dict:
+    ocr_dir = Path(ocr_dir)
+    metas = sorted(
+        ocr_dir.glob("pages/page-*/page-metadata.json"),
+        key=_page_number,
+    )
+    registry: dict = {"book": book, "pages": {}}
+    for meta_path in metas:
+        n = _page_number(meta_path)
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        registry["pages"][str(n)] = {
+            "width": meta["dimensions"]["width"],
+            "height": meta["dimensions"]["height"],
+            "blocks": build_page_records(book, n, meta),
+        }
+    return registry
+
+
+def write_registry(ocr_dir, registry) -> None:
+    out = Path(ocr_dir) / "blocks.json"
+    out.write_text(
+        json.dumps(registry, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
