@@ -12,11 +12,12 @@ no roadmap. §10 of the overall design doc points here.)
 | Phase | Scope | Status |
 |---|---|---|
 | **1** | Render-only viewer: scan + bbox overlay ‖ OCR blocks, hover-linking, block ids, low-confidence flagging | ✅ **shipped** |
-| **2** | Private editor (correct text; label `unit_type`/`language`/`script`) + public static reading site | 📋 designed, not started |
+| **2** | Private editor (correct text; label `unit_type`/`language`/`script`) + public static reading site | 📋 designed + planned, not started |
 | **3** | Semantic layer: block merge/split, verse↔translation links, `canonical_id`, corpus export | 🔮 deferred |
 
 - Phase 1 plan: [`superpowers/plans/2026-08-06-ocr-viewer-phase1.md`](superpowers/plans/2026-08-06-ocr-viewer-phase1.md)
 - Phase 2 design: [`superpowers/specs/2026-08-06-ocr-editor-public-site-design.md`](superpowers/specs/2026-08-06-ocr-editor-public-site-design.md)
+- Phase 2 plan: [`superpowers/plans/2026-08-06-ocr-editor-phase2.md`](superpowers/plans/2026-08-06-ocr-editor-phase2.md)
 - Overall design: [`superpowers/specs/2026-08-06-ocr-annotation-webapp-design.md`](superpowers/specs/2026-08-06-ocr-annotation-webapp-design.md)
 - OCR run settings: [`ocr-run-settings.md`](ocr-run-settings.md)
 
