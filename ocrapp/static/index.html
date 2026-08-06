@@ -1,4 +1,22 @@
 <!doctype html>
-<meta charset="utf-8">
-<title>PageSage OCR Viewer</title>
-<div id="app">PageSage — loading…</div>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PageSage OCR Viewer</title>
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <div class="bar">
+    <h1>PageSage — OCR Viewer</h1>
+    <span id="legend" class="legend"></span>
+    <label class="tg"><input type="checkbox" id="tgBoxes" checked> boxes</label>
+    <label class="tg"><input type="checkbox" id="tgLabels"> labels</label>
+    <label class="tg"><input type="checkbox" id="tgLowconf"> low-confidence only</label>
+    <span id="nav" class="nav"></span>
+  </div>
+  <div id="app">loading…</div>
+  <div id="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
