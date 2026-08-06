@@ -230,6 +230,12 @@ underlying OCR text (identical transcription, same garbles).
 
 ## 7. Annotation model
 
+> **Superseded for Phase 2.** Phase 2 narrowed to text correction + typing for a
+> public reading site, dropping the corpus fields below (`canonical_id`,
+> `comments_on`, `translated_from`, …) to Phase 3. See
+> [`2026-08-06-ocr-editor-public-site-design.md`](2026-08-06-ocr-editor-public-site-design.md).
+> The model below remains the target for Phase 3.
+
 The human labels blocks (primarily `text`, but any type) toward corpus export.
 Stored in `annotations.json`, keyed by block id:
 
@@ -304,14 +310,20 @@ Frontend: static HTML/CSS/vanilla JS (no build step), served by the same server.
 
 ## 10. Delivery phases
 
-- **Phase 1 — Viewer & identity.** Import pipeline (scan render via `pdftoppm`,
-  id minting, `blocks.json`), side-by-side viewer with overlay + hover-linking +
-  visible ids, column/reading-order/script/footnote inference. *(Formalizes the
-  existing throwaway QC tool into the real foundation.)*
-- **Phase 2 — Annotation.** Annotation panel, autosave `annotations.json`,
-  merge/split, reading-order override, reconciliation on re-import.
-- **Phase 3 — Corpus export.** `POST /export`, dry-run diff, README-format
-  Markdown generation.
+> **Re-scoped 2026-08-06.** Phase 2 became *text correction + typing for a public
+> reading site*; merge/split and corpus export moved to Phase 3. Live status and
+> the deferred-work list: [`docs/ROADMAP.md`](../../ROADMAP.md).
+
+- **Phase 1 — Viewer & identity.** ✅ Shipped. Import pipeline (scan render via
+  `pdftoppm`, id minting, `blocks.json`), side-by-side viewer with overlay +
+  hover-linking + visible ids, column/reading-order/script inference.
+- **Phase 2 — Editor & public site.** Text correction, `unit_type`/`language`/
+  `script` labelling, autosave `annotations.json`, static reflowed HTML on a
+  public domain. Design:
+  [`2026-08-06-ocr-editor-public-site-design.md`](2026-08-06-ocr-editor-public-site-design.md).
+- **Phase 3 — Semantic layer & corpus export.** Block merge/split,
+  verse↔translation links, `canonical_id`, footnote linking, re-import
+  reconciliation, `POST /export`.
 
 Each phase is independently useful and testable.
 

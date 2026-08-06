@@ -1,4 +1,39 @@
+# Book manifest. Paths are relative to the data root (repo root by default).
+#
+# Field reference:
+#   slug         url-safe id; baked into every block id (kalikapurana-p1-000).
+#                Changing it renames every id — pick once.
+#   ocr_dir      folder holding pages/page-N/page-metadata.json (name is arbitrary)
+#   pdf          source PDF; used ONLY locally to render editing scans. Never published.
+#   title        display name on the public site
+#   source_url   link to the hosted scan (published as attribution)
+#   source_note  citation line (published)
+#   status       fixture | published   — `fixture` books are excluded from the public build
+#
+# See ocrapp/README.md for the full intake guide and docs/ocr-run-settings.md
+# for the required Mistral OCR settings.
+
 books:
   - slug: kalikapurana
     ocr_dir: "kalika few pgs.pdf.misrtalocr.withannotations"
     pdf: "sample files/kalika few pgs.pdf"
+    title: "Kālikāpurāṇa"
+    # Tr. B.N. Śāstrī, ed. Surendra Pratap. Nag Publishers, Delhi.
+    # From the PDF's own metadata; URL verified to resolve (the trailing "-" is
+    # part of the real archive.org identifier, not a truncation).
+    source_url: "https://archive.org/details/QCML_the-kalika-puran-translated-in-english-by-b-n-shastri-edited-by-surendra-pratap-nag-publishers-"
+    source_note: "Tr. B.N. Śāstrī, ed. Surendra Pratap · Nag Publishers, Delhi"
+    # 13-page extract only: Introduction (i–vi), Chapter 88 (684–686),
+    # Śloka Index (735–760). Development fixture — not for public publication.
+    status: fixture
+
+# ── Not yet OCR'd ─────────────────────────────────────────────────────────────
+# The Mahānirvāṇa Tantra extracts in `sample files/` have no Mistral OCR output
+# yet, so they are intentionally absent rather than listed-and-broken. When a run
+# lands, add an entry above and supply source_url (Internet Archive ids appear in
+# each PDF's title metadata: 2015.99731 for the English, 2015.326303 for the
+# Sanskrit/Hindi — the full URLs are still to be confirmed).
+#
+#   eng with eng-ch1 mahanirvana.pdf   18pp  The Great Liberation (Mahānirvāṇa Tantra), 3rd ed.
+#   eng with eng-ch4 mahanirvana.pdf   21pp  ditto, ch. 4
+#   san with hindi-ch4 mahanirvana.pdf 17pp  Mahānirvāṇa Tantra (Sanskrit + Hindi), ch. 4
