@@ -13,8 +13,11 @@ function toast(msg) {
   TOAST_TIMER = setTimeout(() => t.classList.remove("show"), 1200);
 }
 
+// Escapes quotes too, so esc() is safe in attribute context as well as text.
 function esc(s) {
-  return s.replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
+  return String(s).replace(/[&<>"']/g, c => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+  }[c]));
 }
 
 function renderTable(md) {
@@ -35,7 +38,7 @@ function blockContent(b, book) {
   if (b.type === "image") {
     const m = /\(([^)]+)\)/.exec(b.content);
     if (!m) return "";
-    return `<img class='ocrimg' src='/api/books/${book}/img/${b.page}/${m[1]}'>`;
+    return `<img class='ocrimg' src='/api/books/${book}/img/${b.page}/${esc(encodeURIComponent(m[1]))}'>`;
   }
   if (b.type === "table") return renderTable(b.content);
   if (b.type === "title") {
@@ -54,9 +57,9 @@ function pageSection(data) {
     const W = (x1 - x0) / width * 100, H = (y1 - y0) / height * 100;
     const c = TYPE_COLORS[b.type] || "#333";
     const low = isLow(b) ? " lowconf" : "";
-    return `<div class='bx${low}' data-id='${b.id}' title='${b.id} · ${b.type}'
+    return `<div class='bx${low}' data-id='${esc(b.id)}' title='${esc(b.id)} · ${esc(b.type)}'
       style='left:${L.toFixed(2)}%;top:${T.toFixed(2)}%;width:${W.toFixed(2)}%;
-      height:${H.toFixed(2)}%;--c:${c}'><span class='bxt'>${b.id} · ${b.type}</span></div>`;
+      height:${H.toFixed(2)}%;--c:${c}'><span class='bxt'>${esc(b.id)} · ${esc(b.type)}</span></div>`;
   }).join("");
 
   const ordered = [...blocks].sort((a, b) => a.reading_order - b.reading_order);
@@ -65,9 +68,9 @@ function pageSection(data) {
     const low = isLow(b) ? " lowconf" : "";
     const conf = b.confidence == null ? "" :
       `<span class='conf${isLow(b) ? " bad" : ""}'>${b.confidence.toFixed(2)}</span>`;
-    return `<div class='blk b-${b.type}${low}' data-id='${b.id}' data-low='${isLow(b)}'
-      style='--c:${c}'><span class='tag'>${b.type}</span>
-      <span class='bid' title='click to copy id'>${b.id}</span>${conf}
+    return `<div class='blk b-${esc(b.type)}${low}' data-id='${esc(b.id)}' data-low='${isLow(b)}'
+      style='--c:${c}'><span class='tag'>${esc(b.type)}</span>
+      <span class='bid' title='click to copy id'>${esc(b.id)}</span>${conf}
       ${blockContent(b, book)}</div>`;
   }).join("");
 
