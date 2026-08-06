@@ -100,7 +100,7 @@ books:
 **Interfaces:**
 - Produces: `Book` dataclass with fields `slug: str`, `ocr_dir: Path`, `pdf: Path`; and `load_books(manifest_path, data_root) -> list[Book]` (resolves `ocr_dir`/`pdf` relative to `data_root`).
 
-- [ ] **Step 1: Create the package marker and deps file**
+- [x] **Step 1: Create the package marker and deps file**
 
 Create `ocrapp/__init__.py` empty. Create `ocrapp/requirements.txt`:
 
@@ -112,12 +112,12 @@ pytest==8.*
 httpx==0.27.*
 ```
 
-- [ ] **Step 2: Install dependencies**
+- [x] **Step 2: Install dependencies**
 
 Run: `python3 -m pip install -r ocrapp/requirements.txt`
 Expected: installs without error (fastapi, uvicorn, pyyaml, pytest, httpx present).
 
-- [ ] **Step 3: Create the book manifest**
+- [x] **Step 3: Create the book manifest**
 
 Create `ocrapp/books.yaml`:
 
@@ -128,7 +128,7 @@ books:
     pdf: "sample files/kalika few pgs.pdf"
 ```
 
-- [ ] **Step 4: Create the test conftest (repo-root helper)**
+- [x] **Step 4: Create the test conftest (repo-root helper)**
 
 Create `ocrapp/tests/__init__.py` empty. Create `ocrapp/tests/conftest.py`:
 
@@ -142,7 +142,7 @@ def repo_root() -> Path:
     return Path(__file__).resolve().parents[2]
 ```
 
-- [ ] **Step 5: Write the failing test**
+- [x] **Step 5: Write the failing test**
 
 Create `ocrapp/tests/test_config.py`:
 
@@ -160,12 +160,12 @@ def test_load_books_resolves_paths(repo_root):
     assert b.pdf.is_file()
 ```
 
-- [ ] **Step 6: Run test to verify it fails**
+- [x] **Step 6: Run test to verify it fails**
 
 Run: `python3 -m pytest ocrapp/tests/test_config.py -v`
 Expected: FAIL with `ModuleNotFoundError: No module named 'ocrapp.config'`
 
-- [ ] **Step 7: Implement `config.py`**
+- [x] **Step 7: Implement `config.py`**
 
 Create `ocrapp/config.py`:
 
@@ -192,12 +192,12 @@ def load_books(manifest_path, data_root) -> list[Book]:
     ]
 ```
 
-- [ ] **Step 8: Run test to verify it passes**
+- [x] **Step 8: Run test to verify it passes**
 
 Run: `python3 -m pytest ocrapp/tests/test_config.py -v`
 Expected: PASS
 
-- [ ] **Step 9: Commit**
+- [x] **Step 9: Commit**
 
 ```bash
 git add ocrapp/__init__.py ocrapp/requirements.txt ocrapp/books.yaml ocrapp/config.py ocrapp/tests/
@@ -215,7 +215,7 @@ git commit -m "feat(ocrapp): scaffold package and book-manifest loader"
 **Interfaces:**
 - Produces: `detect_script(text: str) -> str` returning `"devanagari"` if any Devanagari codepoint (U+0900–U+097F) is present, else `"iast-latin"`.
 
-- [ ] **Step 1: Write the failing test**
+- [x] **Step 1: Write the failing test**
 
 Create `ocrapp/tests/test_script_detect.py`:
 
@@ -236,12 +236,12 @@ def test_empty_defaults_latin():
     assert detect_script("") == "iast-latin"
 ```
 
-- [ ] **Step 2: Run test to verify it fails**
+- [x] **Step 2: Run test to verify it fails**
 
 Run: `python3 -m pytest ocrapp/tests/test_script_detect.py -v`
 Expected: FAIL with `ModuleNotFoundError: No module named 'ocrapp.script_detect'`
 
-- [ ] **Step 3: Implement `script_detect.py`**
+- [x] **Step 3: Implement `script_detect.py`**
 
 Create `ocrapp/script_detect.py`:
 
@@ -259,12 +259,12 @@ def detect_script(text: str) -> str:
     return "iast-latin"
 ```
 
-- [ ] **Step 4: Run test to verify it passes**
+- [x] **Step 4: Run test to verify it passes**
 
 Run: `python3 -m pytest ocrapp/tests/test_script_detect.py -v`
 Expected: PASS (4 passed)
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add ocrapp/script_detect.py ocrapp/tests/test_script_detect.py
@@ -285,7 +285,7 @@ git commit -m "feat(ocrapp): per-block script detection (devanagari vs iast-lati
   - `assign_columns(blocks, page_width) -> list[int]` — 0-based column index per block, aligned to input order. Headers and full-width blocks (width > 55% of page) are column 0. A right column (index 1) is used only when body blocks cluster past mid-page.
   - `reading_order(blocks, page_width) -> list[int]` — indices into `blocks` in reading order: headers first (sorted by x), then column-major (column 0 top→bottom, then column 1 top→bottom).
 
-- [ ] **Step 1: Write the failing test**
+- [x] **Step 1: Write the failing test**
 
 Create `ocrapp/tests/test_layout.py`:
 
@@ -361,12 +361,12 @@ def test_reading_order_on_real_page_1(repo_root):
     assert blocks[order[0]]["content"].startswith("# INTRODUCTION")
 ```
 
-- [ ] **Step 2: Run test to verify it fails**
+- [x] **Step 2: Run test to verify it fails**
 
 Run: `python3 -m pytest ocrapp/tests/test_layout.py -v`
 Expected: FAIL with `ModuleNotFoundError: No module named 'ocrapp.layout'`
 
-- [ ] **Step 3: Implement `layout.py`**
+- [x] **Step 3: Implement `layout.py`**
 
 Create `ocrapp/layout.py`:
 
@@ -415,12 +415,12 @@ def reading_order(blocks, page_width) -> list[int]:
     return headers + body
 ```
 
-- [ ] **Step 4: Run test to verify it passes**
+- [x] **Step 4: Run test to verify it passes**
 
 Run: `python3 -m pytest ocrapp/tests/test_layout.py -v`
 Expected: PASS (5 passed)
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add ocrapp/layout.py ocrapp/tests/test_layout.py
@@ -443,7 +443,7 @@ git commit -m "feat(ocrapp): per-page column detection and reading-order inferen
   - `build_registry(ocr_dir, book) -> dict` — `{"book": book, "pages": {"<n>": {"width", "height", "blocks": [...]}}}`.
   - `write_registry(ocr_dir, registry) -> None` — writes `blocks.json` into `ocr_dir`.
 
-- [ ] **Step 1: Write the failing test**
+- [x] **Step 1: Write the failing test**
 
 Create `ocrapp/tests/test_blocks.py`:
 
@@ -492,12 +492,12 @@ def test_write_and_reload_registry(tmp_path, repo_root):
     assert reloaded["pages"]["1"]["blocks"][0]["id"] == "kalikapurana-p1-000"
 ```
 
-- [ ] **Step 2: Run test to verify it fails**
+- [x] **Step 2: Run test to verify it fails**
 
 Run: `python3 -m pytest ocrapp/tests/test_blocks.py -v`
 Expected: FAIL with `ModuleNotFoundError: No module named 'ocrapp.blocks'`
 
-- [ ] **Step 3: Implement `blocks.py`**
+- [x] **Step 3: Implement `blocks.py`**
 
 Create `ocrapp/blocks.py`:
 
@@ -578,12 +578,12 @@ def write_registry(ocr_dir, registry) -> None:
     )
 ```
 
-- [ ] **Step 4: Run test to verify it passes**
+- [x] **Step 4: Run test to verify it passes**
 
 Run: `python3 -m pytest ocrapp/tests/test_blocks.py -v`
 Expected: PASS (4 passed)
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add ocrapp/blocks.py ocrapp/tests/test_blocks.py
@@ -603,7 +603,7 @@ git commit -m "feat(ocrapp): block registry with stable ids, script, confidence"
   - `render_scans(pdf_path, out_dir, dpi=150) -> list[Path]` — renders each PDF page to `out_dir/page-NN.jpg` via `pdftoppm`; **idempotent** (returns existing files without re-rendering if any `page-*.jpg` already present); creates `out_dir` if missing.
   - `scan_path(ocr_dir, page_num) -> Path` → `ocr_dir/_scan/page-{page_num:02d}.jpg`.
 
-- [ ] **Step 1: Write the failing test**
+- [x] **Step 1: Write the failing test**
 
 Create `ocrapp/tests/test_ingest.py`:
 
@@ -636,12 +636,12 @@ def test_render_scans_is_idempotent(tmp_path, repo_root):
     assert (out / "page-01.jpg").stat().st_mtime == mtime
 ```
 
-- [ ] **Step 2: Run test to verify it fails**
+- [x] **Step 2: Run test to verify it fails**
 
 Run: `python3 -m pytest ocrapp/tests/test_ingest.py -v`
 Expected: FAIL with `ModuleNotFoundError: No module named 'ocrapp.ingest'`
 
-- [ ] **Step 3: Implement `ingest.py`**
+- [x] **Step 3: Implement `ingest.py`**
 
 Create `ocrapp/ingest.py`:
 
@@ -668,12 +668,12 @@ def render_scans(pdf_path, out_dir, dpi: int = 150) -> list[Path]:
     return sorted(out.glob("page-*.jpg"))
 ```
 
-- [ ] **Step 4: Run test to verify it passes**
+- [x] **Step 4: Run test to verify it passes**
 
 Run: `python3 -m pytest ocrapp/tests/test_ingest.py -v`
 Expected: PASS (3 passed)
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add ocrapp/ingest.py ocrapp/tests/test_ingest.py
@@ -699,7 +699,7 @@ git commit -m "feat(ocrapp): idempotent PDF-to-scan rendering via pdftoppm"
   - `GET /` and static assets → serves `ocrapp/static/`
 - Config via env: `PAGESAGE_DATA_ROOT` (default `.`), `PAGESAGE_BOOKS` (default `ocrapp/books.yaml`).
 
-- [ ] **Step 1: Write the failing test**
+- [x] **Step 1: Write the failing test**
 
 Create `ocrapp/tests/test_server.py`:
 
@@ -777,12 +777,12 @@ def test_frontend_index_served():
     assert "PageSage" in r.text
 ```
 
-- [ ] **Step 2: Run test to verify it fails**
+- [x] **Step 2: Run test to verify it fails**
 
 Run: `python3 -m pytest ocrapp/tests/test_server.py -v`
 Expected: FAIL with `ModuleNotFoundError: No module named 'ocrapp.server'`
 
-- [ ] **Step 3: Implement `server.py`**
+- [x] **Step 3: Implement `server.py`**
 
 Create `ocrapp/server.py`:
 
@@ -875,7 +875,7 @@ _STATIC = Path(__file__).parent / "static"
 app.mount("/", StaticFiles(directory=str(_STATIC), html=True), name="static")
 ```
 
-- [ ] **Step 4: Create a placeholder static index so the mount + frontend test can pass**
+- [x] **Step 4: Create a placeholder static index so the mount + frontend test can pass**
 
 Create `ocrapp/static/index.html` (replaced fully in Task 7, but must exist for the mount and the `test_frontend_index_served` test):
 
@@ -895,17 +895,17 @@ Create empty `ocrapp/static/app.css` and `ocrapp/static/app.js` (filled in Task 
 : > ocrapp/static/app.js
 ```
 
-- [ ] **Step 5: Run tests to verify they pass**
+- [x] **Step 5: Run tests to verify they pass**
 
 Run: `python3 -m pytest ocrapp/tests/test_server.py -v`
 Expected: PASS (5 passed). Note: `test_import_then_get_page_and_scan` writes `blocks.json` and `_scan/` into the real OCR dir — that is expected (derived artifacts).
 
-- [ ] **Step 6: Run the full suite**
+- [x] **Step 6: Run the full suite**
 
 Run: `python3 -m pytest ocrapp -v`
 Expected: all tests PASS.
 
-- [ ] **Step 7: Commit**
+- [x] **Step 7: Commit**
 
 ```bash
 git add ocrapp/server.py ocrapp/static/ ocrapp/tests/test_server.py
@@ -926,7 +926,7 @@ git commit -m "feat(ocrapp): FastAPI server (books, import, pages, scan, images)
 - Consumes the page JSON contract from `GET /api/books/{slug}/pages/{n}` and images from `scan_url` / `.../img/{n}/{name}`.
 - Behavior: on load, `GET /api/books` → first slug; `POST /api/books/{slug}/import` (idempotent) → `{pages}`; then fetch each page and render. Each page: scan image left with an absolute bbox overlay (boxes positioned as % of `width`/`height`), OCR blocks right in `reading_order`. Two-way hover-linking by `id`; click an id chip to copy; blocks with `confidence != null && confidence < 0.85` get a `lowconf` flag; boxes/labels toggles; low-confidence-only filter; page navigator.
 
-- [ ] **Step 1: Write `index.html`**
+- [x] **Step 1: Write `index.html`**
 
 Replace `ocrapp/static/index.html`:
 
@@ -955,7 +955,7 @@ Replace `ocrapp/static/index.html`:
 </html>
 ```
 
-- [ ] **Step 2: Write `app.css`**
+- [x] **Step 2: Write `app.css`**
 
 Replace `ocrapp/static/app.css`:
 
@@ -1022,7 +1022,7 @@ body { font-family: 'Noto Serif', Georgia, serif; margin: 0; color: #111;
 #toast.show { opacity: 1; }
 ```
 
-- [ ] **Step 3: Write `app.js`**
+- [x] **Step 3: Write `app.js`**
 
 Replace `ocrapp/static/app.js`:
 
@@ -1164,7 +1164,7 @@ async function main() {
 main();
 ```
 
-- [ ] **Step 4: Write run instructions**
+- [x] **Step 4: Write run instructions**
 
 Create `ocrapp/README.md`:
 
@@ -1202,7 +1202,13 @@ python3 -m pytest ocrapp -v
 ```
 ```
 
-- [ ] **Step 5: Manually verify in the browser**
+- [ ] **Step 5: Manually verify in the browser** — NOT DONE. Server-side and
+  data-side equivalents were verified via `curl` (13 pages import, page-1
+  geometry 788×1019 / 22 blocks / two columns, reading order starts at
+  `# INTRODUCTION`, block `kalikapurana-p1-008` = `0.831` low-confidence,
+  page-13 Devanagari table + `img-0.jpeg` both serve 200). The four
+  *interactive* behaviors below — hover-linking, click-to-scroll, the
+  labels/copy toast, and the low-confidence filter — remain unverified.
 
 Run: `uvicorn ocrapp.server:app --port 8000`
 Then open `http://localhost:8000` and confirm:
@@ -1214,7 +1220,7 @@ Then open `http://localhost:8000` and confirm:
 
 Stop the server with Ctrl-C when done.
 
-- [ ] **Step 6: Commit**
+- [x] **Step 6: Commit**
 
 ```bash
 git add ocrapp/static/ ocrapp/README.md
