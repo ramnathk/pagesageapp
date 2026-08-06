@@ -547,8 +547,9 @@ def build_page_records(book: str, page_num: int, meta) -> list[dict]:
     return records
 
 
-def _page_number(page_dir: Path) -> int:
-    return int(page_dir.parent.name.split("-")[1])
+def _page_number(meta_path: Path) -> int:
+    # meta_path is .../pages/page-N/page-metadata.json, so .parent is page-N
+    return int(meta_path.parent.name.split("-")[1])
 
 
 def build_registry(ocr_dir, book: str) -> dict:
@@ -704,7 +705,9 @@ Create `ocrapp/tests/test_server.py`:
 
 ```python
 from __future__ import annotations
+import json
 from fastapi.testclient import TestClient
+from ocrapp import server
 from ocrapp.server import app
 
 client = TestClient(app)
@@ -716,12 +719,31 @@ def test_list_books():
     assert any(b["slug"] == "kalikapurana" for b in r.json())
 
 
-def test_pages_before_import_is_409():
-    # fresh reload path may already be imported; force by asking a book that
-    # exists but a page endpoint; if imported this returns 200, so we only
-    # assert the not-imported contract after deleting is out of scope here.
-    r = client.get("/api/books/kalikapurana/pages/1")
-    assert r.status_code in (200, 409)
+def test_pages_before_import_is_409(tmp_path, monkeypatch, repo_root):
+    # Build an isolated data root holding a book whose OCR dir has no
+    # blocks.json, so "not imported" is a real state rather than an assumption.
+    ocr = tmp_path / "book.mistralOCR" / "pages" / "page-1"
+    ocr.mkdir(parents=True)
+    (ocr / "page-metadata.json").write_text(
+        json.dumps({"index": 0,
+                    "dimensions": {"dpi": 121, "width": 788, "height": 1019},
+                    "blocks": []}),
+        encoding="utf-8",
+    )
+    (tmp_path / "sample.pdf").write_bytes(b"%PDF-1.4\n")
+    manifest = tmp_path / "books.yaml"
+    manifest.write_text(
+        'books:\n  - slug: tmpbook\n'
+        '    ocr_dir: "book.mistralOCR"\n'
+        '    pdf: "sample.pdf"\n',
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(server, "DATA_ROOT", tmp_path)
+    monkeypatch.setattr(server, "MANIFEST", manifest)
+
+    assert not (tmp_path / "book.mistralOCR" / "blocks.json").exists()
+    r = client.get("/api/books/tmpbook/pages/1")
+    assert r.status_code == 409
 
 
 def test_import_then_get_page_and_scan():
@@ -784,8 +806,13 @@ MANIFEST = Path(os.environ.get("PAGESAGE_BOOKS", "ocrapp/books.yaml"))
 app = FastAPI(title="PageSage OCR Viewer")
 
 
+def _books():
+    # Read the module globals at call time so tests can monkeypatch them.
+    return load_books(MANIFEST, DATA_ROOT)
+
+
 def _book_or_404(slug: str):
-    for b in load_books(MANIFEST, DATA_ROOT):
+    for b in _books():
         if b.slug == slug:
             return b
     raise HTTPException(status_code=404, detail=f"unknown book: {slug}")
@@ -793,7 +820,7 @@ def _book_or_404(slug: str):
 
 @app.get("/api/books")
 def list_books():
-    return [{"slug": b.slug} for b in load_books(MANIFEST, DATA_ROOT)]
+    return [{"slug": b.slug} for b in _books()]
 
 
 @app.post("/api/books/{slug}/import")
