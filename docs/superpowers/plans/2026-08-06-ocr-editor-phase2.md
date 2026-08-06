@@ -75,7 +75,7 @@ site/                    # NEW, gitignored — generated output
 **Interfaces:**
 - `Book` gains `title: str`, `source_url: str | None`, `source_note: str | None`, `status: str` (default `"fixture"`).
 
-- [ ] **Step 1: Write the failing test**
+- [x] **Step 1: Write the failing test**
 
 Add to `ocrapp/tests/test_config.py`:
 
@@ -97,17 +97,17 @@ def test_status_defaults_to_fixture(tmp_path):
 
 **Default to `fixture`, not `published`** — a book must be opted *in* to publication, never out.
 
-- [ ] **Step 2: Run the test, watch it fail**
+- [x] **Step 2: Run the test, watch it fail**
 
-`python3 -m pytest ocrapp/tests/test_config.py -v` → FAIL, `AttributeError: 'Book' object has no attribute 'title'`.
+`python3 -m pytest ocrapp/tests/test_config.py -v` → FAIL, `AttributeError: 'Book' object has no attribute 'title'`. Confirmed: 2 failed, 1 passed.
 
-- [ ] **Step 3: Extend the dataclass**
+- [x] **Step 3: Extend the dataclass**
 
-Add the four fields to `Book` and populate with `b.get(...)` in `load_books` (`title` falling back to `slug`).
+Add the four fields to `Book` and populate with `b.get(...)` in `load_books` (`title` falling back to `slug`). Also added a `published` property, since `status == "published"` would otherwise be spelled out at every call site in `build_site`.
 
-- [ ] **Step 4: Full suite green**
+- [x] **Step 4: Full suite green**
 
-`python3 -m pytest ocrapp -v` → all Phase 1 tests still pass.
+`python3 -m pytest ocrapp -v` → **27 passed** (25 before, +2 new).
 
 ---
 
@@ -129,17 +129,17 @@ Add the four fields to `Book` and populate with `b.get(...)` in `load_books` (`t
 - `unit_type` is `"reference"` when the block type is `references`, else `None`.
 - `text` is `None`, `language` is `None`, `notes` is `""`.
 
-- [ ] **Step 1: Write the failing tests**
+- [x] **Step 1: Write the failing tests**
 
-Create `ocrapp/tests/test_annotations.py` covering: empty load on a fresh dir; round-trip through `save`/`load` with diacritics intact (`assert "पठन्ति" in path.read_text(encoding="utf-8")` — proves `ensure_ascii=False`, which `json.load` alone would hide); `update` merging rather than replacing (set `unit_type`, then `language`, assert both survive); `defaults_for` on a `header` block giving `skip=True` and on a `text` block giving `skip=False`; `update` on an unknown id creating the record.
+Create `ocrapp/tests/test_annotations.py` covering: empty load on a fresh dir; round-trip through `save`/`load` with diacritics intact (`assert "पठन्ति" in path.read_text(encoding="utf-8")` — proves `ensure_ascii=False`, which `json.load` alone would hide); `update` merging rather than replacing (set `unit_type`, then `language`, assert both survive); `defaults_for` on a `header` block giving `skip=True` and on a `text` block giving `skip=False`; `update` on an unknown id creating the record. Added a sorted-keys test too, since stable git diffs are the reason for `sort_keys`.
 
-- [ ] **Step 2: Run, watch fail** (`ModuleNotFoundError`)
+- [x] **Step 2: Run, watch fail** (`ImportError: cannot import name 'annotations'`)
 
-- [ ] **Step 3: Implement `annotations.py`**
+- [x] **Step 3: Implement `annotations.py`**
 
-Roughly 40 lines. `ANNOTATIONS_FILE = "annotations.json"` beside `blocks.json`.
+56 lines. `FILENAME = "annotations.json"` beside `blocks.json`. Note the module name collides visually with `from __future__ import annotations` — legal (the future import is compiler-level, not a name lookup) but worth knowing when reading the imports.
 
-- [ ] **Step 4: Verify** — `python3 -m pytest ocrapp/tests/test_annotations.py -v` green.
+- [x] **Step 4: Verify** — **35 passed**.
 
 ---
 
