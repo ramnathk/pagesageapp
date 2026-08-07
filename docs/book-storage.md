@@ -1,99 +1,101 @@
 # Where books live
 
-**Decision (2026-08-07).** One code repo; book data lives outside it. Recorded
-here because the alternative (a repo per book) is tempting and hard to reverse
-once twenty books exist.
-
-## The decision
-
-| | Where | In git? |
-|---|---|---|
-| Code (`ocrapp/`), corpus, docs | `pagesageapp/` | ✅ this repo |
-| The 13-page Kālikāpurāṇa fixture | `pagesageapp/` | ✅ this repo — keeps `pytest` runnable on a fresh clone |
-| Full books (OCR input, PDFs, scans) | a separate books directory | ❌ not in this repo |
-| `annotations.json` for full books | that same directory | ✅ **in its own small git repo** |
-
-**Do not split into a repo per book.** The code is one application; forking it
-per book means N drifting copies of `ocrapp/`, and the evaluation harness (B14)
-is specified to run *across* books — a per-book split makes that impossible.
-
-## Why not just commit everything here
-
-Measured from the 13-page fixture:
-
-| Artifact | Per page | Committed? |
-|---|---|---|
-| `pages/**` (OCR input) | ~27 KB | yes |
-| `_scan/**` (rendered scans) | ~252 KB | no — gitignored, derived from the PDF |
-| `blocks.json` | ~14 KB | no — gitignored, derived |
-
-So committed cost is ~27 KB/page: **~8 MB** for a 300-page book, **~26 MB** for
-1000 pages, and **~264 MB** for twenty 500-page books — before PDFs (~250 MB
-more). Git keeps every revision forever, so each re-OCR of a large book adds its
-full size again, permanently. `.git` is already 78 MB from the pre-pivot history.
-
-Workable, but it makes cloning the *code* expensive for no benefit, and the bulk
-is all regenerable.
+**Decision (2026-08-07).** Everything stays in this repo. Real books and test
+samples live in separate directories with separate manifests.
 
 ## Layout
 
 ```
-pagesageapp/                  ← this repo
-  ocrapp/                     code
-  corpus/                     hand-authored corpus files
-  kalika few pgs.…/           the 13-page fixture (committed; tests need it)
-  ocrapp/books.yaml           manifest — paths resolve against PAGESAGE_DATA_ROOT
-
-~/pagesage-books/             ← separate location, its own git repo
-  .gitignore                  ignores pages/**, _scan/, blocks.json, *.pdf
-  books.yaml                  manifest for the real books
-  kalikapurana-full/
-    pages/**                  OCR input      (not committed — re-exportable)
-    _scan/                    derived        (not committed)
-    blocks.json               derived        (not committed)
-    source.pdf                source         (not committed)
-    annotations.json          ✅ COMMITTED — the irreplaceable artifact
+pagesageapp/
+├── ocrapp/                      code
+├── corpus/                      hand-authored corpus files
+├── docs/
+│
+├── fixtures/                    TEST SAMPLES — small, always committed
+│   └── kalika-13pp/
+│       ├── source.pdf
+│       ├── pages/               OCR input
+│       └── annotations.json     hand-labelled ground truth (B13)
+│
+├── books/                       REAL BOOKS
+│   ├── kalikapurana/
+│   │   ├── source.pdf           ← git-lfs
+│   │   ├── pages/               OCR input
+│   │   ├── annotations.json     the labelling work
+│   │   ├── _scan/               ← gitignored, regenerable from the PDF
+│   │   └── blocks.json          ← gitignored, regenerable
+│   └── <next-book>/             same shape
+│
+├── fixtures.yaml                manifest — test samples only
+└── ocrapp/books.yaml            manifest — real books only
 ```
 
-**No code change is needed.** Phase 1 already reads `PAGESAGE_DATA_ROOT`
-(default `.`) and `PAGESAGE_BOOKS` (default `ocrapp/books.yaml`):
+## Two manifests, not one
+
+This is the separation. Tests read `fixtures.yaml`; the editor and the batch
+classifier read `books.yaml`. A test run therefore *cannot* touch a real book's
+`annotations.json`, and a stray classifier run cannot corrupt ground truth.
+
+Verified: both manifests load and resolve, with no slug overlap between them.
+No code change is needed — `load_books(manifest, data_root)` already takes the
+manifest path as an argument, and `PAGESAGE_BOOKS` selects it at runtime.
 
 ```bash
-PAGESAGE_DATA_ROOT=~/pagesage-books \
-PAGESAGE_BOOKS=~/pagesage-books/books.yaml \
-  uvicorn ocrapp.server:app --port 8137
+uvicorn ocrapp.server:app --port 8137                      # real books (default)
+PAGESAGE_BOOKS=fixtures.yaml uvicorn ocrapp.server:app     # test samples
 ```
 
-## The risk this creates, and the mitigation
+## What is committed
 
-Moving books out of this repo takes `annotations.json` out of version control —
-and that is **the one file in the whole system that cannot be regenerated**. OCR
-output can be re-exported from the PDF; scans can be re-rendered; hours of human
-labelling cannot be recovered.
+| Artifact | Committed | Size per 1000-page book |
+|---|---|---|
+| `source.pdf` | ✅ **git-lfs** | ~25 MB, written once |
+| `pages/**` (OCR input) | ✅ normal git | ~26 MB |
+| `annotations.json` | ✅ normal git | ~2 MB |
+| `_scan/**` | ❌ gitignored | (~250 MB, regenerable) |
+| `blocks.json` | ❌ gitignored | (~14 MB, regenerable) |
 
-**Mitigation: make the books directory its own git repo**, committing only
-`annotations.json` and `books.yaml` and ignoring everything bulky. Annotations
-are small — a 1000-page book is a couple of MB of JSON — so you get full history
-and an offsite backup on exactly the data that needs it, and none of the weight.
+Measured at ~27 KB/page for `pages/**` and ~252 KB/page for `_scan/` on the
+13-page fixture.
 
-`ocrapp/tests/test_gitignore.py` guards this invariant for the in-repo fixture;
-apply the same rule in the books repo.
+**A PDF is a fixed cost — OCR output is not.** The PDF is written once and never
+revised. But git keeps every version of everything forever, so **re-OCRing a
+book stores the new `pages/**` alongside the old copy, permanently.** That is
+the cost to watch. Re-OCR runs should be occasional and deliberate.
 
-## Test books vs. real books
+## Why git-lfs for the PDFs
 
-Not a directory split. `books.yaml` already carries `status: fixture |
-published`, which is an attribute of a book, not a location:
+GitHub **rejects any single file over 100 MB** and warns above 1 GB per repo. A
+large scanned volume can exceed 100 MB on its own. LFS keeps the bytes out of
+git history, so cloning the code doesn't pull down every book's PDF.
 
-- The 13-page extract stays **in this repo** because the test suite depends on
-  it — a fresh clone must be able to run `pytest` with no external setup.
-- A full book that isn't ready to publish is still `status: fixture`. Same flag,
-  different location.
+```bash
+git lfs install
+git lfs track "books/**/*.pdf"
+git add .gitattributes
+```
+
+Track PDFs under `books/` only — fixture PDFs are small and fine in normal git.
+
+## `annotations.json` is the irreplaceable file
+
+OCR output can be re-exported from the PDF. Scans can be re-rendered. Hours of
+human labelling cannot be recovered. It must stay committed and must never be
+added to `.gitignore` — it sits in the same directory as `_scan/` and
+`blocks.json`, which *are* ignored, so the mistake is an easy one to make.
+`ocrapp/tests/test_gitignore.py` guards this.
+
+## Test samples vs. real books
+
+Directory *and* manifest, so the two never mix. `status: fixture | published` in
+`books.yaml` remains a separate axis — it controls **publication to the static
+site**, not test-vs-real. A real book that isn't ready to publish is a real book
+with `status: fixture`.
 
 ## When to revisit
 
-- **A book exceeds ~2 GB of scans** — consider not keeping `_scan/` at all and
-  rendering pages on demand.
-- **Multiple people annotate the same book** — `annotations.json` is
-  last-write-wins today, which is fine for one editor and wrong for two.
-- **Books need to be shared publicly** — the built static site (`site/`) is the
-  distribution channel; the books directory is not meant to be published.
+- **Repo approaches ~1 GB of non-LFS content** — move `pages/**` to LFS too.
+- **Two people annotate the same book** — `annotations.json` is last-write-wins
+  today; fine for one editor, wrong for two.
+- **A book's scans are wanted offline** — they are gitignored by design; re-render
+  with `POST /api/books/<slug>/import`.

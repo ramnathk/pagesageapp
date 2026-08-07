@@ -20,7 +20,7 @@ no roadmap. §10 of the overall design doc points here.)
 - Phase 2 plan: [`superpowers/plans/2026-08-06-ocr-editor-phase2.md`](superpowers/plans/2026-08-06-ocr-editor-phase2.md)
 - Overall design: [`superpowers/specs/2026-08-06-ocr-annotation-webapp-design.md`](superpowers/specs/2026-08-06-ocr-annotation-webapp-design.md)
 - OCR run settings: [`ocr-run-settings.md`](ocr-run-settings.md)
-- Where books live: [`book-storage.md`](book-storage.md) — full books stay outside this repo
+- Where books live: [`book-storage.md`](book-storage.md) — `fixtures/` vs `books/`, two manifests
 
 ## Backlog — Phase 2.5 (editor usability)
 
@@ -285,6 +285,21 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       an LLM is likely to beat a postposition heuristic, and at these prices the
       cost argument for hand-rolling one is gone. The stronger argument for a
       heuristic here is determinism and no network dependency — not price.
+
+- [ ] **B15. Migrate to the `fixtures/` + `books/` layout.** Per
+      [`book-storage.md`](book-storage.md). Today the 13-page sample sits at the
+      repo root under an OCR-export name (`kalika few pgs.pdf.misrtalocr.…`) and
+      the PDF is in `sample files/` — fine for one book, unworkable for twenty.
+
+      Move the sample to `fixtures/kalika-13pp/`, add `fixtures.yaml`, and point
+      the tests at it so a test run can never touch a real book. Set up
+      `git lfs track "books/**/*.pdf"` before the first full book lands — adding
+      LFS after a >100 MB PDF is already committed means rewriting history.
+
+      ⚠️ Already fixed as part of this decision: `.gitignore` carried a pre-pivot
+      `/books/*` blanket ignore that would have silently untracked every real
+      book. Verified the replacement rules keep `annotations.json`, `pages/**`,
+      and `source.pdf` tracked while ignoring `_scan/` and `blocks.json`.
 
 ### Ergonomics
 

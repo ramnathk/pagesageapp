@@ -71,9 +71,15 @@ desktop.ini
 # ============================================
 # Project-Specific
 # ============================================
-# Local book data (user projects - not committed)
-/books/*
-!/books/.gitkeep
+# books/ holds real books and IS committed (see docs/book-storage.md).
+# The old `/books/*` blanket ignore here was a pre-pivot leftover and would
+# have silently untracked every book added under it.
+#   committed:  source.pdf (git-lfs), pages/**, annotations.json
+#   ignored:    _scan/, blocks.json  — both regenerable, covered below
+books/**/_scan/
+books/**/blocks.json
+fixtures/**/_scan/
+fixtures/**/blocks.json
 
 # Cost tracking data (local only)
 /cost-tracking/*.json
