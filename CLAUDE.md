@@ -25,6 +25,8 @@ Every verse/passage is **one small Markdown file with YAML frontmatter**, groupe
 
 Source scans to capture from live in `sample files/`.
 
+**Full books live outside this repo** — only the 13-page Kālikāpurāṇa fixture is committed, so `pytest` works on a fresh clone. Point the app at a books directory with `PAGESAGE_DATA_ROOT` and `PAGESAGE_BOOKS`; see [`docs/book-storage.md`](docs/book-storage.md) for the layout and why `annotations.json` still needs its own git repo.
+
 ## OCR viewer/editor (`ocrapp/`) — Phases 1–2 shipped
 
 **Status and what's left: `docs/ROADMAP.md`** — the single status view; check it first. Design docs: `docs/superpowers/specs/` (overall + Phase 2), plans: `docs/superpowers/plans/`. **OCR is run manually** (Mistral web UI) and the output dropped into the repo — the app never calls the Mistral API. Required OCR settings, expected folder/JSON shape, and a verification checklist: `docs/ocr-run-settings.md`. Usage guide: `ocrapp/README.md`.

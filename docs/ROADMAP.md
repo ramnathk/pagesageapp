@@ -20,6 +20,7 @@ no roadmap. §10 of the overall design doc points here.)
 - Phase 2 plan: [`superpowers/plans/2026-08-06-ocr-editor-phase2.md`](superpowers/plans/2026-08-06-ocr-editor-phase2.md)
 - Overall design: [`superpowers/specs/2026-08-06-ocr-annotation-webapp-design.md`](superpowers/specs/2026-08-06-ocr-annotation-webapp-design.md)
 - OCR run settings: [`ocr-run-settings.md`](ocr-run-settings.md)
+- Where books live: [`book-storage.md`](book-storage.md) — full books stay outside this repo
 
 ## Backlog — Phase 2.5 (editor usability)
 
