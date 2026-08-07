@@ -50,18 +50,44 @@ PAGESAGE_BOOKS=fixtures.yaml uvicorn ocrapp.server:app     # test samples
 | Artifact | Committed | Size per 1000-page book |
 |---|---|---|
 | `source.pdf` | ✅ **git-lfs** | ~25 MB, written once |
-| `pages/**` (OCR input) | ✅ normal git | ~26 MB |
+| `pages/**` (OCR input) | ✅ normal git | **~19 MB** (~13 MB if `.md` files are dropped) |
 | `annotations.json` | ✅ normal git | ~2 MB |
 | `_scan/**` | ❌ gitignored | (~250 MB, regenerable) |
 | `blocks.json` | ❌ gitignored | (~14 MB, regenerable) |
 
-Measured at ~27 KB/page for `pages/**` and ~252 KB/page for `_scan/` on the
-13-page fixture.
+**`pages/` is text, not images.** Per page on the 13-page fixture, measured in
+real bytes:
+
+| File | Per page | Read by the app? |
+|---|---|---|
+| `page-metadata.json` | 13.3 KB | ✅ the only file Phase 1 parses |
+| `markdown.md` | ~5.5 KB | ❌ never read |
+| `header.md` | ~0.4 KB | ❌ never read |
+| `img-0.jpeg` | — | extracted figures only; 1 across all 13 pages, 4.6 KB |
+
+Total **19.4 KB/page**. There are no page images here — the 252 KB/page scans
+live in `_scan/`, which is gitignored and re-rendered from the PDF by
+`POST /api/books/<slug>/import`.
+
+⚠️ Earlier drafts of this file said ~27 KB/page, taken from `du`. That rounds
+every file up to a 4 KB block, and with three small files per page it overstates
+the total by ~40%. Use real byte counts when sizing this.
+
+**Worth considering: don't commit `markdown.md` / `header.md`.** They are
+Mistral's own rendering of the same content Phase 1 reads out of
+`page-metadata.json`, and no code path touches them — dropping them cuts
+`pages/` by ~30%. They are trivially re-exportable from the OCR run. Keep them
+only if you want the raw provider output preserved verbatim.
 
 **A PDF is a fixed cost — OCR output is not.** The PDF is written once and never
 revised. But git keeps every version of everything forever, so **re-OCRing a
-book stores the new `pages/**` alongside the old copy, permanently.** That is
-the cost to watch. Re-OCR runs should be occasional and deliberate.
+book stores the new `pages/**` alongside the old copy, permanently** (~19 MB per
+re-run of a 1000-page book). That is the cost to watch. Re-OCR runs should be
+occasional and deliberate.
+
+Also: `.DS_Store` files turn up inside `pages/` (macOS writes them on directory
+browse) and are 8 KB each. `.gitignore` already covers them — confirm they never
+get force-added.
 
 ## Why git-lfs for the PDFs
 
