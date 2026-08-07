@@ -203,9 +203,22 @@ Blocks `< 0.85` are where OCR errors concentrate; the existing toggle already di
 
 Phase 1 hardened `app.js` so every attribute and text interpolation goes through `esc()`. Annotation text is user-controlled and lands in the DOM — the same discipline applies. Set textarea contents via `.value`, not `innerHTML`.
 
-- [ ] **Step 7: Manual browser verification**
+- [x] **Step 7: Manual browser verification** — done in **headless Chrome over CDP** (stdlib-only websocket client, no new deps; script kept out of the repo).
 
-Run the server, open it, and confirm in the browser: select a block, edit text, reload, edit persists; keyboard shortcuts work; typing `s` in the textarea types an `s`. Phase 1's interactive behaviour was never browser-verified (see ROADMAP) — do it here for both phases and tick that ROADMAP item too.
+261 blocks rendered, **0 console errors**, and every interaction confirmed:
+
+| Check | Result |
+|---|---|
+| Click a block opens the editor on that id | ✅ `kalikapurana-p7-003` |
+| Typing `s` in the text area types `s` | ✅ value `"s"`, skip unchanged |
+| `s` in navigation mode toggles skip | ✅ |
+| `Esc` blurs the field | ✅ |
+| `j` advances selection | ✅ p7-003 → p7-004 |
+| `1` sets `mula` and persists | ✅ server returned `{"unit_type":"mula"}` |
+
+Also caught pre-browser by the new static test: **`SLUG` was declared but never assigned**, so every autosave would have `PUT`ed to `/api/books/null/...`.
+
+Afterwards, delete the `annotations.json` the run wrote into the fixture dir.
 
 ---
 

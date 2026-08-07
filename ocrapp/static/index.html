@@ -16,6 +16,47 @@
     <span id="nav" class="nav"></span>
   </div>
   <div id="app">loading…</div>
+
+  <aside id="editor" class="ed" hidden>
+    <div class="edhdr">
+      <span id="edId" class="bid"></span>
+      <button id="edClose" class="edx" title="close (Esc)">×</button>
+    </div>
+    <label class="edf">text
+      <textarea id="edText" rows="8" spellcheck="false"></textarea>
+    </label>
+    <label class="edf">unit_type
+      <select id="edType">
+        <option value="">—</option>
+        <option value="mula">1 mula</option>
+        <option value="commentary">2 commentary</option>
+        <option value="translation">3 translation</option>
+        <option value="transcription">4 transcription</option>
+        <option value="reference">5 reference</option>
+      </select>
+    </label>
+    <label class="edf">language
+      <select id="edLang">
+        <option value="">—</option>
+        <option value="sa">sa · Sanskrit</option>
+        <option value="hi">hi · Hindi</option>
+        <option value="en">en · English</option>
+      </select>
+    </label>
+    <label class="edf">script
+      <select id="edScript">
+        <option value="">—</option>
+        <option value="devanagari">devanagari</option>
+        <option value="iast-latin">iast-latin</option>
+      </select>
+    </label>
+    <label class="edf edrow"><input type="checkbox" id="edSkip"> skip (exclude from site)</label>
+    <label class="edf">notes <span class="edmuted">private, never published</span>
+      <textarea id="edNotes" rows="2"></textarea>
+    </label>
+    <div class="edkeys">j/k move · 1–5 type · s skip · Enter edit · Esc back</div>
+  </aside>
+
   <div id="toast"></div>
   <script src="/app.js"></script>
 </body>

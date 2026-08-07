@@ -44,7 +44,7 @@ function blockContent(b, book) {
   if (b.type === "title") {
     return `<div class='ttl'>${esc(b.content.replace(/^#+\s*/, "").trim())}</div>`;
   }
-  return `<div class='bd'>${esc(b.content)}</div>`;
+  return `<div class='bd' data-ocr='${esc(b.content)}'>${esc(b.content)}</div>`;
 }
 
 function isLow(b) { return b.confidence != null && b.confidence < LOWCONF; }
@@ -84,6 +84,132 @@ function pageSection(data) {
     </div></section>`;
 }
 
+// ── editor ──────────────────────────────────────────────────────────────────
+const ANN = {};          // block id -> annotation record
+let SLUG = null;
+let SEL = null;          // selected block id
+
+const UNIT_TYPES = ["mula", "commentary", "translation", "transcription",
+  "reference"];
+const F = {};            // cached field elements, filled in wire()
+
+function annotated(a) {
+  // "Touched by a human" — a pre-filled default alone must not mark a block.
+  return !!(a && (a.text || a.unit_type || a.language || a.notes || a.skip));
+}
+
+function paintBlock(id) {
+  const a = ANN[id] || {};
+  q(`.blk[data-id="${CSS.escape(id)}"]`).forEach(el => {
+    el.classList.toggle("ann", annotated(a));
+    el.classList.toggle("skip", !!a.skip);
+    if (a.text) el.querySelector(".bd") && (el.querySelector(".bd").textContent = a.text);
+  });
+}
+
+function select(id) {
+  SEL = id;
+  q(".sel").forEach(e => e.classList.remove("sel"));
+  q(`[data-id="${CSS.escape(id)}"]`).forEach(e => e.classList.add("sel"));
+  const a = ANN[id] || {};
+  document.body.classList.add("editing");
+  document.getElementById("editor").hidden = false;
+  F.id.textContent = id;
+  // Assign via .value only — annotation text is user-controlled and must
+  // never be interpolated into markup. Guarded by test_editor_static.py.
+  F.text.value = a.text ?? "";
+  F.text.placeholder = ocrTextOf(id);
+  F.type.value = a.unit_type ?? "";
+  F.lang.value = a.language ?? "";
+  F.script.value = a.script ?? "";
+  F.skip.checked = !!a.skip;
+  F.notes.value = a.notes ?? "";
+  const blk = document.querySelector(`.blk[data-id="${CSS.escape(id)}"]`);
+  if (blk) blk.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
+function closeEditor() {
+  SEL = null;
+  q(".sel").forEach(e => e.classList.remove("sel"));
+  document.body.classList.remove("editing");
+  document.getElementById("editor").hidden = true;
+}
+
+function ocrTextOf(id) {
+  const el = document.querySelector(`.blk[data-id="${CSS.escape(id)}"] .bd`);
+  return el ? el.dataset.ocr ?? el.textContent : "";
+}
+
+async function saveField(patch) {
+  if (!SEL) return;
+  const id = SEL;
+  ANN[id] = { ...(ANN[id] || {}), ...patch };
+  paintBlock(id);
+  const r = await fetch(`/api/books/${SLUG}/blocks/${encodeURIComponent(id)}`, {
+    method: "PUT",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify(patch),
+  });
+  if (r.ok) { ANN[id] = await r.json(); toast("saved"); paintBlock(id); }
+  else toast("save failed");
+}
+
+function orderedIds() {
+  return [...q(".blk")].map(e => e.dataset.id);
+}
+
+function move(delta) {
+  const ids = orderedIds();
+  if (!ids.length) return;
+  const i = SEL ? ids.indexOf(SEL) : -1;
+  select(ids[Math.min(ids.length - 1, Math.max(0, i + delta))] ?? ids[0]);
+}
+
+function typing(e) {
+  const t = e.target;
+  return t && (t.tagName === "TEXTAREA" || t.tagName === "INPUT"
+    || t.tagName === "SELECT" || t.isContentEditable);
+}
+
+function wireEditor() {
+  ["id", "text", "type", "lang", "script", "skip", "notes"].forEach(k => {
+    F[k] = document.getElementById("ed" + k[0].toUpperCase() + k.slice(1));
+  });
+  document.getElementById("edClose").onclick = closeEditor;
+
+  // Autosave: text/notes on blur (not every keystroke), selects on change.
+  F.text.addEventListener("blur", () => saveField({ text: F.text.value || null }));
+  F.notes.addEventListener("blur", () => saveField({ notes: F.notes.value }));
+  F.type.addEventListener("change", () => saveField({ unit_type: F.type.value || null }));
+  F.lang.addEventListener("change", () => saveField({ language: F.lang.value || null }));
+  F.script.addEventListener("change", () => saveField({ script: F.script.value || null }));
+  F.skip.addEventListener("change", () => saveField({ skip: F.skip.checked }));
+
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") {
+      // Esc inside a field returns to navigation; Esc in navigation closes.
+      if (typing(e)) { e.target.blur(); return; }
+      closeEditor(); return;
+    }
+    // Every shortcut below is guarded: without this, typing "s" into the text
+    // area would toggle skip instead of typing an s.
+    if (typing(e) || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.key === "j") { e.preventDefault(); move(1); }
+    else if (e.key === "k") { e.preventDefault(); move(-1); }
+    else if (e.key === "s" && SEL) {
+      e.preventDefault();
+      F.skip.checked = !F.skip.checked;
+      saveField({ skip: F.skip.checked });
+    } else if (e.key === "Enter" && SEL) { e.preventDefault(); F.text.focus(); }
+    else if (/^[1-5]$/.test(e.key) && SEL) {
+      e.preventDefault();
+      const v = UNIT_TYPES[+e.key - 1];
+      F.type.value = v;
+      saveField({ unit_type: v });
+    }
+  });
+}
+
 function wire() {
   q("[data-id]").forEach(el => {
     const id = el.dataset.id;
@@ -92,6 +218,7 @@ function wire() {
     el.addEventListener("mouseleave",
       () => q(`[data-id="${id}"]`).forEach(e => e.classList.remove("hl")));
     el.addEventListener("click", () => {
+      select(id);
       const other = [...q(`[data-id="${id}"]`)].find(e => e !== el);
       if (other) other.scrollIntoView({ behavior: "smooth", block: "center" });
     });
@@ -116,7 +243,7 @@ async function main() {
   const app = document.getElementById("app");
   const books = await (await fetch("/api/books")).json();
   if (!books.length) { app.textContent = "No books in manifest."; return; }
-  const slug = books[0].slug;
+  const slug = SLUG = books[0].slug;
   const imp = await (await fetch(`/api/books/${slug}/import`, { method: "POST" })).json();
   const n = imp.pages;
 
@@ -129,10 +256,13 @@ async function main() {
   const sections = [];
   for (let p = 1; p <= n; p++) {
     const data = await (await fetch(`/api/books/${slug}/pages/${p}`)).json();
+    data.blocks.forEach(b => { if (b.annotation) ANN[b.id] = b.annotation; });
     sections.push(pageSection(data));
   }
   app.innerHTML = sections.join("");
   wire();
+  wireEditor();
+  orderedIds().forEach(paintBlock);
 }
 
 main();
