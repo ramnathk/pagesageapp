@@ -2,6 +2,7 @@ from __future__ import annotations
 import json
 from fastapi.testclient import TestClient
 from ocrapp import server
+from ocrapp.blocks import build_registry, write_registry
 from ocrapp.server import app
 
 client = TestClient(app)
@@ -13,31 +14,12 @@ def test_list_books():
     assert any(b["slug"] == "kalikapurana" for b in r.json())
 
 
-def test_pages_before_import_is_409(tmp_path, monkeypatch, repo_root):
-    # Build an isolated data root holding a book whose OCR dir has no
-    # blocks.json, so "not imported" is a real state rather than an assumption.
-    ocr = tmp_path / "book.mistralOCR" / "pages" / "page-1"
-    ocr.mkdir(parents=True)
-    (ocr / "page-metadata.json").write_text(
-        json.dumps({"index": 0,
-                    "dimensions": {"dpi": 121, "width": 788, "height": 1019},
-                    "blocks": []}),
-        encoding="utf-8",
-    )
-    (tmp_path / "sample.pdf").write_bytes(b"%PDF-1.4\n")
-    manifest = tmp_path / "books.yaml"
-    manifest.write_text(
-        'books:\n  - slug: tmpbook\n'
-        '    ocr_dir: "book.mistralOCR"\n'
-        '    pdf: "sample.pdf"\n',
-        encoding="utf-8",
-    )
-    monkeypatch.setattr(server, "DATA_ROOT", tmp_path)
-    monkeypatch.setattr(server, "MANIFEST", manifest)
-
-    assert not (tmp_path / "book.mistralOCR" / "blocks.json").exists()
-    r = client.get("/api/books/tmpbook/pages/1")
-    assert r.status_code == 409
+def test_pages_before_import_is_409(tmp_path, monkeypatch):
+    # An isolated book whose OCR dir has no blocks.json, so "not imported" is a
+    # real state rather than an assumption.
+    ocr = _isolated_book(tmp_path, monkeypatch, [])
+    assert not (ocr / "blocks.json").exists()
+    assert client.get("/api/books/tmpbook/pages/1").status_code == 409
 
 
 def test_import_then_get_page_and_scan():
@@ -63,6 +45,90 @@ def test_import_then_get_page_and_scan():
 
 def test_unknown_book_404():
     assert client.get("/api/books/nope/pages/1").status_code == 404
+
+
+def _isolated_book(tmp_path, monkeypatch, blocks):
+    """A one-page book in its own data root.
+
+    Annotation tests MUST use this rather than the real fixture: annotations.json
+    is committed, so writing into the fixture book would dirty the working tree.
+    """
+    ocr = tmp_path / "book.mistralOCR" / "pages" / "page-1"
+    ocr.mkdir(parents=True)
+    (ocr / "page-metadata.json").write_text(
+        json.dumps({"index": 0,
+                    "dimensions": {"dpi": 121, "width": 788, "height": 1019},
+                    "blocks": blocks}),
+        encoding="utf-8",
+    )
+    (tmp_path / "sample.pdf").write_bytes(b"%PDF-1.4\n")
+    manifest = tmp_path / "books.yaml"
+    manifest.write_text(
+        'books:\n  - slug: tmpbook\n'
+        '    ocr_dir: "book.mistralOCR"\n'
+        '    pdf: "sample.pdf"\n',
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(server, "DATA_ROOT", tmp_path)
+    monkeypatch.setattr(server, "MANIFEST", manifest)
+    return tmp_path / "book.mistralOCR"
+
+
+def _block(i, type_="text", content="hello"):
+    return {"type": type_, "content": content,
+            "topLeftX": 10, "topLeftY": 10 + i * 50,
+            "bottomRightX": 700, "bottomRightY": 40 + i * 50}
+
+
+def test_annotation_put_then_get(tmp_path, monkeypatch):
+    _isolated_book(tmp_path, monkeypatch, [_block(0)])
+    r = client.put("/api/books/tmpbook/blocks/tmpbook-p1-000",
+                   json={"unit_type": "mula"})
+    assert r.status_code == 200
+    assert r.json()["unit_type"] == "mula"
+
+    got = client.get("/api/books/tmpbook/annotations").json()
+    assert got["tmpbook-p1-000"]["unit_type"] == "mula"
+
+
+def test_annotation_put_merges(tmp_path, monkeypatch):
+    _isolated_book(tmp_path, monkeypatch, [_block(0)])
+    client.put("/api/books/tmpbook/blocks/tmpbook-p1-000",
+               json={"unit_type": "mula"})
+    r = client.put("/api/books/tmpbook/blocks/tmpbook-p1-000",
+                   json={"language": "sa"})
+    assert r.json() == {"unit_type": "mula", "language": "sa"}
+
+
+def test_annotation_survives_diacritics(tmp_path, monkeypatch):
+    ocr = _isolated_book(tmp_path, monkeypatch, [_block(0)])
+    client.put("/api/books/tmpbook/blocks/tmpbook-p1-000",
+               json={"text": "पठन्ति स्यात्"})
+    raw = (ocr / "annotations.json").read_text(encoding="utf-8")
+    assert "पठन्ति" in raw
+
+
+def test_page_json_merges_annotations_and_defaults(tmp_path, monkeypatch):
+    ocr = _isolated_book(tmp_path, monkeypatch,
+                         [_block(0, "header", "Kālikāpurāṇa"), _block(1, "text")])
+    # Build the registry directly rather than via POST /import: import also
+    # renders scans, and the stub PDF here is not a real document.
+    write_registry(ocr, build_registry(ocr, "tmpbook"))
+    client.put("/api/books/tmpbook/blocks/tmpbook-p1-001",
+               json={"unit_type": "mula"})
+
+    blocks = client.get("/api/books/tmpbook/pages/1").json()["blocks"]
+    by_id = {b["id"]: b for b in blocks}
+    # header auto-skips by default...
+    assert by_id["tmpbook-p1-000"]["annotation"]["skip"] is True
+    # ...and a stored value wins over the default.
+    assert by_id["tmpbook-p1-001"]["annotation"]["unit_type"] == "mula"
+    assert by_id["tmpbook-p1-001"]["annotation"]["skip"] is False
+
+
+def test_annotation_unknown_book_404():
+    assert client.put("/api/books/nope/blocks/x", json={}).status_code == 404
+    assert client.get("/api/books/nope/annotations").status_code == 404
 
 
 def test_frontend_index_served():

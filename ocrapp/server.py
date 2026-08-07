@@ -3,10 +3,11 @@ import json
 import os
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
+from fastapi import Body, FastAPI, HTTPException
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
+from . import annotations as ann
 from .config import load_books
 from .blocks import build_registry, write_registry
 from .ingest import render_scans, scan_path
@@ -53,14 +54,32 @@ def get_page(slug: str, n: int):
     page = registry["pages"].get(str(n))
     if page is None:
         raise HTTPException(status_code=404, detail=f"no page {n}")
+    # Merge the annotation layer in here so the editor renders current state
+    # from one request instead of a second round-trip per page.
+    stored = ann.load(b.ocr_dir)
+    blocks = [
+        {**blk, "annotation": {**ann.defaults_for(blk),
+                               **stored.get(blk["id"], {})}}
+        for blk in page["blocks"]
+    ]
     return {
         "book": slug,
         "page": n,
         "width": page["width"],
         "height": page["height"],
         "scan_url": f"/api/books/{slug}/scan/{n}",
-        "blocks": page["blocks"],
+        "blocks": blocks,
     }
+
+
+@app.get("/api/books/{slug}/annotations")
+def get_annotations(slug: str):
+    return ann.load(_book_or_404(slug).ocr_dir)
+
+
+@app.put("/api/books/{slug}/blocks/{block_id}")
+def put_annotation(slug: str, block_id: str, patch: dict = Body(...)):
+    return ann.update(_book_or_404(slug).ocr_dir, block_id, patch)
 
 
 @app.get("/api/books/{slug}/scan/{n}")

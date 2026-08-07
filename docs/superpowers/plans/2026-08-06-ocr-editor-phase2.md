@@ -154,19 +154,21 @@ Create `ocrapp/tests/test_annotations.py` covering: empty load on a fresh dir; r
 - `GET /api/books/{slug}/annotations` — the whole map.
 - `GET /api/books/{slug}/pages/{n}` — each block gains an `annotation` key (stored values over `defaults_for`), so the editor renders current state in **one** request.
 
-- [ ] **Step 1: Write the failing tests**
+- [x] **Step 1: Write the failing tests**
 
-Add to `ocrapp/tests/test_server.py`. Use the isolated-tmp-root pattern already established by `test_pages_before_import_is_409` (monkeypatching `server.DATA_ROOT` / `server.MANIFEST`) — **do not write annotations into the real fixture book**, since that file is committed and tests must not dirty the working tree.
+Added to `ocrapp/tests/test_server.py`, with the isolated-tmp-root setup extracted into a shared `_isolated_book()` helper (the older 409 test was duplicating it inline).
 
-Cover: `PUT` then `GET /annotations` returns the value; `PUT` twice with different fields merges; page JSON carries `annotation` with `skip=True` on a header block; `PUT` to an unknown book is 404.
+Covered: `PUT` then `GET /annotations`; `PUT` twice merging; diacritics reaching the file as UTF-8; page JSON carrying `annotation` with header `skip=True` and a stored value overriding the default; `PUT`/`GET` on an unknown book returning 404.
 
-- [ ] **Step 2: Run, watch fail** (405 / KeyError)
+⚠️ Do **not** call `POST /import` in these tests — import also renders scans, and the stub PDF is not a real document (`pdftoppm` fails with "Couldn't find trailer dictionary"). Call `write_registry(build_registry(...))` directly.
 
-- [ ] **Step 3: Implement the routes**
+- [x] **Step 2: Run, watch fail** — 405 Method Not Allowed, 5 failed.
 
-Merge in `get_page` as `{**defaults_for(b), **stored.get(b["id"], {})}`.
+- [x] **Step 3: Implement the routes**
 
-- [ ] **Step 4: Verify** — full suite green, and confirm `git status` is clean afterwards (no stray `annotations.json` in the fixture dir).
+Merged in `get_page` as `{**defaults_for(blk), **stored.get(blk["id"], {})}`.
+
+- [x] **Step 4: Verify** — **40 passed**; fixture dir confirmed free of `annotations.json`.
 
 ---
 
