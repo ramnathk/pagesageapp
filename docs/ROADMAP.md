@@ -87,51 +87,36 @@ by how much friction each one causes during actual annotation work.
       `reference` earn their place, and whether some `unit_type`×`language`
       pairs are unreachable.
 
-### Heuristics — cost is not the reason to avoid an LLM
+### Classification — DECIDED: use an LLM, batched
 
-**Measured 2026-08-07, and it inverts the premise of B5/B6.** The no-AI
-constraint was adopted on cost grounds. Priced against the actual corpus, cost
-is negligible:
+**Decision (2026-08-07): use an LLM via the Batch API for `unit_type` and
+`language`.** Keep the deterministic rules where they already win. This
+supersedes the earlier no-AI framing, which rested on a cost assumption that
+measurement disproved.
 
-| Scope | Blocks | Batch API cost (Haiku 4.5) |
+**Which model is an open question — start at `claude-haiku-4-5`, escalate if the
+eval says so.** It is the cheapest option and the task shape suits a small model
+(five fixed labels, short inputs, no reasoning chain). But this is *not* generic
+classification: it needs to recognise that `aṣṭādaśabhyastu pṛthak purāṇam yattu
+dṛśyate /` is a Sanskrit śloka in IAST — Latin script, not English — and to tell
+Sanskrit from Hindi in shared Devanagari. Indic competence is exactly where
+small models degrade first, and English benchmark scores do not predict it.
+Escalation path is Haiku → Sonnet, decided by B13's ground truth, not by guess.
+
+**Not Gemini Flash** — not on quality grounds, on structural ones. This repo is
+Anthropic-tooled throughout (`.claude/`, skills, plugins); a second provider
+means a second SDK, key, and failure mode for a job that costs ~$3 a book. If
+Haiku fails the eval the next rung is Sonnet, not a cross-vendor swap. Revisit
+only if both Anthropic tiers disappoint *and* cost somehow starts mattering.
+
+| Task | Approach | Why |
 |---|---|---|
-| 13-page fixture | 237 | **~$0.04** |
-| 300-page book | ~5,500 | **~$0.89** |
-| 1000-page book | ~18,000 | **~$2.95** |
+| `mula` detection | **LLM** | Geometry caps at 80% precision and the errors are categorical, not tunable — see below |
+| Sanskrit vs. Hindi | **LLM** | Language identity is a judgment about meaning; no character rule reaches it |
+| `header` auto-skip | **Keep the rule** | Already 100% on all 26 blocks, deterministic, free |
+| Script detection | **Keep the rule** | Unicode ranges are exact |
 
-Basis: 76 KB of UTF-8 across 237 non-header blocks, ~120 tokens/block of prompt
-scaffolding, ~15 tokens out. Haiku 4.5 is `claude-haiku-4-5` at $1/$5 per MTok;
-the **Batch API halves that** and fits perfectly here, since classifying a book
-is not latency-sensitive. Prompt caching would cut it further (the instructions
-and schema are identical across every block).
-
-⚠️ **Devanagari costs ~2× Latin per character** — 2.4 UTF-8 bytes/char vs 1.1,
-measured on this corpus. So Sanskrit-heavy books cost more than page count
-suggests. Even doubled, a full book is under $6.
-
-These are estimates from byte counts, not a metered run — no API credentials
-were configured, so `count_tokens` was not called. Verify with one real batch
-before trusting the absolute figure; the order of magnitude (dollars, not
-hundreds of dollars) is what matters for the decision.
-
-**So the real objections to an LLM here are not cost:** it's a new dependency
-and network call in a repo that is deliberately offline-capable; results are
-non-deterministic and need the same provenance marking as any guess (B3); and
-`language` in particular is a human judgment the spec says must never be
-auto-detected. Those may still be good enough reasons — but they should be
-argued on their merits, not on price.
-
-**Would an LLM actually be better? Per task, measured 2026-08-07 — not one
-answer:**
-
-| Task | Better with an LLM? | Why |
-|---|---|---|
-| `mula` detection (B5) | **Yes, materially** | Geometry tops out at 80% precision and the errors are categorical, not tunable — see below |
-| Sanskrit vs. Hindi (B6) | **Yes, strongest case** | Language identity is a judgment about meaning; no character rule reaches it |
-| `header` auto-skip | **No** | Already 100% on all 26 blocks, deterministic, free |
-| Script detection | **No** | Unicode ranges are exact |
-
-**The B5 measurement.** `width < 35%` predicts verse at **80% precision / 100%
+**Why geometry loses.** `width < 35%` predicts verse at **80% precision / 100%
 recall** on the fixture. The 20 false positives are a *category* the geometry
 cannot fix — narrow because of layout, not because they're verse:
 
@@ -143,28 +128,82 @@ p6 w=33.3%  '"aṣṭādaśabhyastu pṛthak purāṇam ...'   ← IAST śloka i
 
 The third is the point: that **is** Sanskrit verse, transliterated, quoted
 inside English prose. Geometry sees "narrow box"; a reader sees a śloka with a
-pāda break at the `/`. **The distinguishing evidence lives in the text, which
-geometry structurally cannot reach.** Patching it means adding daṇḍa detection,
-`॥४८॥` marker matching, and citation-shape rules — i.e. reimplementing a
-language model, badly.
+pāda break at the `/`. The distinguishing evidence lives in the text, which
+geometry structurally cannot reach. Patching it means adding daṇḍa detection,
+`॥४८॥` matching, and citation-shape rules — reimplementing a language model,
+badly.
 
-So the honest tradeoff is **not** accuracy-vs-cost. It's: better labels, against
-a network dependency in an offline-capable repo, non-determinism, and (for
-`language`) overriding the spec's own rule that it is never auto-detected.
+**Cost is not a constraint.** Measured against the real corpus:
 
-- [ ] **B12. Test Haiku on the classification task.** Cheap enough to just try:
-      run the 237 fixture blocks through `claude-haiku-4-5` via the Batch API,
-      ask for `unit_type` + `language`, and measure accuracy against
-      hand-labelled ground truth. That comparison — LLM vs. the 80%-precision
-      geometry baseline above — is the thing worth knowing, and it costs ~$0.04.
-      **B5, B6, and B12 all need the same hand-labelled set**, so build it once.
+| Scope | Blocks | Batch API cost |
+|---|---|---|
+| 13-page fixture | 237 | **~$0.04** |
+| 300-page book | ~5,500 | **~$0.89** |
+| 1000-page book | ~18,000 | **~$2.95** |
 
-      ⚠️ **Report accuracy split by confidence band.** The classifier would run
-      on raw OCR text, including garbled low-confidence blocks
-      (`vedodharma-nūlam/tadvidēm smṛtiśile`). A model will confidently label
-      mangled text, and that confidence is unearned. A single aggregate accuracy
-      number will flatter the LLM on exactly the blocks where its guess is least
-      trustworthy — and those are the blocks a human most needs to review.
+Basis: 76 KB of UTF-8 across 237 non-header blocks, ~120 tokens/block of
+scaffolding, ~15 out. `claude-haiku-4-5` is $1/$5 per MTok; the Batch API halves
+it. Devanagari costs ~2× Latin per character (2.4 vs 1.1 UTF-8 bytes), so
+Sanskrit-heavy books run higher than page count suggests — still under $6.
+Estimated from byte counts, **not a metered run** (no credentials configured, so
+`count_tokens` was never called); verify against the first real batch.
+
+**What we accept by deciding this:** a network dependency in a repo that is
+otherwise offline-capable (the *editor* keeps working offline — only this
+enrichment pass needs the network), non-deterministic output, and — for
+`language` — overriding the spec's rule that it is never auto-detected. That
+rule stands for *human* annotation; an LLM guess is not a human judgment, which
+is exactly why it must be marked as a guess (B3) and stay reviewable.
+
+- [ ] **B12. Batch classification runner.** The corpus is books, not pages —
+      ~18,000 blocks for a single 1000-page volume, and many volumes. This is a
+      long-running, resumable, restartable job, not a script you babysit. It must
+      survive being killed halfway and picked up tomorrow.
+
+      **Tracking — reuse the existing layers, do not invent a parallel store:**
+      - Work unit is the Phase 1 block id (`kalikapurana-p7-002`). Already
+        stable and already the key for everything else.
+      - Results land in `annotations.json` with provenance (B3) marking them
+        `guessed`, never `manual`. **A guess must never overwrite a human edit** —
+        that is the one hard rule; `annotations.py` already merges rather than
+        replaces, so build on that.
+      - "Done" is derivable, not separately tracked: a block is done when it has
+        a `guessed` or `manual` value for the field. **Resume = re-derive the
+        unprocessed set**, so a crashed run costs nothing but the in-flight batch.
+      - Batch job ids and their state belong in a **sidecar** (`batch-runs.json`,
+        gitignored — it is derived and disposable), keyed by block id range. It
+        records submitted/completed/failed per Anthropic batch id so a resumed
+        run can poll an in-flight batch instead of re-submitting and re-paying.
+
+      **Runner requirements:**
+      - `--dry-run` printing block count and estimated cost before spending.
+      - `--limit N` / `--pages A-B` so a run can be scoped and sanity-checked
+        before committing to a whole volume.
+      - Idempotent: re-running skips already-classified blocks by default;
+        `--reclassify` forces, but still refuses to touch `manual` values.
+      - Progress output that survives redirection to a log (counts, not a
+        spinner) — this runs for a long time unattended.
+      - Prompt caching on the instruction+schema prefix, which is identical
+        across every block.
+
+      ⚠️ **Report accuracy split by confidence band.** The classifier runs on raw
+      OCR, including garbled low-confidence blocks (`vedodharma-nūlam/tadvidēm
+      smṛtiśile`). A model will label mangled text confidently, and that
+      confidence is unearned. A single aggregate accuracy number flatters the LLM
+      on exactly the blocks a human most needs to review. Consider **not
+      classifying** blocks below the 0.85 confidence threshold at all — they are
+      already the proofreading worklist, and a guess there is worth less than the
+      human pass those blocks are getting anyway.
+
+- [ ] **B13. Hand-labelled ground truth set — do this first.** Nothing else in
+      this section can be evaluated without it, including the model choice.
+      Label the 237 fixture blocks by hand with `unit_type` + `language`. One-time
+      cost; also the regression baseline for every future prompt or model change.
+
+      Once it exists, the model question answers itself for pocket change: score
+      Haiku (~$0.04) against it, and if it disappoints, re-score Sonnet on the
+      same set (~$0.30). Two real numbers beats any amount of speculation about
+      whether a small model is "good enough" at Sanskrit.
 
 ### Heuristics (geometry and Unicode only — the no-dependency option)
 
