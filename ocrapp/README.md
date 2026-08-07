@@ -1,12 +1,15 @@
-# PageSage OCR Viewer (Phase 1: render-only)
+# PageSage OCR Viewer + Editor
 
 Local web app that renders a book's Mistral OCR output side-by-side with the
 original scan: scan + bounding-box overlay on the left, OCR blocks in reading
 order on the right, with two-way hover-linking, copyable block ids, and
-low-confidence flagging.
+low-confidence flagging. A third pane lets you **correct the text and label
+each block**, and `build_site` turns the result into a **public static reading
+site**.
 
-**Phase 1 is read-only** — no annotation or corpus export yet. The app never
-calls the Mistral API; OCR is run by hand and the output dropped into the repo.
+The app never calls the Mistral API; OCR is run by hand and the output dropped
+into the repo. Corpus export (`canonical_id`, verse↔translation links, block
+merge/split) is Phase 3 — see [`docs/ROADMAP.md`](../docs/ROADMAP.md).
 
 ## Setup
 
@@ -76,10 +79,18 @@ books:
   - slug: kalikapurana                                        # url-safe; used in block ids
     ocr_dir: "kalika few pgs.pdf.misrtalocr.withannotations"
     pdf: "sample files/kalika few pgs.pdf"
+    title: "Kālikāpurāṇa"                  # published
+    source_url: "https://archive.org/…"    # published as attribution
+    source_note: "Tr. B.N. Śāstrī · Nag Publishers"   # published
+    status: fixture                        # fixture | published
 ```
 
 The `slug` is baked into every block id (`kalikapurana-p1-000`), so changing it
 later renames every id. Pick it once.
+
+`status` defaults to **`fixture`**, which excludes the book from the public
+build — publication is opt-in, so a half-corrected book can't leak by
+forgetting a field.
 
 ## Run
 
@@ -116,6 +127,56 @@ delete `blocks.json` so ids are re-minted from the new output.
 - Block ids are `<slug>-p<page>-<seq>`, where `seq` is the block's index in that
   page's `page-metadata.json`. Stable as long as the OCR output is.
 
+## Editing
+
+Click any block (in either pane) to open the editor. Changes **autosave** — no
+save button.
+
+| Field | Notes |
+|---|---|
+| `text` | Corrected text. Empty = use the OCR content as-is. |
+| `unit_type` | `mula` · `commentary` · `translation` · `transcription` · `reference` |
+| `language` | `sa` · `hi` · `en` — **never auto-detected** (Devanagari carries both Sanskrit and Hindi) |
+| `script` | Pre-filled from detection; editable |
+| `skip` | Exclude from the public site |
+| `notes` | Private — never published |
+
+Keyboard: `j`/`k` move · `1`–`5` set `unit_type` · `s` toggles skip · `Enter`
+focuses the text area · `Esc` steps back out.
+
+`header` blocks **auto-skip** — every one in the sample is a running head or
+page number. The "low-confidence only" filter doubles as a proofreading
+worklist.
+
+### `annotations.json` is the one file you cannot regenerate
+
+It lives beside `blocks.json` in the OCR dir, and unlike `blocks.json` and
+`_scan/` it is **committed to git**. Everything else is derived and disposable.
+Never add it to `.gitignore` (there's a test guarding exactly this).
+
+## Publishing
+
+```bash
+python3 -m ocrapp.build_site        # writes site/
+```
+
+`site/` is generated and gitignored. Only books with `status: published` get a
+page, so the bundled fixture produces an empty index until you opt it in.
+
+| Published | Not published |
+|---|---|
+| Corrected text, `unit_type`, `language`, `script` | The source PDF, page scans |
+| Extracted figures | `page-metadata.json`, `blocks.json` |
+| `title`, `source_url`, `source_note` | Bounding boxes, confidence scores, `notes` |
+
+The builder emits a **field allowlist**, so adding a field to the annotation
+record cannot leak it to the public site by accident.
+
+Typography is **Noto Serif Devanagari**, self-hosted under `static/fonts/`
+(SIL OFL, licence ships with it). It's verified against the corpus — every
+Devanagari *and* IAST Latin character present, with the shaping tables
+conjuncts need. No CDN: the site works offline and doesn't leak reader IPs.
+
 ## API
 
 | Endpoint | Purpose |
@@ -125,6 +186,8 @@ delete `blocks.json` so ids are re-minted from the new output.
 | `GET /api/books/{slug}/pages/{n}` | Page JSON — geometry + blocks (`409` if not imported) |
 | `GET /api/books/{slug}/scan/{n}` | Rendered page scan (JPEG) |
 | `GET /api/books/{slug}/img/{n}/{name}` | An OCR-extracted figure |
+| `GET /api/books/{slug}/annotations` | All annotations for a book |
+| `PUT /api/books/{slug}/blocks/{id}` | Save one annotation (autosave; merges) |
 
 ## Test
 
@@ -144,3 +207,5 @@ must be present.
 | No amber flags anywhere | OCR ran without block confidence — check `page-metadata.json` for `confidenceScores: null`, then re-OCR (see §1 of the settings doc) |
 | Boxes misaligned with the scan | OCR run and PDF are different page ranges, or `dimensions` is missing/wrong |
 | Figures show as broken images | `include_image_base64` was off, so no `img-*.jpeg` was exported |
+| Edits don't stick | Check the browser console for a failed `PUT`; confirm the OCR dir is writable |
+| `build_site` reports "0 book(s)" | Every book is `status: fixture` — that's the default |

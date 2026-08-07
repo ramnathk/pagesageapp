@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 PageSage is a personal corpus for reading ancient Sanskrit/Hindi texts (Tantrāloka, Mahānirvāṇa, Kālikāpurāṇa, Netra Tantra, …) with every layer — original verses, commentaries, translations — collated in one place across multiple printed editions. It is currently a **Markdown + YAML data repository with no application code**: you read it directly in Obsidian or on GitHub. See `README.md` for the full authoring convention; the essentials are below.
 
-A second sub-project, an **OCR viewer/annotator web app**, is in progress under `ocrapp/` (planned, not yet implemented — see "OCR viewer" below).
+A second sub-project, an **OCR viewer/editor web app**, lives under `ocrapp/` (Phases 1–2 shipped — see "OCR viewer" below).
 
 ## History: this repo pivoted once
 
@@ -25,13 +25,17 @@ Every verse/passage is **one small Markdown file with YAML frontmatter**, groupe
 
 Source scans to capture from live in `sample files/`.
 
-## OCR viewer (`ocrapp/`) — planned, not yet built
+## OCR viewer/editor (`ocrapp/`) — Phases 1–2 shipped
 
-Design doc: `docs/superpowers/specs/2026-08-06-ocr-annotation-webapp-design.md`. Build plan (Phase 1, render-only): `docs/superpowers/plans/2026-08-06-ocr-viewer-phase1.md`. **OCR is run manually** (Mistral web UI) and the output dropped into the repo — the app never calls the Mistral API. Required OCR settings, expected folder/JSON shape, and a verification checklist: `docs/ocr-run-settings.md`.
+**Status and what's left: `docs/ROADMAP.md`** — the single status view; check it first. Design docs: `docs/superpowers/specs/` (overall + Phase 2), plans: `docs/superpowers/plans/`. **OCR is run manually** (Mistral web UI) and the output dropped into the repo — the app never calls the Mistral API. Required OCR settings, expected folder/JSON shape, and a verification checklist: `docs/ocr-run-settings.md`. Usage guide: `ocrapp/README.md`.
 
 **Purpose:** books are run through Mistral OCR (per-page `page-metadata.json`: blocks with bounding boxes, semantic `type` — `title`/`text`/`references`/`table`/`image`/`header` — and Markdown content). This app renders that output side-by-side with the original scan and, in later phases, lets you annotate blocks (`unit_type`, `language`, `canonical_id`, …) for corpus export — turning OCR output directly into `corpus/**/*.md` instead of hand-authoring it.
 
-**Architecture (once built):** three layers, kept strictly separate — OCR input (immutable, never edited) → an app-owned block registry (`blocks.json`, stable ids minted as `<book>-p<page>-<seq>`) → an annotation layer (later phase) → derived corpus export. A FastAPI server (`ocrapp/server.py`) serves page JSON and scan images to a no-build vanilla-JS frontend (`ocrapp/static/`). Book sources are declared in `ocrapp/books.yaml` (OCR dir + source PDF per book).
+**Architecture:** four layers, kept strictly separate — OCR input (immutable, never edited) → an app-owned block registry (`blocks.json`, stable ids minted as `<book>-p<page>-<seq>`) → an annotation layer (`annotations.json`) → derived output (`site/`, and corpus export in Phase 3). A FastAPI server (`ocrapp/server.py`) serves page JSON and scan images to a no-build vanilla-JS frontend (`ocrapp/static/`). Book sources are declared in `ocrapp/books.yaml`.
+
+**`annotations.json` is the only irreplaceable artifact** — it is hand-made and **committed to git**. `blocks.json`, `_scan/`, and `site/` are all derived and gitignored; never add `annotations.json` to that list (`ocrapp/tests/test_gitignore.py` guards this).
+
+**Publication is opt-in:** a book needs `status: published` in `books.yaml` to reach the public site; the default `fixture` excludes it. The builder emits a **field allowlist**, so a new annotation field cannot leak.
 
 **Key design decisions already made** (see spec §4, §6, §6a for full reasoning):
 - Mistral does **not** link footnote markers to their footnote text, and does not assign block ids — both are reconstructed in this pipeline from geometry, not trusted from OCR output.
@@ -40,12 +44,13 @@ Design doc: `docs/superpowers/specs/2026-08-06-ocr-annotation-webapp-design.md`.
 - OCR block **confidence** should be enabled on every run; scores drive low-confidence flagging for human review (median ~0.986; garbled transcriptions reliably score < 0.85, and are usually genuine print degradation rather than hallucination).
 - Script (`devanagari` vs `iast-latin`) is detected per block from Unicode ranges; **language** (Sanskrit vs Hindi, both Devanagari) is never auto-detected — it's a human annotation field, since the two scripts don't distinguish the languages.
 
-**Commands (once implemented, per the plan):**
+**Commands:**
 ```bash
-python3 -m pip install -r ocrapp/requirements.txt   # setup
+python3 -m pip install -r ocrapp/requirements.txt   # setup (also needs pdftoppm)
 python3 -m pytest ocrapp -v                          # run all tests
 python3 -m pytest ocrapp/tests/test_layout.py -v     # run one test file
-uvicorn ocrapp.server:app --reload --port 8000       # run the dev server
+uvicorn ocrapp.server:app --reload --port 8000       # run the editor
+python3 -m ocrapp.build_site                         # generate site/
 ```
 
 ## Working conventions in this repo

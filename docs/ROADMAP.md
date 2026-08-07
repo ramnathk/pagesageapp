@@ -12,7 +12,7 @@ no roadmap. §10 of the overall design doc points here.)
 | Phase | Scope | Status |
 |---|---|---|
 | **1** | Render-only viewer: scan + bbox overlay ‖ OCR blocks, hover-linking, block ids, low-confidence flagging | ✅ **shipped** |
-| **2** | Private editor (correct text; label `unit_type`/`language`/`script`) + public static reading site | 📋 designed + planned, not started |
+| **2** | Private editor (correct text; label `unit_type`/`language`/`script`) + public static reading site | ✅ **shipped** |
 | **3** | Semantic layer: block merge/split, verse↔translation links, `canonical_id`, corpus export | 🔮 deferred |
 
 - Phase 1 plan: [`superpowers/plans/2026-08-06-ocr-viewer-phase1.md`](superpowers/plans/2026-08-06-ocr-viewer-phase1.md)
@@ -46,15 +46,15 @@ Phase 2 design; the short version:
 
 ## Deferred — smaller items
 
-- [ ] **Manual browser verification of Phase 1's interactive behaviour** —
-      hover-linking, click-to-scroll, the labels/copy toast, and the
-      low-confidence filter were never checked in a browser (Task 7 Step 5 of the
-      Phase 1 plan is unticked). Everything server-side was verified via `curl`.
+- [x] **Manual browser verification** — done in Phase 2 via headless Chrome
+      (CDP): 261 blocks rendered, 0 console errors, and every editor interaction
+      confirmed including the `s`-while-typing case.
 - [ ] **OCR the Mahānirvāṇa extracts** — three PDFs sit in `sample files/` with no
       OCR output. `books.yaml` has a commented block noting their Internet
       Archive ids; `source_url`s still need confirming.
 - [ ] **Full-length book** — the Kālikāpurāṇa fixture is a 13-page extract, so
-      page-count-sensitive decisions (one long page vs. per-page HTML) are
-      deliberately unresolved until a real volume exists.
+      page-count-sensitive decisions stay unresolved until a real volume exists.
+      The site currently emits one scrolling page per book with `#p<n>` anchors;
+      per-page HTML may be the better shape for hundreds of pages.
 - [ ] **Multi-book index/navigation** in the editor — currently the frontend just
       loads the first book in the manifest.

@@ -179,27 +179,27 @@ Merged in `get_page` as `{**defaults_for(blk), **stored.get(blk["id"], {})}`.
 
 **Interfaces:** no server change; consumes Task 3's routes.
 
-- [ ] **Step 1: Add the third pane**
+- [x] **Step 1: Add the third pane**
 
 A right-hand pane (`#editor`), empty until a block is selected. Selecting a block in *either* existing pane opens it.
 
-- [ ] **Step 2: Controls**
+- [x] **Step 2: Controls**
 
 `<textarea>` for text, `<select>` for `unit_type`/`language`/`script`, `<input type=checkbox>` for skip, `<textarea>` for notes. Native elements throughout — no widget library.
 
-- [ ] **Step 3: Autosave**
+- [x] **Step 3: Autosave**
 
 `PUT` on `change`/`blur`, then `toast("saved")` reusing Phase 1's toast. No save button. Mark edited blocks with a CSS class so corrected text is visually distinct from raw OCR.
 
-- [ ] **Step 4: Keyboard navigation**
+- [x] **Step 4: Keyboard navigation**
 
 `j`/`k` move between blocks, `1`–`5` set `unit_type`, `s` toggles skip, `Enter` focuses the textarea, `Esc` returns to navigation. **Guard every shortcut on the event target not being an input/textarea**, or typing `s` into the text area toggles skip instead of typing.
 
-- [ ] **Step 5: Reuse Phase 1's low-confidence filter as the worklist**
+- [x] **Step 5: Reuse Phase 1's low-confidence filter as the worklist**
 
 Blocks `< 0.85` are where OCR errors concentrate; the existing toggle already dims the rest.
 
-- [ ] **Step 6: Escape all interpolation**
+- [x] **Step 6: Escape all interpolation**
 
 Phase 1 hardened `app.js` so every attribute and text interpolation goes through `esc()`. Annotation text is user-controlled and lands in the DOM — the same discipline applies. Set textarea contents via `.value`, not `innerHTML`.
 
@@ -246,7 +246,7 @@ Rules:
 
   Note also that `reading_order` places headers *first* within each page, not last — another reason positional "first/last block" reasoning fails here.
 
-- [ ] **Step 1: Write the failing tests**
+- [x] **Step 1: Write the failing tests**
 
 Order on the real two-column page 1; skipped blocks absent; annotation `text` overriding OCR content; and for the join, all four of:
 
@@ -255,13 +255,19 @@ Order on the real two-column page 1; skipped blocks absent; annotation `text` ov
 3. **`references` blocks are never joined**, even ending in a hyphen. Page 1's reference entries contain `Viṣṇu-P.` — internal hyphens in citations must not trigger anything.
 4. **A skipped block between the two halves does not block the join** — the header auto-skip dependency, asserted directly.
 
-- [ ] **Step 2: Run, watch fail**
+- [x] **Step 2: Run, watch fail**
 
-- [ ] **Step 3: Implement `reflow`**
+- [x] **Step 3: Implement `reflow`**
 
 Join only when the trailing character is a hyphen **and both** the emitting and receiving units are `type == "text"`. Never join across `references`, `table`, `title`, or `image` units.
 
-- [ ] **Step 4: Verify** — `python3 -m pytest ocrapp/tests/test_build_site.py -v` green.
+- [x] **Step 4: Verify** — 7 reflow tests green.
+
+⚠️ **The join target is the last _prose_ unit, not the previous unit.** My first
+implementation used `units[-1]` and the real-data test failed while every
+synthetic case passed: page 1's hyphenated block is followed by three
+`references` blocks (footnotes print below the body), so the previous unit is a
+footnote. This is the same class of error as the spec's original wording.
 
 ---
 
@@ -295,25 +301,27 @@ site/
   The fixture has **exactly one** figure — `pages/page-13/img-0.jpeg`, referenced by a single `image` block whose content is the Markdown `![img-0.jpeg](img-0.jpeg)`. That one case is the entire test surface for figure copying, so assert on it specifically: the file lands in `site/<slug>/img-0.jpeg` and the emitted `<img src>` points at it (not at `/api/books/.../img/...`, which is the editor-only route and will 404 on a static host).
 - Escape all interpolated text (`html.escape`, stdlib).
 
-- [ ] **Step 1: Write the failing tests**
+- [x] **Step 1: Write the failing tests**
 
 Per §9 of the spec: **`status: fixture` produces no page** (the whole sample book is a fixture, so build a tmp `published` book for the positive case); the allowlist holds — built HTML contains no confidence score, no bounding-box number, no `notes` string, and no `_scan` reference (assert on a `notes` value seeded with a distinctive sentinel, so a leak is unmissable); diacritics survive into the HTML; `lang` attributes present.
 
-- [ ] **Step 2: Run, watch fail**
+- [x] **Step 2: Run, watch fail**
 
-- [ ] **Step 3: Implement rendering**
+- [x] **Step 3: Implement rendering**
 
 f-strings + `html.escape`. No template engine — the whole site is two page shapes.
 
-- [ ] **Step 4: One long page per book**
+- [x] **Step 4: One long page per book**
 
 Per §10.1: one scrolling page per book with page anchors. The fixture is 13 pages; revisit when a full-length book exists. Leave a `ponytail:` comment naming that ceiling.
 
-- [ ] **Step 5: Typography**
+- [x] **Step 5: Typography**
 
-A serif with Devanagari coverage, from the **system font stack** — Phase 1's no-external-assets rule still holds, so no CDN fonts and no bundled font files.
+**Changed during implementation, at the user's request:** a system font stack is a guess about the reader's machine, so the font is now **bundled**. Noto Serif Devanagari (SIL OFL) is self-hosted as woff2 under `static/fonts/` — *not* linked from the Google Fonts CDN, which would break the offline rule and send every reader's IP to a third party.
 
-- [ ] **Step 6: Add `site/` to `.gitignore`, and prove `annotations.json` is tracked**
+Verified against the corpus rather than assumed: all **65 Devanagari** and all **58 IAST Latin** characters present, zero missing, so one family covers both scripts. GSUB carries `akhn`/`half`/`cjct`/`rkrf`/`rphf`/`nukt`/`blwf`, and a browser probe confirmed conjuncts (क्ष्म्र्य, ऋद्धिः), reph/rakar, nukta and halant all form correctly with no tofu. 202 KB for two weights; `OFL.txt` ships alongside as the licence requires.
+
+- [x] **Step 6: Add `site/` to `.gitignore`, and prove `annotations.json` is tracked**
 
 Add `/site/` under the derived-artifacts heading. Then verify the neighbouring hazard positively — a comment is not a check:
 
@@ -325,7 +333,7 @@ git check-ignore -v site/index.html                # must exit 0 (ignored)
 
 The second command is the one that matters and only passes once the file is actually committed — an untracked-but-not-ignored file is still one `rm` from gone. Add a `# NOT derived — never ignore` comment beside the pattern list.
 
-- [ ] **Step 7: Build for real**
+- [x] **Step 7: Build for real**
 
 `python3 -m ocrapp.build_site` → confirm it exits 0 and, because the only book is a fixture, produces just `site/index.html` with no book pages. Then flip a tmp copy to `published` and eyeball the rendered HTML in a browser.
 
@@ -336,10 +344,10 @@ The second command is the one that matters and only passes once the file is actu
 **Files:**
 - Modify: `docs/ROADMAP.md`, `ocrapp/README.md`, `CLAUDE.md`
 
-- [ ] **Step 1: ROADMAP** — flip Phase 2 to ✅ shipped; tick the browser-verification item (done in Task 4 Step 7).
-- [ ] **Step 2: `ocrapp/README.md`** — document the editor workflow, keyboard shortcuts, the two new routes, `build_site`, and that `annotations.json` is committed while `site/` is not.
-- [ ] **Step 3: `CLAUDE.md`** — the "OCR viewer — planned, not yet built" section is stale as of Phase 1 and more so now; update to describe the shipped state and add the `build_site` command.
-- [ ] **Step 4: Full verification** — `python3 -m pytest ocrapp -v` all green, `git status` clean of generated artifacts, and state the actual test count rather than asserting success.
+- [x] **Step 1: ROADMAP** — flip Phase 2 to ✅ shipped; tick the browser-verification item (done in Task 4 Step 7).
+- [x] **Step 2: `ocrapp/README.md`** — document the editor workflow, keyboard shortcuts, the two new routes, `build_site`, and that `annotations.json` is committed while `site/` is not.
+- [x] **Step 3: `CLAUDE.md`** — the "OCR viewer — planned, not yet built" section is stale as of Phase 1 and more so now; update to describe the shipped state and add the `build_site` command.
+- [x] **Step 4: Full verification** — `python3 -m pytest ocrapp -v` all green, `git status` clean of generated artifacts, and state the actual test count rather than asserting success.
 
 ---
 
