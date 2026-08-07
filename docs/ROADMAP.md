@@ -33,8 +33,37 @@ by how much friction each one causes during actual annotation work.
       text is only the `placeholder` (grey, vanishes on typing), so correcting a
       block means retyping it from scratch. That was a deliberate choice —
       `text: null` means "unedited", and pre-filling makes every visited block
-      look edited — but it makes the primary workflow unusable. Needs the
-      "unedited" state tracked separately from "text area is empty" (see B3).
+      look edited — but it makes the primary workflow unusable.
+
+      **Decided (2026-08-07): pre-filling must not count as an edit.** Track
+      "unedited" separately from "text area is empty" rather than inferring it
+      from content — otherwise every visited block reads as edited, which is the
+      noise this is meant to avoid. Fallback if that proves fiddly: an explicit
+      "load OCR text" button, so only deliberately-touched blocks are marked.
+      Either way B3's provenance model is the real fix.
+
+- [ ] **B10. Header bar: pin it, and stop it eating vertical space.** Reported as
+      "disappears on scroll" — measured in a browser, and the bar is already
+      `position: sticky; top: 0` and stays pinned at 3000px scroll. The real bug
+      is different and worse: at ≤1000px wide the controls wrap to a second line,
+      the bar grows 40px → 71px, and **the editor rail is hardcoded to
+      `top: 44px`, so the header now overlaps the editor pane.** That overlap is
+      almost certainly what read as "disappearing". Fix the height coupling (CSS
+      variable or `position: sticky` on the rail too), not the pinning.
+
+- [ ] **B11. Break the header apart — legend, toggles, filter, page nav.** Four
+      unrelated control groups share one bar (6 legend swatches + 3 checkboxes +
+      13 page links), which is what forces the wrap in B10. Tuck them away:
+      legend → collapsed pill or a hover/click popover in a corner; the three
+      toggles → a small settings menu; keep only the low-confidence filter inline,
+      since it doubles as the proofreading worklist (B8).
+
+      **Page nav does not scale — this is the load-bearing part.** It renders one
+      link per page (13 today, 1000 for a real volume). Proposed replacement: a
+      "go to page" number input plus prev/next, using the printed page number
+      (`684`) rather than the OCR index, since that's what a reader cites. A
+      scrubber or a virtualized list are alternatives, but the input is the lazy
+      option that works at any book length.
 - [ ] **B2. Save feedback is too weak, and failures are nearly invisible.**
       There is a `toast("saved")` / `toast("save failed")`, but the toast is
       transient and identical in weight for both. A save *can* fail (server
@@ -58,7 +87,49 @@ by how much friction each one causes during actual annotation work.
       `reference` earn their place, and whether some `unit_type`×`language`
       pairs are unreachable.
 
-### Heuristics (no AI/LLM — geometry and Unicode only)
+### Heuristics — cost is not the reason to avoid an LLM
+
+**Measured 2026-08-07, and it inverts the premise of B5/B6.** The no-AI
+constraint was adopted on cost grounds. Priced against the actual corpus, cost
+is negligible:
+
+| Scope | Blocks | Batch API cost (Haiku 4.5) |
+|---|---|---|
+| 13-page fixture | 237 | **~$0.04** |
+| 300-page book | ~5,500 | **~$0.89** |
+| 1000-page book | ~18,000 | **~$2.95** |
+
+Basis: 76 KB of UTF-8 across 237 non-header blocks, ~120 tokens/block of prompt
+scaffolding, ~15 tokens out. Haiku 4.5 is `claude-haiku-4-5` at $1/$5 per MTok;
+the **Batch API halves that** and fits perfectly here, since classifying a book
+is not latency-sensitive. Prompt caching would cut it further (the instructions
+and schema are identical across every block).
+
+⚠️ **Devanagari costs ~2× Latin per character** — 2.4 UTF-8 bytes/char vs 1.1,
+measured on this corpus. So Sanskrit-heavy books cost more than page count
+suggests. Even doubled, a full book is under $6.
+
+These are estimates from byte counts, not a metered run — no API credentials
+were configured, so `count_tokens` was not called. Verify with one real batch
+before trusting the absolute figure; the order of magnitude (dollars, not
+hundreds of dollars) is what matters for the decision.
+
+**So the real objections to an LLM here are not cost:** it's a new dependency
+and network call in a repo that is deliberately offline-capable; results are
+non-deterministic and need the same provenance marking as any guess (B3); and
+`language` in particular is a human judgment the spec says must never be
+auto-detected. Those may still be good enough reasons — but they should be
+argued on their merits, not on price.
+
+- [ ] **B12. Test Haiku on the classification task.** Cheap enough to just try:
+      run the 237 fixture blocks through `claude-haiku-4-5` via the Batch API,
+      ask for `unit_type` + `language`, and measure accuracy against
+      hand-labelled ground truth. That comparison — LLM vs. the geometry
+      heuristic in B5 — is the thing worth knowing, and it costs ~$0.04 to find
+      out. Needs the hand-labelled set either way, so **B5 and B6 depend on the
+      same ground truth this would produce.**
+
+### Heuristics (geometry and Unicode only — the no-dependency option)
 
 - [ ] **B5. Guess `mula` from block geometry.** Measured on the fixture: verse
       blocks are **29–35%** of page width vs. **~40%** for prose. But the
@@ -80,6 +151,11 @@ by how much friction each one causes during actual annotation work.
       OCR'd. Cheap non-AI signals exist (Hindi postpositions `का/के/की/को/में`,
       `है/हैं` verb endings, absence of Sanskrit sandhi/case endings) but should
       be built and tested against that data, not this.
+
+      Cross-check against **B12**: for the Sanskrit-vs-Hindi case specifically,
+      an LLM is likely to beat a postposition heuristic, and at these prices the
+      cost argument for hand-rolling one is gone. The stronger argument for a
+      heuristic here is determinism and no network dependency — not price.
 
 ### Ergonomics
 
