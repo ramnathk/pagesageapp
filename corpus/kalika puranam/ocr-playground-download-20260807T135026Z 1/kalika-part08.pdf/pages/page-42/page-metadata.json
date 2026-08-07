@@ -1,0 +1,574 @@
+{
+  "index": 41,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1024,
+    "width": 755
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9588422109513729,
+    "minimumPageConfidenceScore": 0.18532000150937358
+  },
+  "blocks": [
+    {
+      "topLeftX": 52,
+      "topLeftY": 70,
+      "bottomRightX": 83,
+      "bottomRightY": 88,
+      "content": "586",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999003509614339,
+        "minimumContentConfidenceScore": 0.9999003509614339,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 631,
+      "topLeftY": 55,
+      "bottomRightX": 732,
+      "bottomRightY": 79,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944189711100955,
+        "minimumContentConfidenceScore": 0.9944189711100955,
+        "blockTypeConfidenceScore": 0.9999888862214801
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 106,
+      "bottomRightX": 325,
+      "bottomRightY": 134,
+      "content": "स तु संध्याचलगतस्ती दृष्ट्वा समुपस्थितो ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8505964897368391,
+        "minimumContentConfidenceScore": 0.5705377496701688,
+        "blockTypeConfidenceScore": 0.9994995715610815
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 134,
+      "bottomRightX": 354,
+      "bottomRightY": 159,
+      "content": "सभाजयामास मुनिः शिष्यवत् तौ हरात्मजौ ॥७८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9159361258148581,
+        "minimumContentConfidenceScore": 0.7463835815909458,
+        "blockTypeConfidenceScore": 0.9998915313159117
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 160,
+      "bottomRightX": 385,
+      "bottomRightY": 227,
+      "content": "The sage Vaśiṣṭha, the resident of Sandhyācala, having seen the two sons of Hara arriving there, welcomed them like his disciple. 78",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842790528905003,
+        "minimumContentConfidenceScore": 0.7527691503406513,
+        "blockTypeConfidenceScore": 0.9999834301824576
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 227,
+      "bottomRightX": 326,
+      "bottomRightY": 251,
+      "content": "ततस्तस्योपदेशेन वसिष्ठस्य महात्मनः ।*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9145933754356348,
+        "minimumContentConfidenceScore": 0.6904147018405044,
+        "blockTypeConfidenceScore": 0.9997233917736013
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 251,
+      "bottomRightX": 354,
+      "bottomRightY": 277,
+      "content": "जगन्तुस्तो महाशैलं नीलं कामाख्ययागतम् ॥७९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8031770696611407,
+        "minimumContentConfidenceScore": 0.6136468633102569,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 278,
+      "bottomRightX": 386,
+      "bottomRightY": 340,
+      "content": "Then on the advice of the great soul Vaśiṣṭha the two went to the big mountain, called Nila, the abode of Kāmākhyā. 79",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975574874055083,
+        "minimumContentConfidenceScore": 0.9712745622740667,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 341,
+      "bottomRightX": 328,
+      "bottomRightY": 368,
+      "content": "तत्र यत्वा महात्मानो वैष्णवीतन्त्रगोचरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9510708862179573,
+        "minimumContentConfidenceScore": 0.8348627028743493,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 368,
+      "bottomRightX": 357,
+      "bottomRightY": 394,
+      "content": "आदाय जातां तां देवीं महामायां जगन्मयीम् ॥८०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9889795175137829,
+        "minimumContentConfidenceScore": 0.9645530709115474,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 395,
+      "bottomRightX": 328,
+      "bottomRightY": 420,
+      "content": "भैरवाख्यस्य सिङ्गस्य निकटस्थौ शिवात्मनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8826170403493802,
+        "minimumContentConfidenceScore": 0.8076913888216971,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 421,
+      "bottomRightX": 357,
+      "bottomRightY": 447,
+      "content": "आकाशगङ्गामाप्लाव्य स्थण्डिले मण्डलोत्तमम् ॥८१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8888626058037495,
+        "minimumContentConfidenceScore": 0.6651409596900846,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 447,
+      "bottomRightX": 330,
+      "bottomRightY": 474,
+      "content": "विद्याय नरशार्दूलौ जेपतुर्मन्त्रमुत्तमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.953317992690669,
+        "minimumContentConfidenceScore": 0.924184641161733,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 475,
+      "bottomRightX": 389,
+      "bottomRightY": 650,
+      "content": "The two great souls having arrived there commenced worshipping the goddess Mahāmāyā, who contained the whole world in her, following the rules laid down in Vaiṣṇa-vitantra. Then the two great persons took their bath in the water of the heavenly Gaṅgā, and drew an excellent maṇḍala on the ground by the side of a Śiva-liṅga, called Bhairava-Śiva, and went on performing japa of the best mantras. 80-82a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944326498776456,
+        "minimumContentConfidenceScore": 0.8455281294156716,
+        "blockTypeConfidenceScore": 0.9999885560391694
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 651,
+      "bottomRightX": 358,
+      "bottomRightY": 677,
+      "content": "तौ जप्त्वा विधिवन्मन्त्रं सिद्धमष्टाक्षरात्कम् ॥८२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9136595168272279,
+        "minimumContentConfidenceScore": 0.8189992777269336,
+        "blockTypeConfidenceScore": 0.9999574440950153
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 678,
+      "bottomRightX": 328,
+      "bottomRightY": 701,
+      "content": "वेतालस्य तथासाध्यमष्टलक्षाणि सत्यया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9327411334464298,
+        "minimumContentConfidenceScore": 0.7886653927302124,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 702,
+      "bottomRightX": 358,
+      "bottomRightY": 728,
+      "content": "त्रिभिर्वर्षेस्तु लक्षणां चतुर्णोमन्ततस्ततः ॥८३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.813288085700941,
+        "minimumContentConfidenceScore": 0.5748273661081967,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 728,
+      "bottomRightX": 330,
+      "bottomRightY": 753,
+      "content": "त्रिधा पुरश्चरणं च तौ भक्त्या समकुर्वताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9538953344741031,
+        "minimumContentConfidenceScore": 0.8549978097538996,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 754,
+      "bottomRightX": 358,
+      "bottomRightY": 781,
+      "content": "यद्यदुत्तरतन्त्रोक्तं कल्पोक्तं पूजने कृतम् ॥८४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9670488329140108,
+        "minimumContentConfidenceScore": 0.8493702650480727,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 781,
+      "bottomRightX": 330,
+      "bottomRightY": 807,
+      "content": "तत्सर्वं चक्रतुस्तो तु तं त्रिहायणसंवृतौ¹ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9463561408894733,
+        "minimumContentConfidenceScore": 0.8934545325403769,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 808,
+      "bottomRightX": 391,
+      "bottomRightY": 898,
+      "content": "They performed japa of the eight-letter siddhamantra following the rules, and also of the sādhya-mantra of Vetāla eight lakh times, and at the end of four lakh japas they performed puraścaraṇa three times, with devotion. They had",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9911717674985635,
+        "minimumContentConfidenceScore": 0.7715958332822347,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 910,
+      "bottomRightX": 215,
+      "bottomRightY": 932,
+      "content": "1. तं V. B. 2. ...मध्यतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9483612178672155,
+        "minimumContentConfidenceScore": 0.6814860665828119,
+        "blockTypeConfidenceScore": 0.9455873537253533
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 935,
+      "bottomRightX": 176,
+      "bottomRightY": 959,
+      "content": "* अधिको मुद्रित पुस्तके ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8191818680309322,
+        "minimumContentConfidenceScore": 0.507795546629232,
+        "blockTypeConfidenceScore": 0.8407974059909568
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 96,
+      "bottomRightX": 735,
+      "bottomRightY": 168,
+      "content": "done everything whatever is prescribed to perform in worshipping the goddess in the Uttaratanṭra during the period of three years. 82b-85a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902255022366268,
+        "minimumContentConfidenceScore": 0.8016554155446435,
+        "blockTypeConfidenceScore": 0.9950954648885465
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 168,
+      "bottomRightX": 707,
+      "bottomRightY": 195,
+      "content": "कामाख्या त्रिपुरादीनामन्यासामपि पूजनम् ॥८५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923175984741526,
+        "minimumContentConfidenceScore": 0.9880608141644477,
+        "blockTypeConfidenceScore": 0.9990441407626269
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 195,
+      "bottomRightX": 679,
+      "bottomRightY": 221,
+      "content": "सकृत्कृत्वा पीठमात्रां चेरतुर्विधिवत् तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9170276768898418,
+        "minimumContentConfidenceScore": 0.7489157780551481,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 221,
+      "bottomRightX": 707,
+      "bottomRightY": 247,
+      "content": "एवं तौ वद्भवचौ कृतन्यासौ हरात्मजौ ॥८६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9279055141565326,
+        "minimumContentConfidenceScore": 0.6099888687208361,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 247,
+      "bottomRightX": 681,
+      "bottomRightY": 273,
+      "content": "सुप्रीता चानुजग्राह महामायाऽथ तौ तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.937092093076747,
+        "minimumContentConfidenceScore": 0.7551239091858547,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 273,
+      "bottomRightX": 707,
+      "bottomRightY": 298,
+      "content": "ध्यानस्थयोस्तु जपतोऽयजतोऽच जगन्मयी¹ ॥८७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8816974157184856,
+        "minimumContentConfidenceScore": 0.6766960984477445,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 298,
+      "bottomRightX": 681,
+      "bottomRightY": 322,
+      "content": "शिवलिङ्गं विनिर्भिद्य तदा प्रत्यक्षतां गता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9639098555385951,
+        "minimumContentConfidenceScore": 0.8373449244487893,
+        "blockTypeConfidenceScore": 0.9999849798550975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 323,
+      "bottomRightX": 738,
+      "bottomRightY": 482,
+      "content": "They also worshipped Kāmākhyā, Tripurā and other goddesses once, and then went out on pilgrimage of the piṭhas as per-rules. The goddess Mahāmāyā became pleased with them and granted them favour. While they were meditating upon her, carried japa and worship of the goddess there emerged the goddess ashundering the liṅga and came into their preception. 85b-88a.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870424031727031,
+        "minimumContentConfidenceScore": 0.6262683088539668,
+        "blockTypeConfidenceScore": 0.9999752050825816
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 480,
+      "bottomRightX": 710,
+      "bottomRightY": 507,
+      "content": "तस्यां विनिर्गतायां तु शिवलिङ्गं त्रिधाऽभवत् ॥८८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964632260183482,
+        "minimumContentConfidenceScore": 0.9876873449022461,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 507,
+      "bottomRightX": 685,
+      "bottomRightY": 531,
+      "content": "भैरवो भैरवो चेति ह्येकश्च तथा त्रयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8861999506182904,
+        "minimumContentConfidenceScore": 0.5816965512801893,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 531,
+      "bottomRightX": 685,
+      "bottomRightY": 557,
+      "content": "तां ददर्श तदा देवीं वेतालो भैरवस्तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923746252554654,
+        "minimumContentConfidenceScore": 0.9606445996152224,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 557,
+      "bottomRightX": 712,
+      "bottomRightY": 584,
+      "content": "यथा ध्यानगता दृष्ट्वा वहिश्चापि तथा तथा ॥८९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9180448123261385,
+        "minimumContentConfidenceScore": 0.5104060381492616,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 584,
+      "bottomRightX": 740,
+      "bottomRightY": 723,
+      "content": "As soon as the goddess came out from the liṅga it became three pieces length wise ; these three are Bhairava, Bhairavī and Heruka (the cremation ground). Vetāla and Bhairava then had seen the goddess of the same appearance outside in their preception as they had visualised in their mind (through meditation), 88b-89",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937420612192285,
+        "minimumContentConfidenceScore": 0.7547235991698708,
+        "blockTypeConfidenceScore": 0.9999731786297104
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 720,
+      "bottomRightX": 717,
+      "bottomRightY": 748,
+      "content": "तां दृष्ट्वा चाक्षसवाङ्गी पीनोन्नतपयोघ्राम् ॥९०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.842291018757874,
+        "minimumContentConfidenceScore": 0.4992968662352772,
+        "blockTypeConfidenceScore": 0.9999201361521574
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 748,
+      "bottomRightX": 688,
+      "bottomRightY": 774,
+      "content": "वरदाभयहस्तां च सिद्धसूत्रासिधारिणीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9670446896696774,
+        "minimumContentConfidenceScore": 0.9134024010114971,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 774,
+      "bottomRightX": 715,
+      "bottomRightY": 800,
+      "content": "रक्तपद्मप्रतीकाशां सितप्रेतासनस्थिताम् ॥९१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9746590745323475,
+        "minimumContentConfidenceScore": 0.9593068559272862,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 800,
+      "bottomRightX": 688,
+      "bottomRightY": 825,
+      "content": "निमील्य नयनदण्डं तदा वेतालभैरवौ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9086469952256573,
+        "minimumContentConfidenceScore": 0.6382055483541496,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 825,
+      "bottomRightX": 716,
+      "bottomRightY": 856,
+      "content": "त्राहि त्राहि महामाये ऊचतुस्तो मुहुर्मुहुः ॥९२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9247761001458229,
+        "minimumContentConfidenceScore": 0.6845995132379941,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 855,
+      "bottomRightX": 742,
+      "bottomRightY": 932,
+      "content": "The goddess is lovely in all the limbs, she is with a pair of fully developed and uplifted breasts, she wears the postures of granting boons and providing safety in her two hands.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994815283874896,
+        "minimumContentConfidenceScore": 0.9926248686389256,
+        "blockTypeConfidenceScore": 0.9994990951953738
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 945,
+      "bottomRightX": 512,
+      "bottomRightY": 966,
+      "content": "1. जगन्मयी T. B.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9920621818041803,
+        "minimumContentConfidenceScore": 0.9693575446037876,
+        "blockTypeConfidenceScore": 0.9992716852388703
+      },
+      "type": "references"
+    }
+  ]
+}

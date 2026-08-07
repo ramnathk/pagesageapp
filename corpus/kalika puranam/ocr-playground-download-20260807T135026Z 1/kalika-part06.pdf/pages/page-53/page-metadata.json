@@ -1,0 +1,496 @@
+{
+  "index": 52,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.955023725319885,
+    "minimumPageConfidenceScore": 0.1323300406344154
+  },
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 68,
+      "bottomRightX": 73,
+      "bottomRightY": 88,
+      "content": "416",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995997362752547,
+        "minimumContentConfidenceScore": 0.9995997362752547,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 616,
+      "topLeftY": 51,
+      "bottomRightX": 715,
+      "bottomRightY": 76,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958047061033153,
+        "minimumContentConfidenceScore": 0.9958047061033153,
+        "blockTypeConfidenceScore": 0.9993290882168258
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 104,
+      "bottomRightX": 371,
+      "bottomRightY": 206,
+      "content": "With a view to achieve success in acquiring wealth the worship (of the Goddess) is to be performed on a place prepared for sacrifice, or in a blazing fire, or in the water, or in the rays of the sun, or on a purified idol, or on śālagrāma stone, or on a śivallāga or on any piece of stone. 184-185a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9900746082549,
+        "minimumContentConfidenceScore": 0.7609805395912466,
+        "blockTypeConfidenceScore": 0.99995911288632
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 206,
+      "bottomRightX": 340,
+      "bottomRightY": 230,
+      "content": "सर्वत्र मण्डलन्यासं कुर्विकाप्रमानसः ॥१८५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8503160696556107,
+        "minimumContentConfidenceScore": 0.6145039968133131,
+        "blockTypeConfidenceScore": 0.9944474781162791
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 230,
+      "bottomRightX": 298,
+      "bottomRightY": 255,
+      "content": "योगपीठस्य बीजेन स्वण्डिलादिषु सात्रकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.83019238122092,
+        "minimumContentConfidenceScore": 0.6892089472108809,
+        "blockTypeConfidenceScore": 0.9999521993597025
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 253,
+      "bottomRightX": 371,
+      "bottomRightY": 311,
+      "content": "Everywhere in sacrificial places etc. the adept should, with his mind concentrated, draw a maṇḍala by uttering the bṭja of the Yogapīṭha. 185b-186a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9724191159152236,
+        "minimumContentConfidenceScore": 0.5171161422607546,
+        "blockTypeConfidenceScore": 0.9999779467683537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 309,
+      "bottomRightX": 341,
+      "bottomRightY": 335,
+      "content": "वासुदेवस्य रुद्रस्य ब्रह्मणो मिहिरस्य च ॥१८६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9864831043029364,
+        "minimumContentConfidenceScore": 0.9702254116898428,
+        "blockTypeConfidenceScore": 0.9999858142961154
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 335,
+      "bottomRightX": 299,
+      "bottomRightY": 360,
+      "content": "कुर्वीत् सर्वत्र पूजासु प्रतिपत्तिमिमां बुधः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9268200277339448,
+        "minimumContentConfidenceScore": 0.7230046814788234,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 358,
+      "bottomRightX": 373,
+      "bottomRightY": 398,
+      "content": "The expert should follow this ritual procedure everywhere in worshipping Viṣṇu, Śiva, Brahmā and Sūrya. 186b-187a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969144414669452,
+        "minimumContentConfidenceScore": 0.9782440159117662,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 397,
+      "bottomRightX": 342,
+      "bottomRightY": 423,
+      "content": "एवं यः पूजयेद् विष्णुममीभिः प्रतिपत्तिभिः ॥१८७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9921896362927839,
+        "minimumContentConfidenceScore": 0.9738207699938364,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 423,
+      "bottomRightX": 300,
+      "bottomRightY": 449,
+      "content": "चतुर्वर्गप्रदस्तस्य न चिराज्जायते हरिः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988774668086717,
+        "minimumContentConfidenceScore": 0.9741060550645753,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 447,
+      "bottomRightX": 375,
+      "bottomRightY": 512,
+      "content": "Viṣṇu within a very short time grants to any one the four-fold aim of life, whoever worships him with these rituals. 187b-88a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996500211683544,
+        "minimumContentConfidenceScore": 0.9252066949383577,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 511,
+      "bottomRightX": 345,
+      "bottomRightY": 535,
+      "content": "शिवो वा मिहिरो वापि येऽप्ये लम्बोदरादयः ॥१८७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.968506127832408,
+        "minimumContentConfidenceScore": 0.9196851740073622,
+        "blockTypeConfidenceScore": 0.9997926188503564
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 535,
+      "bottomRightX": 303,
+      "bottomRightY": 562,
+      "content": "प्रसीदन्ति सुराः सर्वे पूजाया विधिनामुना।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.961356284351577,
+        "minimumContentConfidenceScore": 0.8668057530498398,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 560,
+      "bottomRightX": 345,
+      "bottomRightY": 584,
+      "content": "विशेषतो महादेवो महामाया जगन्मयी ॥१८८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9788555524077646,
+        "minimumContentConfidenceScore": 0.9475851020509717,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 584,
+      "bottomRightX": 304,
+      "bottomRightY": 611,
+      "content": "प्रतिपत्तिमिमां नित्यं स्पृहयत्येव पूजने।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9751989286592404,
+        "minimumContentConfidenceScore": 0.9277328248259307,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 611,
+      "bottomRightX": 379,
+      "bottomRightY": 700,
+      "content": "Śiva or Sūrya or any other gods like Gaṇeśa etc. all will be pleased when they are worshipped with this method; particularly the great Goddess Mahāmāyā, the embodiment of the world always longs for this ritual this procedure when she is being worshipped. 188b-190a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989115854296682,
+        "minimumContentConfidenceScore": 0.6532377923247001,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 699,
+      "bottomRightX": 349,
+      "bottomRightY": 725,
+      "content": "एवं यः कुरुते पूजां सम्यक् स फलभाग्भवेत् ॥१८०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9695754240529111,
+        "minimumContentConfidenceScore": 0.8406483901531098,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 725,
+      "bottomRightX": 318,
+      "bottomRightY": 750,
+      "content": "एतैर्विहीना या पूजा 'ततोऽल्पाल्पं फलं भवेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9493014181297929,
+        "minimumContentConfidenceScore": 0.818367943886356,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 750,
+      "bottomRightX": 382,
+      "bottomRightY": 824,
+      "content": "Everyone who performs the worship of the Goddess following this method will share the fruit of the worship fully, if however worship is performed without following this procedure its result will surely be less. 190b-191a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999032457850345,
+        "minimumContentConfidenceScore": 0.9978862475581635,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 824,
+      "bottomRightX": 352,
+      "bottomRightY": 849,
+      "content": "अङ्गहीनस्तु पुरुषो न सम्यग्याशिको यथा ॥१८१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9691209619556731,
+        "minimumContentConfidenceScore": 0.9286220163656632,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 848,
+      "bottomRightX": 317,
+      "bottomRightY": 873,
+      "content": "अगहीना तथा पूजा न सम्यक् फलभाग्भवेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9551475779842246,
+        "minimumContentConfidenceScore": 0.7520506592172053,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 873,
+      "bottomRightX": 285,
+      "bottomRightY": 898,
+      "content": "इदं रहस्यं परममिदं स्वस्त्ययनं परम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9621208374959531,
+        "minimumContentConfidenceScore": 0.8964460950761676,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 918,
+      "bottomRightX": 198,
+      "bottomRightY": 942,
+      "content": "1. ततोऽन्या फलदा भवेत् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9096615342575305,
+        "minimumContentConfidenceScore": 0.6327873420844098,
+        "blockTypeConfidenceScore": 0.4909321613034152
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 90,
+      "bottomRightX": 717,
+      "bottomRightY": 156,
+      "content": "Just like a bodily deformed person cannot be a proper performer of sacrifice, the same way the worship that is not full in its all aspects will not fully yield the result. 191b-192a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999445993106033,
+        "minimumContentConfidenceScore": 0.999328825639286,
+        "blockTypeConfidenceScore": 0.9995279157584224
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 159,
+      "bottomRightX": 690,
+      "bottomRightY": 187,
+      "content": "मन्त्रवेदमयं शुद्धं सर्वपापप्रणाशनम् ॥१८२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9628594000169719,
+        "minimumContentConfidenceScore": 0.8769866750108167,
+        "blockTypeConfidenceScore": 0.9995155298562198
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 187,
+      "bottomRightX": 720,
+      "bottomRightY": 252,
+      "content": "This is the most secret one, this is the most excellent way to bliss, it consists of the mantras and the Vedas, it is pure and allayer of all evils. 192b",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9907917921066595,
+        "minimumContentConfidenceScore": 0.7254990642034639,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 251,
+      "bottomRightX": 577,
+      "bottomRightY": 277,
+      "content": "यः श्रावयेद् ब्राह्मणसन्निधाने",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891132421584522,
+        "minimumContentConfidenceScore": 0.9802954768076912,
+        "blockTypeConfidenceScore": 0.9986552227172855
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 277,
+      "bottomRightX": 625,
+      "bottomRightY": 304,
+      "content": "श्राद्धं भू यज्ञे सुरपूजनेषु।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6396976875619883,
+        "minimumContentConfidenceScore": 0.19300384630251566,
+        "blockTypeConfidenceScore": 0.9999434979901243
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 304,
+      "bottomRightX": 601,
+      "bottomRightY": 329,
+      "content": "सम्यक् फलं तस्य लभेत् स कर्मणो",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957888457122871,
+        "minimumContentConfidenceScore": 0.9937995102241682,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 329,
+      "bottomRightX": 693,
+      "bottomRightY": 355,
+      "content": "विनापि पूजां तदनन्तमद्भूते ॥१८३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9431798215194922,
+        "minimumContentConfidenceScore": 0.797870243121593,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 355,
+      "bottomRightX": 724,
+      "bottomRightY": 491,
+      "content": "Whoever causes it hear in the company of brāhmaṇas during the offerings to deals, or during the period of any sacrifice, or ceremonies in worshipping gods, he will surely obtain the fruits of that particular performance, and enjoy the result of the worship even without accomplishing the worship. 193",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999271740045692,
+        "minimumContentConfidenceScore": 0.9886196783783032,
+        "blockTypeConfidenceScore": 0.9999854566779314
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 491,
+      "bottomRightX": 697,
+      "bottomRightY": 516,
+      "content": "इति श्रीकालिकापुराणे उत्तरतन्त्रे 'सप्तपञ्चाशोऽध्यायः ॥५७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9007359003454267,
+        "minimumContentConfidenceScore": 0.711873085198779,
+        "blockTypeConfidenceScore": 0.9993641845678481
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 517,
+      "bottomRightX": 694,
+      "bottomRightY": 540,
+      "content": "Here ends the fifty-seventh chapter of the holy",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999814637600942,
+        "minimumContentConfidenceScore": 0.999938849977895,
+        "blockTypeConfidenceScore": 0.9996681123090606
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 540,
+      "bottomRightX": 672,
+      "bottomRightY": 562,
+      "content": "Kālikā-purāṇa being the Uttaratantra,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9502974188906239,
+        "minimumContentConfidenceScore": 0.8053458136249895,
+        "blockTypeConfidenceScore": 0.999869363679742
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 563,
+      "bottomRightX": 658,
+      "bottomRightY": 584,
+      "content": "called the worship of Mahāmāyā.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999035524639621,
+        "minimumContentConfidenceScore": 0.9995257493084242,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 915,
+      "bottomRightX": 544,
+      "bottomRightY": 940,
+      "content": "1. एकोनवप्लितमोऽध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9225433712964679,
+        "minimumContentConfidenceScore": 0.7731660505054434,
+        "blockTypeConfidenceScore": 0.9914562237885466
+      },
+      "type": "references"
+    }
+  ]
+}

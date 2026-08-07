@@ -1,0 +1,548 @@
+{
+  "index": 31,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1023,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.958784465872843,
+    "minimumPageConfidenceScore": 0.15564728049137397
+  },
+  "blocks": [
+    {
+      "topLeftX": 58,
+      "topLeftY": 38,
+      "bottomRightX": 89,
+      "bottomRightY": 56,
+      "content": "114",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999727018181879,
+        "minimumContentConfidenceScore": 0.9999727018181879,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 645,
+      "topLeftY": 35,
+      "bottomRightX": 748,
+      "bottomRightY": 58,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975238574707744,
+        "minimumContentConfidenceScore": 0.9975238574707744,
+        "blockTypeConfidenceScore": 0.9999966988368763
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 84,
+      "bottomRightX": 307,
+      "bottomRightY": 114,
+      "content": "निभिच पश्चिमं सानुं चन्द्रभागस्य सा नदी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8510457023217056,
+        "minimumContentConfidenceScore": 0.6057930077081045,
+        "blockTypeConfidenceScore": 0.9995842517035216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 116,
+      "bottomRightX": 343,
+      "bottomRightY": 142,
+      "content": "यथा हिमवतो मंगा तथा गच्छति सागरम् ॥ १६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9756023221027844,
+        "minimumContentConfidenceScore": 0.8093583848604439,
+        "blockTypeConfidenceScore": 0.9997288723861463
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 144,
+      "bottomRightX": 394,
+      "bottomRightY": 210,
+      "content": "Like Gaṅgā from the Himalayas that river after breaking the western ridge of the mountain Candrabhāga was flowing to the sea. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9726537452656756,
+        "minimumContentConfidenceScore": 0.622151278440408,
+        "blockTypeConfidenceScore": 0.9999818805158571
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 206,
+      "topLeftY": 219,
+      "bottomRightX": 265,
+      "bottomRightY": 245,
+      "content": "# ऋषय ऊचुः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8929184446047363,
+        "minimumContentConfidenceScore": 0.8268815707728778,
+        "blockTypeConfidenceScore": 0.5305389199407733
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 247,
+      "bottomRightX": 304,
+      "bottomRightY": 272,
+      "content": "चन्द्रभागा कथं सिन्धुस्तत्रोत्पन्ना महागिरौ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9411541497132208,
+        "minimumContentConfidenceScore": 0.7572640194362389,
+        "blockTypeConfidenceScore": 0.9999086940219724
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 272,
+      "bottomRightX": 327,
+      "bottomRightY": 300,
+      "content": "कीदृक् सरस्तद्विप्रेन्द्र वृहल्लोहितसंज्ञकम् ॥ १७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9677841861361691,
+        "minimumContentConfidenceScore": 0.9230574880244292,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 306,
+      "bottomRightX": 158,
+      "bottomRightY": 328,
+      "content": "The sages said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9628572170924297,
+        "minimumContentConfidenceScore": 0.8515957351165917,
+        "blockTypeConfidenceScore": 0.7534299050413401
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 331,
+      "bottomRightX": 391,
+      "bottomRightY": 398,
+      "content": "O great vipra ! how the river Candrabhāgā had originated from that mountain ? How the lake Vṛhallohita looks like. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9768025261565559,
+        "minimumContentConfidenceScore": 0.71837999809906,
+        "blockTypeConfidenceScore": 0.9999865295319578
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 408,
+      "bottomRightX": 285,
+      "bottomRightY": 437,
+      "content": "कथं स पर्वतश्रेष्ठश्चन्द्रभागाह्नयोऽभवत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9483143159863054,
+        "minimumContentConfidenceScore": 0.8553531879030185,
+        "blockTypeConfidenceScore": 0.9999276451983223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 437,
+      "bottomRightX": 339,
+      "bottomRightY": 464,
+      "content": "चन्द्रभागाह्नया कस्मान्नदी जाता वृषोदका ॥ १८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9634082134125809,
+        "minimumContentConfidenceScore": 0.876898457417797,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 473,
+      "bottomRightX": 391,
+      "bottomRightY": 543,
+      "content": "Why that mountain is named Candrabhāga ? What is the reason behind for calling that river with huge volume of water Candrabhāgā ? 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992721336868363,
+        "minimumContentConfidenceScore": 0.98792845929283,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 550,
+      "bottomRightX": 296,
+      "bottomRightY": 579,
+      "content": "एतन्नः श्रोष्यमाणानां जायते कौतुकं महत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9632132711151171,
+        "minimumContentConfidenceScore": 0.808173927027107,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 579,
+      "bottomRightX": 348,
+      "bottomRightY": 604,
+      "content": "माहात्म्यं चन्द्रभागायाः कासारस्य गिरेस्तथा ॥ १९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9874546522411201,
+        "minimumContentConfidenceScore": 0.9391370822233429,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 610,
+      "bottomRightX": 387,
+      "bottomRightY": 678,
+      "content": "We are very eager to hear those glorious legends of the mountain Candrabhāga, the river Candrabhāgā and the lake Vṛhallohita. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999061226169466,
+        "minimumContentConfidenceScore": 0.9992745782528147,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 190,
+      "topLeftY": 686,
+      "bottomRightX": 269,
+      "bottomRightY": 711,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939852373022711,
+        "minimumContentConfidenceScore": 0.990549446909518,
+        "blockTypeConfidenceScore": 0.9923237703550674
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 718,
+      "bottomRightX": 291,
+      "bottomRightY": 747,
+      "content": "श्रूयताञ्चन्द्रभागाया उत्पत्तिर्मुनिसत्तमाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8061936864708437,
+        "minimumContentConfidenceScore": 0.5684328864811857,
+        "blockTypeConfidenceScore": 0.9999247845974613
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 748,
+      "bottomRightX": 348,
+      "bottomRightY": 775,
+      "content": "युष्माभिश्चन्द्रभागस्य माहात्म्यं नामकारणम् ॥ २० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959942089468509,
+        "minimumContentConfidenceScore": 0.9853006831919949,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 778,
+      "bottomRightX": 165,
+      "bottomRightY": 802,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9689031478887792,
+        "minimumContentConfidenceScore": 0.9069796456479642,
+        "blockTypeConfidenceScore": 0.9977883247068593
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 805,
+      "bottomRightX": 389,
+      "bottomRightY": 876,
+      "content": "O great sages ! hear the legends relating to the emergence of the river Candrabhāgā, the glory of the mountain Candrabhāga, and the reason why it is so named. 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997252564464966,
+        "minimumContentConfidenceScore": 0.9946133199166404,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 927,
+      "bottomRightX": 153,
+      "bottomRightY": 951,
+      "content": "1. द्विजसत्तमाः M,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9155410534950686,
+        "minimumContentConfidenceScore": 0.7950914953250733,
+        "blockTypeConfidenceScore": 0.644185882738018
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 77,
+      "bottomRightX": 648,
+      "bottomRightY": 103,
+      "content": "हिमवद्गिरिसंसक्तः शतयोजनविस्तृतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847551634146628,
+        "minimumContentConfidenceScore": 0.9589302438462808,
+        "blockTypeConfidenceScore": 0.9991694440145275
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 103,
+      "bottomRightX": 686,
+      "bottomRightY": 130,
+      "content": "योजनत्रिशदायामः कुन्देन्दुधवलो गिरिः ॥ २१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9415239981090214,
+        "minimumContentConfidenceScore": 0.7747252226308787,
+        "blockTypeConfidenceScore": 0.9998842611792573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 132,
+      "bottomRightX": 751,
+      "bottomRightY": 220,
+      "content": "There is a mountain linked with the Himalayas, one hundred Yojanas (1333 kilo meters) in length and thirty Yojanas (400 kilo meters) in breadth, which is as white as the kuṇḍa flower and the moon. 21",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931433644462833,
+        "minimumContentConfidenceScore": 0.7723740679104671,
+        "blockTypeConfidenceScore": 0.9999892712787918
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 226,
+      "bottomRightX": 695,
+      "bottomRightY": 255,
+      "content": "तस्मिन् गिरौ पुरा वेधाश्चन्द्रं शुद्धं सुषानिधिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8905116920210953,
+        "minimumContentConfidenceScore": 0.44706537309872724,
+        "blockTypeConfidenceScore": 0.9999445707518435
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 255,
+      "bottomRightX": 695,
+      "bottomRightY": 280,
+      "content": "विभज्य कल्पयामास देवान्नं स पितामहः ॥ २२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9800103873229162,
+        "minimumContentConfidenceScore": 0.8862820378837146,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 280,
+      "bottomRightX": 669,
+      "bottomRightY": 307,
+      "content": "पित्रयेञ्च तथा तस्य तिथिवृद्धिस्वयात्मकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8683637866359442,
+        "minimumContentConfidenceScore": 0.7286021688042593,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 308,
+      "bottomRightX": 685,
+      "bottomRightY": 335,
+      "content": "कल्पयामास जगतां हिताय कमलासनः ॥ २३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951902159802865,
+        "minimumContentConfidenceScore": 0.9717249084782229,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 342,
+      "bottomRightX": 751,
+      "bottomRightY": 457,
+      "content": "Brahmā, the progenitor, with the lotus seat, in the past for the welfare of the world divided the pure Candra (moon) on that mountain, into two parts i.e. eatable by the gods and eatable by the pīṭṭs. It is for this reason the moon grows and wanes by the digits. 22-23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9857929624540455,
+        "minimumContentConfidenceScore": 0.39767442185161017,
+        "blockTypeConfidenceScore": 0.9999750858798929
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 457,
+      "bottomRightX": 680,
+      "bottomRightY": 484,
+      "content": "विभक्तश्चन्द्रमास्तस्मिन् जीमूते द्विजसत्तमाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9499720919916173,
+        "minimumContentConfidenceScore": 0.8107749027850372,
+        "blockTypeConfidenceScore": 0.9998489846428079
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 484,
+      "bottomRightX": 717,
+      "bottomRightY": 513,
+      "content": "अतो देवाश्चन्द्रभागं नाम्ना चक्रुः पुरा गिरिम् ॥ २४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940270983924346,
+        "minimumContentConfidenceScore": 0.9626257292291768,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 520,
+      "bottomRightX": 751,
+      "bottomRightY": 613,
+      "content": "O superior most of the twice-born ones ! since Candra (moon) was divided on that mountain in the past the gods named it Candrabhāga (the place where the moon is divided). 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989028575535416,
+        "minimumContentConfidenceScore": 0.9700169918797522,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 562,
+      "topLeftY": 616,
+      "bottomRightX": 621,
+      "bottomRightY": 640,
+      "content": "# ऋषय ऊचः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9734732447343326,
+        "minimumContentConfidenceScore": 0.9215634258755664,
+        "blockTypeConfidenceScore": 0.9929785122936243
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 642,
+      "bottomRightX": 646,
+      "bottomRightY": 671,
+      "content": "यज्ञभागेषु तिष्ठत्सु तथा क्षीरोदवेऽमूते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9582961471333047,
+        "minimumContentConfidenceScore": 0.894345724596477,
+        "blockTypeConfidenceScore": 0.99992609570002
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 671,
+      "bottomRightX": 681,
+      "bottomRightY": 695,
+      "content": "किमर्थमकरोच्चन्द्रं देवान्नं कमलासनः ॥ २५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9822219992611085,
+        "minimumContentConfidenceScore": 0.9282641223020978,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 709,
+      "bottomRightX": 518,
+      "bottomRightY": 729,
+      "content": "The sages said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999458299559117,
+        "minimumContentConfidenceScore": 0.9997945254124386,
+        "blockTypeConfidenceScore": 0.9986609294115328
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 732,
+      "bottomRightX": 751,
+      "bottomRightY": 803,
+      "content": "While there are appropriate shares of the sacrifice for the gods and also the nectar for them that arose from the ocean, why Brahmā caused the moon to be the food of the gods ? 25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999256258549732,
+        "minimumContentConfidenceScore": 0.9993306113585311,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 830,
+      "bottomRightX": 519,
+      "bottomRightY": 853,
+      "content": "1. पित्रन्त्यं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8715269717025839,
+        "minimumContentConfidenceScore": 0.6152062038683503,
+        "blockTypeConfidenceScore": 0.9298464617665708
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 857,
+      "bottomRightX": 751,
+      "bottomRightY": 928,
+      "content": "2. Pīṭṭs=ancestors or fore-fathers; the term is also used to mean the progenitors of mankind, who are stated to reside in bhuva-loka or the region of air.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943387701503376,
+        "minimumContentConfidenceScore": 0.8756166391438346,
+        "blockTypeConfidenceScore": 0.9986876804841658
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 928,
+      "bottomRightX": 595,
+      "bottomRightY": 953,
+      "content": "3. यस्मात् तस्मिन् श्रीमूतसत्तये M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9900738789003055,
+        "minimumContentConfidenceScore": 0.970320627371448,
+        "blockTypeConfidenceScore": 0.9997922613694614
+      },
+      "type": "references"
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "index": 21,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1023,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9605056264067913,
+    "minimumPageConfidenceScore": 0.23166185503642225
+  },
+  "blocks": [
+    {
+      "topLeftX": 42,
+      "topLeftY": 61,
+      "bottomRightX": 198,
+      "bottomRightY": 83,
+      "content": "Chapter Forty Three",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998658904999531,
+        "minimumContentConfidenceScore": 0.9997883291171503,
+        "blockTypeConfidenceScore": 0.9972620859954516
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 686,
+      "topLeftY": 73,
+      "bottomRightX": 714,
+      "bottomRightY": 91,
+      "content": "291",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999895096921129,
+        "minimumContentConfidenceScore": 0.9999895096921129,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 105,
+      "bottomRightX": 284,
+      "bottomRightY": 136,
+      "content": "मा निषेधय मां यास्ये तपसेऽद्य तपोवनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9410945055224601,
+        "minimumContentConfidenceScore": 0.8577275482369359,
+        "blockTypeConfidenceScore": 0.9991063719942567
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 134,
+      "bottomRightX": 321,
+      "bottomRightY": 164,
+      "content": "प्रच्छन्नमपि यास्यामि नानुजाताप्यहं त्वया ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9739868827108339,
+        "minimumContentConfidenceScore": 0.9521676910713301,
+        "blockTypeConfidenceScore": 0.9999246654044206
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 159,
+      "bottomRightX": 366,
+      "bottomRightY": 233,
+      "content": "(O mother!) do not check me; I will go to the penance-grove to day itself for practising penance. Even if you do not allow me I will go secretly in disguise. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988566429177198,
+        "minimumContentConfidenceScore": 0.7688999237624671,
+        "blockTypeConfidenceScore": 0.9995803210984381
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 230,
+      "bottomRightX": 233,
+      "bottomRightY": 253,
+      "content": "# मेनकोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8602651077193725,
+        "minimumContentConfidenceScore": 0.7981858854615536,
+        "blockTypeConfidenceScore": 0.5892937643453986
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 253,
+      "bottomRightX": 264,
+      "bottomRightY": 282,
+      "content": "गृहेषु देवाः सततं ब्रह्मविष्णुशिवादयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9701120521663125,
+        "minimumContentConfidenceScore": 0.8740445642927812,
+        "blockTypeConfidenceScore": 0.9987612828532979
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 279,
+      "bottomRightX": 320,
+      "bottomRightY": 309,
+      "content": "तस्माद् गृहे पुत्रि देवानर्चय त्वं यथेप्सितान् ॥२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9228901226101492,
+        "minimumContentConfidenceScore": 0.6460775075937284,
+        "blockTypeConfidenceScore": 0.9999877215940446
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 305,
+      "bottomRightX": 130,
+      "bottomRightY": 326,
+      "content": "Menakā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954388243238065,
+        "minimumContentConfidenceScore": 0.9925550998118333,
+        "blockTypeConfidenceScore": 0.4963318607664668
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 328,
+      "bottomRightX": 362,
+      "bottomRightY": 388,
+      "content": "O my daughter! the gods Brahmā, Viṣṇu, Siva and others are at your home; therefore, propitiate those gods here if you so desire. 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940532370850947,
+        "minimumContentConfidenceScore": 0.891885053356554,
+        "blockTypeConfidenceScore": 0.9999530337451736
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 387,
+      "bottomRightX": 291,
+      "bottomRightY": 418,
+      "content": "स्त्रीणां तपोवनगतिनं श्रुता स्वामिना विना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.974934543242051,
+        "minimumContentConfidenceScore": 0.8854072698315198,
+        "blockTypeConfidenceScore": 0.9995942570688551
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 415,
+      "bottomRightX": 306,
+      "bottomRightY": 445,
+      "content": "तस्मान्न युज्यते पुत्रि तपोयात्रा वनं प्रति ॥२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9803815397033617,
+        "minimumContentConfidenceScore": 0.9296174353988494,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 441,
+      "bottomRightX": 361,
+      "bottomRightY": 526,
+      "content": "The living in the forest by a woman, except with her husband, has not been enjoined; hence, O daughter of mine! it is not proper for you to proceed to the forest for practising austerity. 21",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999855384582522,
+        "minimumContentConfidenceScore": 0.9985721262665905,
+        "blockTypeConfidenceScore": 0.9998984440011163
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 528,
+      "bottomRightX": 248,
+      "bottomRightY": 552,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9049255977776753,
+        "minimumContentConfidenceScore": 0.7158996660500779,
+        "blockTypeConfidenceScore": 0.997796870011766
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 551,
+      "bottomRightX": 269,
+      "bottomRightY": 581,
+      "content": "यतो निरस्ता तपसे वनं गन्तुं च मेनया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955320050101062,
+        "minimumContentConfidenceScore": 0.9836906636262895,
+        "blockTypeConfidenceScore": 0.9998781829478556
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 578,
+      "bottomRightX": 298,
+      "bottomRightY": 608,
+      "content": "उमेति तेन सोमेति नाम प्राप तदा सती ॥२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971118485952153,
+        "minimumContentConfidenceScore": 0.9856692342748556,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 601,
+      "bottomRightX": 148,
+      "bottomRightY": 623,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9708206892353655,
+        "minimumContentConfidenceScore": 0.9128392561552426,
+        "blockTypeConfidenceScore": 0.9992597817877922
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 625,
+      "bottomRightX": 357,
+      "bottomRightY": 710,
+      "content": "Sat! was called by the name Umā because she was prevented from going to the forest for austerity by (her mother) Menā with the words U-mā, (U=O, mā=do not) (O my daughter! do not go). 22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932229148596758,
+        "minimumContentConfidenceScore": 0.9171645512911261,
+        "blockTypeConfidenceScore": 0.9999893904859
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 708,
+      "bottomRightX": 253,
+      "bottomRightY": 735,
+      "content": "अवज्ञाय तदा मातुर्वचनं हिमवत्सुता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9825111464860429,
+        "minimumContentConfidenceScore": 0.9521598302612604,
+        "blockTypeConfidenceScore": 0.9997938104494132
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 734,
+      "bottomRightX": 298,
+      "bottomRightY": 763,
+      "content": "सखीभ्यां ज्ञापयामास पितरं तपसोद्यमम् ॥२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.907789483414178,
+        "minimumContentConfidenceScore": 0.6184369692358166,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 760,
+      "bottomRightX": 356,
+      "bottomRightY": 828,
+      "content": "The daughter of Himālaya then ignored the words of restrain by her mother, and got her father informed of her resolve for austerity by her two friends. 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988207436153945,
+        "minimumContentConfidenceScore": 0.9824022316493402,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 828,
+      "bottomRightX": 276,
+      "bottomRightY": 856,
+      "content": "स तु ज्ञात्वा गिरिपतिस्तपसे चरितोद्यमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944456823644138,
+        "minimumContentConfidenceScore": 0.9832902687285714,
+        "blockTypeConfidenceScore": 0.999957563295601
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 855,
+      "bottomRightX": 284,
+      "bottomRightY": 883,
+      "content": "दुहितुरचानुमेने च नातिहृष्टमना इव ॥२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.952899364801634,
+        "minimumContentConfidenceScore": 0.7890697950694846,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 37,
+      "topLeftY": 881,
+      "bottomRightX": 354,
+      "bottomRightY": 952,
+      "content": "The lord of the mountains coming to know of the determination of his daughter for undergoing penance reluctantly approved of it as if not so pleased. 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997933794113498,
+        "minimumContentConfidenceScore": 0.9960634122962134,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 110,
+      "bottomRightX": 629,
+      "bottomRightY": 134,
+      "content": "सानुजाप्य तदा तातं यत्र दग्धो मनोभवः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9787823448918204,
+        "minimumContentConfidenceScore": 0.9168705647465462,
+        "blockTypeConfidenceScore": 0.9953036181917225
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 134,
+      "bottomRightX": 640,
+      "bottomRightY": 160,
+      "content": "शम्भुना प्रययौ तत्र गङ्गावतरणं प्रति ॥२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9762720690252951,
+        "minimumContentConfidenceScore": 0.9205048053058698,
+        "blockTypeConfidenceScore": 0.9999843838268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 159,
+      "bottomRightX": 712,
+      "bottomRightY": 226,
+      "content": "She having informed her father proceeded to Gaṅgāvataraṇa, the place where Manobhava (Cupid) was burnt by Sambhu). 25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9817063057679581,
+        "minimumContentConfidenceScore": 0.7252808894653796,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 224,
+      "bottomRightX": 619,
+      "bottomRightY": 248,
+      "content": "गङ्गावतरणं नाप प्रस्थो हिमवतः स च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9692644982658681,
+        "minimumContentConfidenceScore": 0.8282747303979148,
+        "blockTypeConfidenceScore": 0.9999605432821229
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 246,
+      "bottomRightX": 667,
+      "bottomRightY": 270,
+      "content": "हरशून्योऽथ ददृशे कास्या तच्चिन्तया तदा ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9411163838406225,
+        "minimumContentConfidenceScore": 0.79317922437979,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 270,
+      "bottomRightX": 710,
+      "bottomRightY": 334,
+      "content": "Kālt with her mind deeply engrossed in Hara after she had arrived at Gaṅgāvataraṇa observed that place on the slope of the Himālayas without Hara. 26",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952660638565767,
+        "minimumContentConfidenceScore": 0.9087091306687479,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 333,
+      "bottomRightX": 640,
+      "bottomRightY": 359,
+      "content": "यत्र स्थित्वा पुरा शम्भुध्यानिवानभवद् भृशम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9622944197855183,
+        "minimumContentConfidenceScore": 0.8731923153861224,
+        "blockTypeConfidenceScore": 0.9999799732399826
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 358,
+      "bottomRightX": 660,
+      "bottomRightY": 385,
+      "content": "तत्र क्षणं तु सा स्थित्वा बभूव विरहादिता ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.971463654728176,
+        "minimumContentConfidenceScore": 0.7907206671384271,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 384,
+      "bottomRightX": 708,
+      "bottomRightY": 440,
+      "content": "She staying at the place for a moment where Sambhu was meditating upon in the past, felt extreme pang of separation. 27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996372153868063,
+        "minimumContentConfidenceScore": 0.9967700331903261,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 439,
+      "bottomRightX": 622,
+      "bottomRightY": 466,
+      "content": "हा हरेति क्षणं तत्र रोदमाना गिरेः सुता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9431489705144827,
+        "minimumContentConfidenceScore": 0.7541717765310578,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 465,
+      "bottomRightX": 660,
+      "bottomRightY": 492,
+      "content": "विललापातिदुःखार्तां चिन्ताशोकसमन्विता ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9445018964301295,
+        "minimumContentConfidenceScore": 0.8501138503725424,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 491,
+      "bottomRightX": 710,
+      "bottomRightY": 548,
+      "content": "The daughter of the mountain staying at that place for a while started crying loudly; grieved by sorrow and anxiety she kept on weeping pitifully. 28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964423300889196,
+        "minimumContentConfidenceScore": 0.9156394903353396,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 546,
+      "bottomRightX": 648,
+      "bottomRightY": 571,
+      "content": "क्षणं विलप्य सा काली स्मृत्वा पूर्वोद्भवं तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9803350677526315,
+        "minimumContentConfidenceScore": 0.8918288239544433,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 570,
+      "bottomRightX": 638,
+      "bottomRightY": 596,
+      "content": "हार्दं हरस्य सा मोहमवाप कमलेश्वणा ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.914335168122074,
+        "minimumContentConfidenceScore": 0.7615913709912446,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 595,
+      "bottomRightX": 708,
+      "bottomRightY": 636,
+      "content": "The lotus-eyed Sat! lamenting for a moment shooned recollecting affection of Hara, developed in the past. 29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965789731559705,
+        "minimumContentConfidenceScore": 0.9453646443335025,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 635,
+      "bottomRightX": 644,
+      "bottomRightY": 660,
+      "content": "ततश्चिरेण सा मोहं धैर्यात् संस्तभ्य भामिनी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9827492870238694,
+        "minimumContentConfidenceScore": 0.9618672783665542,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 659,
+      "bottomRightX": 643,
+      "bottomRightY": 686,
+      "content": "नियमायाभवत्तत्र दीक्षिता हिमवत्सुता ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9614156281670122,
+        "minimumContentConfidenceScore": 0.9143178871817412,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 685,
+      "bottomRightX": 710,
+      "bottomRightY": 763,
+      "content": "The daughter of Himālaya after long time had been able to overcome the bewilderment by her patience, the majestic one then got herself initiated and got herself ready for regulated austerity. 30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999464033619332,
+        "minimumContentConfidenceScore": 0.9995850854728681,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 762,
+      "bottomRightX": 617,
+      "bottomRightY": 788,
+      "content": "प्रथमं नियमस्तस्या बभूव फलभोजनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9920853221375203,
+        "minimumContentConfidenceScore": 0.9833054677241908,
+        "blockTypeConfidenceScore": 0.999609980179329
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 787,
+      "bottomRightX": 690,
+      "bottomRightY": 813,
+      "content": "चर्या पञ्चातपा चिन्ता शाम्भवी शाम्भवो जपः ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9395890547079654,
+        "minimumContentConfidenceScore": 0.7742165016226967,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 812,
+      "bottomRightX": 710,
+      "bottomRightY": 880,
+      "content": "Her first restrain was restricted to eating fruits alone to be followed by practising five-heat-austerity (pañcātapā)¹ while meditating upon Sambhu and repeating his name. 31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993006651740261,
+        "minimumContentConfidenceScore": 0.8323746736738418,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 905,
+      "bottomRightX": 713,
+      "bottomRightY": 945,
+      "content": "1. Pañcātapā : With five ātapas i.e. one who has four sets of fire on four directions and the sun above.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935909298255334,
+        "minimumContentConfidenceScore": 0.9004669665037948,
+        "blockTypeConfidenceScore": 0.9326433083462436
+      },
+      "type": "references"
+    }
+  ]
+}

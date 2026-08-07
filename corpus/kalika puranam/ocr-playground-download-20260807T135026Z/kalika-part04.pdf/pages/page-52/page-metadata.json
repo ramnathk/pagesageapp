@@ -1,0 +1,730 @@
+{
+  "index": 51,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1016,
+    "width": 761
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9548845155996971,
+    "minimumPageConfidenceScore": 0.16565051409659823
+  },
+  "blocks": [
+    {
+      "topLeftX": 37,
+      "topLeftY": 23,
+      "bottomRightX": 69,
+      "bottomRightY": 43,
+      "content": "228",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998047733059364,
+        "minimumContentConfidenceScore": 0.9998047733059364,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 614,
+      "topLeftY": 44,
+      "bottomRightX": 717,
+      "bottomRightY": 69,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952438790563554,
+        "minimumContentConfidenceScore": 0.9952438790563554,
+        "blockTypeConfidenceScore": 0.9999992847450957
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 68,
+      "bottomRightX": 144,
+      "bottomRightY": 93,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9385744141094894,
+        "minimumContentConfidenceScore": 0.9077915976751574,
+        "blockTypeConfidenceScore": 0.6077433072689872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 94,
+      "bottomRightX": 368,
+      "bottomRightY": 166,
+      "content": "O superior most ones of the twice-born ones ! O sages ! hear it from me, what you have wanted to know as to how Naraka (the son of a divine parents) had turned into a demon.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9846578926422298,
+        "minimumContentConfidenceScore": 0.7514500283213833,
+        "blockTypeConfidenceScore": 0.9999554177126959
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 351,
+      "topLeftY": 166,
+      "bottomRightX": 362,
+      "bottomRightY": 181,
+      "content": "6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997896398662023,
+        "minimumContentConfidenceScore": 0.9997896398662023,
+        "blockTypeConfidenceScore": 0.802658395746632
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 177,
+      "bottomRightX": 295,
+      "bottomRightY": 204,
+      "content": "रजस्वलाया गोत्राया गर्भं वीर्येण पोत्रिणः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8977599241788156,
+        "minimumContentConfidenceScore": 0.7489402879620707,
+        "blockTypeConfidenceScore": 0.9933405537223531
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 203,
+      "bottomRightX": 321,
+      "bottomRightY": 234,
+      "content": "यतो यातस्ततोभूतो देवपुत्रोऽपि सोऽसुरः ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9821751936889012,
+        "minimumContentConfidenceScore": 0.9337436269674338,
+        "blockTypeConfidenceScore": 0.9997534168000581
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 229,
+      "bottomRightX": 360,
+      "bottomRightY": 318,
+      "content": "Though Narak was the son of God, he turned into a demon because he was born from the semen of Viṣṇu discharged into the womb of Pṛthvī at a time when she was impure on account of her menstruation.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838816840046913,
+        "minimumContentConfidenceScore": 0.67357884663919,
+        "blockTypeConfidenceScore": 0.9999734170346474
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 347,
+      "topLeftY": 305,
+      "bottomRightX": 357,
+      "bottomRightY": 320,
+      "content": "7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997852309911813,
+        "minimumContentConfidenceScore": 0.9997852309911813,
+        "blockTypeConfidenceScore": 0.999987043127494
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 317,
+      "bottomRightX": 291,
+      "bottomRightY": 346,
+      "content": "गर्भसंस्थं महावीरं ज्ञात्वा ब्रह्मादयः सुराः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9915716255710265,
+        "minimumContentConfidenceScore": 0.9675112123175359,
+        "blockTypeConfidenceScore": 0.9999419484454297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 343,
+      "bottomRightX": 313,
+      "bottomRightY": 371,
+      "content": "वराहपुत्रं दुर्धर्षं महाबलपराक्रमम् ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9858268866571726,
+        "minimumContentConfidenceScore": 0.9574241844260621,
+        "blockTypeConfidenceScore": 0.999984503032491
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 367,
+      "bottomRightX": 299,
+      "bottomRightY": 397,
+      "content": "गर्भ एव तदा देवाः शक्त्या दधूरिचरं दृढम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9114604404126632,
+        "minimumContentConfidenceScore": 0.5088829404651528,
+        "blockTypeConfidenceScore": 0.9999905825550351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 394,
+      "bottomRightX": 337,
+      "bottomRightY": 422,
+      "content": "यथा कालेऽपि सम्प्राप्ते नो गर्भज्जायते स च ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9759982510990766,
+        "minimumContentConfidenceScore": 0.8172392847101065,
+        "blockTypeConfidenceScore": 0.9999685297375228
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 32,
+      "topLeftY": 416,
+      "bottomRightX": 353,
+      "bottomRightY": 550,
+      "content": "Brahmā and the other gods after they had learnt about the fact that an all powerful, invincible and mighty son of Varāha would be born, who in the form of embryo had been developing in the womb of Pṛthvī, delayed his birth, by their divine power to such an extent that even after the completion of the period of conception the mother could not deliver him.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960605421398159,
+        "minimumContentConfidenceScore": 0.8226021864425775,
+        "blockTypeConfidenceScore": 0.9994387202397225
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 326,
+      "topLeftY": 549,
+      "bottomRightX": 346,
+      "bottomRightY": 565,
+      "content": "8-9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990590458211437,
+        "minimumContentConfidenceScore": 0.9990590458211437,
+        "blockTypeConfidenceScore": 0.9999536768328715
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 563,
+      "bottomRightX": 259,
+      "bottomRightY": 591,
+      "content": "ततस्त्यक्तशरीरस्तु वराहस्तनयैः सह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9802078692741637,
+        "minimumContentConfidenceScore": 0.9516571274644093,
+        "blockTypeConfidenceScore": 0.9996866969655822
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 589,
+      "bottomRightX": 323,
+      "bottomRightY": 618,
+      "content": "अतीव शोकसन्तप्ता जगद्धाभ्यभवत् क्षितिः ॥ १० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744898306236358,
+        "minimumContentConfidenceScore": 0.8907617060093993,
+        "blockTypeConfidenceScore": 0.9999589936855495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 27,
+      "topLeftY": 613,
+      "bottomRightX": 344,
+      "bottomRightY": 659,
+      "content": "By that time Varāha, and all of his sons died and Pṛthvī, who provides shelters to all the people, plunged into grief.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976928792896864,
+        "minimumContentConfidenceScore": 0.9710889296927225,
+        "blockTypeConfidenceScore": 0.9997281575282617
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 653,
+      "bottomRightX": 270,
+      "bottomRightY": 681,
+      "content": "शोकाकुला सा व्यलपञ्चिरकालं मुहुर्मुहुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9509435307742216,
+        "minimumContentConfidenceScore": 0.8250122893730281,
+        "blockTypeConfidenceScore": 0.9998893860165551
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 679,
+      "bottomRightX": 306,
+      "bottomRightY": 708,
+      "content": "प्रकृतिस्था क्षितिभूता माधवेन प्रवोधिता ॥ ११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9495850609296488,
+        "minimumContentConfidenceScore": 0.82394470148535,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 24,
+      "topLeftY": 702,
+      "bottomRightX": 341,
+      "bottomRightY": 768,
+      "content": "In her extreme sorrow Pṛthvī started crying again and again for a long long time and came to her senses only when Mādhava consoled her.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952363746969926,
+        "minimumContentConfidenceScore": 0.8925522842885149,
+        "blockTypeConfidenceScore": 0.9999899865198352
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 324,
+      "topLeftY": 756,
+      "bottomRightX": 339,
+      "bottomRightY": 772,
+      "content": "11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995221991646277,
+        "minimumContentConfidenceScore": 0.9995221991646277,
+        "blockTypeConfidenceScore": 0.9999994498037452
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 768,
+      "bottomRightX": 280,
+      "bottomRightY": 796,
+      "content": "ततः कालेऽपि सम्प्राप्ते देवशक्त्या यदा धृतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940886529345956,
+        "minimumContentConfidenceScore": 0.9680097411414251,
+        "blockTypeConfidenceScore": 0.9999649536978265
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 794,
+      "bottomRightX": 319,
+      "bottomRightY": 824,
+      "content": "न गर्भः प्रसवं याति तदाभूत् पीडिता क्षितिः ॥ १२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9851036922064456,
+        "minimumContentConfidenceScore": 0.9263539318797991,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 18,
+      "topLeftY": 818,
+      "bottomRightX": 339,
+      "bottomRightY": 907,
+      "content": "The time rolled on but Pṛthvī did not give birth to her son, because the birth of the son had been obstructed by the gods by their divine power, and Pṛthvī suffered extremely due her hard pregnancy.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994191739652789,
+        "minimumContentConfidenceScore": 0.9932152966065413,
+        "blockTypeConfidenceScore": 0.9999196593968471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 321,
+      "topLeftY": 895,
+      "bottomRightX": 338,
+      "bottomRightY": 911,
+      "content": "12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999324129015863,
+        "minimumContentConfidenceScore": 0.9999324129015863,
+        "blockTypeConfidenceScore": 0.999995378377655
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 85,
+      "bottomRightX": 646,
+      "bottomRightY": 114,
+      "content": "कठोरगर्भा सा देवी गर्भभारं न चाशकत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903836737508886,
+        "minimumContentConfidenceScore": 0.9726253572329855,
+        "blockTypeConfidenceScore": 0.9997751026550465
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 111,
+      "bottomRightX": 673,
+      "bottomRightY": 140,
+      "content": "यदा वोढुं तदा देवं माधवं शरणं गता ॥ १३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.95150626841129,
+        "minimumContentConfidenceScore": 0.7685508098691817,
+        "blockTypeConfidenceScore": 0.9999868871505255
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 134,
+      "bottomRightX": 714,
+      "bottomRightY": 199,
+      "content": "At last Pṛthvī being unable to carry on the child any longer in her womb, whom she had been carrying for a long time, took refuge in Mādhava.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998759537232245,
+        "minimumContentConfidenceScore": 0.9985058018907571,
+        "blockTypeConfidenceScore": 0.9999644768920447
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 695,
+      "topLeftY": 191,
+      "bottomRightX": 710,
+      "bottomRightY": 206,
+      "content": "13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998381399822601,
+        "minimumContentConfidenceScore": 0.9998381399822601,
+        "blockTypeConfidenceScore": 0.999999009647442
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 199,
+      "bottomRightX": 641,
+      "bottomRightY": 228,
+      "content": "शरण्यं शरणं गत्वा माधवं जगतां पतिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9874151322146376,
+        "minimumContentConfidenceScore": 0.9220314826927687,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 226,
+      "bottomRightX": 681,
+      "bottomRightY": 255,
+      "content": "प्रणम्य सिरसा देवी वाक्यमेतदुवाच ह ॥ १४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9938845503299946,
+        "minimumContentConfidenceScore": 0.9770612255327334,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 249,
+      "bottomRightX": 710,
+      "bottomRightY": 322,
+      "content": "The goddess Pṛthvī surrendered herself completely to Mādhava, the Lord of the universe, the refuge of all, and saluted Him bowing her head, and thus she spoke.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996809411067924,
+        "minimumContentConfidenceScore": 0.9979821247818844,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 692,
+      "topLeftY": 307,
+      "bottomRightX": 708,
+      "bottomRightY": 322,
+      "content": "14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998492229817614,
+        "minimumContentConfidenceScore": 0.9998492229817614,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 522,
+      "topLeftY": 318,
+      "bottomRightX": 580,
+      "bottomRightY": 345,
+      "content": "पृथिव्युवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9168412018567114,
+        "minimumContentConfidenceScore": 0.9168412018567114,
+        "blockTypeConfidenceScore": 0.6373181659144487
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 343,
+      "bottomRightX": 627,
+      "bottomRightY": 371,
+      "content": "नमस्ते जगदव्यक्तरूप कारणकारण ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8989160470622816,
+        "minimumContentConfidenceScore": 0.7273945024556768,
+        "blockTypeConfidenceScore": 0.9999557753101334
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 369,
+      "bottomRightX": 670,
+      "bottomRightY": 401,
+      "content": "प्रधान पुरुषातीत स्थित्युत्पत्तिलयात्मक ॥ १५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.961302831330976,
+        "minimumContentConfidenceScore": 0.8610810413369765,
+        "blockTypeConfidenceScore": 0.9999796156266157
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 393,
+      "bottomRightX": 460,
+      "bottomRightY": 412,
+      "content": "Pṛthvī said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992500557577295,
+        "minimumContentConfidenceScore": 0.9979996354284046,
+        "blockTypeConfidenceScore": 0.9927004878413423
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 412,
+      "bottomRightX": 705,
+      "bottomRightY": 478,
+      "content": "O Lord ! thou art the unmanifested world, the cause of the causes, above puruva pradhāna, the embodiment of the creation, existence and destruction ; I salute thee.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908294452135517,
+        "minimumContentConfidenceScore": 0.8405119025678586,
+        "blockTypeConfidenceScore": 0.9999019003761905
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 689,
+      "topLeftY": 464,
+      "bottomRightX": 702,
+      "bottomRightY": 479,
+      "content": "15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99983468404583,
+        "minimumContentConfidenceScore": 0.99983468404583,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 468,
+      "bottomRightX": 632,
+      "bottomRightY": 498,
+      "content": "जगन्नियोजनपर स्वाहाभोगधरोत्तम ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9730380727474855,
+        "minimumContentConfidenceScore": 0.9502345278865167,
+        "blockTypeConfidenceScore": 0.9998860489022633
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 495,
+      "bottomRightX": 667,
+      "bottomRightY": 529,
+      "content": "जगदानन्दनन्दात्मन् भगवन् जगदीश्वर ॥ १६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964342463704504,
+        "minimumContentConfidenceScore": 0.9861926613190403,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 388,
+      "topLeftY": 518,
+      "bottomRightX": 705,
+      "bottomRightY": 607,
+      "content": "O Lord of the world ! Thou art the responsible for the going of the world process, the superior enjoyer of the offerings in the sacrifice, the joy of the world and the embodiment of joy ; I salute thee.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973019969292596,
+        "minimumContentConfidenceScore": 0.9310553527520373,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 683,
+      "topLeftY": 602,
+      "bottomRightX": 698,
+      "bottomRightY": 618,
+      "content": "16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999034498006232,
+        "minimumContentConfidenceScore": 0.9999034498006232,
+        "blockTypeConfidenceScore": 0.999999724901756
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 607,
+      "bottomRightX": 647,
+      "bottomRightY": 642,
+      "content": "नियोजको नियोज्यश्च विभ्राजन् विष्णुरव्यय ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9683932379068805,
+        "minimumContentConfidenceScore": 0.9193056466894187,
+        "blockTypeConfidenceScore": 0.9999656689032875
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 637,
+      "bottomRightX": 681,
+      "bottomRightY": 671,
+      "content": "नमस्तुभ्यं जगद्यात्स्रिलोकालय विश्वकृत् ॥ १७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.903745341335708,
+        "minimumContentConfidenceScore": 0.5955826522277439,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 384,
+      "topLeftY": 657,
+      "bottomRightX": 696,
+      "bottomRightY": 737,
+      "content": "O indeclinable ! Thou art the ruler and the ruled, the shining Viṣṇu the creator and the protector of the world, and the ultimate resort of the three worlds, I salute thee.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999417778207125,
+        "minimumContentConfidenceScore": 0.9936806007317804,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 727,
+      "bottomRightX": 630,
+      "bottomRightY": 758,
+      "content": "यः पालयति नित्यानि स्थापयत्येव तत्परः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918671415361037,
+        "minimumContentConfidenceScore": 0.9703376477612067,
+        "blockTypeConfidenceScore": 0.998518043769529
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 752,
+      "bottomRightX": 673,
+      "bottomRightY": 787,
+      "content": "त्वं त्वां नियमरूपेण नमामि जगदीश्वरः ॥ १८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9922338359864089,
+        "minimumContentConfidenceScore": 0.9466207360846962,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 382,
+      "topLeftY": 776,
+      "bottomRightX": 693,
+      "bottomRightY": 832,
+      "content": "O Lord of the world ! Thou doth protect the eternal ones and preserve others in a given way, I salute thee.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993059760739197,
+        "minimumContentConfidenceScore": 0.986090741364735,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 677,
+      "topLeftY": 815,
+      "bottomRightX": 692,
+      "bottomRightY": 830,
+      "content": "18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984229678471864,
+        "minimumContentConfidenceScore": 0.9984229678471864,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 823,
+      "bottomRightX": 635,
+      "bottomRightY": 855,
+      "content": "त्वं माधवः प्रवेकश्च कामः कामालयो लयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9750769837854992,
+        "minimumContentConfidenceScore": 0.8820369829903165,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 847,
+      "bottomRightX": 642,
+      "bottomRightY": 882,
+      "content": "प्रसूतिच्युतिहेत्वर्थ-त्राणकारणमीश्वरः ॥ १९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.986896438114592,
+        "minimumContentConfidenceScore": 0.9481896168509628,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 872,
+      "bottomRightX": 691,
+      "bottomRightY": 907,
+      "content": "O Lord ! Thou art Mādhava, the excellent one, Cupid",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999440246302983,
+        "minimumContentConfidenceScore": 0.9998772310246321,
+        "blockTypeConfidenceScore": 0.9999067870239174
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 376,
+      "topLeftY": 901,
+      "bottomRightX": 514,
+      "bottomRightY": 928,
+      "content": "1. यतो M. 2. परमेश्वरम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8853142010294262,
+        "minimumContentConfidenceScore": 0.35009163717812986,
+        "blockTypeConfidenceScore": 0.8817275087613775
+      },
+      "type": "footer"
+    }
+  ]
+}

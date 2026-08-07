@@ -1,0 +1,1276 @@
+{
+  "index": 64,
+  "dimensions": {
+    "dpi": 126,
+    "height": 1023,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9630765535931162,
+    "minimumPageConfidenceScore": 0.13573792091377967
+  },
+  "blocks": [
+    {
+      "topLeftX": 35,
+      "topLeftY": 36,
+      "bottomRightX": 127,
+      "bottomRightY": 57,
+      "content": "Śloka Index",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979694680539405,
+        "minimumContentConfidenceScore": 0.9959443004969705,
+        "blockTypeConfidenceScore": 0.9999918571938818
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 681,
+      "topLeftY": 63,
+      "bottomRightX": 708,
+      "bottomRightY": 82,
+      "content": "701",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999479082542545,
+        "minimumContentConfidenceScore": 0.9999479082542545,
+        "blockTypeConfidenceScore": 0.9999996698821269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 125,
+      "topLeftY": 92,
+      "bottomRightX": 272,
+      "bottomRightY": 147,
+      "content": "# श्लोकानुक्रमणिका",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.983457898281183,
+        "minimumContentConfidenceScore": 0.9706876574940025,
+        "blockTypeConfidenceScore": 0.9885966084748736
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 173,
+      "bottomRightX": 125,
+      "bottomRightY": 196,
+      "content": "अ",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9691258517245611,
+        "minimumContentConfidenceScore": 0.9691258517245611,
+        "blockTypeConfidenceScore": 0.6886627522570457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 201,
+      "bottomRightX": 188,
+      "bottomRightY": 225,
+      "content": "अ आ ई उ ऊ ऋ",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7607130775053653,
+        "minimumContentConfidenceScore": 0.23782324244318617,
+        "blockTypeConfidenceScore": 0.9885559492543373
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 228,
+      "bottomRightX": 188,
+      "bottomRightY": 252,
+      "content": "अइत्यन्तेन वलयोविन्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7950464708596825,
+        "minimumContentConfidenceScore": 0.717033642035087,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 255,
+      "bottomRightX": 188,
+      "bottomRightY": 279,
+      "content": "अकारादिशकारान्त झ ट",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8340447044196462,
+        "minimumContentConfidenceScore": 0.6765329467243751,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 282,
+      "bottomRightX": 188,
+      "bottomRightY": 306,
+      "content": "अकष्टकं मया युक्तम",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9123607224099309,
+        "minimumContentConfidenceScore": 0.8761360702680352,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 309,
+      "bottomRightX": 188,
+      "bottomRightY": 333,
+      "content": "अकार चात्युकारं च मकारं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9715260281251046,
+        "minimumContentConfidenceScore": 0.8901252278869628,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 336,
+      "bottomRightX": 188,
+      "bottomRightY": 360,
+      "content": "अकारश्च ककारश्च",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935072297923497,
+        "minimumContentConfidenceScore": 0.9934915544497195,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 363,
+      "bottomRightX": 188,
+      "bottomRightY": 387,
+      "content": "अकार्यदयात् च दीपतायं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8854707627406855,
+        "minimumContentConfidenceScore": 0.731427385608965,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 389,
+      "bottomRightX": 188,
+      "bottomRightY": 414,
+      "content": "अकार्य न मया कार्यं मनिपल्या",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9142018398254603,
+        "minimumContentConfidenceScore": 0.7965207931760929,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 416,
+      "bottomRightX": 188,
+      "bottomRightY": 440,
+      "content": "अकार्यात् सानुरागोऽथ",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8187830568336308,
+        "minimumContentConfidenceScore": 0.7221008570265547,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 442,
+      "bottomRightX": 188,
+      "bottomRightY": 467,
+      "content": "अकालभेन्नभेदे च कलहे",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9553779322035468,
+        "minimumContentConfidenceScore": 0.8794740391540156,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 469,
+      "bottomRightX": 188,
+      "bottomRightY": 494,
+      "content": "अकृतायां प्रतिष्ठायां",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9367327210972634,
+        "minimumContentConfidenceScore": 0.8798464304370297,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 496,
+      "bottomRightX": 188,
+      "bottomRightY": 519,
+      "content": "अक्षमाला तु कर्तव्या देवी",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9875759811163087,
+        "minimumContentConfidenceScore": 0.9809668825707679,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 521,
+      "bottomRightX": 188,
+      "bottomRightY": 546,
+      "content": "अक्षमाला च क्रमतो धते",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9813095302414548,
+        "minimumContentConfidenceScore": 0.9388371252775859,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 548,
+      "bottomRightX": 188,
+      "bottomRightY": 572,
+      "content": "अक्षमालां पञ्चशरान्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9774287438502773,
+        "minimumContentConfidenceScore": 0.9713302868883346,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 574,
+      "bottomRightX": 188,
+      "bottomRightY": 598,
+      "content": "अक्षम्यं ते वचो मेऽद्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9024536669370544,
+        "minimumContentConfidenceScore": 0.7666264237371818,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 600,
+      "bottomRightX": 188,
+      "bottomRightY": 625,
+      "content": "अक्षरं परमं ब्रह्मा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9651732760836623,
+        "minimumContentConfidenceScore": 0.9045660102878227,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 627,
+      "bottomRightX": 188,
+      "bottomRightY": 651,
+      "content": "अक्षयो योऽव्ययः साक्षी",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9787946376706095,
+        "minimumContentConfidenceScore": 0.9581594308799369,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 653,
+      "bottomRightX": 188,
+      "bottomRightY": 678,
+      "content": "अक्षसूत्रं बीजपूरं भुजगं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8892626953299104,
+        "minimumContentConfidenceScore": 0.7444256814226728,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 680,
+      "bottomRightX": 188,
+      "bottomRightY": 706,
+      "content": "अक्षौहिव्यस्तु सप्तास्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8921305332580447,
+        "minimumContentConfidenceScore": 0.8569893767235804,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 708,
+      "bottomRightX": 188,
+      "bottomRightY": 732,
+      "content": "अगदस्तानसम्भूतं संजातं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8946377290601033,
+        "minimumContentConfidenceScore": 0.7986825259698361,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 734,
+      "bottomRightX": 188,
+      "bottomRightY": 759,
+      "content": "अगदस्य नदस्योर्ध्वं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9764695062654919,
+        "minimumContentConfidenceScore": 0.9572296790532042,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 761,
+      "bottomRightX": 188,
+      "bottomRightY": 787,
+      "content": "अगम्यागमनं कूप",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9537182901222718,
+        "minimumContentConfidenceScore": 0.938183465277824,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 790,
+      "bottomRightX": 188,
+      "bottomRightY": 815,
+      "content": "अगभि यादृशी नारी तादृशी",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9762164655377168,
+        "minimumContentConfidenceScore": 0.9486419844279642,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 817,
+      "bottomRightX": 188,
+      "bottomRightY": 843,
+      "content": "अगृहीतेषु दारेषु",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9706999608181566,
+        "minimumContentConfidenceScore": 0.9545282813902118,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 845,
+      "bottomRightX": 188,
+      "bottomRightY": 869,
+      "content": "अगुरुप्रभृतिश्चापि यस्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.91751217041827,
+        "minimumContentConfidenceScore": 0.8359948345628809,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 871,
+      "bottomRightX": 188,
+      "bottomRightY": 896,
+      "content": "अग्नयः पितरस्तारा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9654980867256338,
+        "minimumContentConfidenceScore": 0.9377357844493586,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 898,
+      "bottomRightX": 188,
+      "bottomRightY": 924,
+      "content": "अग्नावुत्सृज्य तेजांसि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9494600870543657,
+        "minimumContentConfidenceScore": 0.9020271815039402,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 926,
+      "bottomRightX": 188,
+      "bottomRightY": 951,
+      "content": "अग्नावुत्सृज्यमानस्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974396616804724,
+        "minimumContentConfidenceScore": 0.9974396616804724,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 174,
+      "bottomRightX": 348,
+      "bottomRightY": 202,
+      "content": "अग्निज्वाला तथाग्नेय्यां",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8684998205405245,
+        "minimumContentConfidenceScore": 0.8628356600501009,
+        "blockTypeConfidenceScore": 0.9999053567850382
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 204,
+      "bottomRightX": 348,
+      "bottomRightY": 229,
+      "content": "अग्निर्व्याऽथ वरुणो",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7693757310625848,
+        "minimumContentConfidenceScore": 0.5821812769711646,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 230,
+      "bottomRightX": 348,
+      "bottomRightY": 255,
+      "content": "अग्निर्वाऽन्यः सुरो वापि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9423654102495177,
+        "minimumContentConfidenceScore": 0.8692643989038289,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 257,
+      "bottomRightX": 348,
+      "bottomRightY": 282,
+      "content": "अग्निवेतालवीजोऽयं सर्वत्र",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9430757860258991,
+        "minimumContentConfidenceScore": 0.8885348527227667,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 284,
+      "bottomRightX": 348,
+      "bottomRightY": 308,
+      "content": "अग्निवेतालसंग्रं च कालं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9100854025766685,
+        "minimumContentConfidenceScore": 0.7486514551339356,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 310,
+      "bottomRightX": 348,
+      "bottomRightY": 336,
+      "content": "अग्निच्छातादिकान् सर्वान्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8908310414586738,
+        "minimumContentConfidenceScore": 0.8387757758434433,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 338,
+      "bottomRightX": 348,
+      "bottomRightY": 363,
+      "content": "अग्निस्तस्याभवत्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9819381202626822,
+        "minimumContentConfidenceScore": 0.9819381202626822,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 365,
+      "bottomRightX": 348,
+      "bottomRightY": 389,
+      "content": "अग्नौ तु चाग्निवेतालं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9728684023061543,
+        "minimumContentConfidenceScore": 0.938126586455007,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 391,
+      "bottomRightX": 348,
+      "bottomRightY": 415,
+      "content": "अग्नौ शरीरत्यागस्ते",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909911842616894,
+        "minimumContentConfidenceScore": 0.9869087385932829,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 417,
+      "bottomRightX": 348,
+      "bottomRightY": 441,
+      "content": "अग्रतः पातु मामुमा पृष्ठतो",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7819044451963925,
+        "minimumContentConfidenceScore": 0.6249529991701838,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 443,
+      "bottomRightX": 348,
+      "bottomRightY": 467,
+      "content": "अग्रभागैर्व्यथशून्यं तत्र",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8952510809045935,
+        "minimumContentConfidenceScore": 0.7941781267839267,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 469,
+      "bottomRightX": 348,
+      "bottomRightY": 494,
+      "content": "अग्रं गता यदा काली",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9554681482679321,
+        "minimumContentConfidenceScore": 0.8336070700417427,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 496,
+      "bottomRightX": 348,
+      "bottomRightY": 519,
+      "content": "अग्रप्रेत्तु पृथक्कृत्य दर्शयेत्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7439810247790918,
+        "minimumContentConfidenceScore": 0.4806627696055578,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 521,
+      "bottomRightX": 348,
+      "bottomRightY": 546,
+      "content": "अग्राणि योजयेन्यथ्ये",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8265435319413424,
+        "minimumContentConfidenceScore": 0.6940658277503806,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 548,
+      "bottomRightX": 348,
+      "bottomRightY": 572,
+      "content": "अग्रेणः योजयेत् पश्चात्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9911794568934403,
+        "minimumContentConfidenceScore": 0.9887596784383744,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 574,
+      "bottomRightX": 348,
+      "bottomRightY": 598,
+      "content": "अग्रुच्यामपरेवीं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.720655092322331,
+        "minimumContentConfidenceScore": 0.720655092322331,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 600,
+      "bottomRightX": 348,
+      "bottomRightY": 625,
+      "content": "अघोरं दक्षिणे देवं पूर्वं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.899701021265101,
+        "minimumContentConfidenceScore": 0.7852122363894084,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 627,
+      "bottomRightX": 348,
+      "bottomRightY": 651,
+      "content": "अङ् तारावती कृत्वा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.690070903626223,
+        "minimumContentConfidenceScore": 0.40834471913771425,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 653,
+      "bottomRightX": 348,
+      "bottomRightY": 678,
+      "content": "अङ् दान् वलयान् वर्मी",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7647568505950931,
+        "minimumContentConfidenceScore": 0.5524775317980536,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 680,
+      "bottomRightX": 348,
+      "bottomRightY": 706,
+      "content": "अङ् न्यासकरन्यासौ",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.780031092933169,
+        "minimumContentConfidenceScore": 0.6774608317624323,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 708,
+      "bottomRightX": 348,
+      "bottomRightY": 732,
+      "content": "अङ् प्रत्यङ्गयुक्तानि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.885117749678834,
+        "minimumContentConfidenceScore": 0.7936999540239872,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 734,
+      "bottomRightX": 348,
+      "bottomRightY": 759,
+      "content": "अङ् भूता महेशस्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9397213096455795,
+        "minimumContentConfidenceScore": 0.8697745056793253,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 761,
+      "bottomRightX": 348,
+      "bottomRightY": 785,
+      "content": "अङ् मन्त्रमिदं चैव वासुदेवाय",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9302769601374415,
+        "minimumContentConfidenceScore": 0.7857060723229947,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 787,
+      "bottomRightX": 348,
+      "bottomRightY": 812,
+      "content": "अङ् मन्त्रं प्रवश्यामि प्रोक्त",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9026290479812713,
+        "minimumContentConfidenceScore": 0.6350970003432633,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 814,
+      "bottomRightX": 348,
+      "bottomRightY": 839,
+      "content": "अङ् मन्त्राण्यहं वश्ये",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9481034304371683,
+        "minimumContentConfidenceScore": 0.8683461550083503,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 841,
+      "bottomRightX": 348,
+      "bottomRightY": 865,
+      "content": "अङ् मन्त्रेण सहित उपान्ते",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9311801085200506,
+        "minimumContentConfidenceScore": 0.8502903529975879,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 867,
+      "bottomRightX": 348,
+      "bottomRightY": 892,
+      "content": "अङ् मन्त्रेऽहिमन्त्रे",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9324919231333797,
+        "minimumContentConfidenceScore": 0.8713914454021034,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 894,
+      "bottomRightX": 348,
+      "bottomRightY": 921,
+      "content": "अङ् रागेषु सिंदुरं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7464903819024885,
+        "minimumContentConfidenceScore": 0.5866448552630728,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 923,
+      "bottomRightX": 348,
+      "bottomRightY": 948,
+      "content": "अंगहीना तथा पूजा न सम्यक्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9805852694754946,
+        "minimumContentConfidenceScore": 0.9357886721437241,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 950,
+      "bottomRightX": 348,
+      "bottomRightY": 976,
+      "content": "अंगहीना तथा पूजा न सम्यक्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9408350633898855,
+        "minimumContentConfidenceScore": 0.7572605564430045,
+        "blockTypeConfidenceScore": 0.9978644061197411
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 97,
+      "bottomRightX": 713,
+      "bottomRightY": 123,
+      "content": "अङ्गान्यष्टो तथाष्टौ वसव",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8952553515301059,
+        "minimumContentConfidenceScore": 0.8641068100278636,
+        "blockTypeConfidenceScore": 0.9997002784985602
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 125,
+      "bottomRightX": 713,
+      "bottomRightY": 150,
+      "content": "अङ्गोकृत्य विसृष्टास्ते",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8205866118102857,
+        "minimumContentConfidenceScore": 0.7322968773837683,
+        "blockTypeConfidenceScore": 0.9999610200823912
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 152,
+      "bottomRightX": 713,
+      "bottomRightY": 175,
+      "content": "अङ्गुल्ययाणि शुद्धानि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9097337975957188,
+        "minimumContentConfidenceScore": 0.8620561257498891,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 177,
+      "bottomRightX": 713,
+      "bottomRightY": 202,
+      "content": "अङ्गुष्ठमध्यमादीश्च",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8485828282950704,
+        "minimumContentConfidenceScore": 0.8485828282950704,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 204,
+      "bottomRightX": 713,
+      "bottomRightY": 228,
+      "content": "अङ्गुष्ठं मध्यमां चैव",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9709822456516092,
+        "minimumContentConfidenceScore": 0.9286940352702329,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 230,
+      "bottomRightX": 713,
+      "bottomRightY": 255,
+      "content": "अङ्गुष्ठनामिकाभ्यां तु",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9514464150179096,
+        "minimumContentConfidenceScore": 0.9030278759173131,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 257,
+      "bottomRightX": 713,
+      "bottomRightY": 282,
+      "content": "अङ्गुष्ठप्रण जपनं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8770793596375412,
+        "minimumContentConfidenceScore": 0.7968582345830312,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 284,
+      "bottomRightX": 713,
+      "bottomRightY": 308,
+      "content": "अङ्गुष्ठं तु निश्चिप्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8603217920858285,
+        "minimumContentConfidenceScore": 0.6782369859620189,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 310,
+      "bottomRightX": 713,
+      "bottomRightY": 336,
+      "content": "अङ्गुष्ठे चापि संयोज्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9754852228267806,
+        "minimumContentConfidenceScore": 0.9300983560506395,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 338,
+      "bottomRightX": 713,
+      "bottomRightY": 363,
+      "content": "अङ्गुष्ठे चापि संयोज्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9281641059647646,
+        "minimumContentConfidenceScore": 0.8631517439996422,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 365,
+      "bottomRightX": 713,
+      "bottomRightY": 389,
+      "content": "अङ्गुष्ठौच तथासक्तौ शङ्खमुद्रा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9142637219115056,
+        "minimumContentConfidenceScore": 0.8846495775792237,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 391,
+      "bottomRightX": 713,
+      "bottomRightY": 415,
+      "content": "अचलाचलचक्रेण यन्त्रिता",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9716674424251631,
+        "minimumContentConfidenceScore": 0.9546830839546224,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 417,
+      "bottomRightX": 713,
+      "bottomRightY": 441,
+      "content": "अचिराद् येन भावेन",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9756116736213346,
+        "minimumContentConfidenceScore": 0.9618035764553283,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 443,
+      "bottomRightX": 713,
+      "bottomRightY": 467,
+      "content": "अच्युतं पूजयित्वा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9550905229080977,
+        "minimumContentConfidenceScore": 0.9537987807044364,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 469,
+      "bottomRightX": 713,
+      "bottomRightY": 494,
+      "content": "अच्युतं पूजयित्वा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8552476234264228,
+        "minimumContentConfidenceScore": 0.7549250887154397,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 496,
+      "bottomRightX": 713,
+      "bottomRightY": 519,
+      "content": "अचाविकानां रुधिरैः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7444180216849928,
+        "minimumContentConfidenceScore": 0.7165126601291227,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 521,
+      "bottomRightX": 713,
+      "bottomRightY": 546,
+      "content": "अजीर्णपः सुच्यायो",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6585873561895472,
+        "minimumContentConfidenceScore": 0.5923779396635206,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 548,
+      "bottomRightX": 713,
+      "bottomRightY": 572,
+      "content": "अजैर्व्यथः सुच्यायो",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6743904339661617,
+        "minimumContentConfidenceScore": 0.38418203846066057,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 574,
+      "bottomRightX": 713,
+      "bottomRightY": 599,
+      "content": "अजेयत्वं सदा श्रीर्मा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9343149167997961,
+        "minimumContentConfidenceScore": 0.8206838913385581,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 601,
+      "bottomRightX": 713,
+      "bottomRightY": 625,
+      "content": "अज्ञातं विलयं याति उपवेशात्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9466508638997454,
+        "minimumContentConfidenceScore": 0.8617249831208176,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 627,
+      "bottomRightX": 713,
+      "bottomRightY": 651,
+      "content": "अज्ञात्वां तपसो भावं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9424884341648707,
+        "minimumContentConfidenceScore": 0.8480672318509992,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 653,
+      "bottomRightX": 713,
+      "bottomRightY": 678,
+      "content": "अज्ञानसागरे मग्नमथुना",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9496318730775521,
+        "minimumContentConfidenceScore": 0.9232158100845804,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 680,
+      "bottomRightX": 713,
+      "bottomRightY": 706,
+      "content": "अञ्जनं च हरिद्रां च",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9550641604774015,
+        "minimumContentConfidenceScore": 0.9028389629461057,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 708,
+      "bottomRightX": 713,
+      "bottomRightY": 732,
+      "content": "अण्डस्य चिन्तनाद् भेदात्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9492654947450939,
+        "minimumContentConfidenceScore": 0.9234556553636667,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 734,
+      "bottomRightX": 713,
+      "bottomRightY": 759,
+      "content": "अण्डोर्गत्यामभवतु",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6417546956215827,
+        "minimumContentConfidenceScore": 0.6417546956215827,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 761,
+      "bottomRightX": 713,
+      "bottomRightY": 785,
+      "content": "अतः श्रृङ्ग इति ख्याति",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9002945427115172,
+        "minimumContentConfidenceScore": 0.6419436972272832,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 787,
+      "bottomRightX": 713,
+      "bottomRightY": 812,
+      "content": "अतः सन्ध्याचलं नाम",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.946263143240189,
+        "minimumContentConfidenceScore": 0.8445264781263033,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 814,
+      "bottomRightX": 713,
+      "bottomRightY": 839,
+      "content": "अतसीपुष्पवर्णाभा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9375740791744678,
+        "minimumContentConfidenceScore": 0.9375740791744678,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 841,
+      "bottomRightX": 713,
+      "bottomRightY": 865,
+      "content": "अतस्तव सतीभाषो न",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9480763591117872,
+        "minimumContentConfidenceScore": 0.8671243496866969,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 867,
+      "bottomRightX": 713,
+      "bottomRightY": 892,
+      "content": "अतस्ते क्रूरकर्माणः प्रजा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9158952657909833,
+        "minimumContentConfidenceScore": 0.8503005059883733,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 894,
+      "bottomRightX": 713,
+      "bottomRightY": 919,
+      "content": "अत्रस्थम्बक नामाभूत्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7247164498932708,
+        "minimumContentConfidenceScore": 0.5240175019347416,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 921,
+      "bottomRightX": 713,
+      "bottomRightY": 945,
+      "content": "अतस्यस्य बलं वीर्यं ज्ञात्वा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9592980462086487,
+        "minimumContentConfidenceScore": 0.9358032447481355,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 947,
+      "bottomRightX": 713,
+      "bottomRightY": 972,
+      "content": "अतित्य तां नदी पूर्वभागे",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6353958162152509,
+        "minimumContentConfidenceScore": 0.33934060205312444,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 974,
+      "bottomRightX": 713,
+      "bottomRightY": 998,
+      "content": "अतीवरूपसम्भन्ना नाम्ना",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9172394263620209,
+        "minimumContentConfidenceScore": 0.8398705292774598,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 1000,
+      "bottomRightX": 713,
+      "bottomRightY": 1022,
+      "content": "अतो नृपः स्वेन्द्रियाणि वशे",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9054694625038976,
+        "minimumContentConfidenceScore": 0.8093635084274909,
+        "blockTypeConfidenceScore": 0.981557234780722
+      },
+      "type": "text"
+    }
+  ]
+}

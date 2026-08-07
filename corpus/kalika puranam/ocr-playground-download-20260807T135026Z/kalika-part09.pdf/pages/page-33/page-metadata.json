@@ -1,0 +1,405 @@
+{
+  "index": 32,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1018,
+    "width": 778
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9479594563462337,
+    "minimumPageConfidenceScore": 0.1598914615336877
+  },
+  "blocks": [
+    {
+      "topLeftX": 46,
+      "topLeftY": 44,
+      "bottomRightX": 191,
+      "bottomRightY": 66,
+      "content": "Chapter Eighty Six",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999861776703468,
+        "minimumContentConfidenceScore": 0.9999784406948006,
+        "blockTypeConfidenceScore": 0.9949013512771363
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 691,
+      "topLeftY": 56,
+      "bottomRightX": 720,
+      "bottomRightY": 73,
+      "content": "669",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997293489777506,
+        "minimumContentConfidenceScore": 0.9997293489777506,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 89,
+      "bottomRightX": 374,
+      "bottomRightY": 271,
+      "content": "Brahmā resides at the mouth, Śaṅkara at the neck, Viṣṇu at the bottom and the group of māṭṭs in the middle of kalasa. The regents of the directions and gods reside on the pots covering ten directions. On the belley of the pots the seven oceans and the seven islands reside, similarly all stars and all planets, the seven best mountains, all rivers headed by Gaṅgā and the four Vedas also reside on the pots, and they are to be meditated upon there. 70-73a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.98864362188415,
+        "minimumContentConfidenceScore": 0.5573706776304637,
+        "blockTypeConfidenceScore": 0.9999730594272631
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 285,
+      "bottomRightX": 335,
+      "bottomRightY": 314,
+      "content": "¹रत्नानि सर्वबीजानि पुष्पाणि च फलानि च ॥७३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9645675222021161,
+        "minimumContentConfidenceScore": 0.8822668504223963,
+        "blockTypeConfidenceScore": 0.7045881346224482
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 316,
+      "bottomRightX": 301,
+      "bottomRightY": 339,
+      "content": "वज्रमौक्तिकवेद्यं महापद्मं नृस्फटिकैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6890392599493738,
+        "minimumContentConfidenceScore": 0.5474354945098486,
+        "blockTypeConfidenceScore": 0.9994010938297939
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 342,
+      "bottomRightX": 329,
+      "bottomRightY": 368,
+      "content": "सर्वधाममयं बिल्वं नागरोदुम्बर तथा ॥७४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.83338067084661,
+        "minimumContentConfidenceScore": 0.5128694788052701,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 369,
+      "bottomRightX": 301,
+      "bottomRightY": 394,
+      "content": "बीजपूरकजम्बीरकाश्मीराश्रातदादिमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9048863125915712,
+        "minimumContentConfidenceScore": 0.8108670786401324,
+        "blockTypeConfidenceScore": 0.9999934435319415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 395,
+      "bottomRightX": 329,
+      "bottomRightY": 421,
+      "content": "यवं शालि च नीवारं गोधुमं सितसर्पम् ॥७५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9215806944904552,
+        "minimumContentConfidenceScore": 0.7704292075671122,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 423,
+      "bottomRightX": 301,
+      "bottomRightY": 448,
+      "content": "कुङ्कुमागुरुकर्पूरमदनं रोचनं तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9588138337094351,
+        "minimumContentConfidenceScore": 0.9356956345890801,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 450,
+      "bottomRightX": 329,
+      "bottomRightY": 475,
+      "content": "चन्दनं च तथा मांसिमेलां कुष्टं तथैव च ॥७६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9441276433908963,
+        "minimumContentConfidenceScore": 0.7780573786671799,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 476,
+      "bottomRightX": 301,
+      "bottomRightY": 501,
+      "content": "²कस्तूरीपत्रचूर्णं च जलनिर्यासकाम्बुदम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9424380724257437,
+        "minimumContentConfidenceScore": 0.8029864925624788,
+        "blockTypeConfidenceScore": 0.9999631656845929
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 502,
+      "bottomRightX": 329,
+      "bottomRightY": 527,
+      "content": "शैलेयं वदरं जातोपत्रपुष्पे तथैव च ॥७७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9437021279600583,
+        "minimumContentConfidenceScore": 0.8600014632668289,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 529,
+      "bottomRightX": 301,
+      "bottomRightY": 553,
+      "content": "कालशाकं तथा पुत्रकौ देवोपर्णकमेव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9092282910683783,
+        "minimumContentConfidenceScore": 0.5348323652510143,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 555,
+      "bottomRightX": 338,
+      "bottomRightY": 581,
+      "content": "वचां धात्रीं समञ्जिष्ठां तुरुकं मञ्जुलाष्टकन् ॥७८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8982736885400161,
+        "minimumContentConfidenceScore": 0.724125914050715,
+        "blockTypeConfidenceScore": 0.9997297064216029
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 583,
+      "bottomRightX": 301,
+      "bottomRightY": 609,
+      "content": "दूर्वां मोहनिकां भद्रां शतमूलीं शतावरीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9392919667008747,
+        "minimumContentConfidenceScore": 0.7911850459567968,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 611,
+      "bottomRightX": 329,
+      "bottomRightY": 636,
+      "content": "³वर्णानां सरलां क्षुद्रां सहदेवीं गजाह्वयाम् ॥७९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9190487144892933,
+        "minimumContentConfidenceScore": 0.8439733899256975,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 638,
+      "bottomRightX": 304,
+      "bottomRightY": 662,
+      "content": "पूर्णकोषां सितां पीठां गुञ्जां शिरसिकानलीं ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9487145006714401,
+        "minimumContentConfidenceScore": 0.8760794032352648,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 664,
+      "bottomRightX": 329,
+      "bottomRightY": 689,
+      "content": "व्यामकं गजदन्तं च शतपुष्पं पुनर्नवाम् ॥८०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9809432550356195,
+        "minimumContentConfidenceScore": 0.908338521143237,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 692,
+      "bottomRightX": 304,
+      "bottomRightY": 717,
+      "content": "ब्राह्मीं देवीं शिवां रुद्रां सर्वसन्धानिकां तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9800037379297554,
+        "minimumContentConfidenceScore": 0.9263765970852871,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 719,
+      "bottomRightX": 330,
+      "bottomRightY": 746,
+      "content": "समाह्वय शूभानेतान् कलसेषु निषापयेत् ॥८१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8465549123697723,
+        "minimumContentConfidenceScore": 0.676074624505896,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 749,
+      "bottomRightX": 376,
+      "bottomRightY": 886,
+      "content": "One should collect all varieties of auspicious gems, all kinds of seeds, flowers and fruits such as diamond, pearls, cat's eye gem, mahāpadma (highly valuable gem, or white lotus) sapphire, and crystal so also bilba (wood apple) embodiment of all holy abodes, nāgar (orange), sacrificial fig, bijapūraka (citron), jambīra (small kind of citron), kāśmīra",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9893529889488225,
+        "minimumContentConfidenceScore": 0.8301545337630695,
+        "blockTypeConfidenceScore": 0.9997650936900874
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 901,
+      "bottomRightX": 300,
+      "bottomRightY": 926,
+      "content": "1. तथा रत्नानि सर्वाणि M. 2. कर्पूरपत्रचण्डञ्च M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870849445982848,
+        "minimumContentConfidenceScore": 0.9215904889203134,
+        "blockTypeConfidenceScore": 0.8996722604372122
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 927,
+      "bottomRightX": 364,
+      "bottomRightY": 957,
+      "content": "3. पुत्रां M. 4. पर्णानां M. 5. सहदेवां V. 6. ...शिरसिकानलीं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9741843588615478,
+        "minimumContentConfidenceScore": 0.8836830749881538,
+        "blockTypeConfidenceScore": 0.9997534168000581
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 92,
+      "bottomRightX": 727,
+      "bottomRightY": 636,
+      "content": "(a kind of grape) omruta (hog plump) dādima (pomgranate), yava (barley), Śāli (rice), nivāra (wild rice) godhūma (wheat), sita-sarṣapa (white mustard seeds), kuṅkuma (saffron), agaru (aloe wood paste), karpūra (camphor), madana (thorn apple), rocanā (Andersonia), candana (sandal paste), māñstī (a kind of herb, jaṭāmāṃsī?), elā (cardamon), kuṣṭha (Arabicus), kastūrī (musk), patracūrṇa, jalāniryāsaka, ambuda (the plant Cyprus Hexastychius Communus), saṅeya (a kind of lichen), bedara (the jujube leaves/fruits), jāti (Josminum grandiflorum), Kalaśaka (a kind of vegetable), pṛkkā (Trigonella Corniculata), dārvīparṇa vacā (aromatic root), dhātrī (Emblica Officinalis), mañjiṣṭhā (Indian madder), turuṣka (Olibanum), maṅgalāṣṭaka (eight auspicious things), dūrvā (panic grass), mohanikā (Rutumaus Cyperus), bhadrā (some kind of plant) śatamūli (a kind of root), śattvarī (Asparagus Race mosus), varṇanā (a kind of plant), saralā (a species of pine tree) kṣudrā (the plant Salanu Jacqulm), sahadevi, gajā (hyā), pūrṇakoṣā (a species of plant), sītā (sugar cane (?)), pīṭhā guñjā (Abrus precatorious), śīrasika, anala (plumbago), vyāmaka (Arabicus), gajadānta, śatpuṣpa (Anthemum Sowa), punarnavā, brāhmī (a kind of vegetable), devī (a species of cyperus), śīva (a kind of thron apple), rudra (a species of creeping plant), and sarvasandhānikā and put them in the pots. 73b-81",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9463539473845738,
+        "minimumContentConfidenceScore": 0.4739166998278997,
+        "blockTypeConfidenceScore": 0.9449528281708668
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 652,
+      "bottomRightX": 652,
+      "bottomRightY": 683,
+      "content": "कलसस्य यथादेशं विधिं शम्भुं गदाधरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.925687975086784,
+        "minimumContentConfidenceScore": 0.7681388223259138,
+        "blockTypeConfidenceScore": 0.9951967560099616
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 685,
+      "bottomRightX": 680,
+      "bottomRightY": 715,
+      "content": "यथाक्रमं पूजयित्वा शम्भुं मुख्यतया यजेत् ॥८२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.90832864404326,
+        "minimumContentConfidenceScore": 0.6303892173393975,
+        "blockTypeConfidenceScore": 0.9999138191081796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 719,
+      "bottomRightX": 724,
+      "bottomRightY": 789,
+      "content": "Brahmā, Śambhu and Gadādhara (Viṣṇu) should be worshipped at the respective parts of the pot and particularly Maheivara. 82",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991301353209327,
+        "minimumContentConfidenceScore": 0.9128235140634783,
+        "blockTypeConfidenceScore": 0.9997395955194279
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 805,
+      "bottomRightX": 652,
+      "bottomRightY": 837,
+      "content": "प्रासादेन तु मन्त्रेण शम्भुं तन्त्रेण शङ्करम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9875759867115398,
+        "minimumContentConfidenceScore": 0.953228786648814,
+        "blockTypeConfidenceScore": 0.9999758010998766
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 839,
+      "bottomRightX": 680,
+      "bottomRightY": 866,
+      "content": "प्रथमं पूजयेन्मध्ये नाना नैवेद्यवेदनैः ॥८३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9762897981752776,
+        "minimumContentConfidenceScore": 0.9435585943035166,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 874,
+      "bottomRightX": 723,
+      "bottomRightY": 944,
+      "content": "At first Śambhu should be worshipped at the middle portion of the pot by offering varieties of eatable following the taṇtra (prescribed rules and procedure). 83",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9884613216899698,
+        "minimumContentConfidenceScore": 0.713177590737338,
+        "blockTypeConfidenceScore": 0.9999734170346474
+      },
+      "type": "text"
+    }
+  ]
+}

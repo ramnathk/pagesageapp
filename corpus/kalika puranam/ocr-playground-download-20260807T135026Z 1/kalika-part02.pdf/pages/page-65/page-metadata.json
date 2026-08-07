@@ -1,0 +1,587 @@
+{
+  "index": 64,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9561014932320018,
+    "minimumPageConfidenceScore": 0.16298720532378108
+  },
+  "blocks": [
+    {
+      "topLeftX": 50,
+      "topLeftY": 72,
+      "bottomRightX": 73,
+      "bottomRightY": 91,
+      "content": "50",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996196286884972,
+        "minimumContentConfidenceScore": 0.9996196286884972,
+        "blockTypeConfidenceScore": 0.9999968088752337
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 629,
+      "topLeftY": 55,
+      "bottomRightX": 732,
+      "bottomRightY": 78,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995912686339051,
+        "minimumContentConfidenceScore": 0.995912686339051,
+        "blockTypeConfidenceScore": 0.9998465874118149
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 127,
+      "bottomRightX": 255,
+      "bottomRightY": 150,
+      "content": "दशमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.962350124838632,
+        "minimumContentConfidenceScore": 0.962350124838632,
+        "blockTypeConfidenceScore": 0.6713073772064475
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 361,
+      "topLeftY": 128,
+      "bottomRightX": 379,
+      "bottomRightY": 146,
+      "content": "६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6418984163391075,
+        "minimumContentConfidenceScore": 0.6418984163391075,
+        "blockTypeConfidenceScore": 0.903427984823789
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 163,
+      "bottomRightX": 252,
+      "bottomRightY": 187,
+      "content": "ईश्वर उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931617707868755,
+        "minimumContentConfidenceScore": 0.986369077448746,
+        "blockTypeConfidenceScore": 0.7546216924604086
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 193,
+      "bottomRightX": 293,
+      "bottomRightY": 216,
+      "content": "अनेन त्वद्भवतेनाहं प्रीतोऽस्मि दक्षनन्दिनि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.889273950722622,
+        "minimumContentConfidenceScore": 0.820429682723551,
+        "blockTypeConfidenceScore": 0.9996944407859681
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 217,
+      "bottomRightX": 317,
+      "bottomRightY": 241,
+      "content": "वरं वरय दास्यामि यस्तवाभिमतो भवेत् ॥ ५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9841539490583554,
+        "minimumContentConfidenceScore": 0.9197152686023792,
+        "blockTypeConfidenceScore": 0.9999529145487657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 251,
+      "bottomRightX": 131,
+      "bottomRightY": 270,
+      "content": "Īśvara said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.974743013547346,
+        "minimumContentConfidenceScore": 0.9463004391608479,
+        "blockTypeConfidenceScore": 0.9815389739618788
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 270,
+      "bottomRightX": 374,
+      "bottomRightY": 335,
+      "content": "O daughter of Dakṣa ! I have been immensely pleased with your observance of the religious vow ; please ask for the desired boon, I will grant it. 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9834490962007331,
+        "minimumContentConfidenceScore": 0.7768206306990174,
+        "blockTypeConfidenceScore": 0.999898086446007
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 182,
+      "topLeftY": 345,
+      "bottomRightX": 261,
+      "bottomRightY": 369,
+      "content": "मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9709357900349189,
+        "minimumContentConfidenceScore": 0.9421307930581932,
+        "blockTypeConfidenceScore": 0.9957789300609224
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 377,
+      "bottomRightX": 283,
+      "bottomRightY": 402,
+      "content": "जानन्नपीह तद्‌द्भावं महादेवो जगत्पतिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8669230472587552,
+        "minimumContentConfidenceScore": 0.5184265738123452,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 403,
+      "bottomRightX": 305,
+      "bottomRightY": 425,
+      "content": "ऊचेञ्ज वरयस्वेति तद्‌द्भाव्यश्रवणेच्छया ॥ ६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.900089734479423,
+        "minimumContentConfidenceScore": 0.7006594009892176,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 431,
+      "bottomRightX": 159,
+      "bottomRightY": 450,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9628612084972005,
+        "minimumContentConfidenceScore": 0.8896933813611286,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 451,
+      "bottomRightX": 372,
+      "bottomRightY": 511,
+      "content": "Mahādeva, the lord of the world, though he was fully aware of her desire it was only with the view to hearing the same from her mouth, told her \"Ask for a boon.\" 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997646599822418,
+        "minimumContentConfidenceScore": 0.9355460997495478,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 514,
+      "bottomRightX": 312,
+      "bottomRightY": 540,
+      "content": "सापि त्रपासमाविष्टा नो वक्तुं हृदये स्थितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9318108451322736,
+        "minimumContentConfidenceScore": 0.6078045679521363,
+        "blockTypeConfidenceScore": 0.9999899865198352
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 541,
+      "bottomRightX": 330,
+      "bottomRightY": 563,
+      "content": "शशाक वालाभीष्टं यत्तज्जयाच्छादितं यतः ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9067948265697732,
+        "minimumContentConfidenceScore": 0.6551214871636847,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 568,
+      "bottomRightX": 370,
+      "bottomRightY": 630,
+      "content": "Satī due to her bashfulness could not express her mind, because the desire of the maid always remains shrouded with bashfulness. 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966681176788608,
+        "minimumContentConfidenceScore": 0.9306566228695409,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 633,
+      "bottomRightX": 285,
+      "bottomRightY": 657,
+      "content": "एतस्मिन्नन्तरे कामः साभिप्रायं हरं तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9763069209889167,
+        "minimumContentConfidenceScore": 0.9050934889781634,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 658,
+      "bottomRightX": 307,
+      "bottomRightY": 682,
+      "content": "वामापरिग्रहे नेत्रवक्त्रव्यापारलिङ्गितम् ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9707358899328217,
+        "minimumContentConfidenceScore": 0.9186370474811744,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 684,
+      "bottomRightX": 374,
+      "bottomRightY": 726,
+      "content": "Meanwhile Kāma had observed Hara's longing for taking a woman from the expressions on his eyes and face. 8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999891527985902,
+        "minimumContentConfidenceScore": 0.9991354320075324,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 726,
+      "bottomRightX": 284,
+      "bottomRightY": 749,
+      "content": "सम्प्राप्य विवरञ्चापं सन्दध्रे पुष्पहेतिना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9166753186238179,
+        "minimumContentConfidenceScore": 0.8235790623349573,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 750,
+      "bottomRightX": 302,
+      "bottomRightY": 775,
+      "content": "हर्षणेनाथ वाणेन विब्याध हृदये हरम् ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9239960720470591,
+        "minimumContentConfidenceScore": 0.6533683784902082,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 776,
+      "bottomRightX": 370,
+      "bottomRightY": 856,
+      "content": "Kāma, the wearer of the flowery bow, having observed lapses on the part of Hara fixed his arrows (on the string). Then he pierced Hara at his heart with an arrow, named Harana, the delighter. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991451036084753,
+        "minimumContentConfidenceScore": 0.7146223756234563,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 858,
+      "bottomRightX": 299,
+      "bottomRightY": 885,
+      "content": "ततोऽसौ हृषितः शम्भूर्वीक्षाञ्चके सतीं मुहुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9637834418615795,
+        "minimumContentConfidenceScore": 0.8595384360129497,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 885,
+      "bottomRightX": 313,
+      "bottomRightY": 909,
+      "content": "विस्मृत्य च परं ब्रह्मचिन्तनं परमेश्वरः ॥ १० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957127114345778,
+        "minimumContentConfidenceScore": 0.9856243483099015,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 912,
+      "bottomRightX": 370,
+      "bottomRightY": 978,
+      "content": "Then Śambhu, the great Lord being in a joyous mood had forgotten all about meditation of Supreme Being and started casting look on Satī again and again. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930158241961939,
+        "minimumContentConfidenceScore": 0.8253440498710229,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 97,
+      "bottomRightX": 611,
+      "bottomRightY": 127,
+      "content": "ततः पुनर्मोहनेन वाणेनैनं मनोभवः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.945382909642842,
+        "minimumContentConfidenceScore": 0.8483613823785044,
+        "blockTypeConfidenceScore": 0.9999643576942727
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 127,
+      "bottomRightX": 690,
+      "bottomRightY": 153,
+      "content": "विद्याध हृषितः शम्भूर्मोहितश्च तदा भूशम् ॥ ११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8987111997225284,
+        "minimumContentConfidenceScore": 0.6024622871186359,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 162,
+      "bottomRightX": 729,
+      "bottomRightY": 251,
+      "content": "Then the mind-born one (Kāma) again pierced Mahādeva with another arrow, named mahana (enchanter) ; under its influence Śambhu, who was already in delightful mood, turned highly enchanted. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9938244415241543,
+        "minimumContentConfidenceScore": 0.8324823821201118,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 253,
+      "bottomRightX": 644,
+      "bottomRightY": 280,
+      "content": "ततो यदासौ मोहस्य हर्षस्य च द्विजोत्तमाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9783563901726089,
+        "minimumContentConfidenceScore": 0.8830759943296571,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 281,
+      "bottomRightX": 683,
+      "bottomRightY": 306,
+      "content": "भावं व्यक्तीचकारेण माययापि विमोहितः ॥ १२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9719056189128631,
+        "minimumContentConfidenceScore": 0.8332151060097852,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 308,
+      "bottomRightX": 729,
+      "bottomRightY": 400,
+      "content": "O the superior most of the twice-born ones ! then Śambhu (having been pierced by these two arrows) and also enchanted by Māyā started expressing sign of delightfulness and enchantment. 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968726704315424,
+        "minimumContentConfidenceScore": 0.9474132870312647,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 402,
+      "bottomRightX": 654,
+      "bottomRightY": 428,
+      "content": "अथ त्रपां स्वां संस्तभ्यं यदा प्राह हरं सती ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9320726511754572,
+        "minimumContentConfidenceScore": 0.7750960315211031,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 431,
+      "bottomRightX": 660,
+      "bottomRightY": 457,
+      "content": "ममेष्टं देहि वरद वरमित्यर्थकारकम् ॥ १३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9921632096831908,
+        "minimumContentConfidenceScore": 0.9670844042672032,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 460,
+      "bottomRightX": 635,
+      "bottomRightY": 487,
+      "content": "तदा वाक्यस्यावसानमनपेक्ष्य वृषभ्रजः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.91883908777681,
+        "minimumContentConfidenceScore": 0.6870293046245273,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 487,
+      "bottomRightX": 679,
+      "bottomRightY": 513,
+      "content": "भवस्व मम भार्येति प्राह दाक्षायणीं मुहुः ॥ १४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9654163016536135,
+        "minimumContentConfidenceScore": 0.760237230507162,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 518,
+      "bottomRightX": 734,
+      "bottomRightY": 658,
+      "content": "Then when Satī somehow restraining her bashfulness asked for the boon : \"O bestower of boons ! grant me my desired boon - the fruitful one...\" That very moment the bull-rider (Śambhu) without waiting for Satī to finish her sentence, told the daughter of Dakṣa, \"be my wife\", and he kept on repeating the same. 13-14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9926857456757708,
+        "minimumContentConfidenceScore": 0.8116130863702414,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 666,
+      "bottomRightX": 654,
+      "bottomRightY": 693,
+      "content": "एतच्छ्रुत्वा वचस्तस्य साभीष्टफलभावनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9521368676876854,
+        "minimumContentConfidenceScore": 0.884692799311818,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 693,
+      "bottomRightX": 693,
+      "bottomRightY": 721,
+      "content": "तूष्णीं तस्यौ प्रमुदिता वरं प्राप्य मनोगतम् ॥ १५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.962569098056163,
+        "minimumContentConfidenceScore": 0.7430300719199211,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 723,
+      "bottomRightX": 737,
+      "bottomRightY": 773,
+      "content": "Satī hearing his words indicative of fruition of her desire became delighted, and on receipt of the boon kept silent. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998776171947257,
+        "minimumContentConfidenceScore": 0.9987879212982227,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 786,
+      "bottomRightX": 649,
+      "bottomRightY": 815,
+      "content": "सकामस्य हरस्याग्रे तत्र सा चारुहासिनी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9743754788465422,
+        "minimumContentConfidenceScore": 0.9315666078275383,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 815,
+      "bottomRightX": 694,
+      "bottomRightY": 842,
+      "content": "अकरोन्निजभावांश्च ह्यवानपि द्विजोत्तमाः ॥ १६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.94799700068296,
+        "minimumContentConfidenceScore": 0.7345523642339234,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 853,
+      "bottomRightX": 735,
+      "bottomRightY": 925,
+      "content": "O superior most of the twice-born ones ! Satī then wearing a pleasant smile exhibited her gestures and longing emotions to the full vision of Hara, who had been lustful. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999728432802575,
+        "minimumContentConfidenceScore": 0.9923832884530582,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 956,
+      "bottomRightX": 486,
+      "bottomRightY": 981,
+      "content": "1. विसृज्य M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9828737823084336,
+        "minimumContentConfidenceScore": 0.9513997710977204,
+        "blockTypeConfidenceScore": 0.781140896158841
+      },
+      "type": "references"
+    }
+  ]
+}

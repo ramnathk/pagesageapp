@@ -1,0 +1,561 @@
+{
+  "index": 24,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1019,
+    "width": 767
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9508031608623397,
+    "minimumPageConfidenceScore": 0.11522800991276021
+  },
+  "blocks": [
+    {
+      "topLeftX": 37,
+      "topLeftY": 41,
+      "bottomRightX": 58,
+      "bottomRightY": 60,
+      "content": "10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997491274096325,
+        "minimumContentConfidenceScore": 0.9997491274096325,
+        "blockTypeConfidenceScore": 0.9999993947842098
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 616,
+      "topLeftY": 33,
+      "bottomRightX": 719,
+      "bottomRightY": 55,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9872964712276591,
+        "minimumContentConfidenceScore": 0.9872964712276591,
+        "blockTypeConfidenceScore": 0.9999969189133933
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 162,
+      "topLeftY": 92,
+      "bottomRightX": 240,
+      "bottomRightY": 117,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9044884580784514,
+        "minimumContentConfidenceScore": 0.7310272708580503,
+        "blockTypeConfidenceScore": 0.9974603939110072
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 129,
+      "bottomRightX": 295,
+      "bottomRightY": 160,
+      "content": "इति तस्य वचः श्रुत्वा लोकेशो गिरिशस्य च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9360224941650409,
+        "minimumContentConfidenceScore": 0.6994965368340424,
+        "blockTypeConfidenceScore": 0.9898126773657339
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 160,
+      "bottomRightX": 315,
+      "bottomRightY": 192,
+      "content": "ब्रह्मवाय दिगुणोभूतस्वेदाद्रो ह्यभवत् क्षणात् ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7427766462057535,
+        "minimumContentConfidenceScore": 0.34613945776519256,
+        "blockTypeConfidenceScore": 0.9980312084985862
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 201,
+      "bottomRightX": 142,
+      "bottomRightY": 223,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9667962385510968,
+        "minimumContentConfidenceScore": 0.9123518618548421,
+        "blockTypeConfidenceScore": 0.6853039257939815
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 221,
+      "bottomRightX": 354,
+      "bottomRightY": 298,
+      "content": "Brahmā, the lord of the people having heard these utterances of Śiva became doubly ashamed; his entire body was drenched in perspiration. 44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963562953646973,
+        "minimumContentConfidenceScore": 0.9573410640688275,
+        "blockTypeConfidenceScore": 0.9997198174797889
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 300,
+      "bottomRightX": 275,
+      "bottomRightY": 330,
+      "content": "ततो निगृह्यैन्द्रियकं विकारं चतुराननः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9698858069796182,
+        "minimumContentConfidenceScore": 0.8620491937500255,
+        "blockTypeConfidenceScore": 0.999220502510347
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 325,
+      "bottomRightX": 326,
+      "bottomRightY": 358,
+      "content": "जिघृक्षुरपि तत्याज तां सन्ध्यां कामरूपिणीम् ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8857416649102737,
+        "minimumContentConfidenceScore": 0.5851294837685995,
+        "blockTypeConfidenceScore": 0.9999881984200047
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 354,
+      "bottomRightX": 355,
+      "bottomRightY": 430,
+      "content": "Brahmā was about to catch that exquisitely enchanting Sandhyā but suppressed the lustful reaction of the organs and gave her up. 45",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995930590952743,
+        "minimumContentConfidenceScore": 0.9951436433361528,
+        "blockTypeConfidenceScore": 0.9999783043793048
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 425,
+      "bottomRightX": 299,
+      "bottomRightY": 457,
+      "content": "तच्छरीरात्तु धर्मान्भो यत् पपात द्विजोत्तमाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8967276034948551,
+        "minimumContentConfidenceScore": 0.6440445667114163,
+        "blockTypeConfidenceScore": 0.9999812844913009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 454,
+      "bottomRightX": 326,
+      "bottomRightY": 485,
+      "content": "अग्निध्वाता वह्निधदो जाताः पितृगणास्ततः ॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8408911206461045,
+        "minimumContentConfidenceScore": 0.5977253940662025,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 487,
+      "bottomRightX": 357,
+      "bottomRightY": 562,
+      "content": "O the superiors of the twice-born ones! the group of *pitṛs*, the Agniṣvāttas and the Varhiṣads, arose from those drops of perspiration which fell from his (Brahmā) body. 46",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9924105714556467,
+        "minimumContentConfidenceScore": 0.9218116126213618,
+        "blockTypeConfidenceScore": 0.9999700793634253
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 562,
+      "bottomRightX": 298,
+      "bottomRightY": 591,
+      "content": "भिन्नाञ्जननिभाः सर्वे फूल्लरा श्रीवलोचनाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8558119152612458,
+        "minimumContentConfidenceScore": 0.7391805873794279,
+        "blockTypeConfidenceScore": 0.9999660265080288
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 591,
+      "bottomRightX": 315,
+      "bottomRightY": 620,
+      "content": "नितान्तयतयः पुण्याः संसारविमुखाः पराः ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9189153024689635,
+        "minimumContentConfidenceScore": 0.6306025206419421,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 621,
+      "bottomRightX": 357,
+      "bottomRightY": 693,
+      "content": "All of them were of dark-black complexion with eyes like the blossoming lotus, they were ascetics of high order, and holy and averse to the world. 47",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996358179019303,
+        "minimumContentConfidenceScore": 0.992241391341843,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 695,
+      "bottomRightX": 300,
+      "bottomRightY": 724,
+      "content": "सहस्राणां चतुःपष्टिरग्निध्वाताः प्रकीर्तिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9563860914741139,
+        "minimumContentConfidenceScore": 0.8580780586299936,
+        "blockTypeConfidenceScore": 0.9999883176260755
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 724,
+      "bottomRightX": 309,
+      "bottomRightY": 753,
+      "content": "पद्मशीतिसहस्राणि तथा वह्निधदो द्विजाः ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9493254619378331,
+        "minimumContentConfidenceScore": 0.7924965416043855,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 755,
+      "bottomRightX": 359,
+      "bottomRightY": 827,
+      "content": "O the twice-born ones! it is said that the Agniṣvāttas are sixty-four thousand in number while the Varhiṣads are eighty-six thousand. 48",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992959662428293,
+        "minimumContentConfidenceScore": 0.990233076314345,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 828,
+      "bottomRightX": 282,
+      "bottomRightY": 858,
+      "content": "धर्मान्भः पतितं भूमौ यदृशस्य शरीरतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9600618990862123,
+        "minimumContentConfidenceScore": 0.8927456430859962,
+        "blockTypeConfidenceScore": 0.9999719866022398
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 858,
+      "bottomRightX": 326,
+      "bottomRightY": 885,
+      "content": "समस्तगुणसम्पन्ना तस्माञ्जाता वराञ्जुना ॥४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.965277229772749,
+        "minimumContentConfidenceScore": 0.9381527140561773,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 883,
+      "bottomRightX": 361,
+      "bottomRightY": 955,
+      "content": "Where the drops of perspiration had fallen from the body of Dakṣa thence was born a beautiful woman, who possessed all the virtues. 59",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916203863393512,
+        "minimumContentConfidenceScore": 0.8760231746905531,
+        "blockTypeConfidenceScore": 0.9999632848858607
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 81,
+      "bottomRightX": 644,
+      "bottomRightY": 107,
+      "content": "तन्वञ्जी तनुमध्या च तनुरोमावली शुभा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8503666301852572,
+        "minimumContentConfidenceScore": 0.546774122987983,
+        "blockTypeConfidenceScore": 0.9971246188761353
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 105,
+      "bottomRightX": 666,
+      "bottomRightY": 131,
+      "content": "मृदञ्जी चारुदशना तप्तकाञ्चनसुप्रभा ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.813719878174667,
+        "minimumContentConfidenceScore": 0.6300980821650536,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 129,
+      "bottomRightX": 715,
+      "bottomRightY": 196,
+      "content": "With thin middle and beautiful thin line of hair on her body she was slim, her limbs were smooth, the teeth attractive, she was of melted gold complexion. 50",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998737313950861,
+        "minimumContentConfidenceScore": 0.9987143140312069,
+        "blockTypeConfidenceScore": 0.9999516033710262
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 194,
+      "bottomRightX": 643,
+      "bottomRightY": 221,
+      "content": "मरीचप्रमुखैः पद्मिनिगृहीतेन्द्रियक्रिया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9158698025110891,
+        "minimumContentConfidenceScore": 0.8168868290730158,
+        "blockTypeConfidenceScore": 0.99992609570002
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 219,
+      "bottomRightX": 691,
+      "bottomRightY": 247,
+      "content": "ऋते ऋतुं वशिष्ठञ्च पुलस्त्याञ्जिरसो तदा ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9629193239064636,
+        "minimumContentConfidenceScore": 0.8772584891374442,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 245,
+      "bottomRightX": 653,
+      "bottomRightY": 271,
+      "content": "ऋत्वादीनां चतुर्णाञ्च यो भूमौ निपपात ह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9678537803962034,
+        "minimumContentConfidenceScore": 0.889192755244687,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 270,
+      "bottomRightX": 666,
+      "bottomRightY": 296,
+      "content": "ततः पितृगणा जाता अपरे द्विजसत्तमाः ॥५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917694311727456,
+        "minimumContentConfidenceScore": 0.9784917779661577,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 294,
+      "bottomRightX": 722,
+      "bottomRightY": 425,
+      "content": "Excepting Kratu, Vaśiṣṭha, Pulastya and Angiras the rest six i.e. Martci and other five were able to suppress the action of lust on their organs. O twice-born ones! another group of *pitṛs* arose from the drops of perspiration which had fallen on the ground from the body of Kratu and other three. 51-52",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939934104074851,
+        "minimumContentConfidenceScore": 0.8831992613134464,
+        "blockTypeConfidenceScore": 0.9999619736836097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 421,
+      "bottomRightX": 673,
+      "bottomRightY": 449,
+      "content": "सोमपा आज्यपा नाम्ना तथैवान्ये सुकालिनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9089590841680911,
+        "minimumContentConfidenceScore": 0.7916488183967345,
+        "blockTypeConfidenceScore": 0.9999032114269176
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 447,
+      "bottomRightX": 679,
+      "bottomRightY": 474,
+      "content": "हविभुं जस्तु ते सर्वे कव्यवाहा प्रकीर्तिताः ॥५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9441550087370792,
+        "minimumContentConfidenceScore": 0.8168743659858478,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 471,
+      "bottomRightX": 720,
+      "bottomRightY": 543,
+      "content": "They are known as Somapa, Ājyapa, Sukālin, and Havirbhuja (Haviṣmat)—all of them take *kavya* (an oblation of food offered to the deceased ancestors). 53",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9924107351649635,
+        "minimumContentConfidenceScore": 0.9177593220429284,
+        "blockTypeConfidenceScore": 0.9999794964234012
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 539,
+      "bottomRightX": 666,
+      "bottomRightY": 566,
+      "content": "ऋतोस्तु सोमपाः पुत्सा वशिष्ठस्य सुकालिनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.866750542681871,
+        "minimumContentConfidenceScore": 0.31618034402238093,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 564,
+      "bottomRightX": 714,
+      "bottomRightY": 592,
+      "content": "आज्यपारूढाः पुलस्त्यस्य हविष्मन्तोऽञ्जिरः सुताः ॥५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8839392024120144,
+        "minimumContentConfidenceScore": 0.6812501811306519,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 590,
+      "bottomRightX": 669,
+      "bottomRightY": 617,
+      "content": "जातेषु तेषु विप्रेन्द्रा अग्निध्वातादिकेष्वथ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9620833983417221,
+        "minimumContentConfidenceScore": 0.8948954870243592,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 615,
+      "bottomRightX": 683,
+      "bottomRightY": 643,
+      "content": "लोकानां पितृवर्गेषु कव्यवाहाः समन्ततः ॥५५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9668796101753205,
+        "minimumContentConfidenceScore": 0.907768006068589,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 640,
+      "bottomRightX": 724,
+      "bottomRightY": 714,
+      "content": "Somapās are the sons of Kratu, Sukālins are that of Vaśiṣṭha, Ājyapas are of Pulastya and Haviṣmats are from Āngiras. 54",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870253640296266,
+        "minimumContentConfidenceScore": 0.8708163504421833,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 710,
+      "bottomRightX": 640,
+      "bottomRightY": 737,
+      "content": "सर्वयामेव भूतानां ब्रह्मा भूतपितामहः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.961517231898928,
+        "minimumContentConfidenceScore": 0.8506233749714707,
+        "blockTypeConfidenceScore": 0.9999861719135179
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 735,
+      "bottomRightX": 679,
+      "bottomRightY": 763,
+      "content": "सन्ध्या पितृप्रसुभूता तदुद्देशादयतोऽभवत् ॥५६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9573852821040951,
+        "minimumContentConfidenceScore": 0.8714436850969896,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 760,
+      "bottomRightX": 724,
+      "bottomRightY": 856,
+      "content": "O superior most of the twice-born ones! when Agniṣvāttas and others belonging to the group of *pitṛs*, known as *kavya-vāṇa* (the pertaker of an oblation of food offered to the deceased ancestors) were born all around Brahmā came to be",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99525699471402,
+        "minimumContentConfidenceScore": 0.9064739139559935,
+        "blockTypeConfidenceScore": 0.9999558945068824
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 866,
+      "bottomRightX": 489,
+      "bottomRightY": 939,
+      "content": "1. स्कालीनः V.\n2. स्वकालीनः V.\n3. कव्यवात्सु N.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.967033997166885,
+        "minimumContentConfidenceScore": 0.7974493164583472,
+        "blockTypeConfidenceScore": 0.5480414103910705
+      },
+      "type": "list"
+    }
+  ]
+}

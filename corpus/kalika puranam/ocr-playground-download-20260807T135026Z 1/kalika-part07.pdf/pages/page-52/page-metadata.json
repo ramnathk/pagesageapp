@@ -1,0 +1,548 @@
+{
+  "index": 51,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9538164503623975,
+    "minimumPageConfidenceScore": 0.18476246995051554
+  },
+  "blocks": [
+    {
+      "topLeftX": 14,
+      "topLeftY": 44,
+      "bottomRightX": 46,
+      "bottomRightY": 63,
+      "content": "506",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999283603516352,
+        "minimumContentConfidenceScore": 0.9999283603516352,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 603,
+      "topLeftY": 44,
+      "bottomRightX": 704,
+      "bottomRightY": 66,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960042997853105,
+        "minimumContentConfidenceScore": 0.9960042997853105,
+        "blockTypeConfidenceScore": 0.9999871256592637
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 91,
+      "bottomRightX": 291,
+      "bottomRightY": 120,
+      "content": "यथा वाहं भवान् द्वेष्टि यथा वहसि चण्डिकाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8943703729701736,
+        "minimumContentConfidenceScore": 0.648360801120504,
+        "blockTypeConfidenceScore": 0.9997908314617086
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 120,
+      "bottomRightX": 304,
+      "bottomRightY": 148,
+      "content": "तथा मम रिपून् हिंस शुभं वह ललायक ॥५८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8631586429972721,
+        "minimumContentConfidenceScore": 0.5737451800346748,
+        "blockTypeConfidenceScore": 0.9989499163667025
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 33,
+      "topLeftY": 151,
+      "bottomRightX": 350,
+      "bottomRightY": 224,
+      "content": "\"O lulāyaka (buffalo) ! thou art hostile to horse and thou doth carry the goddess Caṇḍikā on your back, the same way kill my enemies and bring prosperity to me.\" 58",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9846913854281146,
+        "minimumContentConfidenceScore": 0.6748261507905466,
+        "blockTypeConfidenceScore": 0.9999324129015863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 226,
+      "bottomRightX": 278,
+      "bottomRightY": 250,
+      "content": "यमस्य वाहनस्त्वं तु वररूपधरव्यय ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9211985856389717,
+        "minimumContentConfidenceScore": 0.7161875970571647,
+        "blockTypeConfidenceScore": 0.9999320553197789
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 250,
+      "bottomRightX": 306,
+      "bottomRightY": 276,
+      "content": "आयुवित्तं यशो देहि कासराय नमोऽस्तु ते ॥५९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9488196964766951,
+        "minimumContentConfidenceScore": 0.7136292119663478,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 278,
+      "bottomRightX": 352,
+      "bottomRightY": 369,
+      "content": "\"O bufallo ! thou art the mount of Yama (the god of death), and of exquisite and unperishable form ! grant me long life, wealth and fame; salutation to thee, O Kāsara (bufallo) !\". 59",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9839584359463757,
+        "minimumContentConfidenceScore": 0.7074353757179863,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 371,
+      "bottomRightX": 280,
+      "bottomRightY": 396,
+      "content": "खड्गस्य तु यदा दानं क्रियते तन्त्रमन्त्रकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9890257544635254,
+        "minimumContentConfidenceScore": 0.9621122550442944,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 396,
+      "bottomRightX": 309,
+      "bottomRightY": 422,
+      "content": "जलेनाभ्युरय कुर्वीत गृहाजातेति भाषयन् ॥६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8766199705963423,
+        "minimumContentConfidenceScore": 0.6991427839839761,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 422,
+      "bottomRightX": 286,
+      "bottomRightY": 447,
+      "content": "दैवे पेत्रे च शुभगः खड्गस्त्वं खड्गमन्त्रिभः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8887666398640786,
+        "minimumContentConfidenceScore": 0.6881879956622379,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 447,
+      "bottomRightX": 324,
+      "bottomRightY": 474,
+      "content": "छिन्ति विघ्नान् महाभाग गृहाजात नमोऽस्तु ते ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9105846548259127,
+        "minimumContentConfidenceScore": 0.656897943741573,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 475,
+      "bottomRightX": 355,
+      "bottomRightY": 655,
+      "content": "When the sword is taken up with (the prescribed) tantra-mantra then let the devotee address it calling it guhājāta (born in mountain cave) and besprinkle it with water, thus saying: \"O auspicious sword ! thou art the smither used in the worship of gods and ancestors. O khaḍga ! O majestic one ! thou art of equal might with the horn of rhinoceros, destroy all my evils. O cave-born ! salutation to thee again and again.\" 60-61",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9868210962331326,
+        "minimumContentConfidenceScore": 0.5020177876163527,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 657,
+      "bottomRightX": 283,
+      "bottomRightY": 681,
+      "content": "प्रदाने कृष्णसारस्य मन्त्रोऽयं परिकीर्तितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9623362036693444,
+        "minimumContentConfidenceScore": 0.8942134105078576,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 682,
+      "bottomRightX": 310,
+      "bottomRightY": 711,
+      "content": "कृष्णसार ब्रह्ममूर्ते ब्रह्मतेजोविवर्धन ॥६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9713468431081855,
+        "minimumContentConfidenceScore": 0.9141567341785666,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 713,
+      "bottomRightX": 283,
+      "bottomRightY": 742,
+      "content": "चतुर्वेदमयं प्राज्ञ प्रज्ञां देहि यशो महत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9258379246649976,
+        "minimumContentConfidenceScore": 0.7760864983317026,
+        "blockTypeConfidenceScore": 0.9999904633477849
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 744,
+      "bottomRightX": 355,
+      "bottomRightY": 862,
+      "content": "At the sacrifice of a black antelope the following mantra is recommended. \"O black antelope ! thou art in the form of Brahmā, thou doth instil the energy of Brahmā, (in the devotee), thou art the embodiment of the four Vedas; O wise one ! grant me superior wisdom and grant me fame.\" 62-63a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997074448214707,
+        "minimumContentConfidenceScore": 0.9948040447543735,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 863,
+      "bottomRightX": 312,
+      "bottomRightY": 888,
+      "content": "तथा शरभपूजायां मन्त्रमेतत् प्रकीर्तितम् ॥६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945028915934261,
+        "minimumContentConfidenceScore": 0.9865262101562844,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 889,
+      "bottomRightX": 285,
+      "bottomRightY": 917,
+      "content": "त्वमष्टपादो विघ्नष्टचन्द्रभायसमुद्भव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9352998178253834,
+        "minimumContentConfidenceScore": 0.8444681440885636,
+        "blockTypeConfidenceScore": 0.9999798540367254
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 35,
+      "topLeftY": 940,
+      "bottomRightX": 90,
+      "bottomRightY": 966,
+      "content": "1. शुभं V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7717035552853554,
+        "minimumContentConfidenceScore": 0.43873334780925444,
+        "blockTypeConfidenceScore": 0.7345870030509646
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 940,
+      "bottomRightX": 174,
+      "bottomRightY": 964,
+      "content": "2. महः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9848018343015995,
+        "minimumContentConfidenceScore": 0.954747896139939,
+        "blockTypeConfidenceScore": 0.9992580149151861
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 214,
+      "topLeftY": 938,
+      "bottomRightX": 291,
+      "bottomRightY": 961,
+      "content": "3. विघ्नं च ... V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6589415355485182,
+        "minimumContentConfidenceScore": 0.2646089127168357,
+        "blockTypeConfidenceScore": 0.9999636340919207
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 85,
+      "bottomRightX": 655,
+      "bottomRightY": 115,
+      "content": "अष्टमूर्ते महावाहो भैरवारस्य नमोऽस्तु ते ॥६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9161319082578476,
+        "minimumContentConfidenceScore": 0.6653076412318628,
+        "blockTypeConfidenceScore": 0.999831823980078
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 115,
+      "bottomRightX": 628,
+      "bottomRightY": 141,
+      "content": "यथा भैरवरूपेण वराहो निहतस्त्वया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.968994266392017,
+        "minimumContentConfidenceScore": 0.8862107687463734,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 141,
+      "bottomRightX": 655,
+      "bottomRightY": 168,
+      "content": "तथा शरभरूपेण रिपून् विघ्नान् निषूदय ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9760638487344386,
+        "minimumContentConfidenceScore": 0.8808074024893429,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 168,
+      "bottomRightX": 700,
+      "bottomRightY": 327,
+      "content": "At the sacrifice of a sarabha the following mantras are to be used. \"O eight-footed animal ! O native of the Candra-bhāga mountain ! thou art eight-formed, long armed animal, thou art indeed Bhairava. I pay my obeisance to thee, again and again. Assuming the terrific form thou destroyeth the wild boar (the boar incarnation). O sarabha ! the same way destroy my enemies and obstacles. 63b-65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919720390077811,
+        "minimumContentConfidenceScore": 0.7435846866834003,
+        "blockTypeConfidenceScore": 0.999949934606805
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 326,
+      "bottomRightX": 633,
+      "bottomRightY": 353,
+      "content": "हरिस्त्वं हररूपेण यथा वहसि चण्डिकाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959691081295512,
+        "minimumContentConfidenceScore": 0.986707932785728,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 353,
+      "bottomRightX": 660,
+      "bottomRightY": 381,
+      "content": "तथा शुभानि मे नित्यं बहुविघ्नांश्च सूदय ॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9082561534244019,
+        "minimumContentConfidenceScore": 0.544690294224274,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 379,
+      "bottomRightX": 703,
+      "bottomRightY": 473,
+      "content": "O Hari (lion) ! you in the form of Hara always carries the goddess Caṇḍikā on your back, the same way bring me always auspicious things, and destroy my innumerable obstacles. 66",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997767437323362,
+        "minimumContentConfidenceScore": 0.9982751607362425,
+        "blockTypeConfidenceScore": 0.9999831917733143
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 466,
+      "bottomRightX": 635,
+      "bottomRightY": 494,
+      "content": "त्वं हरिः सिंहरूपेण जगत्त्रत्यूहरूपिणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.932130745183836,
+        "minimumContentConfidenceScore": 0.7752862809993994,
+        "blockTypeConfidenceScore": 0.9999477890584575
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 493,
+      "bottomRightX": 663,
+      "bottomRightY": 520,
+      "content": "जघान येन सत्येन हिरण्यकशिपुं हरन् ॥६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9594351535315516,
+        "minimumContentConfidenceScore": 0.7986595241846162,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 521,
+      "bottomRightX": 637,
+      "bottomRightY": 548,
+      "content": "इत्येवं सिंहपूजायां क्रम उक्तो मयानघ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9752624287136128,
+        "minimumContentConfidenceScore": 0.9436259300391856,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 547,
+      "bottomRightX": 664,
+      "bottomRightY": 576,
+      "content": "नरे स्वगात्ररुधिरे पर्याये शृणु भैरव ॥६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9690668706181503,
+        "minimumContentConfidenceScore": 0.9180163098221552,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 576,
+      "bottomRightX": 710,
+      "bottomRightY": 715,
+      "content": "O Hari ! you assumed the form of lion (in the past) and killed Hiraṇyakasipu, the terror of the world, by the same truth (destroy my enemies). O auspicious one ! this procedure is stated by me in worshipping the lion. O Bhairava ! now listen to the order for human sacrifice and in offering one's own blood. 67-68",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942332742622648,
+        "minimumContentConfidenceScore": 0.6817530666621292,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 715,
+      "bottomRightX": 645,
+      "bottomRightY": 743,
+      "content": "पाठे चेद् दीयते मर्त्यो वलि दद्यात् स्मशानके ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8648813062015323,
+        "minimumContentConfidenceScore": 0.6056406152705441,
+        "blockTypeConfidenceScore": 0.9999709137801864
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 743,
+      "bottomRightX": 670,
+      "bottomRightY": 771,
+      "content": "स्मशानं हेरुकास्यं तु तत्पूर्वं प्रतिपादितम् ॥६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9576668491414867,
+        "minimumContentConfidenceScore": 0.7963217888649285,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 767,
+      "bottomRightX": 713,
+      "bottomRightY": 839,
+      "content": "If a human being is sacrificed in the pīpha (of the goddess), it is to be sacrificed in the cemetery, called Heruka, which has already been stated. 69",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9886724130981589,
+        "minimumContentConfidenceScore": 0.7056024926725387,
+        "blockTypeConfidenceScore": 0.9996490518517953
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 837,
+      "bottomRightX": 667,
+      "bottomRightY": 866,
+      "content": "कामाख्यानिलये शैले ओडादो विद्धि तत् क्रमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9149366350919109,
+        "minimumContentConfidenceScore": 0.7208113794098091,
+        "blockTypeConfidenceScore": 0.9999175139789379
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 865,
+      "bottomRightX": 675,
+      "bottomRightY": 892,
+      "content": "मम रूपं स्मशानं तद् भैरवारस्य च कथ्यते ॥७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902682503568627,
+        "minimumContentConfidenceScore": 0.9660658631115046,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 916,
+      "bottomRightX": 471,
+      "bottomRightY": 941,
+      "content": "1. वाराहो V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9548874489227037,
+        "minimumContentConfidenceScore": 0.8658707644813584,
+        "blockTypeConfidenceScore": 0.9971789718761069
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 508,
+      "topLeftY": 915,
+      "bottomRightX": 574,
+      "bottomRightY": 938,
+      "content": "2. तत्रादौ M,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9425377442619304,
+        "minimumContentConfidenceScore": 0.8421569877178336,
+        "blockTypeConfidenceScore": 0.999889649824263
+      },
+      "type": "footer"
+    }
+  ]
+}

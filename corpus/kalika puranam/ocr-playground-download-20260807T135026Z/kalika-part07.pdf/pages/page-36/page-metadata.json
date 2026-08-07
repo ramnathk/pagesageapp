@@ -1,0 +1,548 @@
+{
+  "index": 35,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9665709956663352,
+    "minimumPageConfidenceScore": 0.15503180131216232
+  },
+  "blocks": [
+    {
+      "topLeftX": 23,
+      "topLeftY": 39,
+      "bottomRightX": 55,
+      "bottomRightY": 57,
+      "content": "490",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999805692637573,
+        "minimumContentConfidenceScore": 0.9999805692637573,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 615,
+      "topLeftY": 38,
+      "bottomRightX": 715,
+      "bottomRightY": 63,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951827877905045,
+        "minimumContentConfidenceScore": 0.9951827877905045,
+        "blockTypeConfidenceScore": 0.9999964787606177
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 87,
+      "bottomRightX": 315,
+      "bottomRightY": 113,
+      "content": "पीठदेवीं शारदां तु कामाख्यामधिदेवताम् ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9548460645081569,
+        "minimumContentConfidenceScore": 0.9087332189453229,
+        "blockTypeConfidenceScore": 0.9974159192099697
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 113,
+      "bottomRightX": 286,
+      "bottomRightY": 139,
+      "content": "त्रिपुराख्यां महादेवीं पीठमत्यधिदेवताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.943613308799877,
+        "minimumContentConfidenceScore": 0.8121189415194036,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 139,
+      "bottomRightX": 315,
+      "bottomRightY": 163,
+      "content": "कामेश्वरीं महोत्साहां मध्य एव प्रपूजयेत् ॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9498296338947334,
+        "minimumContentConfidenceScore": 0.823540711570653,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 163,
+      "bottomRightX": 361,
+      "bottomRightY": 250,
+      "content": "Then he should worship Śāradā, the deity of the seat, and Kāmākhyā, the presiding deity, the great goddess Tripurā, the supreme goddess of the seat; Kāmeśvart and Mahotsāhā are to be worshipped in the middle of the maṇḍala. 45b-46",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9854410888760882,
+        "minimumContentConfidenceScore": 0.7406206542056165,
+        "blockTypeConfidenceScore": 0.9999495770114563
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 253,
+      "bottomRightX": 291,
+      "bottomRightY": 278,
+      "content": "चतुरस्सरमन्त्रेण दद्यात् पुष्पाञ्जलित्रयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9075228493616976,
+        "minimumContentConfidenceScore": 0.7923945217399206,
+        "blockTypeConfidenceScore": 0.9997511529374614
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 278,
+      "bottomRightX": 338,
+      "bottomRightY": 301,
+      "content": "जप्त्वा स्तुत्वा बलि दत्त्वा नमस्कृत्यावगूण्ड्य च ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9049996554553063,
+        "minimumContentConfidenceScore": 0.590900681082323,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 301,
+      "bottomRightX": 291,
+      "bottomRightY": 327,
+      "content": "योनिमुद्रां प्रदर्श्याय निर्मात्यं दिशि शूलिनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8488585267283214,
+        "minimumContentConfidenceScore": 0.5834084996936926,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 327,
+      "bottomRightX": 319,
+      "bottomRightY": 351,
+      "content": "चण्डेश्वरीं नमः इति निक्षिप्य च विसर्जयेत् ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9144349176546909,
+        "minimumContentConfidenceScore": 0.7906787307995112,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 352,
+      "bottomRightX": 367,
+      "bottomRightY": 528,
+      "content": "The adept should offer three handful of flowers by uttering the four-syllable mantra. Then he should silently recite the given mantra, pray her, offer sacrifice to her, pay his obeisance to her and perform the dismissal rites by covering her with a veil (avagunṭhana) and showing yonimudrā. Then the remains of offerings (flowers etc.) are to be thrown by uttering the words \"Om candeśvaryai namah\" in the direction of Śivā (north-eastern). 47-48",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908729534678576,
+        "minimumContentConfidenceScore": 0.7617842336382967,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 529,
+      "bottomRightX": 295,
+      "bottomRightY": 553,
+      "content": "ततस्तु भास्करायाध्यं दद्याच्छिद्रावधारणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9080485950510778,
+        "minimumContentConfidenceScore": 0.7165126891392891,
+        "blockTypeConfidenceScore": 0.9998647157612526
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 552,
+      "bottomRightX": 368,
+      "bottomRightY": 617,
+      "content": "Thereafter the adept should offer arghya (respectful offering) to the sun god, which is meant for rectifying all the (probable) defects in the worship. 49a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999587193472205,
+        "minimumContentConfidenceScore": 0.9926435119390478,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 618,
+      "bottomRightX": 324,
+      "bottomRightY": 643,
+      "content": "देवीं च हृदये स्थाप्य स्थापयेद् योनिमण्डले ॥४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9868507223962444,
+        "minimumContentConfidenceScore": 0.9652852186813479,
+        "blockTypeConfidenceScore": 0.9999804500586101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 645,
+      "bottomRightX": 368,
+      "bottomRightY": 687,
+      "content": "Thereafter the adept should first place the goddess in his own heart and then on the yonimaṇḍala. 49b",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983447965693701,
+        "minimumContentConfidenceScore": 0.9705711869111049,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 691,
+      "bottomRightX": 301,
+      "bottomRightY": 719,
+      "content": "एवं देवीं तु कामाख्यां योनिमुद्रां जगन्मयीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955425876229725,
+        "minimumContentConfidenceScore": 0.9817358034699273,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 719,
+      "bottomRightX": 325,
+      "bottomRightY": 744,
+      "content": "शारदाख्यां महादेवीं योगेन विधिना यजेत् ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891267002875042,
+        "minimumContentConfidenceScore": 0.9688068782238765,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 745,
+      "bottomRightX": 297,
+      "bottomRightY": 771,
+      "content": "सर्वकामान् सुसम्प्राप्य शिवलोकमवाप्नुयात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9836978173009256,
+        "minimumContentConfidenceScore": 0.9431583603493587,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 776,
+      "bottomRightX": 371,
+      "bottomRightY": 885,
+      "content": "Whoever worships the goddess following the instructions thus goddess Kāmākhyā, who is in the form yoni, the embodiment of the world, called Śāradā, the great goddess, he obtains all his desires fulfilled, and thereafter he may reach the abode of Śivā. 50-51a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998982482986537,
+        "minimumContentConfidenceScore": 0.9624910188970701,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 908,
+      "bottomRightX": 181,
+      "bottomRightY": 933,
+      "content": "1. निर्मात्यानि त्रिमूलिनः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9850667706047291,
+        "minimumContentConfidenceScore": 0.973398684711029,
+        "blockTypeConfidenceScore": 0.7972662205912193
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 205,
+      "topLeftY": 907,
+      "bottomRightX": 280,
+      "bottomRightY": 931,
+      "content": "2. योगनिद्रां M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9708231550753489,
+        "minimumContentConfidenceScore": 0.9128860316290197,
+        "blockTypeConfidenceScore": 0.9996276097081689
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 81,
+      "bottomRightX": 672,
+      "bottomRightY": 107,
+      "content": "यदि पीठं विनान्यत्र पूजयेत् कामरूपिणीम् ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.986403870983764,
+        "minimumContentConfidenceScore": 0.9238838843327632,
+        "blockTypeConfidenceScore": 0.9997904739814527
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 107,
+      "bottomRightX": 644,
+      "bottomRightY": 131,
+      "content": "नोलकूटे तदाप्येतत् सर्वमेव समाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9913548445908944,
+        "minimumContentConfidenceScore": 0.984805036524516,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 131,
+      "bottomRightX": 679,
+      "bottomRightY": 155,
+      "content": "यदान्यत्र यजेद् देवीं जले वा स्वण्डिलेऽपि वा ॥५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9496826990135862,
+        "minimumContentConfidenceScore": 0.7646756023779014,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 155,
+      "bottomRightX": 644,
+      "bottomRightY": 180,
+      "content": "शिलादिषु च वक्त्री वा देवपीठे यथेच्छया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8922615843114325,
+        "minimumContentConfidenceScore": 0.5248332270825793,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 180,
+      "bottomRightX": 673,
+      "bottomRightY": 205,
+      "content": "यजेद् वा न यजेद् वापि पीठेऽवस्यं प्रपूजयेत् ॥५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9695441985518676,
+        "minimumContentConfidenceScore": 0.7804903280988745,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 206,
+      "bottomRightX": 717,
+      "bottomRightY": 397,
+      "content": "If, however, a devotee worships the goddess of Kāmarūpa elsewhere outside her seat on the mount Nīla, in that case also he must accomplish all the rituals completely. When the goddess is worshipped elsewhere on water or at a spot prepared for the purpose of worship, on a piece of stone etc., in a fire or on the seat of a god, he may perform it as he prefers to do; he may or may not worship the gods and goddesses of the pīṭha, but he must worship them, without exception, when the worship is carried on in a pīṭha. 51b-53",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991532540829344,
+        "minimumContentConfidenceScore": 0.9500819362331681,
+        "blockTypeConfidenceScore": 0.999896298672378
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 397,
+      "bottomRightX": 649,
+      "bottomRightY": 422,
+      "content": "एवं यः पञ्चभिर्मन्त्रैः पञ्चमृतिधरां शिवाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9720693447060375,
+        "minimumContentConfidenceScore": 0.912621515039883,
+        "blockTypeConfidenceScore": 0.9998757993463431
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 422,
+      "bottomRightX": 678,
+      "bottomRightY": 446,
+      "content": "एकैकेनाथ वा तस्य स्वयं स्याद् वरदायिकां ॥५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9401702333590877,
+        "minimumContentConfidenceScore": 0.7685787183443801,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 447,
+      "bottomRightX": 718,
+      "bottomRightY": 513,
+      "content": "Whoever worships the five-fold goddess in this way with five mantras jointly or severally, the goddess spontaneously grants boons to him. 54",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993075679225125,
+        "minimumContentConfidenceScore": 0.9924846510465916,
+        "blockTypeConfidenceScore": 0.9999927282861518
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 514,
+      "bottomRightX": 652,
+      "bottomRightY": 536,
+      "content": "विघ्ना न तस्य जायन्ते नाधयो व्याधयस्तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9648708956897961,
+        "minimumContentConfidenceScore": 0.8061626322227574,
+        "blockTypeConfidenceScore": 0.9999159645108857
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 538,
+      "bottomRightX": 685,
+      "bottomRightY": 564,
+      "content": "न तस्य सदृशोऽन्यः स्याद् धनधान्यसमृद्धिभिः ॥५५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939606742536805,
+        "minimumContentConfidenceScore": 0.9827932486079384,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 564,
+      "bottomRightX": 721,
+      "bottomRightY": 627,
+      "content": "There are no obstacles for him, neither he suffers from mental agony nor from disease; there shall be no equal to him in respect wealth, grains and prosperity. 55",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996049469432902,
+        "minimumContentConfidenceScore": 0.9938966516883508,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 627,
+      "bottomRightX": 652,
+      "bottomRightY": 652,
+      "content": "गवां कोटिप्रदानात् तु यत्फलं जायते नृणाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9779377528984996,
+        "minimumContentConfidenceScore": 0.8816474981861535,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 652,
+      "bottomRightX": 680,
+      "bottomRightY": 677,
+      "content": "तत्फलं समवाप्नोति कामाख्यां पूजयन्तरः ॥५६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9817568436237083,
+        "minimumContentConfidenceScore": 0.9147049234678353,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 676,
+      "bottomRightX": 722,
+      "bottomRightY": 742,
+      "content": "A devotee obtains all the merits by worshipping the goddess Kāmākhyā, which men obtain as a result of gifting away ten thousand cows. 56",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984541480358439,
+        "minimumContentConfidenceScore": 0.9642547995770342,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 743,
+      "bottomRightX": 653,
+      "bottomRightY": 769,
+      "content": "दशपूर्वान् दशपरान् वंशानुदधृत्य पापतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9577169453624164,
+        "minimumContentConfidenceScore": 0.9041845166347322,
+        "blockTypeConfidenceScore": 0.9999866487378297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 769,
+      "bottomRightX": 681,
+      "bottomRightY": 793,
+      "content": "सक्तत् सम्पूजनेनैव मम लोकमवाप्नुयात् ॥५७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9188811319238995,
+        "minimumContentConfidenceScore": 0.6006217952037728,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 792,
+      "bottomRightX": 724,
+      "bottomRightY": 879,
+      "content": "Even by worshipping once the goddess Kāmākhyā a person rescues, by his action, ten past and ten future generations of his dynasty (and himself also) from the sins and he reaches my abode. 57",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898694441720132,
+        "minimumContentConfidenceScore": 0.6587252054084188,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 898,
+      "bottomRightX": 566,
+      "bottomRightY": 925,
+      "content": "1. शिलादिषु तदा देवीं पीठदेवान् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9841590953588516,
+        "minimumContentConfidenceScore": 0.9481234931517436,
+        "blockTypeConfidenceScore": 0.9997398338177577
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 592,
+      "topLeftY": 897,
+      "bottomRightX": 669,
+      "bottomRightY": 919,
+      "content": "2. वरदायिका ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9470642380059058,
+        "minimumContentConfidenceScore": 0.8442585388622339,
+        "blockTypeConfidenceScore": 0.9999871255623688
+      },
+      "type": "references"
+    }
+  ]
+}

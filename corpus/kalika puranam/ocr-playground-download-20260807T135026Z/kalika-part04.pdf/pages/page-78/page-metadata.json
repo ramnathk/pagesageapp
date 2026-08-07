@@ -1,0 +1,665 @@
+{
+  "index": 77,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1016,
+    "width": 761
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9579946986593444,
+    "minimumPageConfidenceScore": 0.23998468479922197
+  },
+  "blocks": [
+    {
+      "topLeftX": 55,
+      "topLeftY": 61,
+      "bottomRightX": 88,
+      "bottomRightY": 80,
+      "content": "254",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999322937076363,
+        "minimumContentConfidenceScore": 0.9999322937076363,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 634,
+      "topLeftY": 55,
+      "bottomRightX": 734,
+      "bottomRightY": 80,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936434391063376,
+        "minimumContentConfidenceScore": 0.9936434391063376,
+        "blockTypeConfidenceScore": 0.9999964237415606
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 110,
+      "bottomRightX": 337,
+      "bottomRightY": 135,
+      "content": "तस्माद् ब्रह्मा समाराध्यो वचनात् तव मित्रक ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9453132016230661,
+        "minimumContentConfidenceScore": 0.788799929903077,
+        "blockTypeConfidenceScore": 0.9998090631824442
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 135,
+      "bottomRightX": 364,
+      "bottomRightY": 162,
+      "content": "तत्पुत्रस्य महाबाहो लोहितस्याम्बुसन्निधौ ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9399688186580006,
+        "minimumContentConfidenceScore": 0.8278668070684407,
+        "blockTypeConfidenceScore": 0.9998342073749112
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 161,
+      "bottomRightX": 384,
+      "bottomRightY": 206,
+      "content": "O my friend ! in view of this I must worship Brahmā on the bank of his great son, the river Lauhitya. 65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9712294468435946,
+        "minimumContentConfidenceScore": 0.5045842181342813,
+        "blockTypeConfidenceScore": 0.9979287459623283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 123,
+      "topLeftY": 204,
+      "bottomRightX": 328,
+      "bottomRightY": 230,
+      "content": "भवताध्यापितश्चाहं शिष्योऽथ गुरुणा यथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8761936152691883,
+        "minimumContentConfidenceScore": 0.6873717841390676,
+        "blockTypeConfidenceScore": 0.999933128058309
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 123,
+      "topLeftY": 230,
+      "bottomRightX": 354,
+      "bottomRightY": 253,
+      "content": "मित्रं मित्रं यथा धीर साम्ना परमवत्युना ॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8640952604657312,
+        "minimumContentConfidenceScore": 0.44427495721862886,
+        "blockTypeConfidenceScore": 0.9999896288992495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 251,
+      "bottomRightX": 384,
+      "bottomRightY": 310,
+      "content": "You have instructed me the way the preceptor teaches his disciples or, a friend offers sound counsel to his friend, in good words. 66",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976194695955188,
+        "minimumContentConfidenceScore": 0.9795359781777089,
+        "blockTypeConfidenceScore": 0.9999736554414602
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 307,
+      "bottomRightX": 272,
+      "bottomRightY": 328,
+      "content": "### मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9394409403472648,
+        "minimumContentConfidenceScore": 0.8339268661132889,
+        "blockTypeConfidenceScore": 0.9043544181951719
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 332,
+      "bottomRightX": 328,
+      "bottomRightY": 358,
+      "content": "इत्युक्त्वा स महाबाहुर्वाणं वच्छन्नजस्तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9058403869663568,
+        "minimumContentConfidenceScore": 0.5886010956984323,
+        "blockTypeConfidenceScore": 0.9999601856829804
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 357,
+      "bottomRightX": 354,
+      "bottomRightY": 382,
+      "content": "यथावत् पूजयामास तन्मित्रं मित्रवत्सलः ॥६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9712734649879268,
+        "minimumContentConfidenceScore": 0.8805474666089577,
+        "blockTypeConfidenceScore": 0.999984503032491
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 384,
+      "bottomRightX": 171,
+      "bottomRightY": 405,
+      "content": "*Mārkaṇḍeya said:*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8161726231443747,
+        "minimumContentConfidenceScore": 0.8100587389053838,
+        "blockTypeConfidenceScore": 0.5722651452011666
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 404,
+      "bottomRightX": 384,
+      "bottomRightY": 460,
+      "content": "The mighty Vajradhvaja (Naraka) who was attached to his friend, having said thus to his friend Bāṇa offered felicitation to him, as was befitting. 67",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997543843007826,
+        "minimumContentConfidenceScore": 0.9744196475742143,
+        "blockTypeConfidenceScore": 0.9999786619922026
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 460,
+      "bottomRightX": 331,
+      "bottomRightY": 485,
+      "content": "अर्चयित्वा यथायोग्यं प्रस्थाप्य च वले: सुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9367783775584222,
+        "minimumContentConfidenceScore": 0.6072423539471776,
+        "blockTypeConfidenceScore": 0.999985933501902
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 485,
+      "bottomRightX": 357,
+      "bottomRightY": 511,
+      "content": "ब्रह्माराधनमत्युग्रं कर्तुं मिच्छन् क्षितेः सुतः ॥६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9516340470926025,
+        "minimumContentConfidenceScore": 0.8689901979184811,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 511,
+      "bottomRightX": 314,
+      "bottomRightY": 534,
+      "content": "स तीरे न दराजस्य लोहितस्य महात्मनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9455505266929211,
+        "minimumContentConfidenceScore": 0.6786815628582629,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 534,
+      "bottomRightX": 329,
+      "bottomRightY": 560,
+      "content": "ब्रह्माचलं समारुह्य तपस्तन्तुमुपस्थितः ॥६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9591314870223308,
+        "minimumContentConfidenceScore": 0.9195800419426265,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 560,
+      "bottomRightX": 390,
+      "bottomRightY": 652,
+      "content": "The son of Kṣiti (Naraka) after having worshipped Bāṇa, appropriate to him, bade him farewell. Naraka thereafter with a view to propitiating Brahmā climbed to the top of the hill Brahmācala on the bank of the great, Lauhitya the king of rivers. 68-69",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995148149784897,
+        "minimumContentConfidenceScore": 0.8962625046027395,
+        "blockTypeConfidenceScore": 0.9999731786297104
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 652,
+      "bottomRightX": 314,
+      "bottomRightY": 676,
+      "content": "स मानुषेण मानेन क्षितिपुत्र: शतं समाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9845060177771172,
+        "minimumContentConfidenceScore": 0.9452078043741234,
+        "blockTypeConfidenceScore": 0.9999865295319578
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 676,
+      "bottomRightX": 341,
+      "bottomRightY": 702,
+      "content": "जलाहारवतेनैव समानर्च पितामहम् ॥७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9359327846917914,
+        "minimumContentConfidenceScore": 0.8558901148277981,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 702,
+      "bottomRightX": 386,
+      "bottomRightY": 760,
+      "content": "The son of Kṣiti (Naraka) had propitiated Brahmā with austerity for full one hundred years by the standard of man, sustaining himself only one water. 70",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987016168112268,
+        "minimumContentConfidenceScore": 0.9760044135624398,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 760,
+      "bottomRightX": 314,
+      "bottomRightY": 784,
+      "content": "सन्तुष्ट: शतवर्षन्ति ब्रह्मा लोकपितामहः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9266556838071036,
+        "minimumContentConfidenceScore": 0.718862706981994,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 784,
+      "bottomRightX": 331,
+      "bottomRightY": 809,
+      "content": "प्रत्यक्षीभूय नरकस्याप्रतः समुपस्थितः ॥७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9608006899325914,
+        "minimumContentConfidenceScore": 0.8783715906031163,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 809,
+      "bottomRightX": 387,
+      "bottomRightY": 866,
+      "content": "At the end of one hundred years Brahmā, the progenitor of the people, being satisfied with Naraka's austerity appeared to his vision. 71",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997990098601964,
+        "minimumContentConfidenceScore": 0.956261645853616,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 866,
+      "bottomRightX": 316,
+      "bottomRightY": 890,
+      "content": "प्रीतोऽस्मि ते वरं दास्ये वरं वरय सुव्रत ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9596914864825907,
+        "minimumContentConfidenceScore": 0.8686509628630676,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 890,
+      "bottomRightX": 346,
+      "bottomRightY": 915,
+      "content": "इति चोवाच नरकं स तदा कमलासनः ॥७२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.982300893188307,
+        "minimumContentConfidenceScore": 0.9246692834383577,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 97,
+      "bottomRightX": 729,
+      "bottomRightY": 164,
+      "content": "Then Kamalāsana (Brahmā) thus said to Naraka : \"O Naraka I you have well done. I am pleased with you, ask for the boons which you desire.\" 72",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9692791433622583,
+        "minimumContentConfidenceScore": 0.5429465077573025,
+        "blockTypeConfidenceScore": 0.9996788341505486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 161,
+      "bottomRightX": 662,
+      "bottomRightY": 185,
+      "content": "स दृष्ट्वा सर्वलोकेशं प्रत्यक्षं कमलासनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9675675845018811,
+        "minimumContentConfidenceScore": 0.8620509907885812,
+        "blockTypeConfidenceScore": 0.9999532721416701
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 185,
+      "bottomRightX": 694,
+      "bottomRightY": 210,
+      "content": "प्रणम्य प्राञ्जलिः प्रोचे विनयानतकन्धरः ॥७३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9637401109157903,
+        "minimumContentConfidenceScore": 0.9242856447452703,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 208,
+      "bottomRightX": 731,
+      "bottomRightY": 295,
+      "content": "Naraka having perceived Kamalāsana, the lord of the people, in person, in front of him, saluted him (Brahmā) with folded hands and then spoke thus bowing his head in veneration. 73",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996535739586212,
+        "minimumContentConfidenceScore": 0.9968718938292096,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 547,
+      "topLeftY": 293,
+      "bottomRightX": 612,
+      "bottomRightY": 313,
+      "content": "### *भौम उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.936682792234811,
+        "minimumContentConfidenceScore": 0.811104159317373,
+        "blockTypeConfidenceScore": 0.9981351170669942
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 317,
+      "bottomRightX": 662,
+      "bottomRightY": 342,
+      "content": "देवासुरेभ्यो रक्षोभ्यः सर्वेभ्यो देवयोनितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892599615831597,
+        "minimumContentConfidenceScore": 0.9835859730595465,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 342,
+      "bottomRightX": 691,
+      "bottomRightY": 366,
+      "content": "अवध्यत्वं सुरश्रेष्ठ वरमेकं प्रयच्छ मे ॥७४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9353157546466956,
+        "minimumContentConfidenceScore": 0.7831791127092064,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 366,
+      "bottomRightX": 734,
+      "bottomRightY": 437,
+      "content": "O Excellent god ! grant me one boon to the effect that I cannot be murdered by gods *rākṣasas* and other divine beings. 74",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9949816499836214,
+        "minimumContentConfidenceScore": 0.9290793170152246,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 437,
+      "bottomRightX": 684,
+      "bottomRightY": 460,
+      "content": "अविच्छिन्ना सन्ततिमं यावच्चन्द्रो रविस्तपेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9712281895797542,
+        "minimumContentConfidenceScore": 0.9075646684736831,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 460,
+      "bottomRightX": 694,
+      "bottomRightY": 485,
+      "content": "तावद्भवतु लोकेश द्वितीयोऽयं वरो मम ॥७५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9814531539286327,
+        "minimumContentConfidenceScore": 0.9515696250173712,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 485,
+      "bottomRightX": 735,
+      "bottomRightY": 552,
+      "content": "Let my progeny continue without cessation till the sun and the moon go on keeping the world warm ; O lord of the people ! this is the second boon sought by me. 75",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.98665771852398,
+        "minimumContentConfidenceScore": 0.5573280004187244,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 552,
+      "bottomRightX": 667,
+      "bottomRightY": 577,
+      "content": "तिलोत्तमाद्या या देव्य: सद् पगुणसंयुताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9023514240421013,
+        "minimumContentConfidenceScore": 0.7577755182085492,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 577,
+      "bottomRightX": 705,
+      "bottomRightY": 601,
+      "content": "तास्ता मे दयिताः सन्तु सहस्राणि तु पोडश ॥७६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9698562551754691,
+        "minimumContentConfidenceScore": 0.8272700276755531,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 601,
+      "bottomRightX": 737,
+      "bottomRightY": 668,
+      "content": "The beautiful damsels of good quality Tilottamā and others, however there (in the heaven) let all the sixteen thousand and of them be my wives. 76",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812758101450947,
+        "minimumContentConfidenceScore": 0.6070082353808026,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 668,
+      "bottomRightX": 670,
+      "bottomRightY": 692,
+      "content": "अजेयत्वं 'सदा श्रीमां न जहातु कदाचन ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9428042782368978,
+        "minimumContentConfidenceScore": 0.7761329718132406,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 692,
+      "bottomRightX": 706,
+      "bottomRightY": 716,
+      "content": "इति पञ्च वरा मेञ्च वृत्तास्त्वतः पितामह ॥७७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9203098636411176,
+        "minimumContentConfidenceScore": 0.7416350116310079,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 716,
+      "bottomRightX": 739,
+      "bottomRightY": 783,
+      "content": "Let me remain always undefeated by the enemies and the prosperity must never shunt me. O Progenitor of the people ! these are the five boons I am seeking from you.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992538466484625,
+        "minimumContentConfidenceScore": 0.9943867688938173,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 547,
+      "topLeftY": 783,
+      "bottomRightX": 625,
+      "bottomRightY": 804,
+      "content": "### मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997956614843478,
+        "minimumContentConfidenceScore": 0.9996152213196003,
+        "blockTypeConfidenceScore": 0.9992008640322413
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 809,
+      "bottomRightX": 690,
+      "bottomRightY": 833,
+      "content": "मायया मोहितो भौमो मुनिशापं विस्मृत्य च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9712133423418762,
+        "minimumContentConfidenceScore": 0.866597557741411,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 833,
+      "bottomRightX": 702,
+      "bottomRightY": 857,
+      "content": "अन्यद्वरान्तरं वक्रं मुनिशापस्तथा स्थितः ॥७८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8657916541585327,
+        "minimumContentConfidenceScore": 0.5431896638409278,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 860,
+      "bottomRightX": 526,
+      "bottomRightY": 881,
+      "content": "*Mārkaṇḍeya said:*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9895894357293202,
+        "minimumContentConfidenceScore": 0.981521735836391,
+        "blockTypeConfidenceScore": 0.9946246967653003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 881,
+      "bottomRightX": 742,
+      "bottomRightY": 905,
+      "content": "The son of Bhūmi (Naraka) being under the spell of",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9849854083745931,
+        "minimumContentConfidenceScore": 0.8561509376627576,
+        "blockTypeConfidenceScore": 0.9997055205778066
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 905,
+      "bottomRightX": 674,
+      "bottomRightY": 937,
+      "content": "* सर्वत्र नास्ति । 1. कदा श्रीमां न जहातु विभूतिभिः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9516183965328344,
+        "minimumContentConfidenceScore": 0.717130114474272,
+        "blockTypeConfidenceScore": 0.8062628858581464
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 931,
+      "bottomRightX": 141,
+      "bottomRightY": 951,
+      "content": "1. तदा स M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9949193131614618,
+        "minimumContentConfidenceScore": 0.9837606818034933,
+        "blockTypeConfidenceScore": 0.983457249262555
+      },
+      "type": "footer"
+    }
+  ]
+}

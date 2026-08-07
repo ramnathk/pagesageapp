@@ -1,0 +1,535 @@
+{
+  "index": 82,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9564616219110222,
+    "minimumPageConfidenceScore": 0.15746003813089618
+  },
+  "blocks": [
+    {
+      "topLeftX": 19,
+      "topLeftY": 76,
+      "bottomRightX": 51,
+      "bottomRightY": 94,
+      "content": "446",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999582784885006,
+        "minimumContentConfidenceScore": 0.9999582784885006,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 605,
+      "topLeftY": 68,
+      "bottomRightX": 706,
+      "bottomRightY": 92,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997573693345845,
+        "minimumContentConfidenceScore": 0.997573693345845,
+        "blockTypeConfidenceScore": 0.9999263372490262
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 119,
+      "bottomRightX": 322,
+      "bottomRightY": 146,
+      "content": "विसर्जनमनेनैव मन्त्रेण वत्स भैरव ॥२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8792682212145444,
+        "minimumContentConfidenceScore": 0.7986406512677762,
+        "blockTypeConfidenceScore": 0.9990108270710697
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 147,
+      "bottomRightX": 295,
+      "bottomRightY": 173,
+      "content": "कर्तव्यमम्भसि स्थाप्य विसृज्य च विभूतये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8752343537097919,
+        "minimumContentConfidenceScore": 0.5573604898777383,
+        "blockTypeConfidenceScore": 0.9999507689867486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 175,
+      "bottomRightX": 354,
+      "bottomRightY": 290,
+      "content": "O dear child Bhairava! the act of dismissal (of the Goddess) should be performed with the following mantra; this is to be done in order to obtain prosperity by putting the image of the goddess in the water after having abandoned her (the image). 25b-26a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974520363953018,
+        "minimumContentConfidenceScore": 0.9397925217442343,
+        "blockTypeConfidenceScore": 0.9995257720246454
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 292,
+      "bottomRightX": 324,
+      "bottomRightY": 319,
+      "content": "उत्तिष्ठ देवि चण्डेशे शुभां पूजां प्रगृह्य च ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862027664190606,
+        "minimumContentConfidenceScore": 0.947971228953766,
+        "blockTypeConfidenceScore": 0.9998942725376461
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 319,
+      "bottomRightX": 296,
+      "bottomRightY": 345,
+      "content": "कुरुष्व मम कल्याणमष्टभिः शक्तिभिः सह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9765897722467605,
+        "minimumContentConfidenceScore": 0.9461558423461369,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 345,
+      "bottomRightX": 334,
+      "bottomRightY": 370,
+      "content": "गच्छ गच्छ परं स्थानं स्वस्थानं देवि चण्डिके' ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870164014057402,
+        "minimumContentConfidenceScore": 0.9253144941096688,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 372,
+      "bottomRightX": 355,
+      "bottomRightY": 467,
+      "content": "\"Rise up O goddess! O fierce goddess! and bring welfare to me by accepting the auspicious worship offered by me; O goddess! now proceed, proceed together with the eight śaktīs to thy supreme abode, thine own abode. 26b-27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898594669651102,
+        "minimumContentConfidenceScore": 0.634253787242166,
+        "blockTypeConfidenceScore": 0.9999495770114563
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 470,
+      "bottomRightX": 285,
+      "bottomRightY": 498,
+      "content": "यत् पूजितं मया देवि परिपूर्णं तदस्तु मे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942954282850185,
+        "minimumContentConfidenceScore": 0.9821989020290338,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 498,
+      "bottomRightX": 326,
+      "bottomRightY": 523,
+      "content": "ब्रज त्वं स्रोतसि जले तिष्ठ गेहे च भूतये' ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.901132441263087,
+        "minimumContentConfidenceScore": 0.5367479645465071,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 526,
+      "bottomRightX": 358,
+      "bottomRightY": 596,
+      "content": "O goddess! let what the worship offered by me be perfect for me. Let thee flow in the current of the water, and also remain in home for bringing prosperity. 28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998888161475359,
+        "minimumContentConfidenceScore": 0.9986990946250154,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 599,
+      "bottomRightX": 308,
+      "bottomRightY": 626,
+      "content": "निमज्ज्याम्भसि सन्त्यज्य' पत्रिकावजिते जले ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742346556243435,
+        "minimumContentConfidenceScore": 0.9419597393690428,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 627,
+      "bottomRightX": 327,
+      "bottomRightY": 658,
+      "content": "पुत्रायुर्धनवृद्धं यर्थं स्थापितासि जले मया ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9274479875209232,
+        "minimumContentConfidenceScore": 0.832293993451108,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 660,
+      "bottomRightX": 359,
+      "bottomRightY": 775,
+      "content": "Having performed the dismissal rite I have caused thee emersed in the water free from leaves (or, in that water where Navapatrikā was emersed); with a view to obtaining son(s), long life, wealth and prosperity; thou hast been put in the water by me\". 29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980348084782046,
+        "minimumContentConfidenceScore": 0.9562591344832423,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 781,
+      "bottomRightX": 287,
+      "bottomRightY": 811,
+      "content": "इत्यनेन तु मन्त्रेण देवीं संस्थापयेज्जले ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9645179317904002,
+        "minimumContentConfidenceScore": 0.8037641867148319,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 811,
+      "bottomRightX": 328,
+      "bottomRightY": 836,
+      "content": "सर्वलोक-हितार्थाय सर्वलोकविभूतये ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9927427993531478,
+        "minimumContentConfidenceScore": 0.9816122108941416,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 846,
+      "bottomRightX": 360,
+      "bottomRightY": 871,
+      "content": "With this mantra the (image of) goddess should be put",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999540935930842,
+        "minimumContentConfidenceScore": 0.9998079297341484,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 944,
+      "bottomRightX": 121,
+      "bottomRightY": 967,
+      "content": "1. परमेश्वरि M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9610894219933791,
+        "minimumContentConfidenceScore": 0.8865521729544342,
+        "blockTypeConfidenceScore": 0.8019516292847821
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 944,
+      "bottomRightX": 237,
+      "bottomRightY": 968,
+      "content": "2. भूतले V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9784170964028331,
+        "minimumContentConfidenceScore": 0.9365368463383696,
+        "blockTypeConfidenceScore": 0.9999538693158945
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 274,
+      "topLeftY": 944,
+      "bottomRightX": 343,
+      "bottomRightY": 968,
+      "content": "3. सम्पूज्य M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9830137849153755,
+        "minimumContentConfidenceScore": 0.9494546856088675,
+        "blockTypeConfidenceScore": 0.9999792032486612
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 386,
+      "topLeftY": 111,
+      "bottomRightX": 703,
+      "bottomRightY": 157,
+      "content": "into the water for the sake of welfare of the entire world and for the sake of prosperity of all men. 30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999028467127061,
+        "minimumContentConfidenceScore": 0.9989105130942799,
+        "blockTypeConfidenceScore": 0.9987353603118168
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 154,
+      "bottomRightX": 631,
+      "bottomRightY": 185,
+      "content": "दुर्गा-तन्त्रेण मन्त्रेण पूजितव्ये उभे अपि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935253565018738,
+        "minimumContentConfidenceScore": 0.976787687333355,
+        "blockTypeConfidenceScore": 0.9999295522725348
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 182,
+      "bottomRightX": 674,
+      "bottomRightY": 209,
+      "content": "भद्रकालीमुग्रचण्डां महामायां महोत्सवे ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.959724472909748,
+        "minimumContentConfidenceScore": 0.8634020033799678,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 388,
+      "topLeftY": 209,
+      "bottomRightX": 706,
+      "bottomRightY": 276,
+      "content": "Both the goddess Bhadrakāl and Ugrācaṇḍā, who are the manifestations of Mahāmāyā, are to be worshipped during that great festival by the mantra prescribed in Durgā-tantra. 31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9697232909723129,
+        "minimumContentConfidenceScore": 0.500532969612942,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 284,
+      "bottomRightX": 635,
+      "bottomRightY": 312,
+      "content": "नेत्रबीजं तु सर्वासां पूजने परिकीर्तितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842286585017908,
+        "minimumContentConfidenceScore": 0.965112570620379,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 310,
+      "bottomRightX": 676,
+      "bottomRightY": 338,
+      "content": "योगिनीनां तु सर्वासां मूलमूर्तस्तथैव च ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9807789824495683,
+        "minimumContentConfidenceScore": 0.9201557372317838,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 338,
+      "bottomRightX": 706,
+      "bottomRightY": 375,
+      "content": "The netrabīja has been recommended for worshipping all the yoginīs as well as the fundamental form. 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9858703855438106,
+        "minimumContentConfidenceScore": 0.8026046241112239,
+        "blockTypeConfidenceScore": 0.9999389685688888
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 372,
+      "bottomRightX": 650,
+      "bottomRightY": 396,
+      "content": "मन्त्रं तथोग्रचण्डायाः पृथक् त्वं शृणु भैरव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9297995162616387,
+        "minimumContentConfidenceScore": 0.769675513020623,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 396,
+      "bottomRightX": 678,
+      "bottomRightY": 420,
+      "content": "आद्यद्वयं नेत्रबीजं मन्त्रस्योपान्तमन्तरे ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8717431946076017,
+        "minimumContentConfidenceScore": 0.6431536837374541,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 420,
+      "bottomRightX": 647,
+      "bottomRightY": 446,
+      "content": "वह्निर्नाञ्जतःस्वरेणैन्दुबिन्दुभ्यां तन्त्रमौग्रकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8788563191775531,
+        "minimumContentConfidenceScore": 0.790337587504225,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 394,
+      "topLeftY": 445,
+      "bottomRightX": 710,
+      "bottomRightY": 574,
+      "content": "O Bhairava! listen to the mantra that is different and particularly prescribed for Ugrācaṇḍā; the mantra is, the penultimate syllable together with Agni's syllable and last vowel with the candra and bindu is to be placed between two bijas of the netrabīja mantra, thus it forms the augra-tantra (alṃ hraum hrīm) the complete mantra of Ugrācaṇḍā. 33-34a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9737864962165017,
+        "minimumContentConfidenceScore": 0.5606335565101683,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 574,
+      "bottomRightX": 682,
+      "bottomRightY": 600,
+      "content": "नेत्रबीजं द्वितीयं तु द्विधावर्तितमुच्यते ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.92609901907352,
+        "minimumContentConfidenceScore": 0.7710288186919425,
+        "blockTypeConfidenceScore": 0.9999893904859
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 599,
+      "bottomRightX": 655,
+      "bottomRightY": 627,
+      "content": "भद्रकालीमुग्रचण्डं धर्मकामार्थसिद्धये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8672663063654218,
+        "minimumContentConfidenceScore": 0.6953341918179817,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 627,
+      "bottomRightX": 713,
+      "bottomRightY": 691,
+      "content": "If the second netrabīja is repeated twice it is stated to be Bhadrakālīs mantra, which is meant for achieving success in dharma, artha and kāma. 34b-35a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9816437048696189,
+        "minimumContentConfidenceScore": 0.5885437424742903,
+        "blockTypeConfidenceScore": 0.9999854566779314
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 693,
+      "bottomRightX": 685,
+      "bottomRightY": 720,
+      "content": "यदा तु वैष्णवी देवी महामाया जगन्मयी ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9793060539312729,
+        "minimumContentConfidenceScore": 0.9195399533651636,
+        "blockTypeConfidenceScore": 0.999866145891075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 720,
+      "bottomRightX": 672,
+      "bottomRightY": 745,
+      "content": "पूज्यते वैष्णवी देवी तन्त्रोक्ता अष्टयोगिनीः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9538995192191985,
+        "minimumContentConfidenceScore": 0.7694131619349057,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 745,
+      "bottomRightX": 685,
+      "bottomRightY": 771,
+      "content": "ताः प्रोक्ताः शैलपुत्र्याश्च पूर्वकल्पे च भैरव ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9629286104705062,
+        "minimumContentConfidenceScore": 0.8063137835687803,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 771,
+      "bottomRightX": 652,
+      "bottomRightY": 796,
+      "content": "उग्रचण्डादयश्चाष्टौ दुर्गतन्त्रस्य कीर्तिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9554564909817191,
+        "minimumContentConfidenceScore": 0.8531449608972831,
+        "blockTypeConfidenceScore": 0.9999752050825816
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 796,
+      "bottomRightX": 718,
+      "bottomRightY": 957,
+      "content": "When Mahāmāyā, in whom the entire world is contained, is worshipped in the form of the goddess Vaiṣṇavī, thereby the worship of the eight yoginīs mentioned in the Vaiṣṇavī-devī-tantra is also accomplished. O Bhairava! these eight yoginīs are Śaila-puttrī and others, as has been stated in Pārvakalpa. Ugrācaṇḍā and others are recommended in Durgā-tantra. 35b-37a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952022969980472,
+        "minimumContentConfidenceScore": 0.9022945671877722,
+        "blockTypeConfidenceScore": 0.9999243078326592
+      },
+      "type": "text"
+    }
+  ]
+}

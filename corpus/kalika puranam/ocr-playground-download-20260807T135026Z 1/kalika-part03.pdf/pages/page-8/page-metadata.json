@@ -1,0 +1,574 @@
+{
+  "index": 7,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.955676881954081,
+    "minimumPageConfidenceScore": 0.1583657287797319
+  },
+  "blocks": [
+    {
+      "topLeftX": 53,
+      "topLeftY": 28,
+      "bottomRightX": 76,
+      "bottomRightY": 46,
+      "content": "90",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973105002509953,
+        "minimumContentConfidenceScore": 0.9973105002509953,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 636,
+      "topLeftY": 21,
+      "bottomRightX": 739,
+      "bottomRightY": 43,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964946133860085,
+        "minimumContentConfidenceScore": 0.9964946133860085,
+        "blockTypeConfidenceScore": 0.999999724901756
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 71,
+      "bottomRightX": 289,
+      "bottomRightY": 97,
+      "content": "शम्भुः कपाली तज्जाया तत्संसर्गाद्विगर्हिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8043380410857919,
+        "minimumContentConfidenceScore": 0.7319444721023284,
+        "blockTypeConfidenceScore": 0.997366467969059
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 97,
+      "bottomRightX": 336,
+      "bottomRightY": 122,
+      "content": "अतः शम्भुः सती चापि नाध्वरे मे मिलिष्यतः ॥ १२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9686013357845804,
+        "minimumContentConfidenceScore": 0.7914374552543023,
+        "blockTypeConfidenceScore": 0.9999846222381212
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 122,
+      "bottomRightX": 366,
+      "bottomRightY": 212,
+      "content": "\"Śambhu is a Kapālin (wearer of human skull) and his wife has been degraded because of the association with him, hence, both Śambhu and Satti shall not join my sacrifice\"— (thus said Dakṣa). 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9714188696429445,
+        "minimumContentConfidenceScore": 0.4265835690707382,
+        "blockTypeConfidenceScore": 0.9999727018181879
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 217,
+      "bottomRightX": 286,
+      "bottomRightY": 244,
+      "content": "इत्यनाह्वानहेतुर्मे श्रुतपूर्वः नुरः मुखात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.86202138785189,
+        "minimumContentConfidenceScore": 0.5206974322492157,
+        "blockTypeConfidenceScore": 0.9999337240286982
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 244,
+      "bottomRightX": 330,
+      "bottomRightY": 268,
+      "content": "दक्षस्य वीरिणीं श्लक्षणां गदतस्तस्य मन्दिरे ॥ १३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8998599079602247,
+        "minimumContentConfidenceScore": 0.3125979744560986,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 271,
+      "bottomRightX": 366,
+      "bottomRightY": 337,
+      "content": "I had earlier heard Dakṣa saying this at their residence to his wife Vṛtiṇi, the softspoken one, as the reason for not extending the invitation to Satti and Śambhu to the sacrifice.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987450104879549,
+        "minimumContentConfidenceScore": 0.8093299669364798,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 351,
+      "topLeftY": 337,
+      "bottomRightX": 364,
+      "bottomRightY": 354,
+      "content": "13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999457627138926,
+        "minimumContentConfidenceScore": 0.9999457627138926,
+        "blockTypeConfidenceScore": 0.8149831813855813
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 369,
+      "bottomRightX": 292,
+      "bottomRightY": 398,
+      "content": "एतच्छ्रुत्वा मम वचः सा विवर्णमुखी क्षितौ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.956941276479886,
+        "minimumContentConfidenceScore": 0.8771373842459463,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 398,
+      "bottomRightX": 323,
+      "bottomRightY": 422,
+      "content": "उपविष्टा न मां किंचिदुक्ता कोपपरायणा ॥ १४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9675148042612974,
+        "minimumContentConfidenceScore": 0.8316148196579529,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 427,
+      "bottomRightX": 366,
+      "bottomRightY": 497,
+      "content": "After hearing this from me she (Satti) did not speak to me a single word, sat on the ground and her face turned discoloured in anger. 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967828262372943,
+        "minimumContentConfidenceScore": 0.964149883987364,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 502,
+      "bottomRightX": 273,
+      "bottomRightY": 528,
+      "content": "वभूव वदनं तस्यास्तत्स्वगात् सरूपं हर ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8468262671617058,
+        "minimumContentConfidenceScore": 0.6414762929709991,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 531,
+      "bottomRightX": 316,
+      "bottomRightY": 559,
+      "content": "भ्रुकुटीकुटिलं श्यामं यथा खं धूमकेतुना ॥ १५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9623138895997354,
+        "minimumContentConfidenceScore": 0.8083370068417143,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 565,
+      "bottomRightX": 366,
+      "bottomRightY": 625,
+      "content": "O Hara I immediately in anger her face turned nigrescent with the eye-brows knitting together, like the sky overcast by the meteors (dhūmaketus). 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934783224971874,
+        "minimumContentConfidenceScore": 0.9089028415620138,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 629,
+      "bottomRightX": 288,
+      "bottomRightY": 655,
+      "content": "सा मुहूर्तमिव ध्यात्वा स्फोटेन महता ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9826600673188818,
+        "minimumContentConfidenceScore": 0.9321906050584284,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 655,
+      "bottomRightX": 322,
+      "bottomRightY": 683,
+      "content": "प्राणानुदसृजच्छैपा भित्त्वा मूढोनमात्मनः ॥ १६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9488695955069653,
+        "minimumContentConfidenceScore": 0.8577509511665387,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 691,
+      "bottomRightX": 366,
+      "bottomRightY": 754,
+      "content": "Concentrating her mind on meditation for a moment she made an indivisible sound (sphoṭa) and caused her spirit to come out of her body by breaking open the plate of the head.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967325516646472,
+        "minimumContentConfidenceScore": 0.9305084154082478,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 351,
+      "topLeftY": 760,
+      "bottomRightX": 365,
+      "bottomRightY": 777,
+      "content": "16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999563713049341,
+        "minimumContentConfidenceScore": 0.9999563713049341,
+        "blockTypeConfidenceScore": 0.9998376633096937
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 171,
+      "topLeftY": 785,
+      "bottomRightX": 247,
+      "bottomRightY": 809,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9470933032275646,
+        "minimumContentConfidenceScore": 0.8670357344411265,
+        "blockTypeConfidenceScore": 0.6222244477107108
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 811,
+      "bottomRightX": 289,
+      "bottomRightY": 836,
+      "content": "इति श्रुत्वा वचस्तस्या विजयाया वृषध्वजः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9731756378145549,
+        "minimumContentConfidenceScore": 0.9450789483771471,
+        "blockTypeConfidenceScore": 0.9998860489022633
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 836,
+      "bottomRightX": 313,
+      "bottomRightY": 863,
+      "content": "अतीव कोपादुतस्यौ दिग्धश्चुरिव पावकः ॥ १७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8863866500914321,
+        "minimumContentConfidenceScore": 0.4831613899069708,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 867,
+      "bottomRightX": 157,
+      "bottomRightY": 888,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8767258911637056,
+        "minimumContentConfidenceScore": 0.7767436109445522,
+        "blockTypeConfidenceScore": 0.9386371821404474
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 889,
+      "bottomRightX": 366,
+      "bottomRightY": 933,
+      "content": "Śambhu hearing Vijayā saying thus rose in a violent anger like the blazing fire. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990787109345793,
+        "minimumContentConfidenceScore": 0.9919040841379895,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 79,
+      "bottomRightX": 648,
+      "bottomRightY": 104,
+      "content": "तस्य कोपपरीतस्य कर्णनासाक्षिववन्नतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8996589726382747,
+        "minimumContentConfidenceScore": 0.6413468959557102,
+        "blockTypeConfidenceScore": 0.9999653112986742
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 105,
+      "bottomRightX": 678,
+      "bottomRightY": 130,
+      "content": "घोरा जलन्त्यः कणिकाः सृजन्त्योऽन्नेमंहारवम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9124554993517732,
+        "minimumContentConfidenceScore": 0.8104294556252171,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 131,
+      "bottomRightX": 715,
+      "bottomRightY": 157,
+      "content": "उल्का विनिःश्वता वह्नयः कल्पान्तादित्यवर्चसः ॥ १८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9252477192568616,
+        "minimumContentConfidenceScore": 0.6781573148913097,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 164,
+      "bottomRightX": 739,
+      "bottomRightY": 251,
+      "content": "Then innumerable spark meteors emerged from the ears, nose, eyes and the mouth of Śambhu, who raged in anger and shone like the terrible sun at the end of a cycle of the world (kalpa). 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978285528500531,
+        "minimumContentConfidenceScore": 0.9426579905485083,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 259,
+      "bottomRightX": 648,
+      "bottomRightY": 285,
+      "content": "अथ तत्र जगामाशु दक्षो यत्र महातपाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8909884516637915,
+        "minimumContentConfidenceScore": 0.3746993080236562,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 286,
+      "bottomRightX": 705,
+      "bottomRightY": 312,
+      "content": "यज्ञञ्चक्रे हरो गत्वा यज्ञवाटाद् वहिःस्थितः ॥ १९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9576635993627439,
+        "minimumContentConfidenceScore": 0.8625999760185618,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 322,
+      "bottomRightX": 739,
+      "bottomRightY": 388,
+      "content": "Then Hara dashed to the spot where Dakṣa was performing the sacrifice and stopped outside the sacrificial enclosure. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995718692764131,
+        "minimumContentConfidenceScore": 0.9966538240945745,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 396,
+      "bottomRightX": 641,
+      "bottomRightY": 422,
+      "content": "तं यज्ञं ददृशे भर्गः कोपेन महतावृतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742318319296894,
+        "minimumContentConfidenceScore": 0.8622205529638509,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 422,
+      "bottomRightX": 682,
+      "bottomRightY": 447,
+      "content": "महाधनसमापन्नं पात्रीयूपादिभिर्वृतम् ॥ २० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9687149662846253,
+        "minimumContentConfidenceScore": 0.8532231186480738,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 452,
+      "bottomRightX": 740,
+      "bottomRightY": 518,
+      "content": "From that spot highly enraged Bharga observed that great riches were collected in the sacrifice. Utensils and altars were here and there in the sacrificial ground. 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996697823508187,
+        "minimumContentConfidenceScore": 0.9925371120752511,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 525,
+      "bottomRightX": 654,
+      "bottomRightY": 551,
+      "content": "हुताज्याहुतिसंवृद्धं दीप्तवह्निविराजितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9462017321657407,
+        "minimumContentConfidenceScore": 0.896099393638288,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 551,
+      "bottomRightX": 728,
+      "bottomRightY": 576,
+      "content": "यथास्थानस्थितान् सर्वान् दिक्पालान् सायुधध्वजान् ॥ २१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9769317307456935,
+        "minimumContentConfidenceScore": 0.9334246705485421,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 582,
+      "bottomRightX": 668,
+      "bottomRightY": 609,
+      "content": "विधादारं तथा विष्णुं यज्ञमध्ये व्यवस्थितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9472333149837731,
+        "minimumContentConfidenceScore": 0.737864629533562,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 609,
+      "bottomRightX": 708,
+      "bottomRightY": 638,
+      "content": "ददर्श कुपितः शम्भुस्तान् दृष्ट्वातीव कोपतः ॥ २२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9723592977523734,
+        "minimumContentConfidenceScore": 0.9039530772610704,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 644,
+      "bottomRightX": 738,
+      "bottomRightY": 776,
+      "content": "That the bright flames of the burning fire were rising high due to constant pouring of oblations of ghee in the fire, wearing flags and weapons the guardians of the quarter (dikpālas) were taking their respective positions. Brahmā and Viṣṇu were in the midst of the sacrificial ground—seeing these Śambhu became terribly enraged, who was already angry. 21-22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982254662407385,
+        "minimumContentConfidenceScore": 0.9605559059139327,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 708,
+      "topLeftY": 775,
+      "bottomRightX": 736,
+      "bottomRightY": 793,
+      "content": "21-22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919999845553102,
+        "minimumContentConfidenceScore": 0.9919999845553102,
+        "blockTypeConfidenceScore": 0.9978972874152696
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 805,
+      "bottomRightX": 661,
+      "bottomRightY": 831,
+      "content": "भर्गं सूर्यं तथा सोमं भार्याभिः सह संवृतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9552190410996668,
+        "minimumContentConfidenceScore": 0.8131975475896419,
+        "blockTypeConfidenceScore": 0.9999790196052284
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 831,
+      "bottomRightX": 690,
+      "bottomRightY": 857,
+      "content": "सहस्राक्षं गौतमं च पूर्वं भागे व्यवस्थितम् ॥ २३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705581994639358,
+        "minimumContentConfidenceScore": 0.8289632134677974,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 865,
+      "bottomRightX": 738,
+      "bottomRightY": 934,
+      "content": "There he saw Bhaga, Sūrya and also Soma (moon) surrounded by his wives, Indra and the sage Gautama seated in the eastern part of the sacrificial pandal. 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916969600189625,
+        "minimumContentConfidenceScore": 0.8603357086381669,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    }
+  ]
+}

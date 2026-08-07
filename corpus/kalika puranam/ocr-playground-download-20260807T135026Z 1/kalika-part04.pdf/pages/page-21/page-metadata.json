@@ -1,0 +1,639 @@
+{
+  "index": 20,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 775
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9580995117257394,
+    "minimumPageConfidenceScore": 0.13174149563772966
+  },
+  "blocks": [
+    {
+      "topLeftX": 46,
+      "topLeftY": 35,
+      "bottomRightX": 157,
+      "bottomRightY": 56,
+      "content": "Chapter Thirty",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999630901067457,
+        "minimumContentConfidenceScore": 0.9999330943042812,
+        "blockTypeConfidenceScore": 0.9997435474316212
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 686,
+      "topLeftY": 36,
+      "bottomRightX": 714,
+      "bottomRightY": 54,
+      "content": "197",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999938011552557,
+        "minimumContentConfidenceScore": 0.9999938011552557,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 87,
+      "bottomRightX": 258,
+      "bottomRightY": 111,
+      "content": "वसिष्ठमात्रे त्वथ कश्यपं च",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8561005374438388,
+        "minimumContentConfidenceScore": 0.713043508820336,
+        "blockTypeConfidenceScore": 0.999192294722194
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 113,
+      "bottomRightX": 297,
+      "bottomRightY": 139,
+      "content": "विश्वादिमित्रं च सगौतमं मुनिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9107735760496922,
+        "minimumContentConfidenceScore": 0.7478274016485595,
+        "blockTypeConfidenceScore": 0.9999802116501774
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 139,
+      "bottomRightX": 258,
+      "bottomRightY": 162,
+      "content": "महातपस्थं जमदग्निमुख्यं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8399140936714407,
+        "minimumContentConfidenceScore": 0.821323089828438,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 162,
+      "bottomRightX": 312,
+      "bottomRightY": 186,
+      "content": "तया भरद्वाजमुनिं तपोनिधिम् ॥८४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8802219254779615,
+        "minimumContentConfidenceScore": 0.6979880814119963,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 187,
+      "bottomRightX": 261,
+      "bottomRightY": 213,
+      "content": "निधाय पृष्ठे स हि तोयमध्ये",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8824338444978654,
+        "minimumContentConfidenceScore": 0.6495872921348927,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 213,
+      "bottomRightX": 285,
+      "bottomRightY": 238,
+      "content": "स्थितो महानौप्रवरे मुनीन्द्रान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847925032488994,
+        "minimumContentConfidenceScore": 0.9544060990051325,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 238,
+      "bottomRightX": 281,
+      "bottomRightY": 262,
+      "content": "ततः शिवं सान्त्वयितुं जनार्दनो",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.953676355237268,
+        "minimumContentConfidenceScore": 0.8784609111088791,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 262,
+      "bottomRightX": 313,
+      "bottomRightY": 287,
+      "content": "जगाम यस्मिन् युयुधे स पोत्रिभिः ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9477972812146885,
+        "minimumContentConfidenceScore": 0.8053175350326973,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 289,
+      "bottomRightX": 372,
+      "bottomRightY": 398,
+      "content": "Hari taking on his back Vasiṣṭha, Kāśyapa Viśvāmitra, the sage Gautama, Jamadagni, engaged in severe austerity and the ascetic Bharadvāja put them in the boat, floating on the water. Thereafter Janārdana proceeded to console Śiva, where he was fighting the varāhas. 84-85.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988333473270166,
+        "minimumContentConfidenceScore": 0.7989241851880136,
+        "blockTypeConfidenceScore": 0.9997461486569031
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 400,
+      "bottomRightX": 262,
+      "bottomRightY": 427,
+      "content": "आन्तं वराहैरतिपौत्रभट्टने-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9072027253090548,
+        "minimumContentConfidenceScore": 0.9047452884444079,
+        "blockTypeConfidenceScore": 0.9995245810795839
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 132,
+      "topLeftY": 427,
+      "bottomRightX": 288,
+      "bottomRightY": 451,
+      "content": "निपीडितं व्यात्तमुखं स्वसन्तम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.93878520723365,
+        "minimumContentConfidenceScore": 0.8612236190666597,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 133,
+      "topLeftY": 452,
+      "bottomRightX": 268,
+      "bottomRightY": 478,
+      "content": "अथागतं वीर्य हरं वराहः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.932161659892025,
+        "minimumContentConfidenceScore": 0.796707279313554,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 133,
+      "topLeftY": 478,
+      "bottomRightX": 303,
+      "bottomRightY": 503,
+      "content": "सस्मार पूर्वां नरसिंहमृतिम् ॥८६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9155251387190465,
+        "minimumContentConfidenceScore": 0.7461988157441868,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 505,
+      "bottomRightX": 375,
+      "bottomRightY": 590,
+      "content": "Then Varāha seeing Hara coming towards him panting, heaving long sighs, and tired, being severely beaten by the attack of the varāhas, recollected his earlier image of Narasiṃha. 86",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967728104869252,
+        "minimumContentConfidenceScore": 0.9154010324469877,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 135,
+      "topLeftY": 590,
+      "bottomRightX": 262,
+      "bottomRightY": 615,
+      "content": "स्मृतस्तदा तेन समाजगाम",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991345276901884,
+        "minimumContentConfidenceScore": 0.9794146344310631,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 615,
+      "bottomRightX": 278,
+      "bottomRightY": 639,
+      "content": "सखा वराहस्य हिते नृसिंहः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9836164720260371,
+        "minimumContentConfidenceScore": 0.9225109672693572,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 639,
+      "bottomRightX": 319,
+      "bottomRightY": 666,
+      "content": "तदीयकायान् निजतेज आदात् ॥८७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9502284356483668,
+        "minimumContentConfidenceScore": 0.8162867120292329,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 670,
+      "bottomRightX": 378,
+      "bottomRightY": 756,
+      "content": "Narasiṃha, the friend of Varāha, being recollected arrived there for doing good to him. Varāha having seen Narasiṃha coming towards him had taken away his energy which was in fact his own, from his body. 87",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974304729541831,
+        "minimumContentConfidenceScore": 0.9095883974273045,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 759,
+      "bottomRightX": 266,
+      "bottomRightY": 785,
+      "content": "दृष्टं वराहैः शरभेण तेजो",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9861432249106605,
+        "minimumContentConfidenceScore": 0.9541269962181337,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 785,
+      "bottomRightX": 281,
+      "bottomRightY": 810,
+      "content": "यत् सूर्यतुल्यं प्रविवेश विष्णो ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9427521861443727,
+        "minimumContentConfidenceScore": 0.8397242106817947,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 810,
+      "bottomRightX": 261,
+      "bottomRightY": 835,
+      "content": "विज्ञाय तेजोरहितं नृसिंहं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9738738983014475,
+        "minimumContentConfidenceScore": 0.9301744002603444,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 835,
+      "bottomRightX": 299,
+      "bottomRightY": 859,
+      "content": "ससर्जं निश्चासचयं वराहः ॥८८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9766060506782863,
+        "minimumContentConfidenceScore": 0.9323275484772,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 860,
+      "bottomRightX": 382,
+      "bottomRightY": 907,
+      "content": "The varāhas and the śarabha had seen that the vital spirit, similar to the rays of the sun had entered into Viṣṇu, and",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990956699410307,
+        "minimumContentConfidenceScore": 0.9821990702180745,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 88,
+      "bottomRightX": 722,
+      "bottomRightY": 131,
+      "content": "subsequently Narasiṃha turned bereft of the spirit; then Varāha heaved sighs again and again. 88",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995449305221922,
+        "minimumContentConfidenceScore": 0.9967014051272034,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 138,
+      "bottomRightX": 617,
+      "bottomRightY": 163,
+      "content": "ततस्तु जाता बह्वो वराहा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8952726785568503,
+        "minimumContentConfidenceScore": 0.7260391209864685,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 163,
+      "bottomRightX": 627,
+      "bottomRightY": 188,
+      "content": "बहु प्रमाणाद्भू ततीरुणदंष्ट्राः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8976982773025042,
+        "minimumContentConfidenceScore": 0.8206600101724476,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 188,
+      "bottomRightX": 621,
+      "bottomRightY": 212,
+      "content": "ते वे वराहाः शरभं गिरिशं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9485085247971288,
+        "minimumContentConfidenceScore": 0.8097883454323235,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 213,
+      "bottomRightX": 654,
+      "bottomRightY": 240,
+      "content": "मायाविनो वीतभयास्तुदन्तः ॥८९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9767507105916758,
+        "minimumContentConfidenceScore": 0.9424229112822893,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 246,
+      "bottomRightX": 726,
+      "bottomRightY": 311,
+      "content": "From the sighs of Varāha many varāhas, with wonderful sharp tusks were born, and these undaunted illusory varāhas attacked the śarabha with their tusks. 89",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999081788025392,
+        "minimumContentConfidenceScore": 0.999510629511316,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 317,
+      "bottomRightX": 613,
+      "bottomRightY": 343,
+      "content": "समं नृसिंहेन तदापि युद्धं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9565221760079506,
+        "minimumContentConfidenceScore": 0.9004699456068624,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 343,
+      "bottomRightX": 627,
+      "bottomRightY": 369,
+      "content": "चक्रममर्दु रच भूशं गिरीशम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7425558938216621,
+        "minimumContentConfidenceScore": 0.37247859354027274,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 486,
+      "topLeftY": 369,
+      "bottomRightX": 608,
+      "bottomRightY": 392,
+      "content": "क्षणं महापक्षिसमानरूपाः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9718491712454222,
+        "minimumContentConfidenceScore": 0.9714552988322412,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 486,
+      "topLeftY": 393,
+      "bottomRightX": 649,
+      "bottomRightY": 419,
+      "content": "क्षणं तु गावस्तुरगा नराश्च ॥९०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.933324128733821,
+        "minimumContentConfidenceScore": 0.8393943349646272,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 425,
+      "bottomRightX": 614,
+      "bottomRightY": 450,
+      "content": "क्षणं नृसिंहाश्च वराहरूपा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9801830994079127,
+        "minimumContentConfidenceScore": 0.9664774812435,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 450,
+      "bottomRightX": 628,
+      "bottomRightY": 475,
+      "content": "गोमायवो वैकृतिकाः क्षणं ते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9809787514936026,
+        "minimumContentConfidenceScore": 0.9194769037442938,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 476,
+      "bottomRightX": 607,
+      "bottomRightY": 501,
+      "content": "अनेकरूपाणि भयङ्कुराणि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8284492245454353,
+        "minimumContentConfidenceScore": 0.7770298413517847,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 502,
+      "bottomRightX": 656,
+      "bottomRightY": 528,
+      "content": "वितन्यमानानि रणे वराहैः ॥९१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99630554336591,
+        "minimumContentConfidenceScore": 0.9939243673239102,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 533,
+      "bottomRightX": 732,
+      "bottomRightY": 690,
+      "content": "They, assisted by Narasiṃha, continued to fight Girtśa and thrashed him severely. In the process they assumed the form of big birds in a moment, and changed themselves, next moment, into cows, horses or the men. Sometimes the varāhas turned into narasiṃhas, next moment they took the shape of jackals, thus they presented themselves in various terrible forms in the battle which they fought. 90-91",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942227986168283,
+        "minimumContentConfidenceScore": 0.6305591985890477,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 486,
+      "topLeftY": 694,
+      "bottomRightX": 630,
+      "bottomRightY": 721,
+      "content": "निरिश्य भर्गं च निपीडितं तै-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8735799499822973,
+        "minimumContentConfidenceScore": 0.4386412044591557,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 722,
+      "bottomRightX": 629,
+      "bottomRightY": 748,
+      "content": "रथासदन्याधवस्तं गिरीशम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8993055886444782,
+        "minimumContentConfidenceScore": 0.6996893418632458,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 488,
+      "topLeftY": 748,
+      "bottomRightX": 617,
+      "bottomRightY": 773,
+      "content": "पस्पर्शं विष्णुगिरिशं करेण",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.898433546350269,
+        "minimumContentConfidenceScore": 0.7368156669073067,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 488,
+      "topLeftY": 773,
+      "bottomRightX": 659,
+      "bottomRightY": 799,
+      "content": "तेजो न्यघात्तत्र निजं पुनः स ॥९२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9867045726706213,
+        "minimumContentConfidenceScore": 0.9348154768177276,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 804,
+      "bottomRightX": 731,
+      "bottomRightY": 873,
+      "content": "Mādhava i.e. Viṣṇu riding on a chariot, observing Girtśa severely oppressed touched him with his hands and then transfused him with his own energy. 92",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989475433072392,
+        "minimumContentConfidenceScore": 0.9771946840758265,
+        "blockTypeConfidenceScore": 0.9999521993597025
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 924,
+      "bottomRightX": 142,
+      "bottomRightY": 950,
+      "content": "1. \"...मुद्रम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7011899413189315,
+        "minimumContentConfidenceScore": 0.33832672646582296,
+        "blockTypeConfidenceScore": 0.5543024203478676
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 886,
+      "bottomRightX": 472,
+      "bottomRightY": 908,
+      "content": "1. सततं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957966851725392,
+        "minimumContentConfidenceScore": 0.9931571552502966,
+        "blockTypeConfidenceScore": 0.9990928065843052
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 912,
+      "bottomRightX": 496,
+      "bottomRightY": 936,
+      "content": "2. तदातियुक्तं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9304541398623657,
+        "minimumContentConfidenceScore": 0.7916583983262124,
+        "blockTypeConfidenceScore": 0.9999467162860101
+      },
+      "type": "references"
+    }
+  ]
+}

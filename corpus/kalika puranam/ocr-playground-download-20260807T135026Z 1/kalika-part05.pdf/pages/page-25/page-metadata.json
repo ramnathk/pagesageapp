@@ -1,0 +1,561 @@
+{
+  "index": 24,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9567608169265602,
+    "minimumPageConfidenceScore": 0.25669253425667216
+  },
+  "blocks": [
+    {
+      "topLeftX": 27,
+      "topLeftY": 44,
+      "bottomRightX": 60,
+      "bottomRightY": 63,
+      "content": "294",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998781829478556,
+        "minimumContentConfidenceScore": 0.9998781829478556,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 606,
+      "topLeftY": 39,
+      "bottomRightX": 709,
+      "bottomRightY": 60,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936171803264954,
+        "minimumContentConfidenceScore": 0.9936171803264954,
+        "blockTypeConfidenceScore": 0.9999996698821269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 84,
+      "bottomRightX": 359,
+      "bottomRightY": 156,
+      "content": "The daughter of the mountain being thus addressed by the *vipra* (the *brāhmaṇa*) suggested to her friend by the side-long glance to give the reply of the query. 59-60a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9816362434459808,
+        "minimumContentConfidenceScore": 0.8316420386248052,
+        "blockTypeConfidenceScore": 0.9998230055427972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 152,
+      "bottomRightX": 310,
+      "bottomRightY": 180,
+      "content": "प्रोवाचेदं यथातथ्यं वीक्षन्ती गिरिजामुखम् ॥६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9320866119698943,
+        "minimumContentConfidenceScore": 0.8661088966926251,
+        "blockTypeConfidenceScore": 0.9969866752352582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 176,
+      "bottomRightX": 361,
+      "bottomRightY": 249,
+      "content": "*Vijayā*, as per advice of the daughter of the mountain (*Himālaya*), told the *brāhmaṇa* the real truth while looking at her (*Pārvatī's*) face. 60",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9895326025737162,
+        "minimumContentConfidenceScore": 0.883320593382703,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 245,
+      "bottomRightX": 261,
+      "bottomRightY": 274,
+      "content": "एतस्य गिरिराजस्य तनयेयं द्विजोत्तम ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9651887851153973,
+        "minimumContentConfidenceScore": 0.8909357238743928,
+        "blockTypeConfidenceScore": 0.999740667862359
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 270,
+      "bottomRightX": 331,
+      "bottomRightY": 297,
+      "content": "स्याता च पार्वतीनान्ना कालीति च सुशोभना ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9099993456380139,
+        "minimumContentConfidenceScore": 0.533335515141169,
+        "blockTypeConfidenceScore": 0.9999821189265068
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 301,
+      "bottomRightX": 118,
+      "bottomRightY": 322,
+      "content": "*Vijaya said :*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8112415178020816,
+        "minimumContentConfidenceScore": 0.6690881713604211,
+        "blockTypeConfidenceScore": 0.8956186626694965
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 315,
+      "bottomRightX": 363,
+      "bottomRightY": 386,
+      "content": "O superior most of the twice-born ones ! this is *Pārvatī*, the daughter of the king of the mountains (*Himālaya*), she is also known by the name *Kālī*. 61",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9878523298103241,
+        "minimumContentConfidenceScore": 0.8142457915770225,
+        "blockTypeConfidenceScore": 0.9999775891557117
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 384,
+      "bottomRightX": 273,
+      "bottomRightY": 410,
+      "content": "ऊचे यन्न च केनापि शंकरं वृषभध्वजम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9150488761327711,
+        "minimumContentConfidenceScore": 0.6788686263741804,
+        "blockTypeConfidenceScore": 0.9999898673126559
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 409,
+      "bottomRightX": 320,
+      "bottomRightY": 437,
+      "content": "वाञ्छन्ती दयितं तीव्रं तपश्चरति वै पतिम् ॥६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9861532690315584,
+        "minimumContentConfidenceScore": 0.9370809493284419,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 434,
+      "bottomRightX": 367,
+      "bottomRightY": 502,
+      "content": "With a view to having *Śaṅkara*, the bull-rider, for her husband, she has been practising severe austerity, which has however, not been told to *Śaṅkara* by any body so far. 62",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973503897454413,
+        "minimumContentConfidenceScore": 0.9537707708743822,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 500,
+      "bottomRightX": 279,
+      "bottomRightY": 526,
+      "content": "त्रीणि वर्षसहस्राणि तपस्तपति भामिनी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9685318809012913,
+        "minimumContentConfidenceScore": 0.9538474396595072,
+        "blockTypeConfidenceScore": 0.9999848606494245
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 526,
+      "bottomRightX": 289,
+      "bottomRightY": 551,
+      "content": "न शंकरो गिरिसुतामद्याप्यभ्युपपद्यते ॥६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9608741743089521,
+        "minimumContentConfidenceScore": 0.8570672681924711,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 551,
+      "bottomRightX": 367,
+      "bottomRightY": 617,
+      "content": "This passionate lady has been constantly practising severe austerity for three thousand years, but till today *Śaṅkara* is not accepting her. 63",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999296401303147,
+        "minimumContentConfidenceScore": 0.9991064021505089,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 617,
+      "bottomRightX": 271,
+      "bottomRightY": 641,
+      "content": "शंकरो गिरिशो देवः सर्वगः परमेश्वरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9733081421980798,
+        "minimumContentConfidenceScore": 0.9194802014540784,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 641,
+      "bottomRightX": 305,
+      "bottomRightY": 667,
+      "content": "इति स्म गद्यते देवैर्मु निभिश्च तपोघनैः ॥६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.910900539769169,
+        "minimumContentConfidenceScore": 0.744255764689548,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 666,
+      "bottomRightX": 321,
+      "bottomRightY": 690,
+      "content": "किमेनां स न जानाति किं सानो नास्ति वा गिरेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9711053701853534,
+        "minimumContentConfidenceScore": 0.7927303892999586,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 690,
+      "bottomRightX": 310,
+      "bottomRightY": 716,
+      "content": "इति चिन्ताविषण्णेयमद्य नो लभते सुखम् ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9786402259686349,
+        "minimumContentConfidenceScore": 0.9196509659982475,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 718,
+      "bottomRightX": 368,
+      "bottomRightY": 875,
+      "content": "The God *Śaṅkara*, who is *Girīśa* (one who resides on the mountain) has been described by the gods, and the sages, who have austerity as their wealth, as the great Lord and omnipresent. How is it that he is not aware of her practising austerity ? Or, He might not be present on the slope of this mountain ? Being perturbed by this thought she is unhappy at the moment. 64-65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996107310321861,
+        "minimumContentConfidenceScore": 0.8113185074789732,
+        "blockTypeConfidenceScore": 0.9999800924450729
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 875,
+      "bottomRightX": 280,
+      "bottomRightY": 903,
+      "content": "अप्रापितस्त्वमनया दयसे यदि वा सुखम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9548798232977008,
+        "minimumContentConfidenceScore": 0.7600824302832555,
+        "blockTypeConfidenceScore": 0.9999724634116024
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 902,
+      "bottomRightX": 281,
+      "bottomRightY": 928,
+      "content": "तदेनां शंकरेणाद्य त्वं संगमय सुव्रत ॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8766782402168909,
+        "minimumContentConfidenceScore": 0.7066569114300182,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 80,
+      "bottomRightX": 706,
+      "bottomRightY": 148,
+      "content": "O performer of religious vows ! should you take pity on her without being solicited, then please unite her with *Śaṅkara* today. 66",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987792409990065,
+        "minimumContentConfidenceScore": 0.9752764185483482,
+        "blockTypeConfidenceScore": 0.9999867679437158
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 148,
+      "bottomRightX": 640,
+      "bottomRightY": 174,
+      "content": "इति तस्या वचः श्रुत्वा ब्रह्मचारी तदा द्विजः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9642206716019184,
+        "minimumContentConfidenceScore": 0.8242984118773942,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 174,
+      "bottomRightX": 654,
+      "bottomRightY": 199,
+      "content": "स्मयमान इदं वाक्यं हेलयोवाच पार्वतीम् ॥६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9746508926620953,
+        "minimumContentConfidenceScore": 0.9142760309321363,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 197,
+      "bottomRightX": 706,
+      "bottomRightY": 242,
+      "content": "The twice-born celibate having heard her thus speaking, spoke to *Pārvatī* frivolously, as if surprised. 67",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995969487352679,
+        "minimumContentConfidenceScore": 0.9971230780236617,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 513,
+      "topLeftY": 242,
+      "bottomRightX": 585,
+      "bottomRightY": 265,
+      "content": "ब्राह्मण उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9874842806566684,
+        "minimumContentConfidenceScore": 0.9750227985994442,
+        "blockTypeConfidenceScore": 0.9281578466073163
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 268,
+      "bottomRightX": 622,
+      "bottomRightY": 294,
+      "content": "अमोघदर्शनश्चास्मि हरं चानयितुं क्षमः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9519062997489154,
+        "minimumContentConfidenceScore": 0.8667556596009839,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 292,
+      "bottomRightX": 665,
+      "bottomRightY": 319,
+      "content": "किन्त्येकं निगदाम्यद्य निश्चितं मन्मतं शृणु ॥६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8917104197618654,
+        "minimumContentConfidenceScore": 0.7626969225732209,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 319,
+      "bottomRightX": 507,
+      "bottomRightY": 341,
+      "content": "*The Brāhmaṇa said :*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9753714751934983,
+        "minimumContentConfidenceScore": 0.920255062224244,
+        "blockTypeConfidenceScore": 0.9998089440250215
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 341,
+      "bottomRightX": 711,
+      "bottomRightY": 410,
+      "content": "My appearance does not go in vain, I am capable of bringing *Hara* here. However, I would like to speak something; listen to my views. 68",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968244644028208,
+        "minimumContentConfidenceScore": 0.9239268046227722,
+        "blockTypeConfidenceScore": 0.9999903441405488
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 415,
+      "bottomRightX": 624,
+      "bottomRightY": 441,
+      "content": "जानाम्यहं महादेवं तं वदामि शृणुष्व मे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9546287520232459,
+        "minimumContentConfidenceScore": 0.739556082104618,
+        "blockTypeConfidenceScore": 0.9999815229018083
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 441,
+      "bottomRightX": 642,
+      "bottomRightY": 467,
+      "content": "वृषध्वजो महादेवो भूतिलेपी जटाधरः ॥६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9687084294295893,
+        "minimumContentConfidenceScore": 0.8774475476904275,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 467,
+      "bottomRightX": 628,
+      "bottomRightY": 492,
+      "content": "व्याघ्रचर्माशुक्लचैकः संवीतो गजकृत्तिना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.888860020529784,
+        "minimumContentConfidenceScore": 0.7785934588526705,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 492,
+      "bottomRightX": 654,
+      "bottomRightY": 518,
+      "content": "कपालधारी सर्पोघैः सर्वगात्रेषु वेष्टितः ॥७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9228284491634475,
+        "minimumContentConfidenceScore": 0.6715406935439048,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 518,
+      "bottomRightX": 628,
+      "bottomRightY": 542,
+      "content": "विषदग्धगलस्यक्षो विरूपाक्षो विभीषणः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8583057395743986,
+        "minimumContentConfidenceScore": 0.5787018737672175,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 542,
+      "bottomRightX": 650,
+      "bottomRightY": 568,
+      "content": "अव्यक्तजन्मा सततं गृहभोग्यविवर्जितः ॥७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.985209455083453,
+        "minimumContentConfidenceScore": 0.9660130236203311,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 568,
+      "bottomRightX": 632,
+      "bottomRightY": 593,
+      "content": "ज्ञातिभिर्वान्धर्वहीनो भक्ष्यभोज्यविवर्जितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9014716746057397,
+        "minimumContentConfidenceScore": 0.7128400450925577,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 593,
+      "bottomRightX": 640,
+      "bottomRightY": 619,
+      "content": "स्मशानवासी सततं तत्संगपरिवर्जितः ॥७२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9339937322164764,
+        "minimumContentConfidenceScore": 0.749637662604242,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 619,
+      "bottomRightX": 630,
+      "bottomRightY": 644,
+      "content": "गर्जद्भिर्विकटैस्तीक्ष्णैर्भूतौघैः परिवारितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9445151981747838,
+        "minimumContentConfidenceScore": 0.8351862143161854,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 644,
+      "bottomRightX": 637,
+      "bottomRightY": 670,
+      "content": "शृंगाररसहीनश्च भार्यापुत्रविवर्जितः ॥७३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9737933304239892,
+        "minimumContentConfidenceScore": 0.9568877117709345,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 670,
+      "bottomRightX": 719,
+      "bottomRightY": 931,
+      "content": "I am telling you what I know about *Mahādeva*. Listen to that please. *Mahādeva* is known by the bull as his symbol, he wears matted hair, besmears his body with ashes, makes the tiger skin his clothing, and wears also the elephant hides, he carries the human skull (in his hand), his body is covered by many snakes, his throat is burnt by consuming poison, he has three eyes, with the odd eyes he looks terrible, his parentage is not known, he has no permanent residence, and things of enjoyment, no relatives and friends, no eatables, no enjoyable things; he lives always in the crematorium, being bereft of the company of honesty, he remains surrounded by",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990885712010293,
+        "minimumContentConfidenceScore": 0.9501250858227731,
+        "blockTypeConfidenceScore": 0.9998461244924994
+      },
+      "type": "text"
+    }
+  ]
+}

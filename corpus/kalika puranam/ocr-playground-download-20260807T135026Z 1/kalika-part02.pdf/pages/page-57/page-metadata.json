@@ -1,0 +1,652 @@
+{
+  "index": 56,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9519036800530791,
+    "minimumPageConfidenceScore": 0.12539060148624018
+  },
+  "blocks": [
+    {
+      "topLeftX": 29,
+      "topLeftY": 56,
+      "bottomRightX": 52,
+      "bottomRightY": 75,
+      "content": "42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998988015563536,
+        "minimumContentConfidenceScore": 0.9998988015563536,
+        "blockTypeConfidenceScore": 0.9999931226158483
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 602,
+      "topLeftY": 28,
+      "bottomRightX": 708,
+      "bottomRightY": 48,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976096833755974,
+        "minimumContentConfidenceScore": 0.9976096833755974,
+        "blockTypeConfidenceScore": 0.9999985694917524
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 98,
+      "bottomRightX": 274,
+      "bottomRightY": 128,
+      "content": "योगनिद्रे महामाये विष्णुमाये जगन्मयि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9617081476939973,
+        "minimumContentConfidenceScore": 0.9049121307217984,
+        "blockTypeConfidenceScore": 0.9996117669246398
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 123,
+      "bottomRightX": 314,
+      "bottomRightY": 152,
+      "content": "या प्रमाणार्थसम्पन्ना चेतना सा तावात्मिका ॥ ५४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9052678741636339,
+        "minimumContentConfidenceScore": 0.46399436466436506,
+        "blockTypeConfidenceScore": 0.9997736728009314
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 144,
+      "bottomRightX": 351,
+      "bottomRightY": 219,
+      "content": "O Yoganidrā, ! Viṣṇumāyā ! Mahāmāyā ! Jaganmayi !\nthou art the consciousness, which is composed of means of\nknowledge and the object of cognition. 54",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9805861951032043,
+        "minimumContentConfidenceScore": 0.8481693671456709,
+        "blockTypeConfidenceScore": 0.9997264895188203
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 213,
+      "bottomRightX": 266,
+      "bottomRightY": 244,
+      "content": "ये स्तुवन्ति जगन्मातर्भवन्नोभविष्यकेति च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8917146516249401,
+        "minimumContentConfidenceScore": 0.47830706051989746,
+        "blockTypeConfidenceScore": 0.9999322937076363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 237,
+      "bottomRightX": 301,
+      "bottomRightY": 268,
+      "content": "जगन्मयीति मायेति सर्वं तेषां भविष्यति ॥ ५५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.935346567880678,
+        "minimumContentConfidenceScore": 0.5889535919227161,
+        "blockTypeConfidenceScore": 0.9999905825550351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 259,
+      "bottomRightX": 353,
+      "bottomRightY": 314,
+      "content": "O Mother of the world ! those, who praise thee as\nAmbikā, Jaganmayi and Mahāmāyā they achieve everything. 55",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942062345481748,
+        "minimumContentConfidenceScore": 0.9595867988567051,
+        "blockTypeConfidenceScore": 0.9999772315450165
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 162,
+      "topLeftY": 321,
+      "bottomRightX": 240,
+      "bottomRightY": 344,
+      "content": "### मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9609250851816561,
+        "minimumContentConfidenceScore": 0.8910359432218317,
+        "blockTypeConfidenceScore": 0.9069132093260912
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 345,
+      "bottomRightX": 268,
+      "bottomRightY": 376,
+      "content": "इति स्तुता जगन्माता दक्षेण सुमहात्मना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9350798499510794,
+        "minimumContentConfidenceScore": 0.6331746951027672,
+        "blockTypeConfidenceScore": 0.9999707945761903
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 369,
+      "bottomRightX": 310,
+      "bottomRightY": 400,
+      "content": "तथोवाच तदा दक्षं यथा माता शृणोति न ॥ ५६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9573821713197013,
+        "minimumContentConfidenceScore": 0.7870985192425839,
+        "blockTypeConfidenceScore": 0.9999594704850789
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 400,
+      "bottomRightX": 143,
+      "bottomRightY": 421,
+      "content": "*Mārkandeya said :*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8995681329809962,
+        "minimumContentConfidenceScore": 0.7846631883878515,
+        "blockTypeConfidenceScore": 0.6964120598337068
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 411,
+      "bottomRightX": 354,
+      "bottomRightY": 487,
+      "content": "Having been thus praised by Dakṣa the great Mother of\nthe world whispered to Dakṣa in such a way so that the great\nmother (Vīriṇī) could not hear. 56",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912429979083296,
+        "minimumContentConfidenceScore": 0.872262554531991,
+        "blockTypeConfidenceScore": 0.9999634040871428
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 482,
+      "bottomRightX": 288,
+      "bottomRightY": 513,
+      "content": "सम्मोक्ष्य सर्वं तत्रस्थं यथा दक्षः शृणोति तत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8890306324973383,
+        "minimumContentConfidenceScore": 0.5085619809187397,
+        "blockTypeConfidenceScore": 0.9999712713868034
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 508,
+      "bottomRightX": 321,
+      "bottomRightY": 538,
+      "content": "नान्यः शृणोति च तथा माययाह तदाम्बिका ॥ ५७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9707898316444155,
+        "minimumContentConfidenceScore": 0.8498043821947582,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 533,
+      "bottomRightX": 354,
+      "bottomRightY": 599,
+      "content": "Then Ambikā alluring all those who were there by her\nillusion spoke in the manner that Dakṣa alone could hear it\nand, nobody else. 57",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977633858989179,
+        "minimumContentConfidenceScore": 0.9725909913315199,
+        "blockTypeConfidenceScore": 0.9999843838268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 179,
+      "topLeftY": 595,
+      "bottomRightX": 223,
+      "bottomRightY": 619,
+      "content": "### देव्युवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8504331931170216,
+        "minimumContentConfidenceScore": 0.7008694856659934,
+        "blockTypeConfidenceScore": 0.999985218266486
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 619,
+      "bottomRightX": 257,
+      "bottomRightY": 650,
+      "content": "अहमाराधिता पूर्वं यदर्थं मुनिसत्तम ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9743635024347592,
+        "minimumContentConfidenceScore": 0.9476276443549673,
+        "blockTypeConfidenceScore": 0.9999409948851344
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 646,
+      "bottomRightX": 303,
+      "bottomRightY": 672,
+      "content": "ईप्सितं तव सिद्धं तदवधारय साम्प्रतम् ॥ ५८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9754798151128555,
+        "minimumContentConfidenceScore": 0.9251714145079968,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 673,
+      "bottomRightX": 109,
+      "bottomRightY": 693,
+      "content": "*Devi said :*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9894450026887526,
+        "minimumContentConfidenceScore": 0.9734876503465429,
+        "blockTypeConfidenceScore": 0.9999778873644276
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 690,
+      "bottomRightX": 356,
+      "bottomRightY": 757,
+      "content": "O the superior most of the sages ! the purpose for which\nyou propitiated me in the past, that desire of yours has now\nbeen fulfilled, be aware of it. 58",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991849068771408,
+        "minimumContentConfidenceScore": 0.9902476881775186,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 160,
+      "topLeftY": 755,
+      "bottomRightX": 244,
+      "bottomRightY": 779,
+      "content": "### मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998990139149754,
+        "minimumContentConfidenceScore": 0.9998017942419198,
+        "blockTypeConfidenceScore": 0.9999330088642737
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 781,
+      "bottomRightX": 276,
+      "bottomRightY": 810,
+      "content": "एवमुक्त्वा तदा देवी दक्षञ्च निजमायया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9660018094421873,
+        "minimumContentConfidenceScore": 0.8464985108813343,
+        "blockTypeConfidenceScore": 0.999949934606805
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 808,
+      "bottomRightX": 313,
+      "bottomRightY": 833,
+      "content": "आस्थाय शेषवं भावं जनन्यन्ते रुरोद सा ॥ ५९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9056398067786845,
+        "minimumContentConfidenceScore": 0.5832448479045964,
+        "blockTypeConfidenceScore": 0.9999892712787918
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 839,
+      "bottomRightX": 147,
+      "bottomRightY": 862,
+      "content": "*Mārkandeya said :*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998483156198158,
+        "minimumContentConfidenceScore": 0.9995994237421741,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 859,
+      "bottomRightX": 361,
+      "bottomRightY": 908,
+      "content": "Devi saying thus to Dakṣa assumed the childlike nature\nand started crying to her mother. 59",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956070286896759,
+        "minimumContentConfidenceScore": 0.9443842522508183,
+        "blockTypeConfidenceScore": 0.9999846222381212
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 927,
+      "bottomRightX": 120,
+      "bottomRightY": 951,
+      "content": "1. जनन्यहू V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7445942806186986,
+        "minimumContentConfidenceScore": 0.5671156525791013,
+        "blockTypeConfidenceScore": 0.6019277658048279
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 65,
+      "bottomRightX": 643,
+      "bottomRightY": 96,
+      "content": "ततस्तां वीरिणी यत्नात् सुसंस्कृत्य यथोचितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9825398700046294,
+        "minimumContentConfidenceScore": 0.9300021544735042,
+        "blockTypeConfidenceScore": 0.9989488456569255
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 90,
+      "bottomRightX": 675,
+      "bottomRightY": 123,
+      "content": "शिशुपालेन विधिना तस्यै स्तन्यादिकं ददौ ॥ ६० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842179569829301,
+        "minimumContentConfidenceScore": 0.9543295011937434,
+        "blockTypeConfidenceScore": 0.9999898673126559
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 120,
+      "bottomRightX": 708,
+      "bottomRightY": 175,
+      "content": "Then Vīriṇī having washed her properly with great care\nand fed her breasts following child-nursing rules. 60",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818088305748636,
+        "minimumContentConfidenceScore": 0.744736343309656,
+        "blockTypeConfidenceScore": 0.999866145891075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 172,
+      "bottomRightX": 632,
+      "bottomRightY": 203,
+      "content": "पालिता साध वीरिण्या दक्षेण सुमहात्मना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9289463371497279,
+        "minimumContentConfidenceScore": 0.6980759143743285,
+        "blockTypeConfidenceScore": 0.999838259157712
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 198,
+      "bottomRightX": 665,
+      "bottomRightY": 231,
+      "content": "ववृधे शुक्लपक्षस्य निशानाथो यथान्वहम् ॥ ६१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.925256891001838,
+        "minimumContentConfidenceScore": 0.8102764076913753,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 227,
+      "bottomRightX": 705,
+      "bottomRightY": 282,
+      "content": "She being reared by Vīriṇī and the great Dakṣa began\ngrowing like the moon in the bright fortnight of the moon. 61",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983084366519632,
+        "minimumContentConfidenceScore": 0.9657989411554079,
+        "blockTypeConfidenceScore": 0.9999079788972756
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 279,
+      "bottomRightX": 634,
+      "bottomRightY": 311,
+      "content": "तस्यान्तु सदगुणाः सर्वे विविशुद्धिजसत्तमाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8938787511737539,
+        "minimumContentConfidenceScore": 0.8251989964968766,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 304,
+      "bottomRightX": 670,
+      "bottomRightY": 334,
+      "content": "शेषवेऽपि यथा चन्द्रे कलाः सर्वां मनोहराः ॥ ६२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9332860146451889,
+        "minimumContentConfidenceScore": 0.6964813064979535,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 334,
+      "bottomRightX": 713,
+      "bottomRightY": 413,
+      "content": "O superior most of the twice-born ones ! all the virtues\nhave resided in her person, in her childhood as the pleasing\ndigits reside in the moon. 62",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994798066511126,
+        "minimumContentConfidenceScore": 0.9935443250052376,
+        "blockTypeConfidenceScore": 0.9999787811971367
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 410,
+      "bottomRightX": 631,
+      "bottomRightY": 441,
+      "content": "रेमे सा निजभावेन सखीमध्यगता यदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9880029661695868,
+        "minimumContentConfidenceScore": 0.9662810726464339,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 437,
+      "bottomRightX": 680,
+      "bottomRightY": 467,
+      "content": "तदा लिखति भर्गस्य प्रतिमामन्वहं मुहुः ॥ ६३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9805285668699775,
+        "minimumContentConfidenceScore": 0.9160045587673307,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 467,
+      "bottomRightX": 715,
+      "bottomRightY": 546,
+      "content": "In the midst of her friends when she had been busy in\nplaying the childlike prank she used to draw the portrait of\nBharga everyday. 63",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984099191765864,
+        "minimumContentConfidenceScore": 0.9795890533087629,
+        "blockTypeConfidenceScore": 0.9999890328655274
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 545,
+      "bottomRightX": 659,
+      "bottomRightY": 576,
+      "content": "यदा गायति गीतानि तदा वाल्योचितानि सा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9900311497240901,
+        "minimumContentConfidenceScore": 0.9476194769708058,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 573,
+      "bottomRightX": 668,
+      "bottomRightY": 604,
+      "content": "उग्रं स्थाणुं हरं रुद्रं सस्मार स्मरमानसा ॥ ६४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9000230699232566,
+        "minimumContentConfidenceScore": 0.6490579373617701,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 599,
+      "bottomRightX": 720,
+      "bottomRightY": 672,
+      "content": "While she was singing the songs befitting children, she\nused to recollect, with amorous desire, the names of Śiva, such\nas Ugra, Śthānu, Hara and Rudra. 64",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.971039292836789,
+        "minimumContentConfidenceScore": 0.5763726966364129,
+        "blockTypeConfidenceScore": 0.9999790196052284
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 666,
+      "bottomRightX": 644,
+      "bottomRightY": 697,
+      "content": "तस्याश्चक्रं नाम दक्षः सतीति द्विजसत्तमाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9761397766728663,
+        "minimumContentConfidenceScore": 0.8810543543793268,
+        "blockTypeConfidenceScore": 0.9999868871505255
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 693,
+      "bottomRightX": 683,
+      "bottomRightY": 724,
+      "content": "प्रशस्तायाः सर्वयुषैः सत्त्वादपि नयादपि ॥ ६५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.970633989059789,
+        "minimumContentConfidenceScore": 0.8509533350243664,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 716,
+      "bottomRightX": 720,
+      "bottomRightY": 818,
+      "content": "O superior most of the twice-born ones ! as she was\nendowed with all the virtues and the object of praise, and as\nshe possessed righteousness and purity Dakṣa called her Satī\nby name. 65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992172079150748,
+        "minimumContentConfidenceScore": 0.7182679928910202,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 813,
+      "bottomRightX": 650,
+      "bottomRightY": 844,
+      "content": "ववृधे दक्षवीरिण्योः प्रत्यहं करुणातुला ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9747892273694052,
+        "minimumContentConfidenceScore": 0.9330192797290104,
+        "blockTypeConfidenceScore": 0.9999660265080288
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 839,
+      "bottomRightX": 696,
+      "bottomRightY": 870,
+      "content": "तस्यां वाल्येऽपि भक्तायां तयोनित्यं मुहुर्मुहुः ॥ ६६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9757879604440276,
+        "minimumContentConfidenceScore": 0.8931518610804675,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 901,
+      "bottomRightX": 456,
+      "bottomRightY": 923,
+      "content": "1. बहु M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8109039126280203,
+        "minimumContentConfidenceScore": 0.4374806769518688,
+        "blockTypeConfidenceScore": 0.9984656309181844
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 924,
+      "bottomRightX": 485,
+      "bottomRightY": 947,
+      "content": "2. स्मरशासनं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9771160219031375,
+        "minimumContentConfidenceScore": 0.9315576191834004,
+        "blockTypeConfidenceScore": 0.9998746075477176
+      },
+      "type": "references"
+    }
+  ]
+}

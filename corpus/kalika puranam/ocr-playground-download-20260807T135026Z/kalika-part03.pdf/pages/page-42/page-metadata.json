@@ -1,0 +1,574 @@
+{
+  "index": 41,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.957375646988861,
+    "minimumPageConfidenceScore": 0.18873176713111126
+  },
+  "blocks": [
+    {
+      "topLeftX": 15,
+      "topLeftY": 51,
+      "bottomRightX": 45,
+      "bottomRightY": 70,
+      "content": "124",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998926039673159,
+        "minimumContentConfidenceScore": 0.9998926039673159,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 600,
+      "topLeftY": 45,
+      "bottomRightX": 703,
+      "bottomRightY": 66,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965857467258692,
+        "minimumContentConfidenceScore": 0.9965857467258692,
+        "blockTypeConfidenceScore": 0.9999977442014452
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 36,
+      "topLeftY": 92,
+      "bottomRightX": 282,
+      "bottomRightY": 122,
+      "content": "क्षीणाः सर्वास्तथौषध्यः शस्या लोकाः समाकुलाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9066088966639007,
+        "minimumContentConfidenceScore": 0.7724150228919932,
+        "blockTypeConfidenceScore": 0.9971466651442524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 122,
+      "bottomRightX": 295,
+      "bottomRightY": 148,
+      "content": "दस्युभिः पीडिता विप्रा वेदवादं न कुर्वते ॥ १२६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9801790027313328,
+        "minimumContentConfidenceScore": 0.9488320622240709,
+        "blockTypeConfidenceScore": 0.999777962398509
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 25,
+      "topLeftY": 151,
+      "bottomRightX": 351,
+      "bottomRightY": 216,
+      "content": "The same way all the plants and crops are destroyed, the people are in great distress, the brāhmaṇas are oppressed by the enemies of gods do not recite the Vedas. 129",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937952641932063,
+        "minimumContentConfidenceScore": 0.9031202780984916,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 218,
+      "bottomRightX": 241,
+      "bottomRightY": 243,
+      "content": "अन्नवेकल्यमासाद्य प्रियन्ते बहवः प्रजाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8366908175140763,
+        "minimumContentConfidenceScore": 0.615473603118454,
+        "blockTypeConfidenceScore": 0.9986488028124297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 243,
+      "bottomRightX": 295,
+      "bottomRightY": 269,
+      "content": "क्षीणेषु यज्ञभागेषु भोग्यहीनः प्रापा वयम् ॥ १३० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8810764797644354,
+        "minimumContentConfidenceScore": 0.2522030791496715,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 269,
+      "bottomRightX": 303,
+      "bottomRightY": 294,
+      "content": "दुर्बलास्तु श्रिया हीना नैव शान्ति लभामहे ॥ १३१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9797291670879056,
+        "minimumContentConfidenceScore": 0.9279810485288588,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 30,
+      "topLeftY": 296,
+      "bottomRightX": 347,
+      "bottomRightY": 383,
+      "content": "Many people have died due to starvation for want of food; our shares in the sacrifice having been reduced we are going without food. Being weak and deprived of wealth and lustre we have no peace in our mind. 130-131",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994934615448278,
+        "minimumContentConfidenceScore": 0.9862268996816091,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 388,
+      "bottomRightX": 263,
+      "bottomRightY": 415,
+      "content": "रोहिण्या मन्दिरे चन्द्रो वक्रगत्या चिरं स्थितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9774163359462921,
+        "minimumContentConfidenceScore": 0.9330479156014259,
+        "blockTypeConfidenceScore": 0.99996864893943
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 416,
+      "bottomRightX": 310,
+      "bottomRightY": 444,
+      "content": "वृधराशौ स च क्षीणो ज्योत्स्नाहीनश्च वर्तते ॥ १३२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.943470838987347,
+        "minimumContentConfidenceScore": 0.759304334877791,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 30,
+      "topLeftY": 447,
+      "bottomRightX": 351,
+      "bottomRightY": 513,
+      "content": "The moon by his reverse movement has been staying for long period in the residence of Rohiṇi in the house Taurus (Vṛṣa rāśi) he is waning and bereft of splendour. 132",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.977187078614102,
+        "minimumContentConfidenceScore": 0.5188386236944059,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 517,
+      "bottomRightX": 232,
+      "bottomRightY": 543,
+      "content": "यदेवान्विष्यते देवेश्चन्द्रो नैषां पुरःसरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9640886164797535,
+        "minimumContentConfidenceScore": 0.9114907173765335,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 543,
+      "bottomRightX": 282,
+      "bottomRightY": 569,
+      "content": "कदाचिदपि देवानां समाजे वा भवद्विधे ॥ १३३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9375409765253796,
+        "minimumContentConfidenceScore": 0.6595277232885827,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 27,
+      "topLeftY": 571,
+      "bottomRightX": 350,
+      "bottomRightY": 637,
+      "content": "Whenever Candra is searched for by the gods he never comes out in front of them, he neither attends the assembly of the gods nor that of yours. 133",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995176003040872,
+        "minimumContentConfidenceScore": 0.9877010644147155,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 643,
+      "bottomRightX": 258,
+      "bottomRightY": 668,
+      "content": "कदाचिद्रोहिणीं त्यक्त्वा नैव क्वचन गच्छति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9553888473275608,
+        "minimumContentConfidenceScore": 0.8123641481699886,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 668,
+      "bottomRightX": 299,
+      "bottomRightY": 695,
+      "content": "यद्यन्यः कोऽपि न भवेत्तदा चन्द्रो वहिर्भवेत् ॥ १३४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9397256989451537,
+        "minimumContentConfidenceScore": 0.6497058943854248,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 27,
+      "topLeftY": 706,
+      "bottomRightX": 347,
+      "bottomRightY": 772,
+      "content": "He never goes to anywhere leaving Rohiṇi (alone), of course, when there is nobody near about then he comes out. 134",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998621160966103,
+        "minimumContentConfidenceScore": 0.9783187714521119,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 779,
+      "bottomRightX": 241,
+      "bottomRightY": 806,
+      "content": "दृश्यते स कलाहीनः कलामात्रावशेषकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948108914319805,
+        "minimumContentConfidenceScore": 0.9892070098094258,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 806,
+      "bottomRightX": 272,
+      "bottomRightY": 834,
+      "content": "इति सर्वत्र लोकेश वृत्तः कर्मविपर्ययः ॥ १३५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996230457675146,
+        "minimumContentConfidenceScore": 0.9861637334904017,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 25,
+      "topLeftY": 838,
+      "bottomRightX": 348,
+      "bottomRightY": 907,
+      "content": "O Lord of the people! he is seen almost without the digits and only one digit remains in him. It is for this reason all the activities everywhere have become topsy turvy. 135",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99902573073185,
+        "minimumContentConfidenceScore": 0.9827443906823513,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 93,
+      "bottomRightX": 631,
+      "bottomRightY": 121,
+      "content": "तं दृष्ट्वा कादिशीकास्तु वयं त्वां शरणं गताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9458395816475366,
+        "minimumContentConfidenceScore": 0.67948284545218,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 121,
+      "bottomRightX": 659,
+      "bottomRightY": 145,
+      "content": "पातालादयावदुत्थाय कालकञ्जादयोऽसुराः ॥ १३६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.969234959876417,
+        "minimumContentConfidenceScore": 0.9164019726368522,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 145,
+      "bottomRightX": 641,
+      "bottomRightY": 168,
+      "content": "नास्मान् लोकेश बाघन्ते तावन्नस्त्राहि साध्वसात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9286549258368836,
+        "minimumContentConfidenceScore": 0.7790304982399331,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 168,
+      "bottomRightX": 602,
+      "bottomRightY": 190,
+      "content": "अयं प्रवर्तते कस्माज्जगतां वा व्यतिक्रमः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9641858103750919,
+        "minimumContentConfidenceScore": 0.8840459616540922,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 190,
+      "bottomRightX": 661,
+      "bottomRightY": 216,
+      "content": "न जानीमस्तु तत्सर्वं विप्लवे वापि कारणम् ॥ १३७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977838608621867,
+        "minimumContentConfidenceScore": 0.9925326966400098,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 387,
+      "topLeftY": 220,
+      "bottomRightX": 705,
+      "bottomRightY": 376,
+      "content": "Having observed this condition we are at a loss where to go, and have come to you for our rescue. O Lord of the people! before the demons like Kālakuñja and others oppress us arising out from the nether world, protect us from the impending danger; we know not what causes the violation of the order of the world and what is also the cause of the revolution. 136 137",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901791469538882,
+        "minimumContentConfidenceScore": 0.5261898643982474,
+        "blockTypeConfidenceScore": 0.9999841454156853
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 501,
+      "topLeftY": 393,
+      "bottomRightX": 588,
+      "bottomRightY": 417,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8991171949412502,
+        "minimumContentConfidenceScore": 0.7057847964438116,
+        "blockTypeConfidenceScore": 0.9323382462818948
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 424,
+      "bottomRightX": 598,
+      "bottomRightY": 452,
+      "content": "एतत् सुराणां वचनं दिव्यदर्शी पितामहः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9953698906550216,
+        "minimumContentConfidenceScore": 0.9842092167293841,
+        "blockTypeConfidenceScore": 0.9999886752461923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 452,
+      "bottomRightX": 660,
+      "bottomRightY": 483,
+      "content": "श्रुत्वा क्षणमभिध्यायन् निजगाद सुरोत्तमान् ॥ १३८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9679888248864711,
+        "minimumContentConfidenceScore": 0.8328441513438497,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 389,
+      "topLeftY": 492,
+      "bottomRightX": 481,
+      "bottomRightY": 513,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9289484997338304,
+        "minimumContentConfidenceScore": 0.8668955009280178,
+        "blockTypeConfidenceScore": 0.7544136934510485
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 387,
+      "topLeftY": 517,
+      "bottomRightX": 702,
+      "bottomRightY": 582,
+      "content": "The progenitor Brahmā, who possesses divine foresight, hearing these words of the gods remained on meditating for a moment and then spoke to the gods. 138",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998402567215325,
+        "minimumContentConfidenceScore": 0.9975945542954883,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 519,
+      "topLeftY": 595,
+      "bottomRightX": 567,
+      "bottomRightY": 619,
+      "content": "# ब्रह्मोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977062328614306,
+        "minimumContentConfidenceScore": 0.9975274099865513,
+        "blockTypeConfidenceScore": 0.9963472290602702
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 628,
+      "bottomRightX": 600,
+      "bottomRightY": 656,
+      "content": "शृण्वन्तु देवताः सर्वा यदर्थं लोकविप्लवः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9717838070442464,
+        "minimumContentConfidenceScore": 0.9227518005311097,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 656,
+      "bottomRightX": 644,
+      "bottomRightY": 685,
+      "content": "प्रवर्ततेऽश्नुना येन ज्ञान्तिस्तस्य भविष्यति ॥ १३९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.930241513763196,
+        "minimumContentConfidenceScore": 0.7061348821485265,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 388,
+      "topLeftY": 697,
+      "bottomRightX": 459,
+      "bottomRightY": 716,
+      "content": "Brahmā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962020357925577,
+        "minimumContentConfidenceScore": 0.9895515185607588,
+        "blockTypeConfidenceScore": 0.9991739664931895
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 387,
+      "topLeftY": 720,
+      "bottomRightX": 707,
+      "bottomRightY": 789,
+      "content": "O gods! all of you do hear from me the cause of violation of the established order that has taken place in the world and also the means for restoring the peace. 139",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999542948565989,
+        "minimumContentConfidenceScore": 0.9991785816361083,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 794,
+      "bottomRightX": 625,
+      "bottomRightY": 821,
+      "content": "सोमो दाक्षायणीः कन्याः सप्तविशतिसंख्यकाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9738232179760885,
+        "minimumContentConfidenceScore": 0.9259950934013487,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 821,
+      "bottomRightX": 650,
+      "bottomRightY": 850,
+      "content": "अश्विन्याखा वरवधूभार्यार्थं परिणीतवान् ॥ १४० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9392379047992807,
+        "minimumContentConfidenceScore": 0.7884972306722104,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 389,
+      "topLeftY": 851,
+      "bottomRightX": 707,
+      "bottomRightY": 900,
+      "content": "Soma married all the twenty seven handsome daughters of Dakṣa headed by Aṣvinī for his wives. 140",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9801311763176864,
+        "minimumContentConfidenceScore": 0.7403510997790476,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 901,
+      "bottomRightX": 613,
+      "bottomRightY": 931,
+      "content": "परिणीय स ताः सर्वां रोहिण्यां सततं विधुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9242328796599146,
+        "minimumContentConfidenceScore": 0.5763956349684074,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 931,
+      "bottomRightX": 627,
+      "bottomRightY": 959,
+      "content": "प्रावर्ततादुरागेण न समस्तासु वर्तते ॥ १४१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9435403825610703,
+        "minimumContentConfidenceScore": 0.6091068656992152,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 27,
+      "topLeftY": 929,
+      "bottomRightX": 91,
+      "bottomRightY": 949,
+      "content": "1° वायते M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7401277833268839,
+        "minimumContentConfidenceScore": 0.5162849323837044,
+        "blockTypeConfidenceScore": 0.9223621636376774
+      },
+      "type": "footer"
+    }
+  ]
+}

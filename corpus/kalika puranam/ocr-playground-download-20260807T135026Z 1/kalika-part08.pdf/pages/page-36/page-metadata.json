@@ -1,0 +1,574 @@
+{
+  "index": 35,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1024,
+    "width": 755
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9525635551868776,
+    "minimumPageConfidenceScore": 0.1543306244626524
+  },
+  "blocks": [
+    {
+      "topLeftX": 64,
+      "topLeftY": 39,
+      "bottomRightX": 96,
+      "bottomRightY": 58,
+      "content": "580",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994045467404747,
+        "minimumContentConfidenceScore": 0.9994045467404747,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 648,
+      "topLeftY": 35,
+      "bottomRightX": 747,
+      "bottomRightY": 60,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9928664299221492,
+        "minimumContentConfidenceScore": 0.9928664299221492,
+        "blockTypeConfidenceScore": 0.9999922423218084
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 172,
+      "topLeftY": 90,
+      "bottomRightX": 321,
+      "bottomRightY": 112,
+      "content": "# CHAPTER—SEVENTY SIX",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9101438780774588,
+        "minimumContentConfidenceScore": 0.7310585348819939,
+        "blockTypeConfidenceScore": 0.9998666225917704
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 196,
+      "topLeftY": 117,
+      "bottomRightX": 299,
+      "bottomRightY": 142,
+      "content": "षट्सप्ततितमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8623534926010178,
+        "minimumContentConfidenceScore": 0.8623534926010178,
+        "blockTypeConfidenceScore": 0.7978143709391942
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 148,
+      "bottomRightX": 342,
+      "bottomRightY": 169,
+      "content": "Vetāla and Bhairava attained Siddhi)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951061258245353,
+        "minimumContentConfidenceScore": 0.9831839454497913,
+        "blockTypeConfidenceScore": 0.999853036543692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 205,
+      "topLeftY": 174,
+      "bottomRightX": 290,
+      "bottomRightY": 200,
+      "content": "श्रीभगवानुवाच—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9475593158804231,
+        "minimumContentConfidenceScore": 0.9475593158804231,
+        "blockTypeConfidenceScore": 0.9922062811230399
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 124,
+      "topLeftY": 201,
+      "bottomRightX": 364,
+      "bottomRightY": 229,
+      "content": "गन्तशुद्धिमवेश्यैव गृहीयान्मन्त्रमुत्तमम् ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7953773256427361,
+        "minimumContentConfidenceScore": 0.5462522944266487,
+        "blockTypeConfidenceScore": 0.9977892741815683
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 124,
+      "topLeftY": 230,
+      "bottomRightX": 336,
+      "bottomRightY": 253,
+      "content": "तत्र सिद्धं सुसिद्धं च साध्यं शाश्वमेव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8915620976927793,
+        "minimumContentConfidenceScore": 0.6404985315757865,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 124,
+      "topLeftY": 254,
+      "bottomRightX": 359,
+      "bottomRightY": 280,
+      "content": "मन्त्रं चतुर्विधं प्रोक्तं तद्विदध्यक्षरभेदतः ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.936924956952223,
+        "minimumContentConfidenceScore": 0.8413736340519559,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 281,
+      "bottomRightX": 171,
+      "bottomRightY": 298,
+      "content": "The Lord said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9053801936961449,
+        "minimumContentConfidenceScore": 0.6215399673008218,
+        "blockTypeConfidenceScore": 0.9966378386555016
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 306,
+      "bottomRightX": 400,
+      "bottomRightY": 399,
+      "content": "An adept should accept montras by ascertaining their purification. Let it be known to you that due to the variation of letters montras are of four kinds—siddha, s-usiddha, sādhya, and śātrava. 1-2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9795019258674512,
+        "minimumContentConfidenceScore": 0.6916517144636423,
+        "blockTypeConfidenceScore": 0.9999876023871354
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 402,
+      "bottomRightX": 342,
+      "bottomRightY": 428,
+      "content": "वर्णक्रमः शाश्वतस्तु यो मया भाषितः पुरा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9827746430218544,
+        "minimumContentConfidenceScore": 0.952657484443164,
+        "blockTypeConfidenceScore": 0.9924174531646148
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 429,
+      "bottomRightX": 340,
+      "bottomRightY": 456,
+      "content": "तत्रादौ भैरव ज्ञात्वा पञ्चाच्चक्रं शृणुष्व मे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9498007152326898,
+        "minimumContentConfidenceScore": 0.7970992707643274,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 456,
+      "bottomRightX": 358,
+      "bottomRightY": 483,
+      "content": "वर्णानां तु मुखादीनां वैष्णवीतन्त्रसंज्ञक ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9711408648294924,
+        "minimumContentConfidenceScore": 0.9115408984624435,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 484,
+      "bottomRightX": 343,
+      "bottomRightY": 511,
+      "content": "यः प्रोक्तोऽभून्महामन्त्रस्तस्यासन्नक्षराणि तु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9900466509459231,
+        "minimumContentConfidenceScore": 0.9703014923595997,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 511,
+      "bottomRightX": 361,
+      "bottomRightY": 537,
+      "content": "मूलभूतानि तान्येव ततोऽप्यानपि वर्धयेत् ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9683048106718612,
+        "minimumContentConfidenceScore": 0.862172662886556,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 539,
+      "bottomRightX": 400,
+      "bottomRightY": 675,
+      "content": "The serial order of letters in montras is fixed; this I have stated before. O Bhairava! first you must know this, now listen to the cakra. The letters beginning with mukha (?) etc. of the mahamantra stated in the Vaiṣṇavitantra, the adjacent letters of it are the basic ones, and others letters are their expanded form. 3-4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9884957144714022,
+        "minimumContentConfidenceScore": 0.6454148995878883,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 677,
+      "bottomRightX": 340,
+      "bottomRightY": 700,
+      "content": "अकारश्च ककारश्च चटकारो तथैव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705173914710131,
+        "minimumContentConfidenceScore": 0.8495025402634924,
+        "blockTypeConfidenceScore": 0.9999837877990074
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 701,
+      "bottomRightX": 361,
+      "bottomRightY": 728,
+      "content": "तपकारो यकारश्च वर्गाद्या परिकीर्तिताः ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8978376617795092,
+        "minimumContentConfidenceScore": 0.5998132986960785,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 731,
+      "bottomRightX": 398,
+      "bottomRightY": 776,
+      "content": "a, ka, ca, ta, ta, pa and ya—these are the first letters of the (?) vargas respectively. 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943345136886664,
+        "minimumContentConfidenceScore": 0.9148773154279234,
+        "blockTypeConfidenceScore": 0.9996950364468014
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 778,
+      "bottomRightX": 344,
+      "bottomRightY": 805,
+      "content": "अ आ इ ई उ ऊ ऋ ऋ लू लू एतेऽदीर्घकाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8992523716733043,
+        "minimumContentConfidenceScore": 0.6466603416626304,
+        "blockTypeConfidenceScore": 0.999872343148793
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 805,
+      "bottomRightX": 360,
+      "bottomRightY": 832,
+      "content": "ए ऐ ओ औ विसर्गश्च बिन्दादिर्याशिकस्तथा ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8738910487303712,
+        "minimumContentConfidenceScore": 0.5812515450947912,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 832,
+      "bottomRightX": 340,
+      "bottomRightY": 860,
+      "content": "ध्वनेरन्तरवाश्चेति कीर्तितास्तु स्वरा बमी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8753658403696857,
+        "minimumContentConfidenceScore": 0.6728901553015856,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 875,
+      "bottomRightX": 403,
+      "bottomRightY": 929,
+      "content": "1. शृङ्गि M. 2. युगादीनां V. 3. आ ई ऋ ऊ इ उ ऋ लू लू V. दीर्घां लू शृङ्गु दीर्घकाः M. 4. एर्ददी च सदादिशीकादि...M. 5. ध्यानानगरकश्चेति M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9005891157056743,
+        "minimumContentConfidenceScore": 0.3548655918204893,
+        "blockTypeConfidenceScore": 0.9203394656174104
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 77,
+      "bottomRightX": 739,
+      "bottomRightY": 145,
+      "content": "a, ā, i, ī, u, ū, r, ṛ, l, ll—these are the short and long vowels, e, ai, o, au, visarga, candra-bindu yājñika (?) and the intervening one between sounds are long vowels. 6-7a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.959732277815081,
+        "minimumContentConfidenceScore": 0.5990798073761944,
+        "blockTypeConfidenceScore": 0.8804037946063964
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 146,
+      "bottomRightX": 704,
+      "bottomRightY": 170,
+      "content": "खकराश्च गकाराश्च घ डो वर्गः प्रकीर्तितः ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8638893797842242,
+        "minimumContentConfidenceScore": 0.4580056423134395,
+        "blockTypeConfidenceScore": 0.9997133838355019
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 179,
+      "bottomRightX": 685,
+      "bottomRightY": 205,
+      "content": "व्यञ्जनकारादिछवौ टकारः परमस्मृतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9150496205916884,
+        "minimumContentConfidenceScore": 0.6894458924267381,
+        "blockTypeConfidenceScore": 0.9999501729989247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 206,
+      "bottomRightX": 704,
+      "bottomRightY": 231,
+      "content": "उकराश्च डकारश्च भैरवशब्दादिरेव च ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9872426416715074,
+        "minimumContentConfidenceScore": 0.957559427591201,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 232,
+      "bottomRightX": 685,
+      "bottomRightY": 256,
+      "content": "णकारान्तस्तृतीयोऽयं वर्गोऽष्टादिः प्रकीर्तितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8837043392574604,
+        "minimumContentConfidenceScore": 0.6146540138913641,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 257,
+      "bottomRightX": 704,
+      "bottomRightY": 282,
+      "content": "थकारश्च दकारश्च धर्मशब्दादिरेव च ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960789557018563,
+        "minimumContentConfidenceScore": 0.989791576761182,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 284,
+      "bottomRightX": 685,
+      "bottomRightY": 311,
+      "content": "नवशब्दस्य चैवादिश्चतुर्थो वर्ग उच्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9634854643437183,
+        "minimumContentConfidenceScore": 0.8308554139922434,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 312,
+      "bottomRightX": 710,
+      "bottomRightY": 338,
+      "content": "फलशब्दस्य यश्चादिर्वहुशब्दादिरेव च ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9868852491951869,
+        "minimumContentConfidenceScore": 0.9485503766160366,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 339,
+      "bottomRightX": 685,
+      "bottomRightY": 365,
+      "content": "भकारो मनःशब्दादिः पञ्चमो वर्ग उच्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977457436586806,
+        "minimumContentConfidenceScore": 0.9933528293375181,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 367,
+      "bottomRightX": 712,
+      "bottomRightY": 392,
+      "content": "यकारश्च रकारश्च लकारो वस्तथैव च ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9673187534900488,
+        "minimumContentConfidenceScore": 0.8084670388095718,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 400,
+      "bottomRightX": 686,
+      "bottomRightY": 428,
+      "content": "एभिश्चतुर्भिर्वर्गोऽयं षष्ठो भैरव उच्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9880886894422132,
+        "minimumContentConfidenceScore": 0.9602579711061957,
+        "blockTypeConfidenceScore": 0.9999713905890374
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 434,
+      "bottomRightX": 742,
+      "bottomRightY": 641,
+      "content": "kha, ga, gha, ña, these are kavarga; the consonants cha, ja, jha, ña, are cavarga; ṭa, ṭha, ña, the first letter of the sound dhairava (?) i.e. dha and na are the third varga, which has also oṣṭha etc. in it. tha. da, the first letter of the word dharma i.e. dha and the first letter of the word nava i.e. Na, are the fourth varga; the first letter of the word phala and bahu i.e. pha and ba respectively, bha and the first letter of the word mana u, ma, the fifth varga. O Bhairava! ya, ra, la and va these four letters constitute the sixth varga. 7b-12a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9745415785079351,
+        "minimumContentConfidenceScore": 0.48192187815321413,
+        "blockTypeConfidenceScore": 0.9997515103891096
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 644,
+      "bottomRightX": 715,
+      "bottomRightY": 670,
+      "content": "शपसा हः क्षकारश्च संयोगः परिवेदकः ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9775737725293642,
+        "minimumContentConfidenceScore": 0.9540065975047959,
+        "blockTypeConfidenceScore": 0.9999843838268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 671,
+      "bottomRightX": 688,
+      "bottomRightY": 696,
+      "content": "पञ्चभिः शेषवर्गोऽयं सप्तमः परिकीर्तितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9881897848942105,
+        "minimumContentConfidenceScore": 0.9537246205912072,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 697,
+      "bottomRightX": 715,
+      "bottomRightY": 723,
+      "content": "संयोगयोगसंलोमप्रतिलोमेरिमे सुत ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9316306285084178,
+        "minimumContentConfidenceScore": 0.8422183564425427,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 723,
+      "bottomRightX": 688,
+      "bottomRightY": 748,
+      "content": "वर्णाः स्युर्मन्त्रनामादौ वाङ्मात्रेऽपि च भैरव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9729841009287267,
+        "minimumContentConfidenceScore": 0.9118779218075294,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 749,
+      "bottomRightX": 717,
+      "bottomRightY": 781,
+      "content": "चर्तुवर्गप्रदा वर्णाः सुखदुःखकरास्तथा ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9518118315805262,
+        "minimumContentConfidenceScore": 0.8480445939676596,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 785,
+      "bottomRightX": 747,
+      "bottomRightY": 902,
+      "content": "śa, ṣa, sa, ha and kṣa, the specimen of conjunct consonants, these five letters is the last and the seventh varga. O my son! in montras and in speech these letters as conjuncts, in order and also in reverse order, are used. The letters grant the four-fold aim of life, and cause happiness and pain. 12b-14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909871060667177,
+        "minimumContentConfidenceScore": 0.723626773384558,
+        "blockTypeConfidenceScore": 0.9994239551290687
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 918,
+      "bottomRightX": 568,
+      "bottomRightY": 940,
+      "content": "1. व्यञ्जनादौ ककारादिः...M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742943194359457,
+        "minimumContentConfidenceScore": 0.9270757558257343,
+        "blockTypeConfidenceScore": 0.7764519218605317
+      },
+      "type": "references"
+    }
+  ]
+}

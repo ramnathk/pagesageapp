@@ -1,0 +1,483 @@
+{
+  "index": 16,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1020,
+    "width": 778
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9583361714020288,
+    "minimumPageConfidenceScore": 0.2000276286073355
+  },
+  "blocks": [
+    {
+      "topLeftX": 36,
+      "topLeftY": 41,
+      "bottomRightX": 195,
+      "bottomRightY": 63,
+      "content": "Chapter Eighty Four",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999875740580552,
+        "minimumContentConfidenceScore": 0.9999839411453953,
+        "blockTypeConfidenceScore": 0.9972632860419377
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 677,
+      "topLeftY": 65,
+      "bottomRightX": 706,
+      "bottomRightY": 85,
+      "content": "653",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999941587791524,
+        "minimumContentConfidenceScore": 0.9999941587791524,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 85,
+      "bottomRightX": 354,
+      "bottomRightY": 161,
+      "content": "the female attendants, craft women, elderly women, sober and intelligent women, who are known to the ministers, after they were taken into confidence about the mission. 91-92",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847670490410598,
+        "minimumContentConfidenceScore": 0.5922847816198616,
+        "blockTypeConfidenceScore": 0.9998317048053932
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 161,
+      "bottomRightX": 299,
+      "bottomRightY": 189,
+      "content": "ता गत्वा हृदयं वृद्धा स्त्रियो विज्ञानतत्पराः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8573253929789276,
+        "minimumContentConfidenceScore": 0.4971349610311568,
+        "blockTypeConfidenceScore": 0.9767715684136677
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 189,
+      "bottomRightX": 325,
+      "bottomRightY": 218,
+      "content": "महिषीप्रमुखा राज्ञस्त्वां वै कामयते शुभा ॥६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9616472916475631,
+        "minimumContentConfidenceScore": 0.893922280814561,
+        "blockTypeConfidenceScore": 0.9999655497017356
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 218,
+      "bottomRightX": 299,
+      "bottomRightY": 249,
+      "content": "तत्राहं योजयिष्यामि यदि ते विद्यते स्पृहा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951820496584953,
+        "minimumContentConfidenceScore": 0.9834035805498182,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 249,
+      "bottomRightX": 325,
+      "bottomRightY": 278,
+      "content": "सचिवस्त्वां कामयते त्वदयोष्यो वरवर्णिनि ॥६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9286734525364763,
+        "minimumContentConfidenceScore": 0.7460361475347375,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 278,
+      "bottomRightX": 299,
+      "bottomRightY": 305,
+      "content": "तं संगमयितुं शक्ता यदि श्रद्धा तवास्त्यहम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9646713261834879,
+        "minimumContentConfidenceScore": 0.8272773139385186,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 305,
+      "bottomRightX": 325,
+      "bottomRightY": 333,
+      "content": "इत्यनेन प्रकारेण नानोपायैस्तथोत्तरैः ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9897601324540013,
+        "minimumContentConfidenceScore": 0.9656499361040229,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 333,
+      "bottomRightX": 299,
+      "bottomRightY": 362,
+      "content": "भार्याः पुत्रदुहित्रीश्च स्नुषाश्च प्रस्नुषास्तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8622057226159965,
+        "minimumContentConfidenceScore": 0.7976002801438408,
+        "blockTypeConfidenceScore": 0.9999819997211749
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 362,
+      "bottomRightX": 329,
+      "bottomRightY": 393,
+      "content": "शोघयेत् सचिवान् पुत्रान् पौत्रादीन् सेवकांस्तथा ॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9635839370404219,
+        "minimumContentConfidenceScore": 0.8890668648171083,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 398,
+      "bottomRightX": 354,
+      "bottomRightY": 668,
+      "content": "Those intelligent and knowledgeable women should meet the ministers and know their minds and state; \"the charming chief queen of the king desires you most, should you like to enjoy her I may unite you both.\" (Returning to the queen they will say): \"The minister is keen to enjoy sexual pleasure of yours. O beautiful one! you are his equal match. If you are smitten in your heart with his charm I am capable of bringing him and making the pair.\" with these and other means the king should get his wives, sons, daughters, daughters-in-law and the grand daughters-in-law, the ministers, sons, grand sons etc. and the servants tested. 93-96",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951009668690076,
+        "minimumContentConfidenceScore": 0.5919411720614736,
+        "blockTypeConfidenceScore": 0.9999729402230112
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 675,
+      "bottomRightX": 299,
+      "bottomRightY": 705,
+      "content": "कामोपघाऽविशुद्धांस्तु धातयेदविचारयन्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8684137048775246,
+        "minimumContentConfidenceScore": 0.8345032143910976,
+        "blockTypeConfidenceScore": 0.9997466252567434
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 705,
+      "bottomRightX": 323,
+      "bottomRightY": 733,
+      "content": "स्त्रियस्तु योग्या दण्डेन ब्राह्मणांस्तु प्रवासयेत् ॥६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9382731214013526,
+        "minimumContentConfidenceScore": 0.677297287773688,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 738,
+      "bottomRightX": 352,
+      "bottomRightY": 837,
+      "content": "Those, who have not proved honest in the test by means of Kāmopadhā should be killed by the king unhasitatingly; such women should be punished (with some other punishment) and such brāhmaṇas banished from the State. 97",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99525805921324,
+        "minimumContentConfidenceScore": 0.908446412333048,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 840,
+      "bottomRightX": 297,
+      "bottomRightY": 870,
+      "content": "मोक्षमार्गावसक्तं तु हिंसापैशुन्यवर्जितम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9338334441759457,
+        "minimumContentConfidenceScore": 0.8362045938679858,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 870,
+      "bottomRightX": 323,
+      "bottomRightY": 898,
+      "content": "क्षमैकसारं नृपतिः सचिवं परिवर्जयेत् ॥६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9092359256437043,
+        "minimumContentConfidenceScore": 0.6677673795512928,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 900,
+      "bottomRightX": 351,
+      "bottomRightY": 923,
+      "content": "A king should dismiss such ministers who are eager to",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999989366743376,
+        "minimumContentConfidenceScore": 0.9999667417142571,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 41,
+      "topLeftY": 941,
+      "bottomRightX": 157,
+      "bottomRightY": 969,
+      "content": "1. धातयेदविचारिकान् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9552612725095674,
+        "minimumContentConfidenceScore": 0.8800887181929472,
+        "blockTypeConfidenceScore": 0.7258280484302962
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 389,
+      "topLeftY": 106,
+      "bottomRightX": 711,
+      "bottomRightY": 177,
+      "content": "follow the path of liberation, who has no intention of doing harm to others, has malice, and who gives emphasis on forbearance. 98",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991465992852986,
+        "minimumContentConfidenceScore": 0.9812814387753795,
+        "blockTypeConfidenceScore": 0.9998243163809589
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 181,
+      "bottomRightX": 652,
+      "bottomRightY": 211,
+      "content": "मोक्षमार्गविरक्तांस्तु दण्डयानपि न दण्डयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9772130569010131,
+        "minimumContentConfidenceScore": 0.9343298333965506,
+        "blockTypeConfidenceScore": 0.9999802116501774
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 211,
+      "bottomRightX": 679,
+      "bottomRightY": 239,
+      "content": "समबुद्धिस्तु सर्वत्र तस्मात् तं परिवर्जयेत् ॥६९॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9835756280734431,
+        "minimumContentConfidenceScore": 0.9305727407511034,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 389,
+      "topLeftY": 241,
+      "bottomRightX": 711,
+      "bottomRightY": 333,
+      "content": "Those who are averse to follow the path of liberation, they should not be punished even though they are liable for punishment. One who treats all equally, he should be abandoned. 99",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9851058658641824,
+        "minimumContentConfidenceScore": 0.5249014645119716,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 335,
+      "bottomRightX": 650,
+      "bottomRightY": 367,
+      "content": "इति सूत्रं चोपधानामुपघा बहुषा पुनः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.938516872213038,
+        "minimumContentConfidenceScore": 0.8532106408122757,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 367,
+      "bottomRightX": 685,
+      "bottomRightY": 395,
+      "content": "विवेचिता चोशनसा तच्छास्त्रे तत्र वोधयेत् ॥१००॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9501435314997156,
+        "minimumContentConfidenceScore": 0.866712617502296,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 388,
+      "topLeftY": 396,
+      "bottomRightX": 709,
+      "bottomRightY": 469,
+      "content": "This is the aphorism of upadhā (means of testing honesty). Many upadhās are discussed by Uśanā, these are to be learnt from that scripture. 100",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975319013351717,
+        "minimumContentConfidenceScore": 0.9441925577388479,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 470,
+      "bottomRightX": 650,
+      "bottomRightY": 499,
+      "content": "विग्रहं सततं राजा परैन्नं सम्यगाचरेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9331304586162672,
+        "minimumContentConfidenceScore": 0.698057130146973,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 499,
+      "bottomRightX": 685,
+      "bottomRightY": 527,
+      "content": "भूवित्तमित्रलाभेषु निश्चितेष्वेव विग्रहाः ॥१०१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9675765463269053,
+        "minimumContentConfidenceScore": 0.9210958197008712,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 385,
+      "topLeftY": 530,
+      "bottomRightX": 708,
+      "bottomRightY": 600,
+      "content": "Kings must not constantly keep themselves engaged in war. If and when there is a chance of gaining wealth, territory and striking friendship war might be fought. 101",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919561263192327,
+        "minimumContentConfidenceScore": 0.7754455106734052,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 600,
+      "bottomRightX": 647,
+      "bottomRightY": 630,
+      "content": "सप्ताङ्गेषु प्रसादश्च सदा कार्यो नृपोत्तमैः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9658510762567893,
+        "minimumContentConfidenceScore": 0.9108704708271563,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 630,
+      "bottomRightX": 682,
+      "bottomRightY": 660,
+      "content": "कोषस्य सञ्चयं रक्षां सततं सम्यगाचरेत् ॥१०२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9853734195411072,
+        "minimumContentConfidenceScore": 0.9423656283611297,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 384,
+      "topLeftY": 660,
+      "bottomRightX": 708,
+      "bottomRightY": 751,
+      "content": "Of the seven constituents of State prasāda (serinity of disposition) should always be practised by the best kings; they should also make efforts for collecting revenue and take steps for its preservation. 102",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999726359549163,
+        "minimumContentConfidenceScore": 0.9939118234872064,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 752,
+      "bottomRightX": 649,
+      "bottomRightY": 783,
+      "content": "मन्त्रिणस्तु नृपः कुर्याद् विप्रान् विद्याविशारदान्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9707310430512417,
+        "minimumContentConfidenceScore": 0.9260793397492687,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 783,
+      "bottomRightX": 682,
+      "bottomRightY": 814,
+      "content": "विनयाज्ञान् कुशीनांश्च धर्मार्वकुशलानूजून् ॥१०३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9168095873275832,
+        "minimumContentConfidenceScore": 0.7155606148205715,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 382,
+      "topLeftY": 815,
+      "bottomRightX": 707,
+      "bottomRightY": 911,
+      "content": "A king should appoint learned brāhmaṇas his ministers; they should be well versed in all disciplines of learning, of good families, well trained in practising dharma and artha. 103",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990702963919853,
+        "minimumContentConfidenceScore": 0.9792391337619012,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 378,
+      "topLeftY": 933,
+      "bottomRightX": 458,
+      "bottomRightY": 961,
+      "content": "* मुद्रिते बधिरः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8671844702024445,
+        "minimumContentConfidenceScore": 0.641924153974999,
+        "blockTypeConfidenceScore": 0.6207395711675809
+      },
+      "type": "references"
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "index": 10,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1024,
+    "width": 780
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9558749989885282,
+    "minimumPageConfidenceScore": 0.18839068226418362
+  },
+  "blocks": [
+    {
+      "topLeftX": 47,
+      "topLeftY": 59,
+      "bottomRightX": 205,
+      "bottomRightY": 80,
+      "content": "Chapter Twenty Nine",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999927282916797,
+        "minimumContentConfidenceScore": 0.9999897481064004,
+        "blockTypeConfidenceScore": 0.9988562897371116
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 688,
+      "topLeftY": 62,
+      "bottomRightX": 715,
+      "bottomRightY": 79,
+      "content": "189",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999759203026506,
+        "minimumContentConfidenceScore": 0.9999759203026506,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 106,
+      "bottomRightX": 361,
+      "bottomRightY": 191,
+      "content": "Suvṛtta. Kanaka and Ghora had broken the golden mounds to pieces with the snouts (front part of their mouths); the golden mounds having been broken (the surface of the hill top) turned flat. 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910648900179884,
+        "minimumContentConfidenceScore": 0.7772524290531461,
+        "blockTypeConfidenceScore": 0.9999561329040609
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 193,
+      "bottomRightX": 300,
+      "bottomRightY": 217,
+      "content": "मेघपृष्ठे यानि यानि सौवर्णानि द्विजोत्तमाः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.886324882872608,
+        "minimumContentConfidenceScore": 0.5530292321898231,
+        "blockTypeConfidenceScore": 0.9987126493410422
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 218,
+      "bottomRightX": 333,
+      "bottomRightY": 244,
+      "content": "रचितानि सुरैर्यत् नातानि भग्नानि तत्सुतैः ॥ ३५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.886869274998236,
+        "minimumContentConfidenceScore": 0.592825541689815,
+        "blockTypeConfidenceScore": 0.99996769532457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 245,
+      "bottomRightX": 363,
+      "bottomRightY": 311,
+      "content": "O twice-born ones! his sons had destroyed all the beautiful spots, which were constructed by the gods with great care on the top of (the mountain) Meru. 35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987854914347853,
+        "minimumContentConfidenceScore": 0.9814261279795835,
+        "blockTypeConfidenceScore": 0.999977350747961
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 312,
+      "bottomRightX": 303,
+      "bottomRightY": 335,
+      "content": "मानसादीनि देवानां सरांसि शिशवोऽथ ते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.948478199606593,
+        "minimumContentConfidenceScore": 0.8552383889241224,
+        "blockTypeConfidenceScore": 0.9999902249342363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 337,
+      "bottomRightX": 340,
+      "bottomRightY": 362,
+      "content": "आविलानि तदा चक्रुः पोत्रघातैः समन्ततः ॥ ३६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9444874095587932,
+        "minimumContentConfidenceScore": 0.8169769137542965,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 363,
+      "bottomRightX": 365,
+      "bottomRightY": 424,
+      "content": "The young boars by constant attack with their snouts on all sides of the lake Mānasa and others, belonging to the gods, made their water muddy. 36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986016408585724,
+        "minimumContentConfidenceScore": 0.9654205073969301,
+        "blockTypeConfidenceScore": 0.9999822381318528
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 424,
+      "bottomRightX": 297,
+      "bottomRightY": 449,
+      "content": "पृथिवी वनितारूपा रमयामास पोत्रिणम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9787477710444524,
+        "minimumContentConfidenceScore": 0.9575002483004318,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 449,
+      "bottomRightX": 337,
+      "bottomRightY": 476,
+      "content": "स्थावरेण तु रूपेण दुःखमाप्नोति वै दृढम् ॥ ३७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9743484977282016,
+        "minimumContentConfidenceScore": 0.8371438993011845,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 477,
+      "bottomRightX": 366,
+      "bottomRightY": 536,
+      "content": "Though Prīhīvi in her woman form enjoyed the marital bliss with Varāha, she in her earthen form felt unbearable pain. 37",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9741302785005332,
+        "minimumContentConfidenceScore": 0.4689551410350797,
+        "blockTypeConfidenceScore": 0.9999028538701035
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 536,
+      "bottomRightX": 287,
+      "bottomRightY": 562,
+      "content": "सागराश्च सुवृत्तार्थं रथगाह्य समन्ततः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8749079301819178,
+        "minimumContentConfidenceScore": 0.6752043269008676,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 562,
+      "bottomRightX": 337,
+      "bottomRightY": 587,
+      "content": "विकौर्णरत्नः पोत्रौपैः सर्व एवाकुलीकृताः ॥ ३८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9419953557459079,
+        "minimumContentConfidenceScore": 0.8356095561746074,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 588,
+      "bottomRightX": 367,
+      "bottomRightY": 656,
+      "content": "Suvṛtta and others by diving deep into the water of the seas made the gems of the seas scattered in all directions and everything shaking. 38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995416293788986,
+        "minimumContentConfidenceScore": 0.9939524720275592,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 655,
+      "bottomRightX": 326,
+      "bottomRightY": 682,
+      "content": "इतस्ततश्च शिशुभिः श्रीडन्द्भिः पोत्रिभिस्तदा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8529731625738222,
+        "minimumContentConfidenceScore": 0.5190257468120905,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 682,
+      "bottomRightX": 339,
+      "bottomRightY": 706,
+      "content": "जयन्ति तत्र भग्नानि नद्यः कल्पद्रुमास्तथां ॥ ३९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9675285337680031,
+        "minimumContentConfidenceScore": 0.8340228820865673,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 706,
+      "bottomRightX": 369,
+      "bottomRightY": 800,
+      "content": "The three young boars by their indulgence in the childish play and prank here and there, caused the worlds, the rivers, and the kalpadruma (the legendary tree of the heaven) break into pieces. 39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990374896850805,
+        "minimumContentConfidenceScore": 0.975397356371072,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 796,
+      "bottomRightX": 301,
+      "bottomRightY": 823,
+      "content": "जानन्नपि जगद्भूर्ता वराहः स्वयमेव हि।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8598598355747719,
+        "minimumContentConfidenceScore": 0.6424631248798592,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 823,
+      "bottomRightX": 337,
+      "bottomRightY": 851,
+      "content": "जयतीवां सुतस्तेहाद्धारयामास नैव तान् ॥ ४० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9145223602298961,
+        "minimumContentConfidenceScore": 0.6062020001730326,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 851,
+      "bottomRightX": 371,
+      "bottomRightY": 921,
+      "content": "Though Varāha, the preserver of the world, was fully aware of the sufferings of the world, he, due to the affection to his sons did not prevent them (from their pastime), 40",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980430201659839,
+        "minimumContentConfidenceScore": 0.9574032250872626,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 929,
+      "bottomRightX": 193,
+      "bottomRightY": 952,
+      "content": "1. शीर्षवत्साः पोत्रघातैः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.88626617552527,
+        "minimumContentConfidenceScore": 0.7161280907792745,
+        "blockTypeConfidenceScore": 0.32696713975509367
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 105,
+      "bottomRightX": 657,
+      "bottomRightY": 132,
+      "content": "सुवृत्तः कनको घोरो यदागच्छति वै दिवम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9601491666374752,
+        "minimumContentConfidenceScore": 0.8881771603144885,
+        "blockTypeConfidenceScore": 0.9999330088642737
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 132,
+      "bottomRightX": 686,
+      "bottomRightY": 157,
+      "content": "तदा देवगणा भीताः प्रदवन्ति दिशो दश ॥ ४१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9756826166445367,
+        "minimumContentConfidenceScore": 0.8433833415905132,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 158,
+      "bottomRightX": 721,
+      "bottomRightY": 199,
+      "content": "Whenever Suvṛtta, Kanaka and Ghora visit the heaven, all the gods, out of fear, flee into all directions. 41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998375606502079,
+        "minimumContentConfidenceScore": 0.9988562284058875,
+        "blockTypeConfidenceScore": 0.9999846222381212
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 475,
+      "topLeftY": 199,
+      "bottomRightX": 596,
+      "bottomRightY": 224,
+      "content": "एवं सुतैर्भार्यया यज्ञपोत्री",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705944815369293,
+        "minimumContentConfidenceScore": 0.920311056270445,
+        "blockTypeConfidenceScore": 0.9999814036965474
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 475,
+      "topLeftY": 226,
+      "bottomRightX": 657,
+      "bottomRightY": 252,
+      "content": "श्रीडंस्तुष्टि नाप काञ्चित् कदाचित्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9709535871292126,
+        "minimumContentConfidenceScore": 0.9019680535048229,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 475,
+      "topLeftY": 252,
+      "bottomRightX": 617,
+      "bottomRightY": 274,
+      "content": "नित्यं नित्यं वर्धते तस्य कामः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971858632959826,
+        "minimumContentConfidenceScore": 0.9882143965091954,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 475,
+      "topLeftY": 275,
+      "bottomRightX": 664,
+      "bottomRightY": 301,
+      "content": "कायं त्यक्तुं नैच्छदेय प्रविष्टः ॥ ४२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9144100053458614,
+        "minimumContentConfidenceScore": 0.8221353621763057,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 301,
+      "bottomRightX": 722,
+      "bottomRightY": 392,
+      "content": "Thus Varāha playing with his sons and wife did never consider himself even the least satisfied. His lustful desire rather had been going on increasing day by day and he never thought of abandoning that body as was advised. 42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999406784436934,
+        "minimumContentConfidenceScore": 0.999398596576413,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 393,
+      "bottomRightX": 706,
+      "bottomRightY": 416,
+      "content": "इति श्रीकालिकापुराणे वाराहशंकरसंवादे ऊनविशोऽध्यायः ॥ ३१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9112802457975603,
+        "minimumContentConfidenceScore": 0.6782667861304067,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 417,
+      "bottomRightX": 711,
+      "bottomRightY": 465,
+      "content": "Here ends the twenty-ninth chapter of the Loly Kālikā-purāṇa, called the dialogue between Varāha and Śaṅkara.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9741253203117919,
+        "minimumContentConfidenceScore": 0.7832022287337703,
+        "blockTypeConfidenceScore": 0.9999755626925522
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 931,
+      "bottomRightX": 478,
+      "bottomRightY": 952,
+      "content": "1. प्रतीप्यः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8857499100092476,
+        "minimumContentConfidenceScore": 0.6597642577057611,
+        "blockTypeConfidenceScore": 0.8481313886770561
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 954,
+      "bottomRightX": 493,
+      "bottomRightY": 977,
+      "content": "2. विशोऽध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944737669457776,
+        "minimumContentConfidenceScore": 0.9875702615216607,
+        "blockTypeConfidenceScore": 0.9997400721161442
+      },
+      "type": "text"
+    }
+  ]
+}

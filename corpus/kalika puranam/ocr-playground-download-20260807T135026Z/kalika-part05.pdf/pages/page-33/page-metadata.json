@@ -1,0 +1,483 @@
+{
+  "index": 32,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9594958375571208,
+    "minimumPageConfidenceScore": 0.14430924639541365
+  },
+  "blocks": [
+    {
+      "topLeftX": 17,
+      "topLeftY": 66,
+      "bottomRightX": 48,
+      "bottomRightY": 86,
+      "content": "302",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999045224793639,
+        "minimumContentConfidenceScore": 0.9999045224793639,
+        "blockTypeConfidenceScore": 0.9999991747059936
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 597,
+      "topLeftY": 57,
+      "bottomRightX": 698,
+      "bottomRightY": 79,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9924759856082797,
+        "minimumContentConfidenceScore": 0.9924759856082797,
+        "blockTypeConfidenceScore": 0.9999845948673695
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 28,
+      "topLeftY": 113,
+      "bottomRightX": 352,
+      "bottomRightY": 263,
+      "content": "The sages headed by Marīci being recalled by Hara immediately arrived (on the marriage), so also Brahmā and the other gods arrived. The same way there came all the lords of the directions, the sages known for their wealth of asceticism, Indra accompanied by Śacī, the sixteen mothers¹ headed by Brahmāṇī, the divine sage Nārada, the son of Brahmā. 42-44a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994129304828921,
+        "minimumContentConfidenceScore": 0.870527782201151,
+        "blockTypeConfidenceScore": 0.9997927380058335
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 268,
+      "bottomRightX": 297,
+      "bottomRightY": 293,
+      "content": "एतैः परिचरैः साधे गणैराप्यायितः स्वकः ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.831835773600598,
+        "minimumContentConfidenceScore": 0.5521047787619605,
+        "blockTypeConfidenceScore": 0.9884009169118679
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 294,
+      "bottomRightX": 271,
+      "bottomRightY": 320,
+      "content": "वैवाहिकेन विधिना गिरिपुत्रां हरोऽग्रहीत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8347435452813723,
+        "minimumContentConfidenceScore": 0.6342450394771342,
+        "blockTypeConfidenceScore": 0.9999836685934766
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 320,
+      "bottomRightX": 332,
+      "bottomRightY": 344,
+      "content": "विवाहे गिरिजा शम्भोः सर्पा येऽष्टो तनो स्थिताः ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9789281999173215,
+        "minimumContentConfidenceScore": 0.9138071013885886,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 345,
+      "bottomRightX": 258,
+      "bottomRightY": 370,
+      "content": "ते जाम्बुनदर्शनदा अलंकारास्तदाभवन् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9121605646416318,
+        "minimumContentConfidenceScore": 0.7284902007343371,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 370,
+      "bottomRightX": 298,
+      "bottomRightY": 394,
+      "content": "द्विभुजोऽभून्महादेवो जटाः केशत्वमागताः ॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.985746442609643,
+        "minimumContentConfidenceScore": 0.9602129945013659,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 36,
+      "topLeftY": 398,
+      "bottomRightX": 353,
+      "bottomRightY": 574,
+      "content": "Hara being accompanied by these followers and also by his own ratinue married the daughter of Himālaya in accordance with the marriage rites. On that auspicious occasion of the marriage of Śambhu with the daughter of the mountain (Girijā) the serpents which kept on covering the eight forms of Hara turned into golden ornaments. Mahādeva himself turned to be with two hands, and his matted hairs turned into braided ones. 44b-46",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945459008582672,
+        "minimumContentConfidenceScore": 0.6974237130386477,
+        "blockTypeConfidenceScore": 0.9999811652878874
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 576,
+      "bottomRightX": 329,
+      "bottomRightY": 600,
+      "content": "शिरस्थितश्चन्द्रखण्डः सोऽचिर्यां ज्वलितोऽभवत् ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.91554538276075,
+        "minimumContentConfidenceScore": 0.6905101063265282,
+        "blockTypeConfidenceScore": 0.9999634040871428
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 601,
+      "bottomRightX": 268,
+      "bottomRightY": 625,
+      "content": "विचित्रवसनं व्याघ्रकृतिरासोतदा द्विजाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9228122381122595,
+        "minimumContentConfidenceScore": 0.7226727453390903,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 626,
+      "bottomRightX": 304,
+      "bottomRightY": 652,
+      "content": "विभूतिलेपो ह्यस्याभूत् सुगन्धिमलयोऽ्भवः ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9334572585382854,
+        "minimumContentConfidenceScore": 0.7933461730262348,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 653,
+      "bottomRightX": 355,
+      "bottomRightY": 762,
+      "content": "O twice-born ones! at that moment the crescent moon, studded on the fore-head of Hara kept on shining brightly with the rays, the tiger skin on his body turned into a piece of cloth of verigated colour, and the ashes of cowdung into the sandal paste of the Malaya-mountain. 47-48",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994854929301463,
+        "minimumContentConfidenceScore": 0.9904432296573648,
+        "blockTypeConfidenceScore": 0.9999768739326302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 763,
+      "bottomRightX": 247,
+      "bottomRightY": 787,
+      "content": "गौररूपो हरस्तत्र वभूवाद्भुतदर्शनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9492383145435422,
+        "minimumContentConfidenceScore": 0.8787346171093067,
+        "blockTypeConfidenceScore": 0.9999880792130387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 788,
+      "bottomRightX": 295,
+      "bottomRightY": 813,
+      "content": "ततो देवाः सगन्धर्वाः सिद्धविद्याधरोरगाः ॥४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9747536205084174,
+        "minimumContentConfidenceScore": 0.9574703904240177,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 842,
+      "bottomRightX": 355,
+      "bottomRightY": 954,
+      "content": "1. Mātṛs=the divine mothers are grouped numbering 6, 7, 9 and some times sixteen, called ṣoḍaiā-mātṛkā-s : they are—Gaurī, Padmā, Śacī, Medhā, Sāvitrī, Vijayā, Jayā, Devasenā, Svadhā, Svāhā, Śānti, Puṣṭi, Dhṛti, Tuṣṭi, Ātmadevatā, and Kuladevatā.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9848051162998704,
+        "minimumContentConfidenceScore": 0.8499999112537624,
+        "blockTypeConfidenceScore": 0.9055858104183758
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 105,
+      "bottomRightX": 618,
+      "bottomRightY": 132,
+      "content": "विस्मयं परमं जन्महूर्हरं दृष्ट्वा तथाविधम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8960032551970464,
+        "minimumContentConfidenceScore": 0.4700141865397328,
+        "blockTypeConfidenceScore": 0.999379424173175
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 133,
+      "bottomRightX": 647,
+      "bottomRightY": 158,
+      "content": "हिमवान् मुदितश्चासीत् सहपुत्रेच्च मेनया ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9322302786238621,
+        "minimumContentConfidenceScore": 0.7594818833987482,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 158,
+      "bottomRightX": 621,
+      "bottomRightY": 184,
+      "content": "ज्ञातयश्चास्य मुमुहूर्हरं दृष्ट्वा तथाविधम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9473864467532325,
+        "minimumContentConfidenceScore": 0.864283800954476,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 184,
+      "bottomRightX": 645,
+      "bottomRightY": 209,
+      "content": "इदं ब्रह्मा तत्र जगौ हरं दृष्ट्वा मनोहरम् ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9464815443096415,
+        "minimumContentConfidenceScore": 0.7464617557244732,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 385,
+      "topLeftY": 209,
+      "bottomRightX": 701,
+      "bottomRightY": 383,
+      "content": "Hara of white complexion looked wonderful, the gods, gondharvas, the siddhas, vidyadharas and the host of serpents seeing Hara in that shape and appearance became extremely delightful. On the other hand, Himālaya, his wife Manakā and the sons also were delighted. The kith and kin of Himālaya beholding Hara in His brilliance were also highly pleased. Having observed attractive looking Hara Brahmā recited this. 49-51",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943455404305491,
+        "minimumContentConfidenceScore": 0.879969210427758,
+        "blockTypeConfidenceScore": 0.9998172855444851
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 385,
+      "bottomRightX": 605,
+      "bottomRightY": 409,
+      "content": "सर्वं शिवकरं यस्मात् सुवेशमभवत्सुराः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908318654815631,
+        "minimumContentConfidenceScore": 0.9651129977587559,
+        "blockTypeConfidenceScore": 0.9999464778947144
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 409,
+      "bottomRightX": 686,
+      "bottomRightY": 435,
+      "content": "तस्माच्छ्रवोऽयं लोकेषु नाम्नास्यातोऽधिकः शिवः ॥५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9158291977022662,
+        "minimumContentConfidenceScore": 0.7717256366775119,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 386,
+      "topLeftY": 435,
+      "bottomRightX": 702,
+      "bottomRightY": 489,
+      "content": "\"O gods! since Hara appears good-looking and auspicious in this form, hence forth, He will be known widely by the epithat Śiva' in the world. 52",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9871416274566406,
+        "minimumContentConfidenceScore": 0.8491897773157692,
+        "blockTypeConfidenceScore": 0.9993340638511896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 490,
+      "bottomRightX": 607,
+      "bottomRightY": 516,
+      "content": "महेश्वरमुमायुक्तमीदृशं यः स्मरेदधृदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9694439294259634,
+        "minimumContentConfidenceScore": 0.9093284430151639,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 516,
+      "bottomRightX": 656,
+      "bottomRightY": 538,
+      "content": "सततं तस्य कल्याणं वाञ्छितं च भविष्यति ॥५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9801171085633947,
+        "minimumContentConfidenceScore": 0.9235710124369841,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 389,
+      "topLeftY": 538,
+      "bottomRightX": 704,
+      "bottomRightY": 594,
+      "content": "Whoever meditates upon Mahesvara of this type, united with Umā, in his heart, everything will turn auspicious to him and he will get his desire fulfilled. 53",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912841473824047,
+        "minimumContentConfidenceScore": 0.7719569987328001,
+        "blockTypeConfidenceScore": 0.9999741322534375
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 595,
+      "bottomRightX": 621,
+      "bottomRightY": 620,
+      "content": "एवं काली महामाया योगनिद्रा जगत्प्रसूः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9739377251059941,
+        "minimumContentConfidenceScore": 0.8653459346866585,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 620,
+      "bottomRightX": 670,
+      "bottomRightY": 646,
+      "content": "पूर्वं दाक्षायणी भूत्वा पश्चाद् गिरिसुताऽभवत् ॥५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9589757994346847,
+        "minimumContentConfidenceScore": 0.8590333814158752,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 389,
+      "topLeftY": 647,
+      "bottomRightX": 706,
+      "bottomRightY": 736,
+      "content": "This way Kālī, who is Mahāmāyā, Joganidrā and the Mother of the world had been born as the daughter of Dakṣa, and thereafter became the daughter of the mountain (Himālaya). 54",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979700555779665,
+        "minimumContentConfidenceScore": 0.9762706511741106,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 737,
+      "bottomRightX": 637,
+      "bottomRightY": 763,
+      "content": "स्वयं समर्थापि सती काली सम्मोहितुं हरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9782871370105494,
+        "minimumContentConfidenceScore": 0.9090734424594896,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 763,
+      "bottomRightX": 613,
+      "bottomRightY": 787,
+      "content": "तथाप्युग्रं तपस्तेपे हिताय जगतां शिवा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9606276824484935,
+        "minimumContentConfidenceScore": 0.8149364349810844,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 788,
+      "bottomRightX": 657,
+      "bottomRightY": 813,
+      "content": "एवं सम्मोहयामास कालिका चन्द्रशेखरम् ॥५५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997957290834585,
+        "minimumContentConfidenceScore": 0.9941439515561736,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 389,
+      "topLeftY": 811,
+      "bottomRightX": 707,
+      "bottomRightY": 901,
+      "content": "Kālī, who is Śivā, though had been capable of herself to enchant Hara, she for the welfare of the world practised severe austerity (to gain Hara). Thus Kālikā had enchanted Candraśekhara in the past. 55",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912731770335638,
+        "minimumContentConfidenceScore": 0.7144333244468812,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 901,
+      "bottomRightX": 623,
+      "bottomRightY": 923,
+      "content": "इत्येतत् कथितं सर्वं त्यक्तदेहा सती यथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939776076890547,
+        "minimumContentConfidenceScore": 0.9759645346120106,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 923,
+      "bottomRightX": 645,
+      "bottomRightY": 948,
+      "content": "हिमवत्तनया भूत्वा पुनः प्राप महेश्वरम् ॥५६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956260872966237,
+        "minimumContentConfidenceScore": 0.9804732260592892,
+        "blockTypeConfidenceScore": 0.9999878408000585
+      },
+      "type": "text"
+    }
+  ]
+}

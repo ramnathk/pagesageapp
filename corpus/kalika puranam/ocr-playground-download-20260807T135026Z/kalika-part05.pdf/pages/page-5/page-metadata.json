@@ -1,0 +1,548 @@
+{
+  "index": 4,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1024,
+    "width": 757
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9594616123485784,
+    "minimumPageConfidenceScore": 0.272521442451365
+  },
+  "blocks": [
+    {
+      "topLeftX": 38,
+      "topLeftY": 60,
+      "bottomRightX": 69,
+      "bottomRightY": 79,
+      "content": "274",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998862872718773,
+        "minimumContentConfidenceScore": 0.9998862872718773,
+        "blockTypeConfidenceScore": 0.999999724901756
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 619,
+      "topLeftY": 47,
+      "bottomRightX": 723,
+      "bottomRightY": 70,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995329316403933,
+        "minimumContentConfidenceScore": 0.995329316403933,
+        "blockTypeConfidenceScore": 0.9999658346332917
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 110,
+      "bottomRightX": 238,
+      "bottomRightY": 128,
+      "content": "# नारद उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9174151499545191,
+        "minimumContentConfidenceScore": 0.7549149447629944,
+        "blockTypeConfidenceScore": 0.8516246048220376
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 131,
+      "bottomRightX": 306,
+      "bottomRightY": 157,
+      "content": "सिंहासनेन किं स्वस्याः शैलराज भवेत् तव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8887614559276934,
+        "minimumContentConfidenceScore": 0.5349182508143305,
+        "blockTypeConfidenceScore": 0.999867576022943
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 158,
+      "bottomRightX": 328,
+      "bottomRightY": 182,
+      "content": "शम्भोरूपः सदैवास्या आसनं तु भविष्यति ॥८४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9192970951972339,
+        "minimumContentConfidenceScore": 0.7282365103609761,
+        "blockTypeConfidenceScore": 0.9999516033710262
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 187,
+      "bottomRightX": 125,
+      "bottomRightY": 204,
+      "content": "Nārada said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.915965222588118,
+        "minimumContentConfidenceScore": 0.7546377276292722,
+        "blockTypeConfidenceScore": 0.9703885224990402
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 200,
+      "bottomRightX": 366,
+      "bottomRightY": 272,
+      "content": "O king of the mountains ! what is the use of a seat (to sit) for your daughter, since the thighs of Sambhu shall be her permanent seat. 84",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9783599147635686,
+        "minimumContentConfidenceScore": 0.5821729039012852,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 271,
+      "bottomRightX": 281,
+      "bottomRightY": 296,
+      "content": "हरोरुमासनं प्राप्य तनया तव संततम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9688222181861286,
+        "minimumContentConfidenceScore": 0.8313335048124394,
+        "blockTypeConfidenceScore": 0.9998844995411701
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 296,
+      "bottomRightX": 317,
+      "bottomRightY": 322,
+      "content": "नान्यत्र कुत्रचित्तुष्टिमासने प्राप्यते गिरे ॥८५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.970790313431991,
+        "minimumContentConfidenceScore": 0.8946681101278477,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 318,
+      "bottomRightX": 368,
+      "bottomRightY": 363,
+      "content": "When she will have the thighs of Hara for her seat she shall never be satisfied with any other seat. 84",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999946487779592,
+        "minimumContentConfidenceScore": 0.9996403557494544,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 363,
+      "bottomRightX": 251,
+      "bottomRightY": 383,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971159955231096,
+        "minimumContentConfidenceScore": 0.9917510640036096,
+        "blockTypeConfidenceScore": 0.9889948694179249
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 132,
+      "topLeftY": 386,
+      "bottomRightX": 285,
+      "bottomRightY": 412,
+      "content": "इति वचनमुदारं नारदः शैलराजं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951659662625703,
+        "minimumContentConfidenceScore": 0.9894131546687975,
+        "blockTypeConfidenceScore": 0.9999884368330701
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 160,
+      "topLeftY": 412,
+      "bottomRightX": 339,
+      "bottomRightY": 438,
+      "content": "त्रिदिवमगमदुक्त्वा तत्क्षणाद् देवयानैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9286262803031883,
+        "minimumContentConfidenceScore": 0.8471870677546227,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 133,
+      "topLeftY": 439,
+      "bottomRightX": 301,
+      "bottomRightY": 463,
+      "content": "गिरिपतिरपि चिन्ताहर्षसन्मोहयुक्तः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9570209566876167,
+        "minimumContentConfidenceScore": 0.9249325376334504,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 162,
+      "topLeftY": 463,
+      "bottomRightX": 362,
+      "bottomRightY": 489,
+      "content": "प्रविशदचलयासौ स्वान्तरं पद्मगर्भम् ॥८६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9792572106984105,
+        "minimumContentConfidenceScore": 0.9552413668555626,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 493,
+      "bottomRightX": 159,
+      "bottomRightY": 513,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9629541884877079,
+        "minimumContentConfidenceScore": 0.8897169894625874,
+        "blockTypeConfidenceScore": 0.9980186221351026
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 513,
+      "bottomRightX": 374,
+      "bottomRightY": 643,
+      "content": "Nārada having said this good words to the mountain (Himavat) immediately proceeded to the heaven by his heavenly chariot, on the other hand the king of the mountains too, being afflicted by anxiety, joy and enchantment fixed his mind on Brahman on meditation for the restoration of peace of his mind.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999338963312534,
+        "minimumContentConfidenceScore": 0.9733928405960656,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 649,
+      "bottomRightX": 349,
+      "bottomRightY": 673,
+      "content": "इति श्रीकालिकापुराणे नारदागमने एकचत्वारिशोऽध्यायः॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8721618268992601,
+        "minimumContentConfidenceScore": 0.7635576690166802,
+        "blockTypeConfidenceScore": 0.9994642030718639
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 679,
+      "bottomRightX": 367,
+      "bottomRightY": 721,
+      "content": "Here ends the forty-first chapter of the holy Kālikāpurāṇa, called the arrival of Nārada.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999187520479443,
+        "minimumContentConfidenceScore": 0.9990487714387769,
+        "blockTypeConfidenceScore": 0.9999849798550975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 924,
+      "bottomRightX": 176,
+      "bottomRightY": 945,
+      "content": "1. द्विचत्वारिशोऽध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9633141423070529,
+        "minimumContentConfidenceScore": 0.8991354127336493,
+        "blockTypeConfidenceScore": 0.6219030195079223
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 524,
+      "topLeftY": 88,
+      "bottomRightX": 627,
+      "bottomRightY": 112,
+      "content": "# द्विचत्वारिशोऽध्यायः*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908187913802702,
+        "minimumContentConfidenceScore": 0.9868576640081521,
+        "blockTypeConfidenceScore": 0.946359795552951
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 503,
+      "topLeftY": 114,
+      "bottomRightX": 643,
+      "bottomRightY": 133,
+      "content": "# CHAPTER FORTY-TWO",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9859472014461265,
+        "minimumContentConfidenceScore": 0.9579122415395819,
+        "blockTypeConfidenceScore": 0.9913855685266504
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 493,
+      "topLeftY": 136,
+      "bottomRightX": 658,
+      "bottomRightY": 159,
+      "content": "(Burning of Kāma by Mahādeva)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916048305685141,
+        "minimumContentConfidenceScore": 0.9721845537965889,
+        "blockTypeConfidenceScore": 0.9769453873172439
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 534,
+      "topLeftY": 161,
+      "bottomRightX": 615,
+      "bottomRightY": 183,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999048753206657,
+        "minimumContentConfidenceScore": 0.9998601870569845,
+        "blockTypeConfidenceScore": 0.9963739746446308
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 188,
+      "bottomRightX": 680,
+      "bottomRightY": 216,
+      "content": "एतस्मिन्नन्तरे शम्भुः क्षिप्रं त्यक्त्वा तदा सरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9766939540717354,
+        "minimumContentConfidenceScore": 0.9425049827476542,
+        "blockTypeConfidenceScore": 0.9999716289935482
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 216,
+      "bottomRightX": 682,
+      "bottomRightY": 244,
+      "content": "गङ्गावतारमगमद् हिमवत्प्रस्थमुत्तमम् ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9293600688133509,
+        "minimumContentConfidenceScore": 0.8696386905688219,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 245,
+      "bottomRightX": 511,
+      "bottomRightY": 265,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987284072211425,
+        "minimumContentConfidenceScore": 0.9963484126237834,
+        "blockTypeConfidenceScore": 0.9996148639748663
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 263,
+      "bottomRightX": 732,
+      "bottomRightY": 335,
+      "content": "Mean while Sambhu left that place and proceeded quickly to Gaṅgāvatāra (the descending point of Gaṅgā), the best of all the places in the Himalayas. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993629317792095,
+        "minimumContentConfidenceScore": 0.8598430273884605,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 336,
+      "bottomRightX": 662,
+      "bottomRightY": 362,
+      "content": "यत्र गङ्गा निपतिता पुरा ब्रह्मपुरात् सृता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9414916254269691,
+        "minimumContentConfidenceScore": 0.6038116494603861,
+        "blockTypeConfidenceScore": 0.9987549805136013
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 362,
+      "bottomRightX": 679,
+      "bottomRightY": 387,
+      "content": "ओषधीप्रस्थनगरस्यादूरे सानुरत्तमः ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8986816258602297,
+        "minimumContentConfidenceScore": 0.7606845070281686,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 388,
+      "bottomRightX": 658,
+      "bottomRightY": 414,
+      "content": "तत्र भर्गः स्वमात्मानमक्षरं परमात्मरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9746552209762317,
+        "minimumContentConfidenceScore": 0.9350031067802547,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 414,
+      "bottomRightX": 689,
+      "bottomRightY": 440,
+      "content": "चेतो ज्ञानमयं नित्यं ज्योतीरूपं निराकुलम् ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9883847970222813,
+        "minimumContentConfidenceScore": 0.9522738650904986,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 441,
+      "bottomRightX": 658,
+      "bottomRightY": 467,
+      "content": "जगन्मयं प्रदीपाभं द्वैतहीनाविशेषकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.950987768401439,
+        "minimumContentConfidenceScore": 0.8347101543734597,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 467,
+      "bottomRightX": 679,
+      "bottomRightY": 494,
+      "content": "एकाग्रं चिन्तयामास भगवान् वृषभञ्जवः ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9249056999871001,
+        "minimumContentConfidenceScore": 0.7435425332826111,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 495,
+      "bottomRightX": 730,
+      "bottomRightY": 734,
+      "content": "On that beautiful slope of the mountain, not far away from Osadhiprastha, where in the past Gaṅgā descended after coming out from Brahmapura (the abode of Brahmā), the Lord (Sambhu), known by the symbol of the bull, commenced meditating, with singlemindedness, upon his own-self, which is indeclinable, the best among the superior ones, the intellect, the knowledge itself the eternal, which (exists) in the form of light, without agitation, the embodiment of the world, which shines like the lamp, without the second, and without any qualifying (attributes) elements. 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956404316130902,
+        "minimumContentConfidenceScore": 0.7713981983790436,
+        "blockTypeConfidenceScore": 0.999905475968502
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 735,
+      "bottomRightX": 664,
+      "bottomRightY": 763,
+      "content": "हरे ध्यानपरे तस्मिन् प्रभवा ध्यानतत्पराः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9182490855433295,
+        "minimumContentConfidenceScore": 0.5498718794456396,
+        "blockTypeConfidenceScore": 0.9998897435685532
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 763,
+      "bottomRightX": 684,
+      "bottomRightY": 790,
+      "content": "अभवन् केचिदपरे नन्दिभृङ्ग ग्यादयो गणाः ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9068901547138536,
+        "minimumContentConfidenceScore": 0.7936503277085414,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 790,
+      "bottomRightX": 680,
+      "bottomRightY": 819,
+      "content": "द्वाःस्था भूता महाभागा ये पूर्वद्वारि योजिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9481243002677295,
+        "minimumContentConfidenceScore": 0.739070000037562,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 819,
+      "bottomRightX": 687,
+      "bottomRightY": 847,
+      "content": "तावन्तोऽपि गणास्तत्र नैव किचन कूजितम् ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9507148858080762,
+        "minimumContentConfidenceScore": 0.8201308867379636,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 841,
+      "bottomRightX": 730,
+      "bottomRightY": 919,
+      "content": "Hara having been engrossed in meditation one group of the pramathas also commenced meditation, while some other groups led by Nandt and Bhṛāgt kept the door, who were also",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9895689465297993,
+        "minimumContentConfidenceScore": 0.7167467053024228,
+        "blockTypeConfidenceScore": 0.9996631088805747
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 928,
+      "bottomRightX": 522,
+      "bottomRightY": 951,
+      "content": "* त्रिचत्वारिशोऽध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9928743050138831,
+        "minimumContentConfidenceScore": 0.9874136638170922,
+        "blockTypeConfidenceScore": 0.9192164980195525
+      },
+      "type": "references"
+    }
+  ]
+}

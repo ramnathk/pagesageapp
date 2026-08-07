@@ -1,0 +1,613 @@
+{
+  "index": 60,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1024,
+    "width": 780
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9592298754430337,
+    "minimumPageConfidenceScore": 0.057569091091262146
+  },
+  "blocks": [
+    {
+      "topLeftX": 43,
+      "topLeftY": 46,
+      "bottomRightX": 197,
+      "bottomRightY": 67,
+      "content": "Chapter Twenty Two",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999667429341249,
+        "minimumContentConfidenceScore": 0.999917394786764,
+        "blockTypeConfidenceScore": 0.9934701695294357
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 689,
+      "topLeftY": 48,
+      "bottomRightX": 717,
+      "bottomRightY": 66,
+      "content": "143",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999969005680498,
+        "minimumContentConfidenceScore": 0.9999969005680498,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 79,
+      "bottomRightX": 319,
+      "bottomRightY": 105,
+      "content": "यः स्वयं पञ्च भूतानि यः स्वयं तद्गुणः परः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9165049430973676,
+        "minimumContentConfidenceScore": 0.7258510861958923,
+        "blockTypeConfidenceScore": 0.9971518803094841
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 107,
+      "bottomRightX": 332,
+      "bottomRightY": 130,
+      "content": "यः स्वयं जगदाधारस्तस्मै तुभ्यं नमोनमः ॥ ५१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9295360241531782,
+        "minimumContentConfidenceScore": 0.7416833101556797,
+        "blockTypeConfidenceScore": 0.9998840228101262
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 131,
+      "bottomRightX": 367,
+      "bottomRightY": 194,
+      "content": "I salute Him, who is the self, the five primary gross elements and their attributes and finally the resort of the world.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9704941766407817,
+        "minimumContentConfidenceScore": 0.5144420749791754,
+        "blockTypeConfidenceScore": 0.9999452859281749
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 197,
+      "bottomRightX": 287,
+      "bottomRightY": 219,
+      "content": "परः पुराणः पुरुषः परमात्मा जगन्मयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9853593907312481,
+        "minimumContentConfidenceScore": 0.9614374710252288,
+        "blockTypeConfidenceScore": 0.9999645960934689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 221,
+      "bottomRightX": 340,
+      "bottomRightY": 247,
+      "content": "अक्षयो योऽप्ययो देवस्तस्मै तुभ्यं नमो नमः ॥ ६० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9747938372072515,
+        "minimumContentConfidenceScore": 0.8609864074932798,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 250,
+      "bottomRightX": 367,
+      "bottomRightY": 313,
+      "content": "I salute Him, who is Supreme, the eternal Soul, the Omnipresent, Soul, manifested as the gross world O god ! I salute Thee, Thou art never the subject of change and decay.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9856929150024061,
+        "minimumContentConfidenceScore": 0.5585931309854542,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 324,
+      "bottomRightX": 326,
+      "bottomRightY": 352,
+      "content": "यो ब्रह्मा कुरुते सृष्टि यो विष्णुः कुरुते स्थितिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.958027725546034,
+        "minimumContentConfidenceScore": 0.6881226263611092,
+        "blockTypeConfidenceScore": 0.9998562542610705
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 353,
+      "bottomRightX": 331,
+      "bottomRightY": 378,
+      "content": "संहरिष्यति यो रुद्रस्तस्मै तुभ्यं नमो नमः ॥ ६१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966030708813132,
+        "minimumContentConfidenceScore": 0.979101818071909,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 378,
+      "bottomRightX": 367,
+      "bottomRightY": 420,
+      "content": "I salute Him, who as Brahmā creates this universe, as Vishnu preserves it and in the form of Rudra destroys it.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.975900978203132,
+        "minimumContentConfidenceScore": 0.6376708063255112,
+        "blockTypeConfidenceScore": 0.9999816421070834
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 421,
+      "bottomRightX": 248,
+      "bottomRightY": 443,
+      "content": "नमो नमः कारणकारणाय",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910755520566816,
+        "minimumContentConfidenceScore": 0.9753565504135213,
+        "blockTypeConfidenceScore": 0.9994904016774451
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 445,
+      "bottomRightX": 255,
+      "bottomRightY": 469,
+      "content": "दिव्यामृतज्ञानविभूतिदाय ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918732281677548,
+        "minimumContentConfidenceScore": 0.986763691306419,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 470,
+      "bottomRightX": 256,
+      "bottomRightY": 494,
+      "content": "समस्त लोकान्तर-मोहदाय",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9620702118892415,
+        "minimumContentConfidenceScore": 0.9329213175999929,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 495,
+      "bottomRightX": 287,
+      "bottomRightY": 517,
+      "content": "प्रकाशरूपाय परात्पराय ॥ ६२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99508188413214,
+        "minimumContentConfidenceScore": 0.9872893193747299,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 523,
+      "bottomRightX": 369,
+      "bottomRightY": 612,
+      "content": "Who is the cause of the causes, gives the doctrine divine knowledge and wealth, enchants the minds of the entire people, Who is the self-illuminator and the supreme, beyond Whom there is none—I salute Him.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9843002745347288,
+        "minimumContentConfidenceScore": 0.5761500944382617,
+        "blockTypeConfidenceScore": 0.9999701985655173
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 614,
+      "bottomRightX": 276,
+      "bottomRightY": 640,
+      "content": "यस्य प्रपञ्चो जगदुच्यते महान्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9866191380082919,
+        "minimumContentConfidenceScore": 0.9544994252058293,
+        "blockTypeConfidenceScore": 0.9999769931373511
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 638,
+      "bottomRightX": 269,
+      "bottomRightY": 662,
+      "content": "क्षितिदिशः सूर्यं इन्दुर्मनोजवः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9326707201450758,
+        "minimumContentConfidenceScore": 0.8898710648353344,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 663,
+      "bottomRightX": 265,
+      "bottomRightY": 689,
+      "content": "वह्निर्मुखान्नाभितश्चान्तरीक्षं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9010076808625663,
+        "minimumContentConfidenceScore": 0.9010076808625663,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 689,
+      "bottomRightX": 305,
+      "bottomRightY": 714,
+      "content": "तस्मै तुभ्यं हरये ते नमोऽस्तु ॥ ६३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9915459206038416,
+        "minimumContentConfidenceScore": 0.9737945436461829,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 723,
+      "bottomRightX": 133,
+      "bottomRightY": 743,
+      "content": "1. यश्च V. B.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9783720661458626,
+        "minimumContentConfidenceScore": 0.932401031901905,
+        "blockTypeConfidenceScore": 0.8613383725282565
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 748,
+      "bottomRightX": 369,
+      "bottomRightY": 834,
+      "content": "2. kṣlti (earth), ap (water), tejas (light), māruti (wind) and vyāma (ether) these are the five gross elements, while their attributes are called the subtle elements or pañcatanmātra.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9509330323457095,
+        "minimumContentConfidenceScore": 0.364388837758806,
+        "blockTypeConfidenceScore": 0.9970154696347253
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 836,
+      "bottomRightX": 119,
+      "bottomRightY": 856,
+      "content": "3. यश्च M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9088250812569488,
+        "minimumContentConfidenceScore": 0.7265839533040626,
+        "blockTypeConfidenceScore": 0.9999176331638507
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 861,
+      "bottomRightX": 134,
+      "bottomRightY": 883,
+      "content": "4. नमोऽस्तु M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993326976958016,
+        "minimumContentConfidenceScore": 0.9981250136053589,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 887,
+      "bottomRightX": 118,
+      "bottomRightY": 905,
+      "content": "5. सदा M",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992295702075737,
+        "minimumContentConfidenceScore": 0.9982676765489449,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 911,
+      "bottomRightX": 110,
+      "bottomRightY": 932,
+      "content": "6. ये M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9635102022534351,
+        "minimumContentConfidenceScore": 0.8910645300737763,
+        "blockTypeConfidenceScore": 0.9999810460826691
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 90,
+      "bottomRightX": 714,
+      "bottomRightY": 175,
+      "content": "From Whose (feet) the earth, from the eyes the sun, from the mind the moon, from the mouth the fire, from the naval the ether have come forth and thus the entire world is Whose manifestation, O Hari, I salute Thee.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982995545917791,
+        "minimumContentConfidenceScore": 0.9574769726117106,
+        "blockTypeConfidenceScore": 0.9952138759888806
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 177,
+      "bottomRightX": 659,
+      "bottomRightY": 202,
+      "content": "त्वं परः परमात्मा च त्वं विद्या विविधा हरे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9730844545868567,
+        "minimumContentConfidenceScore": 0.799936776870211,
+        "blockTypeConfidenceScore": 0.9998597103448076
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 204,
+      "bottomRightX": 668,
+      "bottomRightY": 229,
+      "content": "शब्दब्रह्म परंब्रह्म विचारणपरात्परः ॥ ६४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9311708936286363,
+        "minimumContentConfidenceScore": 0.8333814959186079,
+        "blockTypeConfidenceScore": 0.9999828341569776
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 237,
+      "bottomRightX": 721,
+      "bottomRightY": 325,
+      "content": "O Hari ! Thou art the Supreme and the Supreme Soul, Thou art the different branches of learning, the Brahman in the form of sound and the Supreme Being, who is searched after as the Supreme goal.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988688061845957,
+        "minimumContentConfidenceScore": 0.9619792322082328,
+        "blockTypeConfidenceScore": 0.9999933243243502
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 327,
+      "bottomRightX": 653,
+      "bottomRightY": 350,
+      "content": "यस्य नादिर्नमध्यञ्च नान्तमस्ति जगत्पतेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9748408549825365,
+        "minimumContentConfidenceScore": 0.9294131706076868,
+        "blockTypeConfidenceScore": 0.9999749666753994
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 353,
+      "bottomRightX": 695,
+      "bottomRightY": 378,
+      "content": "कथं स्तोध्यामि तं देवं वामनोगोचराद्वहिः ॥ ६५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9632517626414356,
+        "minimumContentConfidenceScore": 0.7596000107146614,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 384,
+      "bottomRightX": 716,
+      "bottomRightY": 452,
+      "content": "How should I pray to that God, the Lord of the Universe who has no beginning, no middle, no end and is beyond the cognition of speech and apprehension of mind.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998159577539586,
+        "minimumContentConfidenceScore": 0.9956951294000039,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 454,
+      "bottomRightX": 637,
+      "bottomRightY": 479,
+      "content": "यस्य ब्रह्मादयो देवा मुनयश्च तपोधनाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9864857154905579,
+        "minimumContentConfidenceScore": 0.953713899555038,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 480,
+      "bottomRightX": 691,
+      "bottomRightY": 504,
+      "content": "न विवृण्वन्ति रूपाणि वर्णनीयः कथं स ये ॥ ६६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9540209186399029,
+        "minimumContentConfidenceScore": 0.6466763954212208,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 509,
+      "bottomRightX": 718,
+      "bottomRightY": 552,
+      "content": "How could I describe Him, whose manifestations could not be described by the gods headed by Brahmā ?",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978114638394584,
+        "minimumContentConfidenceScore": 0.9620993816408127,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 555,
+      "bottomRightX": 674,
+      "bottomRightY": 580,
+      "content": "स्त्रिया मया ते किं ज्ञेया निर्गुणस्य गुणाः प्रभोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9736084508952749,
+        "minimumContentConfidenceScore": 0.8391330181465425,
+        "blockTypeConfidenceScore": 0.9999846222381212
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 581,
+      "bottomRightX": 682,
+      "bottomRightY": 607,
+      "content": "नैव जानन्ति यद्भूरे सेन्द्रा अपि सुरासुराः ॥ ६७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8788250359729779,
+        "minimumContentConfidenceScore": 0.33946025915937394,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 610,
+      "bottomRightX": 718,
+      "bottomRightY": 699,
+      "content": "O Lord ! whose manifestations are not known to the demons, Brahmā and other gods; how a woman of my stature should ever be able to know Thy stature, should ever be able to know Thy qualities, Who art attributeless.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9884092863722609,
+        "minimumContentConfidenceScore": 0.5605592750498324,
+        "blockTypeConfidenceScore": 0.9999585168898854
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 703,
+      "bottomRightX": 633,
+      "bottomRightY": 728,
+      "content": "नमस्तुभ्यं जगत्पाद्य नमस्तुभ्यं तपोमय ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.905627547670318,
+        "minimumContentConfidenceScore": 0.6086272980906893,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 729,
+      "bottomRightX": 668,
+      "bottomRightY": 753,
+      "content": "प्रसीद भगवंत्स्तुभ्यं भूयोभूयो नमोनमः ॥ ६८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9339290582598366,
+        "minimumContentConfidenceScore": 0.6134420132423584,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 756,
+      "bottomRightX": 721,
+      "bottomRightY": 822,
+      "content": "O Jagannātha ! I salute Thee, Thou art the embodiment of penance, I salute Thee, O Lord ! be pleased to me I salute Thee again and again.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996854401005262,
+        "minimumContentConfidenceScore": 0.9973096055663481,
+        "blockTypeConfidenceScore": 0.9998727006874217
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 526,
+      "topLeftY": 825,
+      "bottomRightX": 605,
+      "bottomRightY": 849,
+      "content": "मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9921570042141504,
+        "minimumContentConfidenceScore": 0.9843577563238105,
+        "blockTypeConfidenceScore": 0.8570871840579045
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 854,
+      "bottomRightX": 650,
+      "bottomRightY": 879,
+      "content": "अथ तस्याः शरीरन्तु वल्कलाजिनसंवृतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744387054636817,
+        "minimumContentConfidenceScore": 0.9025093550894099,
+        "blockTypeConfidenceScore": 0.9997307787248307
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 880,
+      "bottomRightX": 693,
+      "bottomRightY": 907,
+      "content": "परिश्रीणं जटाव्रातैः पवित्रैर्मूर्ध्नि राजितम् ॥ ६९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9322734281923811,
+        "minimumContentConfidenceScore": 0.7783864985690517,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 923,
+      "bottomRightX": 505,
+      "bottomRightY": 945,
+      "content": "1. विचारणपरंपरा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959657497314455,
+        "minimumContentConfidenceScore": 0.9891141609644062,
+        "blockTypeConfidenceScore": 0.6786133752544078
+      },
+      "type": "references"
+    }
+  ]
+}

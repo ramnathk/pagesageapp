@@ -1,0 +1,548 @@
+{
+  "index": 37,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9468263238349827,
+    "minimumPageConfidenceScore": 0.23001394528274705
+  },
+  "blocks": [
+    {
+      "topLeftX": 0,
+      "topLeftY": 29,
+      "bottomRightX": 31,
+      "bottomRightY": 49,
+      "content": "492",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974071433150283,
+        "minimumContentConfidenceScore": 0.9974071433150283,
+        "blockTypeConfidenceScore": 0.9999886111329309
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 590,
+      "topLeftY": 27,
+      "bottomRightX": 691,
+      "bottomRightY": 51,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962511977766952,
+        "minimumContentConfidenceScore": 0.9962511977766952,
+        "blockTypeConfidenceScore": 0.9999945530996185
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 92,
+      "bottomRightX": 219,
+      "bottomRightY": 119,
+      "content": "# षट्पष्टितमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8227544385183472,
+        "minimumContentConfidenceScore": 0.7935563832889561,
+        "blockTypeConfidenceScore": 0.7035595464012717
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 126,
+      "bottomRightX": 232,
+      "bottomRightY": 147,
+      "content": "# CHAPTER SIXTYSIX",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9182850220586695,
+        "minimumContentConfidenceScore": 0.8519525826133132,
+        "blockTypeConfidenceScore": 0.9930619737950745
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 154,
+      "bottomRightX": 229,
+      "bottomRightY": 178,
+      "content": "(Deficition of mudrās)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.950422736077375,
+        "minimumContentConfidenceScore": 0.8801844005062508,
+        "blockTypeConfidenceScore": 0.8699721296010393
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 184,
+      "bottomRightX": 210,
+      "bottomRightY": 206,
+      "content": "औष्वं उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7609417132486477,
+        "minimumContentConfidenceScore": 0.5238104196299751,
+        "blockTypeConfidenceScore": 0.5918656018921927
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 208,
+      "bottomRightX": 259,
+      "bottomRightY": 240,
+      "content": "एतत्तन्नं समस्तं तु श्रुत्वा वेतालभैरवौ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9463592645756893,
+        "minimumContentConfidenceScore": 0.8034383797367484,
+        "blockTypeConfidenceScore": 0.9983050988600656
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 235,
+      "bottomRightX": 274,
+      "bottomRightY": 266,
+      "content": "पप्रच्छतुस्व्यम्बकं च हर्षोत्फुल्लविलोचनौ ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8475769286860346,
+        "minimumContentConfidenceScore": 0.6670478266998023,
+        "blockTypeConfidenceScore": 0.9998588761135945
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 24,
+      "topLeftY": 266,
+      "bottomRightX": 88,
+      "bottomRightY": 285,
+      "content": "Aurva Said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9495749398139712,
+        "minimumContentConfidenceScore": 0.90204515449017,
+        "blockTypeConfidenceScore": 0.9882108910475446
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 24,
+      "topLeftY": 283,
+      "bottomRightX": 335,
+      "bottomRightY": 386,
+      "content": "Velāla and Bhairava having heard this tantra wholly from beginning to the end became extremely delighted, their eyes widened in joy, and then they asked Tryambaka (once again).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993844248758174,
+        "minimumContentConfidenceScore": 0.8865910020153333,
+        "blockTypeConfidenceScore": 0.9999434979901243
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 387,
+      "bottomRightX": 228,
+      "bottomRightY": 412,
+      "content": "वेतालभैरवायूत्तु:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6813666904380187,
+        "minimumContentConfidenceScore": 0.6813666904380187,
+        "blockTypeConfidenceScore": 0.9562104879106014
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 412,
+      "bottomRightX": 275,
+      "bottomRightY": 444,
+      "content": "कामाख्यायाः श्रुतं तन्नं साङ्गं युष्मत्प्रसादतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9602001873380249,
+        "minimumContentConfidenceScore": 0.9427690889175809,
+        "blockTypeConfidenceScore": 0.9980619632071734
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 439,
+      "bottomRightX": 279,
+      "bottomRightY": 470,
+      "content": "नमस्कारं तथा मुहं बलिदानं तथैव च ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8743213862395235,
+        "minimumContentConfidenceScore": 0.4855766702064971,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 470,
+      "bottomRightX": 266,
+      "bottomRightY": 498,
+      "content": "तथैव मातृकाव्यासं पूजायां चान्यतः क्रमम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9629167389233686,
+        "minimumContentConfidenceScore": 0.8465065202797166,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 495,
+      "bottomRightX": 267,
+      "bottomRightY": 526,
+      "content": "एतत् सर्वे समाचस्व विस्तरेण जगत्प्रभो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9017942521535062,
+        "minimumContentConfidenceScore": 0.7611166729089646,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 521,
+      "bottomRightX": 281,
+      "bottomRightY": 551,
+      "content": "शृण्वतो नहिं नो तृप्तिर्जायते मोदभूमियु ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8535972495717403,
+        "minimumContentConfidenceScore": 0.7069931406688147,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 31,
+      "topLeftY": 556,
+      "bottomRightX": 161,
+      "bottomRightY": 582,
+      "content": "Velāla and Bhairava said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.979271886591184,
+        "minimumContentConfidenceScore": 0.9220742543209921,
+        "blockTypeConfidenceScore": 0.9992222878615402
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 30,
+      "topLeftY": 576,
+      "bottomRightX": 346,
+      "bottomRightY": 770,
+      "content": "O Lord of the world! We have heard this entire tantra with its ancilliaries from you by your grace; now tell us, O Lord! in details about namaskāra (salutation), mudrā (fixing fingers and joining palms), baliḍona (offering sacrifice), mūṭrkā-nyāsa (touching the limbs of the body with uttering an alphabet) and other ritual procedure of worshipping the goddess. We have not yet been satisfied even though we have heard enough (from you).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9881815470724568,
+        "minimumContentConfidenceScore": 0.5919847649146902,
+        "blockTypeConfidenceScore": 0.9999876023871354
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 770,
+      "bottomRightX": 237,
+      "bottomRightY": 794,
+      "content": "श्रीभगवानुवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9849483802961216,
+        "minimumContentConfidenceScore": 0.9849483802961216,
+        "blockTypeConfidenceScore": 0.9570678711653829
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 793,
+      "bottomRightX": 272,
+      "bottomRightY": 825,
+      "content": "वस्यामि यदहं पृष्टो भवद्भ्यां पुत्रकोत्तमो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9105836419047009,
+        "minimumContentConfidenceScore": 0.8479095626591473,
+        "blockTypeConfidenceScore": 0.9999809268774651
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 821,
+      "bottomRightX": 300,
+      "bottomRightY": 856,
+      "content": "शृणुतं नरशार्दूलावेकाग्रमनसाधुना ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9253919983943232,
+        "minimumContentConfidenceScore": 0.877756539310714,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 33,
+      "topLeftY": 854,
+      "bottomRightX": 346,
+      "bottomRightY": 932,
+      "content": "O my best sons: whatever you have asked I shall tell you now. O heroes of men: listen to it with rapt attention.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995209864712812,
+        "minimumContentConfidenceScore": 0.9969337229913805,
+        "blockTypeConfidenceScore": 0.9999825957461574
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 66,
+      "bottomRightX": 614,
+      "bottomRightY": 92,
+      "content": "त्रिकोणमथ षट्कोणमर्धचन्द्रं प्रदक्षिणम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.945013608344211,
+        "minimumContentConfidenceScore": 0.848492927922346,
+        "blockTypeConfidenceScore": 0.998909352886154
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 92,
+      "bottomRightX": 629,
+      "bottomRightY": 118,
+      "content": "दण्डमष्टाङ्गमुप्तं च सप्तधा नतिलक्षणम् ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9560356316817501,
+        "minimumContentConfidenceScore": 0.7950236641179481,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 375,
+      "topLeftY": 117,
+      "bottomRightX": 690,
+      "bottomRightY": 203,
+      "content": "Triangle, six angle, crescent moon, circumbulation, daṇḍa (lying on the ground for saluting) aṣṭāṅga (lying on the ground touching it with eight limbs), and ugra these seven are the varieties of paying obeisance.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991974468984819,
+        "minimumContentConfidenceScore": 0.8655258930467075,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 205,
+      "bottomRightX": 620,
+      "bottomRightY": 233,
+      "content": "ऐशानी वाष्प कौवेरी दिक् कामाख्याप्रपूजने।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7963281217603633,
+        "minimumContentConfidenceScore": 0.4216835581987879,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 233,
+      "bottomRightX": 629,
+      "bottomRightY": 258,
+      "content": "प्रशस्ता स्थण्डिलादौ च सर्वभूतेष्व सर्वतः ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.907752201986472,
+        "minimumContentConfidenceScore": 0.7674282047049592,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 375,
+      "topLeftY": 258,
+      "bottomRightX": 692,
+      "bottomRightY": 349,
+      "content": "The north-east and north directions are highly recommended for worshipping the goddess Kāmākhyā. The image of all gods and goddess could be worshipped on a sthandīla (a spot prepared for worshipping etc.).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862758417884986,
+        "minimumContentConfidenceScore": 0.6635004165841959,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 351,
+      "bottomRightX": 622,
+      "bottomRightY": 380,
+      "content": "त्रिकोणादिव्यवस्था तु यदि पूर्वमुखो यजेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9495653091893344,
+        "minimumContentConfidenceScore": 0.8099445304632662,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 378,
+      "bottomRightX": 667,
+      "bottomRightY": 403,
+      "content": "पश्चिमाच्छाम्भवीं गत्वा व्यवस्यां निहिशेत् तदा ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9275670676051658,
+        "minimumContentConfidenceScore": 0.7382858045426816,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 403,
+      "bottomRightX": 622,
+      "bottomRightY": 431,
+      "content": "यदोत्तरामुखः कुर्यात् साधको देवपूजनम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994401212926759,
+        "minimumContentConfidenceScore": 0.9885363005852962,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 429,
+      "bottomRightX": 679,
+      "bottomRightY": 455,
+      "content": "तदा याम्यां तु वायव्यां गत्वा कुर्यात् तु संस्थितिम् ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9851381880952973,
+        "minimumContentConfidenceScore": 0.9304568243476652,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 380,
+      "topLeftY": 453,
+      "bottomRightX": 696,
+      "bottomRightY": 585,
+      "content": "The shape of the triangle is now stated; the instruction is as follows: if an adept worships a god facing the east he should proceed from the west to north-east; and when an adept worships a god facing the north then he should proceed from the south to the north-west direction and sit there.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999031906728211,
+        "minimumContentConfidenceScore": 0.9983735470944093,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 586,
+      "bottomRightX": 659,
+      "bottomRightY": 615,
+      "content": "दक्षिणाद् वायवीं गत्वा दिशं तस्माच्च शाम्भवीम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946596609103121,
+        "minimumContentConfidenceScore": 0.9775861976148831,
+        "blockTypeConfidenceScore": 0.9999570864969811
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 614,
+      "bottomRightX": 668,
+      "bottomRightY": 640,
+      "content": "ततोऽपि दक्षिणां गत्वा नमस्कारस्त्रिकोणवत् ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995758579439556,
+        "minimumContentConfidenceScore": 0.984730665592678,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 640,
+      "bottomRightX": 628,
+      "bottomRightY": 666,
+      "content": "त्रिकोणाख्यो नमस्कारस्त्रिपुराप्रीतिदायकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9713613435207505,
+        "minimumContentConfidenceScore": 0.9452855251376631,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 383,
+      "topLeftY": 668,
+      "bottomRightX": 700,
+      "bottomRightY": 781,
+      "content": "When an adept proceeds from the south to the north-west, and from there to the north-east and then to the south again, thus when obeisance, is paid, that is called 'triangle' (trīkoṇa namaskāra); which gives delight to the goddess Tripurā.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935822337759419,
+        "minimumContentConfidenceScore": 0.7766038948863039,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 785,
+      "bottomRightX": 681,
+      "bottomRightY": 813,
+      "content": "दक्षिणाद् वायवीं गत्वा वायव्याच्छाम्भवीं ततः ॥१०॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959564112860789,
+        "minimumContentConfidenceScore": 0.9777463999352582,
+        "blockTypeConfidenceScore": 0.9999396837375756
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 811,
+      "bottomRightX": 658,
+      "bottomRightY": 835,
+      "content": "ततोऽपि दक्षिणां गत्वा तां त्यक्त्वाग्नौ प्रविश्य च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9855995875210716,
+        "minimumContentConfidenceScore": 0.9127491210116715,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 834,
+      "bottomRightX": 673,
+      "bottomRightY": 862,
+      "content": "अग्नितो राक्षसीं गत्वा तत्पश्चादुत्तरां दिशम् ॥११॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.981849772860186,
+        "minimumContentConfidenceScore": 0.919526289684037,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 896,
+      "bottomRightX": 520,
+      "bottomRightY": 922,
+      "content": "*मुद्रितपुस्तकेऽधिकं दृश्यते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9715168873182474,
+        "minimumContentConfidenceScore": 0.9460652871460178,
+        "blockTypeConfidenceScore": 0.5541756311730966
+      },
+      "type": "text"
+    }
+  ]
+}

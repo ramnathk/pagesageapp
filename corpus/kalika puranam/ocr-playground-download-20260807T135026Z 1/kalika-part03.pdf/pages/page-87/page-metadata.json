@@ -1,0 +1,574 @@
+{
+  "index": 86,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1024,
+    "width": 780
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9696835367505113,
+    "minimumPageConfidenceScore": 0.24115058240712395
+  },
+  "blocks": [
+    {
+      "topLeftX": 59,
+      "topLeftY": 52,
+      "bottomRightX": 216,
+      "bottomRightY": 76,
+      "content": "Chapter Twenty Four",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999935627556099,
+        "minimumContentConfidenceScore": 0.9999879600069962,
+        "blockTypeConfidenceScore": 0.9777974377035553
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 97,
+      "bottomRightX": 383,
+      "bottomRightY": 192,
+      "content": "Then all streams of water coming from all directions\nwere mixed into one united sheet of water, and the\nBrahmāṇḍa in the form of a lump of powder was floating on\nthe water like a boat. 104",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847459424827528,
+        "minimumContentConfidenceScore": 0.5919936040941844,
+        "blockTypeConfidenceScore": 0.9999420676405305
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 194,
+      "bottomRightX": 324,
+      "bottomRightY": 220,
+      "content": "ततः पृथिव्याः सारन्तु गन्धं तन्मात्रकं क्रमात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9683265756854613,
+        "minimumContentConfidenceScore": 0.8916001022087562,
+        "blockTypeConfidenceScore": 0.9975733183238691
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 220,
+      "bottomRightX": 358,
+      "bottomRightY": 246,
+      "content": "अम्भो जग्राह् सकलं विनष्टा पृथिवी ततः ॥ १०५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9828491965374647,
+        "minimumContentConfidenceScore": 0.9373672552487513,
+        "blockTypeConfidenceScore": 0.9995249383629533
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 243,
+      "bottomRightX": 380,
+      "bottomRightY": 309,
+      "content": "The water gradually sucked up the subtle elements of\nsmell (gandha taṇmātra) the substance of earth, then the\nearth had been destroyed. 105",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9905451334672668,
+        "minimumContentConfidenceScore": 0.7875089327571648,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 309,
+      "bottomRightX": 309,
+      "bottomRightY": 333,
+      "content": "पुनः स रुद्रस्तेजांसि गर्भस्थानि स्वकायतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9712387864158067,
+        "minimumContentConfidenceScore": 0.8646727237243351,
+        "blockTypeConfidenceScore": 0.9999781851762466
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 333,
+      "bottomRightX": 361,
+      "bottomRightY": 360,
+      "content": "निःसारयामास पुनः पुञ्जोभूतानि भीषणः ॥ १०६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9865381884371385,
+        "minimumContentConfidenceScore": 0.9347767846343236,
+        "blockTypeConfidenceScore": 0.9998655499973379
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 361,
+      "bottomRightX": 378,
+      "bottomRightY": 408,
+      "content": "Then the terrible Rudra expelled the accumulated light\nfrom his body which were in his stomach. 106",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999649275103137,
+        "minimumContentConfidenceScore": 0.9998687677986372,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 408,
+      "bottomRightX": 315,
+      "bottomRightY": 436,
+      "content": "तानि तेजांसि सकलं जगृहुः सर्वतः स्थितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9830113685592422,
+        "minimumContentConfidenceScore": 0.9072243209821086,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 436,
+      "bottomRightX": 375,
+      "bottomRightY": 462,
+      "content": "अन्तर्वहिश्च ब्रह्माण्डात्तेजो यच्चान्यतो गतम् ॥ १०७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776754359276655,
+        "minimumContentConfidenceScore": 0.9112078262747555,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 466,
+      "bottomRightX": 377,
+      "bottomRightY": 509,
+      "content": "That mass of lights absorbed all other lights that were\ninside and outside the Brahmāṇḍa. 107",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999342636102401,
+        "minimumContentConfidenceScore": 0.9993344258253202,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 509,
+      "bottomRightX": 309,
+      "bottomRightY": 536,
+      "content": "जगद्गतं सर्वतेजो गृहीत्वा चैकतो ज्वलन् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9708718930455662,
+        "minimumContentConfidenceScore": 0.8933170596094364,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 536,
+      "bottomRightX": 349,
+      "bottomRightY": 562,
+      "content": "रौद्रब्रह्माण्डखण्डानि तेजोऽथ न्यदहज्जले ॥ १०८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9781889737588553,
+        "minimumContentConfidenceScore": 0.9191610716130563,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 562,
+      "bottomRightX": 376,
+      "bottomRightY": 626,
+      "content": "The forth coming light from the body of Rudra gathered\nall the lights (of the universe) together in it, blazed high and\nburnt the Brahmāṇḍa and its water. 108",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999825105725392,
+        "minimumContentConfidenceScore": 0.9956095708005516,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 628,
+      "bottomRightX": 328,
+      "bottomRightY": 655,
+      "content": "दग्ध्वा ब्रह्माण्डचूर्णानि तेजांस्युज्ज्वलितानि च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9452896153192096,
+        "minimumContentConfidenceScore": 0.8221068973450874,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 655,
+      "bottomRightX": 301,
+      "bottomRightY": 683,
+      "content": "जलेभ्यो रसतन्मात्रं सारभूतं ततोऽग्रहीत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9828527443719949,
+        "minimumContentConfidenceScore": 0.9467731191927552,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 683,
+      "bottomRightX": 355,
+      "bottomRightY": 708,
+      "content": "गृहीतसारास्ता आपः प्रनष्टास्तेजसा ततः ॥ १०९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935066863872984,
+        "minimumContentConfidenceScore": 0.9672746713717564,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 708,
+      "bottomRightX": 374,
+      "bottomRightY": 797,
+      "content": "Having burnt the Brahmāṇḍa that dazzling light absorbed\nthe subtle element of liquid (rasatanmātra), the substance\nof water. The substance of water having been taken away\nentire water evaporated. 109",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.98600582734475,
+        "minimumContentConfidenceScore": 0.7188628350377702,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 798,
+      "bottomRightX": 305,
+      "bottomRightY": 825,
+      "content": "अप्सु नष्टासु तत्तेजः प्रविश्याथ सदागतिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9643985059516696,
+        "minimumContentConfidenceScore": 0.8860925590337814,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 825,
+      "bottomRightX": 347,
+      "bottomRightY": 853,
+      "content": "एकीभूतो महाभागो रूपं ततोऽग्रहीत् ॥ ११० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9236093154195305,
+        "minimumContentConfidenceScore": 0.523525872269523,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 853,
+      "bottomRightX": 372,
+      "bottomRightY": 918,
+      "content": "Water having been vanished the wind being united with\nthe light, after the wind entered into it (water), absorbed the\nsubtle element of light (rūpatanmātra). 110",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999525064690156,
+        "minimumContentConfidenceScore": 0.9934588792539956,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 919,
+      "bottomRightX": 288,
+      "bottomRightY": 945,
+      "content": "गृहीते रूपतन्मात्रे तेजांसि सकलान्यथ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9905101545743747,
+        "minimumContentConfidenceScore": 0.9711866842566632,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 945,
+      "bottomRightX": 345,
+      "bottomRightY": 972,
+      "content": "विनष्टानि ततो वायुः प्रवलोऽभूदवारितः ॥ १११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976763395015319,
+        "minimumContentConfidenceScore": 0.9876618273042859,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 701,
+      "topLeftY": 70,
+      "bottomRightX": 728,
+      "bottomRightY": 88,
+      "content": "169",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966346415056354,
+        "minimumContentConfidenceScore": 0.9966346415056354,
+        "blockTypeConfidenceScore": 0.9999741418121195
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 106,
+      "bottomRightX": 725,
+      "bottomRightY": 170,
+      "content": "The subtle element of light having been absorbed all the\nlights extinguished, and the unrestrained wind turned more\nvirulent. 111",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995096220096176,
+        "minimumContentConfidenceScore": 0.9947263638000569,
+        "blockTypeConfidenceScore": 0.9999709137801864
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 171,
+      "bottomRightX": 669,
+      "bottomRightY": 197,
+      "content": "महास्वनं ततो वायुमासाद्याग्निरिव ज्वलन् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9669237019219619,
+        "minimumContentConfidenceScore": 0.8415351390099323,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 197,
+      "bottomRightX": 696,
+      "bottomRightY": 220,
+      "content": "रुद्रः संक्षोभयामास तदाकाशं स्वयं ततः ॥ ११२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946386120043239,
+        "minimumContentConfidenceScore": 0.9789731149874288,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 219,
+      "bottomRightX": 725,
+      "bottomRightY": 282,
+      "content": "Then Rudra blazing like a fire absorbed the wind, which\nmade terrible noises within himself and caused the ether\nshaken. 112",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998020907706997,
+        "minimumContentConfidenceScore": 0.9972341478503802,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 283,
+      "bottomRightX": 632,
+      "bottomRightY": 310,
+      "content": "तेन संक्षुब्धमाकाशमग्रहीन्मरुतस्ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9751880380296775,
+        "minimumContentConfidenceScore": 0.9296664767555857,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 311,
+      "bottomRightX": 700,
+      "bottomRightY": 337,
+      "content": "तद्गतं स्पर्शतन्मात्रं ततो नष्टः प्रभञ्जनः ॥ ११३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918220081116652,
+        "minimumContentConfidenceScore": 0.95463015586605,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 337,
+      "bottomRightX": 722,
+      "bottomRightY": 403,
+      "content": "The ether being violently shaken by Rudra absorbed the\nsubtle element of touch (sparśatanmātra) from the wind, and\ndue to this the wind was destroyed. 113",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995861431521096,
+        "minimumContentConfidenceScore": 0.9894999873862678,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 404,
+      "bottomRightX": 664,
+      "bottomRightY": 432,
+      "content": "नष्टे वायौ ततो रुद्र आकाशात् सारमग्रहीत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.973444372414016,
+        "minimumContentConfidenceScore": 0.8251126548727581,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 432,
+      "bottomRightX": 704,
+      "bottomRightY": 459,
+      "content": "शब्दतन्मात्रकं तस्मिन् गृहीते विगतं वियत् ॥ ११४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939643406450334,
+        "minimumContentConfidenceScore": 0.9556349190729009,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 463,
+      "bottomRightX": 722,
+      "bottomRightY": 548,
+      "content": "The wind having been destroyed Rudra absorbed the\nsubtle element of sound (śabdatanmātra), the substance of\nether, from the ether, and after this was taken away, the ether\nwas destroyed. 114",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9949172317689232,
+        "minimumContentConfidenceScore": 0.8433984621665845,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 549,
+      "bottomRightX": 664,
+      "bottomRightY": 576,
+      "content": "नष्टे नभसि रुद्रोऽसौ काये ब्राह्मं तदाविशत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9888498855245047,
+        "minimumContentConfidenceScore": 0.9716396047848204,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 576,
+      "bottomRightX": 664,
+      "bottomRightY": 603,
+      "content": "ब्राह्मं तदाकुलं कायं निराधारं निराकुलम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9662412320938464,
+        "minimumContentConfidenceScore": 0.8933110561604717,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 603,
+      "bottomRightX": 675,
+      "bottomRightY": 628,
+      "content": "विवेश वैष्णवे काये शङ्खचक्रगदाधरे ॥ ११५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9768049597602871,
+        "minimumContentConfidenceScore": 0.9246383139701215,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 628,
+      "bottomRightX": 719,
+      "bottomRightY": 719,
+      "content": "The ether having been destroyed Rudra entered into the\nbody of Brahmā. The body of Brahmā without substratum\nand form, started shaking, and it entered into the body of\nViṣṇu with conch, discus, and mace. 115",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980165233062073,
+        "minimumContentConfidenceScore": 0.9542638518432798,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 723,
+      "bottomRightX": 675,
+      "bottomRightY": 752,
+      "content": "ततः शौरिर्महातेजाः कायं तत् पाञ्चभौतिकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9717918938268987,
+        "minimumContentConfidenceScore": 0.8959208866882754,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 752,
+      "bottomRightX": 636,
+      "bottomRightY": 777,
+      "content": "शङ्खचक्रगदाशाङ्कं वरासिधरमच्युतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9474597507978618,
+        "minimumContentConfidenceScore": 0.851133510236169,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 777,
+      "bottomRightX": 703,
+      "bottomRightY": 805,
+      "content": "स्वशक्त्या संजाहाराशु सारमादाय सर्वतः ॥ ११६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939452040232172,
+        "minimumContentConfidenceScore": 0.9747699176048862,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 803,
+      "bottomRightX": 719,
+      "bottomRightY": 916,
+      "content": "Thereafter omnipotent Sauri (Viṣṇu) having taken away\nthe substance from one and all, immediately smashed the\nbody of Acyuta, composed of five gross elements and wearing\nconch, discus, mace, bow of horn and a grand sword in the\nhands. 116",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966736781371711,
+        "minimumContentConfidenceScore": 0.8666625517373358,
+        "blockTypeConfidenceScore": 0.9999867679437158
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 940,
+      "bottomRightX": 481,
+      "bottomRightY": 965,
+      "content": "1. निरर्थकम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9713953663205466,
+        "minimumContentConfidenceScore": 0.9200779456485566,
+        "blockTypeConfidenceScore": 0.7638363387134222
+      },
+      "type": "references"
+    }
+  ]
+}

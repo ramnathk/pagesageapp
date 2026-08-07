@@ -1,0 +1,496 @@
+{
+  "index": 18,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1020,
+    "width": 778
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9613223228830406,
+    "minimumPageConfidenceScore": 0.1600676971073364
+  },
+  "blocks": [
+    {
+      "topLeftX": 43,
+      "topLeftY": 40,
+      "bottomRightX": 202,
+      "bottomRightY": 63,
+      "content": "Chapter Eighty Four",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999107713866132,
+        "minimumContentConfidenceScore": 0.999761042494754,
+        "blockTypeConfidenceScore": 0.9991090593612755
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 686,
+      "topLeftY": 60,
+      "bottomRightX": 716,
+      "bottomRightY": 79,
+      "content": "655",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999901057270286,
+        "minimumContentConfidenceScore": 0.9999901057270286,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 85,
+      "bottomRightX": 316,
+      "bottomRightY": 125,
+      "content": "मृदङ्गाकृतिदुर्गं तु सततं कुलनाशनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9255357257809587,
+        "minimumContentConfidenceScore": 0.7267168407564601,
+        "blockTypeConfidenceScore": 0.9992456170693487
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 117,
+      "bottomRightX": 349,
+      "bottomRightY": 156,
+      "content": "यथा राक्षसराज्यस्य लङ्का दुर्गान्विता पुरा ॥११५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9559689398953317,
+        "minimumContentConfidenceScore": 0.8578574676764845,
+        "blockTypeConfidenceScore": 0.9999665033109116
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 147,
+      "bottomRightX": 371,
+      "bottomRightY": 260,
+      "content": "The city which looks like a mṛdaṅga (a kind of ablong shapped drum) always causes the end of the dynasty. In the past the city of Laṅkā of Rāvaṇa, the lord of demons, fortified with forts was of this type (as a result the dynasty came to an end).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898500031708934,
+        "minimumContentConfidenceScore": 0.8135999405097042,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 262,
+      "bottomRightX": 316,
+      "bottomRightY": 299,
+      "content": "वलेः पुरं शोणितास्यं तेजो दुर्गः प्रतिष्ठितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9566005999398202,
+        "minimumContentConfidenceScore": 0.8172729453534379,
+        "blockTypeConfidenceScore": 0.99943395723193
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 296,
+      "bottomRightX": 354,
+      "bottomRightY": 331,
+      "content": "तद् यस्माद् व्यजनाकारं मनोभ्रष्टः शिवावलिः ॥११६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9768186980371296,
+        "minimumContentConfidenceScore": 0.9493837790035097,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 329,
+      "bottomRightX": 371,
+      "bottomRightY": 403,
+      "content": "Even though the city of Vali, called Śoṇitapura, was protected by the forts of energy (fire) Vali lost his glory because the city was of the shape of a fan.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983044071096592,
+        "minimumContentConfidenceScore": 0.9809955935422894,
+        "blockTypeConfidenceScore": 0.9997810604728566
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 401,
+      "bottomRightX": 312,
+      "bottomRightY": 434,
+      "content": "सौभाग्यं शाल्वराजस्य नगरं पंचकोणकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9570817889097534,
+        "minimumContentConfidenceScore": 0.8366574916711434,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 430,
+      "bottomRightX": 347,
+      "bottomRightY": 464,
+      "content": "दिवि यद् वर्तते राज्यं तच्च भ्रष्टं भविष्यति ॥११७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9856283651272943,
+        "minimumContentConfidenceScore": 0.9253375666898442,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 463,
+      "bottomRightX": 369,
+      "bottomRightY": 536,
+      "content": "The city of Saubhāgya of the king Śālva, which even though is in the other, will be destroyed because it is a five angled one.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985167879248603,
+        "minimumContentConfidenceScore": 0.9820780982154558,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 539,
+      "bottomRightX": 312,
+      "bottomRightY": 572,
+      "content": "यच्चायोध्याह्न्यं भूप पुरमिश्वाकुभूताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8658574777917781,
+        "minimumContentConfidenceScore": 0.7129116918090025,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 569,
+      "bottomRightX": 339,
+      "bottomRightY": 599,
+      "content": "धनुराकृति तच्चापि ततोऽभूद् विजयप्रदम् ॥११८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9726380170018102,
+        "minimumContentConfidenceScore": 0.919275865865594,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 601,
+      "bottomRightX": 369,
+      "bottomRightY": 674,
+      "content": "O king! the city of Ayodhyā belonging to the kings of Iksvāku dynasty was of the shape of bow and, hence, it brought victory to them.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9845801298394709,
+        "minimumContentConfidenceScore": 0.7164948631182628,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 674,
+      "bottomRightX": 309,
+      "bottomRightY": 703,
+      "content": "दुर्गभूभो यजेद् दुर्गो दिक्पालांश्चैव द्वारतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9135791477869937,
+        "minimumContentConfidenceScore": 0.8206979456066245,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 702,
+      "bottomRightX": 337,
+      "bottomRightY": 734,
+      "content": "पूजयित्वा विधानेन जयं भूपः समाप्नुयात् ॥११९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9846966860974852,
+        "minimumContentConfidenceScore": 0.9268147345534092,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 734,
+      "bottomRightX": 303,
+      "bottomRightY": 766,
+      "content": "अतो दुर्गं नृपः कुर्यात् सततं जयवृद्धये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9860602313615623,
+        "minimumContentConfidenceScore": 0.9529201341607269,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 768,
+      "bottomRightX": 368,
+      "bottomRightY": 884,
+      "content": "A king should worship the goddess Durgā on the floor and the regents of the quarters on the doors of the fort, and by worshipping them in accordance with the prescribed rules the king becomes victorious. Therefore, kings must, for achieving victory, construct forts.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959129196175585,
+        "minimumContentConfidenceScore": 0.8364968291990571,
+        "blockTypeConfidenceScore": 0.9999856950894335
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 917,
+      "bottomRightX": 224,
+      "bottomRightY": 943,
+      "content": "1. मृत्रिकाकृतिदुर्गं V. 2. शास्त्रराज M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9521924745244322,
+        "minimumContentConfidenceScore": 0.8939161883520268,
+        "blockTypeConfidenceScore": 0.842041689618035
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 95,
+      "bottomRightX": 692,
+      "bottomRightY": 124,
+      "content": "न ब्राह्मणान् सदा राजा केनाप्यवमनीकृतान् ॥१२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961359281530043,
+        "minimumContentConfidenceScore": 0.9883464339546857,
+        "blockTypeConfidenceScore": 0.9996079551993524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 124,
+      "bottomRightX": 657,
+      "bottomRightY": 151,
+      "content": "अवमन्य नृपो विप्रान् प्रेत्येह दुःखभाग् भवेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9840985637129566,
+        "minimumContentConfidenceScore": 0.951831385813134,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 151,
+      "bottomRightX": 692,
+      "bottomRightY": 178,
+      "content": "न विरोधस्तु तै कार्यः स्वानि तेषां न चादयेत् ॥१२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9662049312761535,
+        "minimumContentConfidenceScore": 0.8948289488359866,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 178,
+      "bottomRightX": 657,
+      "bottomRightY": 203,
+      "content": "कृत्यकालेषु सततं तानेन परिपूजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9270916818881959,
+        "minimumContentConfidenceScore": 0.684251697278958,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 203,
+      "bottomRightX": 691,
+      "bottomRightY": 231,
+      "content": "नैषां निन्दां प्रकुर्वीत नाभ्यसूयां तथाचरेत् ॥१२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9504450397628604,
+        "minimumContentConfidenceScore": 0.851572374327103,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 235,
+      "bottomRightX": 722,
+      "bottomRightY": 378,
+      "content": "No king should ever insult a brāhmaṇa on any pretext; if a brāhmaṇa is insulted by a king he suffers in this world and after death also. Kings must not confront them nor extract brāhmaṇas' wealth. At the time of commencement of project they should be worshipped. Kings should not spread calumny nor they should be jealous of brāhmaṇas. 12.b-122",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989733750509143,
+        "minimumContentConfidenceScore": 0.9811023107574562,
+        "blockTypeConfidenceScore": 0.9997194600685679
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 384,
+      "bottomRightX": 652,
+      "bottomRightY": 414,
+      "content": "एवं नृपो महाबुद्धिस्तत्त्वमण्डलसंयुतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.971547160856293,
+        "minimumContentConfidenceScore": 0.8909330171269616,
+        "blockTypeConfidenceScore": 0.9998983248184907
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 414,
+      "bottomRightX": 688,
+      "bottomRightY": 441,
+      "content": "अप्रभादी चारचक्षुर्गुणवान् सुप्रियं वदः ॥१२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9585389451615495,
+        "minimumContentConfidenceScore": 0.8883114531219085,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 440,
+      "bottomRightX": 652,
+      "bottomRightY": 471,
+      "content": "प्रेत्येह महतो सिद्धि प्राप्नोति सुखभोगवान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.934692825813372,
+        "minimumContentConfidenceScore": 0.7291666789407831,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 474,
+      "bottomRightX": 719,
+      "bottomRightY": 614,
+      "content": "Thus a highly intelligent and qualified king, who is knowledgable of the State polity, and is surrounded by the stated group, who is clear in his conscience, who knows happenings in the State through spies, speaks always pleasantly achieves great success in this world and after death. 123-124a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9888782779951449,
+        "minimumContentConfidenceScore": 0.6685591722832888,
+        "blockTypeConfidenceScore": 0.9999809268774651
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 615,
+      "bottomRightX": 685,
+      "bottomRightY": 645,
+      "content": "यैर्गुणैर्गोजितश्चात्मा तैः पुत्रानपि योजयेत् ॥१२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9177473128834105,
+        "minimumContentConfidenceScore": 0.6485100600473492,
+        "blockTypeConfidenceScore": 0.9999727018181879
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 645,
+      "bottomRightX": 650,
+      "bottomRightY": 673,
+      "content": "नृपस्य च स्वतन्त्रत्वं सततं स्वं विनाशयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9924682260324423,
+        "minimumContentConfidenceScore": 0.9762246552002434,
+        "blockTypeConfidenceScore": 0.9999861719135179
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 672,
+      "bottomRightX": 685,
+      "bottomRightY": 700,
+      "content": "स्वतन्त्रो भपतनयो विकारं याति निश्चितम् ॥१२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9577391472118274,
+        "minimumContentConfidenceScore": 0.8934483602858417,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 703,
+      "bottomRightX": 717,
+      "bottomRightY": 798,
+      "content": "A king should see that his sons acquire those qualities, which he himself possesses. The absolute freedom of kings causes their fall, the absolute freedom of princes leads them astray. 124b-125",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997356881624053,
+        "minimumContentConfidenceScore": 0.9968721066339066,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 802,
+      "bottomRightX": 650,
+      "bottomRightY": 831,
+      "content": "निर्विकाराय सततं वृद्धांश्च परियोगयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9083528505939622,
+        "minimumContentConfidenceScore": 0.7394461336981915,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 830,
+      "bottomRightX": 679,
+      "bottomRightY": 858,
+      "content": "भोजने शयने याने पुरुषाणां च वीक्षणे ॥१२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9447482254811639,
+        "minimumContentConfidenceScore": 0.8384444867405085,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 860,
+      "bottomRightX": 716,
+      "bottomRightY": 908,
+      "content": "In order to protect the princes from vices the king should always employ elderly persons in the dinning (hall), sleeping",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974562911409292,
+        "minimumContentConfidenceScore": 0.9692195899340738,
+        "blockTypeConfidenceScore": 0.9999437363807097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 396,
+      "topLeftY": 920,
+      "bottomRightX": 678,
+      "bottomRightY": 948,
+      "content": "1. नृपः किं त्वस्य तन्त्रत्वं सततं भूरिनाशये M. 2. वसने पाने M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9637191107810673,
+        "minimumContentConfidenceScore": 0.8166626787657782,
+        "blockTypeConfidenceScore": 0.995511031137464
+      },
+      "type": "references"
+    }
+  ]
+}

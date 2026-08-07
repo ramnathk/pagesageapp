@@ -1,0 +1,353 @@
+{
+  "index": 57,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1018,
+    "width": 775
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9426631081541424,
+    "minimumPageConfidenceScore": 0.16413146759330063
+  },
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 49,
+      "bottomRightX": 71,
+      "bottomRightY": 69,
+      "content": "602",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996665636275244,
+        "minimumContentConfidenceScore": 0.9996665636275244,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 622,
+      "topLeftY": 40,
+      "bottomRightX": 725,
+      "bottomRightY": 63,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9887537357982747,
+        "minimumContentConfidenceScore": 0.9887537357982747,
+        "blockTypeConfidenceScore": 0.9999932326527627
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 144,
+      "topLeftY": 122,
+      "bottomRightX": 303,
+      "bottomRightY": 147,
+      "content": "# CHAPTER SEVENTY-NINE",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9841142656464937,
+        "minimumContentConfidenceScore": 0.9525696054557614,
+        "blockTypeConfidenceScore": 0.9995942570688551
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 154,
+      "bottomRightX": 281,
+      "bottomRightY": 178,
+      "content": "# एकोनाशोतितमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9565844792244544,
+        "minimumContentConfidenceScore": 0.9163416293919612,
+        "blockTypeConfidenceScore": 0.6512287725443208
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 183,
+      "bottomRightX": 310,
+      "bottomRightY": 208,
+      "content": "(Places of pilgrimage in Kāmarūpa)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946822769508193,
+        "minimumContentConfidenceScore": 0.983543050784657,
+        "blockTypeConfidenceScore": 0.7661761260001114
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 182,
+      "topLeftY": 211,
+      "bottomRightX": 260,
+      "bottomRightY": 234,
+      "content": "औष्वं उवाच—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7045313016123009,
+        "minimumContentConfidenceScore": 0.42886301538091,
+        "blockTypeConfidenceScore": 0.6218391726240273
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 242,
+      "bottomRightX": 355,
+      "bottomRightY": 297,
+      "content": "ततः पूर्वं महाराज दर्पणो नाम पर्वतः ।\nकुवेरो यत्र वसति धनपालैः समं सदा ॥ १ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9487028900685277,
+        "minimumContentConfidenceScore": 0.6715785666552153,
+        "blockTypeConfidenceScore": 0.9708032527991067
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 301,
+      "bottomRightX": 126,
+      "bottomRightY": 320,
+      "content": "Aurva said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9465608072303963,
+        "minimumContentConfidenceScore": 0.8927592639523484,
+        "blockTypeConfidenceScore": 0.7774494363068272
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 326,
+      "bottomRightX": 380,
+      "bottomRightY": 393,
+      "content": "O King ! in the east of this there is the mountain by the name Darpaṇa; Kubera always resides there in the company of the keepers of wealth. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9797582616948258,
+        "minimumContentConfidenceScore": 0.7295700445785172,
+        "blockTypeConfidenceScore": 0.9996152213196003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 394,
+      "bottomRightX": 364,
+      "bottomRightY": 448,
+      "content": "यस्मिन्नास्ते मध्यभागे रोहितो रोहिताकृतिः ।\nयस्मिन्लोहादिकं स्पृष्टं स्वर्णतो याति तत्स्थात् ॥ २ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9074001481946052,
+        "minimumContentConfidenceScore": 0.43636338436580485,
+        "blockTypeConfidenceScore": 0.9996079551993524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 448,
+      "bottomRightX": 379,
+      "bottomRightY": 492,
+      "content": "In the middle part of it there is a (lake) by the name Rohita resembling a rohita fish. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988761824617425,
+        "minimumContentConfidenceScore": 0.9888909828122971,
+        "blockTypeConfidenceScore": 0.9999157261341967
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 494,
+      "bottomRightX": 351,
+      "bottomRightY": 547,
+      "content": "यत्रातिदूरे स्रवति दर्पणो नाम वै नदः ।\nहिमाद्रिप्रभवो नित्यं लौहित्यसदृशः फलैः ॥ ३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9605658450876592,
+        "minimumContentConfidenceScore": 0.8110176339214127,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 548,
+      "bottomRightX": 379,
+      "bottomRightY": 615,
+      "content": "There not very far away from it flows the river by the name Darpaṇa rising from the Himalayas, which is equal to Lauhitya in merit. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9845846319813865,
+        "minimumContentConfidenceScore": 0.7010925039773646,
+        "blockTypeConfidenceScore": 0.9999872447683118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 617,
+      "bottomRightX": 354,
+      "bottomRightY": 726,
+      "content": "समुत्पन्नं हि लौहित्यं सर्वदेवगणैर्द्वारिः ।\nसर्वतीर्थोदकैः सम्यक् स्नापयामास तं सुतम् ॥ ४ ॥\nतस्य स्नानसमुद्भूतः पापदर्पस्य पाटनः ।\nतेनायं दर्पणो नाम पुरा देवगणैः कृतः ॥ ५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9664836321075458,
+        "minimumContentConfidenceScore": 0.6425461594087004,
+        "blockTypeConfidenceScore": 0.9999101242729004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 728,
+      "bottomRightX": 378,
+      "bottomRightY": 864,
+      "content": "When Lauhitya was born Hari along with all gods gave him a bath with water drawn from all *tirthas* (sacred places of the river etc.). This river has arisen from the water used for the bath. Because this river wipes away the pride (*darpa*) of sins, hence this river is named Darpaṇa by the host of gods in the past. 4-5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965040398420215,
+        "minimumContentConfidenceScore": 0.8016875562838016,
+        "blockTypeConfidenceScore": 0.9998368291114251
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 866,
+      "bottomRightX": 353,
+      "bottomRightY": 948,
+      "content": "तस्मिन् स्नात्वा नदवरे योऽर्चयेद् दर्पणाचले ।\nकुवेरं प्रतिपत्तिथ्यां कातिके शुक्लपक्षके ॥ ६ ॥\nस याति ब्रह्मसदनमिह भूतिरात्रेयुतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9387858594212786,
+        "minimumContentConfidenceScore": 0.5881722007412085,
+        "blockTypeConfidenceScore": 0.9999836685934766
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 84,
+      "bottomRightX": 721,
+      "bottomRightY": 221,
+      "content": "Whoever takes his bath in the water of this great river on the first day of the white fortnight of the moon in the month of Kārttika (Oct.-Nov.) and worships Kubera on the mountain Darpaṇa he becomes highly rich with hundreds of gems etc. and (after death) reaches the abode of Brahmā. 6-7a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976397216587848,
+        "minimumContentConfidenceScore": 0.8980705604070671,
+        "blockTypeConfidenceScore": 0.9756190828898846
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 216,
+      "bottomRightX": 689,
+      "bottomRightY": 354,
+      "content": "दर्पणाद् दिशि पूर्वस्यामग्निमालाल्लूमौ गिरिः ॥७॥\nसर्पाकारः सप्तशतव्यामदोर्धोदधे विस्तृतः ।\nतत्र तिष्ठति वै वह्निरूप्येभागैर्ग्निमण्डले ॥८॥\nसिन्दूरपुत्रसङ्काशे चारुदारशैलातले ।\nतस्मिन्निरिन्द्रानो वह्निरित्यमध्यापि काशते ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8993497062138875,
+        "minimumContentConfidenceScore": 0.44114335673083566,
+        "blockTypeConfidenceScore": 0.9950180347515085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 354,
+      "bottomRightX": 730,
+      "bottomRightY": 494,
+      "content": "In the east Darpaṇa there lies the mountain by the name Agnimāla, its looks like a snake, seven *vyāma* (fourteen extend arms) in length and half of it in breadth. There on its top part burns fire in the circle of fire, looks like a heap of vermillion surrounded by the smooth woods and stones. A fire, without fuel, has been burning even today. 7b-9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967938837609331,
+        "minimumContentConfidenceScore": 0.9135856902222503,
+        "blockTypeConfidenceScore": 0.9998954643815368
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 490,
+      "bottomRightX": 703,
+      "bottomRightY": 543,
+      "content": "भैरवस्य हितार्थाय कामाख्यापरिसेवने ।\nपूर्वमेव स्थितस्तत्र साक्षाद् वह्निर्योगैः सह ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9142362274714237,
+        "minimumContentConfidenceScore": 0.5132371874705155,
+        "blockTypeConfidenceScore": 0.9999768739326302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 540,
+      "bottomRightX": 734,
+      "bottomRightY": 612,
+      "content": "With a view to doing good to Bhairava and also for the services of Kāmākhyā the fire, along with his ratinue, has been there since long. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9849948481952528,
+        "minimumContentConfidenceScore": 0.654821248133759,
+        "blockTypeConfidenceScore": 0.9999539873315005
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 612,
+      "bottomRightX": 708,
+      "bottomRightY": 666,
+      "content": "लौहित्यपार्थसि स्नात्वा त्वग्निमालाल्लूमं गिरिम् ।\nआरुह्य वह्नि सम्पूज्य मोदते विष्णुमन्दिरे ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9478258208679721,
+        "minimumContentConfidenceScore": 0.8167300936392243,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 665,
+      "bottomRightX": 737,
+      "bottomRightY": 736,
+      "content": "If a person takes his bath in the water of Lauhitya, climbs up the mountain Agnimāla and then worship the fire god, he lives delightfully in the abode of Viṣṇu. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989283568712901,
+        "minimumContentConfidenceScore": 0.9847123704037101,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 735,
+      "bottomRightX": 711,
+      "bottomRightY": 787,
+      "content": "पुरस्तादग्निमालस्य कुण्डकं वारुणाल्लयम् ।\nतस्य तीरे गिरिश्रेष्ठो नाम्ना कंसकरः स्मृतः ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9674142535959445,
+        "minimumContentConfidenceScore": 0.8088494162384798,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 786,
+      "bottomRightX": 739,
+      "bottomRightY": 857,
+      "content": "In the east of the mountain Agnimāla there is a *kunda* (pond) called Varuṇa, and its bank lies the best of the mountains, called Kamsakara. 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9859298463189555,
+        "minimumContentConfidenceScore": 0.8303586811532485,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 855,
+      "bottomRightX": 714,
+      "bottomRightY": 933,
+      "content": "वरुणस्तत्र वसति नित्यमेव जलाधिपः ।\nतस्मिन् कंसकरे सम्यक् पूजयित्वा प्रचेतसम् ॥१३॥\nस्नात्वा च वारुणं कुण्डं वारुणं लोकमाप्नुयात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9617316237513398,
+        "minimumContentConfidenceScore": 0.7877068879543181,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "index": 70,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1024,
+    "width": 780
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9689396668275426,
+    "minimumPageConfidenceScore": 0.27492065246598313
+  },
+  "blocks": [
+    {
+      "topLeftX": 48,
+      "topLeftY": 37,
+      "bottomRightX": 214,
+      "bottomRightY": 59,
+      "content": "Chapter Twenty Three",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999771131820303,
+        "minimumContentConfidenceScore": 0.9999361079065316,
+        "blockTypeConfidenceScore": 0.9968933659026235
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 692,
+      "topLeftY": 59,
+      "bottomRightX": 718,
+      "bottomRightY": 77,
+      "content": "153",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999991655356624,
+        "minimumContentConfidenceScore": 0.9999991655356624,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 87,
+      "bottomRightX": 259,
+      "bottomRightY": 114,
+      "content": "न तहोषकरं पुत्रि मनोदुःखं ततस्त्यज ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9135393664354975,
+        "minimumContentConfidenceScore": 0.7319650669015345,
+        "blockTypeConfidenceScore": 0.9992525208395094
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 114,
+      "bottomRightX": 347,
+      "bottomRightY": 160,
+      "content": "O daughter of mine ! that does not constitute transgression, therefore, give up affliction of your mind. 63a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9736525502609924,
+        "minimumContentConfidenceScore": 0.6249519980745073,
+        "blockTypeConfidenceScore": 0.9999537489348336
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 162,
+      "bottomRightX": 308,
+      "bottomRightY": 190,
+      "content": "त्वया परं तपः कृत्वा पूर्वजन्मनि शोभने ॥ ६३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9803675420360454,
+        "minimumContentConfidenceScore": 0.8965290725797382,
+        "blockTypeConfidenceScore": 0.9993529932370236
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 190,
+      "bottomRightX": 273,
+      "bottomRightY": 214,
+      "content": "वृतः स एव दयितः सकामस्तेन स त्वयि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9830138695513312,
+        "minimumContentConfidenceScore": 0.9348287451113874,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 214,
+      "bottomRightX": 281,
+      "bottomRightY": 242,
+      "content": "शृणु पूर्वं त्वयां वत्से वसिष्ठोऽयं वृतः पतिः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9219241060266583,
+        "minimumContentConfidenceScore": 0.7205821846655478,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 242,
+      "bottomRightX": 305,
+      "bottomRightY": 268,
+      "content": "यथा तपः कृतं तत्र येन भावेन सन्ततम् ॥ ६४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967149971427295,
+        "minimumContentConfidenceScore": 0.9839656244518711,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 274,
+      "bottomRightX": 351,
+      "bottomRightY": 405,
+      "content": "O gentle one ! by practising severe austerity in your previous birth you had chosen him your husband. It is for this reason he had desired you amorously. O my daughter ! how you had resorted to penance, and the way you had chosen him your husband previously, hear (everything from me). 63b-64",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995722127870507,
+        "minimumContentConfidenceScore": 0.9896871406334272,
+        "blockTypeConfidenceScore": 0.9999399221272516
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 417,
+      "bottomRightX": 236,
+      "bottomRightY": 441,
+      "content": "# मार्फण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8420992532891466,
+        "minimumContentConfidenceScore": 0.7304594558773055,
+        "blockTypeConfidenceScore": 0.9044907375099746
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 451,
+      "bottomRightX": 352,
+      "bottomRightY": 479,
+      "content": "इत्युक्त्वा सा च सावित्री यथा सन्ध्याभवत् पुरा ॥ ६५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956698847391608,
+        "minimumContentConfidenceScore": 0.967180636729681,
+        "blockTypeConfidenceScore": 0.9991938419710649
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 479,
+      "bottomRightX": 269,
+      "bottomRightY": 502,
+      "content": "कृतं तपो यदर्थन्तु चन्द्रभागाह्वये गिरौ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8941621773803882,
+        "minimumContentConfidenceScore": 0.7865383707490478,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 502,
+      "bottomRightX": 295,
+      "bottomRightY": 528,
+      "content": "वसिष्ठेन यथा पूर्वं वणिरूपेण वेधसः ॥ ६६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9761761981415313,
+        "minimumContentConfidenceScore": 0.8886158153410899,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 530,
+      "bottomRightX": 279,
+      "bottomRightY": 559,
+      "content": "वचनादुपदिष्टा सा तपश्चर्यां दुरत्ययाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9633964325504177,
+        "minimumContentConfidenceScore": 0.8862368722672839,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 559,
+      "bottomRightX": 331,
+      "bottomRightY": 585,
+      "content": "यथा प्रसन्नो भगवान् विष्णुः प्रत्यक्षतां गतः ॥ ६७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977723816621457,
+        "minimumContentConfidenceScore": 0.9857395994002962,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 588,
+      "bottomRightX": 291,
+      "bottomRightY": 615,
+      "content": "वरं यथा ददौ तस्यै मर्यादा स्वापिता यथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9475241974167784,
+        "minimumContentConfidenceScore": 0.6600851252758765,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 616,
+      "bottomRightX": 357,
+      "bottomRightY": 645,
+      "content": "यथा वा वाञ्छितः स्वामी वसिष्ठः स तया मुनिः ॥ ६८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892410534432723,
+        "minimumContentConfidenceScore": 0.8992350859115439,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 647,
+      "bottomRightX": 291,
+      "bottomRightY": 675,
+      "content": "मेघातिषेयैषा यज्ञे वह्नौ त्यक्तं तवया वपुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9185667305894792,
+        "minimumContentConfidenceScore": 0.7687686140444527,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 675,
+      "bottomRightX": 326,
+      "bottomRightY": 701,
+      "content": "यथा तत्तनया जाता तस्यैतद्विस्तरात् तदा ॥ ६९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9820509895243481,
+        "minimumContentConfidenceScore": 0.9053040532073096,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 706,
+      "bottomRightX": 144,
+      "bottomRightY": 728,
+      "content": "# Mōrkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9507933296520517,
+        "minimumContentConfidenceScore": 0.8094021482416306,
+        "blockTypeConfidenceScore": 0.8508507278205537
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 732,
+      "bottomRightX": 360,
+      "bottomRightY": 956,
+      "content": "Sāvitrī, after she said this, narrated everything in detail leading to the events as to what had happened in the past; that she was Sandhyā in her previous birth and that with a particular aim she practised austerity, that the sage Vasiṣṭha on the advice of Brahmā disguising as a celebrate instructed her on the austerity-lore, and that being graciously pleased by her penance Viṣṇu appeared in person in front of her and granted boons, which fixed the age limit (of human being to be sexually aroused) and fulfilled her desire of getting Vasiṣṭha as her husband, and that how subsequently she immolated",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956263117234657,
+        "minimumContentConfidenceScore": 0.8726906638327536,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 94,
+      "bottomRightX": 713,
+      "bottomRightY": 140,
+      "content": "herself in the sacrificial fire of the sage Medhātithi, and that thereafter she was born a daughter to the sage. 65-69",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977993517809904,
+        "minimumContentConfidenceScore": 0.9550232874839842,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 144,
+      "bottomRightX": 684,
+      "bottomRightY": 173,
+      "content": "सावित्री कथयामास क्रमाद् वहुलया सह ॥ ७० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8796556660203626,
+        "minimumContentConfidenceScore": 0.6606445450114947,
+        "blockTypeConfidenceScore": 0.998074788076791
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 176,
+      "bottomRightX": 712,
+      "bottomRightY": 221,
+      "content": "All these were narrated by both Sāvitrī and Bahulā one by one in detail. 70",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9867931205210324,
+        "minimumContentConfidenceScore": 0.8775415145745764,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 227,
+      "bottomRightX": 650,
+      "bottomRightY": 254,
+      "content": "अथ तस्या वचः श्रूत्वा यदभूत् पूर्वजन्मनि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9570393462539677,
+        "minimumContentConfidenceScore": 0.8200641956501756,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 254,
+      "bottomRightX": 688,
+      "bottomRightY": 281,
+      "content": "तच्छ्रूत्वा¹ वै तदा ज्ञातं मम सर्वं मनोगतम् ॥ ७१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9358959435342543,
+        "minimumContentConfidenceScore": 0.7266781825232357,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 282,
+      "bottomRightX": 632,
+      "bottomRightY": 310,
+      "content": "इत्यतीवत्रपां प्राप्य सातीवाभूदधोमुखी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9850425592821075,
+        "minimumContentConfidenceScore": 0.9631580568836525,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 310,
+      "bottomRightX": 682,
+      "bottomRightY": 337,
+      "content": "सावित्रीवचनाद्भूता पूर्वजन्मस्मरा च सा ॥ ७२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9880838244261575,
+        "minimumContentConfidenceScore": 0.9662915734329913,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 345,
+      "bottomRightX": 707,
+      "bottomRightY": 501,
+      "content": "Arundhatī, after she heard the words of Sāvitrī and also about the events what had taken place in her previous birth, started pondering: 'Sāvitrī knew everything what had occurred to my mind.' On this thought she became more bashful by the words of Sāvitrī and bent her head low. Thus after hearing Sāvitrī's words recollected the events of her previous birth. 71-72",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988239528503848,
+        "minimumContentConfidenceScore": 0.9347371410477977,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 505,
+      "bottomRightX": 632,
+      "bottomRightY": 533,
+      "content": "तथैवाधोमुखी भूत्वा यद्वृत्तं पूर्वजन्मनि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9556460321816992,
+        "minimumContentConfidenceScore": 0.8835666477617549,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 533,
+      "bottomRightX": 677,
+      "bottomRightY": 559,
+      "content": "तस्य सर्वस्य सस्मार दिव्यज्ञारुन्धती तदा ॥ ७३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705715609202917,
+        "minimumContentConfidenceScore": 0.8262701303960484,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 565,
+      "bottomRightX": 704,
+      "bottomRightY": 630,
+      "content": "While remaining with her face downcast Arundhatī, with her divine knowledge remembered everything what had happened in her previous birth. 73",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999854449282684,
+        "minimumContentConfidenceScore": 0.9980120177336026,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 639,
+      "bottomRightX": 632,
+      "bottomRightY": 666,
+      "content": "पूर्वं विष्णुप्रसादेन सा भूत्वा दिव्यदर्शिनी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908514609776119,
+        "minimumContentConfidenceScore": 0.9542837932967978,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 666,
+      "bottomRightX": 668,
+      "bottomRightY": 693,
+      "content": "अधुना वात्स्यभावेन प्रच्छन्ना दिव्यदर्शना ॥ ७४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9647943178105746,
+        "minimumContentConfidenceScore": 0.8704881867088494,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 699,
+      "bottomRightX": 703,
+      "bottomRightY": 768,
+      "content": "By the grace of Viṣṇu she possessed divine vision in her previous birth, now as she has been a girl, her status of having divine vision remained hidden. 74",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998853945721372,
+        "minimumContentConfidenceScore": 0.9984546974055465,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 772,
+      "bottomRightX": 637,
+      "bottomRightY": 800,
+      "content": "सावित्रीवचनाच्छ्रूत्वा वृत्तान्तं पूर्वजन्मनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981044663216244,
+        "minimumContentConfidenceScore": 0.9953951987224334,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 803,
+      "bottomRightX": 655,
+      "bottomRightY": 830,
+      "content": "प्रत्यक्षमिव तत् सर्वं पूर्वज्ञानमवाप सा ॥ ७५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9596170639661772,
+        "minimumContentConfidenceScore": 0.8121089115642308,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 836,
+      "bottomRightX": 702,
+      "bottomRightY": 901,
+      "content": "Having heard about the events of her previous birth from Sāvitrī she regained her past knowledge and everything appeared to her like the direct perception. 75",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999827294901211,
+        "minimumContentConfidenceScore": 0.9997295872736379,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 929,
+      "bottomRightX": 455,
+      "bottomRightY": 952,
+      "content": "1. चैतया M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9485602143562275,
+        "minimumContentConfidenceScore": 0.847645432948216,
+        "blockTypeConfidenceScore": 0.8885868270797888
+      },
+      "type": "references"
+    }
+  ]
+}

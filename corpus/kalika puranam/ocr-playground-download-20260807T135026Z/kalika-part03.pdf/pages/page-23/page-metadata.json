@@ -1,0 +1,587 @@
+{
+  "index": 22,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1022,
+    "width": 792
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9608295828346585,
+    "minimumPageConfidenceScore": 0.19457963283511515
+  },
+  "blocks": [
+    {
+      "topLeftX": 78,
+      "topLeftY": 18,
+      "bottomRightX": 210,
+      "bottomRightY": 40,
+      "content": "Chapter Nineteen",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999191298760648,
+        "minimumContentConfidenceScore": 0.9998663923521948,
+        "blockTypeConfidenceScore": 0.999983439513019
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 722,
+      "topLeftY": 37,
+      "bottomRightX": 750,
+      "bottomRightY": 55,
+      "content": "105",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999979734461775,
+        "minimumContentConfidenceScore": 0.9999979734461775,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 73,
+      "bottomRightX": 287,
+      "bottomRightY": 100,
+      "content": "# एकोनविशोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8433601599318812,
+        "minimumContentConfidenceScore": 0.771819358152529,
+        "blockTypeConfidenceScore": 0.6511032528586616
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 105,
+      "bottomRightX": 304,
+      "bottomRightY": 128,
+      "content": "# CHAPTER NINETEEN",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9601343406345824,
+        "minimumContentConfidenceScore": 0.8807970468833343,
+        "blockTypeConfidenceScore": 0.9986564115801664
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 152,
+      "topLeftY": 135,
+      "bottomRightX": 328,
+      "bottomRightY": 162,
+      "content": "(Sandhā's Preparation For Penance)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931846876101911,
+        "minimumContentConfidenceScore": 0.9745341379977944,
+        "blockTypeConfidenceScore": 0.935557286127753
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 199,
+      "topLeftY": 170,
+      "bottomRightX": 276,
+      "bottomRightY": 196,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8905651982707706,
+        "minimumContentConfidenceScore": 0.6898007937670749,
+        "blockTypeConfidenceScore": 0.6219331753080349
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 198,
+      "bottomRightX": 320,
+      "bottomRightY": 228,
+      "content": "ततस्तां पतितां दृष्ट्वा तदा दासायणीं स्मरन् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9667107896046377,
+        "minimumContentConfidenceScore": 0.7915856736340195,
+        "blockTypeConfidenceScore": 0.99893671207295
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 228,
+      "bottomRightX": 310,
+      "bottomRightY": 256,
+      "content": "न शशाक ह सोढुं शोकमुद्रं गसम्भवम् ॥ १ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9341448082428112,
+        "minimumContentConfidenceScore": 0.7532532865093372,
+        "blockTypeConfidenceScore": 0.9993803766744027
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 254,
+      "bottomRightX": 175,
+      "bottomRightY": 275,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9518903520287721,
+        "minimumContentConfidenceScore": 0.90377565168511,
+        "blockTypeConfidenceScore": 0.9905825898609408
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 278,
+      "bottomRightX": 388,
+      "bottomRightY": 345,
+      "content": "Then Mahādeva seeing Vijayā falling on the ground remembered the daughter of Dakṣa and was unable to restrain the upcharge of the sorrow. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9887831195926631,
+        "minimumContentConfidenceScore": 0.7694671808680611,
+        "blockTypeConfidenceScore": 0.9997955978579356
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 347,
+      "bottomRightX": 286,
+      "bottomRightY": 374,
+      "content": "भ्रष्टधैर्यस्ततः शम्भूर्वाप्यव्याकुललोचनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.935550931572088,
+        "minimumContentConfidenceScore": 0.8932310099871399,
+        "blockTypeConfidenceScore": 0.9993763285795403
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 374,
+      "bottomRightX": 325,
+      "bottomRightY": 402,
+      "content": "पश्यतां सर्वदेवानां चिन्ताध्यानपरोऽभवत् ॥ २ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951462521942118,
+        "minimumContentConfidenceScore": 0.9815620435825656,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 404,
+      "bottomRightX": 388,
+      "bottomRightY": 475,
+      "content": "Then Sambhu started shedding tears from his eyes, lost his patience and snak into deep thought and meditation while all the gods were looking on. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987127035033218,
+        "minimumContentConfidenceScore": 0.9799627072463413,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 478,
+      "bottomRightX": 317,
+      "bottomRightY": 505,
+      "content": "अथाश्वास्य तदा धाता विजयां शोककथिताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9287649619615447,
+        "minimumContentConfidenceScore": 0.7001904994657445,
+        "blockTypeConfidenceScore": 0.9999480274500657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 505,
+      "bottomRightX": 315,
+      "bottomRightY": 533,
+      "content": "हरमाश्वासयन् सान्त्वपूर्वमेतदुवाच ह ॥ ३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988550876978775,
+        "minimumContentConfidenceScore": 0.9694546432693427,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 538,
+      "bottomRightX": 386,
+      "bottomRightY": 585,
+      "content": "Brahmā consoled Vijayā, who was deeply moved by the sorrow and then spoke thus to Hara with sympathy. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999568324811197,
+        "minimumContentConfidenceScore": 0.99364840552056,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 587,
+      "bottomRightX": 255,
+      "bottomRightY": 612,
+      "content": "# ब्रह्मोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958166992152604,
+        "minimumContentConfidenceScore": 0.9921862237582488,
+        "blockTypeConfidenceScore": 0.9818069875812548
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 614,
+      "bottomRightX": 278,
+      "bottomRightY": 642,
+      "content": "पुराणयोगिन् भगवन्न शोकस्तव युज्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9497616543822979,
+        "minimumContentConfidenceScore": 0.8905811290482718,
+        "blockTypeConfidenceScore": 0.9999277643917183
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 643,
+      "bottomRightX": 351,
+      "bottomRightY": 672,
+      "content": "परधाम्नि तव ध्यानमासीत् कस्मात् स्त्रियामिह ॥ ४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940426691654034,
+        "minimumContentConfidenceScore": 0.9866478670477234,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 672,
+      "bottomRightX": 144,
+      "bottomRightY": 693,
+      "content": "Brahmā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991485824832717,
+        "minimumContentConfidenceScore": 0.9977709973586708,
+        "blockTypeConfidenceScore": 0.9996921772023923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 696,
+      "bottomRightX": 381,
+      "bottomRightY": 790,
+      "content": "O Lord I ancient ascetic! it does not behove Thee to be overwhelmed by sorrow. The supreme light was the object of Thy meditation, what has happened now that Thou art meditating on women? 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9856783822294596,
+        "minimumContentConfidenceScore": 0.6479408239778901,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 796,
+      "bottomRightX": 299,
+      "bottomRightY": 825,
+      "content": "प्रभविष्णुः परः शान्तः सूक्ष्मः स्थूलतरः सदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9437457701107494,
+        "minimumContentConfidenceScore": 0.7287127516148874,
+        "blockTypeConfidenceScore": 0.9999222815829679
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 826,
+      "bottomRightX": 303,
+      "bottomRightY": 853,
+      "content": "तव स्वभावश्च कथं शोकेन बहुधाकृतः ॥ ५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9831744565881453,
+        "minimumContentConfidenceScore": 0.9266433113237282,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 855,
+      "bottomRightX": 378,
+      "bottomRightY": 927,
+      "content": "Thy conduct is influencing supreme and devoid of agitation, which is always subtle and gross, how is it that such conduct of Thine is severely affected by sorrow? 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998870626336863,
+        "minimumContentConfidenceScore": 0.9976457480253542,
+        "blockTypeConfidenceScore": 0.9999896288992495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 77,
+      "bottomRightX": 620,
+      "bottomRightY": 104,
+      "content": "निरञ्जनं ध्यानगम्यं यतीनां",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9911565353191728,
+        "minimumContentConfidenceScore": 0.9879683179199483,
+        "blockTypeConfidenceScore": 0.990174867093768
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 104,
+      "bottomRightX": 614,
+      "bottomRightY": 130,
+      "content": "परात्परं निर्मलं सर्वगामि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930942847108328,
+        "minimumContentConfidenceScore": 0.9845689218703759,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 486,
+      "topLeftY": 131,
+      "bottomRightX": 615,
+      "bottomRightY": 159,
+      "content": "मलेहीनं रागलोभादिमिर्यत्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8394204952582078,
+        "minimumContentConfidenceScore": 0.7471897452908504,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 159,
+      "bottomRightX": 677,
+      "bottomRightY": 187,
+      "content": "तत् ते रूपं त्वद्भूतं गृह्णु बुद्ध्या ॥ ६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9697908510679676,
+        "minimumContentConfidenceScore": 0.8649786351113097,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 197,
+      "bottomRightX": 752,
+      "bottomRightY": 311,
+      "content": "Thy basic nature is nirañjana (void of passion), pure, omnipresent, free from attachment and allurement, without any dirt, the superior most, which can be realised by the ascetics through meditation, assume that nature with the help of Thy intelligence. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984006833477572,
+        "minimumContentConfidenceScore": 0.9434095617232576,
+        "blockTypeConfidenceScore": 0.9999903441405488
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 325,
+      "bottomRightX": 630,
+      "bottomRightY": 354,
+      "content": "शोको लोभः क्रोधमोहो च हिंसा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.924256102294186,
+        "minimumContentConfidenceScore": 0.6395262009572333,
+        "blockTypeConfidenceScore": 0.9997845160493511
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 354,
+      "bottomRightX": 620,
+      "bottomRightY": 377,
+      "content": "मानो दम्भो मदमोहप्रमोदाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9899190632971416,
+        "minimumContentConfidenceScore": 0.9759865149406642,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 377,
+      "bottomRightX": 607,
+      "bottomRightY": 402,
+      "content": "ईर्ष्यायुष्मात्तिरसत्यता च",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7727311206079229,
+        "minimumContentConfidenceScore": 0.5460484071126129,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 479,
+      "topLeftY": 402,
+      "bottomRightX": 649,
+      "bottomRightY": 429,
+      "content": "चतुर्दश ज्ञाननाशा हि दोषाः ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9927729533194621,
+        "minimumContentConfidenceScore": 0.9819889067265201,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 444,
+      "bottomRightX": 747,
+      "bottomRightY": 533,
+      "content": "Sorrow, covetousness, anger, perplexity, violence, self-conceit, deceit, arrogance, bewilderment, carelessness, envy at other's success, faultfinding nature, impatience, falsehood—these fourteen deficiencies obstruct wisdom. 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967383365701606,
+        "minimumContentConfidenceScore": 0.9292336852624962,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 474,
+      "topLeftY": 544,
+      "bottomRightX": 622,
+      "bottomRightY": 570,
+      "content": "ध्यानेन त्वां योगिनश्चिन्तयन्ति",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9767358056673462,
+        "minimumContentConfidenceScore": 0.9377719789195619,
+        "blockTypeConfidenceScore": 0.9997335190475957
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 474,
+      "topLeftY": 571,
+      "bottomRightX": 626,
+      "bottomRightY": 598,
+      "content": "त्वं विष्णुरूपी जगतां विघ्नता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8137522403033683,
+        "minimumContentConfidenceScore": 0.5050010048611592,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 598,
+      "bottomRightX": 600,
+      "bottomRightY": 625,
+      "content": "या ते महामोहकरी सतीति",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9631355299844608,
+        "minimumContentConfidenceScore": 0.858895687768554,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 626,
+      "bottomRightX": 641,
+      "bottomRightY": 654,
+      "content": "तथैव सा लोकमोहाय माया ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981585103429743,
+        "minimumContentConfidenceScore": 0.9956028102469217,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 662,
+      "bottomRightX": 740,
+      "bottomRightY": 769,
+      "content": "Thou art Viṣṇu and the creator of the world, Thou hast been meditated upon by the ascetics; the woman, named Satt, who has now been causing the greatest bewilderment in Thee, is nothing but the illusory power of Thine, who enchants all the people. 8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944370092699665,
+        "minimumContentConfidenceScore": 0.8193943637141868,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 779,
+      "bottomRightX": 601,
+      "bottomRightY": 805,
+      "content": "या सर्वलोकाञ्जननेऽथ गर्भं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9673952527527638,
+        "minimumContentConfidenceScore": 0.9202883610573575,
+        "blockTypeConfidenceScore": 0.9999297906597954
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 805,
+      "bottomRightX": 620,
+      "bottomRightY": 833,
+      "content": "विमोहयन्ती पूर्वदेहस्य बुद्धिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9788361000352085,
+        "minimumContentConfidenceScore": 0.9359783322273202,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 833,
+      "bottomRightX": 620,
+      "bottomRightY": 859,
+      "content": "विनाश्य वार्त्य कुस्ते हि जन्तो-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8455129332958071,
+        "minimumContentConfidenceScore": 0.5729847013314505,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 859,
+      "bottomRightX": 646,
+      "bottomRightY": 888,
+      "content": "विमोहयत्यद्य सा त्वं सशोकम् ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9635278451406181,
+        "minimumContentConfidenceScore": 0.7627596019885229,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 919,
+      "bottomRightX": 496,
+      "bottomRightY": 942,
+      "content": "1. विश्वरूपी M,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8451533125261829,
+        "minimumContentConfidenceScore": 0.7775922794801028,
+        "blockTypeConfidenceScore": 0.8093138244683118
+      },
+      "type": "footer"
+    }
+  ]
+}

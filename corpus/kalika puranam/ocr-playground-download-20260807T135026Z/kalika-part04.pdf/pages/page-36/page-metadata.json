@@ -1,0 +1,613 @@
+{
+  "index": 35,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1018,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9563922178900733,
+    "minimumPageConfidenceScore": 0.14945140104003982
+  },
+  "blocks": [
+    {
+      "topLeftX": 32,
+      "topLeftY": 64,
+      "bottomRightX": 65,
+      "bottomRightY": 84,
+      "content": "212",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996973000659463,
+        "minimumContentConfidenceScore": 0.9996973000659463,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 609,
+      "topLeftY": 54,
+      "bottomRightX": 710,
+      "bottomRightY": 76,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945620051793401,
+        "minimumContentConfidenceScore": 0.9945620051793401,
+        "blockTypeConfidenceScore": 0.9999894363996448
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 113,
+      "bottomRightX": 283,
+      "bottomRightY": 140,
+      "content": "सर्वव्यापिनमाधारं नारायणमजं विभुम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9083008747767429,
+        "minimumContentConfidenceScore": 0.8065835967024108,
+        "blockTypeConfidenceScore": 0.9912328101951874
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 141,
+      "bottomRightX": 288,
+      "bottomRightY": 164,
+      "content": "जपन्नेतत्परं मन्त्रं सर्ववेदमयं मनुः ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9355330073371289,
+        "minimumContentConfidenceScore": 0.844419518549263,
+        "blockTypeConfidenceScore": 0.9985586942389476
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 165,
+      "bottomRightX": 361,
+      "bottomRightY": 352,
+      "content": "Manu by muttering the following mantra commenced propitiating the lotus-eyed Hari, the cause of the causes of the world, the lord of the world, with conch, discus, mace and lotus in hands, wearing yellow-robe, seated on Garuḍa, the embodiment of the world, the lord of the people, manifest and unmanifest, the source of the world, with thousand eyes and thousand heads, omnipotent, Nārāyaṇa, the resort or the world, birthless, and all pervading, had been shining like the blue clouds and collyrium. 39-42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963722105492684,
+        "minimumContentConfidenceScore": 0.8796895003002382,
+        "blockTypeConfidenceScore": 0.9999756818971167
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 352,
+      "bottomRightX": 262,
+      "bottomRightY": 378,
+      "content": "हिरण्यगर्भपुरुषप्रधानाव्यक्तरूपिणे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9690762221443219,
+        "minimumContentConfidenceScore": 0.945905203640629,
+        "blockTypeConfidenceScore": 0.997381528314998
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 378,
+      "bottomRightX": 314,
+      "bottomRightY": 401,
+      "content": "ॐ नमो वासुदेवाय शुद्धज्ञानस्वरूपिणे ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9314932794316944,
+        "minimumContentConfidenceScore": 0.7136331667741743,
+        "blockTypeConfidenceScore": 0.999307873415246
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 401,
+      "bottomRightX": 369,
+      "bottomRightY": 444,
+      "content": "\"Salute to Vāsudeva, Hiranyagarbha, the universal soul, the supreme unmanifest being in the form of pure knowledge.\"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9941251973560372,
+        "minimumContentConfidenceScore": 0.9215279906941285,
+        "blockTypeConfidenceScore": 0.9999487426325072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 348,
+      "topLeftY": 443,
+      "bottomRightX": 362,
+      "bottomRightY": 459,
+      "content": "43",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999182291177295,
+        "minimumContentConfidenceScore": 0.9999182291177295,
+        "blockTypeConfidenceScore": 0.944386340606045
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 464,
+      "bottomRightX": 294,
+      "bottomRightY": 489,
+      "content": "इति जप्यं प्रजपतो मनोः स्वायम्भुवस्य तु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.985030203743358,
+        "minimumContentConfidenceScore": 0.9549907884028439,
+        "blockTypeConfidenceScore": 0.9999672185211188
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 490,
+      "bottomRightX": 307,
+      "bottomRightY": 512,
+      "content": "प्रससाद जगन्नाथः केशवोऽनचिरादथ ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.977769279512108,
+        "minimumContentConfidenceScore": 0.9580240871259048,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 516,
+      "bottomRightX": 365,
+      "bottomRightY": 576,
+      "content": "While Svāyambhuva-Manu kept on repeating this mantra Keśava, the Lord of the world became pleased with him within no time. 44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9896507202512038,
+        "minimumContentConfidenceScore": 0.8572618506129066,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 578,
+      "bottomRightX": 272,
+      "bottomRightY": 601,
+      "content": "ततः क्षुद्रशयो भूत्वा दूर्वादलसमप्रभः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9552221163600928,
+        "minimumContentConfidenceScore": 0.8551443581382628,
+        "blockTypeConfidenceScore": 0.9994843282619341
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 601,
+      "bottomRightX": 310,
+      "bottomRightY": 627,
+      "content": "कर्पूरकलिकायुग्म-तुल्यनेत्रयुगोज्ज्वलः ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9549218732822446,
+        "minimumContentConfidenceScore": 0.9187324954302049,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 627,
+      "bottomRightX": 304,
+      "bottomRightY": 652,
+      "content": "तपस्यन्तं महात्मानं मनुः स्वायम्भुवं मुनिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9860857599733416,
+        "minimumContentConfidenceScore": 0.9683506445105319,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 652,
+      "bottomRightX": 321,
+      "bottomRightY": 679,
+      "content": "आससाद तदा क्षुद्रमत्स्यरूपी जनार्दनः ॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9794448240945058,
+        "minimumContentConfidenceScore": 0.9474001746915249,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 681,
+      "bottomRightX": 367,
+      "bottomRightY": 764,
+      "content": "Janārdana then appeared before Svāyambhuva-Manu, who was practising austerity, in the form of a small fish of green hue of dūrvā grass, was with two bright eyes resembling the buds of karpūra (camphor). 45-46",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948685871184146,
+        "minimumContentConfidenceScore": 0.9252357591316516,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 765,
+      "bottomRightX": 305,
+      "bottomRightY": 791,
+      "content": "उवाच तं महात्मानं मनुः स्वायम्भुवं तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9845513863229859,
+        "minimumContentConfidenceScore": 0.9064837666387322,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 791,
+      "bottomRightX": 335,
+      "bottomRightY": 817,
+      "content": "सुसन्नस्तं स कारुण्ययुक्तं भीतिसगद्गदम् ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8210056276305939,
+        "minimumContentConfidenceScore": 0.6211655197927546,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 818,
+      "bottomRightX": 369,
+      "bottomRightY": 879,
+      "content": "Then the Fish spoke to the great Svāyambhuva-Manu who seemed to be frightened, with compassion in a voice soaked with emotion. 47",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998984376711593,
+        "minimumContentConfidenceScore": 0.999010708096006,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 895,
+      "bottomRightX": 341,
+      "bottomRightY": 917,
+      "content": "1. समाधारं M. 2. ...भगवते- ज्ञानस्वभाविने M. 3. प्रसन्नो M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9132190502899652,
+        "minimumContentConfidenceScore": 0.6321036036911103,
+        "blockTypeConfidenceScore": 0.8925059414135553
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 917,
+      "bottomRightX": 217,
+      "bottomRightY": 940,
+      "content": "4. तथा M. V. 5. सन्नस्तं तच्च M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9087181328797772,
+        "minimumContentConfidenceScore": 0.5660193380814341,
+        "blockTypeConfidenceScore": 0.9991202947271238
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 102,
+      "bottomRightX": 632,
+      "bottomRightY": 128,
+      "content": "तपोनिधे महाभाग भीतं मां त्रातुमर्हसि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9503353269810003,
+        "minimumContentConfidenceScore": 0.8426628436741342,
+        "blockTypeConfidenceScore": 0.9998432643503727
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 128,
+      "bottomRightX": 663,
+      "bottomRightY": 156,
+      "content": "नित्यमुद्भं जितं मत्स्यविशालैर्भक्षितुं प्रति ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8891024300212831,
+        "minimumContentConfidenceScore": 0.7097451539401713,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 155,
+      "bottomRightX": 711,
+      "bottomRightY": 220,
+      "content": "O great ascetic ! O distinguished one ! the big fish have dreaded me everyday, I am frightened by their attempt of swallowing me, you should save me. 48",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9905522089374795,
+        "minimumContentConfidenceScore": 0.7519935264060603,
+        "blockTypeConfidenceScore": 0.9999578016931774
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 220,
+      "bottomRightX": 657,
+      "bottomRightY": 245,
+      "content": "प्रत्यहं मां महाभाग मीना धावन्ति भक्षितुम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9245036712035061,
+        "minimumContentConfidenceScore": 0.711151981166486,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 245,
+      "bottomRightX": 678,
+      "bottomRightY": 270,
+      "content": "समन्ततोऽधिकाहन्तु त्वं नाथ गोपितुं क्षमः ॥४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9718535303150602,
+        "minimumContentConfidenceScore": 0.9131447990329291,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 270,
+      "bottomRightX": 712,
+      "bottomRightY": 313,
+      "content": "Every day the big fish chase me out every where to kill, and eat me; O my lord ! you should protect me. 49",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994719004616907,
+        "minimumContentConfidenceScore": 0.9938785172093029,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 313,
+      "bottomRightX": 621,
+      "bottomRightY": 338,
+      "content": "अच प्रभूतैर्विपुलैर्दोरितः पृथुरोमभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8325749168898119,
+        "minimumContentConfidenceScore": 0.5813648197099816,
+        "blockTypeConfidenceScore": 0.9999599472811979
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 338,
+      "bottomRightX": 681,
+      "bottomRightY": 363,
+      "content": "विश्रान्तोऽहं क्षुद्रतरो न च शक्तः पलायने ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9548907608406695,
+        "minimumContentConfidenceScore": 0.8549523560478375,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 363,
+      "bottomRightX": 714,
+      "bottomRightY": 430,
+      "content": "I am totally exhausted today due to the attack on me by a good number of big fish of thick heads; being a tiny one I am also not able to flee away. 50",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998830523267368,
+        "minimumContentConfidenceScore": 0.9983664063235119,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 430,
+      "bottomRightX": 663,
+      "bottomRightY": 453,
+      "content": "प्राणाकाङ्क्षी महात्मानं भवन्तं शरण मुनिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.940594965105202,
+        "minimumContentConfidenceScore": 0.7202523339162669,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 453,
+      "bottomRightX": 684,
+      "bottomRightY": 478,
+      "content": "प्राप्तोऽहञ्चेदनुक्रोशस्तेऽस्ति मां प्रतिपालय ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9405916314987098,
+        "minimumContentConfidenceScore": 0.7718315199550099,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 478,
+      "bottomRightX": 716,
+      "bottomRightY": 525,
+      "content": "Being eager to save my life I have taken refuge in thee, noble sage, should you take pity on me, you may save me. 51",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999683773387968,
+        "minimumContentConfidenceScore": 0.9997570534737877,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 524,
+      "bottomRightX": 684,
+      "bottomRightY": 547,
+      "content": "भयोद्भ्रान्तमनाश्चाहं वृक्षच्छायां च चञ्चलाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9807356151447308,
+        "minimumContentConfidenceScore": 0.9230800750111637,
+        "blockTypeConfidenceScore": 0.9999448091463223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 547,
+      "bottomRightX": 702,
+      "bottomRightY": 575,
+      "content": "दृष्ट्वा चलतरङ्गांश्च मत्स्यादिव विभेद्यहम् ॥५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9351680127658323,
+        "minimumContentConfidenceScore": 0.8381812934532759,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 574,
+      "bottomRightX": 719,
+      "bottomRightY": 639,
+      "content": "Being frightened I am now of unsound mind and I am afraid of even the moving shadows of the trees, and the current of waves, as if these were the big fish. 52",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998818338999276,
+        "minimumContentConfidenceScore": 0.9978503997659678,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 530,
+      "topLeftY": 638,
+      "bottomRightX": 608,
+      "bottomRightY": 657,
+      "content": "मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944622033869892,
+        "minimumContentConfidenceScore": 0.9897000954989306,
+        "blockTypeConfidenceScore": 0.9511419680791945
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 661,
+      "bottomRightX": 663,
+      "bottomRightY": 688,
+      "content": "इति तस्य वचः श्रुत्वा मनुः स्वायम्भुवस्ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980742986404795,
+        "minimumContentConfidenceScore": 0.9916460888921442,
+        "blockTypeConfidenceScore": 0.99997663552505
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 688,
+      "bottomRightX": 678,
+      "bottomRightY": 716,
+      "content": "कृपया परया युक्तः प्रोचेऽहं रक्षिता तव ॥५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9848434591531985,
+        "minimumContentConfidenceScore": 0.9505495568127282,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 719,
+      "bottomRightX": 502,
+      "bottomRightY": 738,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9606409875589149,
+        "minimumContentConfidenceScore": 0.9198228823258745,
+        "blockTypeConfidenceScore": 0.9912141875140225
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 736,
+      "bottomRightX": 722,
+      "bottomRightY": 804,
+      "content": "Svāyambhuva-Manu having heard these words of the fish became afflicted with great compassion and told the fish, \"I shall protect you.\" 53",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993523258056566,
+        "minimumContentConfidenceScore": 0.9917124474365302,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 805,
+      "bottomRightX": 644,
+      "bottomRightY": 829,
+      "content": "ततः करोदरे तोयमादायाधाय तत्र तम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9626967890797368,
+        "minimumContentConfidenceScore": 0.8196966227246681,
+        "blockTypeConfidenceScore": 0.9998885517387568
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 829,
+      "bottomRightX": 676,
+      "bottomRightY": 858,
+      "content": "समक्षं क्षुद्रमत्स्यस्य विहारं समलोकयत् ॥५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935269143477168,
+        "minimumContentConfidenceScore": 0.9867787140116572,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 857,
+      "bottomRightX": 724,
+      "bottomRightY": 908,
+      "content": "Manu put some water on the cavity of his palm and placed that tiny fish in that water and observed it playing. 54",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999556673064042,
+        "minimumContentConfidenceScore": 0.9996277288148872,
+        "blockTypeConfidenceScore": 0.9998271763961363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 913,
+      "bottomRightX": 528,
+      "bottomRightY": 936,
+      "content": "1. परायणे M. 2. ततो M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9885277511430556,
+        "minimumContentConfidenceScore": 0.940228205961718,
+        "blockTypeConfidenceScore": 0.9883480464137455
+      },
+      "type": "references"
+    }
+  ]
+}

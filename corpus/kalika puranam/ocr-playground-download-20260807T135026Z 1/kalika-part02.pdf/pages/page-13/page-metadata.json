@@ -1,0 +1,301 @@
+{
+  "index": 12,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1022,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9680794101908629,
+    "minimumPageConfidenceScore": 0.3526811845084238
+  },
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 42,
+      "bottomRightX": 71,
+      "bottomRightY": 59,
+      "content": "xcii",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9872455446754852,
+        "minimumContentConfidenceScore": 0.9872455446754852,
+        "blockTypeConfidenceScore": 0.9984452384171189
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 633,
+      "topLeftY": 38,
+      "bottomRightX": 723,
+      "bottomRightY": 57,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998530332587094,
+        "minimumContentConfidenceScore": 0.998530332587094,
+        "blockTypeConfidenceScore": 0.9999193514583351
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 210,
+      "topLeftY": 146,
+      "bottomRightX": 499,
+      "bottomRightY": 170,
+      "content": "# Bibliography & abbreviation",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9319644588721765,
+        "minimumContentConfidenceScore": 0.7310571404998266,
+        "blockTypeConfidenceScore": 0.9999207321075279
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 182,
+      "bottomRightX": 307,
+      "bottomRightY": 201,
+      "content": "Mahābhārata, MBh.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964009959939086,
+        "minimumContentConfidenceScore": 0.9946447849823827,
+        "blockTypeConfidenceScore": 0.6369911617134926
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 204,
+      "bottomRightX": 222,
+      "bottomRightY": 221,
+      "content": "Rāmāyaṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939264092430635,
+        "minimumContentConfidenceScore": 0.9939264092430635,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 222,
+      "bottomRightX": 325,
+      "bottomRightY": 240,
+      "content": "Viṣṇupurāṇa, Viṣṇu-P.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990140934059154,
+        "minimumContentConfidenceScore": 0.9984322451439935,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 240,
+      "bottomRightX": 424,
+      "bottomRightY": 259,
+      "content": "Viṣṇupurāṇa, English trans. Wilson",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998948876962646,
+        "minimumContentConfidenceScore": 0.9998073297616051,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 259,
+      "bottomRightX": 463,
+      "bottomRightY": 278,
+      "content": "Brahma-vaivarta purāṇa, Brahma, VVp.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942465958052937,
+        "minimumContentConfidenceScore": 0.9818778530519453,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 279,
+      "bottomRightX": 391,
+      "bottomRightY": 298,
+      "content": "Brahmāṇḍa purāṇa, Brahma-P.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965986229133291,
+        "minimumContentConfidenceScore": 0.9899342060335332,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 301,
+      "bottomRightX": 222,
+      "bottomRightY": 317,
+      "content": "Harivaṃśa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8731552965500537,
+        "minimumContentConfidenceScore": 0.8731552965500537,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 319,
+      "bottomRightX": 373,
+      "bottomRightY": 338,
+      "content": "Śrīmadbhāgavata, Bhāgavata",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9949855000628411,
+        "minimumContentConfidenceScore": 0.9901164404702009,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 341,
+      "bottomRightX": 237,
+      "bottomRightY": 358,
+      "content": "Mārkaṇḍeya",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9707691744747153,
+        "minimumContentConfidenceScore": 0.9707691744747153,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 359,
+      "bottomRightX": 243,
+      "bottomRightY": 377,
+      "content": "Caṇḍī, Caṇḍī",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8410480615171377,
+        "minimumContentConfidenceScore": 0.703790559457546,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 377,
+      "bottomRightX": 506,
+      "bottomRightY": 397,
+      "content": "Kālikā-purāṇa, Kālikā-P. KP. edt. B. Shastri",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997917417356549,
+        "minimumContentConfidenceScore": 0.9940153059488983,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 398,
+      "bottomRightX": 415,
+      "bottomRightY": 416,
+      "content": "Yoginitantra, YT. Edt. B. Shastri.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9938773505712659,
+        "minimumContentConfidenceScore": 0.9695891299004272,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 418,
+      "bottomRightX": 324,
+      "bottomRightY": 437,
+      "content": "Rājatarangiṇī, Rāja-ta.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9411148098502451,
+        "minimumContentConfidenceScore": 0.8835454082780344,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 437,
+      "bottomRightX": 528,
+      "bottomRightY": 456,
+      "content": "Rājatarangiṇī, English trans. Sīcin; R.S. Pandit.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9467034181948718,
+        "minimumContentConfidenceScore": 0.6813779553258368,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 458,
+      "bottomRightX": 243,
+      "bottomRightY": 477,
+      "content": "Raghuvaṃśa,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9429025341993924,
+        "minimumContentConfidenceScore": 0.9429025341993924,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 478,
+      "bottomRightX": 572,
+      "bottomRightY": 496,
+      "content": "Kāmarūpa śāsānavall, edt. Padmanath Bhattacharya",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705199432451413,
+        "minimumContentConfidenceScore": 0.8561422824928318,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 498,
+      "bottomRightX": 232,
+      "bottomRightY": 516,
+      "content": "Harṣacarita",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9822800247668823,
+        "minimumContentConfidenceScore": 0.9822800247668823,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 517,
+      "bottomRightX": 507,
+      "bottomRightY": 535,
+      "content": "The Mother Goddess Kāmākhyā. B. Kakaty.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952008148108757,
+        "minimumContentConfidenceScore": 0.9782204852624903,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 536,
+      "bottomRightX": 474,
+      "bottomRightY": 556,
+      "content": "Early History of Kāmarūpa, K.L. Barua.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9915400142462628,
+        "minimumContentConfidenceScore": 0.9504706889985909,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "list"
+    }
+  ]
+}

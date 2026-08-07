@@ -1,0 +1,561 @@
+{
+  "index": 17,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.949857356618576,
+    "minimumPageConfidenceScore": 0.08752704335050678
+  },
+  "blocks": [
+    {
+      "topLeftX": 33,
+      "topLeftY": 3,
+      "bottomRightX": 65,
+      "bottomRightY": 22,
+      "content": "472",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997721237812781,
+        "minimumContentConfidenceScore": 0.9997721237812781,
+        "blockTypeConfidenceScore": 0.9999986795306304
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 624,
+      "topLeftY": 8,
+      "bottomRightX": 723,
+      "bottomRightY": 36,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9929779174799241,
+        "minimumContentConfidenceScore": 0.9929779174799241,
+        "blockTypeConfidenceScore": 0.9997782109908175
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 49,
+      "bottomRightX": 289,
+      "bottomRightY": 77,
+      "content": "गोरटं डामरं चैव लोहवक्ष्यं तवैव च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7730474843569174,
+        "minimumContentConfidenceScore": 0.5183232962591946,
+        "blockTypeConfidenceScore": 0.9959816928355569
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 78,
+      "bottomRightX": 325,
+      "bottomRightY": 104,
+      "content": "भूतनायं क्षेत्रपालमीशानादौ प्रपूजयेत् ॥१००॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8356120736709635,
+        "minimumContentConfidenceScore": 0.6782848275930125,
+        "blockTypeConfidenceScore": 0.9999398029324065
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 105,
+      "bottomRightX": 289,
+      "bottomRightY": 130,
+      "content": "मण्डलस्य च मध्ये तु पञ्चवाणान् प्रपूजयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919512461124173,
+        "minimumContentConfidenceScore": 0.9688114984957906,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 131,
+      "bottomRightX": 363,
+      "bottomRightY": 238,
+      "content": "An adopt should worship the tutelar deitess, namely, -Gorata, Dāmara, Lohajaṅgha, Bhūtanātha, Kṣetrapāla in the north-eastern corner (and other corners of the maṇḍala successively) of the maṇḍala. He should worship five arrows in the middle of the maṇḍala. 100-101a*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9703486691766616,
+        "minimumContentConfidenceScore": 0.5494562694928257,
+        "blockTypeConfidenceScore": 0.99964226174479
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 239,
+      "bottomRightX": 324,
+      "bottomRightY": 262,
+      "content": "द्रावणं शोषणं चैव वन्दनं मोहनं तथा ॥१०१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9239461124744854,
+        "minimumContentConfidenceScore": 0.7387396059081571,
+        "blockTypeConfidenceScore": 0.9840116734208161
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 263,
+      "bottomRightX": 292,
+      "bottomRightY": 288,
+      "content": "आकर्षणं च मध्येन मन्त्रेणैव प्रपूजयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9738601836715681,
+        "minimumContentConfidenceScore": 0.8969777519245548,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 289,
+      "bottomRightX": 329,
+      "bottomRightY": 313,
+      "content": "ततस्त्रिध्वथ कोणेषु पूजयेत् तु त्रियोगिनीः ॥१०२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9512016605696757,
+        "minimumContentConfidenceScore": 0.8206167121969665,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 314,
+      "bottomRightX": 292,
+      "bottomRightY": 339,
+      "content": "भगं च भगजिह्वां च भगास्यामुत्तरादिकम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.940607551187917,
+        "minimumContentConfidenceScore": 0.8364611541675537,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 340,
+      "bottomRightX": 354,
+      "bottomRightY": 365,
+      "content": "क्रमात् पूज्यास्तिर्वोभ्या अन्या मध्ये त्रिकोणके ॥१०३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8436283112955025,
+        "minimumContentConfidenceScore": 0.4558502268363237,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 366,
+      "bottomRightX": 294,
+      "bottomRightY": 392,
+      "content": "भागमालिनीं तु प्रभमे द्वितीये तु भगोदरीम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.95411272175771,
+        "minimumContentConfidenceScore": 0.7734636890194059,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 393,
+      "bottomRightX": 330,
+      "bottomRightY": 419,
+      "content": "तृतीये भगरोहं तु योगिनीं कामरूपिणीम् ॥१०४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9543634749492688,
+        "minimumContentConfidenceScore": 0.8089824440299734,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 419,
+      "bottomRightX": 367,
+      "bottomRightY": 592,
+      "content": "(The five arrows) are to be worshipped in the middle of the maṇḍala with the mantras applicable to the actions of melting up (dravaṇa), drying up (śaṣaṇa) captivating (bandhana), delusion (mohana) attraction (ākarsaṇa). Thereafter he should worship three yoginīs is three corners (of the maṇḍala), viz, Bhagā, Bhagajihvā, and Bhagāṣyā beginning with the north. In the middle of the maṇḍala other three yoginīs are to be worshipped successively, viz. first Bhagamālinī, second Bhagodarī, thirdly Bhagārohā, the yoginī who can assume any form at will. 101b-104",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9817167495893341,
+        "minimumContentConfidenceScore": 0.6837079480159498,
+        "blockTypeConfidenceScore": 0.9997413827291892
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 594,
+      "bottomRightX": 296,
+      "bottomRightY": 621,
+      "content": "अनञ्जकुसुमां देवीं तथैवानञ्जमेखलाम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9507048919075682,
+        "minimumContentConfidenceScore": 0.9199397279809228,
+        "blockTypeConfidenceScore": 0.9999071445894133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 622,
+      "bottomRightX": 330,
+      "bottomRightY": 645,
+      "content": "अनञ्जमदनां चैव ह्यनञ्जमदनातुराम् ॥१०५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9702685638222699,
+        "minimumContentConfidenceScore": 0.9085931551973025,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 646,
+      "bottomRightX": 292,
+      "bottomRightY": 672,
+      "content": "अनञ्जवेशां चानञ्जमालिनीं मदनातुराम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959452321836766,
+        "minimumContentConfidenceScore": 0.9935547589466959,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 673,
+      "bottomRightX": 331,
+      "bottomRightY": 698,
+      "content": "दलकेशरमध्ये तु ह्यष्टमौ मदनाञ्जकुशाम् ॥१०६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9567475228050396,
+        "minimumContentConfidenceScore": 0.8172382752999466,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 698,
+      "bottomRightX": 367,
+      "bottomRightY": 741,
+      "content": "So also the goddesses Anaṅgakusumā, Anaṅgamekhalā, Anaṅgamadanā, Anaṅga-madanāturā, Anaṅgavefā, Anaṅga-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9667036281181478,
+        "minimumContentConfidenceScore": 0.8301713726569873,
+        "blockTypeConfidenceScore": 0.999866145891075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 756,
+      "bottomRightX": 367,
+      "bottomRightY": 797,
+      "content": "* In Venkat. edn. here ends the sixty sixth chapter and the next chapter begins with \"The Lord said.\"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972064427178772,
+        "minimumContentConfidenceScore": 0.9803080714978057,
+        "blockTypeConfidenceScore": 0.7530954377388791
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 800,
+      "bottomRightX": 274,
+      "bottomRightY": 823,
+      "content": "• इति श्री कालिकापुराणे षष्ठपण्डितमोऽध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8732007430253709,
+        "minimumContentConfidenceScore": 0.6644818594962564,
+        "blockTypeConfidenceScore": 0.7471962553262271
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 826,
+      "bottomRightX": 317,
+      "bottomRightY": 849,
+      "content": "1. ...मुक्तमेखलाम् M. 2. ...मध्ये तु कीचयोः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9474119961021561,
+        "minimumContentConfidenceScore": 0.6740558858255967,
+        "blockTypeConfidenceScore": 0.9361067533352169
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 853,
+      "bottomRightX": 352,
+      "bottomRightY": 876,
+      "content": "3. त्रियोण्या मध्येषु चाष्टकोणयोः M. 4. व्यनञ्जयदनोद्भवाम् V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9526093046833173,
+        "minimumContentConfidenceScore": 0.8137102353706721,
+        "blockTypeConfidenceScore": 0.999929671466158
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 881,
+      "bottomRightX": 143,
+      "bottomRightY": 904,
+      "content": "5. यदनोद्भवाम् V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946399521890368,
+        "minimumContentConfidenceScore": 0.9839878619104367,
+        "blockTypeConfidenceScore": 0.9999156069422358
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 45,
+      "bottomRightX": 724,
+      "bottomRightY": 109,
+      "content": "mālinī, Madanāturā, and the eighth Madanāṅkusā are to be worshipped in the petals and the filaments (of the lotus in the maṇḍala). 105-106.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9947277507703198,
+        "minimumContentConfidenceScore": 0.9201530086471089,
+        "blockTypeConfidenceScore": 0.9858695221033986
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 116,
+      "bottomRightX": 652,
+      "bottomRightY": 145,
+      "content": "शैलपुष्पादयंश्चाष्टौ त्रिपुरापूजनक्रमे।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8838179241794066,
+        "minimumContentConfidenceScore": 0.8790888121234182,
+        "blockTypeConfidenceScore": 0.9989226754339591
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 146,
+      "bottomRightX": 693,
+      "bottomRightY": 174,
+      "content": "एतन्नामभिरव्यग्रा बभूवुः कामयोगिनोः ॥१०७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9408820088010801,
+        "minimumContentConfidenceScore": 0.8678303071909367,
+        "blockTypeConfidenceScore": 0.9999885560391694
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 176,
+      "bottomRightX": 723,
+      "bottomRightY": 247,
+      "content": "In the course of worshipping the goddess Tripurā the eight yoginīs headed by Śailaputri have become known by the above eight names (respectively), who are Kāmayoginīs. 107",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945948644399449,
+        "minimumContentConfidenceScore": 0.9118147332643652,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 248,
+      "bottomRightX": 651,
+      "bottomRightY": 277,
+      "content": "वाग्भवेन तथा दुर्गां नेत्रवीजान्तकेन तु।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.917369930531288,
+        "minimumContentConfidenceScore": 0.831587072501862,
+        "blockTypeConfidenceScore": 0.9999239502537504
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 277,
+      "bottomRightX": 692,
+      "bottomRightY": 304,
+      "content": "अञ्जन्यासं समन्त्रैस्तु यदभिरष्टाविमान् पुनः ॥१०८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9450221997411357,
+        "minimumContentConfidenceScore": 0.8931601364196655,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 304,
+      "bottomRightX": 650,
+      "bottomRightY": 329,
+      "content": "पूजयेत् क्षेत्रपालांस्तु मध्ये किञ्चल्कपत्रयोः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9677214105717789,
+        "minimumContentConfidenceScore": 0.9275450600817697,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 332,
+      "bottomRightX": 720,
+      "bottomRightY": 443,
+      "content": "The goddess Durgā is to be worshipped with vāgbhavaija and others ended with netrabīja; aṅgaṇyēsa is to be performed with six mantras. (Thereafter) the following eight kṣetrapālas are to be worshipped in the middle of the petals and the filaments. 108-109a.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9896063702738103,
+        "minimumContentConfidenceScore": 0.7711135478151546,
+        "blockTypeConfidenceScore": 0.9999762779146959
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 448,
+      "bottomRightX": 685,
+      "bottomRightY": 479,
+      "content": "हेतुकं त्रिपुरघ्नं च अग्निजिह्वां तथैव च ॥१०९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9660707726897411,
+        "minimumContentConfidenceScore": 0.9196608403253105,
+        "blockTypeConfidenceScore": 0.9996881265934748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 479,
+      "bottomRightX": 648,
+      "bottomRightY": 503,
+      "content": "अग्निवेतालसंज्ञं च कालं चाय करालकम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742242858563083,
+        "minimumContentConfidenceScore": 0.9191716588706663,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 504,
+      "bottomRightX": 685,
+      "bottomRightY": 532,
+      "content": "एकपादं भीमनाथमुत्तरादिक्रमेण तु ॥११०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9878412010007023,
+        "minimumContentConfidenceScore": 0.9554868580672083,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 532,
+      "bottomRightX": 648,
+      "bottomRightY": 558,
+      "content": "एभिरेवाष्टभिर्मन्त्रैः कामराजेन संयुतेः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9830828008242575,
+        "minimumContentConfidenceScore": 0.9734488849280015,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 564,
+      "bottomRightX": 718,
+      "bottomRightY": 681,
+      "content": "Hetuka (Heruka?), Tripuraghna, Aguijihva, Agnivetāla by the name, Kāla, Karālaka, Ekapāda, Bhimanātha—these eight baṭukas are to be worshipped with those eight mantras together with the kāmarāja mantra (in the directions) beginning with the north (in proper order). 109b-111a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9765308636952561,
+        "minimumContentConfidenceScore": 0.8259687930887678,
+        "blockTypeConfidenceScore": 0.9997343530869288
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 685,
+      "bottomRightX": 691,
+      "bottomRightY": 718,
+      "content": "नवैतानसिताञ्जादीन् नायकान् पूजयेत् क्रमात् ॥१११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9682017667200398,
+        "minimumContentConfidenceScore": 0.8484041144842225,
+        "blockTypeConfidenceScore": 0.9999796156266157
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 718,
+      "bottomRightX": 645,
+      "bottomRightY": 744,
+      "content": "मण्डलस्य चतुर्दिक्षु द्वौ द्वौ पूर्वादिषु क्रमात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.953615683273227,
+        "minimumContentConfidenceScore": 0.7899832178526586,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 744,
+      "bottomRightX": 682,
+      "bottomRightY": 772,
+      "content": "पद्ममण्डलयोर्मध्ये शेषमेकं तु पूजयेत् ॥११२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9828982810274491,
+        "minimumContentConfidenceScore": 0.9467151892691238,
+        "blockTypeConfidenceScore": 0.9999902249342363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 773,
+      "bottomRightX": 718,
+      "bottomRightY": 888,
+      "content": "The nine nāyakas Asitāṅga and others are to be worshipped in their proper order one after another, such as, two of them each time in the four cardinal points of the maṇḍala, beginning with the seat etc. and the rest ninth one is to be worshipped in the middle of the lotus and the maṇḍala.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982492632438429,
+        "minimumContentConfidenceScore": 0.9432477638123312,
+        "blockTypeConfidenceScore": 0.9999678145263777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 669,
+      "topLeftY": 892,
+      "bottomRightX": 715,
+      "bottomRightY": 912,
+      "content": "111b-112",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997371074463501,
+        "minimumContentConfidenceScore": 0.9997371074463501,
+        "blockTypeConfidenceScore": 0.9418220008837523
+      },
+      "type": "footer"
+    }
+  ]
+}

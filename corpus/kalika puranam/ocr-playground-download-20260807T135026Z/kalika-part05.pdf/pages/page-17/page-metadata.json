@@ -1,0 +1,561 @@
+{
+  "index": 16,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9609765870841255,
+    "minimumPageConfidenceScore": 0.12105791681752263
+  },
+  "blocks": [
+    {
+      "topLeftX": 23,
+      "topLeftY": 51,
+      "bottomRightX": 54,
+      "bottomRightY": 69,
+      "content": "286",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999712713868034,
+        "minimumContentConfidenceScore": 0.9999712713868034,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 601,
+      "topLeftY": 45,
+      "bottomRightX": 703,
+      "bottomRightY": 66,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973844215459103,
+        "minimumContentConfidenceScore": 0.9973844215459103,
+        "blockTypeConfidenceScore": 0.9999992297255169
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 94,
+      "bottomRightX": 356,
+      "bottomRightY": 205,
+      "content": "Once Kālt, the daughter of the mountain, along with her two friends, bowed to him after they worshipped him, while Śaṅkara at that time was without contemplating on the Supreme Light, as he had been without the meditation for the moment. 148-149",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9896347185118193,
+        "minimumContentConfidenceScore": 0.7299204717625908,
+        "blockTypeConfidenceScore": 0.9999487426325072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 206,
+      "bottomRightX": 260,
+      "bottomRightY": 231,
+      "content": "तच्छ्रिद्रं प्राप्य मदनः प्रथमं हर्षणेन तु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8694065773570194,
+        "minimumContentConfidenceScore": 0.5814501947452885,
+        "blockTypeConfidenceScore": 0.9977846457622501
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 232,
+      "bottomRightX": 307,
+      "bottomRightY": 256,
+      "content": "बाणेन हर्षयामास पार्वस्थं चन्द्रशेखरम् ॥१५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9620008265956781,
+        "minimumContentConfidenceScore": 0.8623858203438267,
+        "blockTypeConfidenceScore": 0.9999039265409296
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 256,
+      "bottomRightX": 356,
+      "bottomRightY": 323,
+      "content": "Finding this weak point Madana first made Candra-sekhara, who was by his side, delighted by piercing him with his arrow, called harśaṇa (delighter). 150",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9825213178091868,
+        "minimumContentConfidenceScore": 0.6826478955074188,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 325,
+      "bottomRightX": 284,
+      "bottomRightY": 351,
+      "content": "शृङ्गारश्च तदा भावैर्हृविश्च सहितो हरम्¹ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.905147068986987,
+        "minimumContentConfidenceScore": 0.7200610895601716,
+        "blockTypeConfidenceScore": 0.9998884325500351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 351,
+      "bottomRightX": 315,
+      "bottomRightY": 377,
+      "content": "जगाम कामसाहाय्यं कुर्वन् सुरभिणा सह² ॥१५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9644962641646205,
+        "minimumContentConfidenceScore": 0.9102804776865167,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 377,
+      "bottomRightX": 358,
+      "bottomRightY": 442,
+      "content": "Then śṛṅgāra (love) for the assistance of Kāma reached Śaṅkara with surabhi (spring), hāvas (līlā and other coquettish gestures) and bhāvas (dalliance). 151",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9648573167519647,
+        "minimumContentConfidenceScore": 0.6213557316434954,
+        "blockTypeConfidenceScore": 0.9999933243243502
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 442,
+      "bottomRightX": 264,
+      "bottomRightY": 468,
+      "content": "हर्षणेनातिहृवितः शृङ्गारार्धं निषेवितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.920980143565852,
+        "minimumContentConfidenceScore": 0.8836009793279945,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 468,
+      "bottomRightX": 319,
+      "bottomRightY": 493,
+      "content": "शंकरो वदनं कात्याः साकृतं³ संव्यलोकयत् ॥१५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8927317456358681,
+        "minimumContentConfidenceScore": 0.7607440562985903,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 493,
+      "bottomRightX": 359,
+      "bottomRightY": 564,
+      "content": "Śaṅkara after he was excessively delighted by the influence of (the arrow) harṣaṇa and also served by śṛṅgāra and others, started gazing at the face of Kālt with (amorous) intention. 152",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994321323405974,
+        "minimumContentConfidenceScore": 0.9222227280140792,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 566,
+      "bottomRightX": 289,
+      "bottomRightY": 591,
+      "content": "तत् प्राप्य विवरं कामः पुष्पं चापे न्ययोजयत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9690766093368274,
+        "minimumContentConfidenceScore": 0.7966088029337998,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 591,
+      "bottomRightX": 300,
+      "bottomRightY": 616,
+      "content": "संमोहनं पुष्पवृत्तं पुष्पमालाविवधितम्⁴ ॥१५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9276402140652907,
+        "minimumContentConfidenceScore": 0.8047365135190198,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 616,
+      "bottomRightX": 359,
+      "bottomRightY": 700,
+      "content": "Kāma having found this infirmity on the part of Śaṅkara put his flowery arrow, called sammohana, with a footstalk of flower, and bedecked with the garlands of flowers, on his flowery bow. 153",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963446784929563,
+        "minimumContentConfidenceScore": 0.8833326827916601,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 702,
+      "bottomRightX": 294,
+      "bottomRightY": 729,
+      "content": "तदाभूद दक्षिणे³ पार्वते रतिः प्रीतिस्तु वामतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.887065954534095,
+        "minimumContentConfidenceScore": 0.5889294517336309,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 729,
+      "bottomRightX": 308,
+      "bottomRightY": 755,
+      "content": "पृष्ठे वसन्तस्तृणीरं पौष्पमादाय सुन्दरः⁷ ॥१५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8944540559872157,
+        "minimumContentConfidenceScore": 0.7997109365925836,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 755,
+      "bottomRightX": 261,
+      "bottomRightY": 780,
+      "content": "आकर्णपूरितं⁸ पुष्पं चापमाकृष्य संयतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9581385382802026,
+        "minimumContentConfidenceScore": 0.9043936239146714,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 780,
+      "bottomRightX": 310,
+      "bottomRightY": 807,
+      "content": "यदा मनोभवो वायुस्तदा तं समुपेयिवान् ॥१५५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.982407354554161,
+        "minimumContentConfidenceScore": 0.9397852443519228,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 807,
+      "bottomRightX": 359,
+      "bottomRightY": 849,
+      "content": "When the handsome Manobhaxa picked up a flowery arrow from his quiver, at that moment Vasanta (the spring",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9897114336387136,
+        "minimumContentConfidenceScore": 0.8169679115926842,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 861,
+      "bottomRightX": 289,
+      "bottomRightY": 886,
+      "content": "1. रश्म् M. 2. पुष्पमालाविभूषितम् M. 3. साकूटः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9600635618590176,
+        "minimumContentConfidenceScore": 0.749941243209207,
+        "blockTypeConfidenceScore": 0.9608415584411785
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 887,
+      "bottomRightX": 323,
+      "bottomRightY": 913,
+      "content": "4. पुष्पमालाविभूषितम् M. 5. तस्याभूद M. 6. पुष्पमादाय M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9663082515216637,
+        "minimumContentConfidenceScore": 0.7019590523628495,
+        "blockTypeConfidenceScore": 0.9998631664550408
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 37,
+      "topLeftY": 915,
+      "bottomRightX": 165,
+      "bottomRightY": 939,
+      "content": "7. सुन्दरं M. 8. पूर्णं तत् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.98369783896906,
+        "minimumContentConfidenceScore": 0.8912915104704879,
+        "blockTypeConfidenceScore": 0.9999469546810004
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 385,
+      "topLeftY": 89,
+      "bottomRightX": 701,
+      "bottomRightY": 177,
+      "content": "season) came to his back while Rati (his wife) stood by his right, and Priti on the left. The moment the disciplined Kāma drew the string of his flowery bow up to his ear the pleasant wind approached him (Śaṅkara). 154-155",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99909974200973,
+        "minimumContentConfidenceScore": 0.9699929976053203,
+        "blockTypeConfidenceScore": 0.9996587011163146
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 178,
+      "bottomRightX": 607,
+      "bottomRightY": 203,
+      "content": "संहिते पुष्पवाणे तु गिरिजां चन्द्रशेखरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967713975663385,
+        "minimumContentConfidenceScore": 0.9878386128590061,
+        "blockTypeConfidenceScore": 0.9998835460865848
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 204,
+      "bottomRightX": 665,
+      "bottomRightY": 230,
+      "content": "जातेन्द्रियविकारः सन् जिघृक्षुः संगमेऽभवत् ॥१५६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9618007586809624,
+        "minimumContentConfidenceScore": 0.8982316768395547,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 386,
+      "topLeftY": 231,
+      "bottomRightX": 701,
+      "bottomRightY": 295,
+      "content": "The flowery arrow having been shot Candra-sekhara with his sense organs agitated became excited and he wanted to catch the daughter af the mountain for sexual intercourse.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9783400063288967,
+        "minimumContentConfidenceScore": 0.556598151588398,
+        "blockTypeConfidenceScore": 0.9999816421070834
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 297,
+      "bottomRightX": 616,
+      "bottomRightY": 323,
+      "content": "अमराः शक्रसहितास्तदा सर्वे वियद्गताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9740033976362668,
+        "minimumContentConfidenceScore": 0.943792329106055,
+        "blockTypeConfidenceScore": 0.9999670993193821
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 324,
+      "bottomRightX": 643,
+      "bottomRightY": 349,
+      "content": "सभ्यं मनोभवं मेने सुरकृत्ये निवेशितम् ॥१५७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9460414003898722,
+        "minimumContentConfidenceScore": 0.7356422521682919,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 387,
+      "topLeftY": 349,
+      "bottomRightX": 702,
+      "bottomRightY": 414,
+      "content": "Indra and the other gods, in the heaven when they observed this considered the appointment of Manobhava as the best for serving the purpose of the gods. 157",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999881266263252,
+        "minimumContentConfidenceScore": 0.9990550871848708,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 417,
+      "bottomRightX": 616,
+      "bottomRightY": 442,
+      "content": "अथ संस्मृत्य संयम्य निगृह्य विकृति तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9821184334582534,
+        "minimumContentConfidenceScore": 0.9615242805372792,
+        "blockTypeConfidenceScore": 0.9999670993193821
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 442,
+      "bottomRightX": 647,
+      "bottomRightY": 468,
+      "content": "इन्द्रियस्य महादेवः सहस्रेदं व्यचिन्तयत् ॥१५८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.972465594506789,
+        "minimumContentConfidenceScore": 0.8907866371382566,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 469,
+      "bottomRightX": 631,
+      "bottomRightY": 494,
+      "content": "योनिजां गिरिजां कालीं तपोन्नतविवर्जिताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9472188607304911,
+        "minimumContentConfidenceScore": 0.8694421415175357,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 495,
+      "bottomRightX": 662,
+      "bottomRightY": 520,
+      "content": "कथं संगमकामोऽहं⁵ धर्तुमिच्छामि वै हठात् ॥१५९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9265220605650882,
+        "minimumContentConfidenceScore": 0.8235349896650814,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 387,
+      "topLeftY": 520,
+      "bottomRightX": 704,
+      "bottomRightY": 649,
+      "content": "Mahādeva immediately came to senses, controlled the excitement with effort at once, and pondered deeply. Kāll, the daughter of the king of the mountains was born from the embryo, she had not yet practised austerity nor observed her religious vows; how is it that I suddenly wanted to catch her with the desire of having coition with her. 158-59",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975818403755036,
+        "minimumContentConfidenceScore": 0.9364606880920356,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 651,
+      "bottomRightX": 603,
+      "bottomRightY": 677,
+      "content": "तपोन्नतपवित्राज्ज्ञो तपश्चरणसत्कृताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9418062425899052,
+        "minimumContentConfidenceScore": 0.8754650917060439,
+        "blockTypeConfidenceScore": 0.9999740130508765
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 677,
+      "bottomRightX": 656,
+      "bottomRightY": 700,
+      "content": "स्वयमेव ग्रहीष्यामि सतीं दाक्षायणीमिव ॥१६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9851330262982468,
+        "minimumContentConfidenceScore": 0.9552091414592302,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 387,
+      "topLeftY": 700,
+      "bottomRightX": 704,
+      "bottomRightY": 789,
+      "content": "When she becomes pure in her body and mind after practising austerity and observing religious vows, I of my own, shall accept her for my wife, the way I had taken the daughter of Dakṣa (in the ancient time). 160",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988475952208704,
+        "minimumContentConfidenceScore": 0.9558503080607357,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 790,
+      "bottomRightX": 625,
+      "bottomRightY": 815,
+      "content": "कथं विकृतकामोऽहमनिच्छन्निव साम्प्रतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9560458008881152,
+        "minimumContentConfidenceScore": 0.8634233420449032,
+        "blockTypeConfidenceScore": 0.9999382534007133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 815,
+      "bottomRightX": 673,
+      "bottomRightY": 841,
+      "content": "केनापि चाकृष्ट इव चिकीर्षुः संगमोऽद्भवम्² ॥१६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9254381684221601,
+        "minimumContentConfidenceScore": 0.7998967043707979,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 387,
+      "topLeftY": 841,
+      "bottomRightX": 706,
+      "bottomRightY": 885,
+      "content": "How is it that without having desired her I suddenly became enamoured of her? It seems that some one has",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999802696599753,
+        "minimumContentConfidenceScore": 0.9999073829640566,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 385,
+      "topLeftY": 909,
+      "bottomRightX": 530,
+      "bottomRightY": 933,
+      "content": "1. कट्टुम् M. 2. संगमेऽभवत् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9292556790278613,
+        "minimumContentConfidenceScore": 0.5777354749647834,
+        "blockTypeConfidenceScore": 0.9974576660313846
+      },
+      "type": "references"
+    }
+  ]
+}

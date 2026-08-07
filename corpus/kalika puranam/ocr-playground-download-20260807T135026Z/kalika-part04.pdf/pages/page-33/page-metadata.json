@@ -1,0 +1,613 @@
+{
+  "index": 32,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 775
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9585572968184811,
+    "minimumPageConfidenceScore": 0.10136047702419891
+  },
+  "blocks": [
+    {
+      "topLeftX": 27,
+      "topLeftY": 49,
+      "bottomRightX": 177,
+      "bottomRightY": 70,
+      "content": "Chapter Thirty Two",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991108764489328,
+        "minimumContentConfidenceScore": 0.9975259867292396,
+        "blockTypeConfidenceScore": 0.9999546670442019
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 669,
+      "topLeftY": 49,
+      "bottomRightX": 700,
+      "bottomRightY": 67,
+      "content": "209",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998783021280804,
+        "minimumContentConfidenceScore": 0.9998783021280804,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 133,
+      "topLeftY": 116,
+      "bottomRightX": 275,
+      "bottomRightY": 160,
+      "content": "# द्वात्रिशोऽध्यायः*\nCHAPTER THIRTY-TWO",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9406036277913128,
+        "minimumContentConfidenceScore": 0.8624275792174443,
+        "blockTypeConfidenceScore": 0.9976352478394989
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 162,
+      "bottomRightX": 249,
+      "bottomRightY": 183,
+      "content": "(Fish Incarnation)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8626025340053491,
+        "minimumContentConfidenceScore": 0.725410906006038,
+        "blockTypeConfidenceScore": 0.7746618594376358
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 186,
+      "bottomRightX": 244,
+      "bottomRightY": 206,
+      "content": "# मासंश्चैव उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7517249614263894,
+        "minimumContentConfidenceScore": 0.26561693443708856,
+        "blockTypeConfidenceScore": 0.7049908512764108
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 210,
+      "bottomRightX": 289,
+      "bottomRightY": 234,
+      "content": "आकालिकोऽयं प्रलयो यतो भगवता कृतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.957383408907305,
+        "minimumContentConfidenceScore": 0.8788626740314721,
+        "blockTypeConfidenceScore": 0.998620508335929
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 236,
+      "bottomRightX": 315,
+      "bottomRightY": 259,
+      "content": "तच्छृण्वन्तु महाभागा वाराहं लोकसंक्षयम् ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9576346955986553,
+        "minimumContentConfidenceScore": 0.8517169365181698,
+        "blockTypeConfidenceScore": 0.9988488113989418
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 260,
+      "bottomRightX": 144,
+      "bottomRightY": 281,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9456101051597328,
+        "minimumContentConfidenceScore": 0.8723551992726889,
+        "blockTypeConfidenceScore": 0.43903442292298994
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 282,
+      "bottomRightX": 358,
+      "bottomRightY": 362,
+      "content": "The untimely deluge resulting in the destruction of the people created by the Lord in his boar incarnation is called Vārāha-pralaya (the deluge caused by the boar); hear about it from me. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9871881524170814,
+        "minimumContentConfidenceScore": 0.7811580830334729,
+        "blockTypeConfidenceScore": 0.9996490518517953
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 365,
+      "bottomRightX": 310,
+      "bottomRightY": 388,
+      "content": "यथा वा मत्स्यरूपेण वेदास्त्राताश्च शाङ्किणा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9100833262046891,
+        "minimumContentConfidenceScore": 0.6635518982361698,
+        "blockTypeConfidenceScore": 0.9985071091017463
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 389,
+      "bottomRightX": 303,
+      "bottomRightY": 411,
+      "content": "तदहं संप्रवश्यामि सर्वपापप्रणाशनम् ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9302567824413992,
+        "minimumContentConfidenceScore": 0.7757951026047517,
+        "blockTypeConfidenceScore": 0.9999681721318864
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 412,
+      "bottomRightX": 358,
+      "bottomRightY": 470,
+      "content": "How the weilder of the bow made of horn (Sārṅgī), the remover of all sins had saved the Vedas, I am narrating it in detail. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9906053164737383,
+        "minimumContentConfidenceScore": 0.8477302602168814,
+        "blockTypeConfidenceScore": 0.9983022475714957
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 472,
+      "bottomRightX": 304,
+      "bottomRightY": 495,
+      "content": "पुरा महामुनिः सिद्धः कपिलो विष्णुरोश्वरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8828699366462693,
+        "minimumContentConfidenceScore": 0.37550744228186894,
+        "blockTypeConfidenceScore": 0.9992983499491759
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 496,
+      "bottomRightX": 334,
+      "bottomRightY": 520,
+      "content": "साक्षात् स्वयं हरियोऽसौ सिद्धानामुत्तमो मुनिः ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.929949105129301,
+        "minimumContentConfidenceScore": 0.709669382816838,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 521,
+      "bottomRightX": 289,
+      "bottomRightY": 543,
+      "content": "ध्यायतः सिद्धमित्येवं सर्वं जगदिदं स्वतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9646503216909682,
+        "minimumContentConfidenceScore": 0.9271793616182974,
+        "blockTypeConfidenceScore": 0.9999876023871354
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 544,
+      "bottomRightX": 335,
+      "bottomRightY": 567,
+      "content": "यतो जातो हरेः कायात् कपिलस्तेन स स्मृतः ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.960087074414645,
+        "minimumContentConfidenceScore": 0.7373526736877308,
+        "blockTypeConfidenceScore": 0.9999853374722015
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 569,
+      "bottomRightX": 358,
+      "bottomRightY": 676,
+      "content": "The omniscient Hari in the past with the desire of creating the world sat upon meditation, and from his body (no sooner he desired) emerged Kapila, the great ascetic sage, the best of all the sages, who is none else than Viṣṇu himself. He was called Kapila, as he came out from the body of Viṣṇu. 3-4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965082397803091,
+        "minimumContentConfidenceScore": 0.8383215256735629,
+        "blockTypeConfidenceScore": 0.9999430212054865
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 676,
+      "bottomRightX": 298,
+      "bottomRightY": 698,
+      "content": "स एकदा पुरा भूत्वा मनोः स्वायम्भुवेऽन्तरे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955245128594891,
+        "minimumContentConfidenceScore": 0.9756560568948994,
+        "blockTypeConfidenceScore": 0.9999020195665175
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 699,
+      "bottomRightX": 326,
+      "bottomRightY": 722,
+      "content": "स्वायम्भुवं मनूं वाच्यं मुनिवयोऽब्रवीदिदम् ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8957437012430016,
+        "minimumContentConfidenceScore": 0.6669077014620514,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 724,
+      "bottomRightX": 358,
+      "bottomRightY": 780,
+      "content": "That best sage Kapila flourished during the sway of Svāyambhuva-Manu, and once he spoke thus to Svāyambhuva-Manu. 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976793798018235,
+        "minimumContentConfidenceScore": 0.9605701811801903,
+        "blockTypeConfidenceScore": 0.9999030922364486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 175,
+      "topLeftY": 778,
+      "bottomRightX": 239,
+      "bottomRightY": 798,
+      "content": "# कपिल उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984501095873028,
+        "minimumContentConfidenceScore": 0.9964059291948979,
+        "blockTypeConfidenceScore": 0.9983978946529832
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 803,
+      "bottomRightX": 278,
+      "bottomRightY": 826,
+      "content": "स्वायम्भुवं मुनिश्रेष्ठं ब्रह्मरूपं महामते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9756209510243037,
+        "minimumContentConfidenceScore": 0.947636291549365,
+        "blockTypeConfidenceScore": 0.998997859105123
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 827,
+      "bottomRightX": 310,
+      "bottomRightY": 849,
+      "content": "मर्मवमीप्सितार्थं त्वं देहि प्रार्थयतोऽधुना ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9628392675747272,
+        "minimumContentConfidenceScore": 0.864409562478721,
+        "blockTypeConfidenceScore": 0.9999492194198731
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 862,
+      "bottomRightX": 358,
+      "bottomRightY": 933,
+      "content": "* त्रयस्त्रिशोऽध्यायः V. 1. हरं शुभम् M. 2. विष्णुरूपिणः M.\n3. जगदिति श्रुतम् M. 4. ततो M. 5. सम्मतः M.\n6. मर्मवमीप्सितार्थं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9303642224039789,
+        "minimumContentConfidenceScore": 0.6219119715688702,
+        "blockTypeConfidenceScore": 0.5421665262407165
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 93,
+      "bottomRightX": 455,
+      "bottomRightY": 112,
+      "content": "Kapila said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989892471799119,
+        "minimumContentConfidenceScore": 0.9987738031424234,
+        "blockTypeConfidenceScore": 0.7899970337417115
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 116,
+      "bottomRightX": 700,
+      "bottomRightY": 179,
+      "content": "O Svāyambhuva ! you are the superior most among the sages and an incarnation of Brahman O great one ! I seek a boon from you, kindly grant me my desire. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9724896220634314,
+        "minimumContentConfidenceScore": 0.5391592662712535,
+        "blockTypeConfidenceScore": 0.9999456435183514
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 182,
+      "bottomRightX": 619,
+      "bottomRightY": 205,
+      "content": "जगत्सर्वं तवैवेदं त्वया च परिपालितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9784447675440879,
+        "minimumContentConfidenceScore": 0.8987493019678476,
+        "blockTypeConfidenceScore": 0.9998150214063196
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 206,
+      "bottomRightX": 658,
+      "bottomRightY": 230,
+      "content": "त्वया सर्वं जगत् सृष्टं त्वमेव जगतां पतिः ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.952978325527261,
+        "minimumContentConfidenceScore": 0.7477220025532462,
+        "blockTypeConfidenceScore": 0.9999840262101118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 234,
+      "bottomRightX": 701,
+      "bottomRightY": 294,
+      "content": "The entire world belongs to you, and is under your protection, the world is created by you and you are the lord of it. 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998964140294373,
+        "minimumContentConfidenceScore": 0.9991581380819032,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 296,
+      "bottomRightX": 619,
+      "bottomRightY": 321,
+      "content": "स्वर्गं पृथिव्यां पाताले देवमानुषजन्तुषु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9691679222680822,
+        "minimumContentConfidenceScore": 0.8607951176913057,
+        "blockTypeConfidenceScore": 0.9999798540367254
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 322,
+      "bottomRightX": 645,
+      "bottomRightY": 346,
+      "content": "त्वं प्रभुर्वरदो गोप्ता त्वमेवैकः सनातनः ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948784508598062,
+        "minimumContentConfidenceScore": 0.9805976896309697,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 349,
+      "bottomRightX": 701,
+      "bottomRightY": 410,
+      "content": "Among the gods, men and animals (creatures) in the heaven, earth and the nether world you alone are eternal, the protector and the bestower of boons. 8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996491181066581,
+        "minimumContentConfidenceScore": 0.9977799353983533,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 411,
+      "bottomRightX": 649,
+      "bottomRightY": 435,
+      "content": "त्वं वै धाता विधाता च त्वं हि सर्वस्वरेश्वरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9558240273137201,
+        "minimumContentConfidenceScore": 0.8199897979408681,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 436,
+      "bottomRightX": 642,
+      "bottomRightY": 460,
+      "content": "त्वयि प्रतिष्ठितं सर्वं सततं भुवनत्रयम् ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937072136803152,
+        "minimumContentConfidenceScore": 0.9825136963328609,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 464,
+      "bottomRightX": 703,
+      "bottomRightY": 505,
+      "content": "You are the protector and the creator, the lord of all; the three worlds rest in you ever. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989929871081428,
+        "minimumContentConfidenceScore": 0.9901269494188804,
+        "blockTypeConfidenceScore": 0.9999507689867486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 506,
+      "bottomRightX": 647,
+      "bottomRightY": 530,
+      "content": "तपस्यतो तव समं प्रतिभास्यति सोऽनुगम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9813508743895256,
+        "minimumContentConfidenceScore": 0.9345818845546402,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 531,
+      "bottomRightX": 658,
+      "bottomRightY": 554,
+      "content": "कार्यकारणतत्त्वौषसहितानि जगन्ति वै ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9651712031024829,
+        "minimumContentConfidenceScore": 0.8819079729642134,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 555,
+      "bottomRightX": 639,
+      "bottomRightY": 579,
+      "content": "तन्मे देहि रहः स्थानं त्रिषु लोकेषु दुर्लभम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9475555721579411,
+        "minimumContentConfidenceScore": 0.8168972370967216,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 580,
+      "bottomRightX": 647,
+      "bottomRightY": 604,
+      "content": "पुष्पं पापहरं रम्यं ज्ञानप्रभवमुत्तमम् ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9508377530090769,
+        "minimumContentConfidenceScore": 0.7930637263870888,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 608,
+      "bottomRightX": 711,
+      "bottomRightY": 715,
+      "content": "Kindly give me such a secret place, which is charming, sacred and remover of sins, rare in the three worlds, for practising penance by me, so that while I am in meditation, like you, the knowledge about the creation of the world with its causes flushes in my mind. 10-11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996074338318275,
+        "minimumContentConfidenceScore": 0.9925826666761854,
+        "blockTypeConfidenceScore": 0.9999632848858607
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 716,
+      "bottomRightX": 639,
+      "bottomRightY": 740,
+      "content": "अहं हि सर्वभूतानां भूत्वा प्रत्यक्षदर्शवान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9724035752550483,
+        "minimumContentConfidenceScore": 0.8409768567330176,
+        "blockTypeConfidenceScore": 0.9999827149515604
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 741,
+      "bottomRightX": 670,
+      "bottomRightY": 765,
+      "content": "उद्धरिष्ये जगज्जातं निर्माय ज्ञानदीपिकाम् ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.945335537122921,
+        "minimumContentConfidenceScore": 0.8697565377056308,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 767,
+      "bottomRightX": 711,
+      "bottomRightY": 810,
+      "content": "Having perceived all the creatures (in my mind) I shall save them all by the light of the knowledge created by me. 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996695178903036,
+        "minimumContentConfidenceScore": 0.9941075869616137,
+        "blockTypeConfidenceScore": 0.9999828341569776
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 811,
+      "bottomRightX": 621,
+      "bottomRightY": 834,
+      "content": "अज्ञानसागरे मग्नमधुना सकलं जगत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9551018437055809,
+        "minimumContentConfidenceScore": 0.7986511373565196,
+        "blockTypeConfidenceScore": 0.9999035689838597
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 835,
+      "bottomRightX": 669,
+      "bottomRightY": 859,
+      "content": "ज्ञानप्लवं प्रदायाहं तारयिष्ये जगत्त्रयम् ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9758799397680132,
+        "minimumContentConfidenceScore": 0.9386015090450769,
+        "blockTypeConfidenceScore": 0.9999854566779314
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 884,
+      "bottomRightX": 714,
+      "bottomRightY": 930,
+      "content": "1. जगद्गुणाप्तं M. 2. तव समः M. यत्र समम् V. 3. प्रति यास्यन्ति M.\n4. ज्ञानदीप्तं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9078993377997067,
+        "minimumContentConfidenceScore": 0.3172674266510041,
+        "blockTypeConfidenceScore": 0.989635768171967
+      },
+      "type": "references"
+    }
+  ]
+}

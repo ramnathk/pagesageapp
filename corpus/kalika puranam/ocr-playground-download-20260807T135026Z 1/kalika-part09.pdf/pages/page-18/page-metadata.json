@@ -1,0 +1,457 @@
+{
+  "index": 17,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9613038379023905,
+    "minimumPageConfidenceScore": 0.10987245800349262
+  },
+  "blocks": [
+    {
+      "topLeftX": 36,
+      "topLeftY": 48,
+      "bottomRightX": 68,
+      "bottomRightY": 67,
+      "content": "654",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999645960934689,
+        "minimumContentConfidenceScore": 0.9999645960934689,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 623,
+      "topLeftY": 49,
+      "bottomRightX": 724,
+      "bottomRightY": 72,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979009023112104,
+        "minimumContentConfidenceScore": 0.9979009023112104,
+        "blockTypeConfidenceScore": 0.9999844848330846
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 85,
+      "bottomRightX": 321,
+      "bottomRightY": 118,
+      "content": "मन्त्रयेत् तैः समं ज्ञानं नात्यर्थं वहुभिश्चरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8491556445137322,
+        "minimumContentConfidenceScore": 0.62014262114908,
+        "blockTypeConfidenceScore": 0.9992650192887973
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 118,
+      "bottomRightX": 354,
+      "bottomRightY": 146,
+      "content": "एकैकेनैव कर्तव्यं मन्त्रस्य च विनिश्चयम् ॥१०४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9836889230568504,
+        "minimumContentConfidenceScore": 0.9126947774572043,
+        "blockTypeConfidenceScore": 0.9999641192914955
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 146,
+      "bottomRightX": 321,
+      "bottomRightY": 171,
+      "content": "व्यस्तैः समस्तैश्चान्यस्य व्यपदेशैः समन्ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8564090773540679,
+        "minimumContentConfidenceScore": 0.8165194228830501,
+        "blockTypeConfidenceScore": 0.999874250008407
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 177,
+      "bottomRightX": 381,
+      "bottomRightY": 346,
+      "content": "A king should consult them for wise council, however, consultation with too many ministers should be avoided. A king should consult one minister on a particular question at a time for arriving at a decision. A king may discuss important issues individually or collectively with ministers while he should pretend that he is discussing something else. 104-105a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981740370302089,
+        "minimumContentConfidenceScore": 0.9180173914932583,
+        "blockTypeConfidenceScore": 0.9999718673999347
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 349,
+      "bottomRightX": 354,
+      "bottomRightY": 378,
+      "content": "सुसंवृतं मन्त्रगृहं स्थलं वारुह्य मन्त्रयेत् ॥१०५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.933245870618328,
+        "minimumContentConfidenceScore": 0.8363231364701541,
+        "blockTypeConfidenceScore": 0.9999328896775282
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 378,
+      "bottomRightX": 318,
+      "bottomRightY": 403,
+      "content": "अरण्ये निःशलाके वा न यामिन्यां कदाचन ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9665028586516985,
+        "minimumContentConfidenceScore": 0.8772447378004119,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 410,
+      "bottomRightX": 379,
+      "bottomRightY": 531,
+      "content": "Kings should discuss important questions in confidence with ministers in well guarded places or in conference hall, or in a high place to which they should climb up, or in a forest without thorny bushes; no discussion should be held at night. 105b-106a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986307533106749,
+        "minimumContentConfidenceScore": 0.9436329240086441,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 533,
+      "bottomRightX": 374,
+      "bottomRightY": 563,
+      "content": "शिशुञ्छाखामृगान् पण्डाञ्छुकान् वै सारिकास्तथा ॥१०६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9586939481850665,
+        "minimumContentConfidenceScore": 0.8298357125065837,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 563,
+      "bottomRightX": 318,
+      "bottomRightY": 592,
+      "content": "वर्जयैन्मन्त्रगहे तु मनुष्यान् विकृतांस्तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9332213647132981,
+        "minimumContentConfidenceScore": 0.7731678978421779,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 598,
+      "bottomRightX": 377,
+      "bottomRightY": 672,
+      "content": "Children, monkeys, eunuchs, parrots, sārikās (the bird turdus Salica) and disabled persons should be kept out from the place of secret discussion. 106b-107a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956480377932045,
+        "minimumContentConfidenceScore": 0.9388286242864906,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 674,
+      "bottomRightX": 351,
+      "bottomRightY": 705,
+      "content": "दूषणं मन्त्रभेदेपं नृपाणां यत् तु जायते ॥१०७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.96442627136127,
+        "minimumContentConfidenceScore": 0.8811748506609358,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 705,
+      "bottomRightX": 316,
+      "bottomRightY": 733,
+      "content": "न तच्छनयं समाधातुं दक्षन् पशतेरपि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.846656293495383,
+        "minimumContentConfidenceScore": 0.2746836319864657,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 737,
+      "bottomRightX": 377,
+      "bottomRightY": 809,
+      "content": "The damages caused by the divulgence of secret discussion cannot be remidied even by the hundreds of expert kings. 107b 108a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9878072753958043,
+        "minimumContentConfidenceScore": 0.7460566499270698,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 816,
+      "bottomRightX": 352,
+      "bottomRightY": 846,
+      "content": "दण्डयांस्तु दण्डयेद् दण्डैरदण्डयान् दण्डयेनिहि ॥१०८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8957240657072634,
+        "minimumContentConfidenceScore": 0.6067386812410104,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 846,
+      "bottomRightX": 318,
+      "bottomRightY": 875,
+      "content": "अदण्डयन् नृपो दण्डयानन्दण्डयांश्चापि दण्डयन् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9588437873515009,
+        "minimumContentConfidenceScore": 0.8063028038877309,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 875,
+      "bottomRightX": 352,
+      "bottomRightY": 906,
+      "content": "नृपतिर्वाच्यतां प्राप्य चौरकिल्विषमाप्नुयात् ॥१०९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9782540580613495,
+        "minimumContentConfidenceScore": 0.9430094612653794,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 922,
+      "bottomRightX": 371,
+      "bottomRightY": 949,
+      "content": "1. व्यस्तैश्चैव समस्तैश्च शाप्यस्य व्यपदेशतः M. 2. सखादीनां M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9413783327742102,
+        "minimumContentConfidenceScore": 0.7149400910008377,
+        "blockTypeConfidenceScore": 0.9269811086959406
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 96,
+      "bottomRightX": 726,
+      "bottomRightY": 215,
+      "content": "A king should punish the punishable one (criminal), and not a non-punishable (innocent) one. If a king does not punish a person liable for punishment, and punishes an innocent person he exposes himself to criticism and he is visited by the sin of committing theft. 108b-109",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999188373469134,
+        "minimumContentConfidenceScore": 0.9991360674640982,
+        "blockTypeConfidenceScore": 0.9997142178289415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 215,
+      "bottomRightX": 670,
+      "bottomRightY": 243,
+      "content": "दुर्गं तु समतां कुर्यात् प्राकाराट्टालतोरभैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9568219845803089,
+        "minimumContentConfidenceScore": 0.8504126416508577,
+        "blockTypeConfidenceScore": 0.9998305131175239
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 243,
+      "bottomRightX": 703,
+      "bottomRightY": 270,
+      "content": "भूषितान्नगराद्राजा दूरे दुर्गाश्रयं चरेत् ॥११०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9740791678465948,
+        "minimumContentConfidenceScore": 0.9437506320297518,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 269,
+      "bottomRightX": 726,
+      "bottomRightY": 340,
+      "content": "A king should fortify the forts with ramparts, gets and big buildings; the forts for his shelter should be constructed far away from the city. 110",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997943092488761,
+        "minimumContentConfidenceScore": 0.9982314448110703,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 340,
+      "bottomRightX": 670,
+      "bottomRightY": 370,
+      "content": "दुर्गं वलं नृपाणां तु नित्यं दुर्गं प्रशस्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9739456218650012,
+        "minimumContentConfidenceScore": 0.8032183201174331,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 370,
+      "bottomRightX": 703,
+      "bottomRightY": 398,
+      "content": "शतमेको योधयति दुर्गस्थो यो धनुद्धरः ॥१११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9239004879567788,
+        "minimumContentConfidenceScore": 0.7992714757440893,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 398,
+      "bottomRightX": 670,
+      "bottomRightY": 423,
+      "content": "शतं दशसहस्राणि तस्माद् दुर्गं प्रशस्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9926256211812611,
+        "minimumContentConfidenceScore": 0.9666113258230606,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 420,
+      "bottomRightX": 726,
+      "bottomRightY": 537,
+      "content": "The real strength of a king lies in the forts, hence forts are always praised. An archer can fight one hundred enemies from a fort, one hundred warrior from a fort are able to fight ten thousand invaders. Therefore forts are always praised. 111-112a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998220145948656,
+        "minimumContentConfidenceScore": 0.9968178330031137,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 542,
+      "bottomRightX": 704,
+      "bottomRightY": 573,
+      "content": "जलदुर्गं भूमिदुर्गं वृक्षदुर्गं तथैव च ॥११२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9866054080212295,
+        "minimumContentConfidenceScore": 0.941107643640835,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 573,
+      "bottomRightX": 670,
+      "bottomRightY": 601,
+      "content": "आरण्यं रुदुर्गं च शैलजं परिखोद्भवम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9037884750561963,
+        "minimumContentConfidenceScore": 0.60606375750701,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 600,
+      "bottomRightX": 703,
+      "bottomRightY": 627,
+      "content": "दुर्गं कार्यं नृपतिना यथा दुर्गं स्वदेशतः ॥११३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9777191202487822,
+        "minimumContentConfidenceScore": 0.890618786166209,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 627,
+      "bottomRightX": 667,
+      "bottomRightY": 655,
+      "content": "दुर्गं कुर्वन् पुरं कुर्यात् त्रिकोणं धनुराकृति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9752017182544485,
+        "minimumContentConfidenceScore": 0.8678920741843005,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 655,
+      "bottomRightX": 703,
+      "bottomRightY": 681,
+      "content": "वर्तुलं च चतुष्कोणं नान्यथा नगरं चरेत् ॥११४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9671186597110422,
+        "minimumContentConfidenceScore": 0.8094583631126299,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 679,
+      "bottomRightX": 727,
+      "bottomRightY": 870,
+      "content": "A king should construct the following (six) kinds of forts; jala durga (water fort), bhūmidurga (land fort), vṛkṣa durga (fort made of trees), araṇya durga (forest citadel), maru durga (desert citadel); all forts should be surrounded by branches. After the construction of forts the king should construct his city triangular in shape, or like a bow; it may be square or a round in shape, a city must not be of other shape. 112b-114",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9869156855367117,
+        "minimumContentConfidenceScore": 0.6252461261109795,
+        "blockTypeConfidenceScore": 0.9997852309911813
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 884,
+      "bottomRightX": 730,
+      "bottomRightY": 941,
+      "content": "1. दुर्गं M. 2. सततं M. 3. विशिष्यते M. 4. अरण्यवल...पृ.\n5. परिखोत्तयम् M. 6. ...मशेषतः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9347714835044035,
+        "minimumContentConfidenceScore": 0.6087148405300064,
+        "blockTypeConfidenceScore": 0.9687273196031505
+      },
+      "type": "references"
+    }
+  ]
+}

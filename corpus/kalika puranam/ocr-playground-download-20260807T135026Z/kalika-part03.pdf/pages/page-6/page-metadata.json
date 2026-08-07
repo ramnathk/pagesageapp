@@ -1,0 +1,405 @@
+{
+  "index": 5,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9596609439789573,
+    "minimumPageConfidenceScore": 0.27532153000170534
+  },
+  "blocks": [
+    {
+      "topLeftX": 60,
+      "topLeftY": 35,
+      "bottomRightX": 81,
+      "bottomRightY": 52,
+      "content": "88",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993484691918412,
+        "minimumContentConfidenceScore": 0.9993484691918412,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 641,
+      "topLeftY": 30,
+      "bottomRightX": 742,
+      "bottomRightY": 52,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984481940135349,
+        "minimumContentConfidenceScore": 0.9984481940135349,
+        "blockTypeConfidenceScore": 0.9999990646669562
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 76,
+      "bottomRightX": 386,
+      "bottomRightY": 144,
+      "content": "\"O mother! I am crying like a child, do speak to me please May think I am cruel one, who am surviving you. My spirit within me hurts me like a weapon. 61",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9701861203863669,
+        "minimumContentConfidenceScore": 0.5542212164373277,
+        "blockTypeConfidenceScore": 0.9999632848858607
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 150,
+      "bottomRightX": 312,
+      "bottomRightY": 173,
+      "content": "त्वं किं स्मरसि मे शम्भोविहितस्य कदाचन ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8889232017859927,
+        "minimumContentConfidenceScore": 0.6726833733824031,
+        "blockTypeConfidenceScore": 0.9995704351179441
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 175,
+      "bottomRightX": 341,
+      "bottomRightY": 199,
+      "content": "तेनामर्षे वशं प्राप्ता मातर्मा किन्न भाषसे ॥ ६२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9152262300383174,
+        "minimumContentConfidenceScore": 0.7960351345057802,
+        "blockTypeConfidenceScore": 0.9997264895188203
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 200,
+      "bottomRightX": 386,
+      "bottomRightY": 273,
+      "content": "\"Have you been recollecting some misdeeds of Śambhu towards me which make you angry, and for that reason are you not speaking to me? 62",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918051973629959,
+        "minimumContentConfidenceScore": 0.8367580963403417,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 276,
+      "bottomRightX": 285,
+      "bottomRightY": 302,
+      "content": "तदेव वचनं चक्षुर्मुखं सा नासिका तव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9394028462737847,
+        "minimumContentConfidenceScore": 0.6348522852095358,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 302,
+      "bottomRightX": 343,
+      "bottomRightY": 327,
+      "content": "एतेषां क्व गताः सर्वे विभ्रमा हसितं क्व च ॥ ६३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9295538087833481,
+        "minimumContentConfidenceScore": 0.6783865968759472,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 328,
+      "bottomRightX": 385,
+      "bottomRightY": 398,
+      "content": "\"This is the same face, the same nose, and these are the same eyes of yours, but alas! where has gone the lusture residing there? Where disappears your smile? 63",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979914147658934,
+        "minimumContentConfidenceScore": 0.9625322339076124,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 400,
+      "bottomRightX": 289,
+      "bottomRightY": 425,
+      "content": "ननु ते त्रिभ्रमैर्होनं नेत्रवुग्मं सुनासिकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9403234560327238,
+        "minimumContentConfidenceScore": 0.8628108099954037,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 425,
+      "bottomRightX": 342,
+      "bottomRightY": 449,
+      "content": "स्मितहीनं च वदनं दृष्ट्वा सोढा कथं हरः ॥ ६४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936562812141994,
+        "minimumContentConfidenceScore": 0.9679054380152753,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 449,
+      "bottomRightX": 385,
+      "bottomRightY": 515,
+      "content": "\"I do not know how Hara shall be able to bear the shock on seeing your eyes, with the shapely nose, lustureless, and your face bereft of smile. 64",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966696289918899,
+        "minimumContentConfidenceScore": 0.9069723904139838,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 517,
+      "bottomRightX": 304,
+      "bottomRightY": 541,
+      "content": "का सुधासम्मितं वाक्यं हराश्रमसमागतान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9617377063341508,
+        "minimumContentConfidenceScore": 0.876742984556231,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 541,
+      "bottomRightX": 317,
+      "bottomRightY": 567,
+      "content": "सुनृतं त्वामृते मातर्वविष्यति मुहुर्मुहुः ॥ ६५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987511234252069,
+        "minimumContentConfidenceScore": 0.9649750864986173,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 567,
+      "bottomRightX": 384,
+      "bottomRightY": 633,
+      "content": "\"O mother! when you are no more there, who will treat me with nectar like honey-sweet words when I next visit the hermitage of Hara again? 65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997548559268793,
+        "minimumContentConfidenceScore": 0.9952624055141159,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 637,
+      "bottomRightX": 278,
+      "bottomRightY": 664,
+      "content": "श्रद्धावती वान्धवेषु पत्युभविवशानुगा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9659144442317341,
+        "minimumContentConfidenceScore": 0.9320322402470891,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 665,
+      "bottomRightX": 326,
+      "bottomRightY": 692,
+      "content": "सर्वलक्षणसम्पूर्णा तत्समा का भविष्यति ॥ ६६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968562981194463,
+        "minimumContentConfidenceScore": 0.9893356527292566,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 693,
+      "bottomRightX": 384,
+      "bottomRightY": 781,
+      "content": "\"You are gifted with all the auspicious signs in your body, you have respect to your friends, and act to suit the sentiments of your husband; who is that woman who shall be equal to you in these respects? 66",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999772132981182,
+        "minimumContentConfidenceScore": 0.9997914272527199,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 783,
+      "bottomRightX": 266,
+      "bottomRightY": 810,
+      "content": "त्वदृते देवि देवेशः शोकोपहतचेतनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.980500932409163,
+        "minimumContentConfidenceScore": 0.9517922856160974,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 810,
+      "bottomRightX": 353,
+      "bottomRightY": 836,
+      "content": "दुःखितात्मा निरुत्साहो निश्चेष्टश्च भविष्यति ॥ ६७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9827520375403139,
+        "minimumContentConfidenceScore": 0.9136312944942642,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 836,
+      "bottomRightX": 384,
+      "bottomRightY": 907,
+      "content": "\"O goddess! without thee Śambhu being afflicted by grief will loose his power of reasoning, shall have no inspiration and will be inactive.\" 67",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988126044801747,
+        "minimumContentConfidenceScore": 0.9873503150350315,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 926,
+      "bottomRightX": 148,
+      "bottomRightY": 949,
+      "content": "1. तेनामर्षरसं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9682970380366612,
+        "minimumContentConfidenceScore": 0.9078695545010923,
+        "blockTypeConfidenceScore": 0.8509515418488639
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 491,
+      "topLeftY": 68,
+      "bottomRightX": 634,
+      "bottomRightY": 92,
+      "content": "एवं लपन्ती मृशदुःखिता सतीं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9343846606118875,
+        "minimumContentConfidenceScore": 0.8110636032649137,
+        "blockTypeConfidenceScore": 0.9970602642523854
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 492,
+      "topLeftY": 93,
+      "bottomRightX": 644,
+      "bottomRightY": 116,
+      "content": "मृतां समीक्ष्यातिशयं शुचाहृता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8929831385956287,
+        "minimumContentConfidenceScore": 0.7292798818438598,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 492,
+      "topLeftY": 116,
+      "bottomRightX": 622,
+      "bottomRightY": 138,
+      "content": "पपात भूमौ विजया विरावं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9301138096151538,
+        "minimumContentConfidenceScore": 0.7562175360818489,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 492,
+      "topLeftY": 139,
+      "bottomRightX": 678,
+      "bottomRightY": 163,
+      "content": "वितन्वती चोर्ध्वभूजा प्रवेपती ॥ ६८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9463906941282264,
+        "minimumContentConfidenceScore": 0.8645724085816476,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 164,
+      "bottomRightX": 742,
+      "bottomRightY": 221,
+      "content": "Having observed Sati dead Vijayā afflicted by grief became very sad. Lamenting thus she made a loud wailing and raising her hands up fell on the ground trembling. 68",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9886326831462935,
+        "minimumContentConfidenceScore": 0.6817617436664174,
+        "blockTypeConfidenceScore": 0.9869408061250184
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 492,
+      "topLeftY": 264,
+      "bottomRightX": 681,
+      "bottomRightY": 288,
+      "content": "इति श्रीकाशिकापुराणे सतीदेह-त्यागो नाम",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.960773894873882,
+        "minimumContentConfidenceScore": 0.872448731927845,
+        "blockTypeConfidenceScore": 0.9968702112877205
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 535,
+      "topLeftY": 290,
+      "bottomRightX": 638,
+      "bottomRightY": 312,
+      "content": "षोडशोऽध्यायः ॥ १६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9678007298312251,
+        "minimumContentConfidenceScore": 0.8765831170283122,
+        "blockTypeConfidenceScore": 0.9999423060344126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 317,
+      "bottomRightX": 733,
+      "bottomRightY": 361,
+      "content": "Here ends the sixteenth chapter of the holy Kālikāpurāṇa, named the death of Sati.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997527375650332,
+        "minimumContentConfidenceScore": 0.9726283493807448,
+        "blockTypeConfidenceScore": 0.9945677391987232
+      },
+      "type": "text"
+    }
+  ]
+}

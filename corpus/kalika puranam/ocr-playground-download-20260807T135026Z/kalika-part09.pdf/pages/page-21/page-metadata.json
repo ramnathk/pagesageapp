@@ -1,0 +1,522 @@
+{
+  "index": 20,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1020,
+    "width": 778
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9525331606591749,
+    "minimumPageConfidenceScore": 0.22261149455719847
+  },
+  "blocks": [
+    {
+      "topLeftX": 37,
+      "topLeftY": 27,
+      "bottomRightX": 192,
+      "bottomRightY": 49,
+      "content": "Chapter Eighty Five",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996917089253414,
+        "minimumContentConfidenceScore": 0.9991442142401107,
+        "blockTypeConfidenceScore": 0.9996641735009177
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 676,
+      "topLeftY": 51,
+      "bottomRightX": 706,
+      "bottomRightY": 69,
+      "content": "657",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999738938465109,
+        "minimumContentConfidenceScore": 0.9999738938465109,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 132,
+      "topLeftY": 70,
+      "bottomRightX": 273,
+      "bottomRightY": 102,
+      "content": "# CHAPTER EIGHTY-FIVE",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931411511712215,
+        "minimumContentConfidenceScore": 0.9796639862986929,
+        "blockTypeConfidenceScore": 0.9999067870239174
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 108,
+      "bottomRightX": 260,
+      "bottomRightY": 140,
+      "content": "# पञ्चाशीतितमोभ्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9435922382730251,
+        "minimumContentConfidenceScore": 0.8907780738516249,
+        "blockTypeConfidenceScore": 0.5309626419446131
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 146,
+      "bottomRightX": 278,
+      "bottomRightY": 179,
+      "content": "(Description of good manners)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993476318196548,
+        "minimumContentConfidenceScore": 0.9979490529343629,
+        "blockTypeConfidenceScore": 0.7521738233352913
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 183,
+      "bottomRightX": 237,
+      "bottomRightY": 210,
+      "content": "औष्ये उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7714473131362309,
+        "minimumContentConfidenceScore": 0.5441879220314743,
+        "blockTypeConfidenceScore": 0.6634810507874311
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 213,
+      "bottomRightX": 286,
+      "bottomRightY": 249,
+      "content": "सदाचारेषु राजेन्द्र विशेषाञ् शृणु सम्प्रति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8913817064940975,
+        "minimumContentConfidenceScore": 0.7644830418530612,
+        "blockTypeConfidenceScore": 0.9834227670411393
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 244,
+      "bottomRightX": 320,
+      "bottomRightY": 283,
+      "content": "यानवश्यं नृपः कुर्यात् तान्मतः सकलाञ् शृणु ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9527619523468169,
+        "minimumContentConfidenceScore": 0.8403137934034358,
+        "blockTypeConfidenceScore": 0.9991896763333292
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 278,
+      "bottomRightX": 111,
+      "bottomRightY": 300,
+      "content": "Aurva said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918249409073709,
+        "minimumContentConfidenceScore": 0.9870663130283711,
+        "blockTypeConfidenceScore": 0.572122993793603
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 303,
+      "bottomRightX": 355,
+      "bottomRightY": 376,
+      "content": "O best of kings! now listen to the essence of good manners; you should listen from me to those good manners which kings must follow. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963446970979414,
+        "minimumContentConfidenceScore": 0.9409100965878331,
+        "blockTypeConfidenceScore": 0.9996117669246398
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 384,
+      "bottomRightX": 286,
+      "bottomRightY": 416,
+      "content": "साधवः क्षीणदोपाश्च सच्छब्दः साधुवाचकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9511061190845622,
+        "minimumContentConfidenceScore": 0.8634981821532387,
+        "blockTypeConfidenceScore": 0.9985049697949852
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 411,
+      "bottomRightX": 305,
+      "bottomRightY": 444,
+      "content": "तेषामाचरणं यत् तत् सदाचारः स उच्यते ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9883378648078159,
+        "minimumContentConfidenceScore": 0.9398968966956034,
+        "blockTypeConfidenceScore": 0.9999868871505255
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 444,
+      "bottomRightX": 355,
+      "bottomRightY": 519,
+      "content": "Saints are free from blemishes and the word *sat* also means saintly persons, their conduct is called *sadācāra* (good manners). 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9860552395427836,
+        "minimumContentConfidenceScore": 0.7474385008072568,
+        "blockTypeConfidenceScore": 0.999963523288439
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 522,
+      "bottomRightX": 286,
+      "bottomRightY": 552,
+      "content": "आगमेषु पुराणेषु संहितासु यथोदितान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9816275992543781,
+        "minimumContentConfidenceScore": 0.9563647517456016,
+        "blockTypeConfidenceScore": 0.9999430212054865
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 551,
+      "bottomRightX": 315,
+      "bottomRightY": 582,
+      "content": "समुदिष्टसदाचारान् गृह्णोयात् तान् गृह्यवत् ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8856648848916666,
+        "minimumContentConfidenceScore": 0.7350310253904406,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 585,
+      "bottomRightX": 355,
+      "bottomRightY": 659,
+      "content": "The good manners which are stated in *āgamas*, *purāṇas*, *sambhitas* (codified texts) should be specially followed by kings like a common householder. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.974699757808246,
+        "minimumContentConfidenceScore": 0.5126457406376432,
+        "blockTypeConfidenceScore": 0.9999678145263777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 665,
+      "bottomRightX": 284,
+      "bottomRightY": 695,
+      "content": "ऋषीन् यजेद् वेदपाठैर्देवान् होमैः प्रपूजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9274549691074666,
+        "minimumContentConfidenceScore": 0.8393012273913777,
+        "blockTypeConfidenceScore": 0.9999705561718785
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 694,
+      "bottomRightX": 307,
+      "bottomRightY": 724,
+      "content": "श्राद्धैः पितृस्तर्पयेत् तु भूतानि वलिभिस्तथा ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9361810695268881,
+        "minimumContentConfidenceScore": 0.828389976338562,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 728,
+      "bottomRightX": 355,
+      "bottomRightY": 804,
+      "content": "Kings should always serve sages by reciting the *Vedas*, gods by offering oblations to the fire, ancestors by performing *śrāddhas* and the *bhūtas* (creatures by *bali* (food). 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9872684735609748,
+        "minimumContentConfidenceScore": 0.8523071038353301,
+        "blockTypeConfidenceScore": 0.9999904633477849
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 804,
+      "bottomRightX": 284,
+      "bottomRightY": 832,
+      "content": "मैत्रं प्रसाधनं स्नानं दन्तधावनमञ्जनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705280181256827,
+        "minimumContentConfidenceScore": 0.9359496279844223,
+        "blockTypeConfidenceScore": 0.999906310274972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 832,
+      "bottomRightX": 304,
+      "bottomRightY": 862,
+      "content": "सर्वं गृह्यवत् कुर्यान्निषेकाद्यं विधिं तथा ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.965576554526227,
+        "minimumContentConfidenceScore": 0.8736476035284679,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 867,
+      "bottomRightX": 355,
+      "bottomRightY": 942,
+      "content": "A king like a common house holder is to attend to the call of nature, he should apply items of toilet, take bath, brush his teeth, apply collyrium to his eyes, and he should",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960200597117829,
+        "minimumContentConfidenceScore": 0.9314565184705431,
+        "blockTypeConfidenceScore": 0.9999821189265068
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 85,
+      "bottomRightX": 709,
+      "bottomRightY": 131,
+      "content": "also observe the *saṃskāras* (rites) beginning with *niṣeka* (discharging semen to the womb of his wife). 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942190814262885,
+        "minimumContentConfidenceScore": 0.9161296519817541,
+        "blockTypeConfidenceScore": 0.9999333664464221
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 131,
+      "bottomRightX": 639,
+      "bottomRightY": 158,
+      "content": "पदकर्मसु नियुञ्जीत राजा विप्रान् समन्ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9154315839059852,
+        "minimumContentConfidenceScore": 0.6232511720401691,
+        "blockTypeConfidenceScore": 0.9998297981142137
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 158,
+      "bottomRightX": 665,
+      "bottomRightY": 186,
+      "content": "तथैव क्षत्रियादींश्च स्वे स्वे धर्मं नियोजयेत् ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8786243330603296,
+        "minimumContentConfidenceScore": 0.39746954825871295,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 186,
+      "bottomRightX": 709,
+      "bottomRightY": 253,
+      "content": "A king should always employ *brāhmaṇas* in *ṣatkarma* (six kinds of duties) the *kṣatriyas* and others in their respective duties. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9858725208175763,
+        "minimumContentConfidenceScore": 0.8361769316427577,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 255,
+      "bottomRightX": 637,
+      "bottomRightY": 284,
+      "content": "यः स्वधर्मं परित्यज्य परधर्मं समाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974396067429713,
+        "minimumContentConfidenceScore": 0.9937419583628823,
+        "blockTypeConfidenceScore": 0.9998404042309772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 283,
+      "bottomRightX": 657,
+      "bottomRightY": 310,
+      "content": "तं शतेन नृपो दण्डं पुनस्तस्मिन् नियोजयेत् ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9928017022829299,
+        "minimumContentConfidenceScore": 0.9649476913298661,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 309,
+      "bottomRightX": 706,
+      "bottomRightY": 380,
+      "content": "Whoever gives up his own duties and follows other's a king should punish him with the fine of one hundred (gold coins) and force him to follow his own duties again. 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975725967103476,
+        "minimumContentConfidenceScore": 0.9264382150248319,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 384,
+      "bottomRightX": 639,
+      "bottomRightY": 411,
+      "content": "सावत्सरेषु कृत्येषु विशिष्येतान् समाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9156687546929232,
+        "minimumContentConfidenceScore": 0.694297965113143,
+        "blockTypeConfidenceScore": 0.9999744898630243
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 411,
+      "bottomRightX": 685,
+      "bottomRightY": 439,
+      "content": "अवश्यं पाथिवो राजन् तान् विशेषाञ् शृणुष्व मे ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9608058826683323,
+        "minimumContentConfidenceScore": 0.8410721796433965,
+        "blockTypeConfidenceScore": 0.9998939149840284
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 442,
+      "bottomRightX": 705,
+      "bottomRightY": 512,
+      "content": "O king the annual ceremonies all the year round which kings should celebrate, listen to the special ones of them, from me. 8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998867262766484,
+        "minimumContentConfidenceScore": 0.9991363599373447,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 514,
+      "bottomRightX": 637,
+      "bottomRightY": 542,
+      "content": "शरत्काले महाष्टम्यां दुर्गायाः परिपूजनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9633649009402054,
+        "minimumContentConfidenceScore": 0.9131543260699586,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 541,
+      "bottomRightX": 656,
+      "bottomRightY": 569,
+      "content": "नीराजनं दशम्यां तु कुर्याद् वै बलवृद्धये ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9750636882569356,
+        "minimumContentConfidenceScore": 0.8523219762370069,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 571,
+      "bottomRightX": 705,
+      "bottomRightY": 665,
+      "content": "On the great eighth day of the moon in autumn the goddess Durgā is to be worshipped and with a view to getting his strength increased the kings should celebrate the ceremony of lustre on the tenth day of the moon (in the autumn). 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961414885363243,
+        "minimumContentConfidenceScore": 0.898994623788606,
+        "blockTypeConfidenceScore": 0.9999768739326302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 667,
+      "bottomRightX": 639,
+      "bottomRightY": 696,
+      "content": "पौषे माधि तृतीयायां कुर्यात् पुष्याभिषेचनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8484593360871836,
+        "minimumContentConfidenceScore": 0.41751893750970237,
+        "blockTypeConfidenceScore": 0.9999797348316635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 696,
+      "bottomRightX": 669,
+      "bottomRightY": 729,
+      "content": "पूजयित्वा श्रियं देवीं पञ्जम्यां नृपतिश्चरेत् ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9517951838808276,
+        "minimumContentConfidenceScore": 0.8090029542889203,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 758,
+      "bottomRightX": 706,
+      "bottomRightY": 878,
+      "content": "*Ṣatkarma*—six kinds of duties to be performed by a *brāhmaṇa* are : (1) *adhyana* (study of the *Vedas* etc.), *adhyāpana* (teaching the *Vedas* etc.), *yājana* (performing sacrifices), *yājana* (performing sacrifices etc. for others), *dāna* (giving gift, charity), and *pratigaha* (accepting gifts).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9866877056544601,
+        "minimumContentConfidenceScore": 0.8796387362463884,
+        "blockTypeConfidenceScore": 0.617159647342851
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 884,
+      "bottomRightX": 709,
+      "bottomRightY": 942,
+      "content": "1. कर्मणि योजयेत् M. * मुद्रिते बधिकः । 2. अरण्यं पाथिवान् राजन् M. 3. श्रीपंचम्यां V. 4. नृपश्चरेत् V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9117864517308009,
+        "minimumContentConfidenceScore": 0.5085443060528749,
+        "blockTypeConfidenceScore": 0.5074501061470197
+      },
+      "type": "references"
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "index": 35,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 786
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9553633913390973,
+    "minimumPageConfidenceScore": 0.29048386488989897
+  },
+  "blocks": [
+    {
+      "topLeftX": 22,
+      "topLeftY": 30,
+      "bottomRightX": 120,
+      "bottomRightY": 51,
+      "content": "Chapter Five",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999793774697971,
+        "minimumContentConfidenceScore": 0.999963523288439,
+        "blockTypeConfidenceScore": 0.9998232712618987
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 673,
+      "topLeftY": 31,
+      "bottomRightX": 693,
+      "bottomRightY": 47,
+      "content": "21",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999586360869611,
+        "minimumContentConfidenceScore": 0.9999586360869611,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 37,
+      "topLeftY": 69,
+      "bottomRightX": 341,
+      "bottomRightY": 133,
+      "content": "O Dakṣa ! you also worship her, the embodiment of the universe, so that she will take her birth as your daughter and becomes the consort of Hara. 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9791916600278676,
+        "minimumContentConfidenceScore": 0.6713466511517928,
+        "blockTypeConfidenceScore": 0.9998982056286041
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 143,
+      "topLeftY": 145,
+      "bottomRightX": 233,
+      "bottomRightY": 171,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8346564549257662,
+        "minimumContentConfidenceScore": 0.5312087292600534,
+        "blockTypeConfidenceScore": 0.9875052206296745
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 182,
+      "bottomRightX": 291,
+      "bottomRightY": 206,
+      "content": "एवं वचनमाकर्ण्य ब्रह्मणः परमात्मनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.958803490895088,
+        "minimumContentConfidenceScore": 0.8456993509949539,
+        "blockTypeConfidenceScore": 0.9987109847699175
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 208,
+      "bottomRightX": 312,
+      "bottomRightY": 233,
+      "content": "उवाच दक्षः स्रष्टारं मरीच्यादिभिरिरितः ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9334974278802681,
+        "minimumContentConfidenceScore": 0.7946377939946607,
+        "blockTypeConfidenceScore": 0.9999201361521574
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 243,
+      "bottomRightX": 132,
+      "bottomRightY": 263,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9584307367451558,
+        "minimumContentConfidenceScore": 0.8989136601598142,
+        "blockTypeConfidenceScore": 0.9452693985715114
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 264,
+      "bottomRightX": 343,
+      "bottomRightY": 332,
+      "content": "Dakṣa having heard Brahmā, the Supreme being, saying thus at the instance of Marīcī and others said to the Creator (Brahmā). 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940024802880966,
+        "minimumContentConfidenceScore": 0.8800350133519553,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 347,
+      "bottomRightX": 208,
+      "bottomRightY": 369,
+      "content": "# दक्ष उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997417692320267,
+        "minimumContentConfidenceScore": 0.9995013578763287,
+        "blockTypeConfidenceScore": 0.9998359949138526
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 380,
+      "bottomRightX": 294,
+      "bottomRightY": 407,
+      "content": "यथात्य भगवंतस्य त्वं लोकेश जगद्धितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.835422950491305,
+        "minimumContentConfidenceScore": 0.6134672558715791,
+        "blockTypeConfidenceScore": 0.9999886752461923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 408,
+      "bottomRightX": 316,
+      "bottomRightY": 434,
+      "content": "तत् करिष्यामहे सम्यग् यथा स्यात्तन्मनोहरा ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9602855227040611,
+        "minimumContentConfidenceScore": 0.8968736334378002,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 435,
+      "bottomRightX": 302,
+      "bottomRightY": 461,
+      "content": "तथा तथा भविष्यामि यथा मम सुता स्वयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9048011022460174,
+        "minimumContentConfidenceScore": 0.5836613604111739,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 462,
+      "bottomRightX": 330,
+      "bottomRightY": 490,
+      "content": "विष्णुमाया भवेत् पत्नी भूत्वा शम्भोर्महात्मनः ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987841118357152,
+        "minimumContentConfidenceScore": 0.9474918533143382,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 41,
+      "topLeftY": 502,
+      "bottomRightX": 104,
+      "bottomRightY": 520,
+      "content": "Dakṣa said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998275802543913,
+        "minimumContentConfidenceScore": 0.9996466693492839,
+        "blockTypeConfidenceScore": 0.9999783043793048
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 520,
+      "bottomRightX": 345,
+      "bottomRightY": 614,
+      "content": "O Lord of the people ! what you have spoken is perfectly right and beneficial to the world. I shall do, as you have instructed me, so that Viṣṇumāyā herself is born as my daughter and becomes the consort of Sambhu. 7-8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9925610771181306,
+        "minimumContentConfidenceScore": 0.7351576137441923,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 626,
+      "bottomRightX": 239,
+      "bottomRightY": 651,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999465931123175,
+        "minimumContentConfidenceScore": 0.999874110808577,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 658,
+      "bottomRightX": 286,
+      "bottomRightY": 685,
+      "content": "एवमेवेति तैरुक्तं मरीचिप्रमुर्खस्तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9270725132379687,
+        "minimumContentConfidenceScore": 0.7625799739499811,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 685,
+      "bottomRightX": 312,
+      "bottomRightY": 714,
+      "content": "यष्टुं दक्षः समारेभे महामायां जगन्मयीम् ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9251690310739771,
+        "minimumContentConfidenceScore": 0.7796207026990687,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 724,
+      "bottomRightX": 139,
+      "bottomRightY": 745,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997857202540276,
+        "minimumContentConfidenceScore": 0.9994196227731463,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 745,
+      "bottomRightX": 346,
+      "bottomRightY": 814,
+      "content": "Then Marīcī and other sages said : \"Yes, right.\" Dakṣa on his part started propitiating Mahāmāyā, the source of the universe. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963954071236153,
+        "minimumContentConfidenceScore": 0.9476703127623867,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 816,
+      "bottomRightX": 299,
+      "bottomRightY": 842,
+      "content": "क्षीरोदोत्तरतीरस्थस्तां कृत्वा हृदयस्थिताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9455850443455178,
+        "minimumContentConfidenceScore": 0.8544595297701549,
+        "blockTypeConfidenceScore": 0.9999224007757245
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 842,
+      "bottomRightX": 327,
+      "bottomRightY": 871,
+      "content": "तपस्तप्तुं समारेभे द्रष्टुं प्रत्यक्षतोऽम्बिकाम् ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9480319242667548,
+        "minimumContentConfidenceScore": 0.7673209874465673,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 41,
+      "topLeftY": 892,
+      "bottomRightX": 120,
+      "bottomRightY": 915,
+      "content": "1. यतिष्यामि V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940914428223939,
+        "minimumContentConfidenceScore": 0.9839300392551191,
+        "blockTypeConfidenceScore": 0.7107429817465034
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 41,
+      "topLeftY": 918,
+      "bottomRightX": 121,
+      "bottomRightY": 942,
+      "content": "2. विष्णुमायां M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992024421796851,
+        "minimumContentConfidenceScore": 0.9977139863754577,
+        "blockTypeConfidenceScore": 0.9999593512842658
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 382,
+      "topLeftY": 74,
+      "bottomRightX": 684,
+      "bottomRightY": 161,
+      "content": "Dakṣa having taken his seat on the north bank of the milky ocean (kṣiroda) fixed his mind on Ambikā in meditation and with the desire to have the direct perception of hers commenced penance. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943349754269022,
+        "minimumContentConfidenceScore": 0.8624371181219174,
+        "blockTypeConfidenceScore": 0.9999395645427589
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 161,
+      "bottomRightX": 629,
+      "bottomRightY": 185,
+      "content": "दिव्यवर्षेण दक्षोऽपि सहस्राणां लयः समाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9464360583345424,
+        "minimumContentConfidenceScore": 0.8607642599301756,
+        "blockTypeConfidenceScore": 0.9991179147351807
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 186,
+      "bottomRightX": 652,
+      "bottomRightY": 212,
+      "content": "तपश्चचार नियतः संयतात्मा दृढव्रतः ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9824454509119717,
+        "minimumContentConfidenceScore": 0.9658258051606523,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 385,
+      "topLeftY": 212,
+      "bottomRightX": 685,
+      "bottomRightY": 256,
+      "content": "Self-controlled Dakṣa with a firm determination practised austerity for three thousand years following strict discipline. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930855427396048,
+        "minimumContentConfidenceScore": 0.8900378333824717,
+        "blockTypeConfidenceScore": 0.9999847414437658
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 257,
+      "bottomRightX": 634,
+      "bottomRightY": 281,
+      "content": "मास्ताशी निराहारो जलाहारो च पर्णभुक् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9276648433863377,
+        "minimumContentConfidenceScore": 0.7341951206404647,
+        "blockTypeConfidenceScore": 0.9999785427891018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 281,
+      "bottomRightX": 654,
+      "bottomRightY": 307,
+      "content": "एवं निनाय तत्कालं चिन्तयन्तां जगन्मयीम् ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9597383691049127,
+        "minimumContentConfidenceScore": 0.7884611895407454,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 386,
+      "topLeftY": 307,
+      "bottomRightX": 688,
+      "bottomRightY": 370,
+      "content": "He passed the time without food or by taking only water or wind or the old leaves of the tree and concentrated his mind in the meditation upon Ambikā, the source of the universe. 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999412744568748,
+        "minimumContentConfidenceScore": 0.9986597405432736,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 370,
+      "bottomRightX": 639,
+      "bottomRightY": 396,
+      "content": "गते दक्षे तपः कर्तुं ब्रह्मा सर्वजगत्पतिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9770597925383041,
+        "minimumContentConfidenceScore": 0.9194677838005598,
+        "blockTypeConfidenceScore": 0.9999765163221908
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 397,
+      "bottomRightX": 655,
+      "bottomRightY": 421,
+      "content": "जगाम मन्दराभ्यासं पुण्यात्पुण्यतरं वरम् ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9301881323730561,
+        "minimumContentConfidenceScore": 0.7458629308928617,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 421,
+      "bottomRightX": 659,
+      "bottomRightY": 446,
+      "content": "तत्र गत्वा जगदात्रीं विष्णुमायां जगन्मयीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9899882055113006,
+        "minimumContentConfidenceScore": 0.9474598760573673,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 446,
+      "bottomRightX": 655,
+      "bottomRightY": 471,
+      "content": "तुष्टाव वाग्भिरध्याभिरेकतानं शतं समाः ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8783612805834675,
+        "minimumContentConfidenceScore": 0.6560882754213027,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 390,
+      "topLeftY": 471,
+      "bottomRightX": 692,
+      "bottomRightY": 577,
+      "content": "Dakṣa having gone for practising penance, Brahmā, the lord of the universe went to Mandara mountain, the holiest of the holy ones. There he propitiated Viṣṇumāyā, the protectress of the world, the source of the world, for one hundred years without a break with meaningful prayers. 13-14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995220306668741,
+        "minimumContentConfidenceScore": 0.9836246172363408,
+        "blockTypeConfidenceScore": 0.9999831917733143
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 514,
+      "topLeftY": 583,
+      "bottomRightX": 564,
+      "bottomRightY": 607,
+      "content": "# ब्रह्मोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989578191050708,
+        "minimumContentConfidenceScore": 0.9984987894978749,
+        "blockTypeConfidenceScore": 0.9999672185211188
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 611,
+      "bottomRightX": 666,
+      "bottomRightY": 639,
+      "content": "विद्याविद्याल्मिकां शुद्धां निरालम्बां निराकुलाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8192039224030359,
+        "minimumContentConfidenceScore": 0.4938410726883676,
+        "blockTypeConfidenceScore": 0.9999566097022262
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 639,
+      "bottomRightX": 673,
+      "bottomRightY": 664,
+      "content": "स्तौमि देवीं जगदात्रीं स्थूलाणीयः स्वरूपिणीम् ॥१५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9039161155167239,
+        "minimumContentConfidenceScore": 0.7395342518607759,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 664,
+      "bottomRightX": 645,
+      "bottomRightY": 688,
+      "content": "यस्या उदेति च जगत्प्रधानाख्यं जगत्परम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.911088321070613,
+        "minimumContentConfidenceScore": 0.6267749555651778,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 688,
+      "bottomRightX": 699,
+      "bottomRightY": 715,
+      "content": "यस्यास्तदंशभूतां त्वां स्तौमि निद्रां सनातनीम् ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9593804784849372,
+        "minimumContentConfidenceScore": 0.838760988910245,
+        "blockTypeConfidenceScore": 0.9999778275635193
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 729,
+      "bottomRightX": 444,
+      "bottomRightY": 749,
+      "content": "1. भयं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9164465253576785,
+        "minimumContentConfidenceScore": 0.749965613825511,
+        "blockTypeConfidenceScore": 0.987412230048358
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 754,
+      "bottomRightX": 446,
+      "bottomRightY": 777,
+      "content": "2. स्तु M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7754742985122919,
+        "minimumContentConfidenceScore": 0.5272732601969268,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 778,
+      "bottomRightX": 505,
+      "bottomRightY": 801,
+      "content": "3. पुण्यं पुण्यकरं बहु M.B.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9401653766540792,
+        "minimumContentConfidenceScore": 0.8846176065641641,
+        "blockTypeConfidenceScore": 0.9999729402230112
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 802,
+      "bottomRightX": 639,
+      "bottomRightY": 826,
+      "content": "4. वाग्भिरध्याभिरेकतां स तन्मनाः M. वाग्भिरध्याभिरेक V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9816421961577494,
+        "minimumContentConfidenceScore": 0.9367888314673309,
+        "blockTypeConfidenceScore": 0.9998935574378137
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 831,
+      "bottomRightX": 468,
+      "bottomRightY": 852,
+      "content": "5. निरर्थतां M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9262787097298953,
+        "minimumContentConfidenceScore": 0.7788614408949286,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 857,
+      "bottomRightX": 460,
+      "bottomRightY": 878,
+      "content": "6. यस्मात् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990829121700814,
+        "minimumContentConfidenceScore": 0.9973080798273544,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 883,
+      "bottomRightX": 474,
+      "bottomRightY": 903,
+      "content": "7. जगदम्बवम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9269927593281672,
+        "minimumContentConfidenceScore": 0.7810868050222961,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 906,
+      "bottomRightX": 602,
+      "bottomRightY": 930,
+      "content": "8. तस्मादङ्गभूतां M. तस्मात् तदङ्गभूतं तां V. B.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9661208018916322,
+        "minimumContentConfidenceScore": 0.7711038191712041,
+        "blockTypeConfidenceScore": 0.999958755287689
+      },
+      "type": "references"
+    }
+  ]
+}

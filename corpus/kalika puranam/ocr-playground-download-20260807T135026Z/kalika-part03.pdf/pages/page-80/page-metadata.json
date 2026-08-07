@@ -1,0 +1,522 @@
+{
+  "index": 79,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1023,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9510062932786275,
+    "minimumPageConfidenceScore": 0.11229202645375087
+  },
+  "blocks": [
+    {
+      "topLeftX": 70,
+      "topLeftY": 73,
+      "bottomRightX": 100,
+      "bottomRightY": 93,
+      "content": "162",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934014881892117,
+        "minimumContentConfidenceScore": 0.9934014881892117,
+        "blockTypeConfidenceScore": 0.9999995048233361
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 645,
+      "topLeftY": 67,
+      "bottomRightX": 745,
+      "bottomRightY": 92,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9048732908545791,
+        "minimumContentConfidenceScore": 0.9048732908545791,
+        "blockTypeConfidenceScore": 0.9999949382306822
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 134,
+      "topLeftY": 119,
+      "bottomRightX": 370,
+      "bottomRightY": 196,
+      "content": "त्वं माता सर्वजगतां त्वं त्रयो कामरूपिणी ।\nत्वं हि निद्रास्वरूपेण प्राचिनो निर्जरादयः ।\nये स्वर्गाद्योक्तः सर्वान् सुखयन्ती प्रमोहसि ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9114741678742907,
+        "minimumContentConfidenceScore": 0.6508205694018908,
+        "blockTypeConfidenceScore": 0.9984401990013191
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 200,
+      "bottomRightX": 402,
+      "bottomRightY": 291,
+      "content": "Thou art the means of living (*vārtā*) of all the people, the three Vedas the one who assumes shape at will. Thou enchanteth the gods and the other denizens in the form of Yoganidrā, and they under thy spell remain sleeping. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9856694473120327,
+        "minimumContentConfidenceScore": 0.7053115147055407,
+        "blockTypeConfidenceScore": 0.9999060719005844
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 288,
+      "bottomRightX": 357,
+      "bottomRightY": 314,
+      "content": "त्वं लक्ष्मीः पुण्यकर्त्रीणां पापिनां त्वं हि यातना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.984260337784087,
+        "minimumContentConfidenceScore": 0.9026487180889642,
+        "blockTypeConfidenceScore": 0.9990245092397523
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 314,
+      "bottomRightX": 371,
+      "bottomRightY": 342,
+      "content": "तथा नीतिभूतां श्रीश्च सुखदानेक्षिकी धृतिः ॥१९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9152738764719354,
+        "minimumContentConfidenceScore": 0.6549974926679032,
+        "blockTypeConfidenceScore": 0.9998809241038948
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 339,
+      "bottomRightX": 401,
+      "bottomRightY": 408,
+      "content": "Thou art the happiness to the virtuous, the pain to the sinners, splendid wealth to the moralists and everlasting patience. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996171295219521,
+        "minimumContentConfidenceScore": 0.9974641894058524,
+        "blockTypeConfidenceScore": 0.9999886752461923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 404,
+      "bottomRightX": 350,
+      "bottomRightY": 432,
+      "content": "त्वं शान्तिः सर्वजगतां त्वं कान्तिश्चन्द्रगोचरा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993651007482402,
+        "minimumContentConfidenceScore": 0.9661814682561086,
+        "blockTypeConfidenceScore": 0.9999877215940446
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 431,
+      "bottomRightX": 384,
+      "bottomRightY": 458,
+      "content": "त्वं धात्री सर्वभूतानां लक्ष्मीस्त्वं विष्णुमोहिनी ॥२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9670840672499722,
+        "minimumContentConfidenceScore": 0.8985607377127817,
+        "blockTypeConfidenceScore": 0.9999907017622996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 457,
+      "bottomRightX": 401,
+      "bottomRightY": 528,
+      "content": "Thou art the peace of the entire world, the splendour of the moon, the preserver of the creatures, Lakṣmī, the enchantress of Viṣṇu. 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9874813104580221,
+        "minimumContentConfidenceScore": 0.8364812435542519,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 526,
+      "bottomRightX": 347,
+      "bottomRightY": 553,
+      "content": "त्वं तत्त्वरूपा भूतानां पञ्चानामपि सारकृत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9585923848617627,
+        "minimumContentConfidenceScore": 0.7969526784747584,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 552,
+      "bottomRightX": 375,
+      "bottomRightY": 579,
+      "content": "त्वं त्रिलोकी महामाया त्वं नीतिमोहकारिणी ॥२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987180400338053,
+        "minimumContentConfidenceScore": 0.9519235954542538,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 578,
+      "bottomRightX": 398,
+      "bottomRightY": 649,
+      "content": "Thou art the essence of all entities and that the five gross elements, the combination of the three worlds, Mahāmāyā, the leading enchantress. 21",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990678967369585,
+        "minimumContentConfidenceScore": 0.9811582166202195,
+        "blockTypeConfidenceScore": 0.9999904633477849
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 134,
+      "topLeftY": 649,
+      "bottomRightX": 314,
+      "bottomRightY": 676,
+      "content": "संसारचक्रे ध्वारोप्य सर्वभूतं गहेरवटः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8492891014054031,
+        "minimumContentConfidenceScore": 0.5655978583625844,
+        "blockTypeConfidenceScore": 0.9993183494141861
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 134,
+      "topLeftY": 676,
+      "bottomRightX": 371,
+      "bottomRightY": 702,
+      "content": "भ्रामयन्तस्ति च यथा सा त्वं माया महेश्वरि ॥२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9575490643117482,
+        "minimumContentConfidenceScore": 0.8367206900645842,
+        "blockTypeConfidenceScore": 0.9999873639751784
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 702,
+      "bottomRightX": 398,
+      "bottomRightY": 774,
+      "content": "Thou art that Māyā, under whose influence Mahesvara makes the living beings going on the cyclic order after he puts them on the circle of the world (birth and death). 22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9874560204081674,
+        "minimumContentConfidenceScore": 0.6226273224760079,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 134,
+      "topLeftY": 774,
+      "bottomRightX": 334,
+      "bottomRightY": 800,
+      "content": "जयन्ती जययुक्तानां द्वीविद्या नीतिरुत्तमा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8951958748958558,
+        "minimumContentConfidenceScore": 0.6903642140668099,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 134,
+      "topLeftY": 800,
+      "bottomRightX": 375,
+      "bottomRightY": 826,
+      "content": "गीतिस्त्वं सामवेदस्य ग्रन्थिस्त्वं यजुषां हृतिः ॥२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9620560484011639,
+        "minimumContentConfidenceScore": 0.915481318218167,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 832,
+      "bottomRightX": 403,
+      "bottomRightY": 897,
+      "content": "Thou art the victory for those crowned with victory. *Hri* (prudence), *vidyā* (knowledge), the right path, the song of the *Sāma Veda* and the prose of the *Yajus* and oblation. 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987806024789611,
+        "minimumContentConfidenceScore": 0.7574837366804534,
+        "blockTypeConfidenceScore": 0.9999142958679805
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 906,
+      "bottomRightX": 159,
+      "bottomRightY": 927,
+      "content": "1. वार्ता V. B.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9033861389623203,
+        "minimumContentConfidenceScore": 0.622266323519319,
+        "blockTypeConfidenceScore": 0.8431775303559411
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 933,
+      "bottomRightX": 159,
+      "bottomRightY": 955,
+      "content": "2. सुखयन्ती V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8886391394957783,
+        "minimumContentConfidenceScore": 0.6666859799153219,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 961,
+      "bottomRightX": 146,
+      "bottomRightY": 981,
+      "content": "3. हृतिः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9736232655355322,
+        "minimumContentConfidenceScore": 0.9214018320464323,
+        "blockTypeConfidenceScore": 0.9998091823398811
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 510,
+      "topLeftY": 115,
+      "bottomRightX": 684,
+      "bottomRightY": 220,
+      "content": "समस्तगीवर्णगणस्य शक्ति-\nस्तमोमयी सत्त्वगुणकदृश्या ।\nरजःप्रपञ्चानुभवैककारिणी\nया न स्तुता भव्यकरीहं सास्तु ॥२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9287383951214483,
+        "minimumContentConfidenceScore": 0.6520289525977341,
+        "blockTypeConfidenceScore": 0.9993491835164647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 222,
+      "bottomRightX": 745,
+      "bottomRightY": 333,
+      "content": "We pray that Goddess, who exists in the form of the pitch darkness and can be perceived with the help of *sattvaguna* (pure attribute) and causes the world to be manifested by the *rajaguna* (the attribute of light); let her be pleased with us. 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9947939352389137,
+        "minimumContentConfidenceScore": 0.8577071492864613,
+        "blockTypeConfidenceScore": 0.9981673034473322
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 510,
+      "topLeftY": 333,
+      "bottomRightX": 651,
+      "bottomRightY": 359,
+      "content": "संसारसागरकरालतरङ्गदुःख-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8677133038837779,
+        "minimumContentConfidenceScore": 0.8677133038837779,
+        "blockTypeConfidenceScore": 0.9993709708954449
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 510,
+      "topLeftY": 359,
+      "bottomRightX": 675,
+      "bottomRightY": 385,
+      "content": "निस्तारकारितरणिश्चिरितिहीना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9392022254551204,
+        "minimumContentConfidenceScore": 0.8787634995321796,
+        "blockTypeConfidenceScore": 0.9999719866022398
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 510,
+      "topLeftY": 385,
+      "bottomRightX": 662,
+      "bottomRightY": 410,
+      "content": "याष्टाङ्गरूपपरपावनकेलिनीत-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7173415647101753,
+        "minimumContentConfidenceScore": 0.7173415647101753,
+        "blockTypeConfidenceScore": 0.9999437363807097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 510,
+      "topLeftY": 410,
+      "bottomRightX": 714,
+      "bottomRightY": 436,
+      "content": "विशेषकारिणी गिरौ प्रणनाम तां वै ॥२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8865687559583145,
+        "minimumContentConfidenceScore": 0.48347940284810476,
+        "blockTypeConfidenceScore": 0.9999623312833917
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 442,
+      "bottomRightX": 747,
+      "bottomRightY": 578,
+      "content": "Thou art the consciousness without impediment, thou doth act as the boat fitted with big oars to save the suffering people from the terrible sea with big waves, in the form of the world, and effect quick delivery or doth save the people with the eight-phased melody of *Yoga* (acting as the boat of deliverance). 25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992575879842154,
+        "minimumContentConfidenceScore": 0.986825020785392,
+        "blockTypeConfidenceScore": 0.9999704369697439
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 510,
+      "topLeftY": 578,
+      "bottomRightX": 671,
+      "bottomRightY": 603,
+      "content": "नासाक्षिकवत्रभुजवक्षसि गानसे च",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8137911081624125,
+        "minimumContentConfidenceScore": 0.5691788305463634,
+        "blockTypeConfidenceScore": 0.9999883176260755
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 510,
+      "topLeftY": 603,
+      "bottomRightX": 695,
+      "bottomRightY": 629,
+      "content": "धृत्वा सुखानि विदधाति सदैव जन्तोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9001884254254832,
+        "minimumContentConfidenceScore": 0.6435637118015373,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 510,
+      "topLeftY": 629,
+      "bottomRightX": 678,
+      "bottomRightY": 654,
+      "content": "निद्रं ति याति सुभगा जगतीभवानां",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9010122673135518,
+        "minimumContentConfidenceScore": 0.7071589251117543,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 510,
+      "topLeftY": 654,
+      "bottomRightX": 710,
+      "bottomRightY": 681,
+      "content": "सा नः प्रसीदतु धृतिस्मृतिवृत्तिरूपा ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9868990695526014,
+        "minimumContentConfidenceScore": 0.9670495874639472,
+        "blockTypeConfidenceScore": 0.9999152493809891
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 685,
+      "bottomRightX": 748,
+      "bottomRightY": 803,
+      "content": "Let that Goddess be pleased with us who is Dhṛti (patience), Smṛti (recollection) and Vṛtti (occurrence), and also known as the most pleasant Nidrā (sleep) to all the people, who gives pleasure to them by residing in their noses, eyes, arms, chests and minds. 26",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966418481215084,
+        "minimumContentConfidenceScore": 0.9159735993758918,
+        "blockTypeConfidenceScore": 0.9994709907767733
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 798,
+      "bottomRightX": 707,
+      "bottomRightY": 826,
+      "content": "सृष्टिस्थित्यन्तरूपा या सृष्टिस्थित्यन्तकारिणी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9922448518160074,
+        "minimumContentConfidenceScore": 0.9744894622775032,
+        "blockTypeConfidenceScore": 0.9998281297460464
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 826,
+      "bottomRightX": 728,
+      "bottomRightY": 853,
+      "content": "सृष्टिस्थित्यन्तशक्तिर्य्या सा माया नः प्रसीदतु ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9516126618687655,
+        "minimumContentConfidenceScore": 0.7143916628013863,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 852,
+      "bottomRightX": 750,
+      "bottomRightY": 901,
+      "content": "Let that Māyā be pleased with us, who is the force behind the creation, preservation and destruction, who exists",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997122152383693,
+        "minimumContentConfidenceScore": 0.9969831204173345,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 938,
+      "bottomRightX": 528,
+      "bottomRightY": 961,
+      "content": "1. केनिपात IV.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6988252777848375,
+        "minimumContentConfidenceScore": 0.19001566246016174,
+        "blockTypeConfidenceScore": 0.9902322582998501
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 965,
+      "bottomRightX": 535,
+      "bottomRightY": 987,
+      "content": "2. विशेषवेगिनी M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9406885901588988,
+        "minimumContentConfidenceScore": 0.8231710554238747,
+        "blockTypeConfidenceScore": 0.9995370863062278
+      },
+      "type": "references"
+    }
+  ]
+}

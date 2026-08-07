@@ -1,0 +1,574 @@
+{
+  "index": 42,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9618579853338798,
+    "minimumPageConfidenceScore": 0.25377091025087706
+  },
+  "blocks": [
+    {
+      "topLeftX": 46,
+      "topLeftY": 51,
+      "bottomRightX": 78,
+      "bottomRightY": 70,
+      "content": "406",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999396837375756,
+        "minimumContentConfidenceScore": 0.9999396837375756,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 622,
+      "topLeftY": 46,
+      "bottomRightX": 721,
+      "bottomRightY": 71,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957421991343434,
+        "minimumContentConfidenceScore": 0.9957421991343434,
+        "blockTypeConfidenceScore": 0.9999389340717619
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 89,
+      "bottomRightX": 377,
+      "bottomRightY": 221,
+      "content": "The finger tips will be pure because of the grasping of the flowers, the palms become pure due to the rubbing; the back of the palms becomes pure because of the grinding, the nostrils becomes pure because of the smelling; and thus all the holy places converge on the tip of the nose, and in the hands. 54-55",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946352158498099,
+        "minimumContentConfidenceScore": 0.83521150982436,
+        "blockTypeConfidenceScore": 0.9999723442092404
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 223,
+      "bottomRightX": 318,
+      "bottomRightY": 247,
+      "content": "तस्माद् यत्नेन कार्याणि कर्मणितानि भैरव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8302443059666421,
+        "minimumContentConfidenceScore": 0.5178690055515075,
+        "blockTypeConfidenceScore": 0.9965267832715148
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 249,
+      "bottomRightX": 375,
+      "bottomRightY": 286,
+      "content": "O Bhairva ! these rituals, therefore, must be performed with care. 56a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9600970905116241,
+        "minimumContentConfidenceScore": 0.587035933105706,
+        "blockTypeConfidenceScore": 0.9999523185560253
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 287,
+      "bottomRightX": 358,
+      "bottomRightY": 312,
+      "content": "प्रान्तादिर्वासुदेवेन वर्णनापि च संहितः ॥५६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9354986217518462,
+        "minimumContentConfidenceScore": 0.8923058225094701,
+        "blockTypeConfidenceScore": 0.9857539037565075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 314,
+      "bottomRightX": 316,
+      "bottomRightY": 338,
+      "content": "शम्भुचूडाविन्दुयुक्तः प्रासाः च स उच्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8931343932538179,
+        "minimumContentConfidenceScore": 0.6905872805996471,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 340,
+      "bottomRightX": 357,
+      "bottomRightY": 366,
+      "content": "कामवीजं तु विज्ञेयं वासुदेवेन्दुविन्दुभिः ॥५७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9147379200010433,
+        "minimumContentConfidenceScore": 0.764266255861202,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 367,
+      "bottomRightX": 330,
+      "bottomRightY": 390,
+      "content": "व्यञ्जनं चाद्यदन्तं च प्रान्तदन्त्या तु पूर्वकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818985681769522,
+        "minimumContentConfidenceScore": 0.9044694836832476,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 391,
+      "bottomRightX": 357,
+      "bottomRightY": 415,
+      "content": "आद्यदन्त्यद्वयं पदचाद् व्यञ्जनं प्रणवोत्तरम् ॥५८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.97527795025604,
+        "minimumContentConfidenceScore": 0.9078785842302831,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 417,
+      "bottomRightX": 302,
+      "bottomRightY": 442,
+      "content": "ब्रह्मवीजमिदं प्रोक्त सर्वपापप्रणाशनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9502845329725796,
+        "minimumContentConfidenceScore": 0.8240642588974735,
+        "blockTypeConfidenceScore": 0.9999680529300359
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 443,
+      "bottomRightX": 376,
+      "bottomRightY": 594,
+      "content": "The last but one vowel together with the vowel of Vāsudeva, provided with ardhacandra and bindu is called prasāda. The bija of Vāsudeva together with candra and bindu, the first consonant of the dental group preceded by the last but one of that dental group is the Kāmabīja. Twice the first consonants of the dental group provided with praṇava (Om) is called Brahmabīja, which destroys all evils. 56b-59a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9876623629881247,
+        "minimumContentConfidenceScore": 0.7781962773830929,
+        "blockTypeConfidenceScore": 0.9999871255623688
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 595,
+      "bottomRightX": 358,
+      "bottomRightY": 622,
+      "content": "प्रणवं दीर्घमुच्चार्यं प्रथमं मुखशुद्धये ॥५९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9518867910961276,
+        "minimumContentConfidenceScore": 0.7777161671255881,
+        "blockTypeConfidenceScore": 0.9999836685934766
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 623,
+      "bottomRightX": 303,
+      "bottomRightY": 648,
+      "content": "वासुदेवस्य वीजेन प्राणायामं समाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9772159735343301,
+        "minimumContentConfidenceScore": 0.8982740850334039,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 649,
+      "bottomRightX": 358,
+      "bottomRightY": 674,
+      "content": "यस्य देवस्य यदृपं तथा भूषणवाहनम् ॥६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9480287179110016,
+        "minimumContentConfidenceScore": 0.7657240436425995,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 675,
+      "bottomRightX": 299,
+      "bottomRightY": 700,
+      "content": "तदेव पूजने तस्य चिन्तयेत् पूरकादिभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9189667736788175,
+        "minimumContentConfidenceScore": 0.6367083276980154,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 700,
+      "bottomRightX": 376,
+      "bottomRightY": 837,
+      "content": "With a view to purify the mouth the adept first of all should pronounce praṇava making it lengthened and then perform prāṇāyāma by uttering the bija of Vāsudeva. While performing the worship of a god the adept should meditate upon on such image, ornaments and mounts which belong to that god by pūraka etc. 59b 61a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939428121832509,
+        "minimumContentConfidenceScore": 0.8532049220172584,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 838,
+      "bottomRightX": 360,
+      "bottomRightY": 864,
+      "content": "वैष्णवीतन्त्रमन्त्रस्य कण्ठाद्यं यत्पुरःसरम् ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9630405103703249,
+        "minimumContentConfidenceScore": 0.8984075864992939,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 865,
+      "bottomRightX": 298,
+      "bottomRightY": 890,
+      "content": "तद् वीजं वासुदेवस्य पूर्णचन्द्रनिभं सदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.97397489504278,
+        "minimumContentConfidenceScore": 0.8579189291604347,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 891,
+      "bottomRightX": 377,
+      "bottomRightY": 913,
+      "content": "The syllable of Vaiṣṇavi-tantra-mantra which precedes the",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9895495121130281,
+        "minimumContentConfidenceScore": 0.9274632230922906,
+        "blockTypeConfidenceScore": 0.9999337240286982
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 922,
+      "bottomRightX": 115,
+      "bottomRightY": 943,
+      "content": "1. यथा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9823716090167709,
+        "minimumContentConfidenceScore": 0.9490290228876228,
+        "blockTypeConfidenceScore": 0.7211276275951772
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 922,
+      "bottomRightX": 253,
+      "bottomRightY": 945,
+      "content": "2. पाण्डुलिप्यां नास्ति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892750061800601,
+        "minimumContentConfidenceScore": 0.9653291697350996,
+        "blockTypeConfidenceScore": 0.9998022112149956
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 89,
+      "bottomRightX": 710,
+      "bottomRightY": 134,
+      "content": "one previous to the first of the gutturals. is Vāsudeva's bija, which is always bright like the full moon. 61b-62a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963275124022275,
+        "minimumContentConfidenceScore": 0.9548135285022784,
+        "blockTypeConfidenceScore": 0.9988677224067267
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 136,
+      "bottomRightX": 693,
+      "bottomRightY": 163,
+      "content": "गङ्गावतारवीजेन प्रथमं धेनुमुद्रया ॥६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.968999953228544,
+        "minimumContentConfidenceScore": 0.8892939446963585,
+        "blockTypeConfidenceScore": 0.9999246654044206
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 163,
+      "bottomRightX": 643,
+      "bottomRightY": 189,
+      "content": "अमृतीकरणं कुर्यादिर्धपात्राहिते जले ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8943711654360029,
+        "minimumContentConfidenceScore": 0.7605307215108874,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 191,
+      "bottomRightX": 696,
+      "bottomRightY": 216,
+      "content": "शशिखण्डयुतः कण्ठयः पञ्चमीवलवीजकः ॥६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705085317235761,
+        "minimumContentConfidenceScore": 0.9384735918931326,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 217,
+      "bottomRightX": 643,
+      "bottomRightY": 241,
+      "content": "गङ्गावतारमन्त्रोऽयं सर्वपापप्रणाशकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9949059660552737,
+        "minimumContentConfidenceScore": 0.9857276727941827,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 243,
+      "bottomRightX": 697,
+      "bottomRightY": 269,
+      "content": "मात्राद्वययुतो विष्णुर्वलवीजमुदाहृतम् ॥६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847392425654192,
+        "minimumContentConfidenceScore": 0.9695476445380506,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 270,
+      "bottomRightX": 713,
+      "bottomRightY": 446,
+      "content": "First the adept by uttering the Gaṅgāvatāra-bija (bringing down Gaṅgā) should perform the ritual of amṛti-karaṇa (turning into nectar) on the water kept in the sacrificial or vessel by demonstrating the dhēnu-mudrā. The fifth of the guttural, together with Balabīja and provided with ardhacandra is called the Gaṅgāvatāra-mantra, the destroyer of all evils. The syllable of Viṣṇu provided with two moras (mantras) is the Balabīja. 62b-64",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918020066371216,
+        "minimumContentConfidenceScore": 0.8811492935170228,
+        "blockTypeConfidenceScore": 0.9999784235841962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 447,
+      "bottomRightX": 646,
+      "bottomRightY": 474,
+      "content": "अमृतीकरणे वृत्ते तोयं यद् दीयतेऽमृतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937642581774586,
+        "minimumContentConfidenceScore": 0.9858709227207029,
+        "blockTypeConfidenceScore": 0.9999847414437658
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 476,
+      "bottomRightX": 699,
+      "bottomRightY": 501,
+      "content": "भूत्वा प्रयाति देवस्य प्रीतये सुरपूजने ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980703600743497,
+        "minimumContentConfidenceScore": 0.9953476682142018,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 502,
+      "bottomRightX": 714,
+      "bottomRightY": 568,
+      "content": "The ritual of amṛtikaraṇa having been performed the water that is offered to gods in their worship, turns to be nectar, which causes delight to the gods. 65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998317540982813,
+        "minimumContentConfidenceScore": 0.9963994797974604,
+        "blockTypeConfidenceScore": 0.9999711521845835
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 568,
+      "bottomRightX": 646,
+      "bottomRightY": 592,
+      "content": "गङ्गापि स्वयमायाति पूजापात्रजलं प्रति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898165183462625,
+        "minimumContentConfidenceScore": 0.9760210217086994,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 593,
+      "bottomRightX": 700,
+      "bottomRightY": 620,
+      "content": "अमृतीकरणं कुर्याद् धर्मकामार्थसिद्धये ॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945805781087642,
+        "minimumContentConfidenceScore": 0.9806578778463857,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 621,
+      "bottomRightX": 715,
+      "bottomRightY": 705,
+      "content": "The sacred river Gaṅgā herself comes to the water of the sacrificial vessel; therefore, the adept should perform the rites of amṛtikaraṇa in order to achieve success in dharma, artha and kāma. 66",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982861572083729,
+        "minimumContentConfidenceScore": 0.9839945860488833,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 707,
+      "bottomRightX": 647,
+      "bottomRightY": 732,
+      "content": "स्वस्तिकं गोमुखं पद्ममर्धस्वस्तिकमेव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9494909841836163,
+        "minimumContentConfidenceScore": 0.8456428254217095,
+        "blockTypeConfidenceScore": 0.9998510105911973
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 732,
+      "bottomRightX": 701,
+      "bottomRightY": 756,
+      "content": "पर्यङ्कुमासनं शस्तमभीष्टसुरपूजने ॥६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9293768634013967,
+        "minimumContentConfidenceScore": 0.8027004227417739,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 756,
+      "bottomRightX": 717,
+      "bottomRightY": 824,
+      "content": "Svastika gomukha, podma, ardha-svastika and prayaṅka are recommended postures of sitting in worshipping a chosen deity. 67",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9785176538332775,
+        "minimumContentConfidenceScore": 0.8855676227337783,
+        "blockTypeConfidenceScore": 0.9999489810279807
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 821,
+      "bottomRightX": 649,
+      "bottomRightY": 846,
+      "content": "पादयन्त्रमिदं प्रोक्तं सर्वमन्त्रोत्तमोत्तमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9825421792892618,
+        "minimumContentConfidenceScore": 0.9351637989217367,
+        "blockTypeConfidenceScore": 0.9999803308534772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 847,
+      "bottomRightX": 703,
+      "bottomRightY": 874,
+      "content": "तद् गृह्णीयाद् वराहस्य वीजेन प्रथमं वृधः ॥६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9545552271245716,
+        "minimumContentConfidenceScore": 0.7075525849223682,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 875,
+      "bottomRightX": 718,
+      "bottomRightY": 897,
+      "content": "This is called pāda-yantra (the yantra of the foot), being",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959113604022619,
+        "minimumContentConfidenceScore": 0.9725553148530218,
+        "blockTypeConfidenceScore": 0.998294525285351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 916,
+      "bottomRightX": 505,
+      "bottomRightY": 941,
+      "content": "1. पाण्डुलिप्यां नास्ति",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993457634243258,
+        "minimumContentConfidenceScore": 0.9982683989592128,
+        "blockTypeConfidenceScore": 0.9994751087140661
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 535,
+      "topLeftY": 916,
+      "bottomRightX": 650,
+      "bottomRightY": 938,
+      "content": "2. पञ्चमो वलवीजगः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9444729195589892,
+        "minimumContentConfidenceScore": 0.7792166685611964,
+        "blockTypeConfidenceScore": 0.9999599482203184
+      },
+      "type": "footer"
+    }
+  ]
+}

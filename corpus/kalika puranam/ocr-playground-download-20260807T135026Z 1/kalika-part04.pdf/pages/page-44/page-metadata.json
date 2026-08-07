@@ -1,0 +1,431 @@
+{
+  "index": 43,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1018,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9420315206971887,
+    "minimumPageConfidenceScore": 0.14719693199512657
+  },
+  "blocks": [
+    {
+      "topLeftX": 55,
+      "topLeftY": 59,
+      "bottomRightX": 89,
+      "bottomRightY": 78,
+      "content": "220",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996685888426051,
+        "minimumContentConfidenceScore": 0.9996685888426051,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 634,
+      "topLeftY": 40,
+      "bottomRightX": 734,
+      "bottomRightY": 63,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908664914760434,
+        "minimumContentConfidenceScore": 0.9908664914760434,
+        "blockTypeConfidenceScore": 0.9999968088752337
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 100,
+      "bottomRightX": 384,
+      "bottomRightY": 151,
+      "content": "Nara and Nārāyaṇa, and Dakṣa—all of whom were in the womb of the boat. 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9832950012145183,
+        "minimumContentConfidenceScore": 0.8223349812289064,
+        "blockTypeConfidenceScore": 0.9991592091323249
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 149,
+      "bottomRightX": 330,
+      "bottomRightY": 202,
+      "content": "सुष्वन्तु मुनयः सर्वे नरनारायणो तथा ।\nदक्षस्वायम्भुवमनो वयं ब्रूमोऽधुना च यत् ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9034077247843831,
+        "minimumContentConfidenceScore": 0.5210110597756279,
+        "blockTypeConfidenceScore": 0.9909877218761565
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 194,
+      "bottomRightX": 389,
+      "bottomRightY": 249,
+      "content": "O sages! Nara and Nārāyaṇa, Dakṣa and Svāyambhuva-Manu! all of you hear us, what we are going to speak now. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9883593452281619,
+        "minimumContentConfidenceScore": 0.9151360614374493,
+        "blockTypeConfidenceScore": 0.998811110338954
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 242,
+      "bottomRightX": 339,
+      "bottomRightY": 294,
+      "content": "सृष्टिर्नष्टा वराहस्य शरभस्य च सङ्कारात् ।\nअतोऽस्माकं यथाक्रांश्च सृष्टिराकर्णयन्तु तत् ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8867967289548288,
+        "minimumContentConfidenceScore": 0.2991619762454466,
+        "blockTypeConfidenceScore": 0.9997846352038625
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 285,
+      "bottomRightX": 392,
+      "bottomRightY": 364,
+      "content": "The world had been destroyed due to the fight of Varāha and Śarabha, therefore, what should we do, is to create a new world, listen to that. 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923934129624827,
+        "minimumContentConfidenceScore": 0.8945406446687822,
+        "blockTypeConfidenceScore": 0.9997149326768585
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 357,
+      "bottomRightX": 337,
+      "bottomRightY": 410,
+      "content": "नरनारायणवेतो सृष्ट्यर्थं समुपस्थितौ ।\nसंस्थापनाय देवानां परमं तप्यतां तपः ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9495828557145273,
+        "minimumContentConfidenceScore": 0.7055532909852655,
+        "blockTypeConfidenceScore": 0.9999576824925632
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 404,
+      "bottomRightX": 396,
+      "bottomRightY": 480,
+      "content": "These two Nara and Nārāyaṇa have arrived for the creation, let them practise severe austerity for the proper rehabilitation of the gods. 8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996487231503394,
+        "minimumContentConfidenceScore": 0.9974587336333076,
+        "blockTypeConfidenceScore": 0.9999021387495836
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 473,
+      "bottomRightX": 356,
+      "bottomRightY": 577,
+      "content": "अप्याय्य तपसा चोभो जनलोकगतान् सुरान् ।\nआनयन्त्वपराञ्छब्दत् संसृजन्तु गणान् बहून् ॥९॥\nनक्षत्राणि ग्रहांश्चैव तेषां स्थानानि वै मुने ।\nएतयोस्तपसा यान्तु स्थिरतां पूर्वजन्मनो ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9599971296954457,
+        "minimumContentConfidenceScore": 0.6676548959000619,
+        "blockTypeConfidenceScore": 0.9998656691760569
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 570,
+      "bottomRightX": 403,
+      "bottomRightY": 686,
+      "content": "O Manu! let them satisfy the gods living among the people by their austerity and bring them to their places, and create many more *janas* (places). Let the respective abodes of the constellation, stars and the sages be stabilised as before by the power of austerity of these two. 9-10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971494612681527,
+        "minimumContentConfidenceScore": 0.8755519743050677,
+        "blockTypeConfidenceScore": 0.9997897590213244
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 682,
+      "bottomRightX": 356,
+      "bottomRightY": 735,
+      "content": "सूर्यस्य रथसंस्थानं तथा चन्द्ररथस्थितिम् ।\nकरोत्वयं महाभागः स्वयमेव जनार्दनः ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.943141859270331,
+        "minimumContentConfidenceScore": 0.8163499890620923,
+        "blockTypeConfidenceScore": 0.9999249037905161
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 731,
+      "bottomRightX": 405,
+      "bottomRightY": 780,
+      "content": "Let the Great Janārdana, himself put the chariots of the sun and the moon at their proper places. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983406271656255,
+        "minimumContentConfidenceScore": 0.9709119331660276,
+        "blockTypeConfidenceScore": 0.9999300290398373
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 125,
+      "topLeftY": 778,
+      "bottomRightX": 359,
+      "bottomRightY": 828,
+      "content": "पृथिव्यां सर्ववीजानि स्वायम्भुवमनो त्वया ।\nउप्यन्तां सर्वतः शस्यपूर्णा भवतु मेदिनी ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9596470047324441,
+        "minimumContentConfidenceScore": 0.8343335955166449,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 825,
+      "bottomRightX": 411,
+      "bottomRightY": 899,
+      "content": "O Svāyambhuva-Manu! let you sow all the varieties of seeds all over the earth so that the earth becomes full of crops. 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998955064490735,
+        "minimumContentConfidenceScore": 0.9989740726842163,
+        "blockTypeConfidenceScore": 0.9999829533624089
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 918,
+      "bottomRightX": 232,
+      "bottomRightY": 943,
+      "content": "1. तु यत् M. 2. स्थितम् V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9793496419432376,
+        "minimumContentConfidenceScore": 0.9067210732636504,
+        "blockTypeConfidenceScore": 0.621215967518275
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 87,
+      "bottomRightX": 660,
+      "bottomRightY": 118,
+      "content": "प्ररोहयोयधीवृक्षान् लतावल्लोश्च सर्वतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.834996361787695,
+        "minimumContentConfidenceScore": 0.6496132673027325,
+        "blockTypeConfidenceScore": 0.9905659794527438
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 114,
+      "bottomRightX": 697,
+      "bottomRightY": 144,
+      "content": "स्वायम्भुव महान्त्येतत् प्राप्तान्युत्फलानि च ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9228660135627754,
+        "minimumContentConfidenceScore": 0.804715240078017,
+        "blockTypeConfidenceScore": 0.9997672384463482
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 140,
+      "bottomRightX": 734,
+      "bottomRightY": 233,
+      "content": "Take steps to grow *oṣadhis* (the trees that die after yielding the fruits), the trees, the creepers, and the climbing plants all over the earth, so that abundance of fruits become available in every season. 13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962727791816359,
+        "minimumContentConfidenceScore": 0.8747798140803226,
+        "blockTypeConfidenceScore": 0.9995785344384264
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 227,
+      "bottomRightX": 684,
+      "bottomRightY": 280,
+      "content": "दक्षः सप्तमुनीन्द्रं स्तु यज्ञं न यजतां हरिम् ।\nवराहपुत्रदेहोत्यमग्नित्रयमिदं यजन् ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9717866502326346,
+        "minimumContentConfidenceScore": 0.8779106522501017,
+        "blockTypeConfidenceScore": 0.999704805765715
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 275,
+      "bottomRightX": 738,
+      "bottomRightY": 347,
+      "content": "Let Dakṣa along with seven great sages worship Hari by sacrifices after kindling up the three *agnīns* (fire) emerged from the bodies of the sons of the bear (*Varāhapurās*). 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870788909473682,
+        "minimumContentConfidenceScore": 0.7845536072797985,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 341,
+      "bottomRightX": 694,
+      "bottomRightY": 396,
+      "content": "असो यज्ञो वराहस्य देहाज्जातस्तु सृष्ट्यर्थं ।\nअनेनैव तु यज्ञेन दक्षः सृष्टि तनोत्विमाम् ॥१५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9541142482816272,
+        "minimumContentConfidenceScore": 0.758465955770208,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 392,
+      "bottomRightX": 741,
+      "bottomRightY": 463,
+      "content": "The sacrifice was born from the body of *yajña-varāha* for creation (of the world), let Dakṣa expand the creation with the sacrifice. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970845027291825,
+        "minimumContentConfidenceScore": 0.9450775145703312,
+        "blockTypeConfidenceScore": 0.9999655497017356
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 458,
+      "bottomRightX": 707,
+      "bottomRightY": 538,
+      "content": "नरनारायणाभ्यान्तु मुनिभिः सप्तभिस्तथा ।\nदक्षेण भवता चापि यज्ञं नैभिस्तथाग्निभिः ॥\nसम्पूर्यतामियं सृष्टिः स्वर्गं भूवि रसातले ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9527919575235377,
+        "minimumContentConfidenceScore": 0.6592543111350138,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 532,
+      "bottomRightX": 745,
+      "bottomRightY": 627,
+      "content": "Let Nara and Nārāyaṇa, the seven sages, Dakṣa, and yourself too, complete the creation with (the instrumentality of) sacrifice and three fires (*agni*) in heaven, earth and the nether world. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966314402325084,
+        "minimumContentConfidenceScore": 0.9526791220491304,
+        "blockTypeConfidenceScore": 0.9999850990607846
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 622,
+      "bottomRightX": 717,
+      "bottomRightY": 675,
+      "content": "वयं च सृष्टिमाप्याय्य यथा सम्पद्यते तिव्यम् ।\nयतिष्यामस्तथा नित्यं यूयं कुरुत सर्वनम् ॥१७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.89190111363749,
+        "minimumContentConfidenceScore": 0.4396876429588101,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 672,
+      "bottomRightX": 748,
+      "bottomRightY": 726,
+      "content": "We shall also make endeavour for the completion of the creation: you go on creating. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967724647457141,
+        "minimumContentConfidenceScore": 0.965174593575055,
+        "blockTypeConfidenceScore": 0.9998631664550408
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 720,
+      "bottomRightX": 697,
+      "bottomRightY": 773,
+      "content": "ततः सम्पद्यतां सृष्टिर्यथा पूर्वं तवैव च ।\nप्रथमं त्वन्तु वीजानि प्ररोहय मनोऽधुना ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9455844809986694,
+        "minimumContentConfidenceScore": 0.582241711541862,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 763,
+      "bottomRightX": 749,
+      "bottomRightY": 819,
+      "content": "Let the creation of the world be so as it was before, O Manu! at first you sow these seeds on the earth. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956418307800595,
+        "minimumContentConfidenceScore": 0.9193616676060152,
+        "blockTypeConfidenceScore": 0.9999558945068824
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 564,
+      "topLeftY": 813,
+      "bottomRightX": 647,
+      "bottomRightY": 836,
+      "content": "मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9546492623400403,
+        "minimumContentConfidenceScore": 0.9111126923083924,
+        "blockTypeConfidenceScore": 0.6072635787522604
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 476,
+      "topLeftY": 836,
+      "bottomRightX": 720,
+      "bottomRightY": 894,
+      "content": "इत्यादित्य महाभागा विधिविष्णुवपध्वजाः ।\nयथास्थानं स्थापयितुं पर्वतान् प्रययुस्ततः ॥१९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9652621084021018,
+        "minimumContentConfidenceScore": 0.8263392222053353,
+        "blockTypeConfidenceScore": 0.9998585185944591
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 913,
+      "bottomRightX": 511,
+      "bottomRightY": 935,
+      "content": "1. सर्वशः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956377844119739,
+        "minimumContentConfidenceScore": 0.9914933720746627,
+        "blockTypeConfidenceScore": 0.9192066291007233
+      },
+      "type": "references"
+    }
+  ]
+}

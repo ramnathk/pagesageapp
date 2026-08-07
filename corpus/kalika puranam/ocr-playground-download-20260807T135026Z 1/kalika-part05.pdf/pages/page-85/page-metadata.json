@@ -1,0 +1,613 @@
+{
+  "index": 84,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9550980251755282,
+    "minimumPageConfidenceScore": 0.23256777762094838
+  },
+  "blocks": [
+    {
+      "topLeftX": 29,
+      "topLeftY": 57,
+      "bottomRightX": 61,
+      "bottomRightY": 77,
+      "content": "354",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999593512842658,
+        "minimumContentConfidenceScore": 0.9999593512842658,
+        "blockTypeConfidenceScore": 0.9999994498037452
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 610,
+      "topLeftY": 51,
+      "bottomRightX": 709,
+      "bottomRightY": 74,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923880538022509,
+        "minimumContentConfidenceScore": 0.9923880538022509,
+        "blockTypeConfidenceScore": 0.9999814589151431
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 103,
+      "bottomRightX": 368,
+      "bottomRightY": 172,
+      "content": "Thus saying Vṛṣabhadhvaja (Śambhu) touched Sāvitrī on her shoulder with his hand, who with her back to Śambhu was then moving on, flew highly in rage. 114",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9764999106133848,
+        "minimumContentConfidenceScore": 0.5611408105364295,
+        "blockTypeConfidenceScore": 0.9999536297383403
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 174,
+      "bottomRightX": 302,
+      "bottomRightY": 199,
+      "content": "अथ सा सम्मुखी भूत्वा सावित्र्यतिपतिव्रता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9148266785441509,
+        "minimumContentConfidenceScore": 0.6745675679152628,
+        "blockTypeConfidenceScore": 0.9964377673773366
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 200,
+      "bottomRightX": 338,
+      "bottomRightY": 226,
+      "content": "इदमाह महादेवं गह्यन्ती वृषभ्यजम् ॥११५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8832266187861112,
+        "minimumContentConfidenceScore": 0.6984648982538825,
+        "blockTypeConfidenceScore": 0.9997588977517851
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 226,
+      "bottomRightX": 368,
+      "bottomRightY": 265,
+      "content": "Then Sāvitrī, the highly chaste one turned face to face to Vṛṣadhvaja, and spoke condemning his action. 115",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992134812844115,
+        "minimumContentConfidenceScore": 0.990517986418946,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 266,
+      "bottomRightX": 302,
+      "bottomRightY": 291,
+      "content": "किं त्वं पशुपते मूर्खं मानुषः प्राकृतो यथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9610862254117449,
+        "minimumContentConfidenceScore": 0.8150452267084743,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 291,
+      "bottomRightX": 338,
+      "bottomRightY": 314,
+      "content": "निरस्य कलहैर्भायामनुनेतुमिहाहंसि ॥११६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9128996059350024,
+        "minimumContentConfidenceScore": 0.7416125700888099,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 315,
+      "bottomRightX": 369,
+      "bottomRightY": 378,
+      "content": "\"O foolish master of the animals I like an ordinary human being you first quarrelled with your wife, and got her away. How is it that you now want to propitiate her. 116",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992779178298758,
+        "minimumContentConfidenceScore": 0.9214640269389024,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 378,
+      "bottomRightX": 310,
+      "bottomRightY": 402,
+      "content": "विमूढचेतनः कामैस्त्वं संस्तौषि परस्त्रियम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.906572453028384,
+        "minimumContentConfidenceScore": 0.763423443949427,
+        "blockTypeConfidenceScore": 0.9999814036965474
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 402,
+      "bottomRightX": 339,
+      "bottomRightY": 427,
+      "content": "असंस्तुत्वापि सम्प्रभूः मादृशीं युज्यते तव ॥११७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9098134916529004,
+        "minimumContentConfidenceScore": 0.6643184946307327,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 427,
+      "bottomRightX": 371,
+      "bottomRightY": 513,
+      "content": "Being infatuated by lust have you not tried to be intimate with other's wife? Does it behove well with you to make an advance to a woman like me, who had not even a word with you? 117",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961920215336207,
+        "minimumContentConfidenceScore": 0.8890732915282518,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 513,
+      "bottomRightX": 305,
+      "bottomRightY": 536,
+      "content": "किमहं पार्वती मूढ येन मत्स्कन्धदेशतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9549141581454967,
+        "minimumContentConfidenceScore": 0.8642404089901835,
+        "blockTypeConfidenceScore": 0.9999929667012066
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 536,
+      "bottomRightX": 361,
+      "bottomRightY": 562,
+      "content": "हस्तं ददास्यविज्ञाय सावित्र्यं विद्धि मां सतीम् ॥११८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9110673701627742,
+        "minimumContentConfidenceScore": 0.5730683586748047,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 563,
+      "bottomRightX": 371,
+      "bottomRightY": 624,
+      "content": "O fool! am I Pārvatī that without knowing me you put your hand on my shoulder? O fool! I am Sāvitrī, not Pārvatī. 118",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951244969111839,
+        "minimumContentConfidenceScore": 0.9487331139466303,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 624,
+      "bottomRightX": 300,
+      "bottomRightY": 648,
+      "content": "यस्मान्मानुषवन्मां त्वमनुजानासि वर्वर ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.946591277386314,
+        "minimumContentConfidenceScore": 0.8828772776405617,
+        "blockTypeConfidenceScore": 0.9997646170668943
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 648,
+      "bottomRightX": 355,
+      "bottomRightY": 673,
+      "content": "तस्मात् त्वं मानुषीयोन्यां सुरतं संविधास्यसि ॥११९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.97618780940104,
+        "minimumContentConfidenceScore": 0.9230782271603724,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 673,
+      "bottomRightX": 371,
+      "bottomRightY": 734,
+      "content": "O uncivilised one! since like an ordinary human being you behaved indecently with me because of this reason you shall have sexual intercourse with a woman. 119",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99834039973093,
+        "minimumContentConfidenceScore": 0.9681609159726764,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 735,
+      "bottomRightX": 307,
+      "bottomRightY": 763,
+      "content": "गौरीमूते नान्यकान्तस्त्वमन्यां तु समीहसे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.94600789248498,
+        "minimumContentConfidenceScore": 0.8419902425408972,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 764,
+      "bottomRightX": 342,
+      "bottomRightY": 787,
+      "content": "तस्यैतत्कलितं भर्गं गच्छ मां त्वं परित्यज ॥१२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9310353974666852,
+        "minimumContentConfidenceScore": 0.7359287304655641,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 790,
+      "bottomRightX": 373,
+      "bottomRightY": 880,
+      "content": "O Bharga (Śambhu) you are husband of no other woman save and except Gauri (you have no other woman except Gauri for your wife), still you lustfully desired other woman for love-making. This is the consequence of that (evil desire). Leave me alone, be off.\" 120",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945880021841347,
+        "minimumContentConfidenceScore": 0.8085494076943589,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 896,
+      "bottomRightX": 339,
+      "bottomRightY": 921,
+      "content": "1. कामैनं M. 2. यस्माद् मानुषधर्मान् मामनुजानीतवान् हर् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.92592247891646,
+        "minimumContentConfidenceScore": 0.7080281809485874,
+        "blockTypeConfidenceScore": 0.9754320113255687
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 925,
+      "bottomRightX": 211,
+      "bottomRightY": 945,
+      "content": "3. गौरीमनन्यकान्तस्त्वमन्यामथ M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9667673975478036,
+        "minimumContentConfidenceScore": 0.9101953903868069,
+        "blockTypeConfidenceScore": 0.9994160964166515
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 91,
+      "bottomRightX": 649,
+      "bottomRightY": 118,
+      "content": "इत्युक्त्वा सा गता देवी स्वमाश्रमपदं सती ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966818794023374,
+        "minimumContentConfidenceScore": 0.9912298020200494,
+        "blockTypeConfidenceScore": 0.9984614713966193
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 118,
+      "bottomRightX": 704,
+      "bottomRightY": 143,
+      "content": "लज्जाविस्मयसंगुक्तो हरोऽप्यायात् निजास्पदम् ॥१२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9465195998790112,
+        "minimumContentConfidenceScore": 0.8541476557461598,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 144,
+      "bottomRightX": 712,
+      "bottomRightY": 209,
+      "content": "The chaste lady Sāvitrī having said thus went back to her own hermitage. Hara, too, being highly ashamed and surprised proceeded to his own abode. 121",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999747257985043,
+        "minimumContentConfidenceScore": 0.9975688059007708,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 209,
+      "bottomRightX": 650,
+      "bottomRightY": 235,
+      "content": "अतोऽयं मानुषीयोनौ सुरत शङ्करोऽकरोत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9455758277579289,
+        "minimumContentConfidenceScore": 0.8512362914811371,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 235,
+      "bottomRightX": 665,
+      "bottomRightY": 258,
+      "content": "तस्मान्निः शशयं राजन्निमां तारावतीं सतीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9309269541047197,
+        "minimumContentConfidenceScore": 0.7452517509542166,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 259,
+      "bottomRightX": 683,
+      "bottomRightY": 283,
+      "content": "दयस्व तनयावेतो भर्गस्य प्रतिपालय ॥१२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9515591065056949,
+        "minimumContentConfidenceScore": 0.8315888158003405,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 284,
+      "bottomRightX": 716,
+      "bottomRightY": 375,
+      "content": "It is why Śaṅkara had coition with the woman (Tārāvatī). O king! due to this account Tārāvatī is chaste beyond all doubts. Be compassionate to her and bring up these two sons of Bharga. 122",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971700725358222,
+        "minimumContentConfidenceScore": 0.9305029002143996,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 523,
+      "topLeftY": 375,
+      "bottomRightX": 586,
+      "bottomRightY": 395,
+      "content": "### श्रोत्र उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7354932339070605,
+        "minimumContentConfidenceScore": 0.6438794198348471,
+        "blockTypeConfidenceScore": 0.9838818345299777
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 402,
+      "bottomRightX": 659,
+      "bottomRightY": 427,
+      "content": "ततः स राजा श्रुत्वैव नारदस्य मुखात् तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778107352824423,
+        "minimumContentConfidenceScore": 0.8482257484021648,
+        "blockTypeConfidenceScore": 0.9993003736912093
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 427,
+      "bottomRightX": 655,
+      "bottomRightY": 452,
+      "content": "आत्मनः शम्भुरूपत्वं गौरी तारावतोति च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9650583745358586,
+        "minimumContentConfidenceScore": 0.8054922581709215,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 452,
+      "bottomRightX": 692,
+      "bottomRightY": 479,
+      "content": "मनुष्ययोनावृत्पन्नावृमावृपभक्तेनो ॥१२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9254059614628014,
+        "minimumContentConfidenceScore": 0.853236895502456,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 479,
+      "bottomRightX": 659,
+      "bottomRightY": 505,
+      "content": "श्रुत्वातिहृषितो राजा विस्मितो नारदं पुनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862136096567015,
+        "minimumContentConfidenceScore": 0.9474145995958246,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 505,
+      "bottomRightX": 686,
+      "bottomRightY": 529,
+      "content": "पप्रच्छ मुनिशार्द्धं विज्ञातुमिति चात्मनः ॥१२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7862303269421346,
+        "minimumContentConfidenceScore": 0.6082148336195489,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 531,
+      "bottomRightX": 652,
+      "bottomRightY": 554,
+      "content": "शङ्करत्वं च गौरीत्वं तारावत्याः समक्षतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919288330240598,
+        "minimumContentConfidenceScore": 0.9741292482285095,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 554,
+      "bottomRightX": 701,
+      "bottomRightY": 582,
+      "content": "यथाहं तत्तु पश्यामि तं मां ज्ञापय निश्चितम् ॥१२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9589032048580095,
+        "minimumContentConfidenceScore": 0.8429378956591708,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 583,
+      "bottomRightX": 462,
+      "bottomRightY": 600,
+      "content": "Aurva said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9181370976705654,
+        "minimumContentConfidenceScore": 0.8908060464727438,
+        "blockTypeConfidenceScore": 0.675374287899988
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 600,
+      "bottomRightX": 719,
+      "bottomRightY": 747,
+      "content": "The king, after he heard the truth from Nārada that he was Śambhu and Tārāvatī was Gauri, and also knowing the fact that Umā and Vṛṣabhaketana were born as the human being, became extremely delighted. O tiger of the sages! the king in his surprise requested the sage Nārada to reveal the truth that he himself was Śambhu and Tārāvatī was Gauri in front of her. Tell me the means definitely so that I could see it myself. 123-125",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977657847981796,
+        "minimumContentConfidenceScore": 0.9307496579090059,
+        "blockTypeConfidenceScore": 0.9999369422603869
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 531,
+      "topLeftY": 748,
+      "bottomRightX": 595,
+      "bottomRightY": 767,
+      "content": "### नारद उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996377067585618,
+        "minimumContentConfidenceScore": 0.9992175269321137,
+        "blockTypeConfidenceScore": 0.9887892298808566
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 771,
+      "bottomRightX": 669,
+      "bottomRightY": 797,
+      "content": "अङ्के तारावतीं कृत्वा अश्विनीं त्वं निमोलय ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8937839793471933,
+        "minimumContentConfidenceScore": 0.5888108111477506,
+        "blockTypeConfidenceScore": 0.9999598280839657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 797,
+      "bottomRightX": 704,
+      "bottomRightY": 825,
+      "content": "क्षणं तारावती चापि निमीलयतु चक्षुषी ॥१२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9342672269776849,
+        "minimumContentConfidenceScore": 0.7688457570505788,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 827,
+      "bottomRightX": 474,
+      "bottomRightY": 844,
+      "content": "Nārada said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978355874582518,
+        "minimumContentConfidenceScore": 0.9965645805095931,
+        "blockTypeConfidenceScore": 0.9998709130101064
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 845,
+      "bottomRightX": 722,
+      "bottomRightY": 910,
+      "content": "O king! take Tārāvatī on your lap and shut your eyes for a moment; let Tārāvatī also shut her eyes for a while. 126",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998144142112356,
+        "minimumContentConfidenceScore": 0.9984717450517824,
+        "blockTypeConfidenceScore": 0.999896298672378
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 929,
+      "bottomRightX": 517,
+      "bottomRightY": 952,
+      "content": "1. तव V. 2. दृष्ट्वा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8138021947147626,
+        "minimumContentConfidenceScore": 0.3929055676946054,
+        "blockTypeConfidenceScore": 0.9829004362139636
+      },
+      "type": "references"
+    }
+  ]
+}

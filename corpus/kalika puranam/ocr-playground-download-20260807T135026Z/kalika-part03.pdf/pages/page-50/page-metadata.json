@@ -1,0 +1,587 @@
+{
+  "index": 49,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9602318025778848,
+    "minimumPageConfidenceScore": 0.07032921735367224
+  },
+  "blocks": [
+    {
+      "topLeftX": 65,
+      "topLeftY": 57,
+      "bottomRightX": 94,
+      "bottomRightY": 76,
+      "content": "132",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999768739326302,
+        "minimumContentConfidenceScore": 0.9999768739326302,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 646,
+      "topLeftY": 49,
+      "bottomRightX": 746,
+      "bottomRightY": 73,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974339037197398,
+        "minimumContentConfidenceScore": 0.9974339037197398,
+        "blockTypeConfidenceScore": 0.9999898765423945
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 211,
+      "topLeftY": 106,
+      "bottomRightX": 266,
+      "bottomRightY": 128,
+      "content": "# सोम उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8612546325044786,
+        "minimumContentConfidenceScore": 0.5926665998515953,
+        "blockTypeConfidenceScore": 0.9840367216668326
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 133,
+      "bottomRightX": 289,
+      "bottomRightY": 162,
+      "content": "न सुखं पूर्ववद् ब्रह्मच्छशरीरे मम वर्तते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9332529998220587,
+        "minimumContentConfidenceScore": 0.7951550948120965,
+        "blockTypeConfidenceScore": 0.9994581299319013
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 162,
+      "bottomRightX": 336,
+      "bottomRightY": 186,
+      "content": "न वीर्यं वा तथोत्साहो निधीदन्त्यंगसन्धयः ॥ ५८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9376149846875932,
+        "minimumContentConfidenceScore": 0.7642713009355938,
+        "blockTypeConfidenceScore": 0.9999486234366107
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 193,
+      "bottomRightX": 193,
+      "bottomRightY": 211,
+      "content": "Soma (Candra) said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9861776921210269,
+        "minimumContentConfidenceScore": 0.946142264114802,
+        "blockTypeConfidenceScore": 0.9322078008659647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 212,
+      "bottomRightX": 391,
+      "bottomRightY": 281,
+      "content": "O Brahman ! I do not feel the same comfort, strength and encouragement in me as I had before; the joints of the limbs in my body are aching. 58",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9874523136153334,
+        "minimumContentConfidenceScore": 0.7967127839199896,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 284,
+      "bottomRightX": 293,
+      "bottomRightY": 312,
+      "content": "नोत्सहे पूर्ववच्चेष्टां विधातुं सुतरामहम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9206079130792408,
+        "minimumContentConfidenceScore": 0.6659920038323377,
+        "blockTypeConfidenceScore": 0.9999905825550351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 312,
+      "bottomRightX": 326,
+      "bottomRightY": 336,
+      "content": "चेष्टाहीनस्त्वनुदिनं वर्तये केन लोककृत् ॥ ५९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9737253450062843,
+        "minimumContentConfidenceScore": 0.87265747377513,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 338,
+      "bottomRightX": 393,
+      "bottomRightY": 405,
+      "content": "Owing to this I do not feel encouraged to make any effort as I used to do before, please tell me how shall I live an effortless life for ever. 59",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984372398364337,
+        "minimumContentConfidenceScore": 0.9572087515328832,
+        "blockTypeConfidenceScore": 0.996711731224729
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 421,
+      "bottomRightX": 267,
+      "bottomRightY": 447,
+      "content": "# ब्रह्मोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973201433435386,
+        "minimumContentConfidenceScore": 0.9950708044260517,
+        "blockTypeConfidenceScore": 0.9999724634116024
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 456,
+      "bottomRightX": 286,
+      "bottomRightY": 482,
+      "content": "प्रस्तस्य यक्ष्मणा सोम यदभूदंगसन्धयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9018067570470736,
+        "minimumContentConfidenceScore": 0.8048260290735324,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 482,
+      "bottomRightX": 314,
+      "bottomRightY": 509,
+      "content": "पूर्वं विशीर्णा भवतस्तत्पूर्णमभवन्नहि ॥ ६० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9417476421943244,
+        "minimumContentConfidenceScore": 0.7959230805921935,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 513,
+      "bottomRightX": 164,
+      "bottomRightY": 532,
+      "content": "Brahmā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956754917099792,
+        "minimumContentConfidenceScore": 0.988022027051918,
+        "blockTypeConfidenceScore": 0.9999588744847933
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 534,
+      "bottomRightX": 392,
+      "bottomRightY": 601,
+      "content": "O Soma ! because you had fallen a victim to Yakṣmā all the joints of the limbs in your body had become loose, they have not yet been restored to what they had been earlier. 60",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974835135311044,
+        "minimumContentConfidenceScore": 0.9316390672427873,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 605,
+      "bottomRightX": 287,
+      "bottomRightY": 633,
+      "content": "अधुना भवतो देहचूर्णं निःसारितं मया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9834435820724785,
+        "minimumContentConfidenceScore": 0.9403779927787663,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 633,
+      "bottomRightX": 355,
+      "bottomRightY": 658,
+      "content": "शरीरात् सामृतज्योत्स्नामञ्जसा राजयक्ष्मणः ॥ ६१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9721241714817123,
+        "minimumContentConfidenceScore": 0.8858932416620211,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 661,
+      "bottomRightX": 391,
+      "bottomRightY": 729,
+      "content": "Now I had brought out the dusts constituting your body, the splendour and the nectar from the body of Rājayakṣmā. 61",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968015257919954,
+        "minimumContentConfidenceScore": 0.9467497361934085,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 733,
+      "bottomRightX": 293,
+      "bottomRightY": 760,
+      "content": "तेषां प्रज्ञालनविधौ लवशो यतिष्ठतं जले ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8760291697494779,
+        "minimumContentConfidenceScore": 0.5920979515515458,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 760,
+      "bottomRightX": 370,
+      "bottomRightY": 787,
+      "content": "ज्योत्स्नायाश्च सुघायाश्च तेन हीनो भवान् यतः ॥ ६२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9779067606385782,
+        "minimumContentConfidenceScore": 0.8227621268187808,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 790,
+      "bottomRightX": 394,
+      "bottomRightY": 874,
+      "content": "In the process of washing those dusts, the splendour and the nectar in the water of the sea (Kṣiroda), some small particles remained there, therefore, those are now less in your body. 62",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952429508430425,
+        "minimumContentConfidenceScore": 0.8729105946232897,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 878,
+      "bottomRightX": 314,
+      "bottomRightY": 907,
+      "content": "ततोऽङ्गसन्धयो राजस्तव सीदन्ति साम्प्रतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.934426164678111,
+        "minimumContentConfidenceScore": 0.7685457097953915,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 907,
+      "bottomRightX": 359,
+      "bottomRightY": 935,
+      "content": "तस्योपायं विधास्यामि यथा नाति लभेद्भवान् ॥ ६३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9829093737239838,
+        "minimumContentConfidenceScore": 0.9490675740699377,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 950,
+      "bottomRightX": 161,
+      "bottomRightY": 972,
+      "content": "1. स्वाय V. B.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.915542737299643,
+        "minimumContentConfidenceScore": 0.7286826344187802,
+        "blockTypeConfidenceScore": 0.6826513229819069
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 92,
+      "bottomRightX": 742,
+      "bottomRightY": 157,
+      "content": "It is why, O Rājan ! (Candra)¹ now the joints of your limbs quail, I am giving you the remedy so that you do not suffer any more. 63",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9938560083962628,
+        "minimumContentConfidenceScore": 0.8739942275825291,
+        "blockTypeConfidenceScore": 0.9998833077248994
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 160,
+      "bottomRightX": 643,
+      "bottomRightY": 189,
+      "content": "प्राजापत्यः पुरोडाशो ह्यानीयः पुरोऽध्वरे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.880795889607812,
+        "minimumContentConfidenceScore": 0.5277907977589521,
+        "blockTypeConfidenceScore": 0.9999884368330701
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 189,
+      "bottomRightX": 683,
+      "bottomRightY": 214,
+      "content": "एन्द्रस्ततोऽनु चाप्नेयः प्रदेयः सर्वतः क्रतौ ॥ ६४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9334693219262116,
+        "minimumContentConfidenceScore": 0.5604509507505686,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 218,
+      "bottomRightX": 742,
+      "bottomRightY": 308,
+      "content": "In the sacrifice the order of offering is: the first oblation of ground-rice is to be offered to Prajāpati (called Prājāpatya) followed by the offering to Indra. (Aindra) and then to Agni (Agneya) 64",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910944870215106,
+        "minimumContentConfidenceScore": 0.9001879509910852,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 311,
+      "bottomRightX": 654,
+      "bottomRightY": 338,
+      "content": "ततो नु भवतो भागः पुरोडाशो मया कृतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9703049939697297,
+        "minimumContentConfidenceScore": 0.7732436805769487,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 338,
+      "bottomRightX": 634,
+      "bottomRightY": 365,
+      "content": "तेन भागेन भुवतेन नित्यं यज्ञकृतेन हि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9673310902400676,
+        "minimumContentConfidenceScore": 0.882063758197718,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 365,
+      "bottomRightX": 689,
+      "bottomRightY": 394,
+      "content": "पूर्ववत् तै समुत्साहः श्यामवीर्यं भविष्यति ॥ ६५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9281189925151985,
+        "minimumContentConfidenceScore": 0.4883877018153621,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 403,
+      "bottomRightX": 743,
+      "bottomRightY": 490,
+      "content": "Now I have enjoined that the next oblation of ground-rice would be yours share; with the partaking of your share by you in the performance of sacrifice every day, you shall regain your old enthusiasm and also acquire new vigour. 65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995147100740258,
+        "minimumContentConfidenceScore": 0.9849708216965061,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 497,
+      "bottomRightX": 659,
+      "bottomRightY": 525,
+      "content": "ये चामृतकणस्तोयेऽं क्षीरोदस्य स्थितास्तव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9201142044526225,
+        "minimumContentConfidenceScore": 0.7992715221863972,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 525,
+      "bottomRightX": 704,
+      "bottomRightY": 554,
+      "content": "शरीरचूर्णं वा यत्ते² ज्योत्स्नाश्चापि ये लवाः ॥ ६६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9603520706580196,
+        "minimumContentConfidenceScore": 0.7429150808012299,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 556,
+      "bottomRightX": 663,
+      "bottomRightY": 584,
+      "content": "तत् सर्वं भवतो ज्योत्स्नायोगादनुदिनं विधो ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9490039496617335,
+        "minimumContentConfidenceScore": 0.7240844422375815,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 584,
+      "bottomRightX": 681,
+      "bottomRightY": 614,
+      "content": "वृद्धि यास्यति सततं क्षीरसागरगर्भगम्⁴ ॥ ६७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.973089717253896,
+        "minimumContentConfidenceScore": 0.9139668298763151,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 619,
+      "bottomRightX": 746,
+      "bottomRightY": 711,
+      "content": "O Vidhb (Candra) ! that quantum of dusts of your body, that of splendour and that of nectar whatever remain in the water of Kṣiroda sea will swell up constantly every day by the contact of your splendour. 66-67",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9896615086662149,
+        "minimumContentConfidenceScore": 0.6646884695428958,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 721,
+      "bottomRightX": 656,
+      "bottomRightY": 748,
+      "content": "स्वारोचिपेऽन्तरे प्राप्ते द्वितीये शंकरांशजः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.973966239580335,
+        "minimumContentConfidenceScore": 0.8996197339956022,
+        "blockTypeConfidenceScore": 0.9999727018181879
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 748,
+      "bottomRightX": 699,
+      "bottomRightY": 779,
+      "content": "दुर्वासा भविता विप्रः प्रचण्डश्चण्ड भानुवत्⁵ ॥ ६८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9839849609451862,
+        "minimumContentConfidenceScore": 0.9003951845376511,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 803,
+      "bottomRightX": 748,
+      "bottomRightY": 848,
+      "content": "1. Soma=Moon is called Rājan, because he is the protector or the king of the plants.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974903039067272,
+        "minimumContentConfidenceScore": 0.9724166954743724,
+        "blockTypeConfidenceScore": 0.9184388426132059
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 850,
+      "bottomRightX": 533,
+      "bottomRightY": 873,
+      "content": "2. याचामृततलाः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8806416140669696,
+        "minimumContentConfidenceScore": 0.644369146408647,
+        "blockTypeConfidenceScore": 0.9999389685688888
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 875,
+      "bottomRightX": 500,
+      "bottomRightY": 897,
+      "content": "3. यावत्ते M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9372450869660024,
+        "minimumContentConfidenceScore": 0.8120502739879905,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 901,
+      "bottomRightX": 506,
+      "bottomRightY": 924,
+      "content": "4. मध्यगम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9821052883929604,
+        "minimumContentConfidenceScore": 0.9474343181484939,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 927,
+      "bottomRightX": 552,
+      "bottomRightY": 947,
+      "content": "5. प्रचण्डचण्डभास्वरः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952811611668438,
+        "minimumContentConfidenceScore": 0.9862671728325999,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "references"
+    }
+  ]
+}

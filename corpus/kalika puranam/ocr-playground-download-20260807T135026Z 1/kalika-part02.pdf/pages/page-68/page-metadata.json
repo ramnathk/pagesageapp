@@ -1,0 +1,626 @@
+{
+  "index": 67,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 786
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9615378651852297,
+    "minimumPageConfidenceScore": 0.23917902572130723
+  },
+  "blocks": [
+    {
+      "topLeftX": 29,
+      "topLeftY": 33,
+      "bottomRightX": 121,
+      "bottomRightY": 54,
+      "content": "Chapter Ten",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999569673132835,
+        "minimumContentConfidenceScore": 0.9999530337451736,
+        "blockTypeConfidenceScore": 0.9999419595772785
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 679,
+      "topLeftY": 35,
+      "bottomRightX": 699,
+      "bottomRightY": 52,
+      "content": "53",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999880792130387,
+        "minimumContentConfidenceScore": 0.9999880792130387,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 79,
+      "bottomRightX": 284,
+      "bottomRightY": 105,
+      "content": "अथ दक्षोऽपि वृत्तान्तं सर्वं श्रुत्वा सतीमुखात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.886726035814951,
+        "minimumContentConfidenceScore": 0.7683502855813392,
+        "blockTypeConfidenceScore": 0.9982487881740059
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 105,
+      "bottomRightX": 303,
+      "bottomRightY": 130,
+      "content": "चिन्तयामास देवेयं मत्सृता शम्भवे कथम् ॥ ४० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9673407891755547,
+        "minimumContentConfidenceScore": 0.8969402992368396,
+        "blockTypeConfidenceScore": 0.9999732978321718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 131,
+      "bottomRightX": 267,
+      "bottomRightY": 156,
+      "content": "आगतोऽपि महादेवः प्रसन्नः सञ्जगाम ह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9513554651633447,
+        "minimumContentConfidenceScore": 0.8660516396912564,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 157,
+      "bottomRightX": 293,
+      "bottomRightY": 183,
+      "content": "पुनरेव कथं सोऽपि सुतार्थेऽत्यर्थमीप्सितः ॥ ४१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9676734732485306,
+        "minimumContentConfidenceScore": 0.7994554443475973,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 188,
+      "bottomRightX": 353,
+      "bottomRightY": 323,
+      "content": "On the other hand, Dakṣa having heard everything from Sati pondered over the matter: \"How should I give my daughter in marriage to Sambhu? It is true that being pleased with her Mahādeva had come here but he has also gone back. Will he be again immensely interested to marry my daughter? 40-41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903811782533016,
+        "minimumContentConfidenceScore": 0.6344315013538755,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 326,
+      "bottomRightX": 284,
+      "bottomRightY": 351,
+      "content": "प्रस्थाप्यो वा मया तस्य दूतो निकटमञ्जसा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9536123267293676,
+        "minimumContentConfidenceScore": 0.7000081528228603,
+        "blockTypeConfidenceScore": 0.9998737733040751
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 351,
+      "bottomRightX": 323,
+      "bottomRightY": 378,
+      "content": "नेतृदयोग्यं न गृह्णीयाद् यद्येनां विभुरात्मने ॥ ४२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8902438486872521,
+        "minimumContentConfidenceScore": 0.5467140806801853,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 381,
+      "bottomRightX": 353,
+      "bottomRightY": 448,
+      "content": "\"Should I send a messenger to him without delay? No, that does not look nice. If Mahādeva does not accept her for him? 42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995991591430919,
+        "minimumContentConfidenceScore": 0.9952244426089084,
+        "blockTypeConfidenceScore": 0.9999933243243502
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 451,
+      "bottomRightX": 263,
+      "bottomRightY": 477,
+      "content": "अथवा पूजयिष्यामि तमेव वृषभध्वजम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9704612364851695,
+        "minimumContentConfidenceScore": 0.883940289030161,
+        "blockTypeConfidenceScore": 0.9999841454156853
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 478,
+      "bottomRightX": 287,
+      "bottomRightY": 504,
+      "content": "मदीयतनयाभर्ता स्वयमेव यथा भवेत् ॥ ४३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.934069391889488,
+        "minimumContentConfidenceScore": 0.6208203636576419,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 509,
+      "bottomRightX": 358,
+      "bottomRightY": 555,
+      "content": "\"Or, should I myself worship the bull-rider (Mahādeva) so that he, of his own, becomes the husband of my daughter. 43",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998540240198165,
+        "minimumContentConfidenceScore": 0.9991078561825288,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 558,
+      "bottomRightX": 278,
+      "bottomRightY": 585,
+      "content": "तथैव पूजितः सोऽपि वाञ्छन्त्यातिप्रयत्नतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.955565382426804,
+        "minimumContentConfidenceScore": 0.7995511255307759,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 586,
+      "bottomRightX": 297,
+      "bottomRightY": 613,
+      "content": "शम्भुभवतु मद्भूतत्वेवं दत्तञ्च तेन तत् ॥ ४४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.946475770956969,
+        "minimumContentConfidenceScore": 0.7635545728663677,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 615,
+      "bottomRightX": 358,
+      "bottomRightY": 684,
+      "content": "\"My daughter also with the desire 'let Sambhu be my husband' worshipped him with great devotion and he too granted her the said prayer.\" 44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998731351014078,
+        "minimumContentConfidenceScore": 0.9770226525315833,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 685,
+      "bottomRightX": 271,
+      "bottomRightY": 710,
+      "content": "इति चिन्तयतस्तस्य दक्षस्य पुरतो विधिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960392672158206,
+        "minimumContentConfidenceScore": 0.9912903143047842,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 711,
+      "bottomRightX": 299,
+      "bottomRightY": 738,
+      "content": "उपस्थितो हंसरथः सावित्रीसहितस्तदा ॥ ४५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9452486445333864,
+        "minimumContentConfidenceScore": 0.6844392535551966,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 743,
+      "bottomRightX": 359,
+      "bottomRightY": 789,
+      "content": "While Dakṣa was thus pondering over the matter Brahmā with Sāvitri, in his swan-chariot arrived in front of him. 45",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9933697770688281,
+        "minimumContentConfidenceScore": 0.8801530489258255,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 794,
+      "bottomRightX": 282,
+      "bottomRightY": 821,
+      "content": "तं दृष्ट्वा वेधसं दक्षः प्रणम्यावनतः स्थितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9642710658276358,
+        "minimumContentConfidenceScore": 0.7940941487456524,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 822,
+      "bottomRightX": 323,
+      "bottomRightY": 848,
+      "content": "आसनञ्च ददौ तस्मै समाभाष्य यथोचितम् ॥ ४६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946344856849156,
+        "minimumContentConfidenceScore": 0.9827921283733768,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 854,
+      "bottomRightX": 360,
+      "bottomRightY": 899,
+      "content": "Dakṣa, having seen Brahmā, addressed him in appropriate words, saluted him by bowing down and offered him a seat. 46",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999312757294965,
+        "minimumContentConfidenceScore": 0.9996525412917006,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 68,
+      "bottomRightX": 599,
+      "bottomRightY": 93,
+      "content": "ततस्तं सर्वलोकेशं तत्रागमनकारणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9833061697258412,
+        "minimumContentConfidenceScore": 0.9653707032300602,
+        "blockTypeConfidenceScore": 0.999853394075417
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 94,
+      "bottomRightX": 673,
+      "bottomRightY": 119,
+      "content": "दक्षः पप्रच्छ विप्रेन्द्राद्विचिन्ताविष्टोऽपि ह्यधितः ॥ ४७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9078815791225011,
+        "minimumContentConfidenceScore": 0.7660203226313579,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 128,
+      "bottomRightX": 703,
+      "bottomRightY": 194,
+      "content": "O chief of vipras! though Dakṣa was in a perplexing mood, became cheerful and enquired from the lord of the worlds (Brahmā) the purpose of his visit. 47",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971369051964393,
+        "minimumContentConfidenceScore": 0.95018445842305,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 518,
+      "topLeftY": 214,
+      "bottomRightX": 577,
+      "bottomRightY": 233,
+      "content": "# दक्ष उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9099649860391043,
+        "minimumContentConfidenceScore": 0.7310580991372809,
+        "blockTypeConfidenceScore": 0.8665408004378093
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 241,
+      "bottomRightX": 600,
+      "bottomRightY": 269,
+      "content": "तवात्रागमने हेतु कथयस्व जगद्गुरो ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8795815351013573,
+        "minimumContentConfidenceScore": 0.6354595881841346,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 270,
+      "bottomRightX": 642,
+      "bottomRightY": 295,
+      "content": "पुत्रस्नेहात् कार्यवशादथवाथममागतः ॥ ४८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9834530741268356,
+        "minimumContentConfidenceScore": 0.9436696823410416,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 300,
+      "bottomRightX": 460,
+      "bottomRightY": 319,
+      "content": "Dakṣa said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8740633538182111,
+        "minimumContentConfidenceScore": 0.622339077085528,
+        "blockTypeConfidenceScore": 0.8517650334120996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 321,
+      "bottomRightX": 707,
+      "bottomRightY": 387,
+      "content": "O my preceptor! is it due to the affection to your son or is it in connection with some specific work you have come here? Tell me the purpose of your visit. 48",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909532183418703,
+        "minimumContentConfidenceScore": 0.705044529220576,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 514,
+      "topLeftY": 392,
+      "bottomRightX": 592,
+      "bottomRightY": 414,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986692617419005,
+        "minimumContentConfidenceScore": 0.9963573587473401,
+        "blockTypeConfidenceScore": 0.9984814373744049
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 419,
+      "bottomRightX": 613,
+      "bottomRightY": 445,
+      "content": "इति पृष्टः सुरश्रेष्ठो दक्षेण सुमहात्मना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9141192199488279,
+        "minimumContentConfidenceScore": 0.7869455718902948,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 445,
+      "bottomRightX": 648,
+      "bottomRightY": 470,
+      "content": "प्रहसन्नव्रवीद्वाक्यं मोदयस्तं प्रजापतिम् ॥ ४९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9590665037055298,
+        "minimumContentConfidenceScore": 0.852910244158036,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 477,
+      "bottomRightX": 493,
+      "bottomRightY": 496,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9549934264852368,
+        "minimumContentConfidenceScore": 0.8911843386928413,
+        "blockTypeConfidenceScore": 0.9996105757607444
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 497,
+      "bottomRightX": 710,
+      "bottomRightY": 563,
+      "content": "The superior most of the gods (Brahmā), being thus accosted by Dakṣa, the great, spoke smilingly, which pleased the creator (Dakṣa). 49",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997781544924753,
+        "minimumContentConfidenceScore": 0.9987194268261772,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 530,
+      "topLeftY": 568,
+      "bottomRightX": 577,
+      "bottomRightY": 592,
+      "content": "# बह्रोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8177388040945421,
+        "minimumContentConfidenceScore": 0.6355130120956153,
+        "blockTypeConfidenceScore": 0.9990665098282089
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 594,
+      "bottomRightX": 596,
+      "bottomRightY": 618,
+      "content": "शृणु दक्ष यदर्थं ते समीपमहमागतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.973104638752603,
+        "minimumContentConfidenceScore": 0.905478699302573,
+        "blockTypeConfidenceScore": 0.9999866487378297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 618,
+      "bottomRightX": 671,
+      "bottomRightY": 644,
+      "content": "तल्लोकस्य हितं पथ्यं भवतोऽपि तदीप्सितम् ॥ ५० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9682236508945563,
+        "minimumContentConfidenceScore": 0.8879765069764872,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 653,
+      "bottomRightX": 468,
+      "bottomRightY": 671,
+      "content": "Brahmā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981872947983649,
+        "minimumContentConfidenceScore": 0.9961608784950676,
+        "blockTypeConfidenceScore": 0.9999507689867486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 672,
+      "bottomRightX": 713,
+      "bottomRightY": 741,
+      "content": "O Dakṣa! hear from me the purpose for which I have come to you, which is good and beneficial to the world and desired by you as well. 50",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999419593906465,
+        "minimumContentConfidenceScore": 0.9993815672731281,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 741,
+      "bottomRightX": 623,
+      "bottomRightY": 767,
+      "content": "तव पुत्र्या समाराध्य महादेवं जगत्पतिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.925425734113546,
+        "minimumContentConfidenceScore": 0.6013990316917405,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 767,
+      "bottomRightX": 671,
+      "bottomRightY": 791,
+      "content": "यो वरः प्राधितः सोऽच्च स्वयमेवागतो गृहम् ॥ ५१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9259890148888188,
+        "minimumContentConfidenceScore": 0.5954064253303524,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 792,
+      "bottomRightX": 713,
+      "bottomRightY": 836,
+      "content": "The boon that your daughter prayed for by propitiating Hara, today has itself come to your residence. 51",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995898721956211,
+        "minimumContentConfidenceScore": 0.9965342853473935,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 837,
+      "bottomRightX": 615,
+      "bottomRightY": 863,
+      "content": "शम्भुना तव पुत्र्यर्थं त्वत्सकाशमहं पुनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939107437110786,
+        "minimumContentConfidenceScore": 0.9882311441132025,
+        "blockTypeConfidenceScore": 0.999985933501902
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 863,
+      "bottomRightX": 675,
+      "bottomRightY": 888,
+      "content": "प्रस्थापितोऽस्मि यत् कृत्यं श्रेयस्तदवधारय ॥ ५२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9669097335906647,
+        "minimumContentConfidenceScore": 0.7992250258946636,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 888,
+      "bottomRightX": 708,
+      "bottomRightY": 933,
+      "content": "I have been sent to you by Sambhu for your daughter, now decide your action what you deem the best. 52",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996669164460708,
+        "minimumContentConfidenceScore": 0.9933983756335444,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 929,
+      "bottomRightX": 131,
+      "bottomRightY": 952,
+      "content": "1. विकसार्थता M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8819819624403323,
+        "minimumContentConfidenceScore": 0.6494060961557429,
+        "blockTypeConfidenceScore": 0.9221773513635535
+      },
+      "type": "footer"
+    }
+  ]
+}

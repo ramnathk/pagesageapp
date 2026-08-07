@@ -1,0 +1,574 @@
+{
+  "index": 52,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1019,
+    "width": 767
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.960453850549612,
+    "minimumPageConfidenceScore": 0.12349417161311187
+  },
+  "blocks": [
+    {
+      "topLeftX": 48,
+      "topLeftY": 23,
+      "bottomRightX": 70,
+      "bottomRightY": 43,
+      "content": "38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99989784807358,
+        "minimumContentConfidenceScore": 0.99989784807358,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 632,
+      "topLeftY": 24,
+      "bottomRightX": 732,
+      "bottomRightY": 51,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.984450885490605,
+        "minimumContentConfidenceScore": 0.984450885490605,
+        "blockTypeConfidenceScore": 0.999996863894312
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 62,
+      "bottomRightX": 298,
+      "bottomRightY": 89,
+      "content": "एतस्मिन्नन्तरे दक्षश्चिरं कालं तपोरतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9339764724609777,
+        "minimumContentConfidenceScore": 0.9074110412145866,
+        "blockTypeConfidenceScore": 0.997940499142613
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 90,
+      "bottomRightX": 305,
+      "bottomRightY": 117,
+      "content": "नियमेर्बहुभिर्देवीमाराधयत सुव्रतः ॥ ६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8459399068605953,
+        "minimumContentConfidenceScore": 0.6645290505323865,
+        "blockTypeConfidenceScore": 0.999921924012059
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 117,
+      "bottomRightX": 382,
+      "bottomRightY": 179,
+      "content": "Meanwhile Dakṣa, the good ascetic following the plethora of rules of penance, had been propitiating Devi for a long time.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9679287759007499,
+        "minimumContentConfidenceScore": 0.706346165323689,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 182,
+      "bottomRightX": 303,
+      "bottomRightY": 208,
+      "content": "ततो नियमयुक्तस्य दक्षस्य मुनिसत्तमाः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9782001572291201,
+        "minimumContentConfidenceScore": 0.9485991966684395,
+        "blockTypeConfidenceScore": 0.9998376633096937
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 208,
+      "bottomRightX": 328,
+      "bottomRightY": 232,
+      "content": "योगनिद्रां पूजयतः प्रत्यक्षमभवच्छिवा ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9725143171400449,
+        "minimumContentConfidenceScore": 0.8650138363431215,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 233,
+      "bottomRightX": 380,
+      "bottomRightY": 294,
+      "content": "O superior ascetics I while Dakṣa was thus worshipping Yoganidrā with restrain she appeared before him in her person.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9685699997700449,
+        "minimumContentConfidenceScore": 0.6695734745943868,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 294,
+      "bottomRightX": 317,
+      "bottomRightY": 320,
+      "content": "ततः प्रत्यक्षतो दृष्ट्वा विष्णुमायां जगन्मयीम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.966768050283189,
+        "minimumContentConfidenceScore": 0.8578626463011673,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 320,
+      "bottomRightX": 326,
+      "bottomRightY": 344,
+      "content": "कृतकृत्यमथात्मानं मेने दक्षः प्रजापतिः ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818739733065659,
+        "minimumContentConfidenceScore": 0.9235963837311973,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 346,
+      "bottomRightX": 379,
+      "bottomRightY": 407,
+      "content": "Then Dakṣa, the lord of the people, having perceived the world-pervading Viṣṇumāyā before him considered himself successful.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970299923622729,
+        "minimumContentConfidenceScore": 0.9510053418153893,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 409,
+      "bottomRightX": 323,
+      "bottomRightY": 437,
+      "content": "सिहृश्यां कालिकां कृष्णां पीनोत्तु जूपयोधराम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.791237528842575,
+        "minimumContentConfidenceScore": 0.5463236940125784,
+        "blockTypeConfidenceScore": 0.999969840959284
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 437,
+      "bottomRightX": 342,
+      "bottomRightY": 462,
+      "content": "चतुर्भुजां चारुवक्त्रां नीलोत्पलधरां शुभाम् ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9521285995437172,
+        "minimumContentConfidenceScore": 0.7601057557670148,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 462,
+      "bottomRightX": 306,
+      "bottomRightY": 488,
+      "content": "वरदाभयदां खड्गहस्तां सर्वगुणान्विताम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9817261411788484,
+        "minimumContentConfidenceScore": 0.9677706085516988,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 488,
+      "bottomRightX": 338,
+      "bottomRightY": 513,
+      "content": "आरक्तनयनां चारुमुक्तकेशीं मनोहराम् ॥ १० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9925199357654542,
+        "minimumContentConfidenceScore": 0.9797762433814546,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 513,
+      "bottomRightX": 304,
+      "bottomRightY": 539,
+      "content": "दृष्ट्वा दक्षोऽथ तुष्टाव महामायां प्रजापतिः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9601626863430296,
+        "minimumContentConfidenceScore": 0.8833143093384097,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 539,
+      "bottomRightX": 333,
+      "bottomRightY": 565,
+      "content": "प्रीत्या परमया युक्तो विनयानतकन्धरः ॥ ११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.979706968681902,
+        "minimumContentConfidenceScore": 0.9296956392525024,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 566,
+      "bottomRightX": 375,
+      "bottomRightY": 743,
+      "content": "Kālī of the black complexion is seated on a lion, she has swelling high breasts, four arms, lovely face, a blue lotus and a sword in her two hands, while the other two hands are in varada (bestowing boon) and abhayada (removing fear) pose, she is with red eyes, lovely open hair, and endowed with all virtues, she looks charming; Dakṣa, the lord of the people, having seen Mahāmāyā in the above shape started praying her by lowering his head with great pleasure.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954156422805938,
+        "minimumContentConfidenceScore": 0.672047545995682,
+        "blockTypeConfidenceScore": 0.9999818805158571
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 750,
+      "bottomRightX": 246,
+      "bottomRightY": 769,
+      "content": "# दक्ष उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9323421846218256,
+        "minimumContentConfidenceScore": 0.7981867180347457,
+        "blockTypeConfidenceScore": 0.6788500605230047
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 772,
+      "bottomRightX": 287,
+      "bottomRightY": 800,
+      "content": "आनन्दरूपिणीं देवीं जगदानन्दकारिणीम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8703120876652922,
+        "minimumContentConfidenceScore": 0.6703253097838977,
+        "blockTypeConfidenceScore": 0.9989676415657223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 800,
+      "bottomRightX": 364,
+      "bottomRightY": 828,
+      "content": "सृष्टिस्थित्यन्तरूपां तां स्तोमि लक्ष्मीं हरेः शुभाम् ॥ १२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9659428289558838,
+        "minimumContentConfidenceScore": 0.8544427926377568,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 823,
+      "bottomRightX": 128,
+      "bottomRightY": 844,
+      "content": "Dakṣa said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8978834161464337,
+        "minimumContentConfidenceScore": 0.7961961439457862,
+        "blockTypeConfidenceScore": 0.977928147648754
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 846,
+      "bottomRightX": 370,
+      "bottomRightY": 896,
+      "content": "I pray her, who is the cause of delight of the world and is herself the embodiment of delight, who is the creation,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998202140827325,
+        "minimumContentConfidenceScore": 0.9968383940008322,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 903,
+      "bottomRightX": 169,
+      "bottomRightY": 928,
+      "content": "1. पीनोन्नतपयोधराम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9880153227520722,
+        "minimumContentConfidenceScore": 0.9657919542950176,
+        "blockTypeConfidenceScore": 0.8233110019374187
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 79,
+      "bottomRightX": 732,
+      "bottomRightY": 123,
+      "content": "existence and the end of the world, who is auspicious Lakṣmī of Hari.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951826221577407,
+        "minimumContentConfidenceScore": 0.9526977445761577,
+        "blockTypeConfidenceScore": 0.9872803306155327
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 123,
+      "bottomRightX": 663,
+      "bottomRightY": 150,
+      "content": "सत्त्वोद्रेकप्रकाशेन यज्ज्योतिस्तत्त्वमुत्तमम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8885326030438252,
+        "minimumContentConfidenceScore": 0.7934522673971504,
+        "blockTypeConfidenceScore": 0.9999010660806753
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 150,
+      "bottomRightX": 690,
+      "bottomRightY": 176,
+      "content": "स्वप्रकाशं जगद्गाम तत्त्वांशं महेश्वरि ॥ १३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8713428884620853,
+        "minimumContentConfidenceScore": 0.6286503168760637,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 183,
+      "bottomRightX": 734,
+      "bottomRightY": 270,
+      "content": "O Maheśvarī! what is the ultimate reality in the form of self-illuminating light, manifested by the exposure of the pure attribute (sattva), and the ultimate resort of the world is only a part of thine.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936225825442477,
+        "minimumContentConfidenceScore": 0.7956865532900703,
+        "blockTypeConfidenceScore": 0.999985933501902
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 273,
+      "bottomRightX": 661,
+      "bottomRightY": 300,
+      "content": "रजोगुणातिरेकेण यत् कामस्य प्रकाशनम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9868029801368046,
+        "minimumContentConfidenceScore": 0.9526644803361372,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 301,
+      "bottomRightX": 695,
+      "bottomRightY": 326,
+      "content": "रागस्वरूपं मध्यस्थं तत्तेऽशांशं जगन्मयि ॥ १४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9713592626383226,
+        "minimumContentConfidenceScore": 0.8101936698393263,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 330,
+      "bottomRightX": 732,
+      "bottomRightY": 396,
+      "content": "O Jaganmayī! what is manifested as the pleasure and passion due to unequalness of rajas (light), which is the middle of the process, is a part of thy parts.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960006550014875,
+        "minimumContentConfidenceScore": 0.9134023924000515,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 399,
+      "bottomRightX": 649,
+      "bottomRightY": 426,
+      "content": "तमोगुणातिरेकेण यद्व्यनमोहप्रकाशनम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.860491974456542,
+        "minimumContentConfidenceScore": 0.7253387465480036,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 427,
+      "bottomRightX": 693,
+      "bottomRightY": 455,
+      "content": "आच्छादनं चेतनानां तत्ते चांशांशगोचरम् ॥ १५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891973213110428,
+        "minimumContentConfidenceScore": 0.9428990668471398,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 460,
+      "bottomRightX": 732,
+      "bottomRightY": 526,
+      "content": "What is manifested as the delusion of mind on account of unequalness of tamas (darkness), which engulfs the consciousness is a part of thy parts.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998654035551884,
+        "minimumContentConfidenceScore": 0.9984194561440698,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 532,
+      "bottomRightX": 661,
+      "bottomRightY": 559,
+      "content": "परा परात्मिका शुद्धा निर्मला लोकमोहिनी।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9632084528346511,
+        "minimumContentConfidenceScore": 0.8626516671386847,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 559,
+      "bottomRightX": 699,
+      "bottomRightY": 585,
+      "content": "त्वं त्रिरूपा त्रयी कीर्तिर्वात्तास्य जगतो गतिः ॥ १६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9858604499310345,
+        "minimumContentConfidenceScore": 0.8993051608182853,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 588,
+      "bottomRightX": 731,
+      "bottomRightY": 695,
+      "content": "Thou art the enchantress of all the people, thou art pure, bright and the highest of the highests; thou art three-fold (sattva-rajas-tamas, or Brahmā-Viṣṇu-Siva) and trayī (the three Vedas), the fame, thou alone art the resort of the three worlds.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9881899104888225,
+        "minimumContentConfidenceScore": 0.7805179785081411,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 700,
+      "bottomRightX": 673,
+      "bottomRightY": 728,
+      "content": "विभर्ति माधवो धात्रीं यथा मूर्त्या निजोत्थया।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8790384677879589,
+        "minimumContentConfidenceScore": 0.7166327666829055,
+        "blockTypeConfidenceScore": 0.9999780659713836
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 728,
+      "bottomRightX": 701,
+      "bottomRightY": 757,
+      "content": "सा मूर्तिस्तव सर्वेषां जगतामुपकारिणी ॥ १७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9832565825444776,
+        "minimumContentConfidenceScore": 0.9040357821269925,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 762,
+      "bottomRightX": 731,
+      "bottomRightY": 826,
+      "content": "Thou art in the shape of that image by which Mādhava has been supporting this earth (dhātrī); that image of thine is beneficial to the world.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986677910778531,
+        "minimumContentConfidenceScore": 0.9816158090541443,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 833,
+      "bottomRightX": 666,
+      "bottomRightY": 860,
+      "content": "महानुभावा त्वं विश्वशक्तिः सूक्ष्मापराजिता।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9725408353665997,
+        "minimumContentConfidenceScore": 0.9134802656960281,
+        "blockTypeConfidenceScore": 0.9999865295319578
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 860,
+      "bottomRightX": 695,
+      "bottomRightY": 887,
+      "content": "यदूर्ध्वाधोनिरोधेन व्यज्यते पवनेः परम् ॥ १८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9406538376839395,
+        "minimumContentConfidenceScore": 0.6314949212414539,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 909,
+      "bottomRightX": 521,
+      "bottomRightY": 934,
+      "content": "1. तत्त्वांशं महेश्वरि M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9928778323744353,
+        "minimumContentConfidenceScore": 0.9729418689307974,
+        "blockTypeConfidenceScore": 0.9987216859981096
+      },
+      "type": "references"
+    }
+  ]
+}

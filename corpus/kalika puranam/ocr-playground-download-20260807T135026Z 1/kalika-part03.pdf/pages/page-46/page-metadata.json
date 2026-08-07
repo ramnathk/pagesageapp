@@ -1,0 +1,496 @@
+{
+  "index": 45,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9561698041204043,
+    "minimumPageConfidenceScore": 0.18362045075558586
+  },
+  "blocks": [
+    {
+      "topLeftX": 72,
+      "topLeftY": 31,
+      "bottomRightX": 102,
+      "bottomRightY": 49,
+      "content": "128",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999551793156879,
+        "minimumContentConfidenceScore": 0.9999551793156879,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 655,
+      "topLeftY": 32,
+      "bottomRightX": 755,
+      "bottomRightY": 56,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946541211740523,
+        "minimumContentConfidenceScore": 0.9946541211740523,
+        "blockTypeConfidenceScore": 0.9999966988368763
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 198,
+      "topLeftY": 78,
+      "bottomRightX": 277,
+      "bottomRightY": 103,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8453813329775696,
+        "minimumContentConfidenceScore": 0.7007613115465414,
+        "blockTypeConfidenceScore": 0.9463486939288919
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 111,
+      "bottomRightX": 298,
+      "bottomRightY": 136,
+      "content": "तच्छ्रुत्वा वचनं तस्य ब्रह्मसूनोर्महात्मनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8877635877522086,
+        "minimumContentConfidenceScore": 0.5278896076844455,
+        "blockTypeConfidenceScore": 0.9995462569963531
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 137,
+      "bottomRightX": 361,
+      "bottomRightY": 165,
+      "content": "जगाद वाक्पतिः शक्रे वीतिहोत्रोऽथ तं मुनिम् ॥ १४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.925965961889928,
+        "minimumContentConfidenceScore": 0.5314313910457308,
+        "blockTypeConfidenceScore": 0.9997152900864609
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 177,
+      "bottomRightX": 183,
+      "bottomRightY": 199,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9405088989605394,
+        "minimumContentConfidenceScore": 0.8524135617041386,
+        "blockTypeConfidenceScore": 0.5924493867205309
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 206,
+      "bottomRightX": 396,
+      "bottomRightY": 273,
+      "content": "Hearing these words from the mouth of the great Dakṣa, son of Brahmā, Bṛhaspati, Indra and Agni spoke to that sage. 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918914053400691,
+        "minimumContentConfidenceScore": 0.9169162896892245,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 294,
+      "bottomRightX": 258,
+      "bottomRightY": 319,
+      "content": "# त ऊचु",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8124913968881687,
+        "minimumContentConfidenceScore": 0.6583660185659669,
+        "blockTypeConfidenceScore": 0.9464408388860591
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 323,
+      "bottomRightX": 332,
+      "bottomRightY": 350,
+      "content": "शयो वातो निशानायस्तस्मिन् क्षीणे क्षयं गताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8037254675482292,
+        "minimumContentConfidenceScore": 0.4277370456787329,
+        "blockTypeConfidenceScore": 0.9999597088831099
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 351,
+      "bottomRightX": 332,
+      "bottomRightY": 377,
+      "content": "सर्वो पथ्यो द्विजश्रेष्ठं तद्धानियैन्नहानिकृत् ॥ १५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8614869435039438,
+        "minimumContentConfidenceScore": 0.5460129617553005,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 392,
+      "bottomRightX": 177,
+      "bottomRightY": 413,
+      "content": "They (gods) said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988636832692128,
+        "minimumContentConfidenceScore": 0.9970362072336599,
+        "blockTypeConfidenceScore": 0.9858718395483772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 419,
+      "bottomRightX": 394,
+      "bottomRightY": 511,
+      "content": "O Superior most of the twice-born-ones I Candra (moon) has waned; while Candra has waned all the plants and the herbs have been destroyed and the destruction of them causes the greatest harm to the sacrifice. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914940270935976,
+        "minimumContentConfidenceScore": 0.6957145949135682,
+        "blockTypeConfidenceScore": 0.9999593512842658
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 519,
+      "bottomRightX": 305,
+      "bottomRightY": 547,
+      "content": "यज्ञे विनष्टे सकलाः प्रजाः क्षुद्रभयकातराः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9102683861132226,
+        "minimumContentConfidenceScore": 0.6776250959080692,
+        "blockTypeConfidenceScore": 0.9999805692637573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 549,
+      "bottomRightX": 355,
+      "bottomRightY": 576,
+      "content": "वृष्टभभवान्महदृढुःखं प्राप्य नष्टाश्च काश्चन ॥ १६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9466939743302133,
+        "minimumContentConfidenceScore": 0.7461773224573498,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 588,
+      "bottomRightX": 393,
+      "bottomRightY": 682,
+      "content": "With the cessation of performance of sacrifice there is no rain, and on account of drought all the people have been suffering from hunger, and are in constant fear; some affected by sufferings have died. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999676159330814,
+        "minimumContentConfidenceScore": 0.9996684697019241,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 696,
+      "bottomRightX": 292,
+      "bottomRightY": 724,
+      "content": "क्षयोऽयं रात्रिनाथस्य यस्ते कोपात् प्रवर्तते",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.955465561302532,
+        "minimumContentConfidenceScore": 0.8551586760319102,
+        "blockTypeConfidenceScore": 0.9999144150525098
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 725,
+      "bottomRightX": 313,
+      "bottomRightY": 751,
+      "content": "स सर्वजगतो ब्रह्मन्नभावार्थमुपस्थितः ॥ १७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.968223006517347,
+        "minimumContentConfidenceScore": 0.8400547768042754,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 760,
+      "bottomRightX": 393,
+      "bottomRightY": 826,
+      "content": "O Brahman I that the decay which has been going on in Candra, the lord of the night, that has threatened the destruction of the entire world. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992976944821896,
+        "minimumContentConfidenceScore": 0.9811707933149475,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 868,
+      "bottomRightX": 232,
+      "bottomRightY": 943,
+      "content": "1. 1. M.\n2. 2. M.\n3. 3.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7841162369486597,
+        "minimumContentConfidenceScore": 0.46781515246483324,
+        "blockTypeConfidenceScore": 0.9853443582840211
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 72,
+      "bottomRightX": 674,
+      "bottomRightY": 99,
+      "content": "नाधुना तत् त्रिभुवने यन्न क्षुब्धं नु किंचन ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9059774830673126,
+        "minimumContentConfidenceScore": 0.7291379566511597,
+        "blockTypeConfidenceScore": 0.9996743071173864
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 470,
+      "topLeftY": 99,
+      "bottomRightX": 733,
+      "bottomRightY": 128,
+      "content": "विप्लुतं वास्ति विप्रेन्द्र स्थावराः पतगाश्च वा¹ ॥ १८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9497792544667991,
+        "minimumContentConfidenceScore": 0.8589126495252314,
+        "blockTypeConfidenceScore": 0.9999815229018083
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 135,
+      "bottomRightX": 759,
+      "bottomRightY": 205,
+      "content": "O Superior most of the twice-born-ones I now there is none in the three worlds which is not effected or raged by that cause (decay of Candra), be that mountains, or birds. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989912116239799,
+        "minimumContentConfidenceScore": 0.9750339543278292,
+        "blockTypeConfidenceScore": 0.9999850990607846
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 208,
+      "bottomRightX": 664,
+      "bottomRightY": 232,
+      "content": "न यज्ञाः संप्रवर्तन्ते न तपस्यन्ति तापसाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974600359469623,
+        "minimumContentConfidenceScore": 0.9914170935813317,
+        "blockTypeConfidenceScore": 0.9999853374722015
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 234,
+      "bottomRightX": 729,
+      "bottomRightY": 260,
+      "content": "आहारदुःखान्निश्रीकाः प्रजाः क्षीणा भयातुराः ॥ १९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9884044075686912,
+        "minimumContentConfidenceScore": 0.9506781417571101,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 269,
+      "bottomRightX": 759,
+      "bottomRightY": 337,
+      "content": "Now no sacrifice is performed, neither the ascetics practise penance. Due to the starvation all the people have lost their splendour, they become famished and timid. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998599606685745,
+        "minimumContentConfidenceScore": 0.9981182356998264,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 346,
+      "bottomRightX": 681,
+      "bottomRightY": 374,
+      "content": "एवं प्रवृत्ते विप्रेन्द्र विप्लवेऽस्मात् रसातलाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965828215736322,
+        "minimumContentConfidenceScore": 0.9877090738390205,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 375,
+      "bottomRightX": 692,
+      "bottomRightY": 402,
+      "content": "दैत्या न यावदुत्थाय वाघन्ते तावदुद्धर ॥ २० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9490765538394033,
+        "minimumContentConfidenceScore": 0.8643754216473426,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 412,
+      "bottomRightX": 758,
+      "bottomRightY": 497,
+      "content": "O Viprendra I the revolution is continuing like this, and while it is going on the demons might rise from the nether world and attack us, before they do it, please save us from them. 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980119520157769,
+        "minimumContentConfidenceScore": 0.9515190371581838,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 465,
+      "topLeftY": 509,
+      "bottomRightX": 650,
+      "bottomRightY": 536,
+      "content": "प्रसीद दक्ष चन्द्रस्य तं पूरय तपोबलात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9779025361518909,
+        "minimumContentConfidenceScore": 0.8867854017482898,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 537,
+      "bottomRightX": 695,
+      "bottomRightY": 565,
+      "content": "पूर्णे चन्द्रे जगत्सर्वं प्रकृतिस्थं भविष्यति ॥ २१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9649136609101387,
+        "minimumContentConfidenceScore": 0.887894878843663,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 574,
+      "bottomRightX": 756,
+      "bottomRightY": 643,
+      "content": "O Dakṣa I be pleased with Candra, and make him full by the power of your penance. If Candra becomes full again, the entire world will return to normalcy. 21",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997191704763831,
+        "minimumContentConfidenceScore": 0.9973591159908441,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 565,
+      "topLeftY": 659,
+      "bottomRightX": 643,
+      "bottomRightY": 683,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996788318188851,
+        "minimumContentConfidenceScore": 0.9993596161139428,
+        "blockTypeConfidenceScore": 0.9835455654197436
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 691,
+      "bottomRightX": 660,
+      "bottomRightY": 719,
+      "content": "इति तेषां वचः श्रुत्वा प्रजापतिसुतस्तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9894833988871312,
+        "minimumContentConfidenceScore": 0.964571012975519,
+        "blockTypeConfidenceScore": 0.999974847472739
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 465,
+      "topLeftY": 720,
+      "bottomRightX": 707,
+      "bottomRightY": 747,
+      "content": "उवाच तान् सुरगणान् हृदयाच्छल्यमुद्ररन् ॥ २२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9726435916441908,
+        "minimumContentConfidenceScore": 0.823419162657938,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 763,
+      "bottomRightX": 543,
+      "bottomRightY": 784,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997159681274871,
+        "minimumContentConfidenceScore": 0.9994098603256834,
+        "blockTypeConfidenceScore": 0.9971740462849222
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 786,
+      "bottomRightX": 756,
+      "bottomRightY": 872,
+      "content": "Dakṣa, the son of Prajāpati after he had heard their speeches spoke thus to the assembly of gods, thereby removing the embedded lance (the cause of pain) from their heart. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986663808070552,
+        "minimumContentConfidenceScore": 0.9724941124276753,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 902,
+      "bottomRightX": 571,
+      "bottomRightY": 924,
+      "content": "1. सागराः पतगाश्चराः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9138129000050599,
+        "minimumContentConfidenceScore": 0.7051898324976517,
+        "blockTypeConfidenceScore": 0.42650370386905934
+      },
+      "type": "text"
+    }
+  ]
+}

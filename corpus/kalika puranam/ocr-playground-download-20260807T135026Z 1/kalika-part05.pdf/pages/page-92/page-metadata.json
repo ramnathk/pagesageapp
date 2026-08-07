@@ -1,0 +1,626 @@
+{
+  "index": 91,
+  "dimensions": {
+    "dpi": 126,
+    "height": 1018,
+    "width": 774
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9569763254137955,
+    "minimumPageConfidenceScore": 0.1579630499277905
+  },
+  "blocks": [
+    {
+      "topLeftX": 26,
+      "topLeftY": 21,
+      "bottomRightX": 163,
+      "bottomRightY": 49,
+      "content": "Chapter Fifty One",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999993165416698,
+        "minimumContentConfidenceScore": 0.9999883176954996,
+        "blockTypeConfidenceScore": 0.9991077975064419
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 659,
+      "topLeftY": 22,
+      "bottomRightX": 687,
+      "bottomRightY": 41,
+      "content": "361",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999876023871354,
+        "minimumContentConfidenceScore": 0.9999876023871354,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 71,
+      "bottomRightX": 222,
+      "bottomRightY": 97,
+      "content": "# मुनिस्वाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9021005794660759,
+        "minimumContentConfidenceScore": 0.8800593534177492,
+        "blockTypeConfidenceScore": 0.7770360811738058
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 98,
+      "bottomRightX": 292,
+      "bottomRightY": 123,
+      "content": "न युवां तनयो तस्य चन्द्रशेखरभूपतेः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9573830663493761,
+        "minimumContentConfidenceScore": 0.9115459897835066,
+        "blockTypeConfidenceScore": 0.9995994980394108
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 123,
+      "bottomRightX": 318,
+      "bottomRightY": 148,
+      "content": "तारावत्यां समुत्पन्नो भवन्तो शङ्करात्मजो ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9044013358363088,
+        "minimumContentConfidenceScore": 0.7109673370208341,
+        "blockTypeConfidenceScore": 0.9999344391863586
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 149,
+      "bottomRightX": 116,
+      "bottomRightY": 168,
+      "content": "The sage said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8903470812627636,
+        "minimumContentConfidenceScore": 0.5618689132537634,
+        "blockTypeConfidenceScore": 0.9759515421762727
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 170,
+      "bottomRightX": 350,
+      "bottomRightY": 213,
+      "content": "You two are not the sons of the king Candraśekhara but the legitimate sons of Śaṅkara born to Tārāvatī. 45",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9753291928942207,
+        "minimumContentConfidenceScore": 0.6789911683309977,
+        "blockTypeConfidenceScore": 0.999935750323403
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 214,
+      "bottomRightX": 294,
+      "bottomRightY": 238,
+      "content": "सद्यो जातो महावीर्यो वेतालत्वे च सम्मतो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8748831303894833,
+        "minimumContentConfidenceScore": 0.6836533400344724,
+        "blockTypeConfidenceScore": 0.999756991330385
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 239,
+      "bottomRightX": 321,
+      "bottomRightY": 266,
+      "content": "भृङ्गिमहाकालसंज्ञो शापाद् धरणिमागतो॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8955323655483776,
+        "minimumContentConfidenceScore": 0.7899359987227749,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 267,
+      "bottomRightX": 353,
+      "bottomRightY": 350,
+      "content": "You two are Bhṛāgin and Mahākāla (the two attendants of Mahādeva) born on this earth under the curse (of Pārvatī); you are powerful and recognised as the Vetālas. 46",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9871750274619484,
+        "minimumContentConfidenceScore": 0.7711319338328669,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 350,
+      "bottomRightX": 297,
+      "bottomRightY": 376,
+      "content": "युवयोरत्र तेनैव न दायं दित्सति प्रियम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9168666331566184,
+        "minimumContentConfidenceScore": 0.7754536944689698,
+        "blockTypeConfidenceScore": 0.9999643576942727
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 376,
+      "bottomRightX": 324,
+      "bottomRightY": 400,
+      "content": "गच्छतं शरणं तातं शङ्करं वृषभध्वजम् ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9641150397728854,
+        "minimumContentConfidenceScore": 0.921417706255325,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 400,
+      "bottomRightX": 298,
+      "bottomRightY": 425,
+      "content": "स एव युवयोः सर्वे करिष्यति महेश्वरः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9184100958047731,
+        "minimumContentConfidenceScore": 0.5310297079520615,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 426,
+      "bottomRightX": 325,
+      "bottomRightY": 450,
+      "content": "किं वात्युप्रेण तपसा चिरकालफलेन वै ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9583450296375692,
+        "minimumContentConfidenceScore": 0.8302344134711692,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 451,
+      "bottomRightX": 357,
+      "bottomRightY": 553,
+      "content": "It is why, the king does not want to give you the share of inheritance which you liked to have; take refuge in your father Śaṅkara, Vṛṣabhadhvaja. That great Lord shall do everything for you. What is the use of practising severe austerity which yields result after a very long time. 47-48",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980996019169973,
+        "minimumContentConfidenceScore": 0.908561210692101,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 555,
+      "bottomRightX": 305,
+      "bottomRightY": 581,
+      "content": "इत्युक्त्वा मुनिशाद् लः कपोतः परमात्मधृक्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7593588181872384,
+        "minimumContentConfidenceScore": 0.4741641890068787,
+        "blockTypeConfidenceScore": 0.9996128389559038
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 581,
+      "bottomRightX": 328,
+      "bottomRightY": 605,
+      "content": "भूतभव्यभवजज्ञानन्ताभ्यां सर्वमयोचिवाम् ॥४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9227231808723092,
+        "minimumContentConfidenceScore": 0.8724350568327985,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 605,
+      "bottomRightX": 301,
+      "bottomRightY": 630,
+      "content": "यथा भृङ्गिमहाकालो शप्ताववनिमागतो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9830185106992871,
+        "minimumContentConfidenceScore": 0.9552809143320825,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 630,
+      "bottomRightX": 329,
+      "bottomRightY": 654,
+      "content": "यथा हरश्च गौरी च पृथिवीमागतो नृप ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9788940343002895,
+        "minimumContentConfidenceScore": 0.9440321093034187,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 654,
+      "bottomRightX": 303,
+      "bottomRightY": 679,
+      "content": "तारावती यथा शप्ता तेनैव मुनिना पुरा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903199142859579,
+        "minimumContentConfidenceScore": 0.9744151207905805,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 679,
+      "bottomRightX": 329,
+      "bottomRightY": 704,
+      "content": "यथा तो च समुत्पन्नो तारावत्युदरे पुरा ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9640870921408263,
+        "minimumContentConfidenceScore": 0.7629035352536127,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 704,
+      "bottomRightX": 303,
+      "bottomRightY": 729,
+      "content": "यथा वा नारदेनैव संशयच्छेदनं नृपे।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918664572760602,
+        "minimumContentConfidenceScore": 0.9765733144666107,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 729,
+      "bottomRightX": 331,
+      "bottomRightY": 754,
+      "content": "तत्सर्वं कथयामास पुत्राभ्यां गिरिशस्य तु ॥५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9888638419452472,
+        "minimumContentConfidenceScore": 0.9528309029318424,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 758,
+      "bottomRightX": 363,
+      "bottomRightY": 844,
+      "content": "O king! Kapota, the tiger of the sages, the omniscient, who knows the past, present and the future, who knows the supreme soul having said thus narrated to them the two sons of Giriśa everything as to how Bhṛāgin and Mahākāla had",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986330983054731,
+        "minimumContentConfidenceScore": 0.9534210458400111,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 866,
+      "bottomRightX": 164,
+      "bottomRightY": 893,
+      "content": "1. सर्वतत्त्वे सुसम्मतो M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930273878889562,
+        "minimumContentConfidenceScore": 0.9864159514803303,
+        "blockTypeConfidenceScore": 0.7757888487460118
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 866,
+      "bottomRightX": 259,
+      "bottomRightY": 888,
+      "content": "2. अवनि M",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9461075759038257,
+        "minimumContentConfidenceScore": 0.8397676938566548,
+        "blockTypeConfidenceScore": 0.9999198977744738
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 293,
+      "topLeftY": 866,
+      "bottomRightX": 349,
+      "bottomRightY": 888,
+      "content": "3. रास्यति।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9014504720066197,
+        "minimumContentConfidenceScore": 0.8029059507751777,
+        "blockTypeConfidenceScore": 0.999979258013377
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 895,
+      "bottomRightX": 225,
+      "bottomRightY": 917,
+      "content": "4. कापोतः V. 5. श्रावस्ताभ्यां V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9326859422496501,
+        "minimumContentConfidenceScore": 0.7012863765923123,
+        "blockTypeConfidenceScore": 0.999792023058635
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 387,
+      "topLeftY": 63,
+      "bottomRightX": 693,
+      "bottomRightY": 167,
+      "content": "come down to the earth by the curse (of Pārvatī), how Hara and Pārvatī, too, were born on the earth, how Tārāvatī was cursed by the sage himself in the past, how they were born to Tārāvatī, and the way Nārada had removed all the doubts in the past. 49-52",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997420145774518,
+        "minimumContentConfidenceScore": 0.995561406961676,
+        "blockTypeConfidenceScore": 0.9818462902065639
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 167,
+      "bottomRightX": 635,
+      "bottomRightY": 194,
+      "content": "तच्छ्रुत्वा तो महात्मानो तदा वेतालभैरवो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9022299303117173,
+        "minimumContentConfidenceScore": 0.759196355479343,
+        "blockTypeConfidenceScore": 0.9998841419983222
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 192,
+      "bottomRightX": 663,
+      "bottomRightY": 219,
+      "content": "मुदा परमया युक्तो वभूवतुरनिन्दितो॥५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8778200322906765,
+        "minimumContentConfidenceScore": 0.738295742089512,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 390,
+      "topLeftY": 216,
+      "bottomRightX": 694,
+      "bottomRightY": 261,
+      "content": "Vetāla and Bhairava, the two great souls, the praiseworthy two having heard these were delighted. 53",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984054412161918,
+        "minimumContentConfidenceScore": 0.9777164620267557,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 261,
+      "bottomRightX": 638,
+      "bottomRightY": 287,
+      "content": "मोदपूणो तदा भूत्वा सिकत्वाविव सुधारसेः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8940154147297411,
+        "minimumContentConfidenceScore": 0.6495896408518927,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 286,
+      "bottomRightX": 666,
+      "bottomRightY": 315,
+      "content": "पुनः पप्रच्छ कपोतं वेतालो भैरवोऽपि च ॥५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778902009633815,
+        "minimumContentConfidenceScore": 0.8984300984066834,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 390,
+      "topLeftY": 312,
+      "bottomRightX": 695,
+      "bottomRightY": 380,
+      "content": "Both Vetāla and Bhairava as they were extremely joyous, as if drenched by the water of nectar, asked once again Kapota. 54",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999927833115861,
+        "minimumContentConfidenceScore": 0.9992220418055706,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 377,
+      "bottomRightX": 638,
+      "bottomRightY": 403,
+      "content": "पितावयोर्महादेवस्त्वया सत्यमितीरितम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9575997004693142,
+        "minimumContentConfidenceScore": 0.9440318749604372,
+        "blockTypeConfidenceScore": 0.9999582784885006
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 401,
+      "bottomRightX": 666,
+      "bottomRightY": 428,
+      "content": "सोऽर्चनीयो यथावाभ्यां सिद्धये मुनिसत्तम ॥५५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9209338966570801,
+        "minimumContentConfidenceScore": 0.8481558844761288,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 428,
+      "bottomRightX": 641,
+      "bottomRightY": 454,
+      "content": "आवाभ्यां च यथाराध्यो यत्र वाराधितो हरः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9576413121746118,
+        "minimumContentConfidenceScore": 0.8791750009886243,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 454,
+      "bottomRightX": 668,
+      "bottomRightY": 480,
+      "content": "प्रसादमेध्यत्यचिरात् तन्नो वद महामते ॥५६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.977360536705312,
+        "minimumContentConfidenceScore": 0.9335247019055521,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 394,
+      "topLeftY": 480,
+      "bottomRightX": 700,
+      "bottomRightY": 636,
+      "content": "O superior most of the sages! you have told us the truth that Mahādeva is our father. O highly, esteemed one! tell us the ways and means for achieving complete sanctification (siddhi); how Hara is to be worshipped and meditated upon? Tell us also the name of the place where Hara on being propitiated within no time shall become favourably disposed towards us? 55-56",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956172277431884,
+        "minimumContentConfidenceScore": 0.7484455713805218,
+        "blockTypeConfidenceScore": 0.9999696025551995
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 636,
+      "bottomRightX": 637,
+      "bottomRightY": 662,
+      "content": "धर्मावनुगृहीतो नौ यत् त्वया मुनिसत्तम।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.864752383627228,
+        "minimumContentConfidenceScore": 0.5203161644715104,
+        "blockTypeConfidenceScore": 0.9999036881743856
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 661,
+      "bottomRightX": 673,
+      "bottomRightY": 688,
+      "content": "विज्ञापितमिदं सर्वं हृच्छ्रयं चोदधृतं च नौ ॥५७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9182708046975729,
+        "minimumContentConfidenceScore": 0.5428080880849573,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 687,
+      "bottomRightX": 705,
+      "bottomRightY": 754,
+      "content": "O superior most of the sages! you have favoured us by telling us this (birth-story) and thus removed the grief from our heart, and we consider ourselves fortunates. 57",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982281214127284,
+        "minimumContentConfidenceScore": 0.9490100248046481,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 754,
+      "bottomRightX": 649,
+      "bottomRightY": 783,
+      "content": "पुनरावां दयस्व त्वं कृपामय मुनीश्वर।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9882295570503861,
+        "minimumContentConfidenceScore": 0.9784954571757393,
+        "blockTypeConfidenceScore": 0.9999872447683118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 781,
+      "bottomRightX": 679,
+      "bottomRightY": 807,
+      "content": "प्राप्त्यावो न चिराद् भर्गं यथा वद तभैव नौ ॥५८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9673471273439047,
+        "minimumContentConfidenceScore": 0.8272754892967727,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 807,
+      "bottomRightX": 710,
+      "bottomRightY": 869,
+      "content": "O lord of the sages! O compassionate one! do favour us once again, and tell us how we could see Bharga within a short time. 58",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997835432671478,
+        "minimumContentConfidenceScore": 0.9956656668718056,
+        "blockTypeConfidenceScore": 0.9999277643917183
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 886,
+      "bottomRightX": 577,
+      "bottomRightY": 911,
+      "content": "1. वधवतुरिन्दयो M. 2. कापोतं V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9488092556275878,
+        "minimumContentConfidenceScore": 0.7038198677475342,
+        "blockTypeConfidenceScore": 0.976287749884022
+      },
+      "type": "references"
+    }
+  ]
+}

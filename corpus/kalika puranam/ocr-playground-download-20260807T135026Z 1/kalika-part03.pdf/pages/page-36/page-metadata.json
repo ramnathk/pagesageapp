@@ -1,0 +1,548 @@
+{
+  "index": 35,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1023,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9562996764963246,
+    "minimumPageConfidenceScore": 0.18765977352038984
+  },
+  "blocks": [
+    {
+      "topLeftX": 58,
+      "topLeftY": 54,
+      "bottomRightX": 89,
+      "bottomRightY": 74,
+      "content": "118",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998524406723174,
+        "minimumContentConfidenceScore": 0.9998524406723174,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 643,
+      "topLeftY": 50,
+      "bottomRightX": 745,
+      "bottomRightY": 74,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970132629486491,
+        "minimumContentConfidenceScore": 0.9970132629486491,
+        "blockTypeConfidenceScore": 0.9999980743173184
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 98,
+      "bottomRightX": 302,
+      "bottomRightY": 126,
+      "content": "सन्तुष्टो भार्यया भर्ता भत्रा भार्या तर्धव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8010999389656108,
+        "minimumContentConfidenceScore": 0.3867270705961343,
+        "blockTypeConfidenceScore": 0.9983885073608673
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 128,
+      "bottomRightX": 345,
+      "bottomRightY": 157,
+      "content": "यस्मिन्नेतत्कुले नित्यं कल्याणं तत्र वै ध्रुवम् ॥ ६० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9540159882956648,
+        "minimumContentConfidenceScore": 0.8205139542739736,
+        "blockTypeConfidenceScore": 0.9994979042820978
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 159,
+      "bottomRightX": 394,
+      "bottomRightY": 224,
+      "content": "If the husband is always satisfied with his wife and the wife is also satisfied with her husband, the welfare surely takes place in that house hold. 60",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976606695090995,
+        "minimumContentConfidenceScore": 0.9619633460105297,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 226,
+      "bottomRightX": 296,
+      "bottomRightY": 253,
+      "content": "यया विरुध्यते स्वामी सौभाग्यमददृप्तया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9368391048391557,
+        "minimumContentConfidenceScore": 0.7374668494529271,
+        "blockTypeConfidenceScore": 0.9997938104494132
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 254,
+      "bottomRightX": 338,
+      "bottomRightY": 280,
+      "content": "सपत्नीसंगमं कर्तुं सा स्याद्वं स्या भवान्तरे ॥ ६१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.909400846597036,
+        "minimumContentConfidenceScore": 0.6504190747815198,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 281,
+      "bottomRightX": 393,
+      "bottomRightY": 346,
+      "content": "Should a wife oppose her husband to have sexual intercourse with her co-wife, she, in her next birth becomes a prostitute, 61",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983870145379684,
+        "minimumContentConfidenceScore": 0.9651740081194782,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 347,
+      "bottomRightX": 296,
+      "bottomRightY": 372,
+      "content": "इहापि लोके वाच्यत्वमधर्मञ्चापि विन्दति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9485882984032168,
+        "minimumContentConfidenceScore": 0.8695591171945138,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 373,
+      "bottomRightX": 331,
+      "bottomRightY": 399,
+      "content": "न पितुरश्च कुलं स्वामिकुलं तस्याः प्रमोदते ॥ ६२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9130322605187229,
+        "minimumContentConfidenceScore": 0.5864133486611032,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 401,
+      "bottomRightX": 393,
+      "bottomRightY": 468,
+      "content": "Even while living she stands condemned because of indulgence in irreligious activities, neither her father's family nor that of her husband's is delighted (by her). 62",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956616386704055,
+        "minimumContentConfidenceScore": 0.8916764926299661,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 470,
+      "bottomRightX": 285,
+      "bottomRightY": 495,
+      "content": "विरुध्यमाने पत्यौ यत्सपत्न्या वा प्रव ते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8632231224206736,
+        "minimumContentConfidenceScore": 0.5268192906435035,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 497,
+      "bottomRightX": 316,
+      "bottomRightY": 522,
+      "content": "अतीव दुःखं भवति तदकल्याणकृतयोः ॥ ६३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9820806614581307,
+        "minimumContentConfidenceScore": 0.8999711787345532,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 525,
+      "bottomRightX": 389,
+      "bottomRightY": 615,
+      "content": "If a husband is resisted by a co-wife from visiting the other co-wives, or, if he himself sticks to only one among the co-wives, that causes extreme mental agony (in others) which brings disaster to both (the wife and the husband). 63",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999320119724399,
+        "minimumContentConfidenceScore": 0.9989374000327316,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 621,
+      "bottomRightX": 265,
+      "bottomRightY": 644,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9304134428055191,
+        "minimumContentConfidenceScore": 0.7981864920505077,
+        "blockTypeConfidenceScore": 0.7771357110385125
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 652,
+      "bottomRightX": 298,
+      "bottomRightY": 681,
+      "content": "इत्येवं भाषभाणासु तासु चातीव निष्ठुरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9428270792168485,
+        "minimumContentConfidenceScore": 0.8297632195678104,
+        "blockTypeConfidenceScore": 0.9999502921986438
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 681,
+      "bottomRightX": 343,
+      "bottomRightY": 708,
+      "content": "चुकोप चन्द्रमा दृष्ट्वा मलिनं रोहिणीमुखम् ॥ ६४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9783028043009465,
+        "minimumContentConfidenceScore": 0.9114180811217641,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 708,
+      "bottomRightX": 170,
+      "bottomRightY": 728,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9601195117296396,
+        "minimumContentConfidenceScore": 0.9348826879378568,
+        "blockTypeConfidenceScore": 0.945635959635431
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 731,
+      "bottomRightX": 389,
+      "bottomRightY": 778,
+      "content": "After they said thus the most harsh words Soma, he having seen the darkened face of Rohiṇī flew into rage. 64",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951089336856418,
+        "minimumContentConfidenceScore": 0.905220548153849,
+        "blockTypeConfidenceScore": 0.9999849798550975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 778,
+      "bottomRightX": 293,
+      "bottomRightY": 805,
+      "content": "रोहिणी च तदा तासामवलोक्योऽग्रतां मुहुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9570713359787192,
+        "minimumContentConfidenceScore": 0.8721580018380632,
+        "blockTypeConfidenceScore": 0.9999841454156853
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 805,
+      "bottomRightX": 343,
+      "bottomRightY": 832,
+      "content": "न किंचित् सापि प्रोवाच भयशोकत्रपाकुला ॥ ६५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9677693061394242,
+        "minimumContentConfidenceScore": 0.7847848449795369,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 835,
+      "bottomRightX": 393,
+      "bottomRightY": 904,
+      "content": "Rohiṇī also observing their ferociousness and being constantly perplexed with anger, sorrow and shame could not speak anything (in reply). 65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999265686336377,
+        "minimumContentConfidenceScore": 0.9988568810104673,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 934,
+      "bottomRightX": 165,
+      "bottomRightY": 956,
+      "content": "1. न किंचनापि M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9459562876864681,
+        "minimumContentConfidenceScore": 0.8236393583177395,
+        "blockTypeConfidenceScore": 0.5326282797376325
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 103,
+      "bottomRightX": 648,
+      "bottomRightY": 132,
+      "content": "अथापि कुपितदचन्द्रस्ताः शशाप तदा स्त्रियः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9775075559711867,
+        "minimumContentConfidenceScore": 0.9379123404438509,
+        "blockTypeConfidenceScore": 0.9998501763672429
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 132,
+      "bottomRightX": 696,
+      "bottomRightY": 157,
+      "content": "यस्मान्मम पुरश्चोप्रास्तीक्ष्णा वाचः समीरिताः ॥ ६६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9632116299528845,
+        "minimumContentConfidenceScore": 0.77778849207555,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 157,
+      "bottomRightX": 669,
+      "bottomRightY": 182,
+      "content": "भवतीभिश्च तिसृभिलोकेऽस्मिन् कृत्तिकादिभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9015963588565278,
+        "minimumContentConfidenceScore": 0.6935288295213448,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 182,
+      "bottomRightX": 705,
+      "bottomRightY": 208,
+      "content": "ऊप्रास्तीक्ष्णा इति ख्यातिः प्राप्तव्या त्रिदशेष्वपि ॥ ६७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9549224434611351,
+        "minimumContentConfidenceScore": 0.8474706441464206,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 215,
+      "bottomRightX": 737,
+      "bottomRightY": 303,
+      "content": "Then Soma in anger cursed those women thus : \"Since Kṛttikā and three of you have uttered cruel and harsh words in front of me, ye women ! you shall come to be known as violent and terrible\" in this world and in the heaven also. 67",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903940075632653,
+        "minimumContentConfidenceScore": 0.7547135675743969,
+        "blockTypeConfidenceScore": 0.9998732965854205
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 312,
+      "bottomRightX": 630,
+      "bottomRightY": 338,
+      "content": "तस्मादेवंविधानेन नवैताः कृत्तिकादयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9495642153527077,
+        "minimumContentConfidenceScore": 0.8659543087636283,
+        "blockTypeConfidenceScore": 0.9998854529966645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 339,
+      "bottomRightX": 688,
+      "bottomRightY": 367,
+      "content": "यात्रायां नोपयुक्ता हि भविष्यध्वं दिने दिने ॥ ६८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934629717075182,
+        "minimumContentConfidenceScore": 0.9504447682525516,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 378,
+      "bottomRightX": 742,
+      "bottomRightY": 445,
+      "content": "For this reason nine of you headed by Kṛttikā shall not be auspicious for a journey, (the days which are conjoined by you). 68",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998544713542555,
+        "minimumContentConfidenceScore": 0.998766149351542,
+        "blockTypeConfidenceScore": 0.9999736554414602
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 459,
+      "bottomRightX": 679,
+      "bottomRightY": 486,
+      "content": "युष्मान् पश्यन्ति देवाच्या मनुष्याचा च ये क्षिती ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8606314605455561,
+        "minimumContentConfidenceScore": 0.5605383790138783,
+        "blockTypeConfidenceScore": 0.9999769931373511
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 486,
+      "bottomRightX": 691,
+      "bottomRightY": 512,
+      "content": "यात्रायां तेन दोषेण तेषां यात्रा न चेष्टदा ॥ ६९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995141517384844,
+        "minimumContentConfidenceScore": 0.9712211049604109,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 524,
+      "bottomRightX": 753,
+      "bottomRightY": 595,
+      "content": "The gods and the other heavenly beings and the man and, the other denizens of the earth shall not achieve their desired end when they commence their journey after looking at you. 69",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999610245674344,
+        "minimumContentConfidenceScore": 0.9996698992746561,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 609,
+      "bottomRightX": 660,
+      "bottomRightY": 636,
+      "content": "अथ सर्वस्तदा शापं तस्य श्रुत्वातिदारुणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9401547503352158,
+        "minimumContentConfidenceScore": 0.8182158320376317,
+        "blockTypeConfidenceScore": 0.9998874790916995
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 636,
+      "bottomRightX": 712,
+      "bottomRightY": 663,
+      "content": "चन्द्रस्य हृदयं ज्ञात्वा शापाच्चातीव निष्ठुरम् ॥ ७० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9791421575084737,
+        "minimumContentConfidenceScore": 0.8592949513708628,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 667,
+      "bottomRightX": 646,
+      "bottomRightY": 694,
+      "content": "जग्मुः सर्वस्तदा दक्षभवनं प्रत्यमषिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9405348171912543,
+        "minimumContentConfidenceScore": 0.8954371767229369,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 694,
+      "bottomRightX": 702,
+      "bottomRightY": 722,
+      "content": "ऊचुरश्च दक्षं पितरमस्विन्याखाः सयद्गदम् ॥ ७१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8692111695047223,
+        "minimumContentConfidenceScore": 0.5972050612978873,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 727,
+      "bottomRightX": 758,
+      "bottomRightY": 841,
+      "content": "Then all of them hearing this terrible curse uttered by Candra and knowing his heart to be the most cruel since he uttered it, proceeded, in great rage, to the residence of their father Dakṣa and told him in a voice soaked with emotion. 70-71",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964036356705968,
+        "minimumContentConfidenceScore": 0.8880420684054151,
+        "blockTypeConfidenceScore": 0.9999121504688547
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 873,
+      "bottomRightX": 562,
+      "bottomRightY": 898,
+      "content": "1. भक्तीभिश्चतसृभिः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9639060427149774,
+        "minimumContentConfidenceScore": 0.8940913415469662,
+        "blockTypeConfidenceScore": 0.999597711345122
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 900,
+      "bottomRightX": 761,
+      "bottomRightY": 968,
+      "content": "2. Ugra stars : a group of five stars, these are : purva-phālgunī, purvāṣāḍha, purva-bhādrapad, Maghā and Bharāṇī.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9566795578576807,
+        "minimumContentConfidenceScore": 0.7461715859744172,
+        "blockTypeConfidenceScore": 0.9997192217750945
+      },
+      "type": "references"
+    }
+  ]
+}

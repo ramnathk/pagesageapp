@@ -1,0 +1,574 @@
+{
+  "index": 1,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1023,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.957184686469571,
+    "minimumPageConfidenceScore": 0.17260514770481677
+  },
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 68,
+      "bottomRightX": 73,
+      "bottomRightY": 88,
+      "content": "180",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998327773344197,
+        "minimumContentConfidenceScore": 0.9998327773344197,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 620,
+      "topLeftY": 62,
+      "bottomRightX": 723,
+      "bottomRightY": 85,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940219845026161,
+        "minimumContentConfidenceScore": 0.9940219845026161,
+        "blockTypeConfidenceScore": 0.9999921873034042
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 108,
+      "bottomRightX": 371,
+      "bottomRightY": 160,
+      "content": "By wind and fire he got the three worlds reduced to ashes, exactly what had happened at the time of deluge earlier. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982769864828844,
+        "minimumContentConfidenceScore": 0.9761355111110178,
+        "blockTypeConfidenceScore": 0.9998243163809589
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 160,
+      "bottomRightX": 301,
+      "bottomRightY": 188,
+      "content": "जनं यान्ति प्रतापातां महर्लोकनिवासिनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8785641668216251,
+        "minimumContentConfidenceScore": 0.7916634838264741,
+        "blockTypeConfidenceScore": 0.9808335069076395
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 188,
+      "bottomRightX": 326,
+      "bottomRightY": 216,
+      "content": "त्रैलोक्यदाहसमये पीडिता दारुणाग्निना ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9754204784555984,
+        "minimumContentConfidenceScore": 0.9472280428787525,
+        "blockTypeConfidenceScore": 0.9996922963168039
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 215,
+      "bottomRightX": 369,
+      "bottomRightY": 280,
+      "content": "The three worlds having been burnt down, the denizens of *Maharloka* being oppressed by the devastating fire fled to *Janaloka*. 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9814872993025074,
+        "minimumContentConfidenceScore": 0.7305300074472113,
+        "blockTypeConfidenceScore": 0.9998681719033375
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 288,
+      "bottomRightX": 288,
+      "bottomRightY": 314,
+      "content": "ततः कालान्तर्कमेघैर्नानावर्णैर्महास्वनैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9518746640075633,
+        "minimumContentConfidenceScore": 0.8598516778473246,
+        "blockTypeConfidenceScore": 0.9997938104494132
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 314,
+      "bottomRightX": 312,
+      "bottomRightY": 340,
+      "content": "समुत्पाद्य महावृष्टिमापूर्य भुवनत्रयम् ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9568135733200992,
+        "minimumContentConfidenceScore": 0.8369852510268343,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 340,
+      "bottomRightX": 289,
+      "bottomRightY": 366,
+      "content": "चलतरङ्गैस्तोयौषेराध्रुवस्थानसंगतैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8346174224319654,
+        "minimumContentConfidenceScore": 0.6693176884541966,
+        "blockTypeConfidenceScore": 0.9999862911193472
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 366,
+      "bottomRightX": 312,
+      "bottomRightY": 392,
+      "content": "निधाय जठरे लोकानिमांस्त्रीन् स जनार्दनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9290087788543406,
+        "minimumContentConfidenceScore": 0.7114461609981868,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 392,
+      "bottomRightX": 298,
+      "bottomRightY": 419,
+      "content": "नागपर्यङ्कुशयने शेते स परमेश्वरः ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9592837683674921,
+        "minimumContentConfidenceScore": 0.7918527127113478,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 425,
+      "bottomRightX": 369,
+      "bottomRightY": 560,
+      "content": "Rudra created the dreaded clouds of different colours, which roared loudly and it was raining incessantly, which caused vast water with the current of waves touching up to the place of Dhruva, enveloped the three worlds, Janārdana, the great Lord, on the other hand, after swallowing the three worlds into his stomach, retired to his serpent bed. 8-9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964385531753525,
+        "minimumContentConfidenceScore": 0.8317671699710664,
+        "blockTypeConfidenceScore": 0.9998320623149408
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 560,
+      "bottomRightX": 292,
+      "bottomRightY": 588,
+      "content": "शयानं नाभिकमले ब्रह्माणं स जगद्गुरुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9687461247150408,
+        "minimumContentConfidenceScore": 0.9188862801760692,
+        "blockTypeConfidenceScore": 0.9999345583805643
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 588,
+      "bottomRightX": 371,
+      "bottomRightY": 615,
+      "content": "संस्थाप्य श्रीनिर्माल्लोकान् दग्ध्वा जगध्वा श्रिया सह ॥ १० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9068741511364884,
+        "minimumContentConfidenceScore": 0.628283204049115,
+        "blockTypeConfidenceScore": 0.9999840262101118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 615,
+      "bottomRightX": 368,
+      "bottomRightY": 686,
+      "content": "Viṣṇu, the Lord of the world having burnt down and eaten up the three worlds put Brahmā at his lotus naval and retired into deep slumber with Lakṣmī on the serpent bed. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975462008987207,
+        "minimumContentConfidenceScore": 0.9790210803344347,
+        "blockTypeConfidenceScore": 0.9999703177676235
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 691,
+      "bottomRightX": 306,
+      "bottomRightY": 718,
+      "content": "शेते स भोयिशय्यायां ब्रह्मा नारायणात्मकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9624816634266752,
+        "minimumContentConfidenceScore": 0.8098756782885626,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 718,
+      "bottomRightX": 330,
+      "bottomRightY": 745,
+      "content": "योगनिद्रावशं जातस्त्रैलोक्यग्रासवृं हितः ॥ ११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9316152851745391,
+        "minimumContentConfidenceScore": 0.7659094961283824,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 755,
+      "bottomRightX": 368,
+      "bottomRightY": 824,
+      "content": "When Brahmā, in the form of Nārāyaṇa, was sleeping on that serpent bed being swelled after he had put the three worlds into his stomach, was possessed by Yoganidrā. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972923205560612,
+        "minimumContentConfidenceScore": 0.9446951535146582,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 829,
+      "bottomRightX": 309,
+      "bottomRightY": 856,
+      "content": "त्रैलोक्यमखिलं दग्धं यदा कालाग्निना तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971617006645236,
+        "minimumContentConfidenceScore": 0.9932178828772498,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 856,
+      "bottomRightX": 348,
+      "bottomRightY": 885,
+      "content": "अनन्तः पृथिवीं त्यक्त्वा विष्णोर्निकमागतः ॥ १२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9532923788093619,
+        "minimumContentConfidenceScore": 0.683597739644942,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 890,
+      "bottomRightX": 368,
+      "bottomRightY": 936,
+      "content": "While that devastating fire was burning Ananta proceeded to Viṣṇu after throwing aside the earth (from his head). 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987230845658994,
+        "minimumContentConfidenceScore": 0.9814164462200927,
+        "blockTypeConfidenceScore": 0.9998654308186331
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 940,
+      "bottomRightX": 297,
+      "bottomRightY": 967,
+      "content": "तेन त्यक्ता तु पृथिवी क्षणमात्रादधोगता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9676284401344354,
+        "minimumContentConfidenceScore": 0.8928253189960462,
+        "blockTypeConfidenceScore": 0.9999812844913009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 967,
+      "bottomRightX": 322,
+      "bottomRightY": 994,
+      "content": "पतिता कूर्मपृष्ठे च विशीर्णव तदाभवत् ॥ १३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9550744583900277,
+        "minimumContentConfidenceScore": 0.7944884943776983,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 105,
+      "bottomRightX": 726,
+      "bottomRightY": 174,
+      "content": "The moment Ananta had thrown away the earth, it dropped down and fell on the tortoise and it seemed to be shattered into pieces. 13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998925007182448,
+        "minimumContentConfidenceScore": 0.9988100400105078,
+        "blockTypeConfidenceScore": 0.999925142169393
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 174,
+      "bottomRightX": 665,
+      "bottomRightY": 201,
+      "content": "कूर्मोऽपि महतो यत्नाच्चलन्तीं पृथिवीं जलेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9499323470131625,
+        "minimumContentConfidenceScore": 0.8634719514316392,
+        "blockTypeConfidenceScore": 0.9999860527077029
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 201,
+      "bottomRightX": 691,
+      "bottomRightY": 228,
+      "content": "ब्रह्माण्डं पद्मिराक्रम्य पृष्ठे दध्रे धरां तदा ॥ १४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9194215983508676,
+        "minimumContentConfidenceScore": 0.709714975016094,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 228,
+      "bottomRightX": 727,
+      "bottomRightY": 298,
+      "content": "Tortoise then put up the earth, which was drifting away by the current, on his back, with great effort, by sprading his claws to *Brahmāṇḍa*. 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9863162051051803,
+        "minimumContentConfidenceScore": 0.6655232448773383,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 298,
+      "bottomRightX": 668,
+      "bottomRightY": 325,
+      "content": "ब्रह्माण्डखण्डसंयोगाच्चूर्णिता पृथिवी भवेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9542439882412649,
+        "minimumContentConfidenceScore": 0.8936790979523369,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 325,
+      "bottomRightX": 673,
+      "bottomRightY": 352,
+      "content": "इति तां परिजग्राह कूर्मरूपी जनार्दनः ॥ १५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9907136601427111,
+        "minimumContentConfidenceScore": 0.9597108033628516,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 352,
+      "bottomRightX": 727,
+      "bottomRightY": 423,
+      "content": "Janārdana, in the form of a tortoise, apprehended that should the earth contact the Brahmāṇḍa it would shatter into pieces and, therefore, took the earth on his back. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995102076084229,
+        "minimumContentConfidenceScore": 0.9132312792466933,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 423,
+      "bottomRightX": 658,
+      "bottomRightY": 450,
+      "content": "चलज्जलौघसंसर्गाच्चलन्त्या धरया तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9594933343557799,
+        "minimumContentConfidenceScore": 0.875451491188491,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 450,
+      "bottomRightX": 658,
+      "bottomRightY": 477,
+      "content": "कूर्मपृष्ठे बहुतरैर्वरण्डैर्विततीकृतम् ॥ १६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9345388625111093,
+        "minimumContentConfidenceScore": 0.7291415564025332,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 477,
+      "bottomRightX": 729,
+      "bottomRightY": 548,
+      "content": "The earth being shaken violently by the current of water caused the back of tortoise erupted at many places by friction after it came into contact of the earth. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999715622049426,
+        "minimumContentConfidenceScore": 0.994891646957667,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 548,
+      "bottomRightX": 650,
+      "bottomRightY": 574,
+      "content": "अनन्तस्तत्र गत्वा तु यत्र क्षीरोदसागरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9758455855117791,
+        "minimumContentConfidenceScore": 0.8650221709907413,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 574,
+      "bottomRightX": 697,
+      "bottomRightY": 602,
+      "content": "तत्र स्वयं श्रिया युक्तं सुषुप्सन्तं जनार्दनम् ॥ १७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9755910897929458,
+        "minimumContentConfidenceScore": 0.8064019710993044,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 602,
+      "bottomRightX": 665,
+      "bottomRightY": 629,
+      "content": "फणया मध्यया दध्रे त्रैलोक्यग्रासवृं हितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9268569187626333,
+        "minimumContentConfidenceScore": 0.6807032912942332,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 629,
+      "bottomRightX": 673,
+      "bottomRightY": 656,
+      "content": "पूर्वं फणाः वितत्योघ्र्यं पचं कृत्वा महावलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8461053801917962,
+        "minimumContentConfidenceScore": 0.5000846317664657,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 656,
+      "bottomRightX": 701,
+      "bottomRightY": 684,
+      "content": "विष्णुमाच्छादयामास शेषाख्यः परमेश्वरम् ॥ १८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.966651403683977,
+        "minimumContentConfidenceScore": 0.8191773495966919,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 684,
+      "bottomRightX": 732,
+      "bottomRightY": 825,
+      "content": "Ananta having gone to the Kṣiroda sea, where Janārdana stayed after swallowing the worlds (into his stomach) who wanted to sleep with Lakṣmī, held him up by his middle hood. Then Śeṣa of great strength by extending his front hood made it like a lotus and covered Viṣṇu, the Supreme Lord. 17-18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995125743826189,
+        "minimumContentConfidenceScore": 0.8449651848321005,
+        "blockTypeConfidenceScore": 0.9999659073064342
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 825,
+      "bottomRightX": 662,
+      "bottomRightY": 853,
+      "content": "तस्योपधानमकरोदनन्तो दक्षिणां फणाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910211192984918,
+        "minimumContentConfidenceScore": 0.9799715372181799,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 853,
+      "bottomRightX": 677,
+      "bottomRightY": 880,
+      "content": "उत्तरां पादयोश्चक्रे उपधानं महावलः ॥ १९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9850355444123317,
+        "minimumContentConfidenceScore": 0.9575008247017945,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 880,
+      "bottomRightX": 733,
+      "bottomRightY": 928,
+      "content": "The powerful Ananta caused his another hood to be the pillow of Viṣṇu and the northern one his foot-rest. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997263569586385,
+        "minimumContentConfidenceScore": 0.9981488940879343,
+        "blockTypeConfidenceScore": 0.9999861719135179
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 961,
+      "bottomRightX": 463,
+      "bottomRightY": 981,
+      "content": "1. तत्त्वं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7504829787352237,
+        "minimumContentConfidenceScore": 0.35197744870155245,
+        "blockTypeConfidenceScore": 0.8995195864961585
+      },
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "index": 47,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9565422766363286,
+    "minimumPageConfidenceScore": 0.12663120114916274
+  },
+  "blocks": [
+    {
+      "topLeftX": 22,
+      "topLeftY": 52,
+      "bottomRightX": 54,
+      "bottomRightY": 71,
+      "content": "684",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997196983330024,
+        "minimumContentConfidenceScore": 0.9997196983330024,
+        "blockTypeConfidenceScore": 0.999999724901756
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 607,
+      "topLeftY": 45,
+      "bottomRightX": 707,
+      "bottomRightY": 68,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972584775563398,
+        "minimumContentConfidenceScore": 0.9972584775563398,
+        "blockTypeConfidenceScore": 0.9999615986046984
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 95,
+      "bottomRightX": 304,
+      "bottomRightY": 122,
+      "content": "पठन्ति स्यात् स हीनायुः राजा राष्ट्रेण सान्वयः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9184310311794646,
+        "minimumContentConfidenceScore": 0.6125768207213385,
+        "blockTypeConfidenceScore": 0.9973272188790125
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 122,
+      "bottomRightX": 332,
+      "bottomRightY": 149,
+      "content": "मोहाद् वा कामतः शूद्रः पुराणं संहितां स्मृतिम् ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9746586414899798,
+        "minimumContentConfidenceScore": 0.9280551541906019,
+        "blockTypeConfidenceScore": 0.9998779445874486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 149,
+      "bottomRightX": 282,
+      "bottomRightY": 174,
+      "content": "पठन्नरकमाप्नोति पितृभिः सह पापकृत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9478137859400444,
+        "minimumContentConfidenceScore": 0.8947802493655078,
+        "blockTypeConfidenceScore": 0.9999735362389561
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 179,
+      "bottomRightX": 359,
+      "bottomRightY": 312,
+      "content": "Violating the prescribed rules a king, at whims, should not cause the śūdras to study purāṇas dharmaśāstras and saṃhitās (the Vedas). If in the kingdom of a king śūdras always go on studying the purāṇas and saṃhitās that king, along with the kingdom, and the dynasty lives a short life.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903952609204812,
+        "minimumContentConfidenceScore": 0.809067686186163,
+        "blockTypeConfidenceScore": 0.9999502921986438
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 319,
+      "bottomRightX": 364,
+      "bottomRightY": 386,
+      "content": "If a śūdra engages himself in studying the purāṇas, the smṛtis and saṃhitās out of illusion or eagerness he becomes a sinner and he goes to the hell along with his ancestors. 46b-49",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980056034909505,
+        "minimumContentConfidenceScore": 0.9465536287499835,
+        "blockTypeConfidenceScore": 0.9999767547297425
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 388,
+      "bottomRightX": 315,
+      "bottomRightY": 413,
+      "content": "शूद्रेभ्यो विहितं यत् तु यश्च मन्त्र उराहृतः ॥४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9592157330509852,
+        "minimumContentConfidenceScore": 0.7946268393265954,
+        "blockTypeConfidenceScore": 0.9997774857837297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 413,
+      "bottomRightX": 287,
+      "bottomRightY": 440,
+      "content": "तद्विप्रवचनाद् ग्राह्यं द्वयं शूद्रैः सदेव हि।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.942594575998451,
+        "minimumContentConfidenceScore": 0.8726758616437895,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 440,
+      "bottomRightX": 362,
+      "bottomRightY": 508,
+      "content": "Whatever scriptures are prescribed for śūdras and the mantras which are cited—all these are to be accepted by the śūdras as is stated by the brāhmaṇas. 49b-50a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991908400317361,
+        "minimumContentConfidenceScore": 0.9907151381131063,
+        "blockTypeConfidenceScore": 0.999964238492877
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 514,
+      "bottomRightX": 318,
+      "bottomRightY": 542,
+      "content": "य योजयेन्नृपः शूद्रं व्यवहारस्य दर्शने ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9382414244123121,
+        "minimumContentConfidenceScore": 0.7931139043111147,
+        "blockTypeConfidenceScore": 0.9999487426325072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 542,
+      "bottomRightX": 290,
+      "bottomRightY": 568,
+      "content": "नियोज्य तत्र तं भूपस्तामिम्ने तेन पच्यते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9520450958400843,
+        "minimumContentConfidenceScore": 0.7300254984967117,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 569,
+      "bottomRightX": 318,
+      "bottomRightY": 597,
+      "content": "हीनायुच्च भवेल्लोको राजा वापि सहायजः ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9103814671159141,
+        "minimumContentConfidenceScore": 0.721629838670485,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 600,
+      "bottomRightX": 364,
+      "bottomRightY": 691,
+      "content": "A king should not assign the job of judge to a śūdra, if a king appoint a śūdra in such a post he is bound to rot in the hell called Kumbhīpāka. The life span of that king shortens so also that of the members of his family. 50b-51",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976150003785758,
+        "minimumContentConfidenceScore": 0.8911064696451542,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 693,
+      "bottomRightX": 291,
+      "bottomRightY": 719,
+      "content": "काणं व्यञ्जमपुत्रं या नाभिज्ञमजितेन्द्रियम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9267207744074071,
+        "minimumContentConfidenceScore": 0.8792481155553769,
+        "blockTypeConfidenceScore": 0.9999827149515604
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 719,
+      "bottomRightX": 331,
+      "bottomRightY": 747,
+      "content": "न ह्रस्व व्याधितं वापि नृपः कुर्यात् पुरोहितम् ॥५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9873235100245414,
+        "minimumContentConfidenceScore": 0.9407991194013178,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 750,
+      "bottomRightX": 364,
+      "bottomRightY": 822,
+      "content": "A king should never appoint a person his priest, who is blind, lame, inexperience, without son, and with unsubdued passion. 52",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995112873379512,
+        "minimumContentConfidenceScore": 0.995004781033292,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 823,
+      "bottomRightX": 291,
+      "bottomRightY": 850,
+      "content": "कृपणस्य घनं राजा न गृह्णीयात् कदाचन।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9322401791122866,
+        "minimumContentConfidenceScore": 0.7664283828452418,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 850,
+      "bottomRightX": 324,
+      "bottomRightY": 874,
+      "content": "न द्विजानां तथा दद्याद् धनानि विपुलान्यपि ॥५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.97865290672575,
+        "minimumContentConfidenceScore": 0.890636600843099,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 874,
+      "bottomRightX": 366,
+      "bottomRightY": 944,
+      "content": "No king should ever accept the wealth of miser, similarly king should not pay large amount of money to brāhmaṇas. 63",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997463625947893,
+        "minimumContentConfidenceScore": 0.9977604524913725,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 88,
+      "bottomRightX": 637,
+      "bottomRightY": 114,
+      "content": "नारोहेत् कामुकोन्मत्तगजं राजा कदाचन।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9610483002703486,
+        "minimumContentConfidenceScore": 0.8822416967115417,
+        "blockTypeConfidenceScore": 0.9999554177126959
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 114,
+      "bottomRightX": 666,
+      "bottomRightY": 141,
+      "content": "आषह्य कामुकस्तं तु परत्रेह विधीदति ॥५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8741295735009319,
+        "minimumContentConfidenceScore": 0.591652148502872,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 390,
+      "topLeftY": 142,
+      "bottomRightX": 709,
+      "bottomRightY": 209,
+      "content": "King should not mount a rutting (bull) elephant who is sexually aroused. If he mounts such an elephant he suffers in this world and after death. 54",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997928914735922,
+        "minimumContentConfidenceScore": 0.9966590123192537,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 209,
+      "bottomRightX": 637,
+      "bottomRightY": 233,
+      "content": "अनायुष्यं न कुर्यात् तु कर्म भूपः कदाचन।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974107212186824,
+        "minimumContentConfidenceScore": 0.9907774625775355,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 233,
+      "bottomRightX": 667,
+      "bottomRightY": 260,
+      "content": "सततं चायुषो वृद्धये यतेत सकलैर्धनैः ॥५५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9372040364296298,
+        "minimumContentConfidenceScore": 0.8226983814232046,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 262,
+      "bottomRightX": 711,
+      "bottomRightY": 352,
+      "content": "King should not do such works which are likely to shorten his life, on the contrary he should do such works by using all resources at his command which might lengthen his longevity. 55",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997895355769521,
+        "minimumContentConfidenceScore": 0.9303326643875716,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 354,
+      "bottomRightX": 647,
+      "bottomRightY": 379,
+      "content": "न कूरवारे नाष्टम्यां न पष्ठधां च नृपोत्तमः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9177751088459022,
+        "minimumContentConfidenceScore": 0.6970715222931185,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 379,
+      "bottomRightX": 688,
+      "bottomRightY": 406,
+      "content": "अञ्जनाभ्यञ्जने कुर्यात् ताम्बलस्यापि भोजनम् ॥५६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9836821285399366,
+        "minimumContentConfidenceScore": 0.9380810795883395,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 394,
+      "topLeftY": 407,
+      "bottomRightX": 713,
+      "bottomRightY": 497,
+      "content": "The best king should not apply collyrlum and anoint his body with ointment and shew bettlenut on the sixth and eighth day of the moon and also on those days known as krūra (tuesday and saturday). 56",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9846639664848968,
+        "minimumContentConfidenceScore": 0.7159852988902358,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 498,
+      "bottomRightX": 643,
+      "bottomRightY": 523,
+      "content": "अतिसुदमं तथा पूर्णं ग्रहणं चन्द्रसूर्ययोः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9267399482877572,
+        "minimumContentConfidenceScore": 0.8018084792069953,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 523,
+      "bottomRightX": 672,
+      "bottomRightY": 548,
+      "content": "नालोकयेत् स्वयं राजा रक्तं सूर्यं तथैव च ॥५७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.98327681470351,
+        "minimumContentConfidenceScore": 0.9238873564248097,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 548,
+      "bottomRightX": 715,
+      "bottomRightY": 613,
+      "content": "King himself must not look into the too small and the full eclipse of the sun and the moon, so also the red sun. 57",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999396592555806,
+        "minimumContentConfidenceScore": 0.9992188366391098,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 617,
+      "bottomRightX": 645,
+      "bottomRightY": 644,
+      "content": "उत्पातं जायते यत् दिव्यं भौमं च नाभसम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9072621797973947,
+        "minimumContentConfidenceScore": 0.590238003128466,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 644,
+      "bottomRightX": 678,
+      "bottomRightY": 671,
+      "content": "नेक्षेत यत्नान्नृपतिदंष्ट्वा नाद्यात् श्रूहं पुनः ॥५८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8335913749772592,
+        "minimumContentConfidenceScore": 0.25192044805673064,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 671,
+      "bottomRightX": 718,
+      "bottomRightY": 760,
+      "content": "If any natural calamities, such as from the heaven on the earth and in the sky king should try to avoid looking into them, if perchance he observes, he should not take any thing for three days. 58",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988601059146592,
+        "minimumContentConfidenceScore": 0.9579070993431832,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 762,
+      "bottomRightX": 647,
+      "bottomRightY": 789,
+      "content": "सर्वदा मङ्गलं रलं धारयेत् सह दूर्वया।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9316168608382762,
+        "minimumContentConfidenceScore": 0.6930565753007178,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 789,
+      "bottomRightX": 676,
+      "bottomRightY": 817,
+      "content": "अवस्त्राच्छादितं गात्रं न विप्रेभ्यः प्रदर्शयेत् ॥५९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9915175415777236,
+        "minimumContentConfidenceScore": 0.9789072136075906,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 817,
+      "bottomRightX": 719,
+      "bottomRightY": 838,
+      "content": "King should wear an auspicious gem with panic grass.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950292614071093,
+        "minimumContentConfidenceScore": 0.955790961683112,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 839,
+      "bottomRightX": 719,
+      "bottomRightY": 862,
+      "content": "King must not show his bare body to brāhmaṇas. 59",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999066806672172,
+        "minimumContentConfidenceScore": 0.9995339561041585,
+        "blockTypeConfidenceScore": 0.9999816421070834
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 863,
+      "bottomRightX": 650,
+      "bottomRightY": 891,
+      "content": "न तोयेषु मखं पश्येन्नाधान्मांसानि पर्वसु।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9108352825681706,
+        "minimumContentConfidenceScore": 0.8583120940437581,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 891,
+      "bottomRightX": 684,
+      "bottomRightY": 918,
+      "content": "नारोहयेत् खरं चोष्टुं न वामामपि गुविणोम् ॥६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9447811874546218,
+        "minimumContentConfidenceScore": 0.8111472710866768,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 918,
+      "bottomRightX": 720,
+      "bottomRightY": 940,
+      "content": "King should not look into his face reflected on water",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999897482244279,
+        "minimumContentConfidenceScore": 0.9999626888833015,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    }
+  ]
+}

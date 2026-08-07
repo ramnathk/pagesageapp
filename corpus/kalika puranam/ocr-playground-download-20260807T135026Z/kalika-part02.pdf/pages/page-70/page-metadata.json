@@ -1,0 +1,574 @@
+{
+  "index": 69,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 786
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.955580496597818,
+    "minimumPageConfidenceScore": 0.17517614519264543
+  },
+  "blocks": [
+    {
+      "topLeftX": 53,
+      "topLeftY": 26,
+      "bottomRightX": 146,
+      "bottomRightY": 48,
+      "content": "Chapter Ten",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999119160846273,
+        "minimumContentConfidenceScore": 0.9998487462893615,
+        "blockTypeConfidenceScore": 0.9999029052081918
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 703,
+      "topLeftY": 20,
+      "bottomRightX": 723,
+      "bottomRightY": 38,
+      "content": "55",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999920130413283,
+        "minimumContentConfidenceScore": 0.9999920130413283,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 79,
+      "bottomRightX": 275,
+      "bottomRightY": 105,
+      "content": "अय दूरान्महादेवो लोकेशं सामसंयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8587846157795825,
+        "minimumContentConfidenceScore": 0.6415439648139462,
+        "blockTypeConfidenceScore": 0.9992593056526984
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 106,
+      "bottomRightX": 326,
+      "bottomRightY": 131,
+      "content": "उवाच मदनोन्मायः विधि स स्मरमानसः ॥ ६६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8448477009960442,
+        "minimumContentConfidenceScore": 0.26719019438955516,
+        "blockTypeConfidenceScore": 0.9992544253683142
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 132,
+      "bottomRightX": 371,
+      "bottomRightY": 197,
+      "content": "Then Mahādeva, his mind full with sex desire, being highly excited under the influence of Madana, spoke to the lord of the world (Brahmā), in calmness, from a distance. 66",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945841067550274,
+        "minimumContentConfidenceScore": 0.8711363127167081,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 201,
+      "bottomRightX": 249,
+      "bottomRightY": 226,
+      "content": "# ईश्वर उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9344583733038102,
+        "minimumContentConfidenceScore": 0.8175744308728488,
+        "blockTypeConfidenceScore": 0.7054903184275136
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 226,
+      "bottomRightX": 296,
+      "bottomRightY": 252,
+      "content": "किमवोचत् सुरश्रेष्ठ सत्यर्थं त्वत्सुतः स्वयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9543784242449543,
+        "minimumContentConfidenceScore": 0.8173112508064999,
+        "blockTypeConfidenceScore": 0.9998073948925236
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 254,
+      "bottomRightX": 316,
+      "bottomRightY": 278,
+      "content": "कथयस्व यथा स्वान्तं मन्मथेन न दीयते ॥ ६७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9504997632140779,
+        "minimumContentConfidenceScore": 0.7784038290838529,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 285,
+      "bottomRightX": 134,
+      "bottomRightY": 305,
+      "content": "Iivara said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9581417519448711,
+        "minimumContentConfidenceScore": 0.9007090548776604,
+        "blockTypeConfidenceScore": 0.8797936428498594
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 313,
+      "bottomRightX": 370,
+      "bottomRightY": 380,
+      "content": "O superior most of gods! what is the reply given by your son in response to my request for offering Sati? Tell me immediately lest my heart is torn to pieces by Madana. 67",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902041987851538,
+        "minimumContentConfidenceScore": 0.8063184214751808,
+        "blockTypeConfidenceScore": 0.9998903394839842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 386,
+      "bottomRightX": 280,
+      "bottomRightY": 411,
+      "content": "वाघमानो विप्रयोगो मामेव च सतीमुते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9339517963899581,
+        "minimumContentConfidenceScore": 0.8096511446589693,
+        "blockTypeConfidenceScore": 0.9990642490621183
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 413,
+      "bottomRightX": 349,
+      "bottomRightY": 437,
+      "content": "अभिहन्ति सुरश्रेष्ठ त्यक्त्वान्यान् प्राणधारिणः ॥ ६८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9603067927900529,
+        "minimumContentConfidenceScore": 0.8385754101791274,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 443,
+      "bottomRightX": 375,
+      "bottomRightY": 511,
+      "content": "O lord of gods! it seems that the state of separation has left all other living beings, and finding me without Sati has been attacking me, and me alone. 68",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998302484026784,
+        "minimumContentConfidenceScore": 0.9981479824251956,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 515,
+      "bottomRightX": 299,
+      "bottomRightY": 544,
+      "content": "सतीति सततं वेचि ब्रह्मन् कार्यान्तरेऽप्यहम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9257081238485484,
+        "minimumContentConfidenceScore": 0.6848609126376085,
+        "blockTypeConfidenceScore": 0.9999802116501774
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 544,
+      "bottomRightX": 350,
+      "bottomRightY": 569,
+      "content": "सा यथा हि मया प्राप्या तद्विधत्त्व तथा द्रुतम् ॥ ६९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9608584422298242,
+        "minimumContentConfidenceScore": 0.6754564056121373,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 573,
+      "bottomRightX": 378,
+      "bottomRightY": 639,
+      "content": "O Brahman! while remaining busy with other works I always think of Sati, take such steps immediately so that she should be available to me. 69",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998270162446675,
+        "minimumContentConfidenceScore": 0.9974498382241275,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 205,
+      "topLeftY": 653,
+      "bottomRightX": 252,
+      "bottomRightY": 679,
+      "content": "# ब्रह्मोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963413766177274,
+        "minimumContentConfidenceScore": 0.9933923790305739,
+        "blockTypeConfidenceScore": 0.9998458861397349
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 686,
+      "bottomRightX": 284,
+      "bottomRightY": 711,
+      "content": "सत्यर्थं यन्ममसुतो वदति स्म वृपध्वज ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.94580728016111,
+        "minimumContentConfidenceScore": 0.7084532320548452,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 711,
+      "bottomRightX": 334,
+      "bottomRightY": 740,
+      "content": "तच्छृणुष्व निजं साध्वं सिद्धमित्यवधारय ॥ ७० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9257060469492717,
+        "minimumContentConfidenceScore": 0.7417789704100541,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 753,
+      "bottomRightX": 149,
+      "bottomRightY": 773,
+      "content": "Brahmā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986611075706945,
+        "minimumContentConfidenceScore": 0.9975693758934344,
+        "blockTypeConfidenceScore": 0.9999381342060671
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 773,
+      "bottomRightX": 380,
+      "bottomRightY": 842,
+      "content": "O Vṛṣaḍhvaḍa! what was spoken by my son regarding Sati, all that hear from me; you may take it that your desire is fulfilled. 70",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912691110020311,
+        "minimumContentConfidenceScore": 0.7889503814791543,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 840,
+      "bottomRightX": 293,
+      "bottomRightY": 867,
+      "content": "देया तस्मै मया पुत्री तदर्थं परिकल्पिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9810283103921152,
+        "minimumContentConfidenceScore": 0.9265214021662428,
+        "blockTypeConfidenceScore": 0.9999573248944438
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 867,
+      "bottomRightX": 328,
+      "bottomRightY": 891,
+      "content": "ममापीष्टमिदं कर्म त्वद्वाक्यादधिकं पुनः ॥ ७१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9730707185710197,
+        "minimumContentConfidenceScore": 0.9053100176222885,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 913,
+      "bottomRightX": 189,
+      "bottomRightY": 936,
+      "content": "1. विषयः स्मरशासनः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8485394900306985,
+        "minimumContentConfidenceScore": 0.41598122620632483,
+        "blockTypeConfidenceScore": 0.8851064644818201
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 64,
+      "bottomRightX": 729,
+      "bottomRightY": 131,
+      "content": "\"My daughter\" said he, \"is to be offered to him, because she is destined for him. This was intended by me and now on hearing your words it has become more pronounced.\" 71",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998074521456196,
+        "minimumContentConfidenceScore": 0.9958158632762134,
+        "blockTypeConfidenceScore": 0.9990473533181277
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 136,
+      "bottomRightX": 639,
+      "bottomRightY": 161,
+      "content": "मत्पुत्र्याराधितः शम्भुरेतदर्थं स्वयं पुनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9732014516576635,
+        "minimumContentConfidenceScore": 0.909671736006625,
+        "blockTypeConfidenceScore": 0.9999706753740273
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 161,
+      "bottomRightX": 703,
+      "bottomRightY": 187,
+      "content": "सोऽप्यन्विच्छति तां यस्मात्तस्माद्देया मया हरे ॥ ७२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9849097972105951,
+        "minimumContentConfidenceScore": 0.9551122825389976,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 193,
+      "bottomRightX": 734,
+      "bottomRightY": 261,
+      "content": "\"With this end in view Sambhu was worshipped by my daughter, he too, is seeking her, therefore I must give my daughter, in marriage, to Hara. 72",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9941577455912207,
+        "minimumContentConfidenceScore": 0.8497611940381996,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 265,
+      "bottomRightX": 653,
+      "bottomRightY": 294,
+      "content": "शुभे लग्ने मुहूर्तं च समागच्छतु मेऽन्तिकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9484990311246594,
+        "minimumContentConfidenceScore": 0.7623436747336653,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 294,
+      "bottomRightX": 688,
+      "bottomRightY": 318,
+      "content": "तदा दास्यामि तनयां भिक्षार्थं शम्भवे विद्ये ॥ ७३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9295535506922072,
+        "minimumContentConfidenceScore": 0.4920920421597774,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 330,
+      "bottomRightX": 734,
+      "bottomRightY": 400,
+      "content": "O Brahman! let him come to me in an auspicious moment and auspicious lagna; I shall give my daughter to him as an offering. 73",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987660334244872,
+        "minimumContentConfidenceScore": 0.9702388902079607,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 409,
+      "bottomRightX": 647,
+      "bottomRightY": 436,
+      "content": "इत्यवोचन्मुदा दक्षस्तस्मात्त्वं वृषभध्वज ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9752989346296578,
+        "minimumContentConfidenceScore": 0.94698751685961,
+        "blockTypeConfidenceScore": 0.9999796156266157
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 436,
+      "bottomRightX": 684,
+      "bottomRightY": 466,
+      "content": "शुभे मुहूर्तं तद्वेऽस्म गच्छ तामनुयाचितुम् ॥ ७४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9493133797949954,
+        "minimumContentConfidenceScore": 0.7295191025135634,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 474,
+      "bottomRightX": 737,
+      "bottomRightY": 548,
+      "content": "Dakṣa had spoken those words in great pleasure. O Vṛṣaḍhadhvaja! for asking for the hand of Sati you should approach him in an auspicious moment. 74",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923767785897776,
+        "minimumContentConfidenceScore": 0.8954446659621476,
+        "blockTypeConfidenceScore": 0.9999902249342363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 567,
+      "bottomRightX": 616,
+      "bottomRightY": 593,
+      "content": "# ईश्वर उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993574226097809,
+        "minimumContentConfidenceScore": 0.998299277400732,
+        "blockTypeConfidenceScore": 0.9999187058723578
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 599,
+      "bottomRightX": 645,
+      "bottomRightY": 623,
+      "content": "गमिष्ये भवता साद् नारदेन महात्मना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9206113627551172,
+        "minimumContentConfidenceScore": 0.7273799577767054,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 624,
+      "bottomRightX": 681,
+      "bottomRightY": 654,
+      "content": "द्रुतमेव जगत्पूज्य तस्मात्त्वन्नारदं स्मर ॥ ७५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9868584916850381,
+        "minimumContentConfidenceScore": 0.9434508820527987,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 671,
+      "bottomRightX": 489,
+      "bottomRightY": 691,
+      "content": "Iivara said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999616948075766,
+        "minimumContentConfidenceScore": 0.9990837631963047,
+        "blockTypeConfidenceScore": 0.9999541065280364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 695,
+      "bottomRightX": 743,
+      "bottomRightY": 762,
+      "content": "O revered of the world! surely I shall come there with yourself and Nārada without delay, therefore, remember Nārada. 75",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997167160994558,
+        "minimumContentConfidenceScore": 0.9967926954225976,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 771,
+      "bottomRightX": 661,
+      "bottomRightY": 797,
+      "content": "मरीच्यादीन् दश तथा मानसानपि संस्मर ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9504025365781145,
+        "minimumContentConfidenceScore": 0.8107695103245037,
+        "blockTypeConfidenceScore": 0.9999200169669461
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 797,
+      "bottomRightX": 690,
+      "bottomRightY": 822,
+      "content": "तैः साद् दक्षनिलयं गमिष्येऽहं गणैः सह ॥ ७६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9423277513679076,
+        "minimumContentConfidenceScore": 0.7444080472314712,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 870,
+      "bottomRightX": 496,
+      "bottomRightY": 893,
+      "content": "1. मे पुरुष M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6461022691523455,
+        "minimumContentConfidenceScore": 0.17517614519264543,
+        "blockTypeConfidenceScore": 0.9959406607777505
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 894,
+      "bottomRightX": 493,
+      "bottomRightY": 920,
+      "content": "2. नृवाचतु V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9264234911645541,
+        "minimumContentConfidenceScore": 0.7805572585072258,
+        "blockTypeConfidenceScore": 0.9999185866873171
+      },
+      "type": "references"
+    }
+  ]
+}

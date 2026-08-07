@@ -1,0 +1,548 @@
+{
+  "index": 12,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1022,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9672474460737391,
+    "minimumPageConfidenceScore": 0.2565760048019829
+  },
+  "blocks": [
+    {
+      "topLeftX": 45,
+      "topLeftY": 26,
+      "bottomRightX": 212,
+      "bottomRightY": 48,
+      "content": "Chapter Seventy Four",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999280392346312,
+        "minimumContentConfidenceScore": 0.999811773707114,
+        "blockTypeConfidenceScore": 0.9975862991452233
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 694,
+      "topLeftY": 40,
+      "bottomRightX": 723,
+      "bottomRightY": 58,
+      "content": "557",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999467162860101,
+        "minimumContentConfidenceScore": 0.9999467162860101,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 76,
+      "bottomRightX": 364,
+      "bottomRightY": 122,
+      "content": "the diagram drawn should be used as upper garment by an adept and then he should commence japa. 42b-45",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9755692419874329,
+        "minimumContentConfidenceScore": 0.6612647753839977,
+        "blockTypeConfidenceScore": 0.9998558967428726
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 123,
+      "bottomRightX": 308,
+      "bottomRightY": 150,
+      "content": "कृतोपवासः शुद्धश्च मातृकान्यासपूर्वकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8246877231874368,
+        "minimumContentConfidenceScore": 0.5601842513318167,
+        "blockTypeConfidenceScore": 0.9577418464911003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 150,
+      "bottomRightX": 334,
+      "bottomRightY": 179,
+      "content": "पञ्चानामपि वर्गाणां सहस्राणि तु पंच वै ॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9578199360300995,
+        "minimumContentConfidenceScore": 0.8190205162263798,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 180,
+      "bottomRightX": 308,
+      "bottomRightY": 210,
+      "content": "दिवसैः पञ्चभिर्जप्त्वा तदन्ते च समाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.976806154985744,
+        "minimumContentConfidenceScore": 0.9377111987320198,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 211,
+      "bottomRightX": 334,
+      "bottomRightY": 239,
+      "content": "प्राणायामसहस्राणि पंच वै पंचभिर्दिनैः ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.981377757720715,
+        "minimumContentConfidenceScore": 0.9159711457838119,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 241,
+      "bottomRightX": 308,
+      "bottomRightY": 270,
+      "content": "अन्ते तु कवचन्यासं कात्यायन्याः समाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9228601022359522,
+        "minimumContentConfidenceScore": 0.7132117349195959,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 271,
+      "bottomRightX": 334,
+      "bottomRightY": 298,
+      "content": "ततस्तु मातृकामन्त्रैः श्वासरोधनपूर्वकम् ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9722438005324243,
+        "minimumContentConfidenceScore": 0.9205282816891126,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 299,
+      "bottomRightX": 308,
+      "bottomRightY": 325,
+      "content": "त्रिः पिवेत् कपिलासीरं जागृवांश्च तदा निशि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9157108279494685,
+        "minimumContentConfidenceScore": 0.7368968876804008,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 326,
+      "bottomRightX": 334,
+      "bottomRightY": 355,
+      "content": "एवं यः कुरुते यन्त्रं शरीरे शुक्लवाससा ॥४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9655459783693281,
+        "minimumContentConfidenceScore": 0.8009188590926652,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 357,
+      "bottomRightX": 308,
+      "bottomRightY": 386,
+      "content": "सोऽत्र सिद्धिमवाप्नोति देवोलोकं च गच्छति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9843448726668292,
+        "minimumContentConfidenceScore": 0.94697015896424,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 392,
+      "bottomRightX": 367,
+      "bottomRightY": 602,
+      "content": "An adept should keep fast and purify himself and then perform matrkā-nyāsa and there after perform japa of the syllables of the five vargas (the group of five i.e. ka varga, cavarga, javarga, javarga, and pa-varga) five thousand times in five days, there after perform prāṇāyāma for five thousand times in five days, and at the end of these he should act kavaca-nyāsa belonging to the goddess Kātyāyanī, and keep the night vigil in the night and drink milk of brown-coloured-cow three times while retaining the breath. 46-50a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9876550628971373,
+        "minimumContentConfidenceScore": 0.617714150338589,
+        "blockTypeConfidenceScore": 0.9999699601613475
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 609,
+      "bottomRightX": 338,
+      "bottomRightY": 637,
+      "content": "य उत्तरीयं विभूयाद् वस्त्रं मन्त्रेण मन्त्रितम् ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.977532540725762,
+        "minimumContentConfidenceScore": 0.9461296750578995,
+        "blockTypeConfidenceScore": 0.9999510073827051
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 638,
+      "bottomRightX": 311,
+      "bottomRightY": 667,
+      "content": "नित्यमेव महाभाग प्रभावं तस्य वै शृणु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.94543524665756,
+        "minimumContentConfidenceScore": 0.812470772452481,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 668,
+      "bottomRightX": 338,
+      "bottomRightY": 694,
+      "content": "न तस्य देहे शस्त्राणि प्रवेश्यन्ति कदाचन ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9563611345274747,
+        "minimumContentConfidenceScore": 0.738468569854847,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 697,
+      "bottomRightX": 311,
+      "bottomRightY": 724,
+      "content": "नाग्निर्दहति तत्कार्यं नापः संवेदयन्ति च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9398485284541508,
+        "minimumContentConfidenceScore": 0.7801228509354893,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 725,
+      "bottomRightX": 338,
+      "bottomRightY": 753,
+      "content": "राक्षसाश्च पिशाचाश्च भूताद्या ये तु हिंसकाः ॥५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9454614007815338,
+        "minimumContentConfidenceScore": 0.8613447224609203,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 756,
+      "bottomRightX": 311,
+      "bottomRightY": 786,
+      "content": "ते तं दृष्ट्वा महाभागं भुवं गच्छन्ति वै भिया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939894205794128,
+        "minimumContentConfidenceScore": 0.9590751270144472,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 787,
+      "bottomRightX": 338,
+      "bottomRightY": 813,
+      "content": "गच्छेदवारितः सोऽपि सर्वत्र साषकोत्तमः ॥५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9308781219699493,
+        "minimumContentConfidenceScore": 0.6966720222374653,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 821,
+      "bottomRightX": 369,
+      "bottomRightY": 941,
+      "content": "O highly fortunate one I now listen to the power that emanates from wearing an upper garment, enchanted with mantras. Never any weapon shall enter into his body, the fire shall not consume his body, nor the water can wet him, rākṣasas (demons), pīśāca (fiends), bhūtas (goblins) and other",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9745654948028686,
+        "minimumContentConfidenceScore": 0.43431856907470046,
+        "blockTypeConfidenceScore": 0.9999741322534375
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 79,
+      "bottomRightX": 722,
+      "bottomRightY": 150,
+      "content": "ferocious creatures, all of them having seen such highly fortunate one flee to other places out of fear. That best adept moves at will every-where without restraint. 50b-53",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983831419821234,
+        "minimumContentConfidenceScore": 0.9580333774846377,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 153,
+      "bottomRightX": 663,
+      "bottomRightY": 181,
+      "content": "वशीकरोति देवांश्च नृपानन्यांश्च योषितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9840134062721255,
+        "minimumContentConfidenceScore": 0.9736824951607895,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 182,
+      "bottomRightX": 689,
+      "bottomRightY": 209,
+      "content": "उत्सहेद् यदि मेधावी वाग्मी राजा च वै भवेत् ॥५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9879125842796684,
+        "minimumContentConfidenceScore": 0.942260010305998,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 210,
+      "bottomRightX": 663,
+      "bottomRightY": 236,
+      "content": "चिरजीवी महाभागो धनधान्यसमृद्धिमान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9868119474352912,
+        "minimumContentConfidenceScore": 0.9549405679722174,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 236,
+      "bottomRightX": 689,
+      "bottomRightY": 262,
+      "content": "कविः प्रज्ञासमायुक्तः सोऽभेद्यो जायतेऽरिभिः ॥५५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9108155926873025,
+        "minimumContentConfidenceScore": 0.8094464691942312,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 264,
+      "bottomRightX": 719,
+      "bottomRightY": 377,
+      "content": "He acquires the power of subduing gods, kings, woman folk and others, should that wise adept strives he becomes an eloquent speaker or a king. He lives a long life, becomes prosperous with wealth and grains, a poet possessing superior wisdom, and invincible of enemies. 54-55",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939827169053608,
+        "minimumContentConfidenceScore": 0.8571896922870089,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 381,
+      "bottomRightX": 659,
+      "bottomRightY": 409,
+      "content": "यस्मिन् पुरे स निवसेद् वज्रपातो न तत्र वै ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9860860986320917,
+        "minimumContentConfidenceScore": 0.9237516144515521,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 409,
+      "bottomRightX": 685,
+      "bottomRightY": 436,
+      "content": "रसः शरीरं शस्त्राणि दृढहस्तोज्ज्वितान्यपि ॥५६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9386750826206478,
+        "minimumContentConfidenceScore": 0.8272379199869241,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 436,
+      "bottomRightX": 659,
+      "bottomRightY": 460,
+      "content": "एतं न प्नन्ति सततं जयः सर्वत्र भैरव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9666378383752177,
+        "minimumContentConfidenceScore": 0.7964608075970702,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 461,
+      "bottomRightX": 685,
+      "bottomRightY": 488,
+      "content": "अपराध्यन्ति सततं तस्य सर्वत्र भैरव ॥५७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9929469360373794,
+        "minimumContentConfidenceScore": 0.9585879633946134,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 488,
+      "bottomRightX": 719,
+      "bottomRightY": 581,
+      "content": "Thunderbolt does not strike that city where an adept of this power resides. Poison and weapons thrown even by firm-hands do not enter into his body, and do not injure him. O Bhairava ! he meets with victory every where. 56-57",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9861664943859842,
+        "minimumContentConfidenceScore": 0.5271431960167274,
+        "blockTypeConfidenceScore": 0.9999898673126559
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 581,
+      "bottomRightX": 659,
+      "bottomRightY": 609,
+      "content": "नाधयो व्याधयस्तस्य जायन्ते तु कदाचन ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9748407810976539,
+        "minimumContentConfidenceScore": 0.8642507579470379,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 609,
+      "bottomRightX": 683,
+      "bottomRightY": 638,
+      "content": "देवीपुत्रः स मतिमान् मृतो मोक्षमवाप्नुयात् ॥५८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778886500199024,
+        "minimumContentConfidenceScore": 0.8961888273940838,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 639,
+      "bottomRightX": 715,
+      "bottomRightY": 709,
+      "content": "He never suffers from any disease or mental agony; indeed he is the son of the goddess, and at the end attains liberation. 58",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999528304118045,
+        "minimumContentConfidenceScore": 0.9993837472852426,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 713,
+      "bottomRightX": 656,
+      "bottomRightY": 741,
+      "content": "यन्त्रता स्वामिना यन्त्रं या दधाति पतिव्रता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945768018237907,
+        "minimumContentConfidenceScore": 0.9749921616753059,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 741,
+      "bottomRightX": 683,
+      "bottomRightY": 769,
+      "content": "पुत्रेश्वर्यमवाप्नोति दीर्घायुः सा वधूर्भवेत् ॥५९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9528171089082264,
+        "minimumContentConfidenceScore": 0.9180944576319826,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 768,
+      "bottomRightX": 719,
+      "bottomRightY": 856,
+      "content": "If a devoted wife wears such a yantra (mysterious diagram-drawn on a piece of silk cloth) made by her husband, that housewife being surrounded by her sons and grand sons lives a long life. 59",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981630709283258,
+        "minimumContentConfidenceScore": 0.968286742416781,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 860,
+      "bottomRightX": 655,
+      "bottomRightY": 889,
+      "content": "प्रत्येकमेकं संहत्यावर्धनासहितेन च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9825411863363106,
+        "minimumContentConfidenceScore": 0.9500320492352365,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 889,
+      "bottomRightX": 681,
+      "bottomRightY": 917,
+      "content": "क्रमाद् विगतियन्त्राणि कथितानि मयेह वै ॥६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8811264957425076,
+        "minimumContentConfidenceScore": 0.577988628639736,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 917,
+      "bottomRightX": 710,
+      "bottomRightY": 942,
+      "content": "I have stated here twenty kinds of yantras, one by one,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991061593729079,
+        "minimumContentConfidenceScore": 0.9910593673382019,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    }
+  ]
+}

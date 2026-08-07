@@ -1,0 +1,457 @@
+{
+  "index": 4,
+  "dimensions": {
+    "dpi": 127,
+    "height": 1021,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9499157905977212,
+    "minimumPageConfidenceScore": 0.20793015179681942
+  },
+  "blocks": [
+    {
+      "topLeftX": 42,
+      "topLeftY": 13,
+      "bottomRightX": 217,
+      "bottomRightY": 39,
+      "content": "Chapter Seventy Three",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997795964400048,
+        "minimumContentConfidenceScore": 0.999462396518331,
+        "blockTypeConfidenceScore": 0.9993064690276331
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 684,
+      "topLeftY": 19,
+      "bottomRightX": 713,
+      "bottomRightY": 37,
+      "content": "551",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995696013608177,
+        "minimumContentConfidenceScore": 0.9995696013608177,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 56,
+      "bottomRightX": 373,
+      "bottomRightY": 220,
+      "content": "An adept should utter the syllable *a* along with the *kādivarga* (the group of five consonants beginning with (*the syllable *ka*) which is the first *varga* (of the consonants); all these syllables are to be provided with *candra* and *bindu* at the beginning, then he should utter the syllable *a* and say \"obeisance to two thumbs\" thus he should place the first *mātṛkās* on his two thumbs. 5b-6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9899259353438218,
+        "minimumContentConfidenceScore": 0.8484743258757886,
+        "blockTypeConfidenceScore": 0.9994006175110212
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 223,
+      "bottomRightX": 338,
+      "bottomRightY": 284,
+      "content": "परे वर्गाः स्वरैः सार्धं ये वान्ये न्यासकर्मणि ।\nते सर्वे चन्द्रविन्दुभ्यां युवताः कार्यास्तु सर्वतः ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9234505929712814,
+        "minimumContentConfidenceScore": 0.7947751019405114,
+        "blockTypeConfidenceScore": 0.9970014870356616
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 285,
+      "bottomRightX": 377,
+      "bottomRightY": 355,
+      "content": "The other *vargas* of consonants along with vowels provided with *candra* and *bindu* should be used in the process of *mātṛkā-nyāsa*. 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988091004831765,
+        "minimumContentConfidenceScore": 0.9839614333767468,
+        "blockTypeConfidenceScore": 0.9970436731348662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 361,
+      "bottomRightX": 342,
+      "bottomRightY": 392,
+      "content": "हृस्वेकारश्चवर्गेण दीर्घकारान्तकेन$^{१}$ तु ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9646832493965298,
+        "minimumContentConfidenceScore": 0.9285034248823246,
+        "blockTypeConfidenceScore": 0.9968689082683205
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 392,
+      "bottomRightX": 322,
+      "bottomRightY": 423,
+      "content": "तर्जन्योविन्यसेत् सम्यक् स्वाहान्तेन तु पूर्ववत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.966127736835143,
+        "minimumContentConfidenceScore": 0.8509324062773561,
+        "blockTypeConfidenceScore": 0.9999730594272631
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 423,
+      "bottomRightX": 344,
+      "bottomRightY": 452,
+      "content": "हृस्वोकारश्चवर्गेण दीर्घोकारान्तकेन$^{२}$ तु ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9741325646891617,
+        "minimumContentConfidenceScore": 0.9423702050144392,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 454,
+      "bottomRightX": 323,
+      "bottomRightY": 483,
+      "content": "मध्यमायुगले सम्यग्वपडन्तेन विन्यसेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9499857000779108,
+        "minimumContentConfidenceScore": 0.8685886730322965,
+        "blockTypeConfidenceScore": 0.9999713905890374
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 483,
+      "bottomRightX": 351,
+      "bottomRightY": 510,
+      "content": "एकारादितवर्गन्तु$^{३}$ ऐकारान्तेन चैव हुम्$^{४}$ ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9730916378233466,
+        "minimumContentConfidenceScore": 0.9508705091436901,
+        "blockTypeConfidenceScore": 0.9999867679437158
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 514,
+      "bottomRightX": 389,
+      "bottomRightY": 745,
+      "content": "*Ca-varga* (the group of five syllables beginning with *ca*) provided with the short and the long vowel I, I, *candra* and *bindu* as before, and the word *svāhā* at the end, is to be placed on the two fore fingers. *Ta-varga* (the group of five syllables beginning with the *ta*) provided with the short and long vowel U, *ū*, *candra* and *bindu* as well and with the *vaṣaṭ* at the end should be placed on the two middle fingers. O Bhairava : *ta-varga* (the group of five syllables beginning *ta*) provided with *e* and *al* (*candra* and *bindu*) and with the word *hum* at the end should be placed on the two ring fingers. 8-10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892922325503312,
+        "minimumContentConfidenceScore": 0.710716056338299,
+        "blockTypeConfidenceScore": 0.9981994919114202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 751,
+      "bottomRightX": 333,
+      "bottomRightY": 781,
+      "content": "न्यसेदनामिकायुग्मे नियतं तत्र भैरव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9682167908414436,
+        "minimumContentConfidenceScore": 0.9111625809352625,
+        "blockTypeConfidenceScore": 0.9997227960667769
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 781,
+      "bottomRightX": 361,
+      "bottomRightY": 811,
+      "content": "ओकारादिपवर्गं तु ओकारान्तमशेषतः ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9707440977580587,
+        "minimumContentConfidenceScore": 0.929162139707797,
+        "blockTypeConfidenceScore": 0.9998940341734035
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 816,
+      "bottomRightX": 334,
+      "bottomRightY": 845,
+      "content": "वौपडन्तं कनिष्ठायां विन्यसेत् कार्यसिद्धये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9826336754240763,
+        "minimumContentConfidenceScore": 0.9376698597479678,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 845,
+      "bottomRightX": 363,
+      "bottomRightY": 874,
+      "content": "अंकारादियकारादिवर्गेण क्षान्तकेन तु ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9425125902385945,
+        "minimumContentConfidenceScore": 0.8357097507017526,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 56,
+      "bottomRightX": 659,
+      "bottomRightY": 86,
+      "content": "अदत्यन्तेन$^{५}$ वलयोविन्यसेत् पाणिपुछ्योः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8719336899220209,
+        "minimumContentConfidenceScore": 0.7153265782994096,
+        "blockTypeConfidenceScore": 0.9989704966154765
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 86,
+      "bottomRightX": 688,
+      "bottomRightY": 113,
+      "content": "वपट्कारं शेषभागे अंगत्रन्यासे नियोजयेत् ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8597661107695613,
+        "minimumContentConfidenceScore": 0.7739342978768798,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 117,
+      "bottomRightX": 719,
+      "bottomRightY": 217,
+      "content": "*Pa-varga* (the group of five syllables beginning with *pa*) provided with *O* and *au* (*candra* and *bindu* and the word *vaṣaṭ* at the end should be placed on the two little fingers for achiving success in all activities.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9876938736575468,
+        "minimumContentConfidenceScore": 0.7567497244687776,
+        "blockTypeConfidenceScore": 0.9995585245590196
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 222,
+      "bottomRightX": 719,
+      "bottomRightY": 319,
+      "content": "*Ta varga* (the group of four syllables beginning with *am ya* and syllables ending with *kṣa* and provided with *ava* and *la* should be placed on the two palms and on their back. The word *vaṣaṭkāra* should be used in *aṅganyāsa*. 11-13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776281764384136,
+        "minimumContentConfidenceScore": 0.7516344390011487,
+        "blockTypeConfidenceScore": 0.9999532721416701
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 320,
+      "bottomRightX": 662,
+      "bottomRightY": 351,
+      "content": "हृदयादिपडङ्गेषु पूर्ववत् क्रमतो न्यसेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.953381420930697,
+        "minimumContentConfidenceScore": 0.7888900423691646,
+        "blockTypeConfidenceScore": 0.9999448091463223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 351,
+      "bottomRightX": 688,
+      "bottomRightY": 378,
+      "content": "अङ्गुष्ठाद्युक्तवर्गस्तु क्रमात् पदभिस्तयाविधेः$^{६}$ ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9307672222885783,
+        "minimumContentConfidenceScore": 0.7975588707332026,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 380,
+      "bottomRightX": 721,
+      "bottomRightY": 477,
+      "content": "The six groups of syllables (*ṣaḍ varga*), which are mentioned indicating their placement on the thumbs and other fingers should be placed on six-parts of the body beginning with the chest, respectively, as before. 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99002210741068,
+        "minimumContentConfidenceScore": 0.8128135717844174,
+        "blockTypeConfidenceScore": 0.9998711513688372
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 477,
+      "bottomRightX": 664,
+      "bottomRightY": 507,
+      "content": "पुनस्तथा पादजानुसकृथिगूढेषु पार्श्वयोः$^{७}$ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9135776557290843,
+        "minimumContentConfidenceScore": 0.7116250324909802,
+        "blockTypeConfidenceScore": 0.9999893904859
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 507,
+      "bottomRightX": 693,
+      "bottomRightY": 533,
+      "content": "वस्तो च विन्यसेन्मन्त्रान् क्रमात् पूर्ववदक्षरैः ॥१५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9273572565742002,
+        "minimumContentConfidenceScore": 0.7780376866570562,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 536,
+      "bottomRightX": 723,
+      "bottomRightY": 611,
+      "content": "Again the same way these six groups of syllables should be placed in the same order on the feet, the knees, the thighs, the anus, the two sides and the abdomen. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999323163493204,
+        "minimumContentConfidenceScore": 0.9995116035555818,
+        "blockTypeConfidenceScore": 0.9998721047897782
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 611,
+      "bottomRightX": 664,
+      "bottomRightY": 640,
+      "content": "वाह्योः पाण्योस्तथा कट्यां नाभौ च जठरे तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8843748441197431,
+        "minimumContentConfidenceScore": 0.4465522753651489,
+        "blockTypeConfidenceScore": 0.9999429020102719
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 640,
+      "bottomRightX": 695,
+      "bottomRightY": 667,
+      "content": "स्तवयोरपि विन्यासं तथा पदभिः समाचरेत् ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9114040337861603,
+        "minimumContentConfidenceScore": 0.5826198180907773,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 667,
+      "bottomRightX": 667,
+      "bottomRightY": 695,
+      "content": "ववन्ने च चिबुके गण्डे कर्णयोश्च ललाटके ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9051088649227905,
+        "minimumContentConfidenceScore": 0.526847735372181,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 695,
+      "bottomRightX": 697,
+      "bottomRightY": 723,
+      "content": "असे कक्षे च पदवर्गः पूर्ववन्न्यासमाचरेत् ॥१७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8430837360203368,
+        "minimumContentConfidenceScore": 0.5445842335164224,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 723,
+      "bottomRightX": 670,
+      "bottomRightY": 750,
+      "content": "रोमकूपे ब्रह्मरन्ध्रे गुदे जङ्गायुगे तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9465537415284896,
+        "minimumContentConfidenceScore": 0.8055968581497722,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 750,
+      "bottomRightX": 699,
+      "bottomRightY": 778,
+      "content": "नखेषु पादपाण्योश्च तथा पूर्ववदाचरेत् ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9536024713133466,
+        "minimumContentConfidenceScore": 0.8054132877427067,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 778,
+      "bottomRightX": 732,
+      "bottomRightY": 874,
+      "content": "The said six groups of syllables should be placed, as before, on two arms, two hands, the pelvis, the navel, the stomach and the breasts respectively. (Again these should be placed) on the face, the chin, two cheeks, two ears, the fore-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999505758149838,
+        "minimumContentConfidenceScore": 0.9997492465599263,
+        "blockTypeConfidenceScore": 0.999948861828418
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 896,
+      "bottomRightX": 380,
+      "bottomRightY": 924,
+      "content": "1. दीर्घो V. 2. गेन M. 3. ...चवर्ग V. 4. हुं छट् M. 5. ओं...V",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8912014267805827,
+        "minimumContentConfidenceScore": 0.48181760270316065,
+        "blockTypeConfidenceScore": 0.8341221462331495
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 891,
+      "bottomRightX": 670,
+      "bottomRightY": 921,
+      "content": "1. तल्पो V. यो विन्यसेत् M. 2. वुर्दः M. 3. ...पादयोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8944820847754164,
+        "minimumContentConfidenceScore": 0.4159271254371174,
+        "blockTypeConfidenceScore": 0.9986259769733011
+      },
+      "type": "references"
+    }
+  ]
+}

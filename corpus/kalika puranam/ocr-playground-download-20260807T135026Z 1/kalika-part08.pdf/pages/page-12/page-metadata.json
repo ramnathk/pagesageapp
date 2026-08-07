@@ -1,0 +1,509 @@
+{
+  "index": 11,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1024,
+    "width": 755
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.960355574118764,
+    "minimumPageConfidenceScore": 0.2088303584008627
+  },
+  "blocks": [
+    {
+      "topLeftX": 28,
+      "topLeftY": 56,
+      "bottomRightX": 57,
+      "bottomRightY": 75,
+      "content": "556",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999326512895288,
+        "minimumContentConfidenceScore": 0.9999326512895288,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 605,
+      "topLeftY": 42,
+      "bottomRightX": 707,
+      "bottomRightY": 65,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950365665400532,
+        "minimumContentConfidenceScore": 0.9950365665400532,
+        "blockTypeConfidenceScore": 0.9999908668668083
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 99,
+      "bottomRightX": 357,
+      "bottomRightY": 141,
+      "content": "strong and wise, lives a long life and at last attains salvation.\n31-32a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914981141874477,
+        "minimumContentConfidenceScore": 0.8921034999935407,
+        "blockTypeConfidenceScore": 0.9970828999229056
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 148,
+      "bottomRightX": 328,
+      "bottomRightY": 173,
+      "content": "सम्पूर्णं मण्डलं कृत्वा अष्टपत्रसमन्वितम् ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705980410008224,
+        "minimumContentConfidenceScore": 0.930060885073262,
+        "blockTypeConfidenceScore": 0.991394707389798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 175,
+      "bottomRightX": 300,
+      "bottomRightY": 200,
+      "content": "भूर्जत्वचि श्रीफलस्य निर्वासैस्तस्य मध्यतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8775680573677072,
+        "minimumContentConfidenceScore": 0.6362188922272768,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 201,
+      "bottomRightX": 329,
+      "bottomRightY": 228,
+      "content": "षट्कोणं विलिखेत् तस्य प्रागप्रेष्वथ त्रिष्वपि ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9469115361275918,
+        "minimumContentConfidenceScore": 0.8311752976460901,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 230,
+      "bottomRightX": 302,
+      "bottomRightY": 257,
+      "content": "विलिखेत् त्रिपुरावर्णनिधो बीजं तु नेत्रकम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9285433401838364,
+        "minimumContentConfidenceScore": 0.7553627711038859,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 259,
+      "bottomRightX": 330,
+      "bottomRightY": 286,
+      "content": "दलेष्वष्टायु तु पुनर्वैष्णवीतन्त्रसङ्कृतान् ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9579596712407085,
+        "minimumContentConfidenceScore": 0.9047385277912748,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 291,
+      "bottomRightX": 303,
+      "bottomRightY": 319,
+      "content": "अष्टो वर्णास्तु विलिखेत् तथा द्वार्णु चतुर्भवपि।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8581657641790478,
+        "minimumContentConfidenceScore": 0.537564050532919,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 320,
+      "bottomRightX": 331,
+      "bottomRightY": 345,
+      "content": "षट्कोणेपूत्तराकोणक्रमेणैकाप्रमानसः ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9267211743492181,
+        "minimumContentConfidenceScore": 0.8616648267416854,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 351,
+      "bottomRightX": 304,
+      "bottomRightY": 378,
+      "content": "तदधृत्वा दक्षिणकरे वैष्णवीतन्त्रमन्त्रकम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9488513372187014,
+        "minimumContentConfidenceScore": 0.8626885889633374,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 379,
+      "bottomRightX": 333,
+      "bottomRightY": 406,
+      "content": "जपेत् त्रिभिदिनैरेवायुतं संयतमानसः ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9815421938899594,
+        "minimumContentConfidenceScore": 0.9381472389491518,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 408,
+      "bottomRightX": 305,
+      "bottomRightY": 435,
+      "content": "प्राणायामसहस्राणि त्रीणि कृत्वा तु हृषितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9621185662498138,
+        "minimumContentConfidenceScore": 0.8536339845943023,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 436,
+      "bottomRightX": 333,
+      "bottomRightY": 462,
+      "content": "सन्ध्याकाले नवम्यां तु शीर्षेण धारयेद् वृधः ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9058243680625225,
+        "minimumContentConfidenceScore": 0.5598247959544866,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 465,
+      "bottomRightX": 364,
+      "bottomRightY": 760,
+      "content": "An adept should draw a full *maṇḍala* (circle) with eight petals on a *bhurja-patra* (the birch of *bhoja* tree) with juice extracted from *śrīphala* (big *bilba*), also a six-angled diagram in the middle of the *maṇḍala*. He should write the syllables belonging to Tripurā on three angles, the front one, the top one etc. and *netra-bīja* on the angles at the bottom. He should write the syllables, as have been stated in the *Vaiṣṇavitantra*, on the eight petals and the four doors of the *maṇḍala*, on the six angles; the writing should begin from the north angle. The adept should hold the *maṇḍala* by his right hand and perform *japa* of the *mantra* laid down in *Vaiṣṇavitantra* with undivided attention, it should be repeated ten thousand times in three days. 32b-37",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923220971281211,
+        "minimumContentConfidenceScore": 0.6868563265401681,
+        "blockTypeConfidenceScore": 0.9998432643503727
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 765,
+      "bottomRightX": 307,
+      "bottomRightY": 793,
+      "content": "शतायुः संवेदमनो¹ मतिमान् पण्डितोत्तमः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9453029238200928,
+        "minimumContentConfidenceScore": 0.8019026728041312,
+        "blockTypeConfidenceScore": 0.999843741040159
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 793,
+      "bottomRightX": 335,
+      "bottomRightY": 818,
+      "content": "बलवीयधनैरवयेयुक्तः पार्थिव एव वा ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9016085780526136,
+        "minimumContentConfidenceScore": 0.6712486903013944,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 819,
+      "bottomRightX": 366,
+      "bottomRightY": 915,
+      "content": "He, who does this, lives one hundred years, subjugates all, becomes wise and the best scholar, he is endowed with strength, prowess wealth and lusture, or he becomes a king. 38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986782305023266,
+        "minimumContentConfidenceScore": 0.9725810777480839,
+        "blockTypeConfidenceScore": 0.9999513649749275
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 936,
+      "bottomRightX": 125,
+      "bottomRightY": 956,
+      "content": "1. सर्वदर्शनो M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842299160388918,
+        "minimumContentConfidenceScore": 0.9544755096460076,
+        "blockTypeConfidenceScore": 0.7014554234061653
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 85,
+      "bottomRightX": 645,
+      "bottomRightY": 110,
+      "content": "प्रत्यक्षतो महामायां कामाख्यां त्रिपुरामपि।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9857214571690938,
+        "minimumContentConfidenceScore": 0.9740465229419395,
+        "blockTypeConfidenceScore": 0.9993891872665374
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 110,
+      "bottomRightX": 676,
+      "bottomRightY": 133,
+      "content": "नित्यं पश्यति मेधावी महोच्छ्वासां¹ च शारदाम् ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9593160255685215,
+        "minimumContentConfidenceScore": 0.8634214342660862,
+        "blockTypeConfidenceScore": 0.9999905825550351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 396,
+      "topLeftY": 134,
+      "bottomRightX": 701,
+      "bottomRightY": 178,
+      "content": "That intelligent person always cognises Mahāmāyā, Kāmākhyā and Tripurā, Mahoccāhā and Śāradā. 39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964570475147775,
+        "minimumContentConfidenceScore": 0.9826994802916458,
+        "blockTypeConfidenceScore": 0.9995953290813406
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 178,
+      "bottomRightX": 646,
+      "bottomRightY": 205,
+      "content": "सिंहव्याघ्रौ¹ भुजङ्गो वा येऽये वा तस्य हिंसकाः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9272571239690042,
+        "minimumContentConfidenceScore": 0.8005371615842324,
+        "blockTypeConfidenceScore": 0.9999850990607846
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 205,
+      "bottomRightX": 673,
+      "bottomRightY": 232,
+      "content": "सर्वे तस्य तनुं प्राप्य विषीदन्ति न संशयः ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9388332376912114,
+        "minimumContentConfidenceScore": 0.7557549182316899,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 232,
+      "bottomRightX": 704,
+      "bottomRightY": 325,
+      "content": "Lions, tigers or snakes or any other ferocious creatures who want to kill him, all of them become distressed after they come into contact with his body, there is no doubt about it. 40",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999882477039224,
+        "minimumContentConfidenceScore": 0.9987174440461858,
+        "blockTypeConfidenceScore": 0.9999879600069962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 326,
+      "bottomRightX": 649,
+      "bottomRightY": 353,
+      "content": "जयहेतुरतोऽन्यस्मात् संग्रामे शास्त्रवादतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946525560709324,
+        "minimumContentConfidenceScore": 0.9903266266484338,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 353,
+      "bottomRightX": 677,
+      "bottomRightY": 379,
+      "content": "न विश्वते त्रिभुवने तस्मात् कुर्यात् तु यन्त्रकम् ॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9605348720298192,
+        "minimumContentConfidenceScore": 0.6996045634992496,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 380,
+      "bottomRightX": 651,
+      "bottomRightY": 408,
+      "content": "अन्ते देवीगृहं प्राप्य ततो मोक्षमवाप्नुयात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898936398326448,
+        "minimumContentConfidenceScore": 0.9693341647817468,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 408,
+      "bottomRightX": 708,
+      "bottomRightY": 522,
+      "content": "There is nothing else except this *vantra* for achieving success in battle, in debate on scripture in the three worlds therefore, this *vantra* is to be prepared. At the end the adept goes to the abode of the goddess and there after attains salvation. 41-42a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99448532386704,
+        "minimumContentConfidenceScore": 0.7585894316716486,
+        "blockTypeConfidenceScore": 0.9999743706604208
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 523,
+      "bottomRightX": 683,
+      "bottomRightY": 550,
+      "content": "महामाया शारदाख्या कामाख्या त्रिपुरा तथा ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988656700327668,
+        "minimumContentConfidenceScore": 0.964117162994141,
+        "blockTypeConfidenceScore": 0.9999640000901282
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 550,
+      "bottomRightX": 654,
+      "bottomRightY": 578,
+      "content": "महोत्साहा तथेतेषां मन्त्राणां यो गणो भवेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.938804000004196,
+        "minimumContentConfidenceScore": 0.8062809393593848,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 578,
+      "bottomRightX": 682,
+      "bottomRightY": 604,
+      "content": "मण्डलं चाष्टदलकं तन्मध्ये विलिखेत् पुनः ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964115222100437,
+        "minimumContentConfidenceScore": 0.9882108565027221,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 605,
+      "bottomRightX": 657,
+      "bottomRightY": 631,
+      "content": "लिखित्वा पूर्ववत् पूर्वं प्रोक्तं मन्त्रगणं समम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9858923726623661,
+        "minimumContentConfidenceScore": 0.9670682693570191,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 631,
+      "bottomRightX": 682,
+      "bottomRightY": 656,
+      "content": "अन्यद्वयं द्वारदेशे ²कोष्ठेष्वक्षरतो लिखेत् ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8973289189428757,
+        "minimumContentConfidenceScore": 0.6797344742436265,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 657,
+      "bottomRightX": 657,
+      "bottomRightY": 687,
+      "content": "शुक्लकौशेयवस्त्रेषु⁴ रसैर्वैह्निशिखस्य तु।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8594788747097472,
+        "minimumContentConfidenceScore": 0.7480968221362697,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 687,
+      "bottomRightX": 685,
+      "bottomRightY": 713,
+      "content": "उत्तरीयं तु तद्वस्त्रं कृत्वा जप्यं समाचरेत् ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9715757335822118,
+        "minimumContentConfidenceScore": 0.8950712102655025,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 713,
+      "bottomRightX": 716,
+      "bottomRightY": 902,
+      "content": "The group of *mantras* that belongs to goddess Mahāmāyā called Śāradā, Kāmākhyā, Tripurā and Mahotsāhā is to be scribed in the middle of the *maṇḍala* (circle) with eight petals. That group of *mantras*, stated earlier, should be scribed as before, and two *mantras* on the two doors, and the syllables in the rooms. The *maṇḍala* with the lettering is to be drawn on a piece of white silk with the extract from the plant called *bahniṣikha* (*Plumbago Ceylonica*). The piece of cloth with",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955110365928808,
+        "minimumContentConfidenceScore": 0.8252824681659239,
+        "blockTypeConfidenceScore": 0.9997478167573381
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 916,
+      "bottomRightX": 708,
+      "bottomRightY": 943,
+      "content": "1. महोच्छ्वासां T. 2, विषं प्राहो M. 3. कोलेम...V. 4. वस्त्रेण M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8717588702437427,
+        "minimumContentConfidenceScore": 0.5118667840815619,
+        "blockTypeConfidenceScore": 0.9975462711247539
+      },
+      "type": "references"
+    }
+  ]
+}

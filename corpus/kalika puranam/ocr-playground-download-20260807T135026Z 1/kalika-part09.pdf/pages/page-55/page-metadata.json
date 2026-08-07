@@ -1,0 +1,613 @@
+{
+  "index": 54,
+  "dimensions": {
+    "dpi": 126,
+    "height": 1023,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9567800829051364,
+    "minimumPageConfidenceScore": 0.1792676375135416
+  },
+  "blocks": [
+    {
+      "topLeftX": 51,
+      "topLeftY": 46,
+      "bottomRightX": 207,
+      "bottomRightY": 70,
+      "content": "Chapter Eighty Nine",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999451014687458,
+        "minimumContentConfidenceScore": 0.9998879558243913,
+        "blockTypeConfidenceScore": 0.9964858454773872
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 699,
+      "topLeftY": 60,
+      "bottomRightX": 727,
+      "bottomRightY": 79,
+      "content": "691",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999333664464221,
+        "minimumContentConfidenceScore": 0.9999333664464221,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 87,
+      "bottomRightX": 380,
+      "bottomRightY": 128,
+      "content": "elephants, five-six thousand foot soldiers and three thousand horses.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842053381870054,
+        "minimumContentConfidenceScore": 0.8616876788990255,
+        "blockTypeConfidenceScore": 0.9913358934742247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 348,
+      "topLeftY": 126,
+      "bottomRightX": 379,
+      "bottomRightY": 143,
+      "content": "65-69",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990760370041452,
+        "minimumContentConfidenceScore": 0.9990760370041452,
+        "blockTypeConfidenceScore": 0.9949936044505391
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 131,
+      "bottomRightX": 320,
+      "bottomRightY": 164,
+      "content": "अथान्यद् धनुरादाय रुमण्वान् कुपितो भूशम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8427920955153073,
+        "minimumContentConfidenceScore": 0.7416283001616425,
+        "blockTypeConfidenceScore": 0.9987671096810107
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 159,
+      "bottomRightX": 334,
+      "bottomRightY": 189,
+      "content": "भल्लेन सरथेरस्य शिरः कायादपाहरत् ॥७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8916932889814598,
+        "minimumContentConfidenceScore": 0.5675413596466365,
+        "blockTypeConfidenceScore": 0.9999607816804097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 185,
+      "bottomRightX": 304,
+      "bottomRightY": 217,
+      "content": "हृयांश्चास्य चतुर्भिस्तु वार्णेनिन्ये यमक्षयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8940187303214889,
+        "minimumContentConfidenceScore": 0.7369319400053067,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 214,
+      "bottomRightX": 334,
+      "bottomRightY": 246,
+      "content": "चतुरः पंचभिर्वाणैरविध्यच्चापि शञ्जयम् ॥७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.920257989126475,
+        "minimumContentConfidenceScore": 0.8204526675724145,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 238,
+      "bottomRightX": 378,
+      "bottomRightY": 335,
+      "content": "The highly enraged Rumaṇvān as he was, took another bow and chopped off the head of the charioteer of Sañjaya with a bhalla. He also killed the four horses of his chariot with four arrows and pierced Sañjaya with five arrows. 70-71",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902824349911153,
+        "minimumContentConfidenceScore": 0.7690469620034704,
+        "blockTypeConfidenceScore": 0.9999514841747886
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 332,
+      "bottomRightX": 304,
+      "bottomRightY": 366,
+      "content": "संजयोऽप्यतिवेगेन गदामादाय तत् क्षणात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943320716415901,
+        "minimumContentConfidenceScore": 0.9894227775603204,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 361,
+      "bottomRightX": 331,
+      "bottomRightY": 394,
+      "content": "अवतीर्य रथोपस्थाद् मण्डन्तमधावत ॥७२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8942011832660213,
+        "minimumContentConfidenceScore": 0.7650159453727091,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 389,
+      "bottomRightX": 376,
+      "bottomRightY": 455,
+      "content": "Sañjaya at that moment immediately jumped down from the chariot and rushed to Rumaṇvān by taking up a club.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962166689497669,
+        "minimumContentConfidenceScore": 0.9368153905788026,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 360,
+      "topLeftY": 449,
+      "bottomRightX": 374,
+      "bottomRightY": 464,
+      "content": "72",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999243078326592,
+        "minimumContentConfidenceScore": 0.9999243078326592,
+        "blockTypeConfidenceScore": 0.9995884205863002
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 461,
+      "bottomRightX": 315,
+      "bottomRightY": 494,
+      "content": "स धावन्तं सञ्जयं तं रुमण्वान् द्रुतहस्तवत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9780905050451334,
+        "minimumContentConfidenceScore": 0.9294454901190118,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 487,
+      "bottomRightX": 345,
+      "bottomRightY": 517,
+      "content": "शरवर्षेण सञ्छाद्य वारयामास संजयम् ॥७३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8934379085773678,
+        "minimumContentConfidenceScore": 0.7409239471194344,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 514,
+      "bottomRightX": 374,
+      "bottomRightY": 584,
+      "content": "Rumaṇvān having seen Sañjaya rushing with a club in his hand stopped him by showering arrows swiftly on him.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965358710588565,
+        "minimumContentConfidenceScore": 0.9384258922967756,
+        "blockTypeConfidenceScore": 0.9999879600069962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 359,
+      "topLeftY": 572,
+      "bottomRightX": 373,
+      "bottomRightY": 589,
+      "content": "73",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997581828433341,
+        "minimumContentConfidenceScore": 0.9997581828433341,
+        "blockTypeConfidenceScore": 0.9999811652878874
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 587,
+      "bottomRightX": 314,
+      "bottomRightY": 613,
+      "content": "गदाया भ्रामणेनासो निवार्य शरवर्षेण ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9118468424232242,
+        "minimumContentConfidenceScore": 0.8464240824870708,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 609,
+      "bottomRightX": 342,
+      "bottomRightY": 637,
+      "content": "आससाद रुमण्वन्तं केसरीव महागजम् ॥७४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9708508931640015,
+        "minimumContentConfidenceScore": 0.9094028520745421,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 635,
+      "bottomRightX": 373,
+      "bottomRightY": 708,
+      "content": "Sañjaya by the circular movement of the club resisted the shower of arrows and reached Rumaṇvān like a lion pounces an elephant.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997206295176695,
+        "minimumContentConfidenceScore": 0.9950846877604157,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 709,
+      "bottomRightX": 314,
+      "bottomRightY": 735,
+      "content": "आसाद्य तां गदां गुर्वीमाविध्यातीव सञ्जयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9583559014047971,
+        "minimumContentConfidenceScore": 0.8295360759598837,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 735,
+      "bottomRightX": 341,
+      "bottomRightY": 765,
+      "content": "एकेनैव प्रहारेण सरथं तं व्यपोषयत् ॥७५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9816045124064798,
+        "minimumContentConfidenceScore": 0.9463106280296911,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 764,
+      "bottomRightX": 371,
+      "bottomRightY": 811,
+      "content": "Sañjaya by a single strike of that big club killed Rumaṇvān and smashed his chariot.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997795712685165,
+        "minimumContentConfidenceScore": 0.9983943581534753,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 814,
+      "bottomRightX": 312,
+      "bottomRightY": 843,
+      "content": "स पपात महावीरः पृथिव्यां गदया हतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9716508760540318,
+        "minimumContentConfidenceScore": 0.823180660908349,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 843,
+      "bottomRightX": 341,
+      "bottomRightY": 870,
+      "content": "वज्रहतो यथा शालः प्रफुल्लो वनमध्यगः ॥७६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9338588804179541,
+        "minimumContentConfidenceScore": 0.6640060651606278,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 875,
+      "bottomRightX": 372,
+      "bottomRightY": 943,
+      "content": "Being struck by the club the great hero Rumaṇvān had fallen on the ground like a flowering śāla tree struck by thunder.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993051625191728,
+        "minimumContentConfidenceScore": 0.986582433819251,
+        "blockTypeConfidenceScore": 0.9999705561718785
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 356,
+      "topLeftY": 926,
+      "bottomRightX": 371,
+      "bottomRightY": 943,
+      "content": "76",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996665636275244,
+        "minimumContentConfidenceScore": 0.9996665636275244,
+        "blockTypeConfidenceScore": 0.9889541781600231
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 93,
+      "bottomRightX": 660,
+      "bottomRightY": 123,
+      "content": "रुमण्वन्तं निपतितं दृष्ट्वा राजा सुदर्शनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943410639535953,
+        "minimumContentConfidenceScore": 0.9741126033601326,
+        "blockTypeConfidenceScore": 0.9999753242852847
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 121,
+      "bottomRightX": 691,
+      "bottomRightY": 148,
+      "content": "शोक-कोपसमाविष्टः सघूम इव पावकः ॥७७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8753457045448005,
+        "minimumContentConfidenceScore": 0.46046281588583043,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 161,
+      "bottomRightX": 662,
+      "bottomRightY": 189,
+      "content": "जज्वालाकुलदेहोऽपि क्रोधेनातीव संयुतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9822453203391972,
+        "minimumContentConfidenceScore": 0.9698597739529915,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 188,
+      "bottomRightX": 689,
+      "bottomRightY": 215,
+      "content": "आरुह्य जवनेरहवैर्युक्तं वैयाघ्रकृत्तिना ॥७८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.924638830003416,
+        "minimumContentConfidenceScore": 0.8634042753099028,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 218,
+      "bottomRightX": 662,
+      "bottomRightY": 247,
+      "content": "रथं कांचन-चित्रांगं सिंहध्वज-विभूषितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9851131390890766,
+        "minimumContentConfidenceScore": 0.9599973422715925,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 247,
+      "bottomRightX": 688,
+      "bottomRightY": 274,
+      "content": "आमुक्तो धनुरादाय विस्फर्य च पुनः पुनः ॥७९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9686244498846613,
+        "minimumContentConfidenceScore": 0.8528497146787872,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 282,
+      "bottomRightX": 662,
+      "bottomRightY": 308,
+      "content": "सर्सन्यः सञ्जयं राजा समाद्रवत वेगवान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8905921837916383,
+        "minimumContentConfidenceScore": 0.5671157020177925,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 310,
+      "bottomRightX": 720,
+      "bottomRightY": 491,
+      "content": "King Sundarśana having observed Rumaṇvān being killed became afflicted with sorrow and anger and blazzed like fire covered by smoke, though he was highly enraged with anger. He rode a chariot, yoked with fast moving horses, covered by tiger skins, decorated with golden paintings, and with the lion flag. He took up a bow and drew the string again and again and along with his army rushed towards Sañjaya in high speed.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950950504497507,
+        "minimumContentConfidenceScore": 0.8013047034926218,
+        "blockTypeConfidenceScore": 0.9998784213083194
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 497,
+      "bottomRightX": 690,
+      "bottomRightY": 524,
+      "content": "अथास्य निशितैः शस्त्रैः सेनामग्रगतां भूशम् ॥८०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9697283738228237,
+        "minimumContentConfidenceScore": 0.9425444188160097,
+        "blockTypeConfidenceScore": 0.9999729402230112
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 527,
+      "bottomRightX": 662,
+      "bottomRightY": 555,
+      "content": "न्यहनत् सकलां राजा मृगानिव मृगाधिपः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9734843427305554,
+        "minimumContentConfidenceScore": 0.8901062720546559,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 554,
+      "bottomRightX": 690,
+      "bottomRightY": 581,
+      "content": "एकामक्षोहिणोमग्रगामिनीं विपुलोत्रसाम् ॥८१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8630186040542384,
+        "minimumContentConfidenceScore": 0.7226340803570748,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 583,
+      "bottomRightX": 660,
+      "bottomRightY": 609,
+      "content": "क्रोशद्वयेन न्यहनत् तमांसीव दिवाकरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9540980761252473,
+        "minimumContentConfidenceScore": 0.8330177135165843,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 609,
+      "bottomRightX": 689,
+      "bottomRightY": 638,
+      "content": "हत्वा चाक्षोहिणीमेकामासाद्य संजयं नृपः ॥८२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.938736752184786,
+        "minimumContentConfidenceScore": 0.7568224217593237,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 640,
+      "bottomRightX": 662,
+      "bottomRightY": 668,
+      "content": "वार्णैः षष्ट्या तु विव्याघ ध्वजमेकेन चिच्छिदे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8673955491676297,
+        "minimumContentConfidenceScore": 0.5757474277077012,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 674,
+      "bottomRightX": 723,
+      "bottomRightY": 787,
+      "content": "The king Sudarśana killed the entire front line army (of Sañjaya) with sharp weapons the way tiger kills deer. He killed one akṣauhiṇī of the highly vigorous army within two krośa that marched forward, the way the sun removes the darkness.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965649173516615,
+        "minimumContentConfidenceScore": 0.9164901968402339,
+        "blockTypeConfidenceScore": 0.9999504113947393
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 797,
+      "bottomRightX": 725,
+      "bottomRightY": 870,
+      "content": "Sudarśana having killed one akṣauhiṇī of army reached Sañjaya and pierced him with sixty arrows and cut off his flag stuff with another one.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958105049496462,
+        "minimumContentConfidenceScore": 0.9092650134599292,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 867,
+      "bottomRightX": 694,
+      "bottomRightY": 896,
+      "content": "संजयोऽप्यथ विशत्या हृदि विदध्वा सुदर्शनम् ॥८३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.970786012713968,
+        "minimumContentConfidenceScore": 0.882221050417692,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 899,
+      "bottomRightX": 666,
+      "bottomRightY": 926,
+      "content": "ललाटे लेकवाणेन प्राविध्यत् कृतहस्तवत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8787708378777175,
+        "minimumContentConfidenceScore": 0.513735358898992,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 926,
+      "bottomRightX": 692,
+      "bottomRightY": 956,
+      "content": "क्षुरप्रेणास्य कोदण्डं छित्त्वा राज्ञः प्रतापवान् ॥८४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9611413236849308,
+        "minimumContentConfidenceScore": 0.8449165400216935,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    }
+  ]
+}

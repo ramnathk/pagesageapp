@@ -1,0 +1,600 @@
+{
+  "index": 73,
+  "dimensions": {
+    "dpi": 129,
+    "height": 1024,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9605951413019816,
+    "minimumPageConfidenceScore": 0.1814204256572611
+  },
+  "blocks": [
+    {
+      "topLeftX": 31,
+      "topLeftY": 21,
+      "bottomRightX": 137,
+      "bottomRightY": 45,
+      "content": "Chapter Sixty",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999684709171578,
+        "minimumContentConfidenceScore": 0.9999407565170293,
+        "blockTypeConfidenceScore": 0.9960237566689992
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 680,
+      "topLeftY": 19,
+      "bottomRightX": 709,
+      "bottomRightY": 37,
+      "content": "437",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999754434898208,
+        "minimumContentConfidenceScore": 0.9999754434898208,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 37,
+      "topLeftY": 66,
+      "bottomRightX": 355,
+      "bottomRightY": 110,
+      "content": "of the worlds later on killed Mahiṣa the same way in her ten-armed form.¹ 77",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778927159784753,
+        "minimumContentConfidenceScore": 0.7664889973107308,
+        "blockTypeConfidenceScore": 0.9998312281358948
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 111,
+      "bottomRightX": 290,
+      "bottomRightY": 134,
+      "content": "यदा स्तुता महादेवी वोधिता चारिवनस्य च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8951820290231899,
+        "minimumContentConfidenceScore": 0.6405019935545329,
+        "blockTypeConfidenceScore": 0.9998307514520742
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 136,
+      "bottomRightX": 314,
+      "bottomRightY": 163,
+      "content": "चतुर्दशी कृष्णपक्षे प्रादुर्भूता जगन्मयी ॥७८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9797081166337716,
+        "minimumContentConfidenceScore": 0.9620553842974855,
+        "blockTypeConfidenceScore": 0.9999573248944438
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 41,
+      "topLeftY": 164,
+      "bottomRightX": 358,
+      "bottomRightY": 232,
+      "content": "The great goddess had been praised and waked up on the fourteenth day of the dark half of the moon in the month of Āśvina; she the embodiment of the worlds, manifested.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9953119454977039,
+        "minimumContentConfidenceScore": 0.8947507685187411,
+        "blockTypeConfidenceScore": 0.999991059383269
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 344,
+      "topLeftY": 236,
+      "bottomRightX": 359,
+      "bottomRightY": 254,
+      "content": "78",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999365846769599,
+        "minimumContentConfidenceScore": 0.9999365846769599,
+        "blockTypeConfidenceScore": 0.963513752537294
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 254,
+      "bottomRightX": 290,
+      "bottomRightY": 279,
+      "content": "देवानां तेजसां मृतिः शुक्लपक्षे सुशोभने ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9753027826148841,
+        "minimumContentConfidenceScore": 0.8945359876420862,
+        "blockTypeConfidenceScore": 0.9999718673999347
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 279,
+      "bottomRightX": 326,
+      "bottomRightY": 302,
+      "content": "सप्तम्यां साङ्करोद् देवी अष्टम्यां तेरलङ्कृता ॥७९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9639575240929729,
+        "minimumContentConfidenceScore": 0.8751036884046959,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 303,
+      "bottomRightX": 290,
+      "bottomRightY": 331,
+      "content": "नवम्यामुपहारैस्तु पूजिता महिषासुरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9933798447446209,
+        "minimumContentConfidenceScore": 0.9796905648510447,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 332,
+      "bottomRightX": 319,
+      "bottomRightY": 359,
+      "content": "निजघान दशम्यां तु विसृष्टान्तहिता शिवा ॥८०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9593806526402818,
+        "minimumContentConfidenceScore": 0.8616104288985982,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 361,
+      "bottomRightX": 367,
+      "bottomRightY": 521,
+      "content": "On the seventh day of the auspicious bright half of month (of Āśvina) the goddess had taken the concrete shape (of body) by means of the energies of the gods, on eighth she was adorned by the gods, on the ninth she was worshipped by them with the offerings, and she killed the demon Mahiṣa; on the tenth day the goddess Śivā was dismissed and disappeared. 79-80",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989873100652523,
+        "minimumContentConfidenceScore": 0.9544697037107958,
+        "blockTypeConfidenceScore": 0.9999755626925522
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 521,
+      "bottomRightX": 253,
+      "bottomRightY": 542,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9178110119605783,
+        "minimumContentConfidenceScore": 0.8726392721789149,
+        "blockTypeConfidenceScore": 0.6788858911156638
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 548,
+      "bottomRightX": 304,
+      "bottomRightY": 574,
+      "content": "श्रुत्वेमां² सगरो राजा देव्याः सज्जतिमुत्तमाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.931531713380538,
+        "minimumContentConfidenceScore": 0.8087030949433066,
+        "blockTypeConfidenceScore": 0.9999156069422358
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 574,
+      "bottomRightX": 328,
+      "bottomRightY": 602,
+      "content": "संशयालुच् तद्रूपे पुनरोर्व्वमपृच्छत् ॥८१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8428736576384686,
+        "minimumContentConfidenceScore": 0.6463908768394646,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 603,
+      "bottomRightX": 153,
+      "bottomRightY": 621,
+      "content": "Mārkandeya said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8998164299615897,
+        "minimumContentConfidenceScore": 0.8506574719404911,
+        "blockTypeConfidenceScore": 0.8792775900985393
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 619,
+      "bottomRightX": 374,
+      "bottomRightY": 680,
+      "content": "The king Sagara after he heard about this excellent form of the goddess, became doubtful about her forms and asked the sage Aurva once again. 81",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970137715252684,
+        "minimumContentConfidenceScore": 0.9341623900109456,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 683,
+      "bottomRightX": 249,
+      "bottomRightY": 701,
+      "content": "# सगर उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972813703534652,
+        "minimumContentConfidenceScore": 0.9936889668467942,
+        "blockTypeConfidenceScore": 0.9994403873036299
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 705,
+      "bottomRightX": 304,
+      "bottomRightY": 732,
+      "content": "यदि पश्चान्महादेवी जघान महिषासुरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914263708970619,
+        "minimumContentConfidenceScore": 0.9603913036026916,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 732,
+      "bottomRightX": 333,
+      "bottomRightY": 759,
+      "content": "कथं पूर्वं भद्रकाली-रूपाभून्महिषासुरम् ॥८२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9701223868357836,
+        "minimumContentConfidenceScore": 0.9206495759144621,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 759,
+      "bottomRightX": 307,
+      "bottomRightY": 785,
+      "content": "तथाहि दर्शनं तस्याः पादाक्रान्तश्चकार च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9262925674723465,
+        "minimumContentConfidenceScore": 0.6643308912006652,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 792,
+      "bottomRightX": 382,
+      "bottomRightY": 911,
+      "content": "1. The usual form of the goddess Durgā, as she is known killing the demon Mahiṣa, is with ten arms. Here the goddess is with sixteen arms, therefore the KP. says that the killing Mahiṣa in her ten-armed form is an event that took place later on i.e. in a different kalpa.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988650022751718,
+        "minimumContentConfidenceScore": 0.7036097312858157,
+        "blockTypeConfidenceScore": 0.8237801891062245
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 915,
+      "bottomRightX": 286,
+      "bottomRightY": 941,
+      "content": "2. श्रुत्वेत्वं M. 3. तत् कालीरूपाञ्जन्...M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9337642024219023,
+        "minimumContentConfidenceScore": 0.7270223097728528,
+        "blockTypeConfidenceScore": 0.9855305048165183
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 68,
+      "bottomRightX": 637,
+      "bottomRightY": 95,
+      "content": "हृदि शृसेन निभिन्नं ददृशुः सकलाः सुराः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.880062007191062,
+        "minimumContentConfidenceScore": 0.680145830971066,
+        "blockTypeConfidenceScore": 0.9997014698857285
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 95,
+      "bottomRightX": 666,
+      "bottomRightY": 120,
+      "content": "एवं तु¹ संशयं छिन्धि मुनिश्रेष्ठ समाधुना ॥८३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8888349179201293,
+        "minimumContentConfidenceScore": 0.6811341214669796,
+        "blockTypeConfidenceScore": 0.9999737746439785
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 121,
+      "bottomRightX": 461,
+      "bottomRightY": 140,
+      "content": "Sagara said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9949027538025157,
+        "minimumContentConfidenceScore": 0.9926548015352636,
+        "blockTypeConfidenceScore": 0.9977828655352093
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 139,
+      "bottomRightX": 717,
+      "bottomRightY": 276,
+      "content": "If the great goddess had killed the demon Mahiṣa later on, how was it that she had formerly killed the demon Mahiṣa in her form as Bhadrakālī, and that, when she made her appearance all gods had seen the demon trodden upon by her foot and pierced by the trident in his heart. O best of the sages! now remove my doubt. 82-83",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987912511692535,
+        "minimumContentConfidenceScore": 0.9435589959448214,
+        "blockTypeConfidenceScore": 0.9999789004002659
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 516,
+      "topLeftY": 281,
+      "bottomRightX": 581,
+      "bottomRightY": 302,
+      "content": "# ओर्व्व उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8737010463037791,
+        "minimumContentConfidenceScore": 0.6407163816154993,
+        "blockTypeConfidenceScore": 0.9998841419983222
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 305,
+      "bottomRightX": 645,
+      "bottomRightY": 333,
+      "content": "भ्रृणुत्वं नृपशार्दूल भद्रकाली यथा पुरा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9421168806841699,
+        "minimumContentConfidenceScore": 0.736105428295815,
+        "blockTypeConfidenceScore": 0.9999799732399826
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 333,
+      "bottomRightX": 674,
+      "bottomRightY": 359,
+      "content": "प्रादुर्भूता महामाया महिषेण सहैव तु ॥८४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9700715237302936,
+        "minimumContentConfidenceScore": 0.8328347116340941,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 361,
+      "bottomRightX": 462,
+      "bottomRightY": 378,
+      "content": "Aurva said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996543441044714,
+        "minimumContentConfidenceScore": 0.9994352550000851,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 377,
+      "bottomRightX": 723,
+      "bottomRightY": 423,
+      "content": "Listen to, O brave king! how Mahāmāyā in the form of Bhadrakālī appeared with Mahiṣa in the past. 84",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995944315141242,
+        "minimumContentConfidenceScore": 0.9974826461915713,
+        "blockTypeConfidenceScore": 0.9999610200823912
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 423,
+      "bottomRightX": 645,
+      "bottomRightY": 451,
+      "content": "महिषासुर एवासी निद्रायां निशि पर्वते¹ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9505444033816121,
+        "minimumContentConfidenceScore": 0.7754601920171049,
+        "blockTypeConfidenceScore": 0.9999899865198352
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 451,
+      "bottomRightX": 680,
+      "bottomRightY": 477,
+      "content": "स्वप्नं प्रददृशे वीरो दारुणं घोरदर्शनम् ॥८५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9896216784585623,
+        "minimumContentConfidenceScore": 0.9550443827523912,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 476,
+      "bottomRightX": 727,
+      "bottomRightY": 530,
+      "content": "Once when the demon hero Mahiṣa was asleep at night on a mountain he dreamt a terrible dream, which was dreadful to him. 85",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998583925173024,
+        "minimumContentConfidenceScore": 0.9977798304258895,
+        "blockTypeConfidenceScore": 0.9994570582119947
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 530,
+      "bottomRightX": 657,
+      "bottomRightY": 557,
+      "content": "महामाया भद्रकाली छित्वा खड्गेन मे शिरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9692556320894771,
+        "minimumContentConfidenceScore": 0.8069573097434853,
+        "blockTypeConfidenceScore": 0.9999847414437658
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 557,
+      "bottomRightX": 687,
+      "bottomRightY": 581,
+      "content": "पपौ तस्य च रक्तानि च्यादितास्यातिभीषणा ॥८६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9432452744958608,
+        "minimumContentConfidenceScore": 0.7680571253020536,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 581,
+      "bottomRightX": 729,
+      "bottomRightY": 641,
+      "content": "(He saw) Mahāmāyā, Bhadrakālī chopped off his head with her sword and drank his blood; her mouth wide opened she looked extremely frightening. 86",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990984105327945,
+        "minimumContentConfidenceScore": 0.9916315577862557,
+        "blockTypeConfidenceScore": 0.9843124539667212
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 641,
+      "bottomRightX": 656,
+      "bottomRightY": 667,
+      "content": "ततः प्रातर्भययुतः स दैत्यो महिषासुरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967434764980504,
+        "minimumContentConfidenceScore": 0.9888524446912137,
+        "blockTypeConfidenceScore": 0.9999661457096376
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 667,
+      "bottomRightX": 685,
+      "bottomRightY": 693,
+      "content": "तामेव पूजयामास सुचिरं सानुगस्तदा ॥८७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9411857075626647,
+        "minimumContentConfidenceScore": 0.7207685896357044,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 692,
+      "bottomRightX": 734,
+      "bottomRightY": 749,
+      "content": "The demon Mahiṣa was scared, the next morning he together with his retinue worshipped her for a pretty long time. 87",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998221174846816,
+        "minimumContentConfidenceScore": 0.9983916696751363,
+        "blockTypeConfidenceScore": 0.9999638808887751
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 750,
+      "bottomRightX": 661,
+      "bottomRightY": 779,
+      "content": "आराधिता तदा देवी महिषेणासुरेण वे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9094895019435235,
+        "minimumContentConfidenceScore": 0.47261173587497685,
+        "blockTypeConfidenceScore": 0.9997012315965431
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 779,
+      "bottomRightX": 692,
+      "bottomRightY": 808,
+      "content": "प्रादुर्भूता भद्रकालो भुजेः षोडशभिर्गुता ॥८८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.870281130390264,
+        "minimumContentConfidenceScore": 0.6614286634739265,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 806,
+      "bottomRightX": 739,
+      "bottomRightY": 871,
+      "content": "The goddess Mahāmāyā thus being worshipped by the demon Mahiṣa made manifestation in the form of Bhadrakālī with sixteen arms. 88",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999666603097653,
+        "minimumContentConfidenceScore": 0.9998076055450117,
+        "blockTypeConfidenceScore": 0.9997981002352355
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 896,
+      "bottomRightX": 624,
+      "bottomRightY": 921,
+      "content": "1. ततस्त्वं M. 2. पूर्वतः M. पर्वतः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842895602262273,
+        "minimumContentConfidenceScore": 0.9198172248409772,
+        "blockTypeConfidenceScore": 0.9842370407593127
+      },
+      "type": "references"
+    }
+  ]
+}

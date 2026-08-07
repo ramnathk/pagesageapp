@@ -1,0 +1,626 @@
+{
+  "index": 69,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 743
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9442437583734734,
+    "minimumPageConfidenceScore": 0.14000849571041682
+  },
+  "blocks": [
+    {
+      "topLeftX": 38,
+      "topLeftY": 47,
+      "bottomRightX": 71,
+      "bottomRightY": 66,
+      "content": "524",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996062875650183,
+        "minimumContentConfidenceScore": 0.9996062875650183,
+        "blockTypeConfidenceScore": 0.9999994498037452
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 622,
+      "topLeftY": 43,
+      "bottomRightX": 721,
+      "bottomRightY": 66,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99316349436594,
+        "minimumContentConfidenceScore": 0.99316349436594,
+        "blockTypeConfidenceScore": 0.9999695205736039
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 92,
+      "bottomRightX": 324,
+      "bottomRightY": 193,
+      "content": "शाण वस्त्रं निशारं च तथैवातपवारणम् ॥५॥\nचण्डातकं तथा दृश्यं पञ्च स्युतान्यदुष्टये ।\nपताकाध्वजदण्डादौ स्युतं वस्त्रं प्रयोजयेत् ॥६॥\nअन्यत्रावरणादौ च तद्विनाशस्य तेन तत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9603652416437962,
+        "minimumContentConfidenceScore": 0.7453922864036777,
+        "blockTypeConfidenceScore": 0.9977794238029121
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 195,
+      "bottomRightX": 379,
+      "bottomRightY": 312,
+      "content": "*Śānavastra, nilāra, ātapatra* (umbrella) *caṇḍataka* (cannopy) and *drīya*—these five varieties of cloths, if presented sewn, that does not invite blemish. Let the sewn cloth be used for flag and flag staff etc. Both sewn and unsewn cloths may be used for covering and other purposes. 5b-7a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9761547960169156,
+        "minimumContentConfidenceScore": 0.578801897003149,
+        "blockTypeConfidenceScore": 0.9960758313729077
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 307,
+      "bottomRightX": 326,
+      "bottomRightY": 334,
+      "content": "रक्तं कौशेयवस्त्रं च महादेव्यै प्रशस्यते ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9704982115029339,
+        "minimumContentConfidenceScore": 0.8695981321742038,
+        "blockTypeConfidenceScore": 0.9910112531593456
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 331,
+      "bottomRightX": 379,
+      "bottomRightY": 383,
+      "content": "Red cloth and red silk are highly praised for offering to the great goddess. 7b",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993787378879128,
+        "minimumContentConfidenceScore": 0.9945190416302356,
+        "blockTypeConfidenceScore": 0.9992290722949622
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 377,
+      "bottomRightX": 306,
+      "bottomRightY": 405,
+      "content": "पीतं तथैव कौशेयं वासुदेवाय चोत्सृजेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9417175208006222,
+        "minimumContentConfidenceScore": 0.7809672997658477,
+        "blockTypeConfidenceScore": 0.9999324129015863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 404,
+      "bottomRightX": 327,
+      "bottomRightY": 435,
+      "content": "रक्तं तु कम्बलं दद्याच्छिवाय परमात्मने ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.94690556047689,
+        "minimumContentConfidenceScore": 0.7690351647810314,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 429,
+      "bottomRightX": 381,
+      "bottomRightY": 482,
+      "content": "Yellow cloth and yellow silk should be offered to Viṣṇu; red woolen is to be presented to Śiva, the supreme soul. 8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973385962496221,
+        "minimumContentConfidenceScore": 0.949272757945968,
+        "blockTypeConfidenceScore": 0.9997522252927893
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 474,
+      "bottomRightX": 306,
+      "bottomRightY": 502,
+      "content": "विचित्रं सर्वदेवेभ्यो देवोभ्योऽशु निवेदयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9402843116092484,
+        "minimumContentConfidenceScore": 0.7411508955818481,
+        "blockTypeConfidenceScore": 0.9999580400908106
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 499,
+      "bottomRightX": 329,
+      "bottomRightY": 527,
+      "content": "कार्पसिं सर्वतोभद्रं दद्यात् सर्वेभ्य एव च ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9161127872403811,
+        "minimumContentConfidenceScore": 0.7563397615528956,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 524,
+      "bottomRightX": 382,
+      "bottomRightY": 594,
+      "content": "Cloth of variegated colour is to be offered to all gods and goddesses; cotton cloth is auspicious in all respects, it should be offered to one all. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997107226205851,
+        "minimumContentConfidenceScore": 0.9961332093783105,
+        "blockTypeConfidenceScore": 0.9999657881048537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 588,
+      "bottomRightX": 306,
+      "bottomRightY": 617,
+      "content": "नैकान्तरक्तं दद्यात् तु वासुदेवाय चैलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9729294254935247,
+        "minimumContentConfidenceScore": 0.8633691035923826,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 614,
+      "bottomRightX": 336,
+      "bottomRightY": 642,
+      "content": "तथा नैकान्तनीलं तु शिवाय विनिवेदयेत् ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9735669878284895,
+        "minimumContentConfidenceScore": 0.9126495655510629,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 640,
+      "bottomRightX": 382,
+      "bottomRightY": 690,
+      "content": "Totally red cloth should not be offered to Vāsudeva, nor totally blue cloth to Śiva. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990200184504117,
+        "minimumContentConfidenceScore": 0.9859451732755219,
+        "blockTypeConfidenceScore": 0.9999778275635193
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 684,
+      "bottomRightX": 309,
+      "bottomRightY": 713,
+      "content": "नीलीरक्तं तु यद्वस्त्रं तत् सर्वत्र विवर्जितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9626999436776585,
+        "minimumContentConfidenceScore": 0.8316382046457572,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 710,
+      "bottomRightX": 336,
+      "bottomRightY": 738,
+      "content": "देवे पित्र्ये तृपयोगे वर्जयेत् तु विचक्षणः ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9117515459435461,
+        "minimumContentConfidenceScore": 0.6695771645878928,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 738,
+      "bottomRightX": 384,
+      "bottomRightY": 810,
+      "content": "Red-blue cloth is to be avoided in all cases; a wise person should not offer red-blue cloth in religious performance for the gods and ancestors. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999429060640147,
+        "minimumContentConfidenceScore": 0.9996693279016815,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 805,
+      "bottomRightX": 312,
+      "bottomRightY": 834,
+      "content": "नीलीरक्तं प्रमादात्तु यो दद्याद् विष्णवे बुधः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9623168391316556,
+        "minimumContentConfidenceScore": 0.8216619265467322,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 831,
+      "bottomRightX": 338,
+      "bottomRightY": 859,
+      "content": "निष्फला तस्य तत्पूजा तदा भवति भैरव ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955475258841001,
+        "minimumContentConfidenceScore": 0.9907479375576189,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 858,
+      "bottomRightX": 385,
+      "bottomRightY": 885,
+      "content": "O Bhairava I should a person offer red-blue cloth to",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9929085581353128,
+        "minimumContentConfidenceScore": 0.9611429851895099,
+        "blockTypeConfidenceScore": 0.9980796568484218
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 87,
+      "bottomRightX": 695,
+      "bottomRightY": 110,
+      "content": "Viṣṇu, his worshipping Viṣṇu does not produce any result.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962814100595055,
+        "minimumContentConfidenceScore": 0.968959515413629,
+        "blockTypeConfidenceScore": 0.9923527653368667
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 690,
+      "topLeftY": 112,
+      "bottomRightX": 705,
+      "bottomRightY": 130,
+      "content": "12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996454780856109,
+        "minimumContentConfidenceScore": 0.9996454780856109,
+        "blockTypeConfidenceScore": 0.8625427007825712
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 129,
+      "bottomRightX": 642,
+      "bottomRightY": 156,
+      "content": "विचित्रे वाससि पुनर्लम्बं नोलोविरञ्जितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8761900724541528,
+        "minimumContentConfidenceScore": 0.718433275826785,
+        "blockTypeConfidenceScore": 0.9995125525267355
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 154,
+      "bottomRightX": 667,
+      "bottomRightY": 181,
+      "content": "वस्त्रं दद्यान्महादेव्यै नान्यस्मै तु कदाचन ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9809473951083634,
+        "minimumContentConfidenceScore": 0.9407794759168104,
+        "blockTypeConfidenceScore": 0.9999872447683118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 181,
+      "bottomRightX": 709,
+      "bottomRightY": 249,
+      "content": "A piece of cloth of variegated colour, also painted in blue should be offered to the great goddess and on no account to other deity. 13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993764562000998,
+        "minimumContentConfidenceScore": 0.9934836084640145,
+        "blockTypeConfidenceScore": 0.9998921272324081
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 244,
+      "bottomRightX": 644,
+      "bottomRightY": 271,
+      "content": "द्विपदां ब्राह्मणो यद्वद्वानां वासवो यथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9041293047022777,
+        "minimumContentConfidenceScore": 0.5603526098625451,
+        "blockTypeConfidenceScore": 0.9999697217572346
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 270,
+      "bottomRightX": 671,
+      "bottomRightY": 296,
+      "content": "तथा भूषणवर्गेषु वस्त्रमुत्तममुच्यते ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9883644740641737,
+        "minimumContentConfidenceScore": 0.9751566378111161,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 295,
+      "bottomRightX": 711,
+      "bottomRightY": 342,
+      "content": "What is *brāhmaṇa* among men, what is Indra among gods, that is cloth among all kinds of adornments. 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988501563157467,
+        "minimumContentConfidenceScore": 0.9869884413395046,
+        "blockTypeConfidenceScore": 0.9998833077248994
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 340,
+      "bottomRightX": 647,
+      "bottomRightY": 366,
+      "content": "वस्त्रेण जीयते लज्जा वस्त्रेण हीयते त्वभम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9421455696366297,
+        "minimumContentConfidenceScore": 0.8556164126336192,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 365,
+      "bottomRightX": 682,
+      "bottomRightY": 392,
+      "content": "वस्त्रात् स्यात् सर्वतः सिद्धिश्चतुर्वर्गप्रदं च तत् ॥१५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9873420303752809,
+        "minimumContentConfidenceScore": 0.9215177524752032,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 392,
+      "bottomRightX": 715,
+      "bottomRightY": 460,
+      "content": "The cloth removes the shame, wipes away the sin, all achievements are due to the cloth, it gives the result of the four-fold aims of life. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998129603357463,
+        "minimumContentConfidenceScore": 0.9991916595364763,
+        "blockTypeConfidenceScore": 0.9999901057270286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 465,
+      "bottomRightX": 648,
+      "bottomRightY": 492,
+      "content": "वस्त्रं ते कथितं पुत्र सर्वप्रोतिप्रदायकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9552111355521055,
+        "minimumContentConfidenceScore": 0.8292962996435151,
+        "blockTypeConfidenceScore": 0.9999510073827051
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 497,
+      "bottomRightX": 675,
+      "bottomRightY": 525,
+      "content": "भोग्यं भूयोत्तमं नित्यं भूषणानि शृणुध्व मे ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9450374590191885,
+        "minimumContentConfidenceScore": 0.7812987938051057,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 530,
+      "bottomRightX": 718,
+      "bottomRightY": 599,
+      "content": "O my sons! I have told you about cloth, which was the excellent most among the adornments, and enjoyable. I shall now tell you about ornaments, listen to it. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978578717228154,
+        "minimumContentConfidenceScore": 0.9536191027755913,
+        "blockTypeConfidenceScore": 0.998936355174281
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 598,
+      "bottomRightX": 655,
+      "bottomRightY": 624,
+      "content": "किरीटं च शिरोरलं कुण्डलं च ललाटिका ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9133823249237245,
+        "minimumContentConfidenceScore": 0.6412906315048348,
+        "blockTypeConfidenceScore": 0.9998508914142256
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 623,
+      "bottomRightX": 682,
+      "bottomRightY": 651,
+      "content": "तालपत्रं च हारश्च धैवेयकमथोमिका ॥१७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9451523246553497,
+        "minimumContentConfidenceScore": 0.7536814764276272,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 649,
+      "bottomRightX": 655,
+      "bottomRightY": 676,
+      "content": "प्रालम्बिकारलसूत्रमुत्तञ्जीतर्समालिका ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8822540906291741,
+        "minimumContentConfidenceScore": 0.7670438731777317,
+        "blockTypeConfidenceScore": 0.9999901057270286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 675,
+      "bottomRightX": 686,
+      "bottomRightY": 702,
+      "content": "पादर्वद्योतो नखद्योतो ह्यङ्गुलीच्छादकस्तथा ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9029563305309056,
+        "minimumContentConfidenceScore": 0.7202161546579753,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 701,
+      "bottomRightX": 658,
+      "bottomRightY": 728,
+      "content": "जूटालकं मानवको मूर्धतारा खलन्तिका ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9103151383399457,
+        "minimumContentConfidenceScore": 0.8308989660513569,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 727,
+      "bottomRightX": 684,
+      "bottomRightY": 753,
+      "content": "अञ्जदो बाहुवलयः शिखाभूषण इञ्जिका ॥१९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8667543317257437,
+        "minimumContentConfidenceScore": 0.6936258974478771,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 752,
+      "bottomRightX": 660,
+      "bottomRightY": 779,
+      "content": "प्रामदण्डदन्त्यमुद्भासनाभिपूरोऽथ मालिका ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8862527497784507,
+        "minimumContentConfidenceScore": 0.7276136081277487,
+        "blockTypeConfidenceScore": 0.999812042282669
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 778,
+      "bottomRightX": 686,
+      "bottomRightY": 804,
+      "content": "सप्तकी शृङ्गुलं चैव दन्तपत्रं च कर्णकः ॥२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9581302770321191,
+        "minimumContentConfidenceScore": 0.8053042660629264,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 803,
+      "bottomRightX": 660,
+      "bottomRightY": 830,
+      "content": "ऊक्ष्मात्रं च नीवीं च मुष्टिवन्धं प्रकीर्णकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.728882049328907,
+        "minimumContentConfidenceScore": 0.3325172516290928,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 829,
+      "bottomRightX": 689,
+      "bottomRightY": 856,
+      "content": "पादाञ्जदं हंसकश्च नूपुरं क्षुद्रघण्टिका ॥२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9507029364693504,
+        "minimumContentConfidenceScore": 0.8231696362986967,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 859,
+      "bottomRightX": 730,
+      "bottomRightY": 946,
+      "content": "1. विवर्जितम् M. 2. ...न मां...V. 3. कुटुम्बकं M. 4. श्वान्तिका M. 5. लिङ्गिनः V. 6. वलवद् ग्रामः M. प्रागभुवन्त्यमुद्रा V. 7. तृचं V. 8. ...वहं V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8753639928931599,
+        "minimumContentConfidenceScore": 0.430444428436564,
+        "blockTypeConfidenceScore": 0.9452756842966223
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 911,
+      "bottomRightX": 332,
+      "bottomRightY": 936,
+      "content": "1. वाल...M. 2. वामदेवाय M. 3. ...रक्तं V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.957949378287007,
+        "minimumContentConfidenceScore": 0.7289229665352354,
+        "blockTypeConfidenceScore": 0.7741256943341429
+      },
+      "type": "references"
+    }
+  ]
+}

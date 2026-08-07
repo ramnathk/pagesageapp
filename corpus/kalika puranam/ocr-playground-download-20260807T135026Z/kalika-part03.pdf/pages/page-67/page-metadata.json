@@ -1,0 +1,613 @@
+{
+  "index": 66,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1024,
+    "width": 780
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9624038753317239,
+    "minimumPageConfidenceScore": 0.13243460687849357
+  },
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 45,
+      "bottomRightX": 208,
+      "bottomRightY": 67,
+      "content": "Chapter Twenty Three",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999787420833193,
+        "minimumContentConfidenceScore": 0.9999434979901243,
+        "blockTypeConfidenceScore": 0.9998005616644453
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 684,
+      "topLeftY": 43,
+      "bottomRightX": 711,
+      "bottomRightY": 60,
+      "content": "149",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999980926550052,
+        "minimumContentConfidenceScore": 0.9999980926550052,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 89,
+      "bottomRightX": 289,
+      "bottomRightY": 116,
+      "content": "अथावतीर्य भगवान् ब्रह्मा लोकपितामहः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7874745721894172,
+        "minimumContentConfidenceScore": 0.568715421217883,
+        "blockTypeConfidenceScore": 0.9997195791862302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 117,
+      "bottomRightX": 311,
+      "bottomRightY": 141,
+      "content": "वरुन्धत्यास्तदा कालमुपदेशे ददर्श ह ॥ १२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.967158327404754,
+        "minimumContentConfidenceScore": 0.8307501167387442,
+        "blockTypeConfidenceScore": 0.9999506497906105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 144,
+      "bottomRightX": 370,
+      "bottomRightY": 206,
+      "content": "Then Brahmā descended on the earth and reached Arundhatī. He thought that this was the time that Arundhatī should take lessons (from a teacher. 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9874598433364885,
+        "minimumContentConfidenceScore": 0.8192970288514546,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 208,
+      "bottomRightX": 293,
+      "bottomRightY": 234,
+      "content": "अथोवाच तदा ब्रह्मा मुनिभिः परिपूजितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9852451122518034,
+        "minimumContentConfidenceScore": 0.9234532578997912,
+        "blockTypeConfidenceScore": 0.999984264621273
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 235,
+      "bottomRightX": 323,
+      "bottomRightY": 260,
+      "content": "मेधातिथिप्रभृतिभिरुचितं तं महामुनिम् ॥ १३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9824576632491907,
+        "minimumContentConfidenceScore": 0.9081038151095011,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 265,
+      "bottomRightX": 370,
+      "bottomRightY": 308,
+      "content": "Then being worshipped by Medhātithi and other sages, Brahmā told the great sage Medhātithi. 13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990551867120422,
+        "minimumContentConfidenceScore": 0.9898054432090589,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 182,
+      "topLeftY": 313,
+      "bottomRightX": 230,
+      "bottomRightY": 338,
+      "content": "ब्रह्मोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9882734940987158,
+        "minimumContentConfidenceScore": 0.9882734940987158,
+        "blockTypeConfidenceScore": 0.8172856031501544
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 342,
+      "bottomRightX": 280,
+      "bottomRightY": 368,
+      "content": "उपदेशस्य कालोऽयमरुन्धत्या महामुने ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9503421662005926,
+        "minimumContentConfidenceScore": 0.8185748319452186,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 369,
+      "bottomRightX": 364,
+      "bottomRightY": 396,
+      "content": "तस्मादेनां सतीनान्तु स्त्रीणां त्वं कुरु सन्निधिम् ॥ १४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778634945984044,
+        "minimumContentConfidenceScore": 0.8411618867938572,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 402,
+      "bottomRightX": 127,
+      "bottomRightY": 420,
+      "content": "Brahmā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9597984665692237,
+        "minimumContentConfidenceScore": 0.8804903845207546,
+        "blockTypeConfidenceScore": 0.9729271449958204
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 423,
+      "bottomRightX": 373,
+      "bottomRightY": 488,
+      "content": "O great sage ! this is the proper age for receiving education by Arundhatī, therefore, she should be sent to a chaste women for receiving instructions. 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9893484009323641,
+        "minimumContentConfidenceScore": 0.7336239197520545,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 493,
+      "bottomRightX": 310,
+      "bottomRightY": 518,
+      "content": "स्त्रिभिस्त्रियश्चोपदेश्याः काचिदन्यत्र विद्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8602630410490425,
+        "minimumContentConfidenceScore": 0.6472382347801163,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 519,
+      "bottomRightX": 361,
+      "bottomRightY": 545,
+      "content": "बहुलायाश्च सावित्र्याः पुत्रौ त्वं स्थापयान्तिके ॥ १५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9047500524331794,
+        "minimumContentConfidenceScore": 0.5042867038861361,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 546,
+      "bottomRightX": 370,
+      "bottomRightY": 636,
+      "content": "The woman should be instructed by woman only, and there is no woman here in your hermitage, therefore, you should place your daughter under the custody of Bahulā and Sāvitrī. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960675801131936,
+        "minimumContentConfidenceScore": 0.9185749376908919,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 636,
+      "bottomRightX": 280,
+      "bottomRightY": 661,
+      "content": "तयोः संसर्गमासाद्य पुत्री तव महामुने ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9865066059833252,
+        "minimumContentConfidenceScore": 0.9528566471000517,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 661,
+      "bottomRightX": 337,
+      "bottomRightY": 689,
+      "content": "महागुणेश्वर्ययुता न चिरात् तु भविष्यति ॥ १६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9619980980395435,
+        "minimumContentConfidenceScore": 0.7833090278967116,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 693,
+      "bottomRightX": 373,
+      "bottomRightY": 754,
+      "content": "O great sage ! by residing in their company your daughter shall acquire all the great virtues within a short period of time. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997949033615834,
+        "minimumContentConfidenceScore": 0.998352438296978,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 754,
+      "bottomRightX": 297,
+      "bottomRightY": 780,
+      "content": "मेधातिथिर्वचः श्रुत्वा ब्रह्मणः परमात्मनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9875774173782187,
+        "minimumContentConfidenceScore": 0.9643031023952152,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 780,
+      "bottomRightX": 319,
+      "bottomRightY": 807,
+      "content": "एवमेवेति प्रोवाच तं तदा मुनिसत्तमः ॥ १७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978297160381735,
+        "minimumContentConfidenceScore": 0.987965123921238,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 812,
+      "bottomRightX": 378,
+      "bottomRightY": 856,
+      "content": "Hearing the words of rahmā, the supreme being, the great sage Medhātithi replied, 'agreed'. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937049488960672,
+        "minimumContentConfidenceScore": 0.9077188393717216,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 871,
+      "bottomRightX": 122,
+      "bottomRightY": 894,
+      "content": "1. सन्निधौ V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9716586453979542,
+        "minimumContentConfidenceScore": 0.9210513050651442,
+        "blockTypeConfidenceScore": 0.9697379974392183
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 897,
+      "bottomRightX": 134,
+      "bottomRightY": 917,
+      "content": "2. कथाचिदत्र M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.846490010381158,
+        "minimumContentConfidenceScore": 0.5398937683535767,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 921,
+      "bottomRightX": 104,
+      "bottomRightY": 943,
+      "content": "3. मा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9779686241500288,
+        "minimumContentConfidenceScore": 0.9625563122648078,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 87,
+      "bottomRightX": 632,
+      "bottomRightY": 117,
+      "content": "ततो गते सुरश्रेष्ठे पुत्रौ मेधातिथिर्मुनिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8198730718864223,
+        "minimumContentConfidenceScore": 0.49932208367069586,
+        "blockTypeConfidenceScore": 0.9999607816804097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 116,
+      "bottomRightX": 668,
+      "bottomRightY": 144,
+      "content": "समादाय ययौ सूर्यभवनं प्रति तत्क्षणात् ॥ १८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9639125932049663,
+        "minimumContentConfidenceScore": 0.8742173774001729,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 145,
+      "bottomRightX": 711,
+      "bottomRightY": 208,
+      "content": "Brahmā, the superior most of the gods, having gone away, the sage Medhātithi proceeded to the residence of Sūrya (sun) along with his daughter. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997713471810181,
+        "minimumContentConfidenceScore": 0.9984539066562639,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 213,
+      "bottomRightX": 630,
+      "bottomRightY": 241,
+      "content": "ददर्श तत्र सावित्रीं सूर्यमण्डलमध्यगाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9543473679731796,
+        "minimumContentConfidenceScore": 0.8520329824963847,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 241,
+      "bottomRightX": 669,
+      "bottomRightY": 268,
+      "content": "पचासनगतं देवीमखमालाधरां सिताम् ॥ १९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9129320803070988,
+        "minimumContentConfidenceScore": 0.6827698976037294,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 270,
+      "bottomRightX": 708,
+      "bottomRightY": 315,
+      "content": "There in the midst of the domain of Sūrya he saw Sāvitri with a rosary in her hand, who was seated on a lotus seat. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946152064134941,
+        "minimumContentConfidenceScore": 0.8871666317097524,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 315,
+      "bottomRightX": 650,
+      "bottomRightY": 341,
+      "content": "दृष्ट्वा सा तेन मुनिना निःसृत्य रविमण्डलात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9637540169553871,
+        "minimumContentConfidenceScore": 0.8207361100033572,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 340,
+      "bottomRightX": 667,
+      "bottomRightY": 367,
+      "content": "बहुला सा गता तूर्णः प्रस्थं मानसभूभूतः ॥ २० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.958655157045258,
+        "minimumContentConfidenceScore": 0.7548906354274932,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 368,
+      "bottomRightX": 706,
+      "bottomRightY": 436,
+      "content": "Medhātithi had noticed that Sāvitri had gone down to the slope of the mountain 'ānasa, after she had come out from the domain of Sūrya, and soon Bahulā also joined her. 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932929912431511,
+        "minimumContentConfidenceScore": 0.8327078333660393,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 436,
+      "bottomRightX": 632,
+      "bottomRightY": 462,
+      "content": "प्रत्यहं तत्र सावित्रीं गायत्री बहुला तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9762341602032855,
+        "minimumContentConfidenceScore": 0.9390088028005356,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 461,
+      "bottomRightX": 667,
+      "bottomRightY": 487,
+      "content": "सरस्वती च द्रुपदा पञ्चेता मानसाचले ॥ २१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9611283161148757,
+        "minimumContentConfidenceScore": 0.8142614945164831,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 486,
+      "bottomRightX": 661,
+      "bottomRightY": 513,
+      "content": "धर्माख्यानैस्तथा साध्वीः कथाः कृत्वा परस्परम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9460493832966499,
+        "minimumContentConfidenceScore": 0.7538506571165176,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 511,
+      "bottomRightX": 692,
+      "bottomRightY": 538,
+      "content": "स्व खं स्थानं पुनर्यति लोकानां हितकाम्यया ॥ २२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9237466022600428,
+        "minimumContentConfidenceScore": 0.5898895759005571,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 540,
+      "bottomRightX": 710,
+      "bottomRightY": 646,
+      "content": "Sāvitri, Gāyatri, Bahulā, Sarasvatī and Drupaḍa—These five ladies use to assemble every day on the mountain of Mānasa and there discuss, for the well-being of the people topics and incidents relating to the conduct of chaste woman and return to their respective places. 21-22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996966999791555,
+        "minimumContentConfidenceScore": 0.9345974838067567,
+        "blockTypeConfidenceScore": 0.9999803308534772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 647,
+      "bottomRightX": 643,
+      "bottomRightY": 674,
+      "content": "मेधातिथिस्तु ताः सर्वा दृष्ट्वेकत्र तपोधनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9802618490654753,
+        "minimumContentConfidenceScore": 0.9216592072664874,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 673,
+      "bottomRightX": 678,
+      "bottomRightY": 702,
+      "content": "मातुः सर्वस्य लोकस्य प्रणनाम पृथक् पृथक् ॥ २३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.968779647801033,
+        "minimumContentConfidenceScore": 0.8995058843085344,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 703,
+      "bottomRightX": 711,
+      "bottomRightY": 765,
+      "content": "Medhātithi went to that place and seeing the mothers of the world together at that place saluted each one of them separately. 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999925809434804,
+        "minimumContentConfidenceScore": 0.9993428018940539,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 770,
+      "bottomRightX": 659,
+      "bottomRightY": 796,
+      "content": "उवाच च स ताः सर्वा ऋषिः स्लश्नं तपोधनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9206761733789993,
+        "minimumContentConfidenceScore": 0.38552550321942675,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 795,
+      "bottomRightX": 683,
+      "bottomRightY": 825,
+      "content": "ससाध्वसौ विस्मितश्च तासामेकत्र दर्शनात् ॥ २४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9606008903728788,
+        "minimumContentConfidenceScore": 0.7538233063800979,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 829,
+      "bottomRightX": 714,
+      "bottomRightY": 876,
+      "content": "The great sage seeing them together was surprised, and then he started speaking sweet words with due respect. 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999048413356444,
+        "minimumContentConfidenceScore": 0.9988722421243165,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 902,
+      "bottomRightX": 508,
+      "bottomRightY": 927,
+      "content": "1. बहुलायां गतायां तु M",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9865691304373867,
+        "minimumContentConfidenceScore": 0.9591991481772979,
+        "blockTypeConfidenceScore": 0.8257337806469441
+      },
+      "type": "references"
+    }
+  ]
+}

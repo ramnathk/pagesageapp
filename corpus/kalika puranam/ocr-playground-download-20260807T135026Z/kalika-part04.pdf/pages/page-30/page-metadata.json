@@ -1,0 +1,561 @@
+{
+  "index": 29,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1018,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9489182254530578,
+    "minimumPageConfidenceScore": 0.14672220401750855
+  },
+  "blocks": [
+    {
+      "topLeftX": 63,
+      "topLeftY": 48,
+      "bottomRightX": 95,
+      "bottomRightY": 67,
+      "content": "206",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999096475223637,
+        "minimumContentConfidenceScore": 0.9999096475223637,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 639,
+      "topLeftY": 43,
+      "bottomRightX": 737,
+      "bottomRightY": 69,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901313302934099,
+        "minimumContentConfidenceScore": 0.9901313302934099,
+        "blockTypeConfidenceScore": 0.999912915865105
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 125,
+      "topLeftY": 99,
+      "bottomRightX": 353,
+      "bottomRightY": 125,
+      "content": "भ्रू नासासन्धितो जातो ज्योतिष्ठोमो महाध्वरः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7543742950262623,
+        "minimumContentConfidenceScore": 0.5564702070998561,
+        "blockTypeConfidenceScore": 0.9991544487942379
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 125,
+      "topLeftY": 126,
+      "bottomRightX": 358,
+      "bottomRightY": 153,
+      "content": "हनुश्रवणसन्ध्योस्तु वल्लिष्टोमो व्यजायत ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8865834365093479,
+        "minimumContentConfidenceScore": 0.6954674432019909,
+        "blockTypeConfidenceScore": 0.9998895051981153
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 154,
+      "bottomRightX": 392,
+      "bottomRightY": 222,
+      "content": "The great sacrifice Jyotiṣṭoma emerged from the joint of eye-brows and the nose, Vahnīṣṭoma emerged from the joints of the jaws and the ears. 13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9887485237565626,
+        "minimumContentConfidenceScore": 0.7576164478649969,
+        "blockTypeConfidenceScore": 0.9999799732399826
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 225,
+      "bottomRightX": 348,
+      "bottomRightY": 253,
+      "content": "चक्षुष्रुवोः सन्धिना तु ग्रात्यष्टोमो व्यजायत।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8024618831020673,
+        "minimumContentConfidenceScore": 0.6760556861584551,
+        "blockTypeConfidenceScore": 0.9999181099254703
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 253,
+      "bottomRightX": 363,
+      "bottomRightY": 275,
+      "content": "जातः पौनर्भवष्टोमस्तस्य पोत्रोष्टसन्धितः ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9504930199618671,
+        "minimumContentConfidenceScore": 0.8717051794184962,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 281,
+      "bottomRightX": 392,
+      "bottomRightY": 370,
+      "content": "From joint of the eyes with the eye brows emerged the sacrifice, called Vrāṭya-ṣṭoma, from the joint of the lips, (upper and lower) of that boar emerged the sacrifice of Paunorbhara. 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892827631363453,
+        "minimumContentConfidenceScore": 0.7888192365372476,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 372,
+      "bottomRightX": 329,
+      "bottomRightY": 398,
+      "content": "बुद्धष्टोमबुद्धष्टोमो जिह्वामूलादजायताम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8927220564806004,
+        "minimumContentConfidenceScore": 0.8265109750359897,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 398,
+      "bottomRightX": 349,
+      "bottomRightY": 423,
+      "content": "अतिरात्रं सवेराजमधोजिह्वान्तरादभूत् ॥१५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9650687363437583,
+        "minimumContentConfidenceScore": 0.9087267120897586,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 428,
+      "bottomRightX": 393,
+      "bottomRightY": 492,
+      "content": "The two sacrifices, Bṛhat-ṣṭoma and Vṛddha-ṣṭoma arose from the root of the tongue, Atirātra and Vairāja emerged from under the tongue. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9806739562764626,
+        "minimumContentConfidenceScore": 0.7848563118282669,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 493,
+      "bottomRightX": 309,
+      "bottomRightY": 519,
+      "content": "अध्यापनं ब्रह्मयज्ञः पितृयज्ञस्तु तर्पणम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9888382489408447,
+        "minimumContentConfidenceScore": 0.9710370891868502,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 520,
+      "bottomRightX": 359,
+      "bottomRightY": 547,
+      "content": "होमो देवो बलिभौ तौ नृयज्ञोऽतिषिपूजनम् ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8713427926816375,
+        "minimumContentConfidenceScore": 0.42054136744090737,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 551,
+      "bottomRightX": 392,
+      "bottomRightY": 621,
+      "content": "Teaching is Branmayajña, the offering of water to ancestors is pitryajña, offering oblation is Dadvayajña and offering hospitality to mankind is called Nṛyajña. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9685395876385953,
+        "minimumContentConfidenceScore": 0.5398399108047562,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 125,
+      "topLeftY": 623,
+      "bottomRightX": 320,
+      "bottomRightY": 648,
+      "content": "स्नानं तर्पणपर्यतं नित्ययज्ञाश्च सर्वशः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9315566667526545,
+        "minimumContentConfidenceScore": 0.7702368228095408,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 125,
+      "topLeftY": 649,
+      "bottomRightX": 370,
+      "bottomRightY": 677,
+      "content": "कण्ठसन्धेः समुत्पन्नाः जिह्वातो विधयस्तथा ॥१७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.950457203501491,
+        "minimumContentConfidenceScore": 0.8715897553650528,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 681,
+      "bottomRightX": 392,
+      "bottomRightY": 772,
+      "content": "All the sacrifices, which are to be performed daily beginning with bath up to the offerings of water, had emerged from the joint of the throat, so also the laws (rīdhī) from the tongue (of the body of Varāha). 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942860040593289,
+        "minimumContentConfidenceScore": 0.7922500641838175,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 774,
+      "bottomRightX": 295,
+      "bottomRightY": 802,
+      "content": "वाजिमेधमहामेधो नरमेधस्तथैव च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9407537972140645,
+        "minimumContentConfidenceScore": 0.904179684830042,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 803,
+      "bottomRightX": 369,
+      "bottomRightY": 832,
+      "content": "प्राणिह्विसाकरा येऽन्ये ते जाताः पादसन्धितः ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9677656967880562,
+        "minimumContentConfidenceScore": 0.832807539185307,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 838,
+      "bottomRightX": 392,
+      "bottomRightY": 905,
+      "content": "Vājimedha, Mahāmedha and Naramedha and all other sacrifices, which involve killing of living beings, were born from the joint of the feet. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9904836945559115,
+        "minimumContentConfidenceScore": 0.8411050094667569,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 923,
+      "bottomRightX": 236,
+      "bottomRightY": 949,
+      "content": "1. लङ्कवधूर्ध्ववेसन्धिव्रत्यस्तोमे M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8157393379726838,
+        "minimumContentConfidenceScore": 0.4541430368579689,
+        "blockTypeConfidenceScore": 0.7425073432582685
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 92,
+      "bottomRightX": 652,
+      "bottomRightY": 120,
+      "content": "राजसूयोऽर्यकारी च वाजपेयस्तथैव च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.967959000293477,
+        "minimumContentConfidenceScore": 0.9023428574459682,
+        "blockTypeConfidenceScore": 0.9992714471684592
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 120,
+      "bottomRightX": 689,
+      "bottomRightY": 148,
+      "content": "पुष्ठसन्धौ समुत्पन्ना ग्रहयज्ञास्तथैव च ॥१९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9491691489679477,
+        "minimumContentConfidenceScore": 0.7952567507397772,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 150,
+      "bottomRightX": 733,
+      "bottomRightY": 196,
+      "content": "Rajāsūya and Vājapeya sacrifices, which bring prosperity arose from the back-joint, so also the grahayajñas. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9953016896939806,
+        "minimumContentConfidenceScore": 0.9670519843477796,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 200,
+      "bottomRightX": 669,
+      "bottomRightY": 224,
+      "content": "प्रतिष्ठोत्सर्गयज्ञाश्च दानश्राद्धादयस्तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9590651351437114,
+        "minimumContentConfidenceScore": 0.933515674980509,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 225,
+      "bottomRightX": 707,
+      "bottomRightY": 253,
+      "content": "हृत्सन्धितः समुत्पन्नाः सावित्रीयज्ञ एव च ॥२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9887218421858782,
+        "minimumContentConfidenceScore": 0.958216772400761,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 253,
+      "bottomRightX": 734,
+      "bottomRightY": 335,
+      "content": "The sacrifice performed for establishment (pratiṣṭhā-yajña) and for dedication (utsorga-yajña), the gift the śrāddha and also sāvitriyajña, all of them were emerged from the joint of the heart. 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9848645267994067,
+        "minimumContentConfidenceScore": 0.8254391830081892,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 470,
+      "topLeftY": 331,
+      "bottomRightX": 686,
+      "bottomRightY": 356,
+      "content": "सर्वं सांस्कारिका यज्ञाः प्रायश्चित्तकराश्च ये।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9713210437741979,
+        "minimumContentConfidenceScore": 0.9213354961188203,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 470,
+      "topLeftY": 357,
+      "bottomRightX": 704,
+      "bottomRightY": 385,
+      "content": "ते मेदुसन्धितो जाता यज्ञास्तस्य महात्मनः ॥२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9715711689172309,
+        "minimumContentConfidenceScore": 0.8648765747480713,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 389,
+      "bottomRightX": 735,
+      "bottomRightY": 460,
+      "content": "All the sacrifices connected with saṃskāras¹ and atonement had emerged from the joint of the genital of that great soul. 21",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898810080188638,
+        "minimumContentConfidenceScore": 0.8114786926608168,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 452,
+      "bottomRightX": 665,
+      "bottomRightY": 479,
+      "content": "रक्षःसत्रं सर्पसत्रं सर्वं चैवाभिचारिकम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9279690112404855,
+        "minimumContentConfidenceScore": 0.8913168353724371,
+        "blockTypeConfidenceScore": 0.9999717481958249
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 479,
+      "bottomRightX": 698,
+      "bottomRightY": 506,
+      "content": "गोमेधो वृक्षयागश्च खुरेभ्यो ह्यभवन्निमे ॥२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9506506172959966,
+        "minimumContentConfidenceScore": 0.8893291716791515,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 507,
+      "bottomRightX": 735,
+      "bottomRightY": 574,
+      "content": "The sacrifices, such as Rakṣaḥsatra, Sarpa-satra, Gomedha, Vṛkṣayāga, and also all other sacrifices, aimed at doing harm to others (abhicāra) had emerged from the hoofs. 22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935067132268384,
+        "minimumContentConfidenceScore": 0.9343268714621731,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 574,
+      "bottomRightX": 678,
+      "bottomRightY": 597,
+      "content": "मायेष्टिः परमेष्टिश्च गीष्पतिभोगसम्भवः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9587249926859561,
+        "minimumContentConfidenceScore": 0.8929683700038018,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 597,
+      "bottomRightX": 711,
+      "bottomRightY": 626,
+      "content": "लाङ्गुलसन्धौ संजाता अग्निष्टोमस्तथैव च ॥२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.959604648261766,
+        "minimumContentConfidenceScore": 0.9018851169364535,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 623,
+      "bottomRightX": 736,
+      "bottomRightY": 692,
+      "content": "The sacrifices such as māyeṣṭi, parameṣṭi, giṣpati, the sacrifice aimed at for enjoyment, and Agni-soma (Agniṣṭomāl) were produced in the joint of the tail. 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9869645023212444,
+        "minimumContentConfidenceScore": 0.7794830179765115,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 474,
+      "topLeftY": 690,
+      "bottomRightX": 699,
+      "bottomRightY": 714,
+      "content": "नैमित्तिकाश्च ये यज्ञाः संक्रान्त्यादौ प्रकीर्तिताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9644213612183696,
+        "minimumContentConfidenceScore": 0.9237001396830424,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 474,
+      "topLeftY": 714,
+      "bottomRightX": 726,
+      "bottomRightY": 744,
+      "content": "लाङ्गुलसन्धौ ते जातास्तथा द्वादशवार्षिकम् ॥२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9884102810992733,
+        "minimumContentConfidenceScore": 0.9517625664291688,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 743,
+      "bottomRightX": 739,
+      "bottomRightY": 837,
+      "content": "The occasional sacrifices prescribed on the moving of the sun from one zodiac to other (saṃkrāṇī) and also the sacrifice performable extending twelve years (dvādasavārṣika) were born from the joint of the tail. 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9844476302265005,
+        "minimumContentConfidenceScore": 0.740504081883085,
+        "blockTypeConfidenceScore": 0.9999884368330701
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 853,
+      "bottomRightX": 740,
+      "bottomRightY": 901,
+      "content": "1. saṃskāra=sanctifying ceremony, numbering 10 or more performed for purification.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9895965739838621,
+        "minimumContentConfidenceScore": 0.8964389628703778,
+        "blockTypeConfidenceScore": 0.9409972004057211
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 904,
+      "bottomRightX": 538,
+      "bottomRightY": 925,
+      "content": "2. रक्षामन्त्रं सर्पमन्त्रं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9710276231868817,
+        "minimumContentConfidenceScore": 0.917603696966419,
+        "blockTypeConfidenceScore": 0.9998381399822601
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 929,
+      "bottomRightX": 512,
+      "bottomRightY": 951,
+      "content": "3. क्षणीयोपः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7737518785204461,
+        "minimumContentConfidenceScore": 0.3227959654878878,
+        "blockTypeConfidenceScore": 0.9999437363807097
+      },
+      "type": "references"
+    }
+  ]
+}

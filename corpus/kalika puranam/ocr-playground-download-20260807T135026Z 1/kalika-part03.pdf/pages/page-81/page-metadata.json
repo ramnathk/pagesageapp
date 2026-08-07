@@ -1,0 +1,600 @@
+{
+  "index": 80,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1024,
+    "width": 780
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9635561010285679,
+    "minimumPageConfidenceScore": 0.24633075058406598
+  },
+  "blocks": [
+    {
+      "topLeftX": 48,
+      "topLeftY": 64,
+      "bottomRightX": 206,
+      "bottomRightY": 86,
+      "content": "Chapter Twenty Four",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999943574634499,
+        "minimumContentConfidenceScore": 0.9999921322487634,
+        "blockTypeConfidenceScore": 0.9949065485160454
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 690,
+      "topLeftY": 76,
+      "bottomRightX": 718,
+      "bottomRightY": 94,
+      "content": "163",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999793772183819,
+        "minimumContentConfidenceScore": 0.9999793772183819,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 108,
+      "bottomRightX": 373,
+      "bottomRightY": 156,
+      "content": "as creation, preservation and destruction, and is the cause of creation, preservation and destruction. 27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9771919557648672,
+        "minimumContentConfidenceScore": 0.6727548730114441,
+        "blockTypeConfidenceScore": 0.9997896398662023
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 160,
+      "bottomRightX": 258,
+      "bottomRightY": 186,
+      "content": "# भार्तेण्येय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.60951943610332,
+        "minimumContentConfidenceScore": 0.4649037514715835,
+        "blockTypeConfidenceScore": 0.7771005079533811
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 191,
+      "bottomRightX": 298,
+      "bottomRightY": 220,
+      "content": "योगनिन्द्रा महामाया संस्तुतेयं तदा सुरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9184587183646876,
+        "minimumContentConfidenceScore": 0.6206361676832941,
+        "blockTypeConfidenceScore": 0.9988906781976947
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 220,
+      "bottomRightX": 335,
+      "bottomRightY": 245,
+      "content": "हरस्य हृदयात् क्षिप्रं निःससार तदाञ्जसा ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9352789679059237,
+        "minimumContentConfidenceScore": 0.8555773435549814,
+        "blockTypeConfidenceScore": 0.9999314593576598
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 236,
+      "bottomRightX": 150,
+      "bottomRightY": 257,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9047981248245112,
+        "minimumContentConfidenceScore": 0.7964653457094861,
+        "blockTypeConfidenceScore": 0.994933182492891
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 259,
+      "bottomRightX": 370,
+      "bottomRightY": 302,
+      "content": "Yoganidrā, Mahāmāyā being thus prayed by the gods suddenly came out from the heart of Hara in great haste. 28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997249696396661,
+        "minimumContentConfidenceScore": 0.9609664723823015,
+        "blockTypeConfidenceScore": 0.9997692640690649
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 302,
+      "bottomRightX": 290,
+      "bottomRightY": 330,
+      "content": "विनिःशुतायां तस्यां तु विवेश मधुसूदनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9490594292509255,
+        "minimumContentConfidenceScore": 0.8301182651506294,
+        "blockTypeConfidenceScore": 0.9998819967293698
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 330,
+      "bottomRightX": 344,
+      "bottomRightY": 360,
+      "content": "शम्भोरन्तः स्वयं तस्य शान्त्यर्थं विश्वरूपधृक् ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9746523501546741,
+        "minimumContentConfidenceScore": 0.9436508467826817,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 361,
+      "bottomRightX": 369,
+      "bottomRightY": 423,
+      "content": "She having been gone out, Madhusūdana himself, for his (Mahādeva's) peace entered into the heart of Sambhu by assuming the form of the universe. 29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862928596556081,
+        "minimumContentConfidenceScore": 0.6773189693683441,
+        "blockTypeConfidenceScore": 0.9999858142961154
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 423,
+      "bottomRightX": 296,
+      "bottomRightY": 450,
+      "content": "प्रविश्य हृदयं तस्य कल्पे कल्पे यथाभवत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9889244783749571,
+        "minimumContentConfidenceScore": 0.9652179590115167,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 450,
+      "bottomRightX": 329,
+      "bottomRightY": 477,
+      "content": "सृष्टिः स्थितिस्तथेवान्तस्तथादर्शयदच्युतः ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9310522006989755,
+        "minimumContentConfidenceScore": 0.8928740311909443,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 477,
+      "bottomRightX": 369,
+      "bottomRightY": 581,
+      "content": "Acyuta, after entering into the heart of Sambhu, had shown him (Sambhu) how the creation, preservation and destruction of the world had taken place in every kalpa (a long period from the creation to the destruction of the universe). 30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992736867169001,
+        "minimumContentConfidenceScore": 0.9786420116993777,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 582,
+      "bottomRightX": 322,
+      "bottomRightY": 610,
+      "content": "यथा सती तस्य जाया भूता सा या च यत्सुता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9927588687744588,
+        "minimumContentConfidenceScore": 0.9576536900413547,
+        "blockTypeConfidenceScore": 0.9999903441405488
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 610,
+      "bottomRightX": 324,
+      "bottomRightY": 638,
+      "content": "तत् सर्वं दर्शयामास मुक्तदेहा च सा यथा ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9406967920227411,
+        "minimumContentConfidenceScore": 0.667499973246431,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 641,
+      "bottomRightX": 367,
+      "bottomRightY": 685,
+      "content": "Whose daughter Sati was, how she became the part of his (Hara) body, everything was shown to Hara. 31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9947680442393959,
+        "minimumContentConfidenceScore": 0.901554789065568,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 685,
+      "bottomRightX": 287,
+      "bottomRightY": 713,
+      "content": "वहिष्यन्तं तु निःसारं प्रपञ्च रजसं वह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8112933622344313,
+        "minimumContentConfidenceScore": 0.4884182102321189,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 715,
+      "bottomRightX": 321,
+      "bottomRightY": 746,
+      "content": "दर्शयित्वा परं ज्योतिर्गतचित्तं तदाकरोत् ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892255489642936,
+        "minimumContentConfidenceScore": 0.9678759164023775,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 750,
+      "bottomRightX": 365,
+      "bottomRightY": 815,
+      "content": "By showing the manifested objective world without having any eternal essence again and again, he got Śiva's mind concentrated on the Supreme Light. 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998322716660842,
+        "minimumContentConfidenceScore": 0.9972039371406074,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 816,
+      "bottomRightX": 340,
+      "bottomRightY": 842,
+      "content": "ततो हरोऽपि तान् सर्वान् प्रपञ्चान् वीर्य चासकृत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9417181350275328,
+        "minimumContentConfidenceScore": 0.6208204931708758,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 842,
+      "bottomRightX": 340,
+      "bottomRightY": 866,
+      "content": "निःसारांश्च तदा मत्वा सारे चित्तं न्यवेशयत् ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9554510225988079,
+        "minimumContentConfidenceScore": 0.8635285533315854,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 870,
+      "bottomRightX": 365,
+      "bottomRightY": 961,
+      "content": "Then Hara too, having observed the manifested world devoid of substance, time and again was convinced of the worthlessness of the world and then he diverted his mind to the Eternal one. 33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999200499872213,
+        "minimumContentConfidenceScore": 0.9985746623368388,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 112,
+      "bottomRightX": 646,
+      "bottomRightY": 138,
+      "content": "ब्रह्मादीनां तदा माया देवानां तैः परिष्टुता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9871993992279018,
+        "minimumContentConfidenceScore": 0.9206910677229737,
+        "blockTypeConfidenceScore": 0.9999076213387565
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 138,
+      "bottomRightX": 661,
+      "bottomRightY": 165,
+      "content": "प्रतिश्रुत्य च कर्तव्यं तत्र वान्तर्दधे द्रुतम् ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9547696149632363,
+        "minimumContentConfidenceScore": 0.8162539300732676,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 165,
+      "bottomRightX": 708,
+      "bottomRightY": 228,
+      "content": "Māyā being prayed by Brahmā and the gods promised them of doing the assigned duty and disappeared then and there. 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980156869928387,
+        "minimumContentConfidenceScore": 0.9696957924195644,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 230,
+      "bottomRightX": 632,
+      "bottomRightY": 255,
+      "content": "भगवानपि वैकुण्ठः शम्भोश्चित्तं पदे पदे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.968640027472584,
+        "minimumContentConfidenceScore": 0.9130921274968234,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 255,
+      "bottomRightX": 670,
+      "bottomRightY": 282,
+      "content": "संयम्य निःशुतः कायाद्राचेव रविमण्डलात् ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9329780040502904,
+        "minimumContentConfidenceScore": 0.8344303193366828,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 282,
+      "bottomRightX": 707,
+      "bottomRightY": 345,
+      "content": "Lord Hari, on his part controlled the mind of Sambhu, step by step, and then came out from his body the way moon comes out from the realm of the sun. 35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997645223395588,
+        "minimumContentConfidenceScore": 0.9968333312796972,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 347,
+      "bottomRightX": 629,
+      "bottomRightY": 373,
+      "content": "कृतकृत्यास्तदा देवा ब्रह्मनारायणादयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9904736810189075,
+        "minimumContentConfidenceScore": 0.9850661549459284,
+        "blockTypeConfidenceScore": 0.9999877215940446
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 373,
+      "bottomRightX": 696,
+      "bottomRightY": 402,
+      "content": "स्वं स्वं स्थानं ययुः प्रीतियुतास्त्यक्त्वा हरं गिरौ ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9762172867575627,
+        "minimumContentConfidenceScore": 0.9240346236686822,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 402,
+      "bottomRightX": 704,
+      "bottomRightY": 469,
+      "content": "Brahmā, Nārāyaṇa and the other gods considered themselves succeeded in their mission left to their respective places in great delight leaving Hara on the mountain. 36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994116162726508,
+        "minimumContentConfidenceScore": 0.9890899829578578,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 470,
+      "bottomRightX": 636,
+      "bottomRightY": 496,
+      "content": "ध्यानासक्तं महादेवं प्रणम्येन्द्रादयः सुराः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818114015646818,
+        "minimumContentConfidenceScore": 0.9367945867917039,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 496,
+      "bottomRightX": 689,
+      "bottomRightY": 522,
+      "content": "विज्ञाप्य मौनिनं देवं जग्मुः स्थानं स्वकं स्वकम् ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9658899076913617,
+        "minimumContentConfidenceScore": 0.8146088181955755,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 522,
+      "bottomRightX": 704,
+      "bottomRightY": 608,
+      "content": "The gods headed by Indra having paid their obeisance to the silent god Mahādeva, who was engrossed in meditation and bidding farewell to him proceeded to their respective places of residence. 37",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993547929042197,
+        "minimumContentConfidenceScore": 0.985527006712068,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 610,
+      "bottomRightX": 606,
+      "bottomRightY": 638,
+      "content": "यातेषु तेषु देवेषु कपर्दी वृषवाहनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9820898013056518,
+        "minimumContentConfidenceScore": 0.93932697522022,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 638,
+      "bottomRightX": 672,
+      "bottomRightY": 660,
+      "content": "सहस्रं दिव्यमानेन दध्यौ ज्योतिः परं समाः ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9743678495029824,
+        "minimumContentConfidenceScore": 0.8699947848584736,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 662,
+      "bottomRightX": 703,
+      "bottomRightY": 750,
+      "content": "Those gods having been gone to their places, the wearer of matted hair, whose vehicle is bull (Hara) had meditated on the Supreme Light for one thousand years by the standard of gods. 38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991509363219329,
+        "minimumContentConfidenceScore": 0.9736718468499,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 522,
+      "topLeftY": 761,
+      "bottomRightX": 578,
+      "bottomRightY": 786,
+      "content": "# ऋषय ऊषुः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9127920699908061,
+        "minimumContentConfidenceScore": 0.8054970357376456,
+        "blockTypeConfidenceScore": 0.9667083702057673
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 786,
+      "bottomRightX": 642,
+      "bottomRightY": 812,
+      "content": "कथं मधुरिपुः शम्भोः प्रविश्य हृदयेञ्जसा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744918112133663,
+        "minimumContentConfidenceScore": 0.8773521549310327,
+        "blockTypeConfidenceScore": 0.9998667417706172
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 812,
+      "bottomRightX": 675,
+      "bottomRightY": 841,
+      "content": "कल्पे कल्पे स्थिति सृष्टि संयमञ्चाप्यदर्शयत् ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9399583170513138,
+        "minimumContentConfidenceScore": 0.7912546443281296,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 839,
+      "bottomRightX": 476,
+      "bottomRightY": 860,
+      "content": "The sages said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892275860067428,
+        "minimumContentConfidenceScore": 0.9575806959567225,
+        "blockTypeConfidenceScore": 0.9520162097696239
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 862,
+      "bottomRightX": 703,
+      "bottomRightY": 931,
+      "content": "How Madhusūdana could show Sambhu the creation, preservation and the destruction of the world, that used to occur in every kalpa, after he entered into His body ? 39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9876330182452202,
+        "minimumContentConfidenceScore": 0.6510404438809522,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 932,
+      "bottomRightX": 628,
+      "bottomRightY": 955,
+      "content": "यथा जगत्प्रपञ्चाय रजसा जगती गताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.943284954618607,
+        "minimumContentConfidenceScore": 0.707826592443514,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 956,
+      "bottomRightX": 657,
+      "bottomRightY": 983,
+      "content": "निःसारता कथं तेषां दक्षिणा केटभारिणा ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8849445863182946,
+        "minimumContentConfidenceScore": 0.507141814797829,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    }
+  ]
+}

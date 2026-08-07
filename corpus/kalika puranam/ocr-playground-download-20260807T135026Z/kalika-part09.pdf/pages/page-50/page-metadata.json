@@ -1,0 +1,600 @@
+{
+  "index": 49,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9611078947689959,
+    "minimumPageConfidenceScore": 0.1808552858729805
+  },
+  "blocks": [
+    {
+      "topLeftX": 21,
+      "topLeftY": 50,
+      "bottomRightX": 52,
+      "bottomRightY": 69,
+      "content": "686",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998961794900081,
+        "minimumContentConfidenceScore": 0.9998961794900081,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 607,
+      "topLeftY": 45,
+      "bottomRightX": 707,
+      "bottomRightY": 69,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976918607569395,
+        "minimumContentConfidenceScore": 0.9976918607569395,
+        "blockTypeConfidenceScore": 0.9999996698821269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 117,
+      "bottomRightX": 278,
+      "bottomRightY": 138,
+      "content": "# CHAPTER EIGHTY NINE",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9197607408971148,
+        "minimumContentConfidenceScore": 0.6791785750459117,
+        "blockTypeConfidenceScore": 0.9996739497224358
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 142,
+      "bottomRightX": 257,
+      "bottomRightY": 165,
+      "content": "एकोननवतितमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9409179962212809,
+        "minimumContentConfidenceScore": 0.9409179962212809,
+        "blockTypeConfidenceScore": 0.8930623611425276
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 169,
+      "bottomRightX": 298,
+      "bottomRightY": 191,
+      "content": "(The emergence of Bhairava dynasty)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987934581732043,
+        "minimumContentConfidenceScore": 0.9941374301582774,
+        "blockTypeConfidenceScore": 0.9998943917270638
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 196,
+      "bottomRightX": 238,
+      "bottomRightY": 219,
+      "content": "ऋषय ऊचुः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9299227854729473,
+        "minimumContentConfidenceScore": 0.9079642886197938,
+        "blockTypeConfidenceScore": 0.9864232000734597
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 219,
+      "bottomRightX": 288,
+      "bottomRightY": 244,
+      "content": "संक्षेपतः सदाचारो विशेषो राजनीतिषु।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9256279143640582,
+        "minimumContentConfidenceScore": 0.8346961890084115,
+        "blockTypeConfidenceScore": 0.9923704921235056
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 245,
+      "bottomRightX": 318,
+      "bottomRightY": 272,
+      "content": "श्रुतस्त्वद्वचनादीवैः सगराय यथोक्तवान् ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8729255584257468,
+        "minimumContentConfidenceScore": 0.7317379378432739,
+        "blockTypeConfidenceScore": 0.9999507689867486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 278,
+      "bottomRightX": 131,
+      "bottomRightY": 300,
+      "content": "The Sages said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9126562483002425,
+        "minimumContentConfidenceScore": 0.6510148718655187,
+        "blockTypeConfidenceScore": 0.8927834959683828
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 304,
+      "bottomRightX": 363,
+      "bottomRightY": 371,
+      "content": "O great Sage! we have heard from you briefly about the good conduct and specially the State polity, what Aurva had narrated to Sagara in the past. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930080741995192,
+        "minimumContentConfidenceScore": 0.88391156111595,
+        "blockTypeConfidenceScore": 0.9997940487752145
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 374,
+      "bottomRightX": 291,
+      "bottomRightY": 402,
+      "content": "विष्णुधर्मोत्तरे तन्त्रे बाहुल्यं सर्वतः पुनः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9545546501685458,
+        "minimumContentConfidenceScore": 0.8674708556062041,
+        "blockTypeConfidenceScore": 0.9997231534791906
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 402,
+      "bottomRightX": 311,
+      "bottomRightY": 428,
+      "content": "द्रष्टव्यस्तु सराचारो द्रष्टव्यास्ते प्रसादतः ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9835624969103755,
+        "minimumContentConfidenceScore": 0.9556994042458473,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 431,
+      "bottomRightX": 364,
+      "bottomRightY": 499,
+      "content": "By your grace we heard the description of good conduct as stated in the Viṣṇudharmottara and in greater detail in other scriptures. These should be read there where stated. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966013461644317,
+        "minimumContentConfidenceScore": 0.9030579339662337,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 504,
+      "bottomRightX": 292,
+      "bottomRightY": 529,
+      "content": "भूयो नः संशयो योऽस्ति तदनुक्तं त्वया पुरा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9839311305888488,
+        "minimumContentConfidenceScore": 0.945730641003805,
+        "blockTypeConfidenceScore": 0.9999753242852847
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 529,
+      "bottomRightX": 320,
+      "bottomRightY": 556,
+      "content": "छिन्धि विप्रेन्द्र पृच्छामः परं कौतूहलं हि नः ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9452397260992841,
+        "minimumContentConfidenceScore": 0.7896392341910924,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 559,
+      "bottomRightX": 366,
+      "bottomRightY": 627,
+      "content": "O best of brāhmaṇas! whatever doubt still plagues us, and what you have not stated, remove all these doubts. We have great inquisitiveness, therefore, we ask you again. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997441761732567,
+        "minimumContentConfidenceScore": 0.9951854692420402,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 628,
+      "bottomRightX": 293,
+      "bottomRightY": 655,
+      "content": "अपुत्रस्य गतिनास्ति श्रूयते वेदलोकयोः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8950497977205263,
+        "minimumContentConfidenceScore": 0.79356069534998,
+        "blockTypeConfidenceScore": 0.9999891520726072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 655,
+      "bottomRightX": 312,
+      "bottomRightY": 681,
+      "content": "वेतालभैरवौ यातो पुरा वै तपसे गिरिम् ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818285455212309,
+        "minimumContentConfidenceScore": 0.9565335236609165,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 681,
+      "bottomRightX": 291,
+      "bottomRightY": 709,
+      "content": "पूर्वस्त्वकृतदारौ तौ तयोः पुत्रा न च श्रुताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9772763883198788,
+        "minimumContentConfidenceScore": 0.9347084806575767,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 709,
+      "bottomRightX": 297,
+      "bottomRightY": 735,
+      "content": "न जाता अथवा जाता यदि नाना द्विजोत्तम।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9512775703559218,
+        "minimumContentConfidenceScore": 0.6720578607923158,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 735,
+      "bottomRightX": 321,
+      "bottomRightY": 763,
+      "content": "तेषां तु सम्यगिच्छामि श्रोतुं स स्थानमुत्तमम् ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9378104158882448,
+        "minimumContentConfidenceScore": 0.8070150363344608,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 763,
+      "bottomRightX": 369,
+      "bottomRightY": 924,
+      "content": "It is learnt from the Vedas and also from the people that persons without son do not attain salvation. In the past Vetāla and Bhairava went to mountain for practicing austerity. Before proceeding for penance they were not married, it is learnt. O best of brāhmaṇas! whether many sons were born to them or they had no sons at all? We would like to hear all about this from you. 4-5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996920647082501,
+        "minimumContentConfidenceScore": 0.9952833931484241,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 505,
+      "topLeftY": 89,
+      "bottomRightX": 598,
+      "bottomRightY": 112,
+      "content": "# मार्कण्डेय उवाच—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9887795615002869,
+        "minimumContentConfidenceScore": 0.9804924081408489,
+        "blockTypeConfidenceScore": 0.6785595202015388
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 116,
+      "bottomRightX": 637,
+      "bottomRightY": 143,
+      "content": "अपुत्रस्य गतिनास्ति निश्चितं चेति सत्तमाः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.975355960866706,
+        "minimumContentConfidenceScore": 0.9219312296111407,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 143,
+      "bottomRightX": 657,
+      "bottomRightY": 171,
+      "content": "स्वपुत्रैर्भ्रातृपुत्रैर्वा पुत्रवन्तो हि स्वर्गताः ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9597998359079492,
+        "minimumContentConfidenceScore": 0.8684461905078048,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 176,
+      "bottomRightX": 492,
+      "bottomRightY": 198,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.949143385202761,
+        "minimumContentConfidenceScore": 0.8707095557475563,
+        "blockTypeConfidenceScore": 0.9923741316968899
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 200,
+      "bottomRightX": 709,
+      "bottomRightY": 266,
+      "content": "It is sure a man having no son never obtains liberation Men with their own son or that of their brothers's are considered as having sons, and they proceed to the heaven. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9864626269399688,
+        "minimumContentConfidenceScore": 0.5589396369416544,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 267,
+      "bottomRightX": 639,
+      "bottomRightY": 291,
+      "content": "जातापत्यौ च तौ विप्रा धोरी वेतालभैरवौ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9115231091546256,
+        "minimumContentConfidenceScore": 0.5468197594282889,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 293,
+      "bottomRightX": 660,
+      "bottomRightY": 321,
+      "content": "तयोर्वशान् प्रवक्ष्यामि शृण्वन्तु च महर्षयः ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9690631948981826,
+        "minimumContentConfidenceScore": 0.9281069739103461,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 322,
+      "bottomRightX": 710,
+      "bottomRightY": 368,
+      "content": "O Vipras! Vetāla and Bhairava have their progeny. O great sages! I am telling you now about their dynasties. 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992752358442057,
+        "minimumContentConfidenceScore": 0.862866892894884,
+        "blockTypeConfidenceScore": 0.9999850990607846
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 370,
+      "bottomRightX": 635,
+      "bottomRightY": 397,
+      "content": "मम्यक् सिद्धिमवाप्यैव यदा वेतालभैरवौ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.950772029412833,
+        "minimumContentConfidenceScore": 0.8697836407175115,
+        "blockTypeConfidenceScore": 0.9999778275635193
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 398,
+      "bottomRightX": 663,
+      "bottomRightY": 423,
+      "content": "हरस्य मन्दिरं प्राप्तौ कैलासं प्रतिहृषितौ ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9922819569260669,
+        "minimumContentConfidenceScore": 0.971995233043137,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 424,
+      "bottomRightX": 637,
+      "bottomRightY": 450,
+      "content": "तदा हरस्य वचनान्नन्दौ तौ रङ्गसि द्विजाः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8818836168195748,
+        "minimumContentConfidenceScore": 0.5433621272017974,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 451,
+      "bottomRightX": 663,
+      "bottomRightY": 477,
+      "content": "प्रादेदं वचनं तथ्यं सान्त्वयन्निव वोधकृत् ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.869945851908389,
+        "minimumContentConfidenceScore": 0.555595224494015,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 477,
+      "bottomRightX": 716,
+      "bottomRightY": 588,
+      "content": "Vetāla and Bhairava obtained supreme Siddhi (success in yoga) and in delight reached the abode of Hara in Kailāsa. At that time Nandi at the command of Hara spoke to Vetāla and Bhairava consoling them with wise counsel in secret. 8-9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902148220409392,
+        "minimumContentConfidenceScore": 0.7261686874236514,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 530,
+      "topLeftY": 597,
+      "bottomRightX": 592,
+      "bottomRightY": 622,
+      "content": "# नन्द्युवाच—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9060487808248757,
+        "minimumContentConfidenceScore": 0.8126503869774796,
+        "blockTypeConfidenceScore": 0.7979898386570675
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 626,
+      "bottomRightX": 642,
+      "bottomRightY": 655,
+      "content": "अपुत्रौ पुत्रजनने भवन्तौ शङ्करात्मजौ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9710574257911623,
+        "minimumContentConfidenceScore": 0.9433353354240754,
+        "blockTypeConfidenceScore": 0.9999934435319415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 655,
+      "bottomRightX": 679,
+      "bottomRightY": 682,
+      "content": "यततां जातपुत्रस्य सर्वत्र सुलभा गतिः ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9607000312213022,
+        "minimumContentConfidenceScore": 0.7840746907869457,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 686,
+      "bottomRightX": 468,
+      "bottomRightY": 708,
+      "content": "Nandi said ;",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9205157791702238,
+        "minimumContentConfidenceScore": 0.7632933121867995,
+        "blockTypeConfidenceScore": 0.9987829256770839
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 708,
+      "bottomRightX": 720,
+      "bottomRightY": 775,
+      "content": "O sons of Śaṅkara! both of you have no sons. You must make attempt to beget son, because only those persons having son have easy way every where (for liberation). 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945677394672506,
+        "minimumContentConfidenceScore": 0.897445061425024,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 776,
+      "bottomRightX": 651,
+      "bottomRightY": 805,
+      "content": "पुन्नाम नरकं पुत्रविहीनः परिपश्यति।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9356208450736774,
+        "minimumContentConfidenceScore": 0.8754983609756686,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 805,
+      "bottomRightX": 679,
+      "bottomRightY": 831,
+      "content": "न तपोमिनं धर्मेण तन्मोचयितुमीश्वरः ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9486705553015318,
+        "minimumContentConfidenceScore": 0.8085761742445294,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 831,
+      "bottomRightX": 651,
+      "bottomRightY": 859,
+      "content": "केवलात् पुत्रजननात् तस्मान्मोक्षः प्रजायते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974370351454055,
+        "minimumContentConfidenceScore": 0.9955894824181706,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 859,
+      "bottomRightX": 680,
+      "bottomRightY": 887,
+      "content": "तदुत्पादयतां पुत्रं भवन्तौ देवयोनिषु ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.984549565626384,
+        "minimumContentConfidenceScore": 0.9318823158577226,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 878,
+      "bottomRightX": 724,
+      "bottomRightY": 931,
+      "content": "The man who has no son is bound to suffer in the hell, called Punnām. Neither by religious performance nor by",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975989395594906,
+        "minimumContentConfidenceScore": 0.9503595895991,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    }
+  ]
+}

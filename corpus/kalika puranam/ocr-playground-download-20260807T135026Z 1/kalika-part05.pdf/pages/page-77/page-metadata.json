@@ -1,0 +1,600 @@
+{
+  "index": 76,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9573765864037633,
+    "minimumPageConfidenceScore": 0.2268876476600987
+  },
+  "blocks": [
+    {
+      "topLeftX": 38,
+      "topLeftY": 49,
+      "bottomRightX": 71,
+      "bottomRightY": 69,
+      "content": "346",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999048800367747,
+        "minimumContentConfidenceScore": 0.9999048800367747,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 619,
+      "topLeftY": 41,
+      "bottomRightX": 720,
+      "bottomRightY": 64,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980495503799635,
+        "minimumContentConfidenceScore": 0.9980495503799635,
+        "blockTypeConfidenceScore": 0.9999442699899876
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 89,
+      "bottomRightX": 325,
+      "bottomRightY": 118,
+      "content": "श्रिया ज्वलन्ती श्रीतुल्या किमपर्णा गिरेः सुता।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8791566915443606,
+        "minimumContentConfidenceScore": 0.7655396898811737,
+        "blockTypeConfidenceScore": 0.9998213372005136
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 118,
+      "bottomRightX": 332,
+      "bottomRightY": 145,
+      "content": "अतीव भ्राजते रूपेन संस्तौपि च तां किमु ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9462099166065803,
+        "minimumContentConfidenceScore": 0.8122733836389936,
+        "blockTypeConfidenceScore": 0.999923235110867
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 144,
+      "bottomRightX": 375,
+      "bottomRightY": 274,
+      "content": "The sage having seen her asked Citrāṅgadā: \"Who is this lady, surrounded by hundreds of maids getting into the water of the river Dṛṣadvatī? Equal to Śrī in her splendour, she has been shining like the goddess Śrī; is she Aparṇā, the daughter of the mountain? She has been dazzling extremely in her beauty. Why have you not praised her highly?\" 6-7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957087233760233,
+        "minimumContentConfidenceScore": 0.9069902791667827,
+        "blockTypeConfidenceScore": 0.9999856950894335
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 275,
+      "bottomRightX": 319,
+      "bottomRightY": 297,
+      "content": "अथ तस्य वचः श्रुत्वा मुनिरिचत्राङ्गदा तदा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8837546617204245,
+        "minimumContentConfidenceScore": 0.6001759702022542,
+        "blockTypeConfidenceScore": 0.9985830623438796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 299,
+      "bottomRightX": 358,
+      "bottomRightY": 325,
+      "content": "ऋषिधापभयात् साध्वी संस्तोमीति तदाऽब्रवीत् ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8787230357207034,
+        "minimumContentConfidenceScore": 0.7804463172611911,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 326,
+      "bottomRightX": 376,
+      "bottomRightY": 388,
+      "content": "She having heard the words of the sage spoke thus out of fear of the curse by the sage. \"O yes, I am going to extoll her\". 8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978250674929303,
+        "minimumContentConfidenceScore": 0.9563196481618079,
+        "blockTypeConfidenceScore": 0.9999860527077029
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 388,
+      "bottomRightX": 319,
+      "bottomRightY": 412,
+      "content": "इयं तारावती नाम ककुत्स्थस्य सुता सती।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9443211966683238,
+        "minimumContentConfidenceScore": 0.8917088032500916,
+        "blockTypeConfidenceScore": 0.9999833109787883
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 412,
+      "bottomRightX": 333,
+      "bottomRightY": 438,
+      "content": "चन्द्रशेखरभूपालभार्याऽतिदयिता शुभा ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.916182654118932,
+        "minimumContentConfidenceScore": 0.865434296955822,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 438,
+      "bottomRightX": 319,
+      "bottomRightY": 463,
+      "content": "एषा त्वया कामिता तु कामार्थं पूर्वतो मुने।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9875885052454503,
+        "minimumContentConfidenceScore": 0.9481669170258139,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 463,
+      "bottomRightX": 338,
+      "bottomRightY": 487,
+      "content": "स्वालङ्काररङ्कृत्य मां दत्त्वा ते गृहं गता ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9752637512139992,
+        "minimumContentConfidenceScore": 0.8991916372123379,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 488,
+      "bottomRightX": 376,
+      "bottomRightY": 616,
+      "content": "She is Tārāvatī, the daughter of the king Kakutstha and the wife of the king Candraśekhara; she is chaste and auspicious. O sage! you desired her carnally for your amorous pleasure in the past, but she had offered me to you in her stead after she got me donned in her own ornaments, and then retired to her residence. 9-10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968848219021825,
+        "minimumContentConfidenceScore": 0.8781520200927977,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 617,
+      "bottomRightX": 304,
+      "bottomRightY": 643,
+      "content": "सेयं पुनर्नदीं स्नातुं भगिनी मे समागता।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9300990587178695,
+        "minimumContentConfidenceScore": 0.8090068312130404,
+        "blockTypeConfidenceScore": 0.9999853374722015
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 643,
+      "bottomRightX": 356,
+      "bottomRightY": 671,
+      "content": "ज्येष्ठां तां तु मुने वक्तुं न ते किञ्चिच्च युज्यते ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9791480805196688,
+        "minimumContentConfidenceScore": 0.8173602759397507,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 672,
+      "bottomRightX": 372,
+      "bottomRightY": 725,
+      "content": "She is my sister, who had come again to the river for her (menstruation) bath. O sage! you must not reproach my beloved elder sister. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936435007668224,
+        "minimumContentConfidenceScore": 0.8392464934871902,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 726,
+      "bottomRightX": 328,
+      "bottomRightY": 754,
+      "content": "त्वमत्र तिष्ठ विप्रेन्द्र ज्येष्ठां तां भगिनीं प्रियाम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9801413791854737,
+        "minimumContentConfidenceScore": 0.9354175738599253,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 754,
+      "bottomRightX": 343,
+      "bottomRightY": 780,
+      "content": "समाभाष्य समेष्ये त्वामनुजानासि चेद् गतौ ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8793201255586042,
+        "minimumContentConfidenceScore": 0.5846077834681023,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 780,
+      "bottomRightX": 372,
+      "bottomRightY": 835,
+      "content": "O Lord of the vipras! stay for a moment here; I am just coming back after addressing my elder sister. Should you allow me to go?\" 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914450492457164,
+        "minimumContentConfidenceScore": 0.7728176862050679,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 835,
+      "bottomRightX": 330,
+      "bottomRightY": 863,
+      "content": "इति श्रुत्वा वचस्तस्या मुनिः स्नेहेन वञ्चनाम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9781616772736088,
+        "minimumContentConfidenceScore": 0.9411784115244267,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 863,
+      "bottomRightX": 337,
+      "bottomRightY": 890,
+      "content": "तारावत्या कृतां पूर्वं मुनिस्तस्यै चुकोप हः ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8991831866727297,
+        "minimumContentConfidenceScore": 0.7330859659931599,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 894,
+      "bottomRightX": 302,
+      "bottomRightY": 922,
+      "content": "1. ककुत्स्थतनया M. 2. ज्येष्ठा मे भगिनी प्रिया M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.986496593907153,
+        "minimumContentConfidenceScore": 0.933268183562249,
+        "blockTypeConfidenceScore": 0.8249691462237692
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 922,
+      "bottomRightX": 186,
+      "bottomRightY": 945,
+      "content": "3. चुकोपास्यं मुनिस्तु सः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9520186828628254,
+        "minimumContentConfidenceScore": 0.7772451001418509,
+        "blockTypeConfidenceScore": 0.9994116908177392
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 81,
+      "bottomRightX": 708,
+      "bottomRightY": 154,
+      "content": "The sage hearing these words realised the deception in the love affairs played on him by Tārāvatī, and grew angry with her. 13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998337425726038,
+        "minimumContentConfidenceScore": 0.9974604083301676,
+        "blockTypeConfidenceScore": 0.9963794186842077
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 147,
+      "bottomRightX": 653,
+      "bottomRightY": 175,
+      "content": "इयं पापीयसी रामा वञ्चनामकरोन्मयि।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9825508250146175,
+        "minimumContentConfidenceScore": 0.9426837762019659,
+        "blockTypeConfidenceScore": 0.9999811652878874
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 175,
+      "bottomRightX": 695,
+      "bottomRightY": 204,
+      "content": "तस्याः सङ्कालनञ्चाहं करिष्याम्यधनिश्चितम् ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9431734425163757,
+        "minimumContentConfidenceScore": 0.8481048911282055,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 202,
+      "bottomRightX": 710,
+      "bottomRightY": 248,
+      "content": "\"This vile woman had deceived me, I shall surely take my revenge upon her for that to-day\". 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99199939650149,
+        "minimumContentConfidenceScore": 0.8751883181887592,
+        "blockTypeConfidenceScore": 0.9999703177676235
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 246,
+      "bottomRightX": 670,
+      "bottomRightY": 272,
+      "content": "इत्युक्त्वा स तया साधे मुनिरिचत्राङ्गदात्त्यया।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8947098237459199,
+        "minimumContentConfidenceScore": 0.6793454915099129,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 270,
+      "bottomRightX": 684,
+      "bottomRightY": 294,
+      "content": "जगाम यत्र सा देवी स्थिता तारावती शुभा ॥१५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99040124659329,
+        "minimumContentConfidenceScore": 0.972026843246865,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 294,
+      "bottomRightX": 713,
+      "bottomRightY": 342,
+      "content": "The sage having said thus proceeded to that place, with Citrāṅgadā, where the good lady Tārāvatī was staying. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999865453700745,
+        "minimumContentConfidenceScore": 0.9983632237037788,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 341,
+      "bottomRightX": 660,
+      "bottomRightY": 368,
+      "content": "गत्वा तां तु समासाद्य कपोतो मुनिसत्तमः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9582980292578654,
+        "minimumContentConfidenceScore": 0.8854031603373183,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 367,
+      "bottomRightX": 680,
+      "bottomRightY": 393,
+      "content": "इदं तारावतीं प्राह कृपितः प्रहसन्निव ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9298193494388255,
+        "minimumContentConfidenceScore": 0.7350152751165344,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 393,
+      "bottomRightX": 717,
+      "bottomRightY": 462,
+      "content": "Kapota, the superior most of the sages having arrived there approached Tārāvatī and spoke to her in anger, ridiculing her. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997228295050633,
+        "minimumContentConfidenceScore": 0.9978840637740538,
+        "blockTypeConfidenceScore": 0.999977350747961
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 457,
+      "bottomRightX": 670,
+      "bottomRightY": 481,
+      "content": "कामार्थं प्रार्थिता पूर्वं त्वं मया छद्मना त्वया।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9365690071457381,
+        "minimumContentConfidenceScore": 0.7520619823891295,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 480,
+      "bottomRightX": 692,
+      "bottomRightY": 505,
+      "content": "वञ्चितोऽस्मि दुराषर्षं धलं तस्य समाप्नुहि ॥१७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8973240019535927,
+        "minimumContentConfidenceScore": 0.5737915734152341,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 506,
+      "bottomRightX": 721,
+      "bottomRightY": 572,
+      "content": "\"In the past I sought you for sexual intercourse, but you had deceived me by a mean trick. O vile woman! now reap the consequence of that deception. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998784115749758,
+        "minimumContentConfidenceScore": 0.9986399408620936,
+        "blockTypeConfidenceScore": 0.9999532721416701
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 571,
+      "bottomRightX": 653,
+      "bottomRightY": 597,
+      "content": "ममापि पुरतः पापे त्वं सतीति विकल्पसे।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9855246011152872,
+        "minimumContentConfidenceScore": 0.9336727182511609,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 596,
+      "bottomRightX": 695,
+      "bottomRightY": 623,
+      "content": "सतीत्वभ्रंशकं मां त्वं नैव कामितवत्यसि ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9619048437020484,
+        "minimumContentConfidenceScore": 0.8715573795404155,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 623,
+      "bottomRightX": 725,
+      "bottomRightY": 716,
+      "content": "O sinful woman! do you dare to boast your chastity even before me? You had regarded me as one who would defile your chastity, and it was why you did not desire me sexually. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999250844353356,
+        "minimumContentConfidenceScore": 0.9984785019612578,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 465,
+      "topLeftY": 714,
+      "bottomRightX": 682,
+      "bottomRightY": 742,
+      "content": "तस्माद् वीभत्सवेदस्त्वां कपाली पलितो रहः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8803837648870537,
+        "minimumContentConfidenceScore": 0.6551036877418688,
+        "blockTypeConfidenceScore": 0.9999896288992495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 742,
+      "bottomRightX": 689,
+      "bottomRightY": 769,
+      "content": "विष्णो धनहीनश्च कामयिष्यति वै हठात् ॥१९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9334659734505353,
+        "minimumContentConfidenceScore": 0.7299865677017067,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 768,
+      "bottomRightX": 728,
+      "bottomRightY": 837,
+      "content": "Therefore a Kapālī (wearer of human skull), hideous and ugly, poor and old with grey hair shall suddenly rape you in a secret place. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977137038175385,
+        "minimumContentConfidenceScore": 0.9487201663869981,
+        "blockTypeConfidenceScore": 0.9997946445681429
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 838,
+      "bottomRightX": 664,
+      "bottomRightY": 866,
+      "content": "सद्योवातं पुत्रयुगं सथीकं वानराननम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8699278073162693,
+        "minimumContentConfidenceScore": 0.7000461546028292,
+        "blockTypeConfidenceScore": 0.9999755626925522
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 865,
+      "bottomRightX": 712,
+      "bottomRightY": 892,
+      "content": "भविष्यति च ते पापे त्वेकाब्दाभ्यन्तरेऽधुना ॥२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9889524385894077,
+        "minimumContentConfidenceScore": 0.9419531029510787,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 903,
+      "bottomRightX": 736,
+      "bottomRightY": 931,
+      "content": "1. कापोतः V. 2, सोऽहं न करोमि भवत्यपि M. 3. \"ज्वरः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.944575403836053,
+        "minimumContentConfidenceScore": 0.6783910741860975,
+        "blockTypeConfidenceScore": 0.9989957177002416
+      },
+      "type": "references"
+    }
+  ]
+}

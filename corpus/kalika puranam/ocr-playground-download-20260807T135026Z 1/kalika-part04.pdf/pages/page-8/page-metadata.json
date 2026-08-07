@@ -1,0 +1,639 @@
+{
+  "index": 7,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1023,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9490855109615414,
+    "minimumPageConfidenceScore": 0.1934372018027011
+  },
+  "blocks": [
+    {
+      "topLeftX": 34,
+      "topLeftY": 56,
+      "bottomRightX": 64,
+      "bottomRightY": 75,
+      "content": "186",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999363708324837,
+        "minimumContentConfidenceScore": 0.999363708324837,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 608,
+      "topLeftY": 41,
+      "bottomRightX": 710,
+      "bottomRightY": 63,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994033651976098,
+        "minimumContentConfidenceScore": 0.994033651976098,
+        "blockTypeConfidenceScore": 0.9999978542401274
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 156,
+      "topLeftY": 111,
+      "bottomRightX": 245,
+      "bottomRightY": 135,
+      "content": "# अनविशोध्यायः *",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6705896380436234,
+        "minimumContentConfidenceScore": 0.4917147642500849,
+        "blockTypeConfidenceScore": 0.5602946147747296
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 144,
+      "bottomRightX": 277,
+      "bottomRightY": 164,
+      "content": "# CHAPTER TWENTY-NINE",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9746994616520297,
+        "minimumContentConfidenceScore": 0.9241418055144026,
+        "blockTypeConfidenceScore": 0.9946772971821655
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 167,
+      "bottomRightX": 312,
+      "bottomRightY": 190,
+      "content": "(The Dialogue between Varāha and Sarabha)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847378886707974,
+        "minimumContentConfidenceScore": 0.9142424881107917,
+        "blockTypeConfidenceScore": 0.8589593320018568
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 215,
+      "bottomRightX": 230,
+      "bottomRightY": 240,
+      "content": "# ऋषयः ऊचुः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7585745369147832,
+        "minimumContentConfidenceScore": 0.3715157151667081,
+        "blockTypeConfidenceScore": 0.8171323510410649
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 242,
+      "bottomRightX": 299,
+      "bottomRightY": 268,
+      "content": "ये सृष्टाः शम्भुना पूर्वं भूतप्रामादचतुविधाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8445501539775645,
+        "minimumContentConfidenceScore": 0.6066714611524542,
+        "blockTypeConfidenceScore": 0.9952110421027215
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 268,
+      "bottomRightX": 314,
+      "bottomRightY": 295,
+      "content": "किमर्थं ते समुत्पन्नाः कथं वानेकरूपता¹ ॥ १ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9751186823976284,
+        "minimumContentConfidenceScore": 0.9040791802622702,
+        "blockTypeConfidenceScore": 0.9994463411343099
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 304,
+      "bottomRightX": 128,
+      "bottomRightY": 326,
+      "content": "# The sages said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993653221859549,
+        "minimumContentConfidenceScore": 0.9984987894978749,
+        "blockTypeConfidenceScore": 0.5301185694322251
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 328,
+      "bottomRightX": 359,
+      "bottomRightY": 402,
+      "content": "Śambhu created four different groups of bhūtas(creatures)\nin the past. Why they were born? Why they are of different\nphysiognomy? 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9708734905587929,
+        "minimumContentConfidenceScore": 0.561751409142923,
+        "blockTypeConfidenceScore": 0.9999675761227764
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 402,
+      "bottomRightX": 272,
+      "bottomRightY": 428,
+      "content": "शरीरमर्दं वाराहमर्दं दन्तावलं तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9542975862074234,
+        "minimumContentConfidenceScore": 0.8670817441850995,
+        "blockTypeConfidenceScore": 0.9960683799083101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 429,
+      "bottomRightX": 338,
+      "bottomRightY": 456,
+      "content": "सिंहव्याघ्रशरीराच्च केचित् केचिद्गणाधिपाः ॥ २ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9623063275670264,
+        "minimumContentConfidenceScore": 0.9012438083447172,
+        "blockTypeConfidenceScore": 0.9999903441405488
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 456,
+      "bottomRightX": 359,
+      "bottomRightY": 525,
+      "content": "Some of the leaders of gaṇa² (group of bhūtas) are with\nhalf the body of boar, while others with that of elephant, still\nothers with that of lion and tiger. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983462562211426,
+        "minimumContentConfidenceScore": 0.9546322166607906,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 525,
+      "bottomRightX": 315,
+      "bottomRightY": 552,
+      "content": "कथं ते वा गणाः³ क्रूराः किं भोगास्ते महौजसः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9310325365151648,
+        "minimumContentConfidenceScore": 0.7811247558675579,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 553,
+      "bottomRightX": 323,
+      "bottomRightY": 582,
+      "content": "एतत् सर्वं वयं⁴ श्रोतुमिच्छामो द्विजसत्तम ॥ ३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9423427022510057,
+        "minimumContentConfidenceScore": 0.7474139295561625,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 582,
+      "bottomRightX": 361,
+      "bottomRightY": 655,
+      "content": "O superior of twice-born ones! why the all powerful\ngaṇas are ferocious? What constitute their food? All these\nwe desire to hear. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742630451594689,
+        "minimumContentConfidenceScore": 0.5831308270027539,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 669,
+      "bottomRightX": 243,
+      "bottomRightY": 693,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977525746760104,
+        "minimumContentConfidenceScore": 0.9959299004209012,
+        "blockTypeConfidenceScore": 0.9998493421585343
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 697,
+      "bottomRightX": 293,
+      "bottomRightY": 726,
+      "content": "शृण्वन्तु मुनयः सर्वे यथा शम्भुगणाभवन्⁵ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.876708205868718,
+        "minimumContentConfidenceScore": 0.561206637303362,
+        "blockTypeConfidenceScore": 0.9998060840910962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 726,
+      "bottomRightX": 318,
+      "bottomRightY": 754,
+      "content": "यदर्थं ते समुत्पन्ना यस्मात्ते नकरूपिणः ॥ ४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.977950036693143,
+        "minimumContentConfidenceScore": 0.8829826633669916,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 764,
+      "bottomRightX": 122,
+      "bottomRightY": 787,
+      "content": "# *विशोध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9163390992402755,
+        "minimumContentConfidenceScore": 0.7801645373134984,
+        "blockTypeConfidenceScore": 0.6734332678438317
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 794,
+      "bottomRightX": 134,
+      "bottomRightY": 815,
+      "content": "1. वाकेनरूपता M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.935695935917621,
+        "minimumContentConfidenceScore": 0.8083009331583157,
+        "blockTypeConfidenceScore": 0.7748183339569323
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 819,
+      "bottomRightX": 367,
+      "bottomRightY": 891,
+      "content": "2. gaṇa= a certain troops of demi-gods, the attendants\nof Śiva. Originally the chief of the troop was called gaṇeśa,\nwho, later on became the deity, Gaṇeśa.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936056162184796,
+        "minimumContentConfidenceScore": 0.9268682065708004,
+        "blockTypeConfidenceScore": 0.8353586424722859
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 896,
+      "bottomRightX": 103,
+      "bottomRightY": 915,
+      "content": "3. सदा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986141711058408,
+        "minimumContentConfidenceScore": 0.9960687347386936,
+        "blockTypeConfidenceScore": 0.9998276530782524
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 922,
+      "bottomRightX": 105,
+      "bottomRightY": 942,
+      "content": "4. स्वयं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9241492699427639,
+        "minimumContentConfidenceScore": 0.7726589788019889,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 949,
+      "bottomRightX": 148,
+      "bottomRightY": 973,
+      "content": "5. ...गणा जाताः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9502776996243566,
+        "minimumContentConfidenceScore": 0.9189587275054472,
+        "blockTypeConfidenceScore": 0.9998553008697935
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 394,
+      "topLeftY": 99,
+      "bottomRightX": 486,
+      "bottomRightY": 119,
+      "content": "# Mārkaṇḍeya said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9896937173256107,
+        "minimumContentConfidenceScore": 0.9752360181570963,
+        "blockTypeConfidenceScore": 0.9997593743577031
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 394,
+      "topLeftY": 117,
+      "bottomRightX": 703,
+      "bottomRightY": 183,
+      "content": "O sages! the purpose for which the gaṇas of Śambhu\nwere born and the reasons for their possessing different types\nof bodies—hear all these. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971913315893283,
+        "minimumContentConfidenceScore": 0.9465677100148845,
+        "blockTypeConfidenceScore": 0.9997917847333165
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 183,
+      "bottomRightX": 621,
+      "bottomRightY": 210,
+      "content": "एतद्भः¹ परमं गृह्णामिदं धर्मार्थकामदम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8770187050970446,
+        "minimumContentConfidenceScore": 0.6130452421299408,
+        "blockTypeConfidenceScore": 0.999717315487543
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 209,
+      "bottomRightX": 649,
+      "bottomRightY": 236,
+      "content": "एतद् हि¹ परमं तेजः सततं परमं तपः ॥ ५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.971336958718581,
+        "minimumContentConfidenceScore": 0.8148780725597441,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 233,
+      "bottomRightX": 706,
+      "bottomRightY": 303,
+      "content": "This is the most secret one, this fulfills the urge for law\nof duty, gives wealth, and satisfies lustful desires; this is\nstrength itself, and is also superior austerity. 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997641150695062,
+        "minimumContentConfidenceScore": 0.9967981901066032,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 303,
+      "bottomRightX": 630,
+      "bottomRightY": 330,
+      "content": "इदं श्रुत्वा महारूप्यानं परत्रेह न सीदति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.911908346576209,
+        "minimumContentConfidenceScore": 0.55309260579905,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 330,
+      "bottomRightX": 665,
+      "bottomRightY": 356,
+      "content": "यशस्वं¹ धर्म्यमायुष्यं तुष्टिपुष्टिप्रदं परम् ॥ ६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9336455360338729,
+        "minimumContentConfidenceScore": 0.6279018015785984,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 356,
+      "bottomRightX": 707,
+      "bottomRightY": 426,
+      "content": "This narrative is virtuous, it gives longevity, satisfaction\nand nourishment, after hearing this nobody suffers in this and\nthe other worlds. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974992753757834,
+        "minimumContentConfidenceScore": 0.9451093798757908,
+        "blockTypeConfidenceScore": 0.9999822381318528
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 426,
+      "bottomRightX": 639,
+      "bottomRightY": 452,
+      "content": "आदिसर्गेऽथ वाराहे सम्पूर्णं मुनिसत्तमाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9650930289406773,
+        "minimumContentConfidenceScore": 0.8723457607139103,
+        "blockTypeConfidenceScore": 0.9984841709598419
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 452,
+      "bottomRightX": 664,
+      "bottomRightY": 477,
+      "content": "शंकरः ग्राह सर्वेशं वराहं जगतां पतिम् ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9321105802898396,
+        "minimumContentConfidenceScore": 0.5398901572470596,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 477,
+      "bottomRightX": 710,
+      "bottomRightY": 543,
+      "content": "O superior most ones of the sages! the first creation hav-\ning been over Śaṅkara spoke to Varāha, the Lord of all, and\nthe Master of the world. 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9866520576479976,
+        "minimumContentConfidenceScore": 0.6200882700240055,
+        "blockTypeConfidenceScore": 0.9999606624830781
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 525,
+      "topLeftY": 544,
+      "bottomRightX": 590,
+      "bottomRightY": 568,
+      "content": "# ईश्वर उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9896611292436465,
+        "minimumContentConfidenceScore": 0.9708705446276676,
+        "blockTypeConfidenceScore": 0.9999436171854098
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 570,
+      "bottomRightX": 636,
+      "bottomRightY": 597,
+      "content": "यदर्थं भवता रूपं वाराहं कल्पितं विभो ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9933827530869903,
+        "minimumContentConfidenceScore": 0.9791217037666237,
+        "blockTypeConfidenceScore": 0.9999759203026506
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 597,
+      "bottomRightX": 685,
+      "bottomRightY": 626,
+      "content": "तत्ते पूर्णं कृतं पृथ्वी यथावत् स्थापिता त्वया ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742186508340694,
+        "minimumContentConfidenceScore": 0.858795595920642,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 633,
+      "bottomRightX": 463,
+      "bottomRightY": 652,
+      "content": "# Īśvara said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9587639330355845,
+        "minimumContentConfidenceScore": 0.876421571511553,
+        "blockTypeConfidenceScore": 0.9999604240811819
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 652,
+      "bottomRightX": 716,
+      "bottomRightY": 722,
+      "content": "O Lord! the purpose for which you assumed the body of\na boar, that had been achieved, you had duly restored the\nearth (to its former position). 8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986052250514537,
+        "minimumContentConfidenceScore": 0.9818189385876704,
+        "blockTypeConfidenceScore": 0.9997376891930273
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 722,
+      "bottomRightX": 661,
+      "bottomRightY": 748,
+      "content": "सागराणां च संस्थानं नदीनां च तथा क्षितेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.949280022830872,
+        "minimumContentConfidenceScore": 0.7601914229782306,
+        "blockTypeConfidenceScore": 0.9997289915340261
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 748,
+      "bottomRightX": 680,
+      "bottomRightY": 778,
+      "content": "सृष्टिर्बहाकृता चापि संजाता त्वत्प्रसादतः ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9450875748173655,
+        "minimumContentConfidenceScore": 0.6592696273832959,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 775,
+      "bottomRightX": 718,
+      "bottomRightY": 845,
+      "content": "By your grace the oceans and the rivers had been restored\nto their original form, the creation of earth by Brahmā was\nalso came into being. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999452107791456,
+        "minimumContentConfidenceScore": 0.99108056181427,
+        "blockTypeConfidenceScore": 0.9999353927404022
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 861,
+      "bottomRightX": 467,
+      "bottomRightY": 885,
+      "content": "1. एतन्तु M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989340757857858,
+        "minimumContentConfidenceScore": 0.9681221829636192,
+        "blockTypeConfidenceScore": 0.9902676779318522
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 886,
+      "bottomRightX": 467,
+      "bottomRightY": 910,
+      "content": "2. एतद् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.815877387323532,
+        "minimumContentConfidenceScore": 0.72080550031491,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 917,
+      "bottomRightX": 470,
+      "bottomRightY": 940,
+      "content": "3. सन्ध्यम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.767973557337235,
+        "minimumContentConfidenceScore": 0.30526875789285574,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 941,
+      "bottomRightX": 473,
+      "bottomRightY": 964,
+      "content": "4. वावानं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8385959572959524,
+        "minimumContentConfidenceScore": 0.516036748966852,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "list"
+    }
+  ]
+}

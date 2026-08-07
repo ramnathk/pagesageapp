@@ -1,0 +1,107 @@
+{
+  "index": 0,
+  "dimensions": {
+    "dpi": 115,
+    "height": 1017,
+    "width": 763
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9294583247108701,
+    "minimumPageConfidenceScore": 0.17610692542915557
+  },
+  "blocks": [
+    {
+      "topLeftX": 66,
+      "topLeftY": 29,
+      "bottomRightX": 165,
+      "bottomRightY": 158,
+      "content": "16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6424200539290291,
+        "minimumContentConfidenceScore": 0.6424200539290291,
+        "blockTypeConfidenceScore": 0.43283341678250153
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 343,
+      "topLeftY": 80,
+      "bottomRightX": 483,
+      "bottomRightY": 171,
+      "content": "# THE",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983619386825087,
+        "minimumContentConfidenceScore": 0.9971990580965346,
+        "blockTypeConfidenceScore": 0.9523605591792347
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 175,
+      "bottomRightX": 687,
+      "bottomRightY": 274,
+      "content": "# KALIKAPURANA",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.976066246664641,
+        "minimumContentConfidenceScore": 0.9579121309160517,
+        "blockTypeConfidenceScore": 0.9999238310680846
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 154,
+      "topLeftY": 297,
+      "bottomRightX": 690,
+      "bottomRightY": 389,
+      "content": "(TEXT, INTRODUCTION & ENGLISH\nTRANS. WITH SHLOKA INDEX)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9403856363907273,
+        "minimumContentConfidenceScore": 0.48028141794136864,
+        "blockTypeConfidenceScore": 0.9046376390099624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 245,
+      "topLeftY": 407,
+      "bottomRightX": 603,
+      "bottomRightY": 466,
+      "content": "PROF. B.N. SHASTRI",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901817811037814,
+        "minimumContentConfidenceScore": 0.9758324683577162,
+        "blockTypeConfidenceScore": 0.9997952403759754
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 811,
+      "bottomRightX": 456,
+      "bottomRightY": 898,
+      "content": "![img-0.jpeg](img-0.jpeg)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.8276112488329672
+      },
+      "type": "image",
+      "imageId": "img-0.jpeg"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 903,
+      "bottomRightX": 588,
+      "bottomRightY": 939,
+      "content": "THE PUBLISHERS",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5701526882670289,
+        "minimumContentConfidenceScore": 0.18075305745041675,
+        "blockTypeConfidenceScore": 0.5295170412363702
+      },
+      "type": "text"
+    }
+  ]
+}

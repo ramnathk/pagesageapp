@@ -1,0 +1,405 @@
+{
+  "index": 65,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 786
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9582010759479842,
+    "minimumPageConfidenceScore": 0.19821498051431696
+  },
+  "blocks": [
+    {
+      "topLeftX": 29,
+      "topLeftY": 46,
+      "bottomRightX": 122,
+      "bottomRightY": 66,
+      "content": "Chapter Ten",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999494597297602,
+        "minimumContentConfidenceScore": 0.9999057143427474,
+        "blockTypeConfidenceScore": 0.9998431228652608
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 680,
+      "topLeftY": 52,
+      "bottomRightX": 701,
+      "bottomRightY": 71,
+      "content": "51",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998042966492776,
+        "minimumContentConfidenceScore": 0.9998042966492776,
+        "blockTypeConfidenceScore": 0.9999997799213883
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 100,
+      "bottomRightX": 304,
+      "bottomRightY": 151,
+      "content": "स्वस्य भावान् समादाय शृङ्गाराख्यो रसस्तदा ।\nतयोविवेश विप्रेन्द्राः कलहो वा यथोचितम् ॥ १७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9409764978834516,
+        "minimumContentConfidenceScore": 0.7211804703328152,
+        "blockTypeConfidenceScore": 0.9993959739966086
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 37,
+      "topLeftY": 152,
+      "bottomRightX": 348,
+      "bottomRightY": 241,
+      "content": "O superior most of *vipras* I then the *rasa*, named *śṛṅgāra* (love sentiment) being fully developed with its own transient sentiments and also love quarrel as are worthy on the occasion entered into their minds. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903494410841999,
+        "minimumContentConfidenceScore": 0.8377546432209093,
+        "blockTypeConfidenceScore": 0.9989365931067128
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 247,
+      "bottomRightX": 311,
+      "bottomRightY": 298,
+      "content": "हरस्य पुरतो रेजे स्निग्धभिन्नाञ्जनप्रभा ।\nचन्द्राभ्यासेऽह्यलेखेव$^{१}$ स्फटिकोज्ज्वलवर्ध्मणः ॥ १८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9512533594449835,
+        "minimumContentConfidenceScore": 0.766070895417621,
+        "blockTypeConfidenceScore": 0.9998785404885726
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 37,
+      "topLeftY": 300,
+      "bottomRightX": 348,
+      "bottomRightY": 364,
+      "content": "Dākṣyāṇī of the smooth complexion of black collyrium shone in front of Hara of bright gem complexion, like the black line of the moon. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944337015925423,
+        "minimumContentConfidenceScore": 0.876121373803491,
+        "blockTypeConfidenceScore": 0.9999738938465109
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 367,
+      "bottomRightX": 290,
+      "bottomRightY": 416,
+      "content": "अथ सा तमुवाचेदं हरं दाक्षायणी मुहुः ।\nपितुमं गोचरीकृत्य मां गृह्णीध्व जगत्पते ॥ १९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9514081592806376,
+        "minimumContentConfidenceScore": 0.6605445453705624,
+        "blockTypeConfidenceScore": 0.9999828341569776
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 37,
+      "topLeftY": 416,
+      "bottomRightX": 348,
+      "bottomRightY": 480,
+      "content": "Then Dākṣāyaṇī said to Hara : \"O lord of the world I please take me as your wife with the consent of my father.\" This she kept on repeating. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9642058746558765,
+        "minimumContentConfidenceScore": 0.5617714323296998,
+        "blockTypeConfidenceScore": 0.9999853374722015
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 482,
+      "bottomRightX": 297,
+      "bottomRightY": 532,
+      "content": "एवं स्मितं वचो देवी यदोवाच सती तदा ।\nमम भार्या भवेत्युचे पुनः कामेन मोहितः ॥ २० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9732222105502709,
+        "minimumContentConfidenceScore": 0.7417487120622009,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 37,
+      "topLeftY": 537,
+      "bottomRightX": 348,
+      "bottomRightY": 584,
+      "content": "While Satī was thus speaking smilingly Sambhu under the spell of Kāma uttered again, \"be my wife.\" 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9725073684057703,
+        "minimumContentConfidenceScore": 0.7542891283775555,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 584,
+      "bottomRightX": 319,
+      "bottomRightY": 637,
+      "content": "अथैतद्वीक्ष्य मदनः सरतिः ससखो मुदा ।\nयुक्तो बभूव शश्वच्च आत्मानञ्चाभ्यनन्दयन् ॥ २१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9290231220389602,
+        "minimumContentConfidenceScore": 0.7124279888639228,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 37,
+      "topLeftY": 637,
+      "bottomRightX": 348,
+      "bottomRightY": 726,
+      "content": "Madana, in the company of his wife Rati and friend Vasanta, observing this state of affairs considered himself lucky and kept himself constantly busy for getting control over Sambhu. 21",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974729041828263,
+        "minimumContentConfidenceScore": 0.9424596316757572,
+        "blockTypeConfidenceScore": 0.9999890328655274
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 727,
+      "bottomRightX": 287,
+      "bottomRightY": 778,
+      "content": "अथ दाक्षायणी शम्भुं समाहवास्य द्विजोत्तमाः ।\nजगाम मातुरभ्यासं हर्षमोहसमन्विता ॥ २२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9784192746721165,
+        "minimumContentConfidenceScore": 0.7915167277155716,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 37,
+      "topLeftY": 778,
+      "bottomRightX": 348,
+      "bottomRightY": 823,
+      "content": "Thereafter Dākṣāyaṇī assured Sambhu and proceeded to her mother in a mood of delight and enchantment. 22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997914294888576,
+        "minimumContentConfidenceScore": 0.9990401763086901,
+        "blockTypeConfidenceScore": 0.9999927282861518
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 824,
+      "bottomRightX": 315,
+      "bottomRightY": 877,
+      "content": "हरोऽपि हिमवत्प्रस्थं प्रविश्य च निजाश्रमम् ।\nदाक्षायणी विप्रलब्धदुःखाद्$^{२}$ ध्यानपरोऽभवत् ॥ २३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9761721570591437,
+        "minimumContentConfidenceScore": 0.9034287110777341,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 383,
+      "topLeftY": 107,
+      "bottomRightX": 703,
+      "bottomRightY": 168,
+      "content": "Hara on his part returned to his hermitage situated in the slopes of the Himālayas ; there he felt the pang of separation from Dākṣāyaṇī and sat on meditation. 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838395176475069,
+        "minimumContentConfidenceScore": 0.7515464386565662,
+        "blockTypeConfidenceScore": 0.9997445997380877
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 174,
+      "bottomRightX": 640,
+      "bottomRightY": 224,
+      "content": "विप्रलब्धोऽपि भूतेशो ब्रह्मवाक्यमथास्मरत् ।\nजायापरिग्रहस्यार्थं यदुक्तं पश्योनिना ॥ २४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9691676893419188,
+        "minimumContentConfidenceScore": 0.7944582400753537,
+        "blockTypeConfidenceScore": 0.9999613776818321
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 383,
+      "topLeftY": 234,
+      "bottomRightX": 704,
+      "bottomRightY": 321,
+      "content": "Though Hara did suffer from the separation of Dākṣāyaṇī to a great extent, he recollected the words regarding taking a wife, what were spoken by lotus-born one (Brahmā). 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987981826818704,
+        "minimumContentConfidenceScore": 0.9695124854020617,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 334,
+      "bottomRightX": 646,
+      "bottomRightY": 382,
+      "content": "स्मृत्यैव ब्रह्मवाक्यस्य पुरा विश्वासतः परम् ।\nचिन्तयामास मनसा ब्रह्माणं वृषभध्वजः ॥ २५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9811106568995313,
+        "minimumContentConfidenceScore": 0.8721463563145737,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 383,
+      "topLeftY": 388,
+      "bottomRightX": 703,
+      "bottomRightY": 431,
+      "content": "Recollecting those words of Brahmā what were spoken in confidence, he started thinking of Brahmā. 25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997189642077187,
+        "minimumContentConfidenceScore": 0.9971454797038299,
+        "blockTypeConfidenceScore": 0.9999687681413515
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 443,
+      "bottomRightX": 646,
+      "bottomRightY": 493,
+      "content": "अथ संचिन्त्यमानोऽसौ परमेष्ठी त्रिशूलिनः ।\nपुरस्तात् प्राविशत्तूर्णमिष्टसिद्धिप्रचोदितः ॥ २६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9794829602633072,
+        "minimumContentConfidenceScore": 0.9113904124013646,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 383,
+      "topLeftY": 499,
+      "bottomRightX": 706,
+      "bottomRightY": 567,
+      "content": "No sooner had the holder of trident (Śiva) thought about Brahmā, than he (Brahmā), being delighted on seeing his purpose achieved appeared before him. 26",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993238563173757,
+        "minimumContentConfidenceScore": 0.9882389709671519,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 575,
+      "bottomRightX": 651,
+      "bottomRightY": 626,
+      "content": "यत्रायं हिमवत्प्रस्थे विप्रलब्धो हरः स्थितः ।\nसावित्री सहितो ब्रह्मा तत्रैव समुपस्थितः ॥ २७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914045474025951,
+        "minimumContentConfidenceScore": 0.9295836788409892,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 383,
+      "topLeftY": 637,
+      "bottomRightX": 706,
+      "bottomRightY": 701,
+      "content": "Brahmā, with his consort Sāvitri, arrived at that place in the slope of the Himālayas where Hara, the forlorn was residing. 27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932824534751604,
+        "minimumContentConfidenceScore": 0.8585483988537951,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 713,
+      "bottomRightX": 654,
+      "bottomRightY": 763,
+      "content": "अथ तं वीक्ष्य धातारं सावित्रीसहितं हरः ।\nसोत्सुको विप्रलब्धश्च सत्यर्थं तमुवाच ह ॥ २८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.946273778186725,
+        "minimumContentConfidenceScore": 0.6616020712607052,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 383,
+      "topLeftY": 776,
+      "bottomRightX": 707,
+      "bottomRightY": 839,
+      "content": "Then Hara, the forlorn, on account of his separation from Satī, seeing Brahmā in the company of Sāvitri became eager (for a wife) and thus spoke to him. 28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984419257234767,
+        "minimumContentConfidenceScore": 0.958984992992359,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 511,
+      "topLeftY": 854,
+      "bottomRightX": 578,
+      "bottomRightY": 878,
+      "content": "### ईश्वर उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9365438733154902,
+        "minimumContentConfidenceScore": 0.8390253657784315,
+        "blockTypeConfidenceScore": 0.9626228096682337
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 887,
+      "bottomRightX": 657,
+      "bottomRightY": 938,
+      "content": "ब्रह्मन् विश्वार्थतो दारपरिग्रहकृतो च यत\nत्वमात्य तत्सार्थमिव प्रतिभाति ममाधुना ॥ २९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9322483280100322,
+        "minimumContentConfidenceScore": 0.6731026994794997,
+        "blockTypeConfidenceScore": 0.9994857572804466
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 31,
+      "topLeftY": 901,
+      "bottomRightX": 150,
+      "bottomRightY": 923,
+      "content": "1. चन्द्राभ्यासे ब्रह्मलेखेव M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8337648824599253,
+        "minimumContentConfidenceScore": 0.5732488505750306,
+        "blockTypeConfidenceScore": 0.8807237998690497
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 31,
+      "topLeftY": 926,
+      "bottomRightX": 110,
+      "bottomRightY": 946,
+      "content": "2. विप्रलब्ध M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980828520351764,
+        "minimumContentConfidenceScore": 0.996040881706282,
+        "blockTypeConfidenceScore": 0.999914891812595
+      },
+      "type": "references"
+    }
+  ]
+}

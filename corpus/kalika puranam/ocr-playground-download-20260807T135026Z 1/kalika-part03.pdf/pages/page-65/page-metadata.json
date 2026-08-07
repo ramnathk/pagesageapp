@@ -1,0 +1,483 @@
+{
+  "index": 64,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1024,
+    "width": 780
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.959764701101414,
+    "minimumPageConfidenceScore": 0.27489440246963875
+  },
+  "blocks": [
+    {
+      "topLeftX": 33,
+      "topLeftY": 50,
+      "bottomRightX": 187,
+      "bottomRightY": 72,
+      "content": "Chapter Twenty Two",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999360297650387,
+        "minimumContentConfidenceScore": 0.9999073829640566,
+        "blockTypeConfidenceScore": 0.9972579408200913
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 677,
+      "topLeftY": 47,
+      "bottomRightX": 704,
+      "bottomRightY": 65,
+      "content": "147",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999901057270286,
+        "minimumContentConfidenceScore": 0.9999901057270286,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 92,
+      "bottomRightX": 292,
+      "bottomRightY": 122,
+      "content": "यच्छेयभागस्तस्यास्तु अहोरात्रान्तमध्यगा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8328655636436681,
+        "minimumContentConfidenceScore": 0.7489869335887843,
+        "blockTypeConfidenceScore": 0.9994689663401527
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 122,
+      "bottomRightX": 336,
+      "bottomRightY": 151,
+      "content": "सा सायमभवत् सन्ध्या पितृश्रीतिप्रदा सदा ॥ १०६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9664388247441978,
+        "minimumContentConfidenceScore": 0.885084378220545,
+        "blockTypeConfidenceScore": 0.9999328896775282
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 151,
+      "bottomRightX": 357,
+      "bottomRightY": 217,
+      "content": "The lower part of her body is called twilight (sāyaṃ-sandhyā), the middle point of day and night, which is always the source of joy for the pīṭṭs. 109",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9851856116813112,
+        "minimumContentConfidenceScore": 0.6512444192156452,
+        "blockTypeConfidenceScore": 0.9999862911193472
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 219,
+      "bottomRightX": 269,
+      "bottomRightY": 246,
+      "content": "सूर्योदयात्तु प्रथमं यदा स्यादरुणोदयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9361055594573002,
+        "minimumContentConfidenceScore": 0.8048661392142412,
+        "blockTypeConfidenceScore": 0.9996168889688386
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 246,
+      "bottomRightX": 338,
+      "bottomRightY": 276,
+      "content": "प्रातःसन्ध्या तदोदेति देवानां प्रीतिकारिणी ॥ ११० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9953437054268343,
+        "minimumContentConfidenceScore": 0.9853601244092907,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 275,
+      "bottomRightX": 354,
+      "bottomRightY": 323,
+      "content": "Before sunrise when Aruṇa makes his appearance, then morning twilight takes place, which brings joy to the gods. 110",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9926991076593003,
+        "minimumContentConfidenceScore": 0.8624000721274341,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 322,
+      "bottomRightX": 280,
+      "bottomRightY": 346,
+      "content": "अस्तं गते ततः सूर्यं शोणपथनिभा सदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9798786545493227,
+        "minimumContentConfidenceScore": 0.9282784105901865,
+        "blockTypeConfidenceScore": 0.9999829533624089
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 346,
+      "bottomRightX": 332,
+      "bottomRightY": 375,
+      "content": "उदेति सायंसन्ध्यापि पितॄणां मोदकारिणी ॥ १११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931593311872957,
+        "minimumContentConfidenceScore": 0.9675442845396901,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 375,
+      "bottomRightX": 355,
+      "bottomRightY": 436,
+      "content": "The sun having set, the evening twilight (sāyaṃ-sandhyā) of the hue of red-lotus appears, which delights the pīṭṭs (ancestors). 111",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995783711990069,
+        "minimumContentConfidenceScore": 0.9934850552756233,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 437,
+      "bottomRightX": 305,
+      "bottomRightY": 463,
+      "content": "तस्याः प्राणास्तु मनसा विष्णुणा प्रभविष्णुणा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951428311045771,
+        "minimumContentConfidenceScore": 0.9808698921011425,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 462,
+      "bottomRightX": 320,
+      "bottomRightY": 489,
+      "content": "दिव्येन तु शरीरेण चक्रिरेऽथ शरीरिणः ॥ ११२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9571936371062306,
+        "minimumContentConfidenceScore": 0.7434354077026725,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 489,
+      "bottomRightX": 355,
+      "bottomRightY": 533,
+      "content": "Then omnipotent Viṣṇu by infusing her soul into a divine body after associating it with mind, turned her corporeal. 112",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974955943081412,
+        "minimumContentConfidenceScore": 0.9525654698506429,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 531,
+      "bottomRightX": 287,
+      "bottomRightY": 559,
+      "content": "मुनेयंज्ञावसाने तु सम्प्राप्ते मुनिना तु सा¹ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.921916078023391,
+        "minimumContentConfidenceScore": 0.6644815511152202,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 558,
+      "bottomRightX": 349,
+      "bottomRightY": 586,
+      "content": "प्राप्ता पुत्री वल्लिमध्ये तप्तकाञ्चन सन्निभा² ॥ ११३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9456733905156105,
+        "minimumContentConfidenceScore": 0.7518296270557142,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 587,
+      "bottomRightX": 357,
+      "bottomRightY": 655,
+      "content": "The sacrifice of the sage having come to an end, the sage (Medhātithi) got that daughter of his in the midst of the fire, who had shown like a piece of burning gold. 113",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989540829208065,
+        "minimumContentConfidenceScore": 0.966070725661441,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 654,
+      "bottomRightX": 275,
+      "bottomRightY": 681,
+      "content": "तां जग्राह तदा पुत्रीं मुनिरामोदसंयुतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9009441288763959,
+        "minimumContentConfidenceScore": 0.5729912424968329,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 680,
+      "bottomRightX": 326,
+      "bottomRightY": 708,
+      "content": "यज्ञार्थतोयैः संस्ताप्य निजक्रोडे कृपायुतः ॥ ११४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9295460236870002,
+        "minimumContentConfidenceScore": 0.8145663573957792,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 710,
+      "bottomRightX": 357,
+      "bottomRightY": 774,
+      "content": "The sage in his joy picked up the girl and took her in his lap after washing her with the water brought for the sacrifice. 114",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999469489776156,
+        "minimumContentConfidenceScore": 0.9990705553887347,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 776,
+      "bottomRightX": 297,
+      "bottomRightY": 805,
+      "content": "अरुन्धतीति तस्यास्तु नाम चक्रे महामुनिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9816177258040533,
+        "minimumContentConfidenceScore": 0.9230797562163661,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 803,
+      "bottomRightX": 320,
+      "bottomRightY": 830,
+      "content": "शिष्यैः परिवृतस्तत्र महामोदमवाप च ॥ ११५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9799005116857068,
+        "minimumContentConfidenceScore": 0.9486327714932832,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 833,
+      "bottomRightX": 359,
+      "bottomRightY": 880,
+      "content": "The sage being surrounded by his disciples called her by the name Arundhattl in a highly joyous mood. 115",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944434429673874,
+        "minimumContentConfidenceScore": 0.8946576205414718,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 895,
+      "bottomRightX": 137,
+      "bottomRightY": 919,
+      "content": "1. मुनिसत्रमा: M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.931067531099871,
+        "minimumContentConfidenceScore": 0.7938264305710306,
+        "blockTypeConfidenceScore": 0.9294717450439467
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 921,
+      "bottomRightX": 169,
+      "bottomRightY": 945,
+      "content": "2. तप्तकाञ्चनसत्रमा V.B.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9869919134227034,
+        "minimumContentConfidenceScore": 0.9614132432041309,
+        "blockTypeConfidenceScore": 0.9999160837028892
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 86,
+      "bottomRightX": 631,
+      "bottomRightY": 112,
+      "content": "न रुणद्धि यतो धर्म सा केनापि भ कारणात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8571062580758596,
+        "minimumContentConfidenceScore": 0.5102531600123462,
+        "blockTypeConfidenceScore": 0.999712907280604
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 114,
+      "bottomRightX": 671,
+      "bottomRightY": 138,
+      "content": "अतस्त्रिलोकविदितं नाम सा प्राप सान्वयम् ॥ ११६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862812368624356,
+        "minimumContentConfidenceScore": 0.9477485593502628,
+        "blockTypeConfidenceScore": 0.9999871255623688
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 146,
+      "bottomRightX": 690,
+      "bottomRightY": 212,
+      "content": "\"On no account she prevents the virtue (dharma) hence, she was given a meaningful name (Arundhattl)¹, renowned in the three worlds\". 116",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932095601079308,
+        "minimumContentConfidenceScore": 0.8556536747157681,
+        "blockTypeConfidenceScore": 0.9992795416524239
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 470,
+      "topLeftY": 217,
+      "bottomRightX": 624,
+      "bottomRightY": 244,
+      "content": "यज्ञं समाप्य स मुनिः कृतकृत्यभाव-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.970121759988239,
+        "minimumContentConfidenceScore": 0.9167920379657312,
+        "blockTypeConfidenceScore": 0.999730421280595
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 244,
+      "bottomRightX": 625,
+      "bottomRightY": 268,
+      "content": "मासाद्य सम्पदयुतस्तनयाप्रलम्भात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8175758870528953,
+        "minimumContentConfidenceScore": 0.6269195415009566,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 268,
+      "bottomRightX": 618,
+      "bottomRightY": 293,
+      "content": "तस्मिन् निजाश्रमपदे सहशिष्यवर्ग-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8878246919244552,
+        "minimumContentConfidenceScore": 0.8110365209824932,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 293,
+      "bottomRightX": 654,
+      "bottomRightY": 317,
+      "content": "स्तामेव सन्ततमसौ दयते महर्षिः ॥ ११७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9754450167189309,
+        "minimumContentConfidenceScore": 0.9227104039755001,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 323,
+      "bottomRightX": 690,
+      "bottomRightY": 452,
+      "content": "Having performed the sacrifice the sage considered himself as one, who accomplished his business. He was extremely delightful on having a daughter, and he used to pass his times in a joyous mood, in the company of his disciples, devoting himself entirely in upbringing that girl in his own hermitage. 117",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998662121337596,
+        "minimumContentConfidenceScore": 0.9945688605740732,
+        "blockTypeConfidenceScore": 0.9999858142961154
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 465,
+      "bottomRightX": 657,
+      "bottomRightY": 490,
+      "content": "इति शोकाधिकापुराणे अरुन्धती-जन्मरूपने द्वाविशोध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8079728326409339,
+        "minimumContentConfidenceScore": 0.6964757658298216,
+        "blockTypeConfidenceScore": 0.9861523117265711
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 513,
+      "bottomRightX": 652,
+      "bottomRightY": 555,
+      "content": "Here ends the twenty-second chapter of the holy Kālikāpurāṇa, called the birth of Arundhattl.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996532052837467,
+        "minimumContentConfidenceScore": 0.9975914936111963,
+        "blockTypeConfidenceScore": 0.9659980216565006
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 893,
+      "bottomRightX": 687,
+      "bottomRightY": 937,
+      "content": "1. Arundhattl=the lady who does not obstruct or prevent; rudh means to obstruct or prevent.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961022330227937,
+        "minimumContentConfidenceScore": 0.9556744597666074,
+        "blockTypeConfidenceScore": 0.9759336019656406
+      },
+      "type": "references"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "index": 4,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1018,
+    "width": 747
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9611046689358702,
+    "minimumPageConfidenceScore": 0.15319797401384172
+  },
+  "blocks": [
+    {
+      "topLeftX": 54,
+      "topLeftY": 59,
+      "bottomRightX": 648,
+      "bottomRightY": 219,
+      "content": "# THE KĀLIKĀPURĀNĀ",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932732751794258,
+        "minimumContentConfidenceScore": 0.9800602279026629,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 234,
+      "bottomRightX": 625,
+      "bottomRightY": 296,
+      "content": "(TEXT, INTRODUCTION AND TRANSLATION IN ENGLISH VERSEVISE WITH SHLOKA INDEX)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993637356342049,
+        "minimumContentConfidenceScore": 0.9972911168503487,
+        "blockTypeConfidenceScore": 0.996818563446772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 378,
+      "bottomRightX": 474,
+      "bottomRightY": 400,
+      "content": "ENGLISH TRANSLATION BY",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999260770466175,
+        "minimumContentConfidenceScore": 0.9997935990388951,
+        "blockTypeConfidenceScore": 0.9999482658453687
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 238,
+      "topLeftY": 404,
+      "bottomRightX": 464,
+      "bottomRightY": 433,
+      "content": "Prof. B.N. Shastri",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999789784502386,
+        "minimumContentConfidenceScore": 0.9999590841367484,
+        "blockTypeConfidenceScore": 0.9998583994165924
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 302,
+      "topLeftY": 459,
+      "bottomRightX": 400,
+      "bottomRightY": 487,
+      "content": "Edited by",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999900462134133,
+        "minimumContentConfidenceScore": 0.9999805692637573,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 271,
+      "topLeftY": 489,
+      "bottomRightX": 431,
+      "bottomRightY": 515,
+      "content": "Surendra Pratap",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998784659981679,
+        "minimumContentConfidenceScore": 0.9997694317848508,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 552,
+      "bottomRightX": 630,
+      "bottomRightY": 573,
+      "content": "Ph.-0542-2420414",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999454642476026,
+        "minimumContentConfidenceScore": 0.999454642476026,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 325,
+      "topLeftY": 574,
+      "bottomRightX": 632,
+      "bottomRightY": 596,
+      "content": "CHAUKHAMBHA SANSKRIT BHAWAN",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9336873624610823,
+        "minimumContentConfidenceScore": 0.8013238929261128,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 597,
+      "bottomRightX": 559,
+      "bottomRightY": 612,
+      "content": "POST BOX No. 1160",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998929199897985,
+        "minimumContentConfidenceScore": 0.9997830618226049,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 354,
+      "topLeftY": 612,
+      "bottomRightX": 607,
+      "bottomRightY": 630,
+      "content": "OPP. CHITRA CINEMA, CHOWK",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993681808863635,
+        "minimumContentConfidenceScore": 0.9988511851735309,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 631,
+      "bottomRightX": 557,
+      "bottomRightY": 648,
+      "content": "VARANASI - 221001",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975303552225284,
+        "minimumContentConfidenceScore": 0.9928480589084555,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 311,
+      "topLeftY": 683,
+      "bottomRightX": 401,
+      "bottomRightY": 812,
+      "content": "![img-1.jpeg](img-1.jpeg)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.999663704522739
+      },
+      "type": "image",
+      "imageId": "img-1.jpeg"
+    },
+    {
+      "topLeftX": 199,
+      "topLeftY": 825,
+      "bottomRightX": 511,
+      "bottomRightY": 860,
+      "content": "NAG PUBLISHERS",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999929955190137,
+        "minimumContentConfidenceScore": 0.9998758841653117,
+        "blockTypeConfidenceScore": 0.9953489674105008
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 865,
+      "bottomRightX": 511,
+      "bottomRightY": 892,
+      "content": "11-A (U.A.), JAWAHAR NAGAR,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998566476806491,
+        "minimumContentConfidenceScore": 0.9996928119704089,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 250,
+      "topLeftY": 893,
+      "bottomRightX": 465,
+      "bottomRightY": 915,
+      "content": "Delhi – 110007 (INDIA)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9197170183613376,
+        "minimumContentConfidenceScore": 0.6788898364404851,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    }
+  ]
+}

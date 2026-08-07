@@ -1,0 +1,639 @@
+{
+  "index": 18,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 775
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.953263376057155,
+    "minimumPageConfidenceScore": 0.13125520075916086
+  },
+  "blocks": [
+    {
+      "topLeftX": 62,
+      "topLeftY": 48,
+      "bottomRightX": 174,
+      "bottomRightY": 70,
+      "content": "Chapter Thirty",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999635924652786,
+        "minimumContentConfidenceScore": 0.9999352910966497,
+        "blockTypeConfidenceScore": 0.9996709887845324
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 704,
+      "topLeftY": 55,
+      "bottomRightX": 731,
+      "bottomRightY": 74,
+      "content": "195",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999963045256735,
+        "minimumContentConfidenceScore": 0.9999963045256735,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 103,
+      "bottomRightX": 329,
+      "bottomRightY": 132,
+      "content": "विमुख वृक्षान् जन्तुं रच निपेतुरच पुनःपुनः।*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7549355680469286,
+        "minimumContentConfidenceScore": 0.5667114401708104,
+        "blockTypeConfidenceScore": 0.998067781888354
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 132,
+      "bottomRightX": 348,
+      "bottomRightY": 157,
+      "content": "केचितु पर्वताघातेनु स्यमाना महीतले ॥ ६० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8103318195048598,
+        "minimumContentConfidenceScore": 0.3839467874489134,
+        "blockTypeConfidenceScore": 0.9999332472523584
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 161,
+      "bottomRightX": 392,
+      "bottomRightY": 226,
+      "content": "Some of the mountains by falling on other mountains again and again destroyed many trees and killed animals, while others being struck by others fell on the ground as if dancing.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981225952929137,
+        "minimumContentConfidenceScore": 0.9456001443266913,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 375,
+      "topLeftY": 231,
+      "bottomRightX": 390,
+      "bottomRightY": 247,
+      "content": "60",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992622814716742,
+        "minimumContentConfidenceScore": 0.9992622814716742,
+        "blockTypeConfidenceScore": 0.8852391898928311
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 247,
+      "bottomRightX": 327,
+      "bottomRightY": 274,
+      "content": "यमञ्जुरचलाश्चापि व्रजन्तो बहुशः प्रजाः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9099815448420101,
+        "minimumContentConfidenceScore": 0.7451899776418556,
+        "blockTypeConfidenceScore": 0.9996671592717471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 274,
+      "bottomRightX": 324,
+      "bottomRightY": 297,
+      "content": "पर्वता समदृश्यन्त वातवेगेन भूतले ॥ ६१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9610168024624185,
+        "minimumContentConfidenceScore": 0.8521198714737025,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 299,
+      "bottomRightX": 390,
+      "bottomRightY": 383,
+      "content": "It was due to the high velocity of the storm, some of the mountains were broken, while some of them knocked one another, looked, as if they were flying and many people were killed under their weight.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901684769053242,
+        "minimumContentConfidenceScore": 0.6768477930571681,
+        "blockTypeConfidenceScore": 0.999979258013377
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 384,
+      "bottomRightX": 327,
+      "bottomRightY": 408,
+      "content": "संघट्टमानास्तेभ्योऽन्ये व्रजन्त इव तेऽचलाः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9416444890276108,
+        "minimumContentConfidenceScore": 0.8964108526777284,
+        "blockTypeConfidenceScore": 0.9997498422825116
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 409,
+      "bottomRightX": 360,
+      "bottomRightY": 434,
+      "content": "अम्भोनिधौ पतद्भिर्त्वाराहैः शरभेण च ॥ ६२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9116074075414682,
+        "minimumContentConfidenceScore": 0.5711086002400354,
+        "blockTypeConfidenceScore": 0.9999899865198352
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 435,
+      "bottomRightX": 319,
+      "bottomRightY": 460,
+      "content": "पर्वतैश्च महातुङ्गं रतिसप्तास्तोयराशयः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8812786754760319,
+        "minimumContentConfidenceScore": 0.8346823245083212,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 462,
+      "bottomRightX": 332,
+      "bottomRightY": 486,
+      "content": "तेषां प्रपातवेगेन क्षिप्तेषु जलराशिषु ॥ ६३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963360970213673,
+        "minimumContentConfidenceScore": 0.9855396597342756,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 487,
+      "bottomRightX": 330,
+      "bottomRightY": 511,
+      "content": "निस्तोया इव संजाताः क्षणं वै सर्वसागराः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9142895168485673,
+        "minimumContentConfidenceScore": 0.5388196915406432,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 512,
+      "bottomRightX": 341,
+      "bottomRightY": 536,
+      "content": "तैः सर्वैरुदकैः क्षिप्तैः पृथिवीतलमागतैः ॥ ६४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9328508627994433,
+        "minimumContentConfidenceScore": 0.7565870895105243,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 538,
+      "bottomRightX": 352,
+      "bottomRightY": 563,
+      "content": "उत्प्लाविताः प्रजाः सर्वाः क्षणाज्जग्मुः क्षयं ततः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9780209243828276,
+        "minimumContentConfidenceScore": 0.9479899785932282,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 565,
+      "bottomRightX": 358,
+      "bottomRightY": 589,
+      "content": "प्लवमानाः प्रजास्तोये भ्रियमाणाः समन्ततः ॥ ६५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9527229690258493,
+        "minimumContentConfidenceScore": 0.7270369916073628,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 594,
+      "bottomRightX": 389,
+      "bottomRightY": 766,
+      "content": "The water of the ocean had risen high by the violent impact of the plunging of the varāhas and śarabha and the high rise of mountains. The water of the ocean having been moved in all directions due to the impact of their plunge, the ocean, for the time being looked, as if they were without water. The water thus thrown out, covered the entire world, all the people were flooded, and they perished instantly. Everywhere the people were submerged and on the verge of being annihilated.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961139409823261,
+        "minimumContentConfidenceScore": 0.8402772934848325,
+        "blockTypeConfidenceScore": 0.9998875982730323
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 357,
+      "topLeftY": 767,
+      "bottomRightX": 388,
+      "bottomRightY": 785,
+      "content": "62-65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996238123045357,
+        "minimumContentConfidenceScore": 0.9996238123045357,
+        "blockTypeConfidenceScore": 0.9996525064919777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 800,
+      "bottomRightX": 237,
+      "bottomRightY": 825,
+      "content": "* निपेतुरच प्रपेतुरच पेतर्भजुस्तथापरे।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8081238225341467,
+        "minimumContentConfidenceScore": 0.5610204156986046,
+        "blockTypeConfidenceScore": 0.5829339601043305
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 827,
+      "bottomRightX": 392,
+      "bottomRightY": 852,
+      "content": "सावरे पतिताः केचिद् विरयो द्विजसत्तथाः ॥ अधिकः पाठः पाण्डुलिप्याम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9004256897279704,
+        "minimumContentConfidenceScore": 0.6843391609380605,
+        "blockTypeConfidenceScore": 0.9704115339203752
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 864,
+      "bottomRightX": 149,
+      "bottomRightY": 884,
+      "content": "१. क्षितितये M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9487206556433821,
+        "minimumContentConfidenceScore": 0.8643215350495089,
+        "blockTypeConfidenceScore": 0.9791227824050798
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 890,
+      "bottomRightX": 148,
+      "bottomRightY": 913,
+      "content": "२. वमजन्तुः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8477414573094985,
+        "minimumContentConfidenceScore": 0.5449577200246445,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 917,
+      "bottomRightX": 130,
+      "bottomRightY": 937,
+      "content": "३. स्वेऽन्येऽन्ये",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9301909062458814,
+        "minimumContentConfidenceScore": 0.8610775329085284,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 943,
+      "bottomRightX": 126,
+      "bottomRightY": 963,
+      "content": "४. तदा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8761737789794585,
+        "minimumContentConfidenceScore": 0.6707135864089722,
+        "blockTypeConfidenceScore": 0.9999837877990074
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 474,
+      "topLeftY": 102,
+      "bottomRightX": 687,
+      "bottomRightY": 130,
+      "content": "हा पितस्त्वथ हा तात! हा मातर्हा सुतेति च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9075959941171962,
+        "minimumContentConfidenceScore": 0.6747213946876899,
+        "blockTypeConfidenceScore": 0.9859210847056026
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 474,
+      "topLeftY": 130,
+      "bottomRightX": 701,
+      "bottomRightY": 156,
+      "content": "विलपन्ति स्म करुणं भीताश्चार्ता मुमूर्धवः ॥ ६६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9111369869803344,
+        "minimumContentConfidenceScore": 0.6166050834049299,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 157,
+      "bottomRightX": 740,
+      "bottomRightY": 238,
+      "content": "In all directions the people being about to die in fear and great distress were crying in pitiable words, such as, 'Oh my father', 'Oh my pāpā', 'Oh my mother', 'Oh my son' and so on.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987200039268779,
+        "minimumContentConfidenceScore": 0.9803693919086648,
+        "blockTypeConfidenceScore": 0.9994605115487364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 241,
+      "bottomRightX": 680,
+      "bottomRightY": 269,
+      "content": "यस्मिन् देशे निपतितो वाराहैः शरभः सह।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950686348060135,
+        "minimumContentConfidenceScore": 0.9876548993405867,
+        "blockTypeConfidenceScore": 0.9995923512523249
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 269,
+      "bottomRightX": 688,
+      "bottomRightY": 293,
+      "content": "तत्रैवाधोगता भूमिः पादवेगेन दारिता ॥ ६७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9859421350197245,
+        "minimumContentConfidenceScore": 0.9168413602691182,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 293,
+      "bottomRightX": 740,
+      "bottomRightY": 354,
+      "content": "In the direction where the śarabha had fallen along with the varāhas fighting the earth snak down by the hitting of their feet.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946782238460387,
+        "minimumContentConfidenceScore": 0.8906973886077089,
+        "blockTypeConfidenceScore": 0.9999806884689187
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 357,
+      "bottomRightX": 668,
+      "bottomRightY": 384,
+      "content": "अपरः पृथिवीप्राप्त उदितः पर्वतैः सह।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.898120081176379,
+        "minimumContentConfidenceScore": 0.5144230233027532,
+        "blockTypeConfidenceScore": 0.999700755047438
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 384,
+      "bottomRightX": 694,
+      "bottomRightY": 409,
+      "content": "ससर्जं जनलोकेषु चलां तेषां प्रभञ्जनैः ॥ ६८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9562484384302454,
+        "minimumContentConfidenceScore": 0.8921778861915444,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 410,
+      "bottomRightX": 739,
+      "bottomRightY": 477,
+      "content": "The other end of the earth, on account of this, rose high with the mountains; the terrible wind caused by them, on the other hand, raised the earth to the janāloka.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917036003844287,
+        "minimumContentConfidenceScore": 0.7437642478430057,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 478,
+      "bottomRightX": 670,
+      "bottomRightY": 503,
+      "content": "जनलोकेषु संयुक्तां पृथिवीं शरभस्तदा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9620330414180389,
+        "minimumContentConfidenceScore": 0.8579483273227565,
+        "blockTypeConfidenceScore": 0.996187022519872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 503,
+      "bottomRightX": 686,
+      "bottomRightY": 527,
+      "content": "निष्प्राणाभिव! सम्बद्धामचलामपि पोत्रिभिः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.894946055186046,
+        "minimumContentConfidenceScore": 0.8304639122503542,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 528,
+      "bottomRightX": 711,
+      "bottomRightY": 552,
+      "content": "ददर्श विस्मयाविष्टः स भीतः शान्तपीडितः ॥ ६९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.990201656820765,
+        "minimumContentConfidenceScore": 0.9609830111711432,
+        "blockTypeConfidenceScore": 0.9999873639751784
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 553,
+      "bottomRightX": 740,
+      "bottomRightY": 638,
+      "content": "The śarabha, who was tired and oppressed had seen that the stable earth had started moving by the attack of the varāhas and was joining the janāloka like stairs; having observed this he was taken aback and frightened.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918654035903387,
+        "minimumContentConfidenceScore": 0.851483704548237,
+        "blockTypeConfidenceScore": 0.999985218266486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 640,
+      "bottomRightX": 668,
+      "bottomRightY": 668,
+      "content": "ततस्ते युयुथुः सर्वे पोत्राघातेन पोत्रिणः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8964587591214961,
+        "minimumContentConfidenceScore": 0.7055072860082303,
+        "blockTypeConfidenceScore": 0.9991881291490692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 668,
+      "bottomRightX": 682,
+      "bottomRightY": 691,
+      "content": "खुरप्रहारैर्दृष्टाभिर्गात्रैर्महास्वनैः ॥ ७० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8832126696302963,
+        "minimumContentConfidenceScore": 0.6064288903029247,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 693,
+      "bottomRightX": 740,
+      "bottomRightY": 757,
+      "content": "The varāhas then fought the śarabha by hitting him with their snouts, the hoofs, the tusks, and also with the violent attack of their bodies.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987397670994791,
+        "minimumContentConfidenceScore": 0.978333499180164,
+        "blockTypeConfidenceScore": 0.9999934435319415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 760,
+      "bottomRightX": 683,
+      "bottomRightY": 788,
+      "content": "शरभोऽन्यथ दंष्ट्राग्नैर्नखैस्तौश्चैः खुरैस्तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8321683568464097,
+        "minimumContentConfidenceScore": 0.6444931292902765,
+        "blockTypeConfidenceScore": 0.9522976371303726
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 788,
+      "bottomRightX": 699,
+      "bottomRightY": 814,
+      "content": "लाङ्गुलस्य प्रहारैस्तु तुष्ठघातैर्महास्वनैः ॥ ७१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9349522376129166,
+        "minimumContentConfidenceScore": 0.7658033709099209,
+        "blockTypeConfidenceScore": 0.9994253839449139
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 830,
+      "bottomRightX": 489,
+      "bottomRightY": 849,
+      "content": "1. प्रातः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9634933476258692,
+        "minimumContentConfidenceScore": 0.8977782260276744,
+        "blockTypeConfidenceScore": 0.9979432295044619
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 855,
+      "bottomRightX": 498,
+      "bottomRightY": 874,
+      "content": "2. पराकर्मः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9187270146740306,
+        "minimumContentConfidenceScore": 0.7562253481909625,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 880,
+      "bottomRightX": 508,
+      "bottomRightY": 902,
+      "content": "3. जलालोकेषु M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9791639553032944,
+        "minimumContentConfidenceScore": 0.9665827506767583,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 906,
+      "bottomRightX": 520,
+      "bottomRightY": 926,
+      "content": "4. निःश्रेषीविष B V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8916061052445593,
+        "minimumContentConfidenceScore": 0.718810965504097,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 932,
+      "bottomRightX": 507,
+      "bottomRightY": 953,
+      "content": "5. शरभस्तदा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9897309313302075,
+        "minimumContentConfidenceScore": 0.9711010141327742,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    }
+  ]
+}

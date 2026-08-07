@@ -1,0 +1,561 @@
+{
+  "index": 42,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9628326990079545,
+    "minimumPageConfidenceScore": 0.18426556347541329
+  },
+  "blocks": [
+    {
+      "topLeftX": 29,
+      "topLeftY": 45,
+      "bottomRightX": 60,
+      "bottomRightY": 63,
+      "content": "312",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999948146649529,
+        "minimumContentConfidenceScore": 0.999948146649529,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 611,
+      "topLeftY": 46,
+      "bottomRightX": 712,
+      "bottomRightY": 67,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971801093778861,
+        "minimumContentConfidenceScore": 0.9971801093778861,
+        "blockTypeConfidenceScore": 0.9999997799213883
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 92,
+      "bottomRightX": 229,
+      "bottomRightY": 115,
+      "content": "# ओव उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5867456032633563,
+        "minimumContentConfidenceScore": 0.3428116579146552,
+        "blockTypeConfidenceScore": 0.7544930186334168
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 119,
+      "bottomRightX": 285,
+      "bottomRightY": 144,
+      "content": "अथ तोयात् समुत्तीर्णा पार्वती मोदसंयुता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9017788081426673,
+        "minimumContentConfidenceScore": 0.6775759771152297,
+        "blockTypeConfidenceScore": 0.9997445997380877
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 145,
+      "bottomRightX": 316,
+      "bottomRightY": 166,
+      "content": "तपःक्लेशपरित्यक्ता चन्द्रिकेव विधोर्वथा ॥१०७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8050924345953063,
+        "minimumContentConfidenceScore": 0.6331567161177258,
+        "blockTypeConfidenceScore": 0.9999244270256572
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 169,
+      "bottomRightX": 107,
+      "bottomRightY": 187,
+      "content": "Aurva said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9294358385963464,
+        "minimumContentConfidenceScore": 0.79783393942063,
+        "blockTypeConfidenceScore": 0.9223251404964453
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 191,
+      "bottomRightX": 355,
+      "bottomRightY": 255,
+      "content": "Pārvattī became delighted after she rose from the water,\nand being free from the fatigue of austerity had shown like the\nsplendour of the moon. 107",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9681952465420228,
+        "minimumContentConfidenceScore": 0.6218650812513387,
+        "blockTypeConfidenceScore": 0.9996588202558313
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 258,
+      "bottomRightX": 277,
+      "bottomRightY": 283,
+      "content": "अथ तां पार्वतीं देवीमादाय वृषध्वजः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9730882299300276,
+        "minimumContentConfidenceScore": 0.9118389144683956,
+        "blockTypeConfidenceScore": 0.9997611616464678
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 285,
+      "bottomRightX": 309,
+      "bottomRightY": 309,
+      "content": "जगाम शैलं कैलासं स्वमास्तमपदं लघु ॥१०८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9267033250260469,
+        "minimumContentConfidenceScore": 0.8380389649529908,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 314,
+      "bottomRightX": 357,
+      "bottomRightY": 380,
+      "content": "Vṛṣadhvaja thereafter taking the goddess (Pārvatt) with\nhim immediately returned to his own hermitage on the moun-\ntain of Kailāsa. 108",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9773832669515288,
+        "minimumContentConfidenceScore": 0.7525029168562587,
+        "blockTypeConfidenceScore": 0.9999904633477849
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 386,
+      "bottomRightX": 292,
+      "bottomRightY": 410,
+      "content": "तदा गत्वा हरो देवीमधिवास्य विभूष्य च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9658465745977266,
+        "minimumContentConfidenceScore": 0.890153534892808,
+        "blockTypeConfidenceScore": 0.9999728210205924
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 412,
+      "bottomRightX": 329,
+      "bottomRightY": 437,
+      "content": "पूर्ववन्मोदयामास नर्महासकथादिभिः ॥१०९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9877139079903962,
+        "minimumContentConfidenceScore": 0.9757419873046869,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 443,
+      "bottomRightX": 361,
+      "bottomRightY": 505,
+      "content": "Hara having reached that place caused her to reside there\nand made her delighted, as in the past, by bejewelling her,\nwith jokes, laughter and gossiping. 109",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998338951768807,
+        "minimumContentConfidenceScore": 0.9990270202720765,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 509,
+      "bottomRightX": 295,
+      "bottomRightY": 535,
+      "content": "सापि सोवर्णगौराङ्गी वीक्ष्य रूपं मनोहरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9714280574439956,
+        "minimumContentConfidenceScore": 0.8816088502916172,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 536,
+      "bottomRightX": 323,
+      "bottomRightY": 560,
+      "content": "गृहीतसमयं शम्भुं प्राप्यातीव मुमोद ह ॥११०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9770887993624755,
+        "minimumContentConfidenceScore": 0.9579890563470002,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 561,
+      "bottomRightX": 362,
+      "bottomRightY": 645,
+      "content": "She of the hue of golden white, having observed her own\ncharming appearance and also regaining Hara, Who had\ntaken the vow (not to take another wife) became extremely\ndelighted. 110",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997589321978472,
+        "minimumContentConfidenceScore": 0.9976439794501845,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 648,
+      "bottomRightX": 282,
+      "bottomRightY": 674,
+      "content": "एवं तयोस्तु शिवयोरन्योन्यरममाणयोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9872191138598954,
+        "minimumContentConfidenceScore": 0.9620862450557399,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 676,
+      "bottomRightX": 313,
+      "bottomRightY": 700,
+      "content": "जगाम सुचिरं कालं कैलासे पर्वतोत्तमे ॥१११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9822586019445448,
+        "minimumContentConfidenceScore": 0.9478748885316409,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 700,
+      "bottomRightX": 364,
+      "bottomRightY": 764,
+      "content": "While Śiva and Śivā (Gauri), being attracted to each\nother, had their mutual enjoyment on the top of the best\nmountain Kailāsa, a long long time rolled on. 111",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998446439075733,
+        "minimumContentConfidenceScore": 0.9845511497816847,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 766,
+      "bottomRightX": 264,
+      "bottomRightY": 791,
+      "content": "अयैकदा महादेवसमीपे हिमवत्सुता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9438972668627901,
+        "minimumContentConfidenceScore": 0.7998144229470348,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 792,
+      "bottomRightX": 355,
+      "bottomRightY": 818,
+      "content": "आसीना ददर्श तस्य स्वां छायामुरसि स्थिताम् ॥११२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9683620263989857,
+        "minimumContentConfidenceScore": 0.909711109023794,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 818,
+      "bottomRightX": 365,
+      "bottomRightY": 881,
+      "content": "Once while the daughter of Himālaya (Gauri) had been\nsitting by the side of Mahādeva she saw her own image reflec-\nted on the chest of Mahādeva. 112",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951750225517401,
+        "minimumContentConfidenceScore": 0.9245852127989015,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 883,
+      "bottomRightX": 297,
+      "bottomRightY": 909,
+      "content": "स्फटिकाप्रसमे स्वच्छे हृदि शम्भोर्मनोहरे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.961019035658962,
+        "minimumContentConfidenceScore": 0.8935225475650195,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 909,
+      "bottomRightX": 341,
+      "bottomRightY": 935,
+      "content": "योगिज्ञानादर्शतले चार्वङ्गी प्रतिविम्बिताम् ॥११३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8393113871784091,
+        "minimumContentConfidenceScore": 0.6900332248933796,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 86,
+      "bottomRightX": 646,
+      "bottomRightY": 111,
+      "content": "आत्मच्छायां गिरिसुता वामभागे मनोहरे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9795694417528162,
+        "minimumContentConfidenceScore": 0.9465508945317025,
+        "blockTypeConfidenceScore": 0.999892365596196
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 113,
+      "bottomRightX": 680,
+      "bottomRightY": 137,
+      "content": "ददर्श वनितारूपां स्मितवक्त्रां मनोहराम् ॥११४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9135900381462456,
+        "minimumContentConfidenceScore": 0.7725890977331783,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 139,
+      "bottomRightX": 714,
+      "bottomRightY": 246,
+      "content": "The daughter of the mountain (Gauri) having seen her\nown image reflected on the crystal clear chest of Sambhu, which\nwas the mirror of knowledge of the ascetics, beheld it (image)\nto be an extremely charming lady on the left side of his\nattractive breast, who was smiling. 113-114",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997028819384642,
+        "minimumContentConfidenceScore": 0.8491161128604828,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 253,
+      "bottomRightX": 663,
+      "bottomRightY": 277,
+      "content": "भ्रान्त्या दृष्ट्याथ पार्वत्यास्तदा ज्ञानमजायत ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9465850568954484,
+        "minimumContentConfidenceScore": 0.839490637192725,
+        "blockTypeConfidenceScore": 0.9999712713868034
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 278,
+      "bottomRightX": 691,
+      "bottomRightY": 301,
+      "content": "कृतसत्योऽपि गिरिजः किमन्यां वनितां दधौ ॥११५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9625066150755927,
+        "minimumContentConfidenceScore": 0.8869443850079978,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 302,
+      "bottomRightX": 672,
+      "bottomRightY": 326,
+      "content": "मायया स्थापितां गात्रे वोक्षन्तीं कुटिलं च माम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9800859287409338,
+        "minimumContentConfidenceScore": 0.8916127278669136,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 327,
+      "bottomRightX": 653,
+      "bottomRightY": 351,
+      "content": "इति तस्यास्तदा वक्त्रं मलिनं भ्रुकुटीयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9570127909243359,
+        "minimumContentConfidenceScore": 0.8419287890259951,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 356,
+      "bottomRightX": 672,
+      "bottomRightY": 382,
+      "content": "वभूव वृषकेतुश्च श्याम उत्पातको यथा ॥११६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9508755642700475,
+        "minimumContentConfidenceScore": 0.8766589678097615,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 382,
+      "bottomRightX": 714,
+      "bottomRightY": 548,
+      "content": "Due to her illusory vision she (wrongly) cognised the\nimage as an woman. She wondered even after taking the vow\nGirīśā had taken another wife who has been kept concealed\non his bosom by his illusory power ? And that she has been\nlooking at with crooked glance ! While she had been ponder-\ning thus her face turned dark and eyebrow knitted. Vṛṣaketu\n(Hara) also turned black as if due to the consequence of\nbreaking vow. 115-116",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931116199668061,
+        "minimumContentConfidenceScore": 0.6218996463009913,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 552,
+      "bottomRightX": 672,
+      "bottomRightY": 579,
+      "content": "सा दृष्ट्वाथ तदा छायां विष्णुमाया-विमोहिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9790905874953132,
+        "minimumContentConfidenceScore": 0.9002029732437483,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 579,
+      "bottomRightX": 678,
+      "bottomRightY": 605,
+      "content": "अपह्लुतं गिरेः शृङ्गं मानाद्रोपाद्विषेण ह ॥११७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8508184320254283,
+        "minimumContentConfidenceScore": 0.5508574899688264,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 611,
+      "bottomRightX": 714,
+      "bottomRightY": 694,
+      "content": "Gauri having seen the shadow had taken it as a real\nwoman as she was spell-bound by Viṣṇumāyā entered into the\nhiding place (used by woman when they got angry), in the\npeak of the mountain in anger and self-conceit. 117",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973306744902204,
+        "minimumContentConfidenceScore": 0.950944759895347,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 697,
+      "bottomRightX": 639,
+      "bottomRightY": 724,
+      "content": "अथ तां मार्गमाणस्तु शङ्करो विरहाकुलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9758574182407512,
+        "minimumContentConfidenceScore": 0.8863819057685445,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 724,
+      "bottomRightX": 667,
+      "bottomRightY": 749,
+      "content": "चिरादपह्लुतां देवीमाससाद ततो हरः ॥११८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916653408642375,
+        "minimumContentConfidenceScore": 0.9823000410668934,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 750,
+      "bottomRightX": 714,
+      "bottomRightY": 814,
+      "content": "Bewildered Śaṅkara being separated from her, searched\nfor her, and could find her hiding only after a long time in the\nhiding place (apahnuta). 118",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954913540989963,
+        "minimumContentConfidenceScore": 0.905846377501716,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 817,
+      "bottomRightX": 637,
+      "bottomRightY": 843,
+      "content": "तामासाद्य महादेवो विवर्णवदनां प्रियाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9905024123146335,
+        "minimumContentConfidenceScore": 0.9729707984316506,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 843,
+      "bottomRightX": 670,
+      "bottomRightY": 868,
+      "content": "उवाच रोपणे हेतु जातुमिच्छुर्वयातथम् ॥११९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8738207383004133,
+        "minimumContentConfidenceScore": 0.6687331385222115,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 868,
+      "bottomRightX": 714,
+      "bottomRightY": 934,
+      "content": "Mahādeva having found his beloved her face becoming\ndiscoloured, enquired of her that he would like to know the\nreal cause of her anger. 119",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998308783637907,
+        "minimumContentConfidenceScore": 0.998579148408711,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    }
+  ]
+}

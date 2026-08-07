@@ -1,0 +1,574 @@
+{
+  "index": 81,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9581280121933049,
+    "minimumPageConfidenceScore": 0.22986767975999972
+  },
+  "blocks": [
+    {
+      "topLeftX": 60,
+      "topLeftY": 57,
+      "bottomRightX": 92,
+      "bottomRightY": 77,
+      "content": "626",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998887901016923,
+        "minimumContentConfidenceScore": 0.9998887901016923,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 643,
+      "topLeftY": 58,
+      "bottomRightX": 741,
+      "bottomRightY": 82,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9849040491314973,
+        "minimumContentConfidenceScore": 0.9849040491314973,
+        "blockTypeConfidenceScore": 0.9999307928390994
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 102,
+      "bottomRightX": 366,
+      "bottomRightY": 132,
+      "content": "शम्भुगो री तथा ब्रह्मा रामः कृष्णस्तथैव च ॥११६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9327041815309889,
+        "minimumContentConfidenceScore": 0.7937623912968974,
+        "blockTypeConfidenceScore": 0.9991705151352279
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 132,
+      "bottomRightX": 334,
+      "bottomRightY": 156,
+      "content": "एतास्तु सततं पूज्याः संस्थिताः¹ पञ्चदेश्वताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9276891502446046,
+        "minimumContentConfidenceScore": 0.75190701590086,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 157,
+      "bottomRightX": 369,
+      "bottomRightY": 184,
+      "content": "न कदाचिदवृक्षः² कुर्याच्छम्भुगोयो³ वियोजनम् ॥१२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8998517818917667,
+        "minimumContentConfidenceScore": 0.7132674992169123,
+        "blockTypeConfidenceScore": 0.9999846222381212
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 184,
+      "bottomRightX": 393,
+      "bottomRightY": 271,
+      "content": "Śambhu, Gauri, Brahmā, Rāma and Kṛṣṇa—these five deities, residing there should always be worshipped. The wise adept should never separate Gauri from Śambhu i.e. the gauripīṭha from śivallūga. 119b-120",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9711686409368356,
+        "minimumContentConfidenceScore": 0.7229258682134554,
+        "blockTypeConfidenceScore": 0.9995349425236921
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 275,
+      "bottomRightX": 337,
+      "bottomRightY": 304,
+      "content": "वियोगे तु कृता पूजा निष्फला तस्य जायुते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9527561925520961,
+        "minimumContentConfidenceScore": 0.7563116425315279,
+        "blockTypeConfidenceScore": 0.9998374249589462
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 304,
+      "bottomRightX": 371,
+      "bottomRightY": 330,
+      "content": "विच्छिन्नं मूढिन भूतं तु पूजितं शक्तर्मेव च ॥१२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9070059536868929,
+        "minimumContentConfidenceScore": 0.6369616805295517,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 330,
+      "bottomRightX": 337,
+      "bottomRightY": 356,
+      "content": "न्याते तु मण्डलस्यास्य रजोदोषं विवर्जयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9357409060621574,
+        "minimumContentConfidenceScore": 0.7772430208069092,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 356,
+      "bottomRightX": 374,
+      "bottomRightY": 380,
+      "content": "सर्वत्र मण्डलं कार्यं वासुदेवस्य पूजने ॥१२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9544911042248952,
+        "minimumContentConfidenceScore": 0.8336833089519603,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 383,
+      "bottomRightX": 396,
+      "bottomRightY": 537,
+      "content": "The worship does not produce any result, if Śambhu and Gauri are worshipped, while they remain separated. If the coloured dusts remain scattered, heaped up at a point, has been used before, and not smooth that is a blemish of the maṇḍala which to be removed at the time of nyāsa. In worshipping Vāsudeva, the maṇḍala should be drawn like this. 121-122",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977250657300265,
+        "minimumContentConfidenceScore": 0.9412209913107683,
+        "blockTypeConfidenceScore": 0.999991059383269
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 539,
+      "bottomRightX": 337,
+      "bottomRightY": 566,
+      "content": "एवमेव नृपश्रेष्ठ निष्फलं चान्यथेतरत्⁴।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9511874779584828,
+        "minimumContentConfidenceScore": 0.8849997606416754,
+        "blockTypeConfidenceScore": 0.9999518417671817
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 567,
+      "bottomRightX": 371,
+      "bottomRightY": 592,
+      "content": "बलभद्रश्च कामश्च ह्यानरुद्धस्तदद्भवः ॥१२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9495657988429073,
+        "minimumContentConfidenceScore": 0.8224636978274061,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 592,
+      "bottomRightX": 337,
+      "bottomRightY": 616,
+      "content": "नारायणस्तथा ब्रह्मा विष्णुः षष्ठः प्रकीर्तितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945355525123901,
+        "minimumContentConfidenceScore": 0.9780629641488183,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 617,
+      "bottomRightX": 371,
+      "bottomRightY": 643,
+      "content": "नरसिंहो वराहश्च योगिन्नोऽष्टौ प्रकीर्तिताः ॥१२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.895495013125734,
+        "minimumContentConfidenceScore": 0.6717564968721029,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 644,
+      "bottomRightX": 337,
+      "bottomRightY": 671,
+      "content": "पूर्वादिष्टदले श्वेतान्⁵ रूपतो मन्त्रतः पृथक्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8896286217660607,
+        "minimumContentConfidenceScore": 0.7308869730858125,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 671,
+      "bottomRightX": 371,
+      "bottomRightY": 699,
+      "content": "पूजयेत् कणिकामध्ये वासुदेवं तु नायकम् ॥१२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9238684122271791,
+        "minimumContentConfidenceScore": 0.7423483527471174,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 700,
+      "bottomRightX": 392,
+      "bottomRightY": 744,
+      "content": "O king! one should do like this otherwise it is done in vain.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968467568568824,
+        "minimumContentConfidenceScore": 0.9678821068849409,
+        "blockTypeConfidenceScore": 0.9999589936855495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 751,
+      "bottomRightX": 393,
+      "bottomRightY": 887,
+      "content": "Balabhadra, Kāma, his son Aniruddha, Nārāyaṇa, Brahmā, Viṣṇu, Narasiṭhha and Varāha—these are eight yogīs; they are to be worshipped on the eight petals beginning with the eastern petal, each one separately, on their respective form and mantras. Vāsudeva the nāyaka should be worshipped at the centre of the petals. 123-125",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9874461408778035,
+        "minimumContentConfidenceScore": 0.7261665109472439,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 904,
+      "bottomRightX": 332,
+      "bottomRightY": 927,
+      "content": "1. दिक्पालाः M. 2. कदाचिदधः B. V. 3. भम्भुगोयो M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9500157698325152,
+        "minimumContentConfidenceScore": 0.6742076181300564,
+        "blockTypeConfidenceScore": 0.9906856553432856
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 928,
+      "bottomRightX": 337,
+      "bottomRightY": 953,
+      "content": "4. चन्यथेतनम् M. 5. योगिन्यो B. V. 6...श्वेताः B.V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9624389117001554,
+        "minimumContentConfidenceScore": 0.8573363998930194,
+        "blockTypeConfidenceScore": 0.999886406453068
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 102,
+      "bottomRightX": 683,
+      "bottomRightY": 128,
+      "content": "विमला नायिका तस्य वासुदेवस्य कीर्तिता।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967026821672542,
+        "minimumContentConfidenceScore": 0.9904608591531421,
+        "blockTypeConfidenceScore": 0.9996644193054423
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 129,
+      "bottomRightX": 719,
+      "bottomRightY": 154,
+      "content": "बलभद्रमुखानां तु योगिनीः शृणु पार्थव ॥१२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9695281787010259,
+        "minimumContentConfidenceScore": 0.9088942218113645,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 155,
+      "bottomRightX": 740,
+      "bottomRightY": 198,
+      "content": "Vimalā is the consort of Vāsudeva. O king! listen to the names of yoginies of Balabhadra and others. 126",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971616734338644,
+        "minimumContentConfidenceScore": 0.9563463481408567,
+        "blockTypeConfidenceScore": 0.9999281219647156
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 199,
+      "bottomRightX": 686,
+      "bottomRightY": 223,
+      "content": "आदावृतकथिणी ज्ञेया ज्ञाना पश्चात् क्रियापरा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8360243273738354,
+        "minimumContentConfidenceScore": 0.5520547530975877,
+        "blockTypeConfidenceScore": 0.9999398029324065
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 223,
+      "bottomRightX": 720,
+      "bottomRightY": 248,
+      "content": "योगा प्रज्ञी तर्धशानी अनुग्राही तथाष्टमी ॥१२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8867578886981059,
+        "minimumContentConfidenceScore": 0.7096524574247559,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 248,
+      "bottomRightX": 687,
+      "bottomRightY": 273,
+      "content": "सर्वं चतुर्भुजाः प्रोक्ताः शङ्खचक्रगदाधराः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9784647987394711,
+        "minimumContentConfidenceScore": 0.9302111828339062,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 273,
+      "bottomRightX": 720,
+      "bottomRightY": 299,
+      "content": "योगिनो बलभद्र¹ तु कामं विधिमृते तथा ॥१२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9856039460023222,
+        "minimumContentConfidenceScore": 0.9497200581224626,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 299,
+      "bottomRightX": 742,
+      "bottomRightY": 409,
+      "content": "The first is Utkarṣiṇī, followed by Jnāna, Kriyā, Yogā, Prahvi, Aiśānī and Anugrāhī—the eighth. All the eight yogīs are with four arms; all of them except Balabhadra, Kāma and Brahmā are wearers of conch, discuss, club and lotus. 127-128",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9841203007291393,
+        "minimumContentConfidenceScore": 0.7832969472218507,
+        "blockTypeConfidenceScore": 0.99996769532457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 409,
+      "bottomRightX": 690,
+      "bottomRightY": 437,
+      "content": "²विघ्ने रूपं तु पूर्वोक्तं हलं च मुषलं वलः³।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8491231348717871,
+        "minimumContentConfidenceScore": 0.6134270598735796,
+        "blockTypeConfidenceScore": 0.9880984462426532
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 437,
+      "bottomRightX": 723,
+      "bottomRightY": 462,
+      "content": "⁴खड्गं चक्रं च धत्ते यो गदां पार्श्वे स्थितां सदा ॥१२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9530538884292806,
+        "minimumContentConfidenceScore": 0.835075148061381,
+        "blockTypeConfidenceScore": 0.9999877215940446
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 463,
+      "bottomRightX": 744,
+      "bottomRightY": 528,
+      "content": "The form of Brahmā has been described above. Balabhadra holds a plough, a mace, a sword, a discuss and a club and he is always on the side (of his body). 129",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990264173746575,
+        "minimumContentConfidenceScore": 0.9849115351997689,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 529,
+      "bottomRightX": 690,
+      "bottomRightY": 556,
+      "content": "कामस्तु पुष्पकोदण्डं धत्ते वामेन पाणिना।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9906124285301692,
+        "minimumContentConfidenceScore": 0.979780777293628,
+        "blockTypeConfidenceScore": 0.9997509146364336
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 556,
+      "bottomRightX": 724,
+      "bottomRightY": 582,
+      "content": "⁵गदां चक्रं च पुष्पं च धत्तेऽन्यैः पाणिभिः पुनः ॥१३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892893057261275,
+        "minimumContentConfidenceScore": 0.9262580291751048,
+        "blockTypeConfidenceScore": 0.9999195402044173
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 465,
+      "topLeftY": 582,
+      "bottomRightX": 691,
+      "bottomRightY": 609,
+      "content": "पार्श्वे पथं तथा धत्ते सर्वमन्यञ्च पूर्ववत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9732593334880729,
+        "minimumContentConfidenceScore": 0.885163832160809,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 609,
+      "bottomRightX": 725,
+      "bottomRightY": 635,
+      "content": "चक्रं शङ्खो वराहस्य दक्षिणे परिकीर्तितो ॥१३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9715074381338571,
+        "minimumContentConfidenceScore": 0.9065943062578986,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 635,
+      "bottomRightX": 693,
+      "bottomRightY": 663,
+      "content": "नृसिंहस्य पुनश्चक्रशङ्खो दक्षिणवामयोः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9663690082553965,
+        "minimumContentConfidenceScore": 0.9168944088212692,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 663,
+      "bottomRightX": 732,
+      "bottomRightY": 690,
+      "content": "शङ्खं पथं तथा विष्णोः पाण्योर्दक्षिणयोः स्थितम् ॥१३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9904439531776627,
+        "minimumContentConfidenceScore": 0.9371251938020663,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 690,
+      "bottomRightX": 694,
+      "bottomRightY": 716,
+      "content": "चंखो गदा वामतस्तु नारायणकरस्थितो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9297805772931802,
+        "minimumContentConfidenceScore": 0.8336123672788113,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 716,
+      "bottomRightX": 728,
+      "bottomRightY": 742,
+      "content": "दक्षिणाग्रो गदां धत्ते ह्यनिरुद्धो ⁶नरोत्तम ॥१३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9325667254506924,
+        "minimumContentConfidenceScore": 0.7452788171174067,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 743,
+      "bottomRightX": 751,
+      "bottomRightY": 886,
+      "content": "Kāma wears a bow of flowers in his left hand, and club discuss and flowers in his other three hands. He holds a lotus on the side (of his body) and everything as above. Varāha wears conch and discuss in his two right hands. Narsiṭhha holds discuss and conch in his right and left hand respectively. Conch and lotus are in the right and left hands of",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980944339559086,
+        "minimumContentConfidenceScore": 0.8752526116607424,
+        "blockTypeConfidenceScore": 0.9996849099408652
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 897,
+      "bottomRightX": 755,
+      "bottomRightY": 924,
+      "content": "1. बलभद्रस्य M. 2. विधिः खड्गं B. V. 3. तथा M. 4. चक्रं शंखं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.959675954359419,
+        "minimumContentConfidenceScore": 0.6306516605141262,
+        "blockTypeConfidenceScore": 0.9999523185560253
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 928,
+      "bottomRightX": 648,
+      "bottomRightY": 953,
+      "content": "5. भार्ज्ञेञ्च चक्रञ्च M. 6. नरोत्तमः B.V.T.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.945944077553138,
+        "minimumContentConfidenceScore": 0.6482316944432334,
+        "blockTypeConfidenceScore": 0.9996304685933483
+      },
+      "type": "references"
+    }
+  ]
+}

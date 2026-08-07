@@ -1,0 +1,275 @@
+{
+  "index": 14,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 788
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9799614661574756,
+    "minimumPageConfidenceScore": 0.2279743170887318
+  },
+  "blocks": [
+    {
+      "topLeftX": 49,
+      "topLeftY": 40,
+      "bottomRightX": 132,
+      "bottomRightY": 57,
+      "content": "Introduction",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999974966112362,
+        "minimumContentConfidenceScore": 0.9999974966112362,
+        "blockTypeConfidenceScore": 0.9999947731746138
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 702,
+      "topLeftY": 49,
+      "bottomRightX": 720,
+      "bottomRightY": 66,
+      "content": "ix",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8992366254786474,
+        "minimumContentConfidenceScore": 0.8992366254786474,
+        "blockTypeConfidenceScore": 0.9999993947842098
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 99,
+      "bottomRightX": 276,
+      "bottomRightY": 121,
+      "content": "# 4. PRINTED EDITIONS",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9327023788749949,
+        "minimumContentConfidenceScore": 0.7310462469806974,
+        "blockTypeConfidenceScore": 0.9999728210205924
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 128,
+      "bottomRightX": 372,
+      "bottomRightY": 284,
+      "content": "The Kālikā-P. which has undergone through many editions¹ at different places of India at different times since the last decade of the nineteenth century begin and end with as 'kālikāhvayam' and have the same text with little verbal variations here and there. This proves that the text used for the Bombay edition in 1891 is the same with that of the Gauhati edition, 1972.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990090259032325,
+        "minimumContentConfidenceScore": 0.9724766817154755,
+        "blockTypeConfidenceScore": 0.999876633606226
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 293,
+      "bottomRightX": 371,
+      "bottomRightY": 341,
+      "content": "There are some manuals prescribing ritual procedure for worshipping the Goddess Durgā,¹ which are prepared",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980032070470498,
+        "minimumContentConfidenceScore": 0.9714414089406991,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 369,
+      "bottomRightX": 371,
+      "bottomRightY": 523,
+      "content": "1. i. Venkatesvar Press ed., 1891, pothi form, 308 folios. The verse indicating the date of publication reads: netrendu-basu-sitāṃsu-sammite śāka-vatsara / (1813 Śāka i.e. 1891 A.D.); published again by the said concern in 1907 A D. pothi form, 251 folios. This is also called Bombay ed. Eggeling mentions this as Bomb. ed. in 10. Cat. as containing 93 chapters; 10 VI. p. 1191.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918799669064877,
+        "minimumContentConfidenceScore": 0.8547336950313433,
+        "blockTypeConfidenceScore": 0.9597690492262865
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 525,
+      "bottomRightX": 371,
+      "bottomRightY": 657,
+      "content": "ii. Calcutta ed. (Bengali script) with a Bengali translation, 90 chapters, by Panchanan Tarkaratna, 1910, reprinted 1979. See also British Museum Printed Books, 1906, 28, p. 799.\n—do— Library Cat. of Printed Books 1897 p. 28; 1938 p. 1223.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945922804104438,
+        "minimumContentConfidenceScore": 0.9521603624090892,
+        "blockTypeConfidenceScore": 0.9994967133702409
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 659,
+      "bottomRightX": 350,
+      "bottomRightY": 677,
+      "content": "iii. Calcutta ed. 91 chapters by Hrishikesh Shastri, 1911",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997781899294993,
+        "minimumContentConfidenceScore": 0.9984400954951815,
+        "blockTypeConfidenceScore": 0.9999058335262538
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 680,
+      "bottomRightX": 369,
+      "bottomRightY": 745,
+      "content": "iv. Mysore ed. with a Kannada trans. in 4 volumes by H.P. Venkata Rao, Jaya Samarenśra-grantha-mālā, la. 44. the Palace, Mysore.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.982751948311666,
+        "minimumContentConfidenceScore": 0.7633629381945216,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 747,
+      "bottomRightX": 369,
+      "bottomRightY": 810,
+      "content": "v. Gauhati ed. 90 chapters ed. by Biswanarayan Shastri, published by Chowkhamba Sanskrit Series Office, Varanasi, 1972.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958026713877783,
+        "minimumContentConfidenceScore": 0.934276389570858,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 813,
+      "bottomRightX": 369,
+      "bottomRightY": 876,
+      "content": "vi. Kālikā-P. with a Hindi trans., 90 chapters, in two parts, popular edition by D. Chamanlal Gautam, Sanskriti Samsthan, Bareli.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990887619389399,
+        "minimumContentConfidenceScore": 0.9915108916187135,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 880,
+      "bottomRightX": 369,
+      "bottomRightY": 948,
+      "content": "2. Durgā-pūjā-paddhati; Kālikā-purāṇokta-Durgā-pūjā-vidhi; Durgā-bhakti-taraṅgiṇī and a few others. Some of them are printed and a large number of them are still in MS form.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995636339908481,
+        "minimumContentConfidenceScore": 0.9455763066732815,
+        "blockTypeConfidenceScore": 0.9878396658493533
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 90,
+      "bottomRightX": 727,
+      "bottomRightY": 137,
+      "content": "following the method laid down in the Kālikā-P. These works have quoted Kālikā-P. extensively.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999774573676262,
+        "minimumContentConfidenceScore": 0.999835061913033,
+        "blockTypeConfidenceScore": 0.9959196136803915
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 147,
+      "bottomRightX": 527,
+      "bottomRightY": 168,
+      "content": "# 5. MANUSCRIPTS:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973370220585802,
+        "minimumContentConfidenceScore": 0.9920898181598715,
+        "blockTypeConfidenceScore": 0.9998047733059364
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 173,
+      "bottomRightX": 727,
+      "bottomRightY": 267,
+      "content": "5.1. There is a quite good number of MSS of the Kālikā-P. scattered all over India and preserved in public and private collections. Some MSS of this purāṇa are found in the collection of the European universities also.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999689346556263,
+        "minimumContentConfidenceScore": 0.9995197831412596,
+        "blockTypeConfidenceScore": 0.9916867724960188
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 272,
+      "bottomRightX": 727,
+      "bottomRightY": 341,
+      "content": "Some of the manuscripts of the KP. as noticed by scholars and listed in the catalogues of manuscripts are stated below.¹",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997187470200664,
+        "minimumContentConfidenceScore": 0.9953350984042545,
+        "blockTypeConfidenceScore": 0.999984503032491
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 351,
+      "bottomRightX": 727,
+      "bottomRightY": 491,
+      "content": "I. Eggeling, India Office Cat., VI. pp., 1189-92, No. 2943. This is a complete manuscript with 91 chapters, written in Bengali character. According to him this manuscript does not materially differ from the Calcutta ed. He also lists four other manuscripts of the work (No. 3340-3343) written in Devanāgari script.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997255408981387,
+        "minimumContentConfidenceScore": 0.9889127140282331,
+        "blockTypeConfidenceScore": 0.8019751601198973
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 498,
+      "bottomRightX": 727,
+      "bottomRightY": 543,
+      "content": "II. Aufrecht, Bod Cat. Cat. P. 78. No. 132 written in Devanāgari.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990887631902726,
+        "minimumContentConfidenceScore": 0.9920094517354484,
+        "blockTypeConfidenceScore": 0.9998887901016923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 550,
+      "bottomRightX": 728,
+      "bottomRightY": 761,
+      "content": "III. H.P. Shastri, ASB, Cat. V.P. 748, No. 4088. This is an old Nāgara MS. He also listed another MS. No. 980, complete in 90 chs. copied in 1746 A.D. (1668 śaka). There are few other MSS (incomplete) in the ASB, listed by Shastri, p. 70, No. 5874 & No. 8753 in Devanāgari script. The last MS gives the name Kālī-purāṇa, Its colophon claims that the work is of the family of Rudra yāmala, which reads \"iti rudra-yāmala-tantre umā-maheśvara-sāmvāde mahākāla-saṃhitāyāṃ śrī Kālī-purāṇo'yam(?) samāptam\".",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9929884506455535,
+        "minimumContentConfidenceScore": 0.7937013144932884,
+        "blockTypeConfidenceScore": 0.9997916655779531
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 777,
+      "bottomRightX": 730,
+      "bottomRightY": 945,
+      "content": "1. For further details about the manuscripts of the KP. see—V. Raghavan & K.K. Raja, New Cat. Cat. of Sanskrit MSS, Madras, 50-51; V. Raghavan, Kālikā (upa) purāṇa, JOR Vol. XII, pp. 331-60; R.C. Hazra, The Kālikāpurāṇa, Annals of the BORI, Vol. XXII. part. 1611, 1941, pp. 1-23 and also, Studies in the Upapurāṇas, Vol. II, pp. 239-41.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992952936120626,
+        "minimumContentConfidenceScore": 0.6248915904390892,
+        "blockTypeConfidenceScore": 0.9811727433372963
+      },
+      "type": "references"
+    }
+  ]
+}

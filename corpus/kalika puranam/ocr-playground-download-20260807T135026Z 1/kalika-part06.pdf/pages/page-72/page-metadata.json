@@ -1,0 +1,548 @@
+{
+  "index": 71,
+  "dimensions": {
+    "dpi": 129,
+    "height": 1024,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9681261421906435,
+    "minimumPageConfidenceScore": 0.1120078751643653
+  },
+  "blocks": [
+    {
+      "topLeftX": 35,
+      "topLeftY": 69,
+      "bottomRightX": 143,
+      "bottomRightY": 92,
+      "content": "Chapter Sixty",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999507413009776,
+        "minimumContentConfidenceScore": 0.9999116152892993,
+        "blockTypeConfidenceScore": 0.9934585837267353
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 686,
+      "topLeftY": 69,
+      "bottomRightX": 715,
+      "bottomRightY": 87,
+      "content": "435",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999879600069962,
+        "minimumContentConfidenceScore": 0.9999879600069962,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 117,
+      "bottomRightX": 304,
+      "bottomRightY": 145,
+      "content": "रात्रौ स्कन्दविशाखस्य कृत्वा पिष्टकपुत्रिकाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9136749436831518,
+        "minimumContentConfidenceScore": 0.7950278851291906,
+        "blockTypeConfidenceScore": 0.9993504930935441
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 145,
+      "bottomRightX": 330,
+      "bottomRightY": 169,
+      "content": "पूजयेच्छत्रनाशाय दुर्गायाः दीतये तथा ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8080930054267975,
+        "minimumContentConfidenceScore": 0.36711317389788095,
+        "blockTypeConfidenceScore": 0.9999597088831099
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 170,
+      "bottomRightX": 369,
+      "bottomRightY": 231,
+      "content": "The adept should prepare a puppet of Skanda-Viśākha and worship it at night in order to destruction of his enemies and also for the pleasure of the goddess Durgā. 50",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909623402475681,
+        "minimumContentConfidenceScore": 0.8300062869322753,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 232,
+      "bottomRightX": 297,
+      "bottomRightY": 257,
+      "content": "होमं च सतिलैराज्यैर्मासैरपि तथा चरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9771907258270733,
+        "minimumContentConfidenceScore": 0.9025982154396188,
+        "blockTypeConfidenceScore": 0.9999763971175267
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 259,
+      "bottomRightX": 339,
+      "bottomRightY": 284,
+      "content": "उग्रचण्डादिकाः पूज्यास्तथाष्टौ योगिनीः शुभाः ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9706997562706932,
+        "minimumContentConfidenceScore": 0.9181184412266813,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 285,
+      "bottomRightX": 370,
+      "bottomRightY": 352,
+      "content": "One should offer oblations with ghee together with sesame and with different kinds of meat. So also he should worship Ugracanḍā and other eight auspicious Yoginīs. 51",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9913336349984997,
+        "minimumContentConfidenceScore": 0.8127062611852787,
+        "blockTypeConfidenceScore": 0.9999891520726072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 353,
+      "bottomRightX": 301,
+      "bottomRightY": 378,
+      "content": "योगिन्यश्च चतुःषष्टिस्तथा वै कोटियोगिनीः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9646640906719138,
+        "minimumContentConfidenceScore": 0.8603969960516004,
+        "blockTypeConfidenceScore": 0.9999849798550975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 379,
+      "bottomRightX": 334,
+      "bottomRightY": 404,
+      "content": "नवदुर्गास्तथा पूज्या देव्याः सन्निहिताः शुभाः ॥५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9880798431834642,
+        "minimumContentConfidenceScore": 0.9753162215964376,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 405,
+      "bottomRightX": 301,
+      "bottomRightY": 429,
+      "content": "जयन्त्यादिर्गन्धपुर्ष्यस्ता देव्या मूर्तयो यतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9534480891801831,
+        "minimumContentConfidenceScore": 0.8589740033405475,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 431,
+      "bottomRightX": 374,
+      "bottomRightY": 560,
+      "content": "(The adept should) worship the sixtyfour Yoginīs and the ten millions of Yoginīs so also the nine auspicious Durgās, who are always associated with the goddess, Jayantī and others are also to be worshipped with perfume and flowers because all those are the manifestation of the goddess in different forms. 52-53a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976033098894456,
+        "minimumContentConfidenceScore": 0.9124518258080316,
+        "blockTypeConfidenceScore": 0.9999805692637573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 562,
+      "bottomRightX": 337,
+      "bottomRightY": 587,
+      "content": "देव्यः सर्वाणि चास्त्राणि भूषणानि तथैव च ॥५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.98701193203001,
+        "minimumContentConfidenceScore": 0.9711167467440036,
+        "blockTypeConfidenceScore": 0.999957920890168
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 588,
+      "bottomRightX": 302,
+      "bottomRightY": 614,
+      "content": "अङ्गप्रत्यङ्गयुक्तानि वाहनं सिंहमेव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9616805620713299,
+        "minimumContentConfidenceScore": 0.8615919799772671,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 615,
+      "bottomRightX": 331,
+      "bottomRightY": 641,
+      "content": "महिषासुरमदिन्याः पूजयेद् भूतये सदा ॥५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9490628122562065,
+        "minimumContentConfidenceScore": 0.7630463040945775,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 641,
+      "bottomRightX": 378,
+      "bottomRightY": 731,
+      "content": "The adept with a view to gaining prosperity should always worship all the weapons and the ornaments of the goddess Mahiṣa-mardint, which are on her body and on the limbs, and also the lion, her mount. 53b-54",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961734570964564,
+        "minimumContentConfidenceScore": 0.8599940007479694,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 733,
+      "bottomRightX": 307,
+      "bottomRightY": 761,
+      "content": "पुराकल्पे महादेवी मनोः स्वायम्भुवेऽन्तरे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9771195399370505,
+        "minimumContentConfidenceScore": 0.8970385570595796,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 761,
+      "bottomRightX": 335,
+      "bottomRightY": 786,
+      "content": "नृणां कृतयुगस्यादौ सर्वदेवैः स्तुता सदा ॥५५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9841830239262918,
+        "minimumContentConfidenceScore": 0.9614722732703428,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 787,
+      "bottomRightX": 306,
+      "bottomRightY": 813,
+      "content": "महिषासुरनाशाय जगतां हितकाम्यया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9796482200878001,
+        "minimumContentConfidenceScore": 0.9238707006236768,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 813,
+      "bottomRightX": 336,
+      "bottomRightY": 836,
+      "content": "योगनिद्रा महामाया जगद्धात्री जगन्मयी ॥५६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9711109443501715,
+        "minimumContentConfidenceScore": 0.8673158716842349,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 837,
+      "bottomRightX": 385,
+      "bottomRightY": 977,
+      "content": "In the olden times, in the period of Manu Svāyambhuva, at the beginning of the first stage of men the great goddess Yoganidrā, Mahāmāyā, the resort of the worlds and also the embodiment of the worlds was constantly praised by all gods with a view to destroy Mahiṣāsura aiming at the welfare of the living beings. 55-56",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977992770482071,
+        "minimumContentConfidenceScore": 0.9438068860398438,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 123,
+      "bottomRightX": 641,
+      "bottomRightY": 151,
+      "content": "भूजैः षोडशभिर्युक्त्या भद्रकालीति विश्रुता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7929967476225858,
+        "minimumContentConfidenceScore": 0.4988921865579935,
+        "blockTypeConfidenceScore": 0.9999704369697439
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 151,
+      "bottomRightX": 670,
+      "bottomRightY": 176,
+      "content": "क्षीरोदस्योत्तरे तीरे विभ्रती विपुलां तनुम् ॥५७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9609393550576227,
+        "minimumContentConfidenceScore": 0.9193382437725872,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 177,
+      "bottomRightX": 718,
+      "bottomRightY": 239,
+      "content": "The goddess assuming a mighty shape of body with sixteen arms, renowned as Bhadrakālī (appeared) on the northern shore of the milk-ocean. 57",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982346780242612,
+        "minimumContentConfidenceScore": 0.9706085894100169,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 242,
+      "bottomRightX": 645,
+      "bottomRightY": 267,
+      "content": "अतसीपुष्पवर्णाभा ज्वलत्काञ्चनकुण्डला ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931311929249214,
+        "minimumContentConfidenceScore": 0.9842812191700073,
+        "blockTypeConfidenceScore": 0.9999200169669461
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 268,
+      "bottomRightX": 673,
+      "bottomRightY": 290,
+      "content": "जटाजूटसखण्डेन्दुमुकुटत्रयभूषिता ॥५८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9785673521194949,
+        "minimumContentConfidenceScore": 0.9607847666768285,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 291,
+      "bottomRightX": 645,
+      "bottomRightY": 316,
+      "content": "नागहारेण सहिता स्वर्णहारविभूषिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778514748147825,
+        "minimumContentConfidenceScore": 0.9199553856646814,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 317,
+      "bottomRightX": 673,
+      "bottomRightY": 340,
+      "content": "शूलं चक्रं च खड्गं च शङ्खं वाणं तथैव च ॥५९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9867239106787746,
+        "minimumContentConfidenceScore": 0.93134431786572,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 341,
+      "bottomRightX": 649,
+      "bottomRightY": 365,
+      "content": "शक्ति वज्रं च दण्डं च नित्यं दक्षिणवाहुभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9865898360920882,
+        "minimumContentConfidenceScore": 0.9562980605849077,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 366,
+      "bottomRightX": 673,
+      "bottomRightY": 390,
+      "content": "विभ्रती सततं देवी विकाशिदशनोज्ज्वला ॥६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9787452942397021,
+        "minimumContentConfidenceScore": 0.9044838553399697,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 391,
+      "bottomRightX": 647,
+      "bottomRightY": 415,
+      "content": "खेटकं चर्मं चापं च पाशं चाङ्कुशमेव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9687599503130886,
+        "minimumContentConfidenceScore": 0.8819228770890456,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 416,
+      "bottomRightX": 676,
+      "bottomRightY": 442,
+      "content": "घण्टां पशुं च मुषलं विभ्रती वामपाणिभिः ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9781056655911264,
+        "minimumContentConfidenceScore": 0.9009025776315056,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 443,
+      "bottomRightX": 648,
+      "bottomRightY": 465,
+      "content": "सिंहस्था नयने रक्तवर्णस्त्रिभिरतिज्वला ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9381916398059658,
+        "minimumContentConfidenceScore": 0.8397720563917249,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 467,
+      "bottomRightX": 678,
+      "bottomRightY": 493,
+      "content": "शूलेन महिषं भित्त्वा तिष्ठन्तो परमेश्वरी ॥६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9549730255908356,
+        "minimumContentConfidenceScore": 0.8956262120097144,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 494,
+      "bottomRightX": 652,
+      "bottomRightY": 517,
+      "content": "वामपदेन चाक्रम्य तत्र देवी जगन्मयी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9884592217888644,
+        "minimumContentConfidenceScore": 0.9379310727822255,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 520,
+      "bottomRightX": 733,
+      "bottomRightY": 834,
+      "content": "She with the lusture of the colour of flaxblossom, with earrings made of flaming gold, being adorned with long twisted hair, and with three diadems together with the crescent (moon), having a snake as her necklace and adorned with golden necklaces, always holding a trident and discus, a sword, a conch-shell, an arrow, a lance, thunderbolt and a staff in her right arms and (looks) splendid with her radiant teeth; the goddess is always holding a shield, a hide and a bow, a noose and a hook, a bell and an axe, and a mac in her left hands; the Goddess, who is supreme, in whom the worlds are contained, was standing on a lion, flaming violently with three eyes, which were of the colour of blood, keeping on piercing Mahiṣa with the trident while treading upon him with her left foot. 58b-63a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977923710209012,
+        "minimumContentConfidenceScore": 0.8916134900618,
+        "blockTypeConfidenceScore": 0.9999561329040609
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 834,
+      "bottomRightX": 694,
+      "bottomRightY": 861,
+      "content": "तां दृष्ट्वा सकला देवाः प्रणम्य परमेश्वरीम् ॥६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932784498510671,
+        "minimumContentConfidenceScore": 0.9846026719719275,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 861,
+      "bottomRightX": 669,
+      "bottomRightY": 887,
+      "content": "नोचुः किञ्चन तं दृष्ट्वा निहतं महिषासुरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9735160801432771,
+        "minimumContentConfidenceScore": 0.9264404057415367,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 886,
+      "bottomRightX": 735,
+      "bottomRightY": 931,
+      "content": "The gods bowed to the supreme goddess after they had beheld her killing Mahiṣa but did not speak a word. 63b-64a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999629178443262,
+        "minimumContentConfidenceScore": 0.9996582246165773,
+        "blockTypeConfidenceScore": 0.9999871255623688
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 943,
+      "bottomRightX": 501,
+      "bottomRightY": 970,
+      "content": "1. विपुलं वपुः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9167116373830453,
+        "minimumContentConfidenceScore": 0.7489720821325572,
+        "blockTypeConfidenceScore": 0.6393642007121467
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 547,
+      "topLeftY": 943,
+      "bottomRightX": 609,
+      "bottomRightY": 966,
+      "content": "2. प्रोचुः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945393474502332,
+        "minimumContentConfidenceScore": 0.9837791028918369,
+        "blockTypeConfidenceScore": 0.9999349159632668
+      },
+      "type": "references"
+    }
+  ]
+}

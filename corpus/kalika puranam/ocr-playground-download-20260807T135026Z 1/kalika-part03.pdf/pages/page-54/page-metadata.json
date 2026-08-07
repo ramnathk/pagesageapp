@@ -1,0 +1,587 @@
+{
+  "index": 53,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1023,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9594044379722317,
+    "minimumPageConfidenceScore": 0.1795726809360594
+  },
+  "blocks": [
+    {
+      "topLeftX": 44,
+      "topLeftY": 42,
+      "bottomRightX": 73,
+      "bottomRightY": 60,
+      "content": "136",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999477890584575,
+        "minimumContentConfidenceScore": 0.9999477890584575,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 621,
+      "topLeftY": 46,
+      "bottomRightX": 723,
+      "bottomRightY": 70,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962790701478852,
+        "minimumContentConfidenceScore": 0.9962790701478852,
+        "blockTypeConfidenceScore": 0.9999985144723703
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 85,
+      "bottomRightX": 301,
+      "bottomRightY": 111,
+      "content": "वास्वादनीयः शुभ्रांशुः कलाशेपोऽनुमासतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8503120672789285,
+        "minimumContentConfidenceScore": 0.7784336727584154,
+        "blockTypeConfidenceScore": 0.998074788076791
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 112,
+      "bottomRightX": 349,
+      "bottomRightY": 137,
+      "content": "आमावास्यापराङ्मे तु पितृभी रोहिणीगृहे ॥ १०१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9028233023961831,
+        "minimumContentConfidenceScore": 0.7004699851711512,
+        "blockTypeConfidenceScore": 0.9999094091471806
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 138,
+      "bottomRightX": 366,
+      "bottomRightY": 204,
+      "content": "Every month on the later part of the black moon day (amānasya) the host of ancestors (pitṛgaṇas) should eat the moon in the residence of Rohiṇī. 101",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.984157263209696,
+        "minimumContentConfidenceScore": 0.8094596522131143,
+        "blockTypeConfidenceScore": 0.999979258013377
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 206,
+      "bottomRightX": 320,
+      "bottomRightY": 230,
+      "content": "तस्यैवास्वादनात् कथ्यं वृद्धि यास्यति चान्वहम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7772440277500746,
+        "minimumContentConfidenceScore": 0.39795865414844345,
+        "blockTypeConfidenceScore": 0.9999213280559782
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 230,
+      "bottomRightX": 352,
+      "bottomRightY": 255,
+      "content": "तेन कथ्येन पितरस्तृप्ति यास्यन्ति वै पराम् ॥ १०२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914491320497731,
+        "minimumContentConfidenceScore": 0.9700932054160992,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 256,
+      "bottomRightX": 365,
+      "bottomRightY": 319,
+      "content": "With the eating of the moon by the ancestors (pitṛgaṇa) the offerings to the ancestors (kavya) shall increase and they will relish it exceedingly. 102",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966655623415841,
+        "minimumContentConfidenceScore": 0.9254253878939779,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 175,
+      "topLeftY": 322,
+      "bottomRightX": 253,
+      "bottomRightY": 343,
+      "content": "मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9420697285870714,
+        "minimumContentConfidenceScore": 0.8842211088714151,
+        "blockTypeConfidenceScore": 0.651057983992773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 347,
+      "bottomRightX": 294,
+      "bottomRightY": 372,
+      "content": "ततः सुरगणाः सर्वे यथोक्तं विधिना तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9745978025989078,
+        "minimumContentConfidenceScore": 0.9396522199874083,
+        "blockTypeConfidenceScore": 0.9999787811971367
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 373,
+      "bottomRightX": 327,
+      "bottomRightY": 397,
+      "content": "चक्रलोकहितार्थाय चन्द्रस्य क्षय वृद्धये ॥ १०३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.954245721258327,
+        "minimumContentConfidenceScore": 0.7291953421567805,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 401,
+      "bottomRightX": 153,
+      "bottomRightY": 422,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.864298155874781,
+        "minimumContentConfidenceScore": 0.7769932641733748,
+        "blockTypeConfidenceScore": 0.9455085919515717
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 425,
+      "bottomRightX": 365,
+      "bottomRightY": 493,
+      "content": "Then the assembly of the gods with a view to doing good to the entire people did everything as directed by the creator Brahmā for the increase and the wane of the moon. 103",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984117909047424,
+        "minimumContentConfidenceScore": 0.9723963173785197,
+        "blockTypeConfidenceScore": 0.99995696730009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 494,
+      "bottomRightX": 289,
+      "bottomRightY": 517,
+      "content": "महादेवोऽपि चन्द्रार्घं स्वरूपं परमात्मनः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9137726617473817,
+        "minimumContentConfidenceScore": 0.6661532111720354,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 518,
+      "bottomRightX": 343,
+      "bottomRightY": 545,
+      "content": "जग्राह देवैर्विभिना शिरसा क्षुषितो भूशम् ॥ १०४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.888433681531969,
+        "minimumContentConfidenceScore": 0.7042190031386978,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 546,
+      "bottomRightX": 362,
+      "bottomRightY": 630,
+      "content": "Though Mahādeva was in a highly agitated mind, he being requested by Brahmā and the gods, wore a digit of the moon, which was a part of His self, the Supreme Being on his head. 104",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995354859196467,
+        "minimumContentConfidenceScore": 0.9909084687023256,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 633,
+      "bottomRightX": 274,
+      "bottomRightY": 659,
+      "content": "यत्तेजः परमं नित्यमजमव्ययमक्षयम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9227332922177761,
+        "minimumContentConfidenceScore": 0.8845488744809296,
+        "blockTypeConfidenceScore": 0.9999896288992495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 662,
+      "bottomRightX": 335,
+      "bottomRightY": 687,
+      "content": "तत्स्वरूपा चन्द्रकला शापतस्तु क्षयं गता ॥ १०५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903395743100762,
+        "minimumContentConfidenceScore": 0.9559465562898616,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 686,
+      "bottomRightX": 361,
+      "bottomRightY": 774,
+      "content": "The light (tejaḥ) in that digit of the moon (on the head of Śiva) is in fact, the Supreme Being itself, birthless and deathless, which never reduces; however, it waned by the curse of Daḥsā. 105",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.982102539930459,
+        "minimumContentConfidenceScore": 0.5185744832341587,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 779,
+      "bottomRightX": 286,
+      "bottomRightY": 807,
+      "content": "प्रविशति यदा ज्योतिरानन्दमजरं परम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9886453768880885,
+        "minimumContentConfidenceScore": 0.9632297163142597,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 807,
+      "bottomRightX": 336,
+      "bottomRightY": 836,
+      "content": "योगिनस्तु तदा तेषां चिन्तनं लोनमेष्यति ॥ १०६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9791847021557659,
+        "minimumContentConfidenceScore": 0.8645527137509813,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 838,
+      "bottomRightX": 362,
+      "bottomRightY": 906,
+      "content": "The Supreme Light, the embodiment of joy, which never gets deemed, when enters into the mind of the ascetics then their meditations merges in it. 106",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995936621897865,
+        "minimumContentConfidenceScore": 0.9953689401048613,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 920,
+      "bottomRightX": 151,
+      "bottomRightY": 940,
+      "content": "1. अमावास्यापराङ्मे B.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9269150437075724,
+        "minimumContentConfidenceScore": 0.8153808465761364,
+        "blockTypeConfidenceScore": 0.45982006890221816
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 92,
+      "bottomRightX": 648,
+      "bottomRightY": 119,
+      "content": "महादेवशिरःसंस्थे लीने चित्ते सुधानिषौ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8325506671063193,
+        "minimumContentConfidenceScore": 0.6197731118094241,
+        "blockTypeConfidenceScore": 0.999910362648254
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 120,
+      "bottomRightX": 700,
+      "bottomRightY": 146,
+      "content": "चन्द्रद्वारा भवेन्मुक्तिरित्येवं वैदिकी श्रुतिः ॥ १०७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9559651305388258,
+        "minimumContentConfidenceScore": 0.797093208632452,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 152,
+      "bottomRightX": 716,
+      "bottomRightY": 216,
+      "content": "The ascetics attain salvation by the grace of Candra (moon) when their mind merges in the light of the digit (of the moon) which is on the head of Śiva, thus say the Vedas. 107",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993301418418777,
+        "minimumContentConfidenceScore": 0.9812515583184463,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 221,
+      "bottomRightX": 652,
+      "bottomRightY": 247,
+      "content": "एतत् ज्ञात्वा महादेवः क्षयवृद्धध्वनिकृतम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8700394020276172,
+        "minimumContentConfidenceScore": 0.6953980625364122,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 247,
+      "bottomRightX": 695,
+      "bottomRightY": 272,
+      "content": "हिताय सर्वलोकानां जग्राह शिरसा विधुम् ॥ १०८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.962082418347904,
+        "minimumContentConfidenceScore": 0.8241444335303141,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 278,
+      "bottomRightX": 715,
+      "bottomRightY": 342,
+      "content": "After realising -Il these aspects of the subject Mahādeva wore a digit of the moon on his (fore) head, which never increases or wanes. 108",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9788642637318667,
+        "minimumContentConfidenceScore": 0.4807861032429612,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 344,
+      "bottomRightX": 662,
+      "bottomRightY": 372,
+      "content": "चन्द्रज्योत्स्नासमायोगादौपथ्यो यान्ति वृद्धये।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.976591074268939,
+        "minimumContentConfidenceScore": 0.9374124730607533,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 372,
+      "bottomRightX": 687,
+      "bottomRightY": 397,
+      "content": "सर्वौ षधिषु वृद्धासु प्रवर्तन्ते ततोऽध्वराः ॥ १०९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9234972025072252,
+        "minimumContentConfidenceScore": 0.583239196796342,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 401,
+      "bottomRightX": 715,
+      "bottomRightY": 464,
+      "content": "By the rays of the moon the plants had their luxuriant growth and with the growth of the plants there were performed and more sacrifices. 109",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986951025061344,
+        "minimumContentConfidenceScore": 0.9714633064521789,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 470,
+      "bottomRightX": 674,
+      "bottomRightY": 498,
+      "content": "अध्वरेषु प्रवृत्तं भू स्वान् स्वान् भागांस्तु देवताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8314889878231938,
+        "minimumContentConfidenceScore": 0.1795726809360594,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 498,
+      "bottomRightX": 689,
+      "bottomRightY": 524,
+      "content": "परिगृह्णन्ति पितरस्तथा कथ्यानि भूरिशः ॥ ११० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9834330644352623,
+        "minimumContentConfidenceScore": 0.9459902635032192,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 527,
+      "bottomRightX": 714,
+      "bottomRightY": 594,
+      "content": "The sacrifices having been performed the gods used to have their due share in the sacrifices and the group of the ancestors started taking kavyas in big proportion. 110",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936556293629957,
+        "minimumContentConfidenceScore": 0.8443106762171871,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 599,
+      "bottomRightX": 646,
+      "bottomRightY": 628,
+      "content": "अमृतं ब्रह्मणा सृष्टं यद् देवेभ्यः पुरातनम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9627534827958307,
+        "minimumContentConfidenceScore": 0.8106180375002021,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 628,
+      "bottomRightX": 684,
+      "bottomRightY": 653,
+      "content": "तेन तृप्यन्ति हीना ये हव्यभागेन देवताः ॥ १११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9564624915810575,
+        "minimumContentConfidenceScore": 0.8528509925823445,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 658,
+      "bottomRightX": 714,
+      "bottomRightY": 725,
+      "content": "Those of such gods, who have no share of the sacrifice, remain content with the nectar which was created by Brahmā for the gods in ancient time. 111",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999532322562971,
+        "minimumContentConfidenceScore": 0.9996814998633989,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 728,
+      "bottomRightX": 664,
+      "bottomRightY": 757,
+      "content": "यज्ञेनाप्यायितं तच्च ज्योत्स्नाभिर्वृद्धिमेति वै।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9795095957079946,
+        "minimumContentConfidenceScore": 0.9399788223179755,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 758,
+      "bottomRightX": 717,
+      "bottomRightY": 784,
+      "content": "यज्ञज्योत्स्ना विनाभूतं तच्च स्यात् क्षीणमन्यथा ॥ ११२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996347265713277,
+        "minimumContentConfidenceScore": 0.983168951071335,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 791,
+      "bottomRightX": 714,
+      "bottomRightY": 855,
+      "content": "The nectar becomes full by the sacrifice and by the rays of the moon, and it goes on increasing. Without the sacrifice and the rays it reduces instantly. 112",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999882208814571,
+        "minimumContentConfidenceScore": 0.9999390877636344,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 860,
+      "bottomRightX": 652,
+      "bottomRightY": 888,
+      "content": "अतोऽमृतस्य यज्ञस्य चन्द्रमाः कारणं स्वयम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9894890782769428,
+        "minimumContentConfidenceScore": 0.9684284290063087,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 888,
+      "bottomRightX": 700,
+      "bottomRightY": 915,
+      "content": "अतो दक्षस्य शापात्तु रक्षायै तच्चिक्रीषितम् ॥ ११३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9551703536194331,
+        "minimumContentConfidenceScore": 0.7078753548280089,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 929,
+      "bottomRightX": 482,
+      "bottomRightY": 951,
+      "content": "1. श्रीनो चित्ते V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8839540112330709,
+        "minimumContentConfidenceScore": 0.5983452469352446,
+        "blockTypeConfidenceScore": 0.9853500304399083
+      },
+      "type": "references"
+    }
+  ]
+}

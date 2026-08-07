@@ -1,0 +1,561 @@
+{
+  "index": 41,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1018,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9474716690871101,
+    "minimumPageConfidenceScore": 0.1759913097568101
+  },
+  "blocks": [
+    {
+      "topLeftX": 17,
+      "topLeftY": 55,
+      "bottomRightX": 50,
+      "bottomRightY": 74,
+      "content": "218",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999897967263424,
+        "minimumContentConfidenceScore": 0.999897967263424,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 597,
+      "topLeftY": 41,
+      "bottomRightX": 701,
+      "bottomRightY": 62,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9941553669948285,
+        "minimumContentConfidenceScore": 0.9941553669948285,
+        "blockTypeConfidenceScore": 0.9999995048233361
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 31,
+      "topLeftY": 98,
+      "bottomRightX": 358,
+      "bottomRightY": 182,
+      "content": "appear in front of you, you shall recognise me by my green horn in (the lake of) Puṣkara. Then creating the world a new by my grace, O great one! you shall get the eternal prosperity, which is rare in the three worlds.¹",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9805927114569732,
+        "minimumContentConfidenceScore": 0.5365340288941612,
+        "blockTypeConfidenceScore": 0.9994840900826845
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 182,
+      "bottomRightX": 240,
+      "bottomRightY": 203,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.916020179768165,
+        "minimumContentConfidenceScore": 0.8519354571187919,
+        "blockTypeConfidenceScore": 0.7497539597075132
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 206,
+      "bottomRightX": 287,
+      "bottomRightY": 231,
+      "content": "इति दत्त्वा वरं तस्मै मत्स्यस्तेन नमस्कृतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9814666024030552,
+        "minimumContentConfidenceScore": 0.9437218744212149,
+        "blockTypeConfidenceScore": 0.9661074943738999
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 231,
+      "bottomRightX": 316,
+      "bottomRightY": 257,
+      "content": "अन्तर्दधे जगन्नाथो लोकानुग्रहकारकः ॥५६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9483311150673799,
+        "minimumContentConfidenceScore": 0.9057086965711939,
+        "blockTypeConfidenceScore": 0.9959447990150717
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 257,
+      "bottomRightX": 141,
+      "bottomRightY": 277,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8970893402847939,
+        "minimumContentConfidenceScore": 0.7769390573913422,
+        "blockTypeConfidenceScore": 0.40480097277954763
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 274,
+      "bottomRightX": 362,
+      "bottomRightY": 331,
+      "content": "That fish, the lord of the world, the doer of good to the people thus bestowing the boons (upon Manu), disappeared then and there after being saluted by Manu. 56",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981123909398373,
+        "minimumContentConfidenceScore": 0.9735654930302428,
+        "blockTypeConfidenceScore": 0.999864477404056
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 331,
+      "bottomRightX": 291,
+      "bottomRightY": 357,
+      "content": "स्वायम्भुवोऽपि भगवानन्तर्धानं गते हरो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8955619929302105,
+        "minimumContentConfidenceScore": 0.757928827911762,
+        "blockTypeConfidenceScore": 0.999348350118397
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 357,
+      "bottomRightX": 319,
+      "bottomRightY": 382,
+      "content": "यथोक्तं हरिणा पूर्वं नावं रज्जुं तथाकरोत् ॥५७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9781855155969991,
+        "minimumContentConfidenceScore": 0.9573087300052486,
+        "blockTypeConfidenceScore": 0.9999654305001977
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 382,
+      "bottomRightX": 366,
+      "bottomRightY": 445,
+      "content": "Hari having been disappeared lord Svāyambhuva got the boat and the rope manufactured as has been advised by Hari earlier. 57",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980358832878082,
+        "minimumContentConfidenceScore": 0.9722686344345284,
+        "blockTypeConfidenceScore": 0.9998914121268349
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 445,
+      "bottomRightX": 294,
+      "bottomRightY": 470,
+      "content": "सर्वयज्ञियवृक्षौषाञ्छित्वा स्वायम्भुवस्तदा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9444095625929971,
+        "minimumContentConfidenceScore": 0.8972900206796307,
+        "blockTypeConfidenceScore": 0.9996628706005333
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 470,
+      "bottomRightX": 326,
+      "bottomRightY": 494,
+      "content": "उद्ध्वं कारयामास वास्यादिभिरसो तरिम् ॥५८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8502542122589489,
+        "minimumContentConfidenceScore": 0.5246275386090917,
+        "blockTypeConfidenceScore": 0.9999898673126559
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 494,
+      "bottomRightX": 294,
+      "bottomRightY": 519,
+      "content": "तेषां वल्कसमुद्भूतसूत्रसङ्घैर्वटीरिकाम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9473333865423712,
+        "minimumContentConfidenceScore": 0.9075886506758044,
+        "blockTypeConfidenceScore": 0.9999437363807097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 519,
+      "bottomRightX": 309,
+      "bottomRightY": 543,
+      "content": "पूर्वोक्तेन प्रमाणेन कारयामास वै मनुः ॥५९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951859859200697,
+        "minimumContentConfidenceScore": 0.986673032147474,
+        "blockTypeConfidenceScore": 0.9999839070045525
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 543,
+      "bottomRightX": 369,
+      "bottomRightY": 620,
+      "content": "Manu caused all varieties of sacrificial trees cut and the planks extracted by the axe, and other weapons and manufactured the boat and the rope too, as per measurement given. 58-59",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981376348676304,
+        "minimumContentConfidenceScore": 0.9582789497387244,
+        "blockTypeConfidenceScore": 0.9999330088642737
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 620,
+      "bottomRightX": 281,
+      "bottomRightY": 649,
+      "content": "ततः कालेन महता वृत्तं युद्धं महाद्भूतम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9805686837171801,
+        "minimumContentConfidenceScore": 0.944666077127331,
+        "blockTypeConfidenceScore": 0.999864477404056
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 649,
+      "bottomRightX": 310,
+      "bottomRightY": 675,
+      "content": "विष्णोयज्ञवराहस्य शरभस्य हरस्य च ॥६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9708141782417083,
+        "minimumContentConfidenceScore": 0.926096263728424,
+        "blockTypeConfidenceScore": 0.9999783043793048
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 675,
+      "bottomRightX": 370,
+      "bottomRightY": 741,
+      "content": "In course of time a terrible fight took place between Viṣṇu, in the form of a sacrificial boar (Varāha) and Śambhu, in the form of Śarabha.² 60",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9895460972585796,
+        "minimumContentConfidenceScore": 0.8771102424095155,
+        "blockTypeConfidenceScore": 0.9998219330388024
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 741,
+      "bottomRightX": 298,
+      "bottomRightY": 766,
+      "content": "ततो जलप्लवे जाते विध्वस्ते भुवनत्रये।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9124491199547518,
+        "minimumContentConfidenceScore": 0.6831656509340716,
+        "blockTypeConfidenceScore": 0.9999346775747843
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 766,
+      "bottomRightX": 334,
+      "bottomRightY": 792,
+      "content": "तथा रज्ज्वा तरि वध्वा बीजान्यादाय सर्वशः ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9454985929147669,
+        "minimumContentConfidenceScore": 0.7259072321228864,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 806,
+      "bottomRightX": 373,
+      "bottomRightY": 860,
+      "content": "* These two verses are not traceable in the MSS of Assam and hence not included in the edition prepared by this translator.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9876059577330214,
+        "minimumContentConfidenceScore": 0.7186451166941891,
+        "blockTypeConfidenceScore": 0.5736012429819229
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 860,
+      "bottomRightX": 301,
+      "bottomRightY": 934,
+      "content": "1. नावं दृढतरां ततः M. ... रसो तरीय V.\n2. वल्कसमुद्भूत ... वदीयभिम् M. ... वल्कसमुद्भूत ... V.\n3. A mythical animal with six or eight feet.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9220645050128112,
+        "minimumContentConfidenceScore": 0.4882026622662705,
+        "blockTypeConfidenceScore": 0.6660158316025955
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 87,
+      "bottomRightX": 610,
+      "bottomRightY": 116,
+      "content": "वेदानुर्पीस्तदा सप्तदशं ऽवदाय वै मनुः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8327831499651159,
+        "minimumContentConfidenceScore": 0.44980678604713903,
+        "blockTypeConfidenceScore": 0.9990920926174017
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 111,
+      "bottomRightX": 634,
+      "bottomRightY": 141,
+      "content": "तस्यां नावि समाधाय तोयमग्रे चराचरे ॥६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8753629885603874,
+        "minimumContentConfidenceScore": 0.5797530578308853,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 138,
+      "bottomRightX": 625,
+      "bottomRightY": 165,
+      "content": "स्वायम्भुवस्तदा मत्स्यं हरि सस्मार नौगतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9830115468127915,
+        "minimumContentConfidenceScore": 0.9577219067852764,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 162,
+      "bottomRightX": 655,
+      "bottomRightY": 190,
+      "content": "ततो जलानामुपरि सश्रुङ्ग इव पर्वतः ॥६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.860930962326,
+        "minimumContentConfidenceScore": 0.49915121007578145,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 187,
+      "bottomRightX": 622,
+      "bottomRightY": 215,
+      "content": "उदितश्चैकश्रुङ्गं ण विष्णुर्मत्स्यस्वरूपधृक्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.858639941487111,
+        "minimumContentConfidenceScore": 0.7937772565975743,
+        "blockTypeConfidenceScore": 0.9995750803157029
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 212,
+      "bottomRightX": 640,
+      "bottomRightY": 239,
+      "content": "आगतस्तत्र नचिरापत्रास्ते तरिणा मनुः ॥६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9422619385619729,
+        "minimumContentConfidenceScore": 0.7378978981643942,
+        "blockTypeConfidenceScore": 0.9999524377560001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 386,
+      "topLeftY": 234,
+      "bottomRightX": 707,
+      "bottomRightY": 476,
+      "content": "Then due to the occurrence of flood the three worlds having been destroyed, Manu collected the seeds of all, the Vedas and seventeen (?) sages and put them all in that boat. The boat remained floated on the flood water, which submerged the movables and immovables. Manu then tied up the boat with that rope and he himself being seated in the boat meditated upon Hari, in the form of fish. Viṣṇu then appeared on the surface of the water in the form of a fish with one horn, and looked like a mountain with one peak. He (the fish) rushed immediately towards Manu, where he was staying with the boat. 61-64",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989990910683891,
+        "minimumContentConfidenceScore": 0.9553361832357908,
+        "blockTypeConfidenceScore": 0.997035022388834
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 470,
+      "bottomRightX": 638,
+      "bottomRightY": 498,
+      "content": "तरिमादह्य विपुले तोयराशौ भयङ्करे।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8787519205628003,
+        "minimumContentConfidenceScore": 0.6021620027456688,
+        "blockTypeConfidenceScore": 0.9999330088642737
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 494,
+      "bottomRightX": 674,
+      "bottomRightY": 524,
+      "content": "यावञ्चलाचलं तोयं तावत् पृष्ठे तरि न्यधात् ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9292545184127302,
+        "minimumContentConfidenceScore": 0.7440152629773303,
+        "blockTypeConfidenceScore": 0.9999819997211749
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 519,
+      "bottomRightX": 711,
+      "bottomRightY": 591,
+      "content": "He (the fish) coming to the boat, which was moving violently in that terrific mass of water, put it on his back and kept it there till the water remained moving. 65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998918684573853,
+        "minimumContentConfidenceScore": 0.9993583507665695,
+        "blockTypeConfidenceScore": 0.9998440985540105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 587,
+      "bottomRightX": 640,
+      "bottomRightY": 614,
+      "content": "जले प्रकृतिमापन्ने श्रुङ्गं वध्वा वटीरिकाम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9771746079873328,
+        "minimumContentConfidenceScore": 0.9461177400915547,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 611,
+      "bottomRightX": 662,
+      "bottomRightY": 639,
+      "content": "तां नावं नोदयामास सहस्रं दैववत्सरान् ॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9756562273816534,
+        "minimumContentConfidenceScore": 0.9289490692382886,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 636,
+      "bottomRightX": 714,
+      "bottomRightY": 710,
+      "content": "When the water became normal he tied up the boat to his own horn and kept it carrying for one thousand years by the standard of the gods. 66",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999042643504423,
+        "minimumContentConfidenceScore": 0.9995852046036113,
+        "blockTypeConfidenceScore": 0.9999598280839657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 707,
+      "bottomRightX": 623,
+      "bottomRightY": 736,
+      "content": "स्वं नावमवष्टभ्य दधार परमेश्वरः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9231522744203212,
+        "minimumContentConfidenceScore": 0.8426496343050331,
+        "blockTypeConfidenceScore": 0.9998588761135945
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 733,
+      "bottomRightX": 660,
+      "bottomRightY": 761,
+      "content": "योगनिद्रा जगद्गात्री समासीदद्वटीरिकाम् ॥६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8805149063743141,
+        "minimumContentConfidenceScore": 0.734942844592648,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 756,
+      "bottomRightX": 718,
+      "bottomRightY": 831,
+      "content": "The Lord Parameivara himself supported firmly the boat, and Yoganidrā, who supports the world, herself resided on the rope. 67",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9890114904812682,
+        "minimumContentConfidenceScore": 0.8863666282842797,
+        "blockTypeConfidenceScore": 0.9999144150525098
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 825,
+      "bottomRightX": 649,
+      "bottomRightY": 854,
+      "content": "ततः शनैः शनैस्तोये शोपं गच्छति वै चिरात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9126355190624859,
+        "minimumContentConfidenceScore": 0.5765173790532863,
+        "blockTypeConfidenceScore": 0.999952080163394
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 850,
+      "bottomRightX": 678,
+      "bottomRightY": 879,
+      "content": "पश्चिमं हिमवच्छृङ्गं सुमग्नं तोयमध्यतः ॥६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9700939267770388,
+        "minimumContentConfidenceScore": 0.9321713887305543,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 895,
+      "bottomRightX": 616,
+      "bottomRightY": 921,
+      "content": "1. सप्तदश M. 2. रुद्रौष्ठ M. 3. स्वयं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9162594774408183,
+        "minimumContentConfidenceScore": 0.46758185215387643,
+        "blockTypeConfidenceScore": 0.6032761941789445
+      },
+      "type": "references"
+    }
+  ]
+}

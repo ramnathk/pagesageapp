@@ -1,0 +1,483 @@
+{
+  "index": 39,
+  "dimensions": {
+    "dpi": 129,
+    "height": 1024,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9633808492066286,
+    "minimumPageConfidenceScore": 0.15930780897128327
+  },
+  "blocks": [
+    {
+      "topLeftX": 35,
+      "topLeftY": 50,
+      "bottomRightX": 187,
+      "bottomRightY": 74,
+      "content": "Chapter Fifty Seven",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999749007847819,
+        "minimumContentConfidenceScore": 0.9999654708124608,
+        "blockTypeConfidenceScore": 0.9998232162653818
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 688,
+      "topLeftY": 55,
+      "bottomRightX": 717,
+      "bottomRightY": 73,
+      "content": "403",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999736554414602,
+        "minimumContentConfidenceScore": 0.9999736554414602,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 101,
+      "bottomRightX": 304,
+      "bottomRightY": 129,
+      "content": "एते शुभाशुभस्येह कर्मणो नव साक्षिणः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9431433255106487,
+        "minimumContentConfidenceScore": 0.8958888097502332,
+        "blockTypeConfidenceScore": 0.9994689663401527
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 129,
+      "bottomRightX": 347,
+      "bottomRightY": 159,
+      "content": "ततः पुनर्हू फडिति पार्वर्मधस्तथा ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.766225601199404,
+        "minimumContentConfidenceScore": 0.46283838272625916,
+        "blockTypeConfidenceScore": 0.9999823573372132
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 159,
+      "bottomRightX": 319,
+      "bottomRightY": 188,
+      "content": "आत्मानं क्रोधदृष्ट्याथ निरीक्ष्य सुमना भवेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862110433335198,
+        "minimumContentConfidenceScore": 0.9581199623947766,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 187,
+      "bottomRightX": 364,
+      "bottomRightY": 325,
+      "content": "The sun, the moon, Yama (the god of death) the Time (eternal) and the five gross elements—these nine are the witnesses of good and evil deeds (by human being) in this world. Thereafter uttering the (mystic syllables) hūṃ, phaṭ again one should look aside, upwards and oneself with an angry look and then compose himself in one's mind. 17b-19a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961774379135521,
+        "minimumContentConfidenceScore": 0.8371692723948304,
+        "blockTypeConfidenceScore": 0.9999396837375756
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 326,
+      "bottomRightX": 347,
+      "bottomRightY": 354,
+      "content": "एवं कृते प्रथमतः पापोत्सारणकर्मणि ॥१९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9269444572660731,
+        "minimumContentConfidenceScore": 0.7095530196752817,
+        "blockTypeConfidenceScore": 0.9998282489203051
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 355,
+      "bottomRightX": 320,
+      "bottomRightY": 382,
+      "content": "यत् स्याद् दृढतरं पापं तद् दूरे चावतिष्ठते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9773939789813918,
+        "minimumContentConfidenceScore": 0.8860423092540389,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 382,
+      "bottomRightX": 346,
+      "bottomRightY": 410,
+      "content": "अतीते पूजने स्थानं स्वं प्रयाति पुनश्च यत् ॥२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.947713928528669,
+        "minimumContentConfidenceScore": 0.7934576894299974,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 410,
+      "bottomRightX": 293,
+      "bottomRightY": 436,
+      "content": "यत् स्यादल्पतरं पापं तन्नाशमुपगच्छति।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9915303672140497,
+        "minimumContentConfidenceScore": 0.9828838300660762,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 436,
+      "bottomRightX": 347,
+      "bottomRightY": 465,
+      "content": "ॐ अः फडितिमन्त्रेण पूजावेदो ततो विशेत् ॥२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9576872605553259,
+        "minimumContentConfidenceScore": 0.8947734591385951,
+        "blockTypeConfidenceScore": 0.9998967754092747
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 465,
+      "bottomRightX": 366,
+      "bottomRightY": 589,
+      "content": "After the adept has performed this act in the process of removing sins in this way, the greater sins remain far away, however, when the worship is over they return to their original place, while the lesser evils are annihilated. Thereafter, the adept should approach the altar of worship (enter the place of worship) by uttering the mantra 'am phaṭ'. 19b-21",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995834156265147,
+        "minimumContentConfidenceScore": 0.7978894691604014,
+        "blockTypeConfidenceScore": 0.9999830725678546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 588,
+      "bottomRightX": 320,
+      "bottomRightY": 613,
+      "content": "पूजने त्यक्तपापस्य काममिष्टं क्षणाद् भवेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946362030395516,
+        "minimumContentConfidenceScore": 0.9900719562680771,
+        "blockTypeConfidenceScore": 0.9999734170346474
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 613,
+      "bottomRightX": 348,
+      "bottomRightY": 641,
+      "content": "नाराचमुद्रया दृष्ट्वा समया 'सम्प्रलोकयेत् ॥२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8877559602857088,
+        "minimumContentConfidenceScore": 0.6499086128978473,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 641,
+      "bottomRightX": 322,
+      "bottomRightY": 666,
+      "content": "पुष्पनैवेद्यगन्धादि ह्रीं हूँ फडिति मन्त्रकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8718113042095498,
+        "minimumContentConfidenceScore": 0.7003909131265912,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 666,
+      "bottomRightX": 348,
+      "bottomRightY": 693,
+      "content": "यदात्मनानवज्ञातं सम्यक् पुष्पादिदूषणम् ॥२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842663081652457,
+        "minimumContentConfidenceScore": 0.962796548072111,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 693,
+      "bottomRightX": 322,
+      "bottomRightY": 719,
+      "content": "अस्पृश्यस्पर्शनं वापि यदन्यायाजितं च वा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9875663412437362,
+        "minimumContentConfidenceScore": 0.9714243995120957,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 719,
+      "bottomRightX": 348,
+      "bottomRightY": 745,
+      "content": "तथा निर्मात्यसंसृष्टं कीटाचारोहणं च यत् ॥२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.92179302768242,
+        "minimumContentConfidenceScore": 0.6342953295957525,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 745,
+      "bottomRightX": 322,
+      "bottomRightY": 772,
+      "content": "तत्सर्वं नाशमायाति नैवेद्याद्यवलोकनात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9562430259611538,
+        "minimumContentConfidenceScore": 0.8760690811138657,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 772,
+      "bottomRightX": 348,
+      "bottomRightY": 800,
+      "content": "ततो रमितिमन्त्रेण शिखां दीपस्य संस्पृशेत् ॥२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9823328113295221,
+        "minimumContentConfidenceScore": 0.938194758583161,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 803,
+      "bottomRightX": 367,
+      "bottomRightY": 918,
+      "content": "The desire of every one who has got his sins removed will immediately be fulfilled in the worship. Exhibiting the nāraśamudrā then the adept should glance with samayā look, by pronouncing the bijamantra 'hrīṃ, hrūṃ phaṭ (hrāṃ, hrūṃ, hrūṃ, phaṭ) at the flowers, eatables etc. The likely defects in",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988495869117476,
+        "minimumContentConfidenceScore": 0.6032765519512454,
+        "blockTypeConfidenceScore": 0.9999907017622996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 101,
+      "bottomRightX": 722,
+      "bottomRightY": 306,
+      "content": "the flowers etc. which have not been known to the adept, such as due to the contact with untouchables, or things which have been acquired against prescribed rules, or contamination due to the presence of worms etc., or because of flowers have been mixed with the flowers of the previous ceremony (nirmālya) (and thus stale) all such defects are removed by the act of steady look at the eatables etc. Then the adept should touch, by uttering the bija mantra 'raṃ' the flame of the (earthen) lamp. 22-25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950365842931334,
+        "minimumContentConfidenceScore": 0.7559066331764978,
+        "blockTypeConfidenceScore": 0.9999543449247886
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 306,
+      "bottomRightX": 676,
+      "bottomRightY": 334,
+      "content": "स तस्य सुभगो दीपो भवेत् स्पर्शनमात्रतः¹।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9846211649712321,
+        "minimumContentConfidenceScore": 0.9363111198610959,
+        "blockTypeConfidenceScore": 0.9999640000901282
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 334,
+      "bottomRightX": 703,
+      "bottomRightY": 360,
+      "content": "पतङ्गकीटकेशादि-दाहात् ऋग्यादसंहृतः² ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8306324120766643,
+        "minimumContentConfidenceScore": 0.6917570499777985,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 360,
+      "bottomRightX": 649,
+      "bottomRightY": 385,
+      "content": "वसामज्जास्यिसम्पूतिर्यज्ञादात्रुपयोजनम्³।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8346567446957085,
+        "minimumContentConfidenceScore": 0.8346567446957085,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 385,
+      "bottomRightX": 703,
+      "bottomRightY": 411,
+      "content": "अज्ञातरूपं तत्सर्वं दोषं स्पर्शाद् विनाशयेत् ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9371749085950655,
+        "minimumContentConfidenceScore": 0.650655990878107,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 412,
+      "bottomRightX": 724,
+      "bottomRightY": 587,
+      "content": "By this process the (earthen) lamp becomes auspicious (or, becomes free from the evils of consuming flesh, and turns pure), because of mere touching, the lamp turns into an auspicious one, which is flesh-eater on account of burning insects, worms, hair etc. and also for burning the fat, marrow and bones in the sacrifice i.e. the sacrificial fire which consumes such things. The adept becomes capable to destroy all such unknown defects by touching it. 26-27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998509543402637,
+        "minimumContentConfidenceScore": 0.9917388219228087,
+        "blockTypeConfidenceScore": 0.9999747282700929
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 588,
+      "bottomRightX": 678,
+      "bottomRightY": 616,
+      "content": "नारसिंहेन मन्त्रेण देवतीर्थेन संस्पृशेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9538219113137077,
+        "minimumContentConfidenceScore": 0.898147837454473,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 616,
+      "bottomRightX": 706,
+      "bottomRightY": 642,
+      "content": "पानीयं घटमध्यस्थं वीक्षन्नभ्युध्यं याजकः ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9326001174275363,
+        "minimumContentConfidenceScore": 0.7801362924907139,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 643,
+      "bottomRightX": 727,
+      "bottomRightY": 756,
+      "content": "By muttering the nāraśīṃhamantra the sacrificer should touch the water in the pot with that part of his hand (the fore-fingers) which is sacred to gods (deva-tūrtha) and then he should look at it after he has been sprinkled himself with that water (or, gets the water purified by looking at it). 28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994779141760672,
+        "minimumContentConfidenceScore": 0.7907507307105671,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 756,
+      "bottomRightX": 682,
+      "bottomRightY": 784,
+      "content": "वामेन पाणिना धृत्वा वामपार्वस्थितं तदा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9270474242689811,
+        "minimumContentConfidenceScore": 0.8062856889716207,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 784,
+      "bottomRightX": 711,
+      "bottomRightY": 812,
+      "content": "पात्रमाधारमन्त्रेण संस्कुर्वन् संस्पृशेज्जलम् ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.958681085307715,
+        "minimumContentConfidenceScore": 0.8657963839152317,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 812,
+      "bottomRightX": 731,
+      "bottomRightY": 902,
+      "content": "Thereafter he should hold the pot by his left hand, which is on his left hand side, and consecrate the water by uttering the ādhāramantra, (the mantra applied to a substratum) and then touch it. 29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997605297201732,
+        "minimumContentConfidenceScore": 0.9948662494099438,
+        "blockTypeConfidenceScore": 0.9999907017622996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 908,
+      "bottomRightX": 723,
+      "bottomRightY": 933,
+      "content": "1. शुभदो दीपो निः ऋग्याद् शुभप्रदः M. 2. ऋग्यादतां यतः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9585070694034834,
+        "minimumContentConfidenceScore": 0.8950561165676418,
+        "blockTypeConfidenceScore": 0.7173705272544149
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 933,
+      "bottomRightX": 714,
+      "bottomRightY": 959,
+      "content": "3. सम्पूतिमैर्गादा उपभोजनम् M. 4. वीक्ष्य शुभतु M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8416833773367596,
+        "minimumContentConfidenceScore": 0.42152475190897426,
+        "blockTypeConfidenceScore": 0.9999436171854098
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 941,
+      "bottomRightX": 318,
+      "bottomRightY": 968,
+      "content": "1. स प्रलोकयेत् B. M. 2. ह्रीं ह्रीं ह्र M. ह्रीं ह्रीं V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9503355195863313,
+        "minimumContentConfidenceScore": 0.7404324109459249,
+        "blockTypeConfidenceScore": 0.9389542601290267
+      },
+      "type": "references"
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "index": 30,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1018,
+    "width": 778
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9559462003964201,
+    "minimumPageConfidenceScore": 0.10659786380613963
+  },
+  "blocks": [
+    {
+      "topLeftX": 44,
+      "topLeftY": 36,
+      "bottomRightX": 188,
+      "bottomRightY": 59,
+      "content": "Chapter Eighty Six",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999897822071788,
+        "minimumContentConfidenceScore": 0.999981386682297,
+        "blockTypeConfidenceScore": 0.9969027911471409
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 688,
+      "topLeftY": 56,
+      "bottomRightX": 718,
+      "bottomRightY": 74,
+      "content": "667",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999729402230112,
+        "minimumContentConfidenceScore": 0.9999729402230112,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 81,
+      "bottomRightX": 364,
+      "bottomRightY": 177,
+      "content": "with bright petals and filaments. The doors are to be prepared with rice powder, safran dusts (kusumbha) termaric powder, powder of green plant (?), and dust of collyrium; these are to be white, red, yellow, black, and green. 43-44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9885386615609028,
+        "minimumContentConfidenceScore": 0.8387139761237694,
+        "blockTypeConfidenceScore": 0.9999156069422358
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 177,
+      "bottomRightX": 291,
+      "bottomRightY": 204,
+      "content": "पद्मान्ततः समारभ्य तालं पश्चिमगामिनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8368293973828367,
+        "minimumContentConfidenceScore": 0.6843803989612419,
+        "blockTypeConfidenceScore": 0.9938659172665097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 202,
+      "bottomRightX": 319,
+      "bottomRightY": 232,
+      "content": "पश्चिमद्वारमध्ये च शतपत्रं विनिर्दिशेत् ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8858572787895834,
+        "minimumContentConfidenceScore": 0.6436141040166712,
+        "blockTypeConfidenceScore": 0.999874845907329
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 232,
+      "bottomRightX": 292,
+      "bottomRightY": 264,
+      "content": "प्रत्येकं द्वारमध्ये तु पद्मं चैवाष्टपत्रकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.955222335762622,
+        "minimumContentConfidenceScore": 0.8011846348876519,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 261,
+      "bottomRightX": 319,
+      "bottomRightY": 290,
+      "content": "कुर्यान्मण्डलभागसंवर्गैरेव पृथक् पृथक् ॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8796085908480641,
+        "minimumContentConfidenceScore": 0.5493121696456592,
+        "blockTypeConfidenceScore": 0.9999883176260755
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 285,
+      "bottomRightX": 360,
+      "bottomRightY": 403,
+      "content": "A tāla (a line measuring from the thumb to the fore finger) should be drawn extending from the lotus towards south. On the western door there should be a lotus drawn. The knower of the division of mandala should paint eight-petal lotus on every door separately, with those dusts. 45-46",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988218180509417,
+        "minimumContentConfidenceScore": 0.972377671420796,
+        "blockTypeConfidenceScore": 0.9999619736836097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 397,
+      "bottomRightX": 289,
+      "bottomRightY": 428,
+      "content": "चूर्णस्तु मण्डलं कृत्वा सूत्राण्युत्सारयेत् ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9689889411632505,
+        "minimumContentConfidenceScore": 0.9279973199198044,
+        "blockTypeConfidenceScore": 0.9999730594272631
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 426,
+      "bottomRightX": 316,
+      "bottomRightY": 456,
+      "content": "उत्सार्यं सूत्रं प्रथमं मण्डलं पत्रयेत् ततः ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9604561728400762,
+        "minimumContentConfidenceScore": 0.8521936891165286,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 458,
+      "bottomRightX": 357,
+      "bottomRightY": 527,
+      "content": "Having drawn the mandala with the dusts the adept should remove the threads from the spot. He should worship the mandala after the threads were removed. 47",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999513718015012,
+        "minimumContentConfidenceScore": 0.9993658216876505,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 525,
+      "bottomRightX": 289,
+      "bottomRightY": 554,
+      "content": "²भवनाय नम इति ततो ह्रस्तं वियोजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8984998052506388,
+        "minimumContentConfidenceScore": 0.7087414717706679,
+        "blockTypeConfidenceScore": 0.9999464778947144
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 553,
+      "bottomRightX": 313,
+      "bottomRightY": 581,
+      "content": "सव्यावलम्बहस्तं तु रजःपात्रे समाचरेत् ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9334450724648973,
+        "minimumContentConfidenceScore": 0.8096860307328271,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 582,
+      "bottomRightX": 354,
+      "bottomRightY": 651,
+      "content": "\"Obeisance to bhavana\" saying thus he should remove his hand and commence throwing down the dusts while holding the pot of dusts by his left hand. 48",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977528127835013,
+        "minimumContentConfidenceScore": 0.9462120583746233,
+        "blockTypeConfidenceScore": 0.99998354938796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 657,
+      "bottomRightX": 287,
+      "bottomRightY": 683,
+      "content": "मध्यमानामिकाङ्गधृच्छ्रपरिष्टाद् यथेच्छया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8547516981416831,
+        "minimumContentConfidenceScore": 0.574720350159267,
+        "blockTypeConfidenceScore": 0.9999630464869772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 683,
+      "bottomRightX": 319,
+      "bottomRightY": 711,
+      "content": "अत्रोमुखाङ्गुलीः कृत्वा पातयेच्च विचक्षणः ॥४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7655053479476737,
+        "minimumContentConfidenceScore": 0.3352126541681705,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 712,
+      "bottomRightX": 354,
+      "bottomRightY": 797,
+      "content": "The adept should hold the pot with his left hand and pick up the dust (from the pot) with the thumb, the middle finger and the ring finger, and put the dusts on the lines, as he likes, by turning the fingers down. 49",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999457912127753,
+        "minimumContentConfidenceScore": 0.9990742616776396,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 802,
+      "bottomRightX": 290,
+      "bottomRightY": 831,
+      "content": "समारेखा तु कर्तव्या विच्छिन्ना पुष्परञ्जिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9692006832443486,
+        "minimumContentConfidenceScore": 0.8733884800180494,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 831,
+      "bottomRightX": 309,
+      "bottomRightY": 859,
+      "content": "अङ्गुष्ठपर्वनेपुष्णात् समा कार्या विजानता ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.885529936986288,
+        "minimumContentConfidenceScore": 0.7421070544764095,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 881,
+      "bottomRightX": 115,
+      "bottomRightY": 906,
+      "content": "1. चतुर्दुस्तं V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9280825349986186,
+        "minimumContentConfidenceScore": 0.7988212772587463,
+        "blockTypeConfidenceScore": 0.8001720761040001
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 885,
+      "bottomRightX": 288,
+      "bottomRightY": 906,
+      "content": "2. भयभवनाय इति M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.867498436335016,
+        "minimumContentConfidenceScore": 0.4727464575959314,
+        "blockTypeConfidenceScore": 0.9997518678408855
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 912,
+      "bottomRightX": 179,
+      "bottomRightY": 936,
+      "content": "3. रजःपातं M. शतहृक्षं B.T.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9361766499521789,
+        "minimumContentConfidenceScore": 0.7765569684146015,
+        "blockTypeConfidenceScore": 0.9999274068115732
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 913,
+      "bottomRightX": 284,
+      "bottomRightY": 936,
+      "content": "4. अघोमुखाञ्जलि M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9578122457401759,
+        "minimumContentConfidenceScore": 0.8738752403164155,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 89,
+      "bottomRightX": 716,
+      "bottomRightY": 161,
+      "content": "The lines are to be made of equal length, varied, decorated with flowers; the wise adept should make lines equal by applying skilfully the tip of his thumb. 50",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998984125188959,
+        "minimumContentConfidenceScore": 0.9987167075223101,
+        "blockTypeConfidenceScore": 0.9999324129015863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 159,
+      "bottomRightX": 646,
+      "bottomRightY": 187,
+      "content": "संसक्तविषमं स्थूलं विच्छिन्नं कुसरकृतिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9513732568404348,
+        "minimumContentConfidenceScore": 0.7875289855086943,
+        "blockTypeConfidenceScore": 0.9997867800602402
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 185,
+      "bottomRightX": 673,
+      "bottomRightY": 215,
+      "content": "पर्यन्तमपितं ह्रस्वमालिखेन्न कदाचन ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.946926606660881,
+        "minimumContentConfidenceScore": 0.8968219189898172,
+        "blockTypeConfidenceScore": 0.9999767547297425
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 213,
+      "bottomRightX": 716,
+      "bottomRightY": 279,
+      "content": "An adept should never made the lines joining each other, unequal, thick, severed, looking thin extended up to the limit, and too short. 51",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930827360316048,
+        "minimumContentConfidenceScore": 0.8577527863921792,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 281,
+      "bottomRightX": 642,
+      "bottomRightY": 312,
+      "content": "संसक्ते कलहं विद्यादूर्ध्वं रेखे तु विग्रहम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9817652452021257,
+        "minimumContentConfidenceScore": 0.9302132080082692,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 310,
+      "bottomRightX": 671,
+      "bottomRightY": 340,
+      "content": "अतिस्थूले भवेद् व्याधिनित्यं पीडाविमिश्रिते ॥५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9323585779893271,
+        "minimumContentConfidenceScore": 0.7412228944219672,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 339,
+      "bottomRightX": 639,
+      "bottomRightY": 370,
+      "content": "विन्दुभिर्भयमाप्नोति शत्रुपक्षान् संशयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9506333588413829,
+        "minimumContentConfidenceScore": 0.8363169019041291,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 369,
+      "bottomRightX": 691,
+      "bottomRightY": 403,
+      "content": "कुशायां चार्षहानि स्याच्छिन्नायां मरणं ध्रुवम् ॥५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8567775641452497,
+        "minimumContentConfidenceScore": 0.5193361964279456,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 400,
+      "bottomRightX": 639,
+      "bottomRightY": 431,
+      "content": "वियोगो वा भवेत् तस्य इष्टद्रव्यसुतस्य वा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916001040846446,
+        "minimumContentConfidenceScore": 0.9537176502628926,
+        "blockTypeConfidenceScore": 0.9999860527077029
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 428,
+      "bottomRightX": 712,
+      "bottomRightY": 593,
+      "content": "If the lines become closely joined quarrel takes place, if the lines are upward the fight is inevitable, if they are too thick there shall be disease, if they are mixed the king becomes always sickly. If there are dots there shall be danger from the enemies, beyond doubts. If the lines are thin loss of wealth is bound to occur, and if they are severed death is there, or he will be deprived of the desired things or sons. 52-54a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996555201095324,
+        "minimumContentConfidenceScore": 0.9817649325337279,
+        "blockTypeConfidenceScore": 0.9999765163221908
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 592,
+      "bottomRightX": 671,
+      "bottomRightY": 624,
+      "content": "अविदित्वा लिखेद् यस्तु मण्डलं तु यथेच्छया ॥५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994772113559204,
+        "minimumContentConfidenceScore": 0.9863226656678091,
+        "blockTypeConfidenceScore": 0.9999122696604036
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 624,
+      "bottomRightX": 637,
+      "bottomRightY": 654,
+      "content": "सर्वदोपानवाप्नोति ये दोषाः पूर्वमीरिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9483991363398857,
+        "minimumContentConfidenceScore": 0.8850153444840393,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 652,
+      "bottomRightX": 665,
+      "bottomRightY": 682,
+      "content": "सितसर्पपदूर्वाया रेखाः कार्या विजानता² ॥५५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9353721241043887,
+        "minimumContentConfidenceScore": 0.795107415546518,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 680,
+      "bottomRightX": 709,
+      "bottomRightY": 772,
+      "content": "If a person draws the lines at random without the knowledge of drawing them he becomes subject to all the blemishes stated above. A knowledgeable person should grow the lines with white mustard seeds and panic grass. 54b-55",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9888051007354657,
+        "minimumContentConfidenceScore": 0.6965673430295152,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 769,
+      "bottomRightX": 635,
+      "bottomRightY": 800,
+      "content": "विमलं विजयं भद्रं विमानं शुभदं शिवम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9568111911225314,
+        "minimumContentConfidenceScore": 0.8946436591163633,
+        "blockTypeConfidenceScore": 0.9999685297375228
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 798,
+      "bottomRightX": 664,
+      "bottomRightY": 826,
+      "content": "वर्धमानं च देवं च शतासं कामदायकम् ॥५६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9663110127784101,
+        "minimumContentConfidenceScore": 0.798655302580169,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 823,
+      "bottomRightX": 635,
+      "bottomRightY": 853,
+      "content": "श्चिकं स्वस्तिकं चैव द्वादशेते तु मण्डलाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9221190044774028,
+        "minimumContentConfidenceScore": 0.6382971012708555,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 852,
+      "bottomRightX": 664,
+      "bottomRightY": 879,
+      "content": "यथास्थानं यथायज्ञं योजनीया विचक्षणैः ॥५७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9759831715347772,
+        "minimumContentConfidenceScore": 0.9375789153910398,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 880,
+      "bottomRightX": 706,
+      "bottomRightY": 911,
+      "content": "Vimala, Vijaya, Bhadra and Vimāna Śubhada, Śiva,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744412931500072,
+        "minimumContentConfidenceScore": 0.8684856283424367,
+        "blockTypeConfidenceScore": 0.9000142495661381
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 923,
+      "bottomRightX": 553,
+      "bottomRightY": 950,
+      "content": "1. पूर्वभाषिताः M. 2. प्रमाणतः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9780343381063806,
+        "minimumContentConfidenceScore": 0.8861582488144049,
+        "blockTypeConfidenceScore": 0.8938454345678206
+      },
+      "type": "references"
+    }
+  ]
+}

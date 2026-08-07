@@ -1,0 +1,522 @@
+{
+  "index": 41,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9658570434745538,
+    "minimumPageConfidenceScore": 0.15335801985853798
+  },
+  "blocks": [
+    {
+      "topLeftX": 64,
+      "topLeftY": 60,
+      "bottomRightX": 95,
+      "bottomRightY": 81,
+      "content": "678",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999536297383403,
+        "minimumContentConfidenceScore": 0.9999536297383403,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 639,
+      "topLeftY": 58,
+      "bottomRightX": 739,
+      "bottomRightY": 84,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908218181298225,
+        "minimumContentConfidenceScore": 0.9908218181298225,
+        "blockTypeConfidenceScore": 0.9999495509903064
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 103,
+      "bottomRightX": 314,
+      "bottomRightY": 131,
+      "content": "यजेत् तं पूर्ववत् तत्र शचीं मातलिमेव च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9187275200043824,
+        "minimumContentConfidenceScore": 0.8223362909886747,
+        "blockTypeConfidenceScore": 0.9996788341505486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 132,
+      "bottomRightX": 342,
+      "bottomRightY": 156,
+      "content": "जयन्ते तनयं तस्य वज्यमैरावतं तथा ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9304112092065626,
+        "minimumContentConfidenceScore": 0.7424693246848755,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 160,
+      "bottomRightX": 321,
+      "bottomRightY": 186,
+      "content": "ग्रहाश्चाप्यथ दिकपालान् सर्वाश्च गणदेवता।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8624830648518965,
+        "minimumContentConfidenceScore": 0.6753543790577521,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 187,
+      "bottomRightX": 342,
+      "bottomRightY": 214,
+      "content": "अपूपाच्चः पूतयेत् तु वलिभिः पायसादिभिः ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8882793883956391,
+        "minimumContentConfidenceScore": 0.6037579348068188,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 218,
+      "bottomRightX": 385,
+      "bottomRightY": 374,
+      "content": "Indra should be worshipped there as was done earlier. Śaci (wife of Indra) Mātali (the charioteer of Indra), Jayanta, his son vajra (the thunder) and also Airāvata (his mount elephant), the planets, the regents of the quarters of the sky, and all gaṇadevaṭās should be worshipped by presenting cake, bali (sacrifice) and rice-cooked-with-milk. 36-37",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9856451379316312,
+        "minimumContentConfidenceScore": 0.6040181210229698,
+        "blockTypeConfidenceScore": 0.9999561329040609
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 376,
+      "bottomRightX": 314,
+      "bottomRightY": 403,
+      "content": "पूजितानां च देवानां शश्वद्भोमं समाचरेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9751122122373109,
+        "minimumContentConfidenceScore": 0.8973624900434748,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 405,
+      "bottomRightX": 342,
+      "bottomRightY": 431,
+      "content": "होमान्ते तु वलि दद्याद् वासवाय महात्मने ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9701012046863913,
+        "minimumContentConfidenceScore": 0.8897327460147288,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 437,
+      "bottomRightX": 385,
+      "bottomRightY": 506,
+      "content": "Oblation with fire should be offered to all deities who are worshipped. The boli (sacrifice, in-unimate or living being) should be offered to the great Indra. 38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986780340320612,
+        "minimumContentConfidenceScore": 0.972019057103246,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 510,
+      "bottomRightX": 315,
+      "bottomRightY": 538,
+      "content": "तिलं घृतं चाक्षतं च पूष्णं दूर्वा तथैव च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8903959215294643,
+        "minimumContentConfidenceScore": 0.669761867698669,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 538,
+      "bottomRightX": 342,
+      "bottomRightY": 564,
+      "content": "एतेस्तु जुहुयाद् देवान् स्वैः स्वैर्मन्त्रैर्नरोत्तम ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.948353630850093,
+        "minimumContentConfidenceScore": 0.8570897864792908,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 570,
+      "bottomRightX": 386,
+      "bottomRightY": 639,
+      "content": "O best of men! all the deities should be worshipped by offering sesame, incense, rice, flowers, panic grass by the respective mantras prescribed to each one of them. 39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998774914583729,
+        "minimumContentConfidenceScore": 0.9711688296074411,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 643,
+      "bottomRightX": 314,
+      "bottomRightY": 671,
+      "content": "ततो होमावसाने तु भोजयेद् ब्राह्मणानपि।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923741513002297,
+        "minimumContentConfidenceScore": 0.9816892820033991,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 671,
+      "bottomRightX": 342,
+      "bottomRightY": 697,
+      "content": "एवं सम्पूजयेन्नित्यं सप्तरात्रं दिने दिने ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9839560317326418,
+        "minimumContentConfidenceScore": 0.9383954530253176,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 698,
+      "bottomRightX": 315,
+      "bottomRightY": 724,
+      "content": "ब्राह्मणैः सहिता राजा वेदवेदांगपारगैः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9688310239059641,
+        "minimumContentConfidenceScore": 0.9291738844495091,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 729,
+      "bottomRightX": 387,
+      "bottomRightY": 819,
+      "content": "After the oblation with fire was over king should feed brāhmaṇas. Thus king alone with the brāhmaṇas well-versed in the Vedas and their ancelliaries should worship Indra every day for seven nights. 40-41a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9854546644750211,
+        "minimumContentConfidenceScore": 0.6783573844867123,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 821,
+      "bottomRightX": 344,
+      "bottomRightY": 849,
+      "content": "सर्वत्र शत्रुमूत्रासु यज्ञेषु परिकीतितः ॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8682881627907986,
+        "minimumContentConfidenceScore": 0.7174634061245444,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 849,
+      "bottomRightX": 318,
+      "bottomRightY": 873,
+      "content": "त्रातारमिति मन्त्रोऽयं वासवस्य प्रियः परः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9366953388171405,
+        "minimumContentConfidenceScore": 0.7867050373116354,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 878,
+      "bottomRightX": 389,
+      "bottomRightY": 947,
+      "content": "In all worship and sacrifices intended to Indra the mantra \"trātāram-indram\", said to be favourite of Indra, should be recited. 41b-42a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956092648194673,
+        "minimumContentConfidenceScore": 0.9126658188389769,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 97,
+      "bottomRightX": 694,
+      "bottomRightY": 125,
+      "content": "एवं कृत्वा दिवाभागे शक्रोत्थापनमादितः ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9789858180271832,
+        "minimumContentConfidenceScore": 0.9423016857971508,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 126,
+      "bottomRightX": 668,
+      "bottomRightY": 152,
+      "content": "श्रवणक्षयुतायां तु द्वादश्यां पार्थिवः स्वयम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9509950415683145,
+        "minimumContentConfidenceScore": 0.8431122432886042,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 152,
+      "bottomRightX": 697,
+      "bottomRightY": 177,
+      "content": "अन्त्यपादे भरण्यां तु निशि शक्रं विसर्जयेत् ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9611047154460961,
+        "minimumContentConfidenceScore": 0.886859311268877,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 177,
+      "bottomRightX": 668,
+      "bottomRightY": 205,
+      "content": "सुप्तेषु सर्वलोकेषु यथा राजा न पश्यति।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943744671412721,
+        "minimumContentConfidenceScore": 0.9759340595428447,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 205,
+      "bottomRightX": 719,
+      "bottomRightY": 231,
+      "content": "षण्मासान्मृत्युमाप्नोति राजा दृष्ट्वा विसर्जनम् ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9865453205166951,
+        "minimumContentConfidenceScore": 0.9665796970145006,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 232,
+      "bottomRightX": 740,
+      "bottomRightY": 409,
+      "content": "Thus the king himself should perform the rites of Śakrotthāna (raising the Indra-stuff) from the beginning in the day time on the twelfth day of the moon when it conjoins with the star Śravaṇā. Śakradhvaja (the flag stuff to Indra) should be dismissed in the last quarter of the star Bharāṇī in the dead of night secretly when all people are asleep, and care should be taken so that the king does not see it. If the king perchance sees it he dies within six months. 42b-44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962465930514357,
+        "minimumContentConfidenceScore": 0.8287706584745753,
+        "blockTypeConfidenceScore": 0.9999804500586101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 410,
+      "bottomRightX": 671,
+      "bottomRightY": 438,
+      "content": "शक्रस्य नृपशादूल तस्मान्नेक्षेत तन्नपः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8831929871414694,
+        "minimumContentConfidenceScore": 0.7470484504768924,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 438,
+      "bottomRightX": 698,
+      "bottomRightY": 462,
+      "content": "विसर्जनस्य मन्त्रोऽयं पुराविद्भिरुदीरितः ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9526221151364958,
+        "minimumContentConfidenceScore": 0.8768582216476551,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 464,
+      "bottomRightX": 740,
+      "bottomRightY": 528,
+      "content": "O king! therefore no king should ever observe the dismissal rites of Śakra. The following mantra has been prescribed for the dismissal rite by the ancient seers. 45",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999370048621678,
+        "minimumContentConfidenceScore": 0.9879537104450562,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 528,
+      "bottomRightX": 671,
+      "bottomRightY": 556,
+      "content": "सार्धं सुरासुरगणैः पुरन्दरः शतक्रतो²।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9363350515649146,
+        "minimumContentConfidenceScore": 0.8868565971737902,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 556,
+      "bottomRightX": 699,
+      "bottomRightY": 582,
+      "content": "उपहारं गृहीत्वेम महेन्द्रध्वज गम्यताम् ॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9614044759846859,
+        "minimumContentConfidenceScore": 0.9160973905255826,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 582,
+      "bottomRightX": 742,
+      "bottomRightY": 650,
+      "content": "O purandara! O Śatkratu! accept this presentation along with host of gods and demons; O Mahendradhvaja! let thee depart now. 46",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959184716792387,
+        "minimumContentConfidenceScore": 0.9403211133797055,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 651,
+      "bottomRightX": 673,
+      "bottomRightY": 678,
+      "content": "सूतके तु समुत्पन्ने वारे भौमस्य वा शनैः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9667730012318593,
+        "minimumContentConfidenceScore": 0.9274546791107923,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 678,
+      "bottomRightX": 700,
+      "bottomRightY": 704,
+      "content": "भूमिकम्पादिकोत्याते वासवं न विसर्जयेत् ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9591614072232172,
+        "minimumContentConfidenceScore": 0.8370183437217104,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 704,
+      "bottomRightX": 742,
+      "bottomRightY": 794,
+      "content": "If impurity occurs on account of birth, and if the day happens to be Tuesday or Saturday, or if the tremor of an earth-quake is felt the flag-stuff should not be dismissed (on that day). 47",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946649228605585,
+        "minimumContentConfidenceScore": 0.8138853453866824,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 794,
+      "bottomRightX": 673,
+      "bottomRightY": 821,
+      "content": "उत्पाते सप्तरात्रं तु तथोपप्लवदर्शने।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842992948128318,
+        "minimumContentConfidenceScore": 0.9475988851465657,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 821,
+      "bottomRightX": 705,
+      "bottomRightY": 848,
+      "content": "व्यतोत्य शनिभौमौ च ह्यन्यक्षेऽपि विसर्जयेत् ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9389200517700234,
+        "minimumContentConfidenceScore": 0.8330954971966646,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 848,
+      "bottomRightX": 744,
+      "bottomRightY": 896,
+      "content": "In the event of occurance of public calamity or natural phenomenon the dismissal rite could be delayed by a week.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960216821375406,
+        "minimumContentConfidenceScore": 0.9228912613057946,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 922,
+      "bottomRightX": 592,
+      "bottomRightY": 948,
+      "content": "1. पुरन्दरः B.T. 2. शतक्रतो B.T.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9438346677617994,
+        "minimumContentConfidenceScore": 0.8146646387810602,
+        "blockTypeConfidenceScore": 0.8876681667247553
+      },
+      "type": "references"
+    }
+  ]
+}

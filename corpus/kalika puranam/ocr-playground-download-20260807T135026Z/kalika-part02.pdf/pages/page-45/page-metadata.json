@@ -1,0 +1,340 @@
+{
+  "index": 44,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1019,
+    "width": 767
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9514082886102726,
+    "minimumPageConfidenceScore": 0.1831836892070105
+  },
+  "blocks": [
+    {
+      "topLeftX": 45,
+      "topLeftY": 50,
+      "bottomRightX": 68,
+      "bottomRightY": 69,
+      "content": "30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997922613694614,
+        "minimumContentConfidenceScore": 0.9997922613694614,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 626,
+      "topLeftY": 42,
+      "bottomRightX": 729,
+      "bottomRightY": 65,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9925654231406386,
+        "minimumContentConfidenceScore": 0.9925654231406386,
+        "blockTypeConfidenceScore": 0.9999973040476767
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 99,
+      "bottomRightX": 249,
+      "bottomRightY": 120,
+      "content": "# मदन उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9094631484693186,
+        "minimumContentConfidenceScore": 0.8142265699116483,
+        "blockTypeConfidenceScore": 0.9898762168749243
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 126,
+      "bottomRightX": 356,
+      "bottomRightY": 181,
+      "content": "ब्रह्मन् का योगनिद्रंति विख्याता या जगन्मयी ।\nकथं तस्यां हरो वश्यः कार्यस्तपसि संस्थितः ॥ २३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9260919976477664,
+        "minimumContentConfidenceScore": 0.683177378123126,
+        "blockTypeConfidenceScore": 0.9975041610725837
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 191,
+      "bottomRightX": 144,
+      "bottomRightY": 210,
+      "content": "Madana said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.920961038604626,
+        "minimumContentConfidenceScore": 0.7770764688681447,
+        "blockTypeConfidenceScore": 0.7233575912502603
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 207,
+      "bottomRightX": 376,
+      "bottomRightY": 277,
+      "content": "O Brahman! who is that renowned Yoganidrā, who pervades the entire world? How Hara, who is engaged in practising penance, will be infatuated by her? 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9929537084215995,
+        "minimumContentConfidenceScore": 0.9425293862541524,
+        "blockTypeConfidenceScore": 0.9991708721757165
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 278,
+      "bottomRightX": 344,
+      "bottomRightY": 333,
+      "content": "किम्प्रभावाथ सा देवी का वा सा कुत्र संस्थिता ।\nतदहं श्रोतुमिच्छामि त्वतो लोकपितामह ॥ २४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.961949388245128,
+        "minimumContentConfidenceScore": 0.7008940297794405,
+        "blockTypeConfidenceScore": 0.9997915464080549
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 334,
+      "bottomRightX": 377,
+      "bottomRightY": 403,
+      "content": "O pregenitor of the people! who is that goddess? What is her power and where she lives? Please tell me, I would like to hear all these from you. 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934478329360107,
+        "minimumContentConfidenceScore": 0.809600777735695,
+        "blockTypeConfidenceScore": 0.9999144150525098
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 405,
+      "bottomRightX": 365,
+      "bottomRightY": 459,
+      "content": "यस्य त्यक्तसमाधेस्तु न क्षणं दृष्टिगोचरे ॥\nशक्नुमोऽपि वयं स्थातुं तं कस्मात् सा विमोहयेत् ॥ २५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9599971940870174,
+        "minimumContentConfidenceScore": 0.7181348657806816,
+        "blockTypeConfidenceScore": 0.9999572056975242
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 461,
+      "bottomRightX": 379,
+      "bottomRightY": 528,
+      "content": "We are not capable of staying for a moment in front of Hara when he gives up meditation, that being so, how she would allure Him (Hara)? 25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996914068145496,
+        "minimumContentConfidenceScore": 0.9971401459358632,
+        "blockTypeConfidenceScore": 0.9999585168898854
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 533,
+      "bottomRightX": 365,
+      "bottomRightY": 590,
+      "content": "ज्वलदग्निप्रकाशार्थं जटाराजिकरालितम् ।\nशूलिनं वीक्ष्य कः स्थातुं ब्रह्मन् शक्नोति तत्पुरः ॥ २६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9406229712336154,
+        "minimumContentConfidenceScore": 0.7379427897357003,
+        "blockTypeConfidenceScore": 0.9999814036965474
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 594,
+      "bottomRightX": 379,
+      "bottomRightY": 660,
+      "content": "O Brahman! who shall be able to stand in front of Hara, who holds the trident, looks terrible with the mated hair and is like the blazing fire? 26",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975783733035392,
+        "minimumContentConfidenceScore": 0.9458391010400439,
+        "blockTypeConfidenceScore": 0.9999905825550351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 666,
+      "bottomRightX": 344,
+      "bottomRightY": 720,
+      "content": "तस्य तादुर्वस्वरूपस्य सम्यङ् मोहनवाञ्छया ।\nमयाभ्युपेतं तां श्रोतुमहुमिच्छामि तत्त्वतः ॥ २७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9057642023021835,
+        "minimumContentConfidenceScore": 0.42288206130757255,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 726,
+      "bottomRightX": 379,
+      "bottomRightY": 792,
+      "content": "I would like to hear the truth who has expressed the desire to allure such a terrible person, the task accepted by me. 27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999830058021799,
+        "minimumContentConfidenceScore": 0.9989647864078329,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 793,
+      "bottomRightX": 269,
+      "bottomRightY": 816,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976023773447089,
+        "minimumContentConfidenceScore": 0.9947024836287217,
+        "blockTypeConfidenceScore": 0.999662036708117
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 823,
+      "bottomRightX": 341,
+      "bottomRightY": 877,
+      "content": "मनोभवस्य वचनं श्रुत्वाथ चतुराननः ।\nविवक्षुरपि तद्वाक्यं श्रुत्वानुत्साहकारणम् ॥ २८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9730918461819004,
+        "minimumContentConfidenceScore": 0.8939621000542092,
+        "blockTypeConfidenceScore": 0.9996920580589
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 888,
+      "bottomRightX": 166,
+      "bottomRightY": 957,
+      "content": "1. तथा V.\n2. यथा: V.\n3. उत्साहकारकम् V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.945664454659429,
+        "minimumContentConfidenceScore": 0.6778454097949905,
+        "blockTypeConfidenceScore": 0.5193891365619546
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 88,
+      "bottomRightX": 690,
+      "bottomRightY": 141,
+      "content": "शर्वस्य मोहने ब्रह्मा चिन्ताविष्टो भवन्तहि ।\nसमर्थो मोहयितुमिति निःश्वास मुहुर्मुहुः ॥ २९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9212413710603532,
+        "minimumContentConfidenceScore": 0.6288707469894079,
+        "blockTypeConfidenceScore": 0.9996359482018914
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 150,
+      "bottomRightX": 514,
+      "bottomRightY": 170,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9126603440427913,
+        "minimumContentConfidenceScore": 0.7403698546502294,
+        "blockTypeConfidenceScore": 0.9999848011306066
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 175,
+      "bottomRightX": 732,
+      "bottomRightY": 259,
+      "content": "Brahmā wanted to speak something but having heard the discouraging words of Madana restrained himself. \"Madana will not be able to enchant Śiva\" thinking thus he heaved long sighs again and again. 28-29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960515921841712,
+        "minimumContentConfidenceScore": 0.9131914649207707,
+        "blockTypeConfidenceScore": 0.9993152541842348
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 265,
+      "bottomRightX": 704,
+      "bottomRightY": 490,
+      "content": "निःश्वासमास्तात्तस्य नानारूपा महायलाः ।\nजाता गणा लोलजिह्वा लोलाश्चातिभयंकराः ॥ ३० ॥\nतुरंगवदनाः केचित् केचिद् गजमुखास्तथा ।\nसिंहव्याघ्रमुखाश्चान्ये श्ववराहखराननाः ॥ ३१ ॥\nऋक्षमार्जारदवदनाः शरभास्याः शुकाननाः ।\nप्लवगोमायुववत्राश्च सरीसुपमुखाः परे ॥ ३२ ॥\nगोरूपा गोमुखाः केचित्था पक्षिमुखाः परे ।\nमहादौर्धा महाह्वस्वा महास्भूला महाकृशाः ॥ ३३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9526478653620462,
+        "minimumContentConfidenceScore": 0.600473546067279,
+        "blockTypeConfidenceScore": 0.9760037758984648
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 495,
+      "bottomRightX": 737,
+      "bottomRightY": 726,
+      "content": "From the wind of his sigh, the mighty *ganas* were born. They were of different shapes, with protruding tongues they looked terrible. Some of them were horse-faced, while others had the face of an elephant, some of them were with the face of lion and tiger, while others had the face like that of dog, boar and donkey. They were with the face of bear, cat, *sarabha*, parrot, monkey, jackal and reptile. Some of them had the figures of cows, while others were cow-faced. Some others had the face of birds. Some were very tall, others too short, some were very robust while others were too thin. 30-33.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944040139434983,
+        "minimumContentConfidenceScore": 0.7692717819691901,
+        "blockTypeConfidenceScore": 0.9991693250205735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 726,
+      "bottomRightX": 699,
+      "bottomRightY": 831,
+      "content": "पिङ्गाक्षा विरालाक्षाश्च भ्यर्थं काक्षा महोदराः ।\nएककर्णास्त्रिकर्णाश्च चतुष्कर्णास्तथा परे ॥ ३४ ॥\nस्थूलकर्णा महाकर्णा बहुकर्णा विकर्णकाः ।\nदीर्घाक्षाः स्थूलनेत्राश्च सूक्ष्मनेत्रा विदृष्टयः ॥ ३५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9350792552644303,
+        "minimumContentConfidenceScore": 0.4481997263490703,
+        "blockTypeConfidenceScore": 0.9981238345159106
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 831,
+      "bottomRightX": 736,
+      "bottomRightY": 902,
+      "content": "The eyes of some of them were brown or like that of cats. Some of them were with only one eye, while others had three eyes and pot-bellies. Some of them had one ear, while",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999075527397364,
+        "minimumContentConfidenceScore": 0.9989857743210767,
+        "blockTypeConfidenceScore": 0.9999713905890374
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 922,
+      "bottomRightX": 659,
+      "bottomRightY": 970,
+      "content": "1. सर्वमोहने M.\n2. Sarabha—a mythical animal with six feet.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977097013609431,
+        "minimumContentConfidenceScore": 0.9918428517593603,
+        "blockTypeConfidenceScore": 0.859142140989975
+      },
+      "type": "list"
+    }
+  ]
+}

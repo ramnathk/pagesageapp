@@ -1,0 +1,600 @@
+{
+  "index": 37,
+  "dimensions": {
+    "dpi": 129,
+    "height": 1024,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9625342826415326,
+    "minimumPageConfidenceScore": 0.2186689800167743
+  },
+  "blocks": [
+    {
+      "topLeftX": 31,
+      "topLeftY": 47,
+      "bottomRightX": 182,
+      "bottomRightY": 71,
+      "content": "Chapter Fifty Seven",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999254501718217,
+        "minimumContentConfidenceScore": 0.9998601870569845,
+        "blockTypeConfidenceScore": 0.9997436024103267
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 684,
+      "topLeftY": 48,
+      "bottomRightX": 712,
+      "bottomRightY": 66,
+      "content": "401",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999958276922101,
+        "minimumContentConfidenceScore": 0.9999958276922101,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 93,
+      "bottomRightX": 360,
+      "bottomRightY": 178,
+      "content": "Therefore all the four classes of people, the twice-borns and others, should put the syllable 'Om' on both the ends i.e. at the beginning and at the end of a mantra for the performance repeating the same japa. 78",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9907448346756255,
+        "minimumContentConfidenceScore": 0.7979215160384752,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 179,
+      "bottomRightX": 290,
+      "bottomRightY": 207,
+      "content": "शृङ्गाणामादिसेतुर्वा द्विःसेतुर्वा यथेच्छतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9422542381280232,
+        "minimumContentConfidenceScore": 0.8887775401933874,
+        "blockTypeConfidenceScore": 0.9971409756931393
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 207,
+      "bottomRightX": 318,
+      "bottomRightY": 233,
+      "content": "द्विःसेतवः समाख्याताः सर्वदेव द्विजातयः ॥७६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9153743259064979,
+        "minimumContentConfidenceScore": 0.7779788726235348,
+        "blockTypeConfidenceScore": 0.9999609008813933
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 234,
+      "bottomRightX": 363,
+      "bottomRightY": 343,
+      "content": "For the sūdras a mantra may be provided with one setu at the beginning (of the mantra) or twice (at the beginning and at the end) in accordance with their desire, while for the twice-born people double setus (twice the syllables 'Om') at the beginning and at the end have always been recommended. 79",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912365645839915,
+        "minimumContentConfidenceScore": 0.5673678045073094,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 343,
+      "bottomRightX": 240,
+      "bottomRightY": 365,
+      "content": "धोर्व्ये उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7406749536300375,
+        "minimumContentConfidenceScore": 0.4813859071699469,
+        "blockTypeConfidenceScore": 0.6787107822546417
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 368,
+      "bottomRightX": 305,
+      "bottomRightY": 397,
+      "content": "एतत् ते सर्वमाख्यातं कवचं त्र्यम्बकोदितम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9878653447567668,
+        "minimumContentConfidenceScore": 0.9491747248935674,
+        "blockTypeConfidenceScore": 0.999984264621273
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 397,
+      "bottomRightX": 333,
+      "bottomRightY": 423,
+      "content": "अभेद्यं कवचं तत् तु कवचाष्टकमुत्तमम् ॥८०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9800563637162774,
+        "minimumContentConfidenceScore": 0.9122591744466768,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 422,
+      "bottomRightX": 113,
+      "bottomRightY": 441,
+      "content": "Aurva said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9654451685492124,
+        "minimumContentConfidenceScore": 0.9039115189290757,
+        "blockTypeConfidenceScore": 0.9979258969104096
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 444,
+      "bottomRightX": 366,
+      "bottomRightY": 532,
+      "content": "With the kavaca has been related to you completely, which has been revealed by Trymbaka (Śiva), this kavaca is the epitome of eight kavacas, is indestructible and the most excellent one. 80",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978881515935573,
+        "minimumContentConfidenceScore": 0.949463877632681,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 534,
+      "bottomRightX": 295,
+      "bottomRightY": 561,
+      "content": "महामायामन्त्रकल्पं कवचं मन्त्रसंयुतम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9721669203523838,
+        "minimumContentConfidenceScore": 0.9378744190312437,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 561,
+      "bottomRightX": 330,
+      "bottomRightY": 586,
+      "content": "पञ्चक्षरसमायुक्तं त्रिपु लोकेषु दुर्लभम् ॥८१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9208833193628024,
+        "minimumContentConfidenceScore": 0.6614518275848034,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 586,
+      "bottomRightX": 368,
+      "bottomRightY": 653,
+      "content": "The kavaca provided with the mantra is the Mahāmāyā's ritual practice, which is very difficult to obtain in the three worlds. 81",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992503290176956,
+        "minimumContentConfidenceScore": 0.9841320175546617,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 654,
+      "bottomRightX": 312,
+      "bottomRightY": 682,
+      "content": "एतत् त्वं नृपपाद्वैल नित्यभक्तियुतः पठन्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.896590711798319,
+        "minimumContentConfidenceScore": 0.5636090039593412,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 682,
+      "bottomRightX": 345,
+      "bottomRightY": 707,
+      "content": "जपन् मन्त्रं च वेण्णव्याः सर्वसिद्धिमवाप्स्यसि ॥८२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9698844092758231,
+        "minimumContentConfidenceScore": 0.8601264610025154,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 707,
+      "bottomRightX": 371,
+      "bottomRightY": 777,
+      "content": "O the most valiant king ! if you recite this kavaca daily with devotion and also repeat the prayer to the goddess Vaiṣṇavī you shall achieve success in everything. 82",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.984212284958981,
+        "minimumContentConfidenceScore": 0.5604502625024138,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 784,
+      "bottomRightX": 323,
+      "bottomRightY": 810,
+      "content": "इति श्रीकालिकापुराणे महामायामन्त्रकल्पे (कवचं)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9920648639523989,
+        "minimumContentConfidenceScore": 0.9836070020437772,
+        "blockTypeConfidenceScore": 0.9999526761523544
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 811,
+      "bottomRightX": 290,
+      "bottomRightY": 833,
+      "content": "नाम यदृपञ्चाशोऽध्यायः ॥५६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9153772188935482,
+        "minimumContentConfidenceScore": 0.8461724384319728,
+        "blockTypeConfidenceScore": 0.9999718673999347
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 834,
+      "bottomRightX": 351,
+      "bottomRightY": 905,
+      "content": "Here ends the fifty-sixth chapter of the holy Kālikā-purāṇa, called Mahāmāya's mantra and the ritual practice.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992558561123083,
+        "minimumContentConfidenceScore": 0.9918086674566623,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 935,
+      "bottomRightX": 141,
+      "bottomRightY": 960,
+      "content": "1. तंत्रसंयुतम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955024487256594,
+        "minimumContentConfidenceScore": 0.9878870440751252,
+        "blockTypeConfidenceScore": 0.4311662613458449
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 166,
+      "topLeftY": 935,
+      "bottomRightX": 282,
+      "bottomRightY": 956,
+      "content": "2. अधृपञ्चाशोऽध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9392635963511894,
+        "minimumContentConfidenceScore": 0.8183354385492321,
+        "blockTypeConfidenceScore": 0.9995535222317562
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 508,
+      "topLeftY": 123,
+      "bottomRightX": 607,
+      "bottomRightY": 146,
+      "content": "सप्तपञ्चाशोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988837659829275,
+        "minimumContentConfidenceScore": 0.9988837659829275,
+        "blockTypeConfidenceScore": 0.5154345235924203
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 148,
+      "bottomRightX": 627,
+      "bottomRightY": 167,
+      "content": "# CHAPTER FIFTY-SEVEN",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9715260195557428,
+        "minimumContentConfidenceScore": 0.9149008662796314,
+        "blockTypeConfidenceScore": 0.6779413326740085
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 169,
+      "bottomRightX": 654,
+      "bottomRightY": 193,
+      "content": "(Worship of Mahāmāyā Kāmākhyā)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9889319195477427,
+        "minimumContentConfidenceScore": 0.9566969026095038,
+        "blockTypeConfidenceScore": 0.9941346983833161
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 518,
+      "topLeftY": 194,
+      "bottomRightX": 601,
+      "bottomRightY": 215,
+      "content": "मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9643415176462248,
+        "minimumContentConfidenceScore": 0.9288787386431719,
+        "blockTypeConfidenceScore": 0.9045383361861515
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 217,
+      "bottomRightX": 629,
+      "bottomRightY": 245,
+      "content": "श्रुत्वेमं सगरो राजा संवादं भैरवेण वै।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9614564253717224,
+        "minimumContentConfidenceScore": 0.8584901972055974,
+        "blockTypeConfidenceScore": 0.9999879600069962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 245,
+      "bottomRightX": 649,
+      "bottomRightY": 272,
+      "content": "वेतालेनापि भर्गस्य पुनरोर्व्वमपृच्छत ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9119070673111529,
+        "minimumContentConfidenceScore": 0.7863926370777881,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 274,
+      "bottomRightX": 497,
+      "bottomRightY": 294,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9619608265743588,
+        "minimumContentConfidenceScore": 0.8870189562987164,
+        "blockTypeConfidenceScore": 0.9996727584262532
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 291,
+      "bottomRightX": 717,
+      "bottomRightY": 362,
+      "content": "Having listened to this conversation of Bharga (Śiva) with Vetāla and Bhairava, the king Sagara asked Aurva once again. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991825449337111,
+        "minimumContentConfidenceScore": 0.9915719335915787,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 531,
+      "topLeftY": 365,
+      "bottomRightX": 591,
+      "bottomRightY": 385,
+      "content": "सगर उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917483712162665,
+        "minimumContentConfidenceScore": 0.9836470427581444,
+        "blockTypeConfidenceScore": 0.9939834470358413
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 388,
+      "bottomRightX": 653,
+      "bottomRightY": 414,
+      "content": "मन्त्रं कलेवरगतं 'साङ्ग' प्रोक्तं त्वया द्विज।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9573714620123326,
+        "minimumContentConfidenceScore": 0.7599845705539013,
+        "blockTypeConfidenceScore": 0.9999879600069962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 414,
+      "bottomRightX": 687,
+      "bottomRightY": 439,
+      "content": "अङ्गमन्त्राणि मे देव्याः कथ्यन्तां भो द्विजोत्तम ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9928128882701259,
+        "minimumContentConfidenceScore": 0.9817925094107395,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 441,
+      "bottomRightX": 470,
+      "bottomRightY": 460,
+      "content": "Sagar said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995052782694144,
+        "minimumContentConfidenceScore": 0.9985903354257298,
+        "blockTypeConfidenceScore": 0.9999638808887751
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 462,
+      "bottomRightX": 723,
+      "bottomRightY": 537,
+      "content": "O twice-born ! mantras prescribed on the body of the goddess have been completely explained by you. O excellent brāhmaṇa ! now you should explain to me the aṅgamantras (mantras prescribed on the limbs). 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967581011698211,
+        "minimumContentConfidenceScore": 0.9549146295106609,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 537,
+      "bottomRightX": 665,
+      "bottomRightY": 564,
+      "content": "तथा मन्त्राणि सर्वाणि पूजास्थानानि सर्वशः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980542252736655,
+        "minimumContentConfidenceScore": 0.99600688760692,
+        "blockTypeConfidenceScore": 0.9998890284646847
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 564,
+      "bottomRightX": 682,
+      "bottomRightY": 588,
+      "content": "तथैवोत्तरमन्त्राणि कवचानि पृथक् पृथक् ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934478989926123,
+        "minimumContentConfidenceScore": 0.9847274714250881,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 588,
+      "bottomRightX": 723,
+      "bottomRightY": 646,
+      "content": "So also (you should tell me) all the mantras, all the places of worship, the remaining mantras and kavacas, all one by one. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998397616182064,
+        "minimumContentConfidenceScore": 0.9977086879502041,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 650,
+      "bottomRightX": 673,
+      "bottomRightY": 674,
+      "content": "कामाख्यायाञ्च माहात्म्यं सरहस्यं समन्त्रकम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9610497727625094,
+        "minimumContentConfidenceScore": 0.9124074425797399,
+        "blockTypeConfidenceScore": 0.9999023771230333
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 674,
+      "bottomRightX": 695,
+      "bottomRightY": 699,
+      "content": "यथा शशंस भगवान् महादेव उमापतिः ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9829668457591456,
+        "minimumContentConfidenceScore": 0.9155305801672131,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 699,
+      "bottomRightX": 673,
+      "bottomRightY": 726,
+      "content": "वेतालभैरवाभ्यां तत् समाचक्ष्व सविस्तरात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9625253814349282,
+        "minimumContentConfidenceScore": 0.9279167754675383,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 726,
+      "bottomRightX": 697,
+      "bottomRightY": 754,
+      "content": "शृण्वतो न हि मे नृप्तिर्जायते महदद्भुतम् ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9558912104079146,
+        "minimumContentConfidenceScore": 0.8772290187046264,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 754,
+      "bottomRightX": 644,
+      "bottomRightY": 780,
+      "content": "भवता कथ्यमानं हि परं कौतूहलं मम।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950494403149697,
+        "minimumContentConfidenceScore": 0.9885417941394277,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 782,
+      "bottomRightX": 732,
+      "bottomRightY": 918,
+      "content": "You should explain to me, in detail the glory of Kāmākhyā together with its secret, and mantras, just as the Lord Mahādeva, the consort of Umā had related to Vetāla and Bhairava (in the past). Listening to this very marvellous things, what you have narrated to me, I am yet unsatisfied, and am eager to hear more and more. 4 6a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987514995689737,
+        "minimumContentConfidenceScore": 0.9697508863265694,
+        "blockTypeConfidenceScore": 0.9999383725953737
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 933,
+      "bottomRightX": 585,
+      "bottomRightY": 957,
+      "content": "1. सांवप्रोक्तं M. 2. यदृनत् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9091631834958956,
+        "minimumContentConfidenceScore": 0.6817023039272525,
+        "blockTypeConfidenceScore": 0.9987183567122454
+      },
+      "type": "references"
+    }
+  ]
+}

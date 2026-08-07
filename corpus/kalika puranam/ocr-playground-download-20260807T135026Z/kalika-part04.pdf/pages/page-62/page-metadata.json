@@ -1,0 +1,405 @@
+{
+  "index": 61,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1016,
+    "width": 761
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.954398698993526,
+    "minimumPageConfidenceScore": 0.18547873322923822
+  },
+  "blocks": [
+    {
+      "topLeftX": 69,
+      "topLeftY": 66,
+      "bottomRightX": 102,
+      "bottomRightY": 85,
+      "content": "238",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999172755946042,
+        "minimumContentConfidenceScore": 0.9999172755946042,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 644,
+      "topLeftY": 52,
+      "bottomRightX": 743,
+      "bottomRightY": 76,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995414386185114,
+        "minimumContentConfidenceScore": 0.995414386185114,
+        "blockTypeConfidenceScore": 0.9999993947842098
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 105,
+      "bottomRightX": 357,
+      "bottomRightY": 204,
+      "content": "रूपवान् धीर्यवानेष नये च विनये तथा ।\nकुशलः प्रतिबुद्धश्च पुत्रस्तव महावलः ॥२१॥\nन सभाजयसे कस्मात् पुत्रमन्यैर्दुः रासदम् ।\nतदहं ज्ञातुमिच्छामि यदि तध्वं वदस्व मे ॥२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.927485968269812,
+        "minimumContentConfidenceScore": 0.5911247670605881,
+        "blockTypeConfidenceScore": 0.9977994810336718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 195,
+      "bottomRightX": 402,
+      "bottomRightY": 311,
+      "content": "This son of yours is handsome and full of vigour, well adept in polity and disciplines of learning, wise and very strong. Why do not you congratulate your son who is invincible by others? I would like to know this? Tell me if it can be told. 21-22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994593714606837,
+        "minimumContentConfidenceScore": 0.8687997279158723,
+        "blockTypeConfidenceScore": 0.9869945711109191
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 205,
+      "topLeftY": 314,
+      "bottomRightX": 285,
+      "bottomRightY": 337,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.845053865349116,
+        "minimumContentConfidenceScore": 0.5621726156157273,
+        "blockTypeConfidenceScore": 0.968826894858746
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 335,
+      "bottomRightX": 374,
+      "bottomRightY": 390,
+      "content": "इति तस्य वचः श्रुत्वा प्रियायाः पृथिवीपतिः ।\nतृष्णीं भूत्वा क्षणं देवीमिदं वचनमब्रवीत् ॥२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9552979112041402,
+        "minimumContentConfidenceScore": 0.5323975599649143,
+        "blockTypeConfidenceScore": 0.9994702762487295
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 390,
+      "bottomRightX": 183,
+      "bottomRightY": 411,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9573009078844642,
+        "minimumContentConfidenceScore": 0.9204145697253314,
+        "blockTypeConfidenceScore": 0.405825415502796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 404,
+      "bottomRightX": 407,
+      "bottomRightY": 475,
+      "content": "The lord of the earth (Janaka) after hearing his beloved thus speaking remained silent for a moment and then spoke to the queen. 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976675026539702,
+        "minimumContentConfidenceScore": 0.9489654689751184,
+        "blockTypeConfidenceScore": 0.9999024963061419
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 478,
+      "bottomRightX": 274,
+      "bottomRightY": 499,
+      "content": "# राजोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987077509622011,
+        "minimumContentConfidenceScore": 0.9974369591353003,
+        "blockTypeConfidenceScore": 0.9999833109787883
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 133,
+      "topLeftY": 501,
+      "bottomRightX": 379,
+      "bottomRightY": 554,
+      "content": "कथयिष्ये प्रिये तत्त्वं यत् पृथोश्च त्वयाधुना ।\nमासत्रये व्यतीते तु समयं प्रतिपालय ॥२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9351766650860674,
+        "minimumContentConfidenceScore": 0.4455863749008586,
+        "blockTypeConfidenceScore": 0.9999680529300359
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 556,
+      "bottomRightX": 168,
+      "bottomRightY": 577,
+      "content": "The king said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998534528974656,
+        "minimumContentConfidenceScore": 0.999433480955669,
+        "blockTypeConfidenceScore": 0.9997336381960292
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 572,
+      "bottomRightX": 411,
+      "bottomRightY": 637,
+      "content": "O my beloved queen! I shall speak to you the truth, about which you have asked me just now, after three months, till then (allow me to) observe the pledge. 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988558785796976,
+        "minimumContentConfidenceScore": 0.970778783383614,
+        "blockTypeConfidenceScore": 0.9999783043793048
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 133,
+      "topLeftY": 637,
+      "bottomRightX": 379,
+      "bottomRightY": 689,
+      "content": "निगूढः कश्चिदत्रास्ति देवस्य समयो मम ।\nतेनाधुना न किञ्चित्ते कथयिष्यामि तद्रहः ॥२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9557237437900518,
+        "minimumContentConfidenceScore": 0.8141262984786186,
+        "blockTypeConfidenceScore": 0.9999479082542545
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 684,
+      "bottomRightX": 414,
+      "bottomRightY": 733,
+      "content": "I have got a secret agreement, made with the gods, therefore, now I shall not speak anything divulging the secret. 25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997974334090969,
+        "minimumContentConfidenceScore": 0.9980221843631074,
+        "blockTypeConfidenceScore": 0.9999933243243502
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 213,
+      "topLeftY": 730,
+      "bottomRightX": 296,
+      "bottomRightY": 752,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997355979217941,
+        "minimumContentConfidenceScore": 0.9994804294133514,
+        "blockTypeConfidenceScore": 0.9970806482885017
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 752,
+      "bottomRightX": 388,
+      "bottomRightY": 805,
+      "content": "राज्ञो ह्ययं सभार्यस्य संवादोऽभवदन्तिके ।\nमानुषी पृथिवी धात्री तं शुश्राव यदा तदा ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9595887624334898,
+        "minimumContentConfidenceScore": 0.8647230025802954,
+        "blockTypeConfidenceScore": 0.9999749666753994
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 804,
+      "bottomRightX": 195,
+      "bottomRightY": 825,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999382828752017,
+        "minimumContentConfidenceScore": 0.9998984086582864,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 824,
+      "bottomRightX": 420,
+      "bottomRightY": 895,
+      "content": "While the king carried on this dialogue with his wife, the goddess Prthivi, as she was in human form, was standing nearby (unobserved) and heard everything. 26",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9835515915541071,
+        "minimumContentConfidenceScore": 0.5601159521721986,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 893,
+      "bottomRightX": 392,
+      "bottomRightY": 948,
+      "content": "श्रुत्वा तयोस्तु संवादं महिषीभूपयोः क्षितिः ।\nमासत्रयेण समयं दत्तं देव्यै धराभूता ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9666133338699688,
+        "minimumContentConfidenceScore": 0.772417015748205,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 477,
+      "topLeftY": 96,
+      "bottomRightX": 720,
+      "bottomRightY": 195,
+      "content": "तत्काले विमनस्कं च भूपं नरकसंज्ञया ।\nत्रिभिर्मारिव्यतीतैः स्यादस्य षोडशवत्सरः ॥२८॥\nततो नृपो महिष्यास्तु कथयिष्यति तद्रहः ।\nततो मम रहस्यं तु विदितं सम्भविष्यति ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9731036650704995,
+        "minimumContentConfidenceScore": 0.7267123963107104,
+        "blockTypeConfidenceScore": 0.9999367038714213
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 195,
+      "bottomRightX": 748,
+      "bottomRightY": 374,
+      "content": "The goddess Prthvi after hearing the talk of the king with his queen thought within herself that the king had given three months time to the queen (for keeping the secrecy), further he (the king) seemed to be perturbed whenever he hears the name Naraka; on the other hand, after three months Naraka will be sixteen years old and then surely the king shall speak out the secret to his queen. Thus the secret relating to me shall become known (to all). 27-29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973848135152998,
+        "minimumContentConfidenceScore": 0.858515206330722,
+        "blockTypeConfidenceScore": 0.9995922321498218
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 376,
+      "bottomRightX": 718,
+      "bottomRightY": 430,
+      "content": "चिन्तयित्वेति सा देवी जगदात्री सुतं प्रति ।\nनिश्चित्येदं तदा कृत्यं प्राप्तकालमचेष्टत ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9695815435344474,
+        "minimumContentConfidenceScore": 0.8466504523070053,
+        "blockTypeConfidenceScore": 0.9999141766761902
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 428,
+      "bottomRightX": 751,
+      "bottomRightY": 498,
+      "content": "The goddess Jagaddhātri (earth) thus pondering over the matter became concerned about her son; decided what is to be done and started doing it instantly. 30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997550170011369,
+        "minimumContentConfidenceScore": 0.9625605481692938,
+        "blockTypeConfidenceScore": 0.999921208870625
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 488,
+      "topLeftY": 495,
+      "bottomRightX": 716,
+      "bottomRightY": 550,
+      "content": "ततो रहसि भूपं तं समासाद्य सगौतमम् ।\nइदमाह जगदात्री स्वपुत्रार्थं यशस्विनी ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870946951405342,
+        "minimumContentConfidenceScore": 0.9410003656473822,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 548,
+      "bottomRightX": 753,
+      "bottomRightY": 621,
+      "content": "The famous Jagaddhātri met the king secretly who was with priest Gautama, and in the interest of her own son she spoke thus. 31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998525583256684,
+        "minimumContentConfidenceScore": 0.9993663275769502,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 574,
+      "topLeftY": 622,
+      "bottomRightX": 638,
+      "bottomRightY": 650,
+      "content": "# पृथिव्युवाच*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862650984917809,
+        "minimumContentConfidenceScore": 0.97308302231129,
+        "blockTypeConfidenceScore": 0.9997972661136226
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 491,
+      "topLeftY": 654,
+      "bottomRightX": 735,
+      "bottomRightY": 759,
+      "content": "यो मया समयो दत्तः पालितः स त्वयानघ ।\nपुत्रश्च पालितो मेऽयं नरको विनयेयुतः ॥३२॥\nसम्प्राप्तयौवनः पुत्रो योजितश्च त्वया नयेः ।\nतव प्रसादात् पुत्रो मे सुखी वृद्धो गृहे तव ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9690464683922532,
+        "minimumContentConfidenceScore": 0.7188731463779806,
+        "blockTypeConfidenceScore": 0.9999448091463223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 769,
+      "bottomRightX": 516,
+      "bottomRightY": 790,
+      "content": "Prthvi said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970106371526603,
+        "minimumContentConfidenceScore": 0.9911955618941042,
+        "blockTypeConfidenceScore": 0.9929773368947398
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 783,
+      "bottomRightX": 760,
+      "bottomRightY": 909,
+      "content": "\"O pious one! you have redeemed your pledge that you gave to me. You had brought up my son, and by your bounty my son had been growing up in your palace in happiness; he is now a full grown youth. You taught him different disciplines and polity. 32-33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943821091542536,
+        "minimumContentConfidenceScore": 0.8603858149347513,
+        "blockTypeConfidenceScore": 0.997983358390392
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 929,
+      "bottomRightX": 517,
+      "bottomRightY": 950,
+      "content": "* सर्वत्र नास्ति",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9758905830900663,
+        "minimumContentConfidenceScore": 0.9392512730735426,
+        "blockTypeConfidenceScore": 0.8136297643112411
+      },
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "index": 54,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1022,
+    "width": 794
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9540948967174377,
+    "minimumPageConfidenceScore": 0.16752974006191942
+  },
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 36,
+      "bottomRightX": 211,
+      "bottomRightY": 60,
+      "content": "Chapter Seventy Eight",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998864653575649,
+        "minimumContentConfidenceScore": 0.9998053691198049,
+        "blockTypeConfidenceScore": 0.9905554889204404
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 689,
+      "topLeftY": 38,
+      "bottomRightX": 718,
+      "bottomRightY": 56,
+      "content": "599",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999207321075279,
+        "minimumContentConfidenceScore": 0.9999207321075279,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 78,
+      "bottomRightX": 361,
+      "bottomRightY": 169,
+      "content": "After one had taken one's bath in the water of the\nkunda Antarālaka by uttering this mantra one should pay\none's obsessance by looking at Bhṛṅgeśa, the resident of\nKubjikāpitha. 73",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9562909440124334,
+        "minimumContentConfidenceScore": 0.5114477674555827,
+        "blockTypeConfidenceScore": 0.9999718673999347
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 169,
+      "bottomRightX": 306,
+      "bottomRightY": 196,
+      "content": "मणिकटस्याथ गिरेर्गन्धमादनकस्य च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.841010024569384,
+        "minimumContentConfidenceScore": 0.7948867578760016,
+        "blockTypeConfidenceScore": 0.9902154259802344
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 196,
+      "bottomRightX": 332,
+      "bottomRightY": 225,
+      "content": "मध्ये भवति लौहित्यो ब्रह्मणान्निसमुत्थितः ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6926147327716576,
+        "minimumContentConfidenceScore": 0.5178569982728425,
+        "blockTypeConfidenceScore": 0.9996995636611218
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 225,
+      "bottomRightX": 362,
+      "bottomRightY": 292,
+      "content": "In between the mountains Manikūṭa and Gandhamādana\nthe river Lauhitya flows, which was caused by Brahmā from\nhis semen. 74",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9849887672366091,
+        "minimumContentConfidenceScore": 0.8178871435780783,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 292,
+      "bottomRightX": 308,
+      "bottomRightY": 318,
+      "content": "वर्णाशाया दक्षिणस्यां लौहित्यो नाम सागरः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9592471638424849,
+        "minimumContentConfidenceScore": 0.8765670594416538,
+        "blockTypeConfidenceScore": 0.9991827734626377
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 318,
+      "bottomRightX": 335,
+      "bottomRightY": 347,
+      "content": "मणिकूटः स्थितः पूर्वं ह्यग्रीवो हरियतः ॥७५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.903211989874146,
+        "minimumContentConfidenceScore": 0.7658075644601595,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 347,
+      "bottomRightX": 366,
+      "bottomRightY": 417,
+      "content": "On the south of Varṇāśā there is a lake called Lauhitya,\nand in the east there is the hill Manikūṭa, where the god\nHayagrīva resides. 75",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9904946576791864,
+        "minimumContentConfidenceScore": 0.7432463988854519,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 417,
+      "bottomRightX": 311,
+      "bottomRightY": 445,
+      "content": "स ह्यग्रीवरूपेण विष्णुर्हृत्वा ज्वरासुरम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776110079174867,
+        "minimumContentConfidenceScore": 0.923397097190441,
+        "blockTypeConfidenceScore": 0.9999867679437158
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 445,
+      "bottomRightX": 337,
+      "bottomRightY": 471,
+      "content": "निहृत्य स ह्यग्रीवः श्रीडाये यत्र संस्थितः ॥७६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8862248455337717,
+        "minimumContentConfidenceScore": 0.5757927646862746,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 471,
+      "bottomRightX": 369,
+      "bottomRightY": 564,
+      "content": "The lord Viṣṇu assuming the form of Hayagrīva killed\nthe demon Jara (Jarāsura) and also killed the demon\nHayagrīva, and there after used to reside there in his\npleasure. 76",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9831599096123265,
+        "minimumContentConfidenceScore": 0.5153689049546081,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 564,
+      "bottomRightX": 312,
+      "bottomRightY": 590,
+      "content": "हृत्वा ज्वरं तथा विष्णुस्तत्र वासमथाकरोत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9227575401098569,
+        "minimumContentConfidenceScore": 0.8025578382211103,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 590,
+      "bottomRightX": 339,
+      "bottomRightY": 616,
+      "content": "नरदेवासुरादीनां यथा भवति वे हितम् ॥७७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9424642139406805,
+        "minimumContentConfidenceScore": 0.6747814647693278,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 616,
+      "bottomRightX": 370,
+      "bottomRightY": 660,
+      "content": "After Viṣṇu had killed Jarāsura he used to reside there\nfor the benefit of gods, men, demons etc. 77",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999655589984339,
+        "minimumContentConfidenceScore": 0.9967677245294543,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 660,
+      "bottomRightX": 315,
+      "bottomRightY": 687,
+      "content": "ज्वरेणापीडिते तनुज्वरं हृत्वा महासुरम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9297545978714513,
+        "minimumContentConfidenceScore": 0.8616046715244906,
+        "blockTypeConfidenceScore": 0.9999872447683118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 687,
+      "bottomRightX": 342,
+      "bottomRightY": 714,
+      "content": "सवलोकहितार्थाय सोऽगदस्ना नमचरेत् ॥७८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8953946964308372,
+        "minimumContentConfidenceScore": 0.7941785168449447,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 714,
+      "bottomRightX": 315,
+      "bottomRightY": 741,
+      "content": "अगदस्नानसम्भूतं संजातं च महासरः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9535074059240427,
+        "minimumContentConfidenceScore": 0.8928021526027976,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 741,
+      "bottomRightX": 343,
+      "bottomRightY": 767,
+      "content": "तस्य स्वयं ह्यग्रीवो नाम चक्रेणुनर्भवम् ॥७९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9746747972342571,
+        "minimumContentConfidenceScore": 0.8538031521723174,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 767,
+      "bottomRightX": 374,
+      "bottomRightY": 813,
+      "content": "Viṣṇu suffering from high fever (Jara) killed Jarāsura\nthe fever personified as a demon) and then for the welfare of",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9721862215031071,
+        "minimumContentConfidenceScore": 0.6846257029764019,
+        "blockTypeConfidenceScore": 0.9998896243796895
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 831,
+      "bottomRightX": 373,
+      "bottomRightY": 884,
+      "content": "1. वर्णालायाः M. 2. सांस्थितः V. 3. पीडितस्तत्र M. 4...स्थान-\nमाहुरत् V. 5. महासुरम् V.M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9552710450212337,
+        "minimumContentConfidenceScore": 0.7367891380876297,
+        "blockTypeConfidenceScore": 0.48559774758787333
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 884,
+      "bottomRightX": 378,
+      "bottomRightY": 954,
+      "content": "1. Hayagrīva is a demon who was killed by Viṣṇu and then\nViṣṇu himself assumed the form of Hayagrīva, a horse-\nheaded diety; Hayagrīva is an incarnation of Viṣṇu.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994393007499688,
+        "minimumContentConfidenceScore": 0.9926675621684141,
+        "blockTypeConfidenceScore": 0.9972994736194403
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 76,
+      "bottomRightX": 716,
+      "bottomRightY": 174,
+      "content": "the people had taken a curing (agada) bath in order to become\nfree from the disease; and a big lake had emerged there\nbecause of the curing bath which Viṣṇu had taken. The god\nHayagrīva himself called it (the lake) Apunarbhava. 78-79",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987772374403509,
+        "minimumContentConfidenceScore": 0.957412372985031,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 172,
+      "bottomRightX": 660,
+      "bottomRightY": 199,
+      "content": "न पुनर्जायते यस्मात् तत्र स्नात्वा नरोत्तमः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968665876056594,
+        "minimumContentConfidenceScore": 0.9861897120329631,
+        "blockTypeConfidenceScore": 0.9999742514560126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 196,
+      "bottomRightX": 688,
+      "bottomRightY": 227,
+      "content": "अपुनर्भवसंज्ञं तत् सरस्तु परिकीर्तितम् ॥८०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9641147313625374,
+        "minimumContentConfidenceScore": 0.8544166273018643,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 221,
+      "bottomRightX": 720,
+      "bottomRightY": 292,
+      "content": "The lake is named Apunarbhava because if a good man\ntakes a bath in the water of this lake he never takes his birth\nagain in this world. 80",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999039320506232,
+        "minimumContentConfidenceScore": 0.9989756121174949,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 287,
+      "bottomRightX": 664,
+      "bottomRightY": 314,
+      "content": "मणिकटाचले विष्णुर्हृयग्रीवस्वरूपधृक्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9739063675187614,
+        "minimumContentConfidenceScore": 0.9673121647534062,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 312,
+      "bottomRightX": 692,
+      "bottomRightY": 341,
+      "content": "शतव्यामप्रमाणेन विस्तरेणैव शोभितम् ॥८१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9695471139229508,
+        "minimumContentConfidenceScore": 0.9329522740505609,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 339,
+      "bottomRightX": 723,
+      "bottomRightY": 414,
+      "content": "Viṣṇu resides on the shining hill, named Manikūṭa\nwhich is extended one hundred vyāma (approx. five hundred\nhands) in breath. 81",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995238598917063,
+        "minimumContentConfidenceScore": 0.993302721915327,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 407,
+      "bottomRightX": 667,
+      "bottomRightY": 437,
+      "content": "तस्मात् पूर्वं भद्रकामः पर्वतस्तु त्रिकोणकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978614828942073,
+        "minimumContentConfidenceScore": 0.9962536906139767,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 434,
+      "bottomRightX": 695,
+      "bottomRightY": 463,
+      "content": "यत्र कालहृयो नाम शिवलिङ्गो व्यवस्थितः ॥८२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9658229746622816,
+        "minimumContentConfidenceScore": 0.8193833001637167,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 458,
+      "bottomRightX": 729,
+      "bottomRightY": 534,
+      "content": "On the east of this (Manikūṭa hill) there is another hill,\ntriangular in shape, named Bhadrakāma, there is a Śivaliṅga\ncalled Kālahaya on that hill. 82",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939825783495039,
+        "minimumContentConfidenceScore": 0.8758698542702077,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 530,
+      "bottomRightX": 673,
+      "bottomRightY": 559,
+      "content": "तस्यासन्ने दक्षिणस्यामपुनर्भवकुण्डकम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992691543059677,
+        "minimumContentConfidenceScore": 0.990926027765337,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 556,
+      "bottomRightX": 701,
+      "bottomRightY": 584,
+      "content": "अपुनर्भःसरस्तीरे पर्वते भद्रकामदे ॥८३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9761324478937224,
+        "minimumContentConfidenceScore": 0.9178394188607567,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 581,
+      "bottomRightX": 675,
+      "bottomRightY": 611,
+      "content": "हरवोथोति विख्याता शिला ब्रह्मस्वरूपिणी।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.914120534277502,
+        "minimumContentConfidenceScore": 0.8492264208473674,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 607,
+      "bottomRightX": 702,
+      "bottomRightY": 636,
+      "content": "तत्र योगी महादेवो योगज्ञो ध्यानतत्परः ॥८४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9791838473219259,
+        "minimumContentConfidenceScore": 0.8844305465172768,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 633,
+      "bottomRightX": 676,
+      "bottomRightY": 663,
+      "content": "यं दृष्ट्वा योगवान् मर्त्यो मृतो मोक्षमवाप्नुयात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9276654087757045,
+        "minimumContentConfidenceScore": 0.7470215209003515,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 656,
+      "bottomRightX": 742,
+      "bottomRightY": 820,
+      "content": "Towards the south in its vicinity there is Apunarbhava\nkunda. On the hill Bhadrakāma on the bank of Apunarbha-\nvakunda there is a piece of stone slab called Harabthi,\nwhich is regarded as Brahmā himself in the form of stone.\nThere is Mahādeva, the ascetic and expert in practising\nyog, engaged in deep meditation. A mortal having seen him\nobtains liberation after death. 83-85a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902525133571646,
+        "minimumContentConfidenceScore": 0.7071420949890908,
+        "blockTypeConfidenceScore": 0.9999780659713836
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 812,
+      "bottomRightX": 712,
+      "bottomRightY": 843,
+      "content": "तस्यामेव शिलायां तु गोकर्णो नाम शङ्करः ॥८५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892956593441549,
+        "minimumContentConfidenceScore": 0.9582703611663601,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 840,
+      "bottomRightX": 687,
+      "bottomRightY": 869,
+      "content": "गोकर्णो निहृतो येन अन्धकस्य सखा पुरा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9494052163141572,
+        "minimumContentConfidenceScore": 0.7570859821356594,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 864,
+      "bottomRightX": 715,
+      "bottomRightY": 894,
+      "content": "गोकर्णस्य तथैशान्यां केदारः शम्भुरन्ततः ॥८६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862440887444113,
+        "minimumContentConfidenceScore": 0.9651855921602398,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 908,
+      "bottomRightX": 496,
+      "bottomRightY": 932,
+      "content": "1. गाह्विते M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8528399719375686,
+        "minimumContentConfidenceScore": 0.5594949070027074,
+        "blockTypeConfidenceScore": 0.9219990185640968
+      },
+      "type": "text"
+    }
+  ]
+}

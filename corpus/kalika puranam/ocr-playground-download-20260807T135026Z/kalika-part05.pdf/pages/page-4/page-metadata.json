@@ -1,0 +1,613 @@
+{
+  "index": 3,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1023,
+    "width": 781
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9527243594200142,
+    "minimumPageConfidenceScore": 0.0860696375206946
+  },
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 61,
+      "bottomRightX": 183,
+      "bottomRightY": 83,
+      "content": "Chapter Forty One",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996520523083868,
+        "minimumContentConfidenceScore": 0.9989703427268996,
+        "blockTypeConfidenceScore": 0.9968981058311193
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 682,
+      "topLeftY": 78,
+      "bottomRightX": 712,
+      "bottomRightY": 96,
+      "content": "273",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999206129149703,
+        "minimumContentConfidenceScore": 0.9999206129149703,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 105,
+      "bottomRightX": 239,
+      "bottomRightY": 132,
+      "content": "# हिमवानुवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8654071954999476,
+        "minimumContentConfidenceScore": 0.7538083565721858,
+        "blockTypeConfidenceScore": 0.9458304399732983
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 127,
+      "bottomRightX": 303,
+      "bottomRightY": 191,
+      "content": "श्रूयते त्यक्तसंगः स महादेवो यतात्मवान् ।\nतपश्चोपांशु तपति देवानामप्यगोचरः ॥७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9555441525155,
+        "minimumContentConfidenceScore": 0.8366546738804271,
+        "blockTypeConfidenceScore": 0.9989543178367397
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 179,
+      "bottomRightX": 127,
+      "bottomRightY": 199,
+      "content": "*Himavat said:*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8948106356209875,
+        "minimumContentConfidenceScore": 0.8607426227015336,
+        "blockTypeConfidenceScore": 0.7404494889284159
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 201,
+      "bottomRightX": 358,
+      "bottomRightY": 272,
+      "content": "It is heard that Mahādeva, the self-controlled, is averse to all attachments and has now been practising austerity. He is even beyond the perception of gods. 71",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995548194533779,
+        "minimumContentConfidenceScore": 0.9337737148113643,
+        "blockTypeConfidenceScore": 0.9997003976430322
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 266,
+      "bottomRightX": 288,
+      "bottomRightY": 299,
+      "content": "स कथं ध्यानमार्गस्य परब्रह्मापितं मनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9610259084653973,
+        "minimumContentConfidenceScore": 0.8413499085274553,
+        "blockTypeConfidenceScore": 0.996243574115048
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 292,
+      "bottomRightX": 312,
+      "bottomRightY": 328,
+      "content": "भ्रंशयिष्यति देवर्षे तत्र मे संशयो महान् ॥७२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9271029831222358,
+        "minimumContentConfidenceScore": 0.6077113158069296,
+        "blockTypeConfidenceScore": 0.9994038323181053
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 315,
+      "bottomRightX": 355,
+      "bottomRightY": 404,
+      "content": "O divine sage! I have great doubt about it, how he, who has been practising austerity, whose mind is deeply engrossed in the Supreme Being, could ever be detracted from meditation? 72",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970049860296845,
+        "minimumContentConfidenceScore": 0.9163799280152802,
+        "blockTypeConfidenceScore": 0.9977939028546732
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 404,
+      "bottomRightX": 284,
+      "bottomRightY": 438,
+      "content": "अक्षरं परमं ब्रह्म प्रदोषकलिकोपमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9407196699612197,
+        "minimumContentConfidenceScore": 0.8345096266964251,
+        "blockTypeConfidenceScore": 0.9988998370554885
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 432,
+      "bottomRightX": 324,
+      "bottomRightY": 467,
+      "content": "सोऽन्तः पश्यति सर्वत्र न तु बाह्यं निरीक्षते ॥७३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9644421513953051,
+        "minimumContentConfidenceScore": 0.8050674580438065,
+        "blockTypeConfidenceScore": 0.999958755287689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 457,
+      "bottomRightX": 353,
+      "bottomRightY": 546,
+      "content": "He has beheld the Supreme Brahman, the indeclinable, like the light of the lamp in his mind. He has been perceiving him everywhere inside his mind and does not look in the external world. 73",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996919907079092,
+        "minimumContentConfidenceScore": 0.9963165332328099,
+        "blockTypeConfidenceScore": 0.9997653319944948
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 546,
+      "bottomRightX": 311,
+      "bottomRightY": 582,
+      "content": "इति स्म श्रूयते नित्यं किन्नराणां मुखाद् द्विज ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9840780331155479,
+        "minimumContentConfidenceScore": 0.9616418327140599,
+        "blockTypeConfidenceScore": 0.9999601856829804
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 576,
+      "bottomRightX": 321,
+      "bottomRightY": 609,
+      "content": "स कथं तादृशं स्वान्तं शक्तो भ्रंशयितुं हरः ॥७४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9890972186635234,
+        "minimumContentConfidenceScore": 0.9479884533015354,
+        "blockTypeConfidenceScore": 0.9999843838268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 602,
+      "bottomRightX": 350,
+      "bottomRightY": 672,
+      "content": "O twice-born one! this is heard every day from the mouth of the *kimaras*. In view of this how should one be able to detract his mind (from the Supreme Being). 74",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9799315203732993,
+        "minimumContentConfidenceScore": 0.7053982548656318,
+        "blockTypeConfidenceScore": 0.9989456337670657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 668,
+      "bottomRightX": 281,
+      "bottomRightY": 699,
+      "content": "विशेषतः श्रूयते स्म दाक्षायण्या समं हरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9684303697047312,
+        "minimumContentConfidenceScore": 0.8187360637721501,
+        "blockTypeConfidenceScore": 0.9999860527077029
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 696,
+      "bottomRightX": 306,
+      "bottomRightY": 725,
+      "content": "समयं ज्ञातवान् पूर्वं तन्मे निगदतः शृणु ॥७५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776287275566643,
+        "minimumContentConfidenceScore": 0.9504103477842027,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 721,
+      "bottomRightX": 348,
+      "bottomRightY": 780,
+      "content": "Particularly it is also learnt that Hara made a promise to Dākṣāyaṇī in the past (not to marry other woman). Thus, Hear it from me, I am telling. 75",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982402094028917,
+        "minimumContentConfidenceScore": 0.9740184844391776,
+        "blockTypeConfidenceScore": 0.999657033339134
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 780,
+      "bottomRightX": 296,
+      "bottomRightY": 807,
+      "content": "त्वामृतेऽन्यां न वनितां दाक्षायणि सति प्रिये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9495073425770036,
+        "minimumContentConfidenceScore": 0.8605800299316049,
+        "blockTypeConfidenceScore": 0.9999614968828868
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 807,
+      "bottomRightX": 317,
+      "bottomRightY": 836,
+      "content": "भार्यार्थं सङ्ग्रहीष्यामि सत्यमेतद् ब्रवीमि ते ॥७६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9052549823461816,
+        "minimumContentConfidenceScore": 0.683207048047285,
+        "blockTypeConfidenceScore": 0.9999880792130387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 832,
+      "bottomRightX": 345,
+      "bottomRightY": 873,
+      "content": "\"O Dākṣāyaṇī! O my beloved Sati! I shall not take any other woman, except you, for my wife.\" 76",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.982432210054673,
+        "minimumContentConfidenceScore": 0.8096534544006079,
+        "blockTypeConfidenceScore": 0.999667278412272
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 873,
+      "bottomRightX": 276,
+      "bottomRightY": 900,
+      "content": "इति सत्या समं तेन पुरेव समयः कृतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9292371311234511,
+        "minimumContentConfidenceScore": 0.6104739726957059,
+        "blockTypeConfidenceScore": 0.9999829533624089
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 900,
+      "bottomRightX": 316,
+      "bottomRightY": 925,
+      "content": "तस्यां मृतायां स कथं स्त्रियमन्यां ग्रहीष्यति ॥७७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9746423018799516,
+        "minimumContentConfidenceScore": 0.8588498021306317,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 31,
+      "topLeftY": 930,
+      "bottomRightX": 248,
+      "bottomRightY": 957,
+      "content": "1. शंभूयते M. 2. न त्वामृतेऽन्यां दयितां M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9019449265340078,
+        "minimumContentConfidenceScore": 0.5421710889825823,
+        "blockTypeConfidenceScore": 0.728964621189126
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 120,
+      "bottomRightX": 711,
+      "bottomRightY": 185,
+      "content": "He promised thus to Sati in the past; that being the case how he would take another woman for his wife after her death. 77",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987911022288982,
+        "minimumContentConfidenceScore": 0.9768019707979155,
+        "blockTypeConfidenceScore": 0.9981188465437292
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 516,
+      "topLeftY": 194,
+      "bottomRightX": 582,
+      "bottomRightY": 214,
+      "content": "# नारद उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968486945706391,
+        "minimumContentConfidenceScore": 0.9940888707541228,
+        "blockTypeConfidenceScore": 0.9979952314165379
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 216,
+      "bottomRightX": 668,
+      "bottomRightY": 268,
+      "content": "नात्रा कार्याः त्वया चिन्ता गिरिराज भवत्सुता ।\nएषा सती समुत्पन्ना हरायेव न संशयः ॥७८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9448645963745249,
+        "minimumContentConfidenceScore": 0.5430943459720537,
+        "blockTypeConfidenceScore": 0.9998943917270638
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 272,
+      "bottomRightX": 464,
+      "bottomRightY": 292,
+      "content": "*Nārada said:*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9859747066605649,
+        "minimumContentConfidenceScore": 0.9743356018758828,
+        "blockTypeConfidenceScore": 0.9999465387257418
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 295,
+      "bottomRightX": 718,
+      "bottomRightY": 335,
+      "content": "O king of the mountains! you need not bother about this. Sati herself has been born as your daughter for Hara's sake. 78",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975770373496998,
+        "minimumContentConfidenceScore": 0.9783215645034301,
+        "blockTypeConfidenceScore": 0.9998062032627272
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 504,
+      "topLeftY": 342,
+      "bottomRightX": 590,
+      "bottomRightY": 365,
+      "content": "# माङ्गेण्येय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7031835065896472,
+        "minimumContentConfidenceScore": 0.3023116527483068,
+        "blockTypeConfidenceScore": 0.9998165705506343
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 366,
+      "bottomRightX": 691,
+      "bottomRightY": 418,
+      "content": "इत्युक्त्वा स तु देवर्षिर्नारदस्तु यथा सती ।\nमेनकायां समुत्पन्ना सर्वं तत् प्रोक्तवान् गिरौ ॥७९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9407064427610425,
+        "minimumContentConfidenceScore": 0.6178126246497633,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 417,
+      "bottomRightX": 491,
+      "bottomRightY": 437,
+      "content": "*Mārkāṇḍeya said:*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847429199739179,
+        "minimumContentConfidenceScore": 0.9696595341801605,
+        "blockTypeConfidenceScore": 0.9999882580655568
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 438,
+      "bottomRightX": 711,
+      "bottomRightY": 480,
+      "content": "Nārada, having said this, narrated everything to Himavat as to how Sati was born to Menakā. 79",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983230415341694,
+        "minimumContentConfidenceScore": 0.9748637999769891,
+        "blockTypeConfidenceScore": 0.9999808076722754
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 480,
+      "bottomRightX": 639,
+      "bottomRightY": 506,
+      "content": "तत्सर्वं पूर्ववृत्तान्तं नारदस्य मुखाद् गिरिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997366217214139,
+        "minimumContentConfidenceScore": 0.9938908726141074,
+        "blockTypeConfidenceScore": 0.9999338432228186
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 506,
+      "bottomRightX": 672,
+      "bottomRightY": 531,
+      "content": "श्रुत्वा सपुत्रदारः स तदा निःसंशयोऽभवत् ॥८०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9864417395409898,
+        "minimumContentConfidenceScore": 0.9442940469622417,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 531,
+      "bottomRightX": 711,
+      "bottomRightY": 595,
+      "content": "The mountain (Himavat) along with his wife and sons, having heard everything from the mouth of Nārada were convinced. 80",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999260622247871,
+        "minimumContentConfidenceScore": 0.9995964010949758,
+        "blockTypeConfidenceScore": 0.9999822381318528
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 597,
+      "bottomRightX": 664,
+      "bottomRightY": 622,
+      "content": "ततः काली कर्षां श्रुत्वा नारदस्य मुखात् तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9386722869624574,
+        "minimumContentConfidenceScore": 0.5247743089668871,
+        "blockTypeConfidenceScore": 0.9999816421070834
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 622,
+      "bottomRightX": 691,
+      "bottomRightY": 647,
+      "content": "लज्जयाऽभोगुष्ठी भूत्वा स्मितविस्तारितानना ॥८१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8905810529259546,
+        "minimumContentConfidenceScore": 0.6192579000195259,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 647,
+      "bottomRightX": 711,
+      "bottomRightY": 710,
+      "content": "Kālt, after she had heard these incidents narrated by Nārada, bent her head down in her basefulness while her eyes broadened with smile. 81",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9905331125826047,
+        "minimumContentConfidenceScore": 0.7864037697511547,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 710,
+      "bottomRightX": 647,
+      "bottomRightY": 736,
+      "content": "करेण तां तु संगृह्य प्रोन्नमय्य मुखं गिरिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9396209855286126,
+        "minimumContentConfidenceScore": 0.8173535099505207,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 736,
+      "bottomRightX": 670,
+      "bottomRightY": 762,
+      "content": "मूर्ध्नि सम्यगुप्तान्नाय स्वासने संन्यवेशयत् ॥८२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9042951021261718,
+        "minimumContentConfidenceScore": 0.6702657026844169,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 762,
+      "bottomRightX": 712,
+      "bottomRightY": 816,
+      "content": "The mountain (Himavat) smelled his daughter's head after he had taken her with a hand, and made her seated on a seat. 82",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996501093769617,
+        "minimumContentConfidenceScore": 0.9957967871998914,
+        "blockTypeConfidenceScore": 0.9999339624169533
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 816,
+      "bottomRightX": 636,
+      "bottomRightY": 843,
+      "content": "ततस्तां पुनरेवाह नारदः भैलपुत्रिकाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.909434710381866,
+        "minimumContentConfidenceScore": 0.6593154078200854,
+        "blockTypeConfidenceScore": 0.9999886752461923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 843,
+      "bottomRightX": 668,
+      "bottomRightY": 868,
+      "content": "हर्षयन् गिरिराजं तु मेनकां तनयैः सह ॥८३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9747851179975416,
+        "minimumContentConfidenceScore": 0.9197352424826266,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 868,
+      "bottomRightX": 712,
+      "bottomRightY": 932,
+      "content": "Nārada spoke once again addressing the daughter of the mountain (Pārvatt) which delighted Himavat, his wife Menakā and the sons. 83",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9859829582527944,
+        "minimumContentConfidenceScore": 0.7676420077210665,
+        "blockTypeConfidenceScore": 0.9998442177301725
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 948,
+      "bottomRightX": 458,
+      "bottomRightY": 969,
+      "content": "1. एकवैषा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9125280525978875,
+        "minimumContentConfidenceScore": 0.7498643932118512,
+        "blockTypeConfidenceScore": 0.9943112253983409
+      },
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,600 @@
+{
+  "index": 11,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1023,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9511734302557878,
+    "minimumPageConfidenceScore": 0.14317323391318756
+  },
+  "blocks": [
+    {
+      "topLeftX": 62,
+      "topLeftY": 61,
+      "bottomRightX": 93,
+      "bottomRightY": 81,
+      "content": "190",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999061910914088,
+        "minimumContentConfidenceScore": 0.9999061910914088,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 636,
+      "topLeftY": 51,
+      "bottomRightX": 736,
+      "bottomRightY": 77,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9904694613686837,
+        "minimumContentConfidenceScore": 0.9904694613686837,
+        "blockTypeConfidenceScore": 0.9999979642786119
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 190,
+      "topLeftY": 123,
+      "bottomRightX": 265,
+      "bottomRightY": 147,
+      "content": "# त्रिशोऽध्यायः *",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8588250160505017,
+        "minimumContentConfidenceScore": 0.65355837270039,
+        "blockTypeConfidenceScore": 0.5914590575007762
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 156,
+      "bottomRightX": 283,
+      "bottomRightY": 176,
+      "content": "# CHAPTER THIRTY",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901815522166547,
+        "minimumContentConfidenceScore": 0.9706876574940025,
+        "blockTypeConfidenceScore": 0.9998297981142137
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 181,
+      "bottomRightX": 336,
+      "bottomRightY": 207,
+      "content": "(The Fight Between Varāha and Śarabha)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9823675526140918,
+        "minimumContentConfidenceScore": 0.9514211149731898,
+        "blockTypeConfidenceScore": 0.9551862456978556
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 228,
+      "bottomRightX": 270,
+      "bottomRightY": 251,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980796810281278,
+        "minimumContentConfidenceScore": 0.996843937895929,
+        "blockTypeConfidenceScore": 0.8766640441351087
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 254,
+      "bottomRightX": 307,
+      "bottomRightY": 280,
+      "content": "ततो देवगणाः सर्वे सहिता देवयोनिभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9491725975521673,
+        "minimumContentConfidenceScore": 0.8657021546038984,
+        "blockTypeConfidenceScore": 0.9915816238383033
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 280,
+      "bottomRightX": 364,
+      "bottomRightY": 307,
+      "content": "शक्रेण सहिता मन्त्रं चक्रुः सम्यग् जगद्भितम् ॥ १ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9182006696437237,
+        "minimumContentConfidenceScore": 0.6134380814354459,
+        "blockTypeConfidenceScore": 0.9981355922016325
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 309,
+      "bottomRightX": 168,
+      "bottomRightY": 331,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9461306392330151,
+        "minimumContentConfidenceScore": 0.8530095981524937,
+        "blockTypeConfidenceScore": 0.6365764244733471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 331,
+      "bottomRightX": 385,
+      "bottomRightY": 399,
+      "content": "Then all the gods headed by Indra carried on consultation with the *devayons* (*vidyādhāras*) for the welfare of the world. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9675048843099014,
+        "minimumContentConfidenceScore": 0.5277615330443928,
+        "blockTypeConfidenceScore": 0.9997099287521741
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 399,
+      "bottomRightX": 327,
+      "bottomRightY": 426,
+      "content": "ततो निश्चित्य ते सर्वे शक्राद्या मुनिभिः सह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9590817546146958,
+        "minimumContentConfidenceScore": 0.8728531725591799,
+        "blockTypeConfidenceScore": 0.9997480550576275
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 426,
+      "bottomRightX": 327,
+      "bottomRightY": 453,
+      "content": "शरणं शरणं जग्मुनोरायणमजं विभुम् ॥ २ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9224989429009199,
+        "minimumContentConfidenceScore": 0.5919632748575068,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 453,
+      "bottomRightX": 388,
+      "bottomRightY": 525,
+      "content": "They, headed by Indra, along with the sages, came to a decision and took refugee in Narāyaṇa, the Lord and the resort of all. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984561320462233,
+        "minimumContentConfidenceScore": 0.9744639222682641,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 525,
+      "bottomRightX": 314,
+      "bottomRightY": 553,
+      "content": "तं समासाद्य गोविन्दं वासुदेवं जगत्पतिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952429604766121,
+        "minimumContentConfidenceScore": 0.9881651433923158,
+        "blockTypeConfidenceScore": 0.9999598280839657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 553,
+      "bottomRightX": 333,
+      "bottomRightY": 581,
+      "content": "प्रणम्य सर्वे त्रिदशास्तुस्तुवुर्गरुडध्वजम् ॥ ३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9738409157831165,
+        "minimumContentConfidenceScore": 0.906916562839662,
+        "blockTypeConfidenceScore": 0.9999893904859
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 581,
+      "bottomRightX": 388,
+      "bottomRightY": 651,
+      "content": "The gods after they reached Govinda, the son of Vāsudeva, the Lord of the world, who was on his mount Garuḍa, started praying him by saluting him. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970751341224275,
+        "minimumContentConfidenceScore": 0.9322663665749702,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 196,
+      "topLeftY": 651,
+      "bottomRightX": 254,
+      "bottomRightY": 676,
+      "content": "# देवा ऊचुः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969595729057833,
+        "minimumContentConfidenceScore": 0.9959872459028688,
+        "blockTypeConfidenceScore": 0.7546251558481161
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 676,
+      "bottomRightX": 296,
+      "bottomRightY": 704,
+      "content": "नमस्ते देव देवेश जगत्कारण कारक¹ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.93275936217088,
+        "minimumContentConfidenceScore": 0.7542549641421867,
+        "blockTypeConfidenceScore": 0.9997861842574495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 704,
+      "bottomRightX": 343,
+      "bottomRightY": 733,
+      "content": "कालस्वरूपिन् भगवन् प्रधानपुरुषात्मक² ॥ ४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9760297042992095,
+        "minimumContentConfidenceScore": 0.9086387376807296,
+        "blockTypeConfidenceScore": 0.9999460011086556
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 734,
+      "bottomRightX": 150,
+      "bottomRightY": 756,
+      "content": "The gods said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997936958402973,
+        "minimumContentConfidenceScore": 0.9994942125181384,
+        "blockTypeConfidenceScore": 0.9704539702848871
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 756,
+      "bottomRightX": 389,
+      "bottomRightY": 851,
+      "content": "O God ! Lord of the world ! we salute thee; thou art the cause of the world and its creator. O Lord ! Thou art in the form of Time (*kāla-svarūpin*), Puruṣa and the Primordial Force. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9907316880936203,
+        "minimumContentConfidenceScore": 0.7570984212327257,
+        "blockTypeConfidenceScore": 0.999853394075417
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 892,
+      "bottomRightX": 185,
+      "bottomRightY": 915,
+      "content": "* एकत्रिशोऽध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8921813797326189,
+        "minimumContentConfidenceScore": 0.8378957500443862,
+        "blockTypeConfidenceScore": 0.31616628266325375
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 921,
+      "bottomRightX": 262,
+      "bottomRightY": 969,
+      "content": "1. कारण M.\n2. कालस्वरूपि भगवान् प्रधानपुरुषात्मकः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9604535726047531,
+        "minimumContentConfidenceScore": 0.7595515952747719,
+        "blockTypeConfidenceScore": 0.9595792240138303
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 105,
+      "bottomRightX": 671,
+      "bottomRightY": 132,
+      "content": "स्थूल सूक्ष्म जगद्व्यापिन् परेश पुरुषोत्तम ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9448142596924817,
+        "minimumContentConfidenceScore": 0.8164709630071747,
+        "blockTypeConfidenceScore": 0.985276770282277
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 132,
+      "bottomRightX": 730,
+      "bottomRightY": 160,
+      "content": "त्वं कर्ता सर्वभूतानां¹ त्वं पाता त्वं विनाशकृत् ॥ ५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9765283874072554,
+        "minimumContentConfidenceScore": 0.8802039679168996,
+        "blockTypeConfidenceScore": 0.9999860527077029
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 158,
+      "bottomRightX": 739,
+      "bottomRightY": 246,
+      "content": "O Puruṣottama ! O Lord of the Supreme ! Thou art the gross and the subtle. Thou doth exist extending all over the world. Thou art the creator, protector and the destroyer of all the creatures. 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986689817628487,
+        "minimumContentConfidenceScore": 0.9777173020989027,
+        "blockTypeConfidenceScore": 0.9997313744364116
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 246,
+      "bottomRightX": 672,
+      "bottomRightY": 271,
+      "content": "त्वं हि मायास्वरूपेण सन्मोहयसि वै जगत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9084387265257912,
+        "minimumContentConfidenceScore": 0.5327247679721268,
+        "blockTypeConfidenceScore": 0.999985933501902
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 271,
+      "bottomRightX": 700,
+      "bottomRightY": 299,
+      "content": "यद्भूतं यच्च वै भाव्यं यदिदानीं प्रवर्तते ॥ ६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9726285651046376,
+        "minimumContentConfidenceScore": 0.9169797603873346,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 299,
+      "bottomRightX": 671,
+      "bottomRightY": 325,
+      "content": "तत् सर्वे परमेश त्वं स्थावरं जङ्गमं तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9313656659766772,
+        "minimumContentConfidenceScore": 0.5824986146172718,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 325,
+      "bottomRightX": 713,
+      "bottomRightY": 351,
+      "content": "अर्थार्थिनां त्वमर्थस्तु कामः कामार्थिनां तथा ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.938339645176887,
+        "minimumContentConfidenceScore": 0.5424567622718559,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 351,
+      "bottomRightX": 707,
+      "bottomRightY": 378,
+      "content": "त्वं हि धर्मार्थिनां धर्मो मोक्षो निर्वाणमिच्छताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.990622036667844,
+        "minimumContentConfidenceScore": 0.9606271953046785,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 378,
+      "bottomRightX": 725,
+      "bottomRightY": 403,
+      "content": "त्वं कामुकस्त्वं मेवार्थी¹ धार्मिकस्त्वं सदागतिः ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9228331676057723,
+        "minimumContentConfidenceScore": 0.6765821474349633,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 403,
+      "bottomRightX": 740,
+      "bottomRightY": 561,
+      "content": "Thou in the form of Māyā, enchanteth the world, whatever had happened in the past, what has been happening now and what will happen in future—Thou art all of them. Similarly, Thou art the movable and the immovable world. Thou art the wealth to the seekers, the lust to the licentious; and the salvation to those, who seek *nirvāṇa*; Thou art the licentious, virtuous, and the wealthy one, the ever moving one. 6-8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974967294772117,
+        "minimumContentConfidenceScore": 0.9487814533947545,
+        "blockTypeConfidenceScore": 0.9999734170346474
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 561,
+      "bottomRightX": 705,
+      "bottomRightY": 587,
+      "content": "त्वद्व्यापाद् ब्राह्मणा जाता बाहुजाः क्षत्रियास्तव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8384099554232108,
+        "minimumContentConfidenceScore": 0.40530477582420316,
+        "blockTypeConfidenceScore": 0.9990079716734517
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 587,
+      "bottomRightX": 723,
+      "bottomRightY": 612,
+      "content": "ऊर्ववैश्यास्तथा शूद्राः पादाभ्यां² तव निर्गता ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.848931901826165,
+        "minimumContentConfidenceScore": 0.4968982008672984,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 612,
+      "bottomRightX": 743,
+      "bottomRightY": 686,
+      "content": "From thy mouth the *brāhmaṇas* were born, the *kṣatriyas* from thy arms, the *valīyas* from thy thighs and the *śūdrās* from thy feet. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9718075050778068,
+        "minimumContentConfidenceScore": 0.6601124731197174,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 686,
+      "bottomRightX": 678,
+      "bottomRightY": 712,
+      "content": "सूर्यो नेत्रात्तव विभो मनोजश्चन्द्रमास्तव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9033032096117213,
+        "minimumContentConfidenceScore": 0.6849439902524419,
+        "blockTypeConfidenceScore": 0.9997802263800086
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 712,
+      "bottomRightX": 719,
+      "bottomRightY": 738,
+      "content": "श्रवणात् पवनो जातो दश प्राणास्तथापरे ॥ १० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742806033648391,
+        "minimumContentConfidenceScore": 0.8535967406094292,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 738,
+      "bottomRightX": 743,
+      "bottomRightY": 787,
+      "content": "O Lord ! the sun was born from thy eyes, the moon from thy ears so also the *prāṇas* (*pāṇa*, *apāṇa*, etc.) 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996911254252264,
+        "minimumContentConfidenceScore": 0.9730139359723206,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 787,
+      "bottomRightX": 674,
+      "bottomRightY": 813,
+      "content": "ऊर्ध्वं स्वर्गादिभुवनं³ तव शीर्षादिजायत ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.953027249599811,
+        "minimumContentConfidenceScore": 0.8357623716150101,
+        "blockTypeConfidenceScore": 0.9999461203042396
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 813,
+      "bottomRightX": 720,
+      "bottomRightY": 840,
+      "content": "तव नाभेस्तथाकार्यं क्षितिः पादतलादभूत् ॥ ११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9581990789324965,
+        "minimumContentConfidenceScore": 0.7405539986588445,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 876,
+      "bottomRightX": 497,
+      "bottomRightY": 897,
+      "content": "1. जगतां M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9845851913432963,
+        "minimumContentConfidenceScore": 0.9545919613450617,
+        "blockTypeConfidenceScore": 0.6963629351992541
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 902,
+      "bottomRightX": 491,
+      "bottomRightY": 923,
+      "content": "2. अर्थो M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8698502077662772,
+        "minimumContentConfidenceScore": 0.6101501468529692,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 928,
+      "bottomRightX": 500,
+      "bottomRightY": 949,
+      "content": "3. पद्म्यां M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9148321243461585,
+        "minimumContentConfidenceScore": 0.7447544018884521,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 954,
+      "bottomRightX": 496,
+      "bottomRightY": 975,
+      "content": "4. भवनं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9471949025565074,
+        "minimumContentConfidenceScore": 0.84174727874031,
+        "blockTypeConfidenceScore": 0.9999828341569776
+      },
+      "type": "references"
+    }
+  ]
+}

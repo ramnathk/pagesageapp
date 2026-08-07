@@ -1,0 +1,613 @@
+{
+  "index": 6,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9592903897402207,
+    "minimumPageConfidenceScore": 0.14704761056895332
+  },
+  "blocks": [
+    {
+      "topLeftX": 45,
+      "topLeftY": 74,
+      "bottomRightX": 78,
+      "bottomRightY": 93,
+      "content": "370",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999624504845601,
+        "minimumContentConfidenceScore": 0.9999624504845601,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 628,
+      "topLeftY": 63,
+      "bottomRightX": 726,
+      "bottomRightY": 88,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939488908416908,
+        "minimumContentConfidenceScore": 0.9939488908416908,
+        "blockTypeConfidenceScore": 0.9996366391485616
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 120,
+      "bottomRightX": 383,
+      "bottomRightY": 233,
+      "content": "O king! Vetāla and Bhairava had not been able to reach the abode of Hara (on that hill), therefore, the two paid their obeisance to Hara; they built, without loss of time a small heap of clad, and commenced, propitiating Hara as advised by Vaśiṣṭha. 166-167",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901443666729983,
+        "minimumContentConfidenceScore": 0.7769119438415991,
+        "blockTypeConfidenceScore": 0.9998955835638214
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 233,
+      "bottomRightX": 319,
+      "bottomRightY": 258,
+      "content": "आराधयन्तो भूतेशं तो तदा शङ्करात्मजो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8665361884134644,
+        "minimumContentConfidenceScore": 0.7221166295297006,
+        "blockTypeConfidenceScore": 0.9955552178465767
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 259,
+      "bottomRightX": 319,
+      "bottomRightY": 287,
+      "content": "दृष्ट्वा हरो देवगणैः सार्धं तस्मिन्तु पर्वते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9177160194718158,
+        "minimumContentConfidenceScore": 0.7427484797900183,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 288,
+      "bottomRightX": 353,
+      "bottomRightY": 311,
+      "content": "अधिव्यकायां न्यवसत् स्वाश्रमेऽपर्णया सह ॥१६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9080377104369639,
+        "minimumContentConfidenceScore": 0.8204911463306706,
+        "blockTypeConfidenceScore": 0.9998976097084851
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 312,
+      "bottomRightX": 385,
+      "bottomRightY": 400,
+      "content": "Hara while residing in his own hermitage situated in the valley of the hill along with Aparṇā and in the company of gods had observed that the two (sons of Śaṅkara) had been propitiating the lord of the creatures (Hara). 168",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971162332566315,
+        "minimumContentConfidenceScore": 0.9330946343719164,
+        "blockTypeConfidenceScore": 0.9999761587100603
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 400,
+      "bottomRightX": 322,
+      "bottomRightY": 423,
+      "content": "अधोभागे सरस्तीरे तपस्यन्तो हरात्मजो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9578254291049867,
+        "minimumContentConfidenceScore": 0.9170600083229431,
+        "blockTypeConfidenceScore": 0.999967456924635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 423,
+      "bottomRightX": 362,
+      "bottomRightY": 449,
+      "content": "स्थितो दृष्ट्वा देवगणैः सहितः शङ्करः स्थितः ॥१६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9878874043075212,
+        "minimumContentConfidenceScore": 0.9575699068212551,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 449,
+      "bottomRightX": 387,
+      "bottomRightY": 514,
+      "content": "Śaṅkara in the company of gods observed that the two sons of Hara had been practising austerity below on the bank of the lake. 169",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998790227576005,
+        "minimumContentConfidenceScore": 0.9992335905875296,
+        "blockTypeConfidenceScore": 0.9999934435319415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 515,
+      "bottomRightX": 324,
+      "bottomRightY": 541,
+      "content": "नृत्यमर्दलशब्दो यो हरस्य सततं भवेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.983782059480512,
+        "minimumContentConfidenceScore": 0.9484549564257574,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 541,
+      "bottomRightX": 358,
+      "bottomRightY": 567,
+      "content": "शृणुतस्तो¹ तदा शब्दं गन्तुं द्रव्यं न लभ्यते ॥१७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9459740891563866,
+        "minimumContentConfidenceScore": 0.6685029177022139,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 567,
+      "bottomRightX": 387,
+      "bottomRightY": 628,
+      "content": "The two could hear the sounds caused by dancing and the beating of drums in the hermitage of Hara, but they had not seen it nor they could go there. 170",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996833296567084,
+        "minimumContentConfidenceScore": 0.9913685799566255,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 629,
+      "bottomRightX": 323,
+      "bottomRightY": 654,
+      "content": "हरेणाधिष्ठितः श्लेलः सर्वदेवगणैः सह।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8526789779275228,
+        "minimumContentConfidenceScore": 0.5040947794416116,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 654,
+      "bottomRightX": 358,
+      "bottomRightY": 681,
+      "content": "राजते स्म तदा भूप सुधर्मा वासवी यथा² ॥१७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9689190197257416,
+        "minimumContentConfidenceScore": 0.817276134001493,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 682,
+      "bottomRightX": 387,
+      "bottomRightY": 746,
+      "content": "O King! that hill being presided over by Hara and attended by gods resembled the assembly of Indra, Sudharmā. 171",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978406069558874,
+        "minimumContentConfidenceScore": 0.9590751023898108,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 748,
+      "bottomRightX": 324,
+      "bottomRightY": 774,
+      "content": "ध्यायतोस्तु तदा तत्र भगवान् वृषभध्वजः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9875337927215571,
+        "minimumContentConfidenceScore": 0.9695508402784475,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 774,
+      "bottomRightX": 359,
+      "bottomRightY": 799,
+      "content": "नचिरादेव तस्याभूद् ध्यानमार्गेषु निश्चलः ॥१७२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9596567167126542,
+        "minimumContentConfidenceScore": 0.8877014518073993,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 799,
+      "bottomRightX": 389,
+      "bottomRightY": 862,
+      "content": "On being meditated upon by Vetāla and Bhairava Hara firmly made his place in their mind, who were propitiating him. 172",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998528258007786,
+        "minimumContentConfidenceScore": 0.9986314216497418,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 863,
+      "bottomRightX": 326,
+      "bottomRightY": 888,
+      "content": "तो पूजयन्तो गच्छन्तो स्थितो वा चन्द्रशेखरम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9605371239901838,
+        "minimumContentConfidenceScore": 0.8453819908128974,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 888,
+      "bottomRightX": 362,
+      "bottomRightY": 914,
+      "content": "नैव एतत्यजतुश्चित्तैः कदाचिदपि भूमिप ॥१७३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8957726923568593,
+        "minimumContentConfidenceScore": 0.5962144080207938,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 107,
+      "bottomRightX": 725,
+      "bottomRightY": 193,
+      "content": "O King! Vetāla and Bhairava whether they were worshipping Hara or moving on the road or staying in residence had never forgotten Candraśekhara even for a moment. 173",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980879464834457,
+        "minimumContentConfidenceScore": 0.9500683265977683,
+        "blockTypeConfidenceScore": 0.9999625696857427
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 192,
+      "bottomRightX": 664,
+      "bottomRightY": 216,
+      "content": "पञ्चाक्षरेण मन्त्रेण पूजयन्तो वृषध्वजम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955734721041272,
+        "minimumContentConfidenceScore": 0.9922199666278663,
+        "blockTypeConfidenceScore": 0.9999669801176596
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 216,
+      "bottomRightX": 698,
+      "bottomRightY": 243,
+      "content": "व्यतिचक्रमतुस्तो तु सहस्रं परिवत्सरान् ॥१७४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9382405862256045,
+        "minimumContentConfidenceScore": 0.817127140990694,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 244,
+      "bottomRightX": 726,
+      "bottomRightY": 307,
+      "content": "While the two were engaged in worshipping Candraśekhara with the five-syllable mantra one thousand years passed on. 174",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996980350452643,
+        "minimumContentConfidenceScore": 0.99679694180262,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 304,
+      "bottomRightX": 668,
+      "bottomRightY": 331,
+      "content": "निराहारो यताहारो हरसंसक्तमानसो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.949700980553667,
+        "minimumContentConfidenceScore": 0.9144988083566914,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 331,
+      "bottomRightX": 701,
+      "bottomRightY": 357,
+      "content": "तपसा निन्यतुर्वर्घान् सहस्रं चेकवर्षवत् ॥१७५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9386541398999568,
+        "minimumContentConfidenceScore": 0.7476705759193121,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 357,
+      "bottomRightX": 728,
+      "bottomRightY": 423,
+      "content": "The two without taking food and water, their mind absorbed in Hara, practised austerity, thus one thousand years passed like one year. 175",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987618730012621,
+        "minimumContentConfidenceScore": 0.9724660647321908,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 421,
+      "bottomRightX": 668,
+      "bottomRightY": 447,
+      "content": "गते वर्षसहस्रे तु स्वयमेव वृषध्वजः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9856500868683172,
+        "minimumContentConfidenceScore": 0.934367689038629,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 447,
+      "bottomRightX": 704,
+      "bottomRightY": 474,
+      "content": "प्रसङ्गस्तु तयोर्भूत्वा प्रत्यक्षत्वमुपागतः ॥१७६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9432861351590796,
+        "minimumContentConfidenceScore": 0.8214337363617924,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 472,
+      "bottomRightX": 730,
+      "bottomRightY": 527,
+      "content": "After one thousand years were over Vṛṣaḍhvaja (Hara) having favourably inclined to them appeared himself before them into their perception. 176",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908437811271447,
+        "minimumContentConfidenceScore": 0.80940527061581,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 524,
+      "bottomRightX": 672,
+      "bottomRightY": 553,
+      "content": "तं तु प्रत्यक्षतो दृष्ट्वा तदा वेतालभैरवो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9925567377209319,
+        "minimumContentConfidenceScore": 0.9723086470112527,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 552,
+      "bottomRightX": 706,
+      "bottomRightY": 579,
+      "content": "वृषध्वजं तुष्टुवतुर्ध्यानगम्यं पुरःस्थितम् ॥१७७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9763844879339745,
+        "minimumContentConfidenceScore": 0.9077624291086883,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 578,
+      "bottomRightX": 734,
+      "bottomRightY": 635,
+      "content": "Vetāla and Bhairava having directly perceived Vṛṣaḍhvaja in front of them, who is perceptible only in meditation, commenced praying him. 177",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996446565388177,
+        "minimumContentConfidenceScore": 0.9943494792264357,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 631,
+      "bottomRightX": 681,
+      "bottomRightY": 660,
+      "content": "हररूपं यथाध्यन्तं हृद्गतं तेजसोज्ज्वलम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.835228023673545,
+        "minimumContentConfidenceScore": 0.6034074702031971,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 659,
+      "bottomRightX": 708,
+      "bottomRightY": 686,
+      "content": "तथा दृष्ट्वा ततस्ताभ्यां¹ वशिष्ठस्यानुमानतः ॥१७८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744288592927581,
+        "minimumContentConfidenceScore": 0.9283280808049105,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 682,
+      "bottomRightX": 734,
+      "bottomRightY": 758,
+      "content": "They perceived the image of Hara as highly dazzling with the light, the image on which they have been meditated upon in their heart, (as described by Vaśiṣṭha) then they paid their obeisance to the sage Vaśiṣṭha. 178",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997393499789085,
+        "minimumContentConfidenceScore": 0.992966347788054,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 541,
+      "topLeftY": 758,
+      "bottomRightX": 629,
+      "bottomRightY": 783,
+      "content": "वेतालभैरवावृचतुः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9252461825119572,
+        "minimumContentConfidenceScore": 0.9252461825119572,
+        "blockTypeConfidenceScore": 0.9760018452388561
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 782,
+      "bottomRightX": 677,
+      "bottomRightY": 809,
+      "content": "पञ्चवक्त्रं महाकाव्यं सर्वज्ञानमयं परम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9879758494108295,
+        "minimumContentConfidenceScore": 0.9757381784451894,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 809,
+      "bottomRightX": 711,
+      "bottomRightY": 834,
+      "content": "संसारसागरत्राणं प्रणमावो वृषध्वजम् ॥१७९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9911771001532896,
+        "minimumContentConfidenceScore": 0.9797049063606703,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 837,
+      "bottomRightX": 568,
+      "bottomRightY": 857,
+      "content": "Vetāla and Bhairava said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919984516721823,
+        "minimumContentConfidenceScore": 0.9686701964412097,
+        "blockTypeConfidenceScore": 0.9909699270373165
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 852,
+      "bottomRightX": 737,
+      "bottomRightY": 923,
+      "content": "We salute Vṛṣaḍhvaja with five faces, huge body, who is the embodiment of all wisdom, the supreme one, the resort in the vast ocean in the form of this world. 179",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999471843234412,
+        "minimumContentConfidenceScore": 0.9996558329336037,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 936,
+      "bottomRightX": 147,
+      "bottomRightY": 960,
+      "content": "1. शृण्वतस्तु M",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.925147546294388,
+        "minimumContentConfidenceScore": 0.7839994896652922,
+        "blockTypeConfidenceScore": 0.8466266755204752
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 172,
+      "topLeftY": 936,
+      "bottomRightX": 282,
+      "bottomRightY": 960,
+      "content": "2. सुधर्म्मवायारावती M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8390775506228761,
+        "minimumContentConfidenceScore": 0.5189802255957567,
+        "blockTypeConfidenceScore": 0.9999560421336197
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 306,
+      "topLeftY": 936,
+      "bottomRightX": 378,
+      "bottomRightY": 960,
+      "content": "3. तं जहदुः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.916129753031036,
+        "minimumContentConfidenceScore": 0.6716532539492803,
+        "blockTypeConfidenceScore": 0.9999852000544738
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 938,
+      "bottomRightX": 549,
+      "bottomRightY": 961,
+      "content": "1. वशिष्ठो मनसा नृता V,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.939850724227056,
+        "minimumContentConfidenceScore": 0.8101550765359086,
+        "blockTypeConfidenceScore": 0.9999153360728366
+      },
+      "type": "footer"
+    }
+  ]
+}

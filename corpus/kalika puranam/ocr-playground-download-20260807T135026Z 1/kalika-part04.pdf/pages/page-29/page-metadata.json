@@ -1,0 +1,600 @@
+{
+  "index": 28,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 775
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9596546912900048,
+    "minimumPageConfidenceScore": 0.25774082638032686
+  },
+  "blocks": [
+    {
+      "topLeftX": 42,
+      "topLeftY": 61,
+      "bottomRightX": 187,
+      "bottomRightY": 83,
+      "content": "Chapter Thirty One",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999345440753813,
+        "minimumContentConfidenceScore": 0.9998800406946347,
+        "blockTypeConfidenceScore": 0.9999883910626499
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 682,
+      "topLeftY": 68,
+      "bottomRightX": 710,
+      "bottomRightY": 86,
+      "content": "205",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999965429424904,
+        "minimumContentConfidenceScore": 0.9999965429424904,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 137,
+      "bottomRightX": 257,
+      "bottomRightY": 163,
+      "content": "# एकत्रिशोऽध्यायः*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7945820646281305,
+        "minimumContentConfidenceScore": 0.7372114577773641,
+        "blockTypeConfidenceScore": 0.5923468827186275
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 173,
+      "bottomRightX": 284,
+      "bottomRightY": 194,
+      "content": "# CHAPTER THIRTY-ONE",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.971576114901968,
+        "minimumContentConfidenceScore": 0.9149009617112335,
+        "blockTypeConfidenceScore": 0.9966213801029538
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 199,
+      "bottomRightX": 348,
+      "bottomRightY": 226,
+      "content": "(Emergence of sacrifice from the body of Yajñāvarāha)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9804899982048068,
+        "minimumContentConfidenceScore": 0.8493509899767574,
+        "blockTypeConfidenceScore": 0.9823008947256627
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 234,
+      "bottomRightX": 240,
+      "bottomRightY": 257,
+      "content": "ऋषय ऊचुः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9497044214353804,
+        "minimumContentConfidenceScore": 0.9284909966410931,
+        "blockTypeConfidenceScore": 0.9227058856251409
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 258,
+      "bottomRightX": 290,
+      "bottomRightY": 285,
+      "content": "कथं यज्ञवराहस्य देहो यज्ञत्वमाप्तवान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9569446781360369,
+        "minimumContentConfidenceScore": 0.8796949173794566,
+        "blockTypeConfidenceScore": 0.9910315075293485
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 286,
+      "bottomRightX": 310,
+      "bottomRightY": 311,
+      "content": "त्रेतात्वमगमन् पुत्रा वराहस्य कथं त्रयः ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9731548370590821,
+        "minimumContentConfidenceScore": 0.8794843401767617,
+        "blockTypeConfidenceScore": 0.9994934979734932
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 311,
+      "bottomRightX": 137,
+      "bottomRightY": 331,
+      "content": "The sages said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9127360362823937,
+        "minimumContentConfidenceScore": 0.6510523765383808,
+        "blockTypeConfidenceScore": 0.9982389286105219
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 335,
+      "bottomRightX": 368,
+      "bottomRightY": 382,
+      "content": "(Tell us) how the body of Yajñāvarāha acquired the characteristic of a yajña ? How Varāha got three sons only. I",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9740396806598417,
+        "minimumContentConfidenceScore": 0.5925628927233888,
+        "blockTypeConfidenceScore": 0.9999731786297104
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 383,
+      "bottomRightX": 314,
+      "bottomRightY": 407,
+      "content": "आकालिकोऽयं प्रलयः कस्माद् भगवता कृतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812053962271308,
+        "minimumContentConfidenceScore": 0.930538838426748,
+        "blockTypeConfidenceScore": 0.9940782683497236
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 408,
+      "bottomRightX": 310,
+      "bottomRightY": 433,
+      "content": "जनक्षयो महाघरो वराहेण महात्मना ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8713325409123949,
+        "minimumContentConfidenceScore": 0.5902475460319252,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 437,
+      "bottomRightX": 369,
+      "bottomRightY": 505,
+      "content": "Why the god Varāha, the great soul, caused this untimely destruction of the world resulting in mass killing of the people ?",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969036419301731,
+        "minimumContentConfidenceScore": 0.9329177542295388,
+        "blockTypeConfidenceScore": 0.9999843838268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 511,
+      "bottomRightX": 314,
+      "bottomRightY": 536,
+      "content": "कथं वा मत्स्यरूपेण वेदास्त्राताश्च शाङ्किणा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9218643832455857,
+        "minimumContentConfidenceScore": 0.675593128042236,
+        "blockTypeConfidenceScore": 0.9999165604564946
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 537,
+      "bottomRightX": 323,
+      "bottomRightY": 562,
+      "content": "कथं पुनरभूत् सृष्टिः केन चोर्वी समुद्भूता ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9346655696463293,
+        "minimumContentConfidenceScore": 0.7975356613548934,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 569,
+      "bottomRightX": 368,
+      "bottomRightY": 633,
+      "content": "How Viṣṇu, in his boar incarnation rescued the Vedas (from being destroyed) ? How the world was again created ? Who raised the earth (from the sea) to the surface ?",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993551727448111,
+        "minimumContentConfidenceScore": 0.893307716094996,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 638,
+      "bottomRightX": 314,
+      "bottomRightY": 666,
+      "content": "ईश्वरः शारभं कायं त्यक्तवान् वा कथं गुरो ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9578825414347008,
+        "minimumContentConfidenceScore": 0.6928955199979148,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 667,
+      "bottomRightX": 318,
+      "bottomRightY": 693,
+      "content": "कीदृक् प्रवृत्तं तर्हृहं तन्नो वद महामते ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9502660208036154,
+        "minimumContentConfidenceScore": 0.6877996658851647,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 703,
+      "bottomRightX": 368,
+      "bottomRightY": 775,
+      "content": "O protector ! O great minded-one ! how Īśvara (Śiva) did abandon the śarabha-body ? What had happened to that body thereafter ?",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9928774335264506,
+        "minimumContentConfidenceScore": 0.9254072471316581,
+        "blockTypeConfidenceScore": 0.9999663841092601
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 781,
+      "bottomRightX": 303,
+      "bottomRightY": 809,
+      "content": "एतेषां द्विजशाद्भूल भवान् प्रत्यक्षदर्शिवान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9023081639052309,
+        "minimumContentConfidenceScore": 0.8027735016430904,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 810,
+      "bottomRightX": 320,
+      "bottomRightY": 835,
+      "content": "तन्नोऽद्य श्रोथ्यमाणानां कथयस्व महामते ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9130505105871037,
+        "minimumContentConfidenceScore": 0.7271333581342653,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 843,
+      "bottomRightX": 368,
+      "bottomRightY": 913,
+      "content": "O great minded-one ! O prominent twice-born ! you have perceived all these happenings directly (saw personally), therefore, tell us today, we desire to hear.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950257576683937,
+        "minimumContentConfidenceScore": 0.8823555081924942,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 520,
+      "topLeftY": 118,
+      "bottomRightX": 601,
+      "bottomRightY": 141,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9888646794031577,
+        "minimumContentConfidenceScore": 0.9815224879121344,
+        "blockTypeConfidenceScore": 0.8919038358621104
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 144,
+      "bottomRightX": 669,
+      "bottomRightY": 172,
+      "content": "शृणुष्वं द्विजशाद्भूला यत्पृष्टोऽहमिहाङ्गू तम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8519776853315684,
+        "minimumContentConfidenceScore": 0.677555053922102,
+        "blockTypeConfidenceScore": 0.999382400698897
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 172,
+      "bottomRightX": 659,
+      "bottomRightY": 197,
+      "content": "शृण्वन्तवहिता सर्वं सर्ववेदफलप्रदम् ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8686205918879606,
+        "minimumContentConfidenceScore": 0.5514216722925057,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 197,
+      "bottomRightX": 496,
+      "bottomRightY": 217,
+      "content": "Markandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8857994248573524,
+        "minimumContentConfidenceScore": 0.6579417885677544,
+        "blockTypeConfidenceScore": 0.9994274081769091
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 221,
+      "bottomRightX": 718,
+      "bottomRightY": 306,
+      "content": "O prominent twice-born ones ! (tigers of the twice-borns), what you have wanted to know from me, listen to that wonderful (story), it is to be heard by all with rapt attention, because it yields the same result as the Vedas do.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998768809289411,
+        "minimumContentConfidenceScore": 0.9978319220265669,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 308,
+      "bottomRightX": 644,
+      "bottomRightY": 336,
+      "content": "यज्ञेषु देवास्तुष्यन्ति यज्ञं सर्वं प्रतिष्ठितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9577664584076439,
+        "minimumContentConfidenceScore": 0.8212107699185899,
+        "blockTypeConfidenceScore": 0.999984503032491
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 336,
+      "bottomRightX": 665,
+      "bottomRightY": 360,
+      "content": "यज्ञेन प्रियते पृथ्वी यज्ञस्तारयति प्रजाः ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8975186084662036,
+        "minimumContentConfidenceScore": 0.6322780114923816,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 361,
+      "bottomRightX": 716,
+      "bottomRightY": 426,
+      "content": "The gods are pleased by the performance of sacrifices, the sacrifice saves the people, the earth is upheld by sacrifice, and everything is rooted in the sacrifice.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999832753245277,
+        "minimumContentConfidenceScore": 0.9998654308186331,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 427,
+      "bottomRightX": 640,
+      "bottomRightY": 451,
+      "content": "अनेन भूता जीवन्ति पर्यन्यादन्नसम्भवः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9204253034013439,
+        "minimumContentConfidenceScore": 0.7602810575236393,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 452,
+      "bottomRightX": 658,
+      "bottomRightY": 477,
+      "content": "पर्जन्यो जायते यज्ञात् सर्वं यज्ञमयं ततः ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9920425543094117,
+        "minimumContentConfidenceScore": 0.9696079035905597,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 479,
+      "bottomRightX": 718,
+      "bottomRightY": 539,
+      "content": "The creatures live on food, the food-crop grows by the rains, from sacrifice the rain comes into being, hence all entities are the embodiment of sacrifice.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999039334146629,
+        "minimumContentConfidenceScore": 0.998488449488824,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 542,
+      "bottomRightX": 673,
+      "bottomRightY": 569,
+      "content": "स यज्ञोऽभूद् वराहस्य कायाच्छम्भुविदारितात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9832307166321806,
+        "minimumContentConfidenceScore": 0.9472308737921321,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 569,
+      "bottomRightX": 674,
+      "bottomRightY": 593,
+      "content": "यथाहं कथये तद्वः शृण्वन्तवहिता द्विजाः ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9169366838214689,
+        "minimumContentConfidenceScore": 0.5822403635701663,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 595,
+      "bottomRightX": 716,
+      "bottomRightY": 658,
+      "content": "O twice-born ones ! the sacrifice emerged from the body of Varāha, torn by Sambhu, I am telling you how it had happened (listen to it with attention).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998751817920031,
+        "minimumContentConfidenceScore": 0.9689092034556279,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 660,
+      "bottomRightX": 652,
+      "bottomRightY": 685,
+      "content": "विदारिते वराहस्य काये भर्गेण तत्स्थानात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9120244372708939,
+        "minimumContentConfidenceScore": 0.5483750203184852,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 685,
+      "bottomRightX": 672,
+      "bottomRightY": 710,
+      "content": "ब्रह्मविष्णुशिवा देवाः सर्वश्च प्रमथेः सह ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9523617275085731,
+        "minimumContentConfidenceScore": 0.8633576654193458,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 710,
+      "bottomRightX": 659,
+      "bottomRightY": 734,
+      "content": "निन्युजैलात् समुदधृत्य तच्छरीरं नभः प्रति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9190302071085643,
+        "minimumContentConfidenceScore": 0.7109939083126798,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 735,
+      "bottomRightX": 701,
+      "bottomRightY": 762,
+      "content": "तद्विभिर्दुः शरीरं तद् विष्णोश्चक्रेण खण्डशः ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.936939551638953,
+        "minimumContentConfidenceScore": 0.6655163226164087,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 764,
+      "bottomRightX": 720,
+      "bottomRightY": 852,
+      "content": "The body of Varāha having been torned by Bharga, Brahmā, Viṣṇu, Śiva and all the gods along with the group of pramathas picked that body to the ether from the sea; that body was cut into pieces by the discus of Viṣṇu.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9922100698893427,
+        "minimumContentConfidenceScore": 0.8294304526681816,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 855,
+      "bottomRightX": 670,
+      "bottomRightY": 880,
+      "content": "तस्याङ्गसन्धयो यज्ञा जाताश्च वै पृथक् पृथक् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9784939818265493,
+        "minimumContentConfidenceScore": 0.8881602479517622,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 881,
+      "bottomRightX": 688,
+      "bottomRightY": 907,
+      "content": "यस्मादङ्गाच्च ये जातास्तच्छृण्वन्तु महर्षयः ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9894653998648011,
+        "minimumContentConfidenceScore": 0.974533748299548,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 909,
+      "bottomRightX": 718,
+      "bottomRightY": 971,
+      "content": "O great sages ! the joints of limbs of his body turned into different sacrifices; now hear what sacrifice was born from what limb.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914710996388054,
+        "minimumContentConfidenceScore": 0.8526947428454502,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 940,
+      "bottomRightX": 140,
+      "bottomRightY": 964,
+      "content": "* द्वात्रिशोऽध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9452186031926862,
+        "minimumContentConfidenceScore": 0.890991371869115,
+        "blockTypeConfidenceScore": 0.8777662188121514
+      },
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,600 @@
+{
+  "index": 25,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9515394488879559,
+    "minimumPageConfidenceScore": 0.14102932362517265
+  },
+  "blocks": [
+    {
+      "topLeftX": 31,
+      "topLeftY": 66,
+      "bottomRightX": 65,
+      "bottomRightY": 87,
+      "content": "480",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999147726207335,
+        "minimumContentConfidenceScore": 0.9999147726207335,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 619,
+      "topLeftY": 62,
+      "bottomRightX": 719,
+      "bottomRightY": 87,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967690030298326,
+        "minimumContentConfidenceScore": 0.9967690030298326,
+        "blockTypeConfidenceScore": 0.9999646243332594
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 119,
+      "bottomRightX": 258,
+      "bottomRightY": 146,
+      "content": "# चतु:षष्टितमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8565587907766143,
+        "minimumContentConfidenceScore": 0.8323209940412318,
+        "blockTypeConfidenceScore": 0.5598237265060411
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 148,
+      "bottomRightX": 275,
+      "bottomRightY": 167,
+      "content": "# CHAPTER SIXTYFOUR",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9736633399454976,
+        "minimumContentConfidenceScore": 0.9241417091189056,
+        "blockTypeConfidenceScore": 0.9970730632500455
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 169,
+      "bottomRightX": 319,
+      "bottomRightY": 192,
+      "content": "(The ritual procedure of worshipping Tripurā)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9911354022011668,
+        "minimumContentConfidenceScore": 0.9480244655877829,
+        "blockTypeConfidenceScore": 0.9005035044683756
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 194,
+      "bottomRightX": 253,
+      "bottomRightY": 216,
+      "content": "माक्रेण्येयं उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.26028311147849076,
+        "minimumContentConfidenceScore": 0.14102932362517265,
+        "blockTypeConfidenceScore": 0.7041953437836492
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 220,
+      "bottomRightX": 292,
+      "bottomRightY": 247,
+      "content": "देव्याः कामेश्वरं मूर्ति शृणु वक्ष्यामि भैरव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8686557911085003,
+        "minimumContentConfidenceScore": 0.665190731509976,
+        "blockTypeConfidenceScore": 0.9926488018027482
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 247,
+      "bottomRightX": 319,
+      "bottomRightY": 272,
+      "content": "यस्याश्चिन्तनमात्रेण साधको लभते प्रियान् ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9469058864182621,
+        "minimumContentConfidenceScore": 0.8120614503521622,
+        "blockTypeConfidenceScore": 0.9998051307913051
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 274,
+      "bottomRightX": 233,
+      "bottomRightY": 294,
+      "content": "Mārkaṇḍeya said (The Lord said ?)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9249643813118423,
+        "minimumContentConfidenceScore": 0.7084030018354771,
+        "blockTypeConfidenceScore": 0.9676877089436638
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 294,
+      "bottomRightX": 363,
+      "bottomRightY": 366,
+      "content": "O Bhairava I shall now speak about the shape of the goddess Kāmeśvarī; listen to it. By mere meditation upon her the worshipper obtains what he desires. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9691656643470277,
+        "minimumContentConfidenceScore": 0.5363364933193872,
+        "blockTypeConfidenceScore": 0.9990834062450976
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 367,
+      "bottomRightX": 295,
+      "bottomRightY": 392,
+      "content": "तन्त्रं तस्याः प्रथमतस्ततोऽनुष्ठानगोचरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9364925343089258,
+        "minimumContentConfidenceScore": 0.8542579347536104,
+        "blockTypeConfidenceScore": 0.9997608041913689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 392,
+      "bottomRightX": 321,
+      "bottomRightY": 420,
+      "content": "ततः पूजाक्रमं वक्ष्ये क्रमाद् वेताल भैरव ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9913646696756523,
+        "minimumContentConfidenceScore": 0.9803149182408725,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 422,
+      "bottomRightX": 367,
+      "bottomRightY": 516,
+      "content": "O Vetāla and Bhairava I first I shall speak about her tantra (codification of mantras) and then successively about everything relating to meditation upon her, and then the course of her worship. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9779734800319413,
+        "minimumContentConfidenceScore": 0.4305374934088106,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 517,
+      "bottomRightX": 299,
+      "bottomRightY": 543,
+      "content": "प्रजापतिस्ततो वह्निरिन्द्रबोजं ततः परम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9625225156240149,
+        "minimumContentConfidenceScore": 0.874791664134267,
+        "blockTypeConfidenceScore": 0.9998853338155873
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 543,
+      "bottomRightX": 324,
+      "bottomRightY": 571,
+      "content": "चूडाचन्द्राधंसहितं चतुर्भस्वरसंयुतम् ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9206552237885841,
+        "minimumContentConfidenceScore": 0.8454437478156553,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 571,
+      "bottomRightX": 300,
+      "bottomRightY": 596,
+      "content": "इदं कामेश्वरं बोजमन्त्रं सर्वार्थसाधनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9657268590006278,
+        "minimumContentConfidenceScore": 0.8659220137334689,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 597,
+      "bottomRightX": 369,
+      "bottomRightY": 708,
+      "content": "(The bija of) Prajāpati followed by the bija of Agni and Indra together with the crescent moon studded with bindu, and the fourth vowel (I) added to them constitutes the bija mantra of Kāmeśvara, which is instrumental for achieving all desires. 3-4a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9853580611051175,
+        "minimumContentConfidenceScore": 0.6911790178662959,
+        "blockTypeConfidenceScore": 0.9999687681413515
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 708,
+      "bottomRightX": 325,
+      "bottomRightY": 730,
+      "content": "स्थानाभ्युक्षण्यन्त्रादि पात्रन्यासादिकं यथा ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.892994463905286,
+        "minimumContentConfidenceScore": 0.7216947679742919,
+        "blockTypeConfidenceScore": 0.9999517225672779
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 730,
+      "bottomRightX": 298,
+      "bottomRightY": 757,
+      "content": "भूतापसारणादिश्च वैष्णवीतन्त्रभाषितान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8464821564581372,
+        "minimumContentConfidenceScore": 0.5802147661515503,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 757,
+      "bottomRightX": 319,
+      "bottomRightY": 785,
+      "content": "तथोक्तानुत्तरे यन्त्रं गृह्णोयात् साधकोत्तमः ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9297249770027987,
+        "minimumContentConfidenceScore": 0.8044537813012868,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 786,
+      "bottomRightX": 369,
+      "bottomRightY": 854,
+      "content": "The excellent adept should take up all that have been stated in the Vaiṣṇavī-tantra and also what has been said in the Uttaratantrā. 4b-5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9831137701684752,
+        "minimumContentConfidenceScore": 0.7879946648984368,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 858,
+      "bottomRightX": 301,
+      "bottomRightY": 885,
+      "content": "प्राणायामत्रयं कुर्याद् दहनं प्लवन तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9677930384139706,
+        "minimumContentConfidenceScore": 0.8737470911462987,
+        "blockTypeConfidenceScore": 0.999985218266486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 885,
+      "bottomRightX": 328,
+      "bottomRightY": 914,
+      "content": "विशेषमण्डलं चास्याः शृणु वेताल भैरव ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917305612762829,
+        "minimumContentConfidenceScore": 0.96058244216025,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 106,
+      "bottomRightX": 721,
+      "bottomRightY": 216,
+      "content": "The adept should exercise prāṇāyāma (inhaling, retaining and exhaling breath) thrice and then accomplish the act of burning (dahana) and bathing (plavana). O Vetāla and Bhairava I now listen to (the description of) the special maṇḍala that belongs to her. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9927567337855879,
+        "minimumContentConfidenceScore": 0.7830319270246926,
+        "blockTypeConfidenceScore": 0.9999583976891858
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 216,
+      "bottomRightX": 652,
+      "bottomRightY": 242,
+      "content": "षट्कोणं मण्डलं कुर्याद्वक्तवर्णं तु चिन्तयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9641580296695414,
+        "minimumContentConfidenceScore": 0.9009089009052563,
+        "blockTypeConfidenceScore": 0.999929313885331
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 242,
+      "bottomRightX": 679,
+      "bottomRightY": 269,
+      "content": "विभेद्य शक्त्या शम्भुं तु त्रिपुरातन्त्रवद् बुधः ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9605981818484745,
+        "minimumContentConfidenceScore": 0.8116427889664282,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 269,
+      "bottomRightX": 652,
+      "bottomRightY": 293,
+      "content": "ततः शक्ति शम्भुनापि भेदयेत् क्रमतः सुधीः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9435252352845057,
+        "minimumContentConfidenceScore": 0.8274747717920085,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 293,
+      "bottomRightX": 721,
+      "bottomRightY": 403,
+      "content": "The wise adept should draw a hexagon maṇḍala, red in colour, and meditate upon it. Thereafter the wise adept cause śambhu (one line) intersect with śakti (another line) as has been advised in the Tripurā-tantra, and also cause śakti to intersect with śambhu consecutively. 7-8a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973039907078611,
+        "minimumContentConfidenceScore": 0.9205923020070373,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 403,
+      "bottomRightX": 682,
+      "bottomRightY": 429,
+      "content": "ऐशान्यादिनैन्द्रं तान्तां रेखां कृत्याण दक्षिणे ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7801658192322721,
+        "minimumContentConfidenceScore": 0.3815042572532304,
+        "blockTypeConfidenceScore": 0.9999765163221908
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 429,
+      "bottomRightX": 656,
+      "bottomRightY": 456,
+      "content": "पश्चिमात् पूर्वगां रेखां पूर्वादपि तथोत्तराम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9750846233596198,
+        "minimumContentConfidenceScore": 0.8782554243447719,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 456,
+      "bottomRightX": 691,
+      "bottomRightY": 483,
+      "content": "उत्तरात् पश्चिमान्तां तु कृत्वा रेखास्तु योजयेत् ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776440187938198,
+        "minimumContentConfidenceScore": 0.8769452116934066,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 483,
+      "bottomRightX": 724,
+      "bottomRightY": 591,
+      "content": "The wise adept should draw four lines: one running from the north-east to the south-west, one from the west to the east, one from east to the north and the last one from the north to the west and then he should connect these lines. 8-b9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994311670938163,
+        "minimumContentConfidenceScore": 0.9853145748784619,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 593,
+      "bottomRightX": 659,
+      "bottomRightY": 619,
+      "content": "धनुस्तोरणसङ्घांशं द्वारे चोत्तरपश्चिमे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9210588648204712,
+        "minimumContentConfidenceScore": 0.6874900614819126,
+        "blockTypeConfidenceScore": 0.9999653112986742
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 619,
+      "bottomRightX": 686,
+      "bottomRightY": 646,
+      "content": "दक्षिणं तु त्रिकोणं स्यात् षट्कोणं पूर्वमुच्यते ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964206665844824,
+        "minimumContentConfidenceScore": 0.9841945554189107,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 646,
+      "bottomRightX": 727,
+      "bottomRightY": 710,
+      "content": "The northern and the western gates (of the maṇḍala) should resemble a bow like a city gate, the southern one a triangle, and the eastern one a hexagon. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995456103452673,
+        "minimumContentConfidenceScore": 0.9912865754224933,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 710,
+      "bottomRightX": 687,
+      "bottomRightY": 737,
+      "content": "जालन्धरं लिखेत् पीठमुत्तरे पश्चिमे लिखेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9928270530322177,
+        "minimumContentConfidenceScore": 0.978415479708933,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 737,
+      "bottomRightX": 713,
+      "bottomRightY": 765,
+      "content": "ओडूपीठं दक्षिणे तु कामरूपं तु पूर्वतः ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9755720092253669,
+        "minimumContentConfidenceScore": 0.8421235522689934,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 763,
+      "bottomRightX": 730,
+      "bottomRightY": 831,
+      "content": "The seat (pītha) named Jālandhara is to be drawn in the north and west, the seat of Odra in the south and the seat of Kāmarūpa in the east. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919554999065565,
+        "minimumContentConfidenceScore": 0.870163349216294,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 826,
+      "bottomRightX": 691,
+      "bottomRightY": 854,
+      "content": "देव्या द्वादशगृह्णानि यानि द्वादशभिः करेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9442714212195863,
+        "minimumContentConfidenceScore": 0.7401058728248958,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 852,
+      "bottomRightX": 717,
+      "bottomRightY": 882,
+      "content": "लिखेन्मण्डलकोणेषु तानि दिक्षु त्रयं त्रयम् ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9715853653913084,
+        "minimumContentConfidenceScore": 0.8755497427619182,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 873,
+      "bottomRightX": 730,
+      "bottomRightY": 905,
+      "content": "The twelve secrets that had been performed by the twelve",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989224796278544,
+        "minimumContentConfidenceScore": 0.9899903511741455,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 936,
+      "bottomRightX": 133,
+      "bottomRightY": 959,
+      "content": "1. ईश्वर M A.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9303847709420636,
+        "minimumContentConfidenceScore": 0.8364403103187428,
+        "blockTypeConfidenceScore": 0.8740661274318359
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 936,
+      "bottomRightX": 249,
+      "bottomRightY": 958,
+      "content": "2. साधकः स्वयं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936094882905844,
+        "minimumContentConfidenceScore": 0.9792909218230097,
+        "blockTypeConfidenceScore": 0.9999004209144803
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 929,
+      "bottomRightX": 520,
+      "bottomRightY": 955,
+      "content": "1. धूमां रेखां तु...M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8276693301527032,
+        "minimumContentConfidenceScore": 0.5003970990612732,
+        "blockTypeConfidenceScore": 0.9995563031517378
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 559,
+      "topLeftY": 927,
+      "bottomRightX": 616,
+      "bottomRightY": 948,
+      "content": "2. ओष्ठ V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9579613662272334,
+        "minimumContentConfidenceScore": 0.8788002248162735,
+        "blockTypeConfidenceScore": 0.9999090105750696
+      },
+      "type": "footer"
+    }
+  ]
+}

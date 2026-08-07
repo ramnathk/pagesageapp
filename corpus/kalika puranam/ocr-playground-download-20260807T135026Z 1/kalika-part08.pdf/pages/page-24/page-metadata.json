@@ -1,0 +1,509 @@
+{
+  "index": 23,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1024,
+    "width": 755
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9608727162219972,
+    "minimumPageConfidenceScore": 0.1586868780191069
+  },
+  "blocks": [
+    {
+      "topLeftX": 38,
+      "topLeftY": 26,
+      "bottomRightX": 68,
+      "bottomRightY": 45,
+      "content": "568",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993529932370236,
+        "minimumContentConfidenceScore": 0.9993529932370236,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 622,
+      "topLeftY": 25,
+      "bottomRightX": 723,
+      "bottomRightY": 49,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939311961683996,
+        "minimumContentConfidenceScore": 0.9939311961683996,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 71,
+      "bottomRightX": 314,
+      "bottomRightY": 100,
+      "content": "मध्येऽष्टभूषणान्येव पूजयेत् तु ¹ततः पुनः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8910743097776896,
+        "minimumContentConfidenceScore": 0.6800759583635251,
+        "blockTypeConfidenceScore": 0.999479922071357
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 101,
+      "bottomRightX": 350,
+      "bottomRightY": 128,
+      "content": "ईशानादीनि वक्त्राणि मम भैरव मध्यतः ॥१८७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9344026322789976,
+        "minimumContentConfidenceScore": 0.7480876595065679,
+        "blockTypeConfidenceScore": 0.9998763952461884
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 134,
+      "bottomRightX": 373,
+      "bottomRightY": 245,
+      "content": "Amṛtā and other three yonis should be worshipped on three angles of the maṇḍala and in the midst of the maṇḍala, the ornaments should also be worshipped. O Bhairava I my faces Itana and other faces should be worshipped in the middle of the maṇḍala. 186b-187",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742047939687851,
+        "minimumContentConfidenceScore": 0.6548724111212277,
+        "blockTypeConfidenceScore": 0.9999848606494245
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 250,
+      "bottomRightX": 313,
+      "bottomRightY": 277,
+      "content": "पूजयेत् तु तथा तत्र मनोभवमुखानपि।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9718708261416756,
+        "minimumContentConfidenceScore": 0.867024626031625,
+        "blockTypeConfidenceScore": 0.999943378794853
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 277,
+      "bottomRightX": 346,
+      "bottomRightY": 303,
+      "content": "अन्यच्च पूजने तत्र क्रमः पूर्वोदितश्च यः ॥१८८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919407106476249,
+        "minimumContentConfidenceScore": 0.9839269697127155,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 306,
+      "bottomRightX": 311,
+      "bottomRightY": 333,
+      "content": "स एव सततं ग्राह्यः त्रिपुरापरिपूजने।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9925135909463109,
+        "minimumContentConfidenceScore": 0.9864972135159475,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 336,
+      "bottomRightX": 370,
+      "bottomRightY": 447,
+      "content": "The different forms of Kāma, Manobhava being prominent among them, should be worshipped there. The procedural order, which has been stated above in the description of worship, should be followed in worshipping Tripurā. 188-189a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991851985925221,
+        "minimumContentConfidenceScore": 0.989135677584505,
+        "blockTypeConfidenceScore": 0.9999806884689187
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 453,
+      "bottomRightX": 344,
+      "bottomRightY": 484,
+      "content": "निर्माल्यधारिणी देवो चैतस्याः शृणु भैरवी ॥१८९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9580027504999951,
+        "minimumContentConfidenceScore": 0.8956545198890006,
+        "blockTypeConfidenceScore": 0.9999713905890374
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 486,
+      "bottomRightX": 307,
+      "bottomRightY": 515,
+      "content": "विसर्जनं चोत्तरस्यां त्यक्त्वा निर्माल्यमाचरेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9478664420088159,
+        "minimumContentConfidenceScore": 0.8154174038696733,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 515,
+      "bottomRightX": 343,
+      "bottomRightY": 544,
+      "content": "त्रिमूर्ति पूजयेत् तां तु देवीं त्रिपुरभैरवोम् ॥१९०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9222091734713552,
+        "minimumContentConfidenceScore": 0.7465762097459961,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 545,
+      "bottomRightX": 367,
+      "bottomRightY": 684,
+      "content": "Listen to it, Bhairavi is her nirmālyadhārīṇī (the titular deity who bears the flowers etc. offered to the goddess). After the nirmālya is taken away, the dismissal of the goddess Tripura should be made in the northern direction. Three forms of the goddess Tripurabhairavi should be worshipped. 189b-190",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940449839682025,
+        "minimumContentConfidenceScore": 0.8906007177333092,
+        "blockTypeConfidenceScore": 0.9999929667012066
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 687,
+      "bottomRightX": 305,
+      "bottomRightY": 716,
+      "content": "न जपेत् त्रिशता न्यूनं साधकस्तु कदाचन।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838532237241657,
+        "minimumContentConfidenceScore": 0.9418784366884345,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 716,
+      "bottomRightX": 305,
+      "bottomRightY": 743,
+      "content": "अङ्गुष्ठमध्यमानामाङ्गुलोभिस्तिसृभिः पुनः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.957823161428077,
+        "minimumContentConfidenceScore": 0.9159450081057112,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 743,
+      "bottomRightX": 340,
+      "bottomRightY": 769,
+      "content": "सदा पुष्पादिकं दद्यान्मालां तु त्रिगुणां चरेत् ॥१९१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9825163196035789,
+        "minimumContentConfidenceScore": 0.9298708284286848,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 770,
+      "bottomRightX": 365,
+      "bottomRightY": 865,
+      "content": "Never an adept should perform japa less than thirty times An adept should always offer flowers etc. to the goddess by three fingers; thumb, the middle finger and the ring finger. A three-string garland should be offered. 191",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903961581815026,
+        "minimumContentConfidenceScore": 0.6763249042679839,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 36,
+      "topLeftY": 892,
+      "bottomRightX": 125,
+      "bottomRightY": 916,
+      "content": "-1 पूजयेदन्ततः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9292717954741013,
+        "minimumContentConfidenceScore": 0.8861973194659263,
+        "blockTypeConfidenceScore": 0.7190773701889214
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 64,
+      "bottomRightX": 698,
+      "bottomRightY": 90,
+      "content": "चर्मासनमधिष्ठाय पदचात् कृत्वा पदद्वयम् ॥१९२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8762483240024158,
+        "minimumContentConfidenceScore": 0.6757316767680432,
+        "blockTypeConfidenceScore": 0.999567457450362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 90,
+      "bottomRightX": 664,
+      "bottomRightY": 118,
+      "content": "पूजयेद्ज्जने देशे साधकोऽन्यमानसः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7927103435838996,
+        "minimumContentConfidenceScore": 0.4120345799382608,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 118,
+      "bottomRightX": 664,
+      "bottomRightY": 145,
+      "content": "आसादयेत् तु पुष्पादि नैवेद्यादि च यद् भवेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923667972384459,
+        "minimumContentConfidenceScore": 0.9779782020103528,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 145,
+      "bottomRightX": 699,
+      "bottomRightY": 172,
+      "content": "तद् वामहस्तमुव्येन सततं साधको वृधः¹ ॥१९३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9118549052592316,
+        "minimumContentConfidenceScore": 0.7578682092620774,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 172,
+      "bottomRightX": 722,
+      "bottomRightY": 284,
+      "content": "The wise adept sitting on a seat, made of hide, putting the two legs behind should worship the goddess Tripurā with undivided mind. The wise, the best of the adepts, should always take flowers, eatables and others, whatever is available with his left hand. 192-193",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998716080241901,
+        "minimumContentConfidenceScore": 0.9975155481000717,
+        "blockTypeConfidenceScore": 0.9999706753740273
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 284,
+      "bottomRightX": 700,
+      "bottomRightY": 310,
+      "content": "त्रिच्छिद्रा त्रिपुरा प्रोक्ता न सम्यक्पूजिता यदि ॥१९४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9771279726444703,
+        "minimumContentConfidenceScore": 0.8562351037642809,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 310,
+      "bottomRightX": 667,
+      "bottomRightY": 335,
+      "content": "शरीरे निन्दितो व्याधिर्जायतेऽवश्यमेव हि।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9431361980987556,
+        "minimumContentConfidenceScore": 0.8585990195263081,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 336,
+      "bottomRightX": 701,
+      "bottomRightY": 362,
+      "content": "अवश्याः पुत्रदाराश्च भूत्याद्याश्च भवन्ति हि ॥१९५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9588643491621344,
+        "minimumContentConfidenceScore": 0.8065514002894113,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 364,
+      "bottomRightX": 723,
+      "bottomRightY": 454,
+      "content": "The goddess Tripurā is called tricchidrā (with three loop holes); if she be not properly worshipped, the worshipper suffers from dreaded disease. His sons, wives, and servants become insubordinate to him. 194-195",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931292443413574,
+        "minimumContentConfidenceScore": 0.7855925741435807,
+        "blockTypeConfidenceScore": 0.9999904633477849
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 455,
+      "bottomRightX": 668,
+      "bottomRightY": 482,
+      "content": "अस्त्राघातो² भवेत् स्वस्य प्राणत्यागो न संशयः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9811908035012089,
+        "minimumContentConfidenceScore": 0.9147242390015002,
+        "blockTypeConfidenceScore": 0.99998354938796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 482,
+      "bottomRightX": 701,
+      "bottomRightY": 510,
+      "content": "त्रिच्छिद्रदायिनो चैवमन्यथा पूजिता यदि ॥१९६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9752299650719148,
+        "minimumContentConfidenceScore": 0.9074539746680149,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 513,
+      "bottomRightX": 723,
+      "bottomRightY": 574,
+      "content": "He is injured by weapons, and he dies. Thus the goddess Tripurā causes triple harm, if she is worshipped otherwise. 196",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999388452100895,
+        "minimumContentConfidenceScore": 0.9996083527638867,
+        "blockTypeConfidenceScore": 0.9999164412717095
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 574,
+      "bottomRightX": 668,
+      "bottomRightY": 601,
+      "content": "इतः प्रकारा³ सततं सम्यग् वेताल भैरव।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9643176379664166,
+        "minimumContentConfidenceScore": 0.8938885898846713,
+        "blockTypeConfidenceScore": 0.9999532721416701
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 601,
+      "bottomRightX": 702,
+      "bottomRightY": 628,
+      "content": "एषा च त्रिपुरादेवी याश्चान्याः पूर्वभाविताः ॥१९७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9493342930636408,
+        "minimumContentConfidenceScore": 0.8238110465546976,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 628,
+      "bottomRightX": 669,
+      "bottomRightY": 656,
+      "content": "सर्वास्तु माया भैरव्या योगनिद्रा जगत्प्रसूः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9785621698191619,
+        "minimumContentConfidenceScore": 0.9501408210302451,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 656,
+      "bottomRightX": 702,
+      "bottomRightY": 683,
+      "content": "तस्याः प्रपंचस्पैस्तु वहुभिः सेव क्रीडति ॥१९८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8874065441119449,
+        "minimumContentConfidenceScore": 0.7302296284290731,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 683,
+      "bottomRightX": 725,
+      "bottomRightY": 824,
+      "content": "O Vetāla and Bhairava I (let it be known to you) that the goddess is always of this form. This goddess Tripurā, and the other goddesses, stated above all of them are the illusory forms of Bhairavi, who is yoganidrā & mother of the world. She herself, alone, with her various manifestations, keeps on playing. 197-198",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9947948949354093,
+        "minimumContentConfidenceScore": 0.8409694448052398,
+        "blockTypeConfidenceScore": 0.9999848606494245
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 824,
+      "bottomRightX": 670,
+      "bottomRightY": 851,
+      "content": "महामाया मूलभूता ततस्तु शारदा पुरा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9167686312906085,
+        "minimumContentConfidenceScore": 0.7336548104382435,
+        "blockTypeConfidenceScore": 0.9998928423312176
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 851,
+      "bottomRightX": 705,
+      "bottomRightY": 878,
+      "content": "उमा ततः शैलपुत्री मत्प्रियायास्ततस्त्विमाः ॥१९९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9806618531549456,
+        "minimumContentConfidenceScore": 0.9125688035140407,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 896,
+      "bottomRightX": 718,
+      "bottomRightY": 923,
+      "content": "1. वरः M. 2. शस्त्राघातात् M. धस्त्रोहोता V. 3. ततः प्रकारात् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9406112566167466,
+        "minimumContentConfidenceScore": 0.5855174400205221,
+        "blockTypeConfidenceScore": 0.9264468728402693
+      },
+      "type": "footer"
+    }
+  ]
+}

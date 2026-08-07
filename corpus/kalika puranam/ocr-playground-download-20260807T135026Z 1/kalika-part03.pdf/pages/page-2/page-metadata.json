@@ -1,0 +1,561 @@
+{
+  "index": 1,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9598255892252134,
+    "minimumPageConfidenceScore": 0.141330866240978
+  },
+  "blocks": [
+    {
+      "topLeftX": 73,
+      "topLeftY": 60,
+      "bottomRightX": 94,
+      "bottomRightY": 79,
+      "content": "84",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999667417142571,
+        "minimumContentConfidenceScore": 0.9999667417142571,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 653,
+      "topLeftY": 52,
+      "bottomRightX": 754,
+      "bottomRightY": 76,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968341894163534,
+        "minimumContentConfidenceScore": 0.9968341894163534,
+        "blockTypeConfidenceScore": 0.9999905367585614
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 97,
+      "bottomRightX": 316,
+      "bottomRightY": 128,
+      "content": "अधिस्थाता स्वयं विष्णुः सह सर्वमग्न्युगणः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.809845020966935,
+        "minimumContentConfidenceScore": 0.47476340600451855,
+        "blockTypeConfidenceScore": 0.9990184413883171
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 128,
+      "bottomRightX": 343,
+      "bottomRightY": 155,
+      "content": "स्वयं तत्राभवद् ब्रह्मा त्रयीविधिनिदर्शकः ॥ १७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9740891332525609,
+        "minimumContentConfidenceScore": 0.863301098287386,
+        "blockTypeConfidenceScore": 0.9999235926822447
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 161,
+      "bottomRightX": 393,
+      "bottomRightY": 254,
+      "content": "Viṣṇu with the group of maruts¹ remained as the presiding deity of the sacrifice while Brahmā himself performed the duty of brahmā² by directing the recitation of the three Vedas. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9906032694013621,
+        "minimumContentConfidenceScore": 0.8769598880501717,
+        "blockTypeConfidenceScore": 0.999985218266486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 267,
+      "bottomRightX": 306,
+      "bottomRightY": 292,
+      "content": "तथैव सर्वद्विपाला द्वारपालाश्च रक्षकाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8402554798112234,
+        "minimumContentConfidenceScore": 0.599441153678241,
+        "blockTypeConfidenceScore": 0.9999687681413515
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 293,
+      "bottomRightX": 338,
+      "bottomRightY": 320,
+      "content": "उपतस्ये स्वयं यज्ञः स्वयं वेदी धराभवत् ॥ १८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9318249394687828,
+        "minimumContentConfidenceScore": 0.700454444230358,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 326,
+      "bottomRightX": 391,
+      "bottomRightY": 420,
+      "content": "The same way all the dikpālas (the guardians of the directions) protected the sacrifice as the doorkeepers, while the sacrifice in person was present there and the earth herself served as the altar of the sacrifice. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993449583760097,
+        "minimumContentConfidenceScore": 0.978392232082959,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 428,
+      "bottomRightX": 285,
+      "bottomRightY": 457,
+      "content": "तनूनपादपि निजं चक्रे रूपं सहस्रशः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9803228990515783,
+        "minimumContentConfidenceScore": 0.9458074708952048,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 457,
+      "bottomRightX": 343,
+      "bottomRightY": 485,
+      "content": "हृविषां ग्रहणायाशु तस्मिन् यज्ञमहोत्सवे ॥ १९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9237189682962679,
+        "minimumContentConfidenceScore": 0.6350323650189951,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 491,
+      "bottomRightX": 397,
+      "bottomRightY": 535,
+      "content": "In order to be able to accept numerous oblations at a time the fire assumed thousand forms in that great sacrifice. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998594431314932,
+        "minimumContentConfidenceScore": 0.9987024238466683,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 545,
+      "bottomRightX": 320,
+      "bottomRightY": 575,
+      "content": "आमन्त्र्याशु मरीच्याद्याः पवित्रं केकधारिणः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9315806849698698,
+        "minimumContentConfidenceScore": 0.8274038379607451,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 575,
+      "bottomRightX": 351,
+      "bottomRightY": 603,
+      "content": "सर्वत्र सामिधेन्या ते ज्वालयामासुरच्चिषम् ॥ २० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9503939535719105,
+        "minimumContentConfidenceScore": 0.7985188381534384,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 613,
+      "bottomRightX": 391,
+      "bottomRightY": 686,
+      "content": "The sage Marīci and others wearing pavitra blades of kuśa (grass) on their hands invoked Fire god and lit the fire by reciting sāmidhenī mantra.⁴ 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9753662835479402,
+        "minimumContentConfidenceScore": 0.8178222399849111,
+        "blockTypeConfidenceScore": 0.9999861719135179
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 695,
+      "bottomRightX": 323,
+      "bottomRightY": 726,
+      "content": "सप्तर्षयः सामगाथाः कुर्वन्ति स्म पृथक् पृथक् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9761650271742421,
+        "minimumContentConfidenceScore": 0.8845032494711723,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 726,
+      "bottomRightX": 356,
+      "bottomRightY": 752,
+      "content": "गान्धिषो विदिशः खञ्च पूरयन्तः श्रुतिस्वरः ॥ २१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9354886727142675,
+        "minimumContentConfidenceScore": 0.7637188983858298,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 781,
+      "bottomRightX": 391,
+      "bottomRightY": 852,
+      "content": "1. marudgaṇa=Marut is a group of 49 gods, and hence they are always referred to as marudgaṇa (the group of maruts)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998590713354796,
+        "minimumContentConfidenceScore": 0.9753995440796002,
+        "blockTypeConfidenceScore": 0.9058348816041182
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 853,
+      "bottomRightX": 391,
+      "bottomRightY": 898,
+      "content": "2. brahmā=One who supervises the entire performance in the sacrifice.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999958207165867,
+        "minimumContentConfidenceScore": 0.9997247593872942,
+        "blockTypeConfidenceScore": 0.9998668609494783
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 909,
+      "bottomRightX": 156,
+      "bottomRightY": 933,
+      "content": "3. ग्रहणायाय M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9250536985406129,
+        "minimumContentConfidenceScore": 0.875604438501063,
+        "blockTypeConfidenceScore": 0.9994617023592821
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 933,
+      "bottomRightX": 393,
+      "bottomRightY": 977,
+      "content": "4. Sāmidhenī=a hymn recited while the sacrificial fire is kindled.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998754143373809,
+        "minimumContentConfidenceScore": 0.9996144912705737,
+        "blockTypeConfidenceScore": 0.9999558945068824
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 97,
+      "bottomRightX": 749,
+      "bottomRightY": 165,
+      "content": "The seven great sages singing Sāma hymns, separately by each one of them, caused the earth, the heaven and all the directions filled with the rhythmic tunes of chanting. 21.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978166116751708,
+        "minimumContentConfidenceScore": 0.9524895597137059,
+        "blockTypeConfidenceScore": 0.9984961747861885
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 166,
+      "bottomRightX": 650,
+      "bottomRightY": 193,
+      "content": "न वृत्तास्तत्र यागेषु दक्षिण सुमहात्मना ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8227074752696041,
+        "minimumContentConfidenceScore": 0.4611266240827552,
+        "blockTypeConfidenceScore": 0.992500702975876
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 193,
+      "bottomRightX": 658,
+      "bottomRightY": 217,
+      "content": "न केचिदुषयो देवा न मनुष्या न पक्षिणः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9743924864260187,
+        "minimumContentConfidenceScore": 0.8239448589464164,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 217,
+      "bottomRightX": 702,
+      "bottomRightY": 245,
+      "content": "नोद्भिदो न तृणं वापि पशवो न मृगास्तथा ॥ २२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9757376713913952,
+        "minimumContentConfidenceScore": 0.886410106407601,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 245,
+      "bottomRightX": 584,
+      "bottomRightY": 269,
+      "content": "गन्धर्वविद्याधरसिद्धसंघा-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9474925147735336,
+        "minimumContentConfidenceScore": 0.9474925147735336,
+        "blockTypeConfidenceScore": 0.9999574440950153
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 270,
+      "bottomRightX": 622,
+      "bottomRightY": 296,
+      "content": "नादित्यसाध्यर्षिगणान् सयक्षान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8571577804422695,
+        "minimumContentConfidenceScore": 0.6844250982107837,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 298,
+      "bottomRightX": 612,
+      "bottomRightY": 323,
+      "content": "सस्थावरान्नागवरान् समस्तान्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9167451551463819,
+        "minimumContentConfidenceScore": 0.8363909806778467,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 323,
+      "bottomRightX": 628,
+      "bottomRightY": 346,
+      "content": "वत्रे स दक्षः सुमहाध्वरेषु ॥ २३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9501226468779548,
+        "minimumContentConfidenceScore": 0.8003712506472349,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 346,
+      "bottomRightX": 751,
+      "bottomRightY": 481,
+      "content": "There was none who was not invited to the sacrifice by Dakṣa. He invited all the gods, the heavenly sages, the human races, the beasts and the birds, the vegetations and the grasses, the siddhōs and the sādhyas, the vidyādharas and the gandharas, the yakṣas and the nāgas, the Ādityas, sages and all immovable one (the mountains and the trees). 22-23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9927536056829047,
+        "minimumContentConfidenceScore": 0.817677218055122,
+        "blockTypeConfidenceScore": 0.9991325518568328
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 482,
+      "bottomRightX": 666,
+      "bottomRightY": 507,
+      "content": "कल्प-मन्त्रन्तरयुग-वर्ष-मास-दिवा-निशाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9276773105646936,
+        "minimumContentConfidenceScore": 0.8568872074873778,
+        "blockTypeConfidenceScore": 0.9992785893636327
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 507,
+      "bottomRightX": 723,
+      "bottomRightY": 535,
+      "content": "कला-काष्ठा-निमेषाद्या वृताः सर्वे समागताः⁴ ॥ २४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9452653508099598,
+        "minimumContentConfidenceScore": 0.8189298709359797,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 535,
+      "bottomRightX": 752,
+      "bottomRightY": 600,
+      "content": "Kalpa,³ manvantara³, yuga⁴, year, month, day and night, kāla,³ kāṣṭhā,⁴ nimeṣa and the others—all of them on the invitation of Dakṣa turned up at the sacrifice. 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9817251633617284,
+        "minimumContentConfidenceScore": 0.8769144545411621,
+        "blockTypeConfidenceScore": 0.9940842763958598
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 600,
+      "bottomRightX": 591,
+      "bottomRightY": 627,
+      "content": "महर्षिराजयिसुरषिसङ्घा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7261046115815822,
+        "minimumContentConfidenceScore": 0.7261046115815822,
+        "blockTypeConfidenceScore": 0.9997297064216029
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 474,
+      "topLeftY": 627,
+      "bottomRightX": 612,
+      "bottomRightY": 653,
+      "content": "नृपाः सपुत्राः सचिवेः ससेन्यैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8944353304695347,
+        "minimumContentConfidenceScore": 0.7746466322447702,
+        "blockTypeConfidenceScore": 0.9999862911193472
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 475,
+      "topLeftY": 653,
+      "bottomRightX": 593,
+      "bottomRightY": 680,
+      "content": "वसुप्रमुख्या गणदेवता याः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9514707538606354,
+        "minimumContentConfidenceScore": 0.8997449157581714,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 475,
+      "topLeftY": 680,
+      "bottomRightX": 654,
+      "bottomRightY": 708,
+      "content": "सर्वा वृत्तास्तेन गता मखं तम् ॥ २५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9644498631421023,
+        "minimumContentConfidenceScore": 0.8262155027846556,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 722,
+      "bottomRightX": 522,
+      "bottomRightY": 743,
+      "content": "1. दिवौकसाः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9458120202362906,
+        "minimumContentConfidenceScore": 0.8380942310517346,
+        "blockTypeConfidenceScore": 0.9975695221815079
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 746,
+      "bottomRightX": 755,
+      "bottomRightY": 814,
+      "content": "2. Kalpa=a day of Brahmā, or one thousand-yugas, or a period of four thousand, three hundred and twenty million of years of men.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999647203577178,
+        "minimumContentConfidenceScore": 0.9964444338829617,
+        "blockTypeConfidenceScore": 0.9999881984200047
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 815,
+      "bottomRightX": 756,
+      "bottomRightY": 863,
+      "content": "3 Manvantara=the age of a Manu, or 71 mahāyugas or 4,320,000 human years.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9949936109285248,
+        "minimumContentConfidenceScore": 0.9409476707778144,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 863,
+      "bottomRightX": 753,
+      "bottomRightY": 911,
+      "content": "4. Yuga=long mundane period of years; the four yugas, they together comprise 4,320,000 human years",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997228314964469,
+        "minimumContentConfidenceScore": 0.9971289472634998,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 911,
+      "bottomRightX": 642,
+      "bottomRightY": 936,
+      "content": "5. Kāla=the Time eternal, or, Yama.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993730706202354,
+        "minimumContentConfidenceScore": 0.9979818531482034,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 936,
+      "bottomRightX": 755,
+      "bottomRightY": 977,
+      "content": "6. Kāṣṭhā=a particular measure of time; (a daughter of Dakṣa).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982412423682078,
+        "minimumContentConfidenceScore": 0.9918574531211664,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "references"
+    }
+  ]
+}

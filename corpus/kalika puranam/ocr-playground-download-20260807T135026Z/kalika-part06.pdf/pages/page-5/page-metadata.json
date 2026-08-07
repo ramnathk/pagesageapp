@@ -1,0 +1,535 @@
+{
+  "index": 4,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9612659251457234,
+    "minimumPageConfidenceScore": 0.15405332702318186
+  },
+  "blocks": [
+    {
+      "topLeftX": 50,
+      "topLeftY": 59,
+      "bottomRightX": 81,
+      "bottomRightY": 78,
+      "content": "368",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999601856829804,
+        "minimumContentConfidenceScore": 0.9999601856829804,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 631,
+      "topLeftY": 60,
+      "bottomRightX": 728,
+      "bottomRightY": 86,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9816709463731168,
+        "minimumContentConfidenceScore": 0.9816709463731168,
+        "blockTypeConfidenceScore": 0.9999675400620617
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 105,
+      "bottomRightX": 314,
+      "bottomRightY": 134,
+      "content": "विघ्नतं सर्वगात्रेषु ज्योत्स्नापितसुरोचिषम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8572043198851182,
+        "minimumContentConfidenceScore": 0.6957798144499445,
+        "blockTypeConfidenceScore": 0.99813012903843
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 134,
+      "bottomRightX": 344,
+      "bottomRightY": 157,
+      "content": "भूतिसंलिप्तसर्वाङ्गमेकंक्र त्रिभिस्त्रिभिः ॥१४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8445237726568368,
+        "minimumContentConfidenceScore": 0.7680186939477186,
+        "blockTypeConfidenceScore": 0.9999239502537504
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 157,
+      "bottomRightX": 328,
+      "bottomRightY": 184,
+      "content": "नेत्रस्तु पञ्चदशाभिर्ज्योतिष्मद्भिर्विराजितम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.821239314739223,
+        "minimumContentConfidenceScore": 0.7473165401836378,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 184,
+      "bottomRightX": 350,
+      "bottomRightY": 211,
+      "content": "वृषभोपरि संस्थं तु गजकृत्तिपरिच्छदम् ॥१४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9590588814513156,
+        "minimumContentConfidenceScore": 0.9196248321888665,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 211,
+      "bottomRightX": 380,
+      "bottomRightY": 426,
+      "content": "Mahādeva is with five faces with a very huge body, adorned with cluster of matted hair, charming crescent moon studded on his (fore) head, decorated with serpents, having the mark of kāla-kūṭa (the dreaded poison) on his throat, shinning with the necklace of serpent, with serpents as the tie of his crown, and as the ornaments on the arms, wearing serpents all over his body, his body shinning the rays of the moon, the entire body besmeared with ashes (vibhūti), with three eyes on every face and thus shining with fifteen brilliant eyes, wearing elephant hide and is seated on the bull. 137b-41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983486696590945,
+        "minimumContentConfidenceScore": 0.9248217572685399,
+        "blockTypeConfidenceScore": 0.9999659073064342
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 427,
+      "bottomRightX": 314,
+      "bottomRightY": 451,
+      "content": "सद्योजातं वामदेवमधोरं च ततः परम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9772245369170041,
+        "minimumContentConfidenceScore": 0.90594641792162,
+        "blockTypeConfidenceScore": 0.9997863034267085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 453,
+      "bottomRightX": 348,
+      "bottomRightY": 478,
+      "content": "तत्पुरुषं तथेशानं पञ्चवक्त्रं प्रकीर्तितम् ॥१४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9305013252822931,
+        "minimumContentConfidenceScore": 0.7179952141707024,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 478,
+      "bottomRightX": 388,
+      "bottomRightY": 517,
+      "content": "Sadyojāta, Vāmadeva, then Aghora, Tatpuruṣa and Īśāna—these five are the names of the five-face Mahādeva. 142",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9885669789205197,
+        "minimumContentConfidenceScore": 0.8571171683003277,
+        "blockTypeConfidenceScore": 0.9999598280839657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 520,
+      "bottomRightX": 317,
+      "bottomRightY": 545,
+      "content": "सद्योजातं भवेच्छुकं शुद्धस्फटिकसंनिभम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8960223052723054,
+        "minimumContentConfidenceScore": 0.7591383039000564,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 545,
+      "bottomRightX": 352,
+      "bottomRightY": 571,
+      "content": "पीतवर्णं तथा सौम्यं वामदेवं मनोहरम् ॥१४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932526062326192,
+        "minimumContentConfidenceScore": 0.9807493503497592,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 571,
+      "bottomRightX": 317,
+      "bottomRightY": 597,
+      "content": "नीलवर्णमधोरं तु दंष्ट्वा भीतिविवर्धनम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9514156183417369,
+        "minimumContentConfidenceScore": 0.8989949140367018,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 597,
+      "bottomRightX": 352,
+      "bottomRightY": 624,
+      "content": "रक्तं तत्पुरुषं देवं दिव्यमूर्ति मनोहरम् ॥१४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870563759763539,
+        "minimumContentConfidenceScore": 0.9247144485883414,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 624,
+      "bottomRightX": 316,
+      "bottomRightY": 649,
+      "content": "श्यामलं च तथेशानं सर्वदेव शिवात्मकम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.952890221246667,
+        "minimumContentConfidenceScore": 0.7957066882855206,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 649,
+      "bottomRightX": 383,
+      "bottomRightY": 762,
+      "content": "Sadyojāta is as white as the pure crystal, Vāmadeva is of yellow complexion, and charming like the moonbeam, Aghora is of indigo blue colour and looks dreaded with his (big) teeth, the god Tatpuruṣa is red in colour, is charming with a divine body, Īśāna is greenish and always auspicious looking.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990715818194867,
+        "minimumContentConfidenceScore": 0.9555376863324127,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 335,
+      "topLeftY": 765,
+      "bottomRightX": 382,
+      "bottomRightY": 783,
+      "content": "143-145a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998378084351293,
+        "minimumContentConfidenceScore": 0.9998378084351293,
+        "blockTypeConfidenceScore": 0.9554472433321377
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 784,
+      "bottomRightX": 353,
+      "bottomRightY": 811,
+      "content": "चिन्तयेत् पश्चिमे त्वाच्छ द्वितीयं तु तथोत्तरे ॥१४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7843000360478053,
+        "minimumContentConfidenceScore": 0.37586746116359754,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 810,
+      "bottomRightX": 319,
+      "bottomRightY": 835,
+      "content": "अधोरं दक्षिणे देवं पूर्वं तत्पुरुषं तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9584665479609895,
+        "minimumContentConfidenceScore": 0.8553219563276041,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 835,
+      "bottomRightX": 353,
+      "bottomRightY": 862,
+      "content": "ईशानं मध्यतो ज्ञेयं चिन्तयेद् भक्तितत्परः ॥१४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9594359083979822,
+        "minimumContentConfidenceScore": 0.8764236581398517,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 862,
+      "bottomRightX": 384,
+      "bottomRightY": 951,
+      "content": "One should with great devotion meditate upon Sadyojāta in the west, the second one (Vāmadeva) in the north, the god Aghora in the south, Tatpuruṣa in the east, and Īśāna in the middle. 145b-46",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989963942697756,
+        "minimumContentConfidenceScore": 0.9696408508368258,
+        "blockTypeConfidenceScore": 0.9999504113947393
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 112,
+      "bottomRightX": 665,
+      "bottomRightY": 138,
+      "content": "शक्तित्रिशूलखटवाङ्गवरदाभयदं शिवम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.912801040784859,
+        "minimumContentConfidenceScore": 0.8259392370166438,
+        "blockTypeConfidenceScore": 0.9999715097912857
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 138,
+      "bottomRightX": 700,
+      "bottomRightY": 163,
+      "content": "दक्षिणेष्वथ हस्तेषु वामेष्वपि ततः शूभम् ॥१४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8940427652346935,
+        "minimumContentConfidenceScore": 0.6964888181749262,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 163,
+      "bottomRightX": 665,
+      "bottomRightY": 188,
+      "content": "अक्षसूत्रं बीजपूरं भुजगं डमरुत्पलम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9232399574129074,
+        "minimumContentConfidenceScore": 0.8564597649035323,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 188,
+      "bottomRightX": 700,
+      "bottomRightY": 211,
+      "content": "अष्टेश्वर्यसमायुक्तं ध्यायेत् तु हृद्गतं शिवम् ॥१४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9250828926984217,
+        "minimumContentConfidenceScore": 0.7784529242134418,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 212,
+      "bottomRightX": 727,
+      "bottomRightY": 346,
+      "content": "One should meditate in his mind upon Śiva as possessor of eight kinds of power (aiśvarya)² and wearing in his five right hands lance, trident, club of the shape of the leg of the bed, the boon-granting and safety-giving postures, similarly in the left five hands string (akṣa-sūtra,) lotus, serpent, dambar and lilly. 147-148",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776670649743288,
+        "minimumContentConfidenceScore": 0.18435685550619807,
+        "blockTypeConfidenceScore": 0.9999678145263777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 347,
+      "bottomRightX": 661,
+      "bottomRightY": 374,
+      "content": "एवं विचिन्तयेद् ध्याने महादेवं जगत्पतिम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9819584102835582,
+        "minimumContentConfidenceScore": 0.9543609589499661,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 374,
+      "bottomRightX": 698,
+      "bottomRightY": 397,
+      "content": "चिन्तयित्वा द्वारपालान् गणेशादीन् प्रपूजयेत् ॥१४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902805695404956,
+        "minimumContentConfidenceScore": 0.980996115547043,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 397,
+      "bottomRightX": 726,
+      "bottomRightY": 453,
+      "content": "One should thus meditate upon Mahādeva, the lord of the world, and having meditated upon one should worship Gaṇeśa and other door-keepers. 149",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997140196427658,
+        "minimumContentConfidenceScore": 0.9403825596482495,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 451,
+      "bottomRightX": 667,
+      "bottomRightY": 479,
+      "content": "विशुद्धि पञ्चभूतानां चिन्तयित्वा ततो मुहुः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9754434823272907,
+        "minimumContentConfidenceScore": 0.9106225416206937,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 479,
+      "bottomRightX": 698,
+      "bottomRightY": 503,
+      "content": "अष्टमूर्तिस्ततः पश्चात् पूजयेदष्टनामभिः ॥१५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9655468596962096,
+        "minimumContentConfidenceScore": 0.9302233447285185,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 503,
+      "bottomRightX": 726,
+      "bottomRightY": 569,
+      "content": "There after one should constantly purify the five gross elements and then worship the eight different images of Śiva uttering eight names i.e. one for each. 150",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998100849948841,
+        "minimumContentConfidenceScore": 0.9513651535746291,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 568,
+      "bottomRightX": 663,
+      "bottomRightY": 593,
+      "content": "आसनानि च तस्याप पूजयेत् सकलानि तु³।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9172726552979845,
+        "minimumContentConfidenceScore": 0.6546264429378289,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 593,
+      "bottomRightX": 696,
+      "bottomRightY": 618,
+      "content": "भावादीन्यष्टपुष्पाणि हृदैव विनियोजयेत् ॥१५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9265766577644252,
+        "minimumContentConfidenceScore": 0.751259035286803,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 618,
+      "bottomRightX": 724,
+      "bottomRightY": 657,
+      "content": "Then one should worship all seats of Śiva and put eight flowers, bhāva and others conceived only in one's mind. 151",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993413320030284,
+        "minimumContentConfidenceScore": 0.9888384491672998,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 657,
+      "bottomRightX": 660,
+      "bottomRightY": 686,
+      "content": "नाराचमुद्रया तस्य ताडनं परिकीर्तितम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9825020041005699,
+        "minimumContentConfidenceScore": 0.9631760059645232,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 686,
+      "bottomRightX": 695,
+      "bottomRightY": 712,
+      "content": "विसर्जनं धेनुमुद्रां दर्शयित्वा विधानतः ॥१५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9406564745337661,
+        "minimumContentConfidenceScore": 0.8364034279230883,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 711,
+      "bottomRightX": 659,
+      "bottomRightY": 737,
+      "content": "निर्माल्यधारणं कुर्यात् सदा चण्डेश्वरं धिया।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9745557510913299,
+        "minimumContentConfidenceScore": 0.9332540407180903,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 737,
+      "bottomRightX": 728,
+      "bottomRightY": 777,
+      "content": "One should move the god with nārāca mudrā⁴ and dismiss him by the demonstration of dhenu-mudrā⁵, as per",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969357747515522,
+        "minimumContentConfidenceScore": 0.9624667239143058,
+        "blockTypeConfidenceScore": 0.9999927282861518
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 800,
+      "bottomRightX": 722,
+      "bottomRightY": 954,
+      "content": "1. 1. M.\n2. 2. alivarya=animā and seven other vibhūti-s acquired by a yogin, infra.\n3. पूजयित्वा कलानि तु M.\n4. nārāca-mudrā=arrow-like mudrā. See note on mudrā.\n5. dhenu-mudra=a mudra looks like the mouth of cows. See note on mudra.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9504099033903668,
+        "minimumContentConfidenceScore": 0.4227155944473188,
+        "blockTypeConfidenceScore": 0.9769777003104498
+      },
+      "type": "list"
+    }
+  ]
+}

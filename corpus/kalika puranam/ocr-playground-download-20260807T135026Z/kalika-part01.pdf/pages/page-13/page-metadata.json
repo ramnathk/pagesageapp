@@ -1,0 +1,340 @@
+{
+  "index": 12,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 788
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9684368169872435,
+    "minimumPageConfidenceScore": 0.2516609816556935
+  },
+  "blocks": [
+    {
+      "topLeftX": 71,
+      "topLeftY": 53,
+      "bottomRightX": 154,
+      "bottomRightY": 69,
+      "content": "Introduction",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999994039539004,
+        "minimumContentConfidenceScore": 0.9999994039539004,
+        "blockTypeConfidenceScore": 0.9999562623891662
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 722,
+      "topLeftY": 50,
+      "bottomRightX": 744,
+      "bottomRightY": 66,
+      "content": "vii",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968834794830147,
+        "minimumContentConfidenceScore": 0.9968834794830147,
+        "blockTypeConfidenceScore": 0.9999997799213883
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 96,
+      "bottomRightX": 386,
+      "bottomRightY": 142,
+      "content": "(IV) Brhad-ausanasa-upa-P., Vindhya-mahatmya Ch. 4 (MS) (10th).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9512745633184103,
+        "minimumContentConfidenceScore": 0.766664606703336,
+        "blockTypeConfidenceScore": 0.5063988040020068
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 149,
+      "bottomRightX": 255,
+      "bottomRightY": 171,
+      "content": "(V) Ekāmra-P., 1.20b-23 (9th)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838742277246227,
+        "minimumContentConfidenceScore": 0.9357810621296595,
+        "blockTypeConfidenceScore": 0.9997886865966393
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 176,
+      "bottomRightX": 382,
+      "bottomRightY": 201,
+      "content": "(VI) Varuṇopa-P., Ch. I (12th). (Here it is called Kāliya).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9911369141013253,
+        "minimumContentConfidenceScore": 0.941849904885406,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 207,
+      "bottomRightX": 387,
+      "bottomRightY": 252,
+      "content": "(c) Verses quoted in nibandhas from purāṇas where KP. figures.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963268150765829,
+        "minimumContentConfidenceScore": 0.9839081632566508,
+        "blockTypeConfidenceScore": 0.8930893628054347
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 259,
+      "bottomRightX": 387,
+      "bottomRightY": 305,
+      "content": "(I) Nityācāra-pradīpa of Narasimha Vājapeyin, 1, p. 19, quoted from Kūrma-P. (12th).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776605558541275,
+        "minimumContentConfidenceScore": 0.8911801668997454,
+        "blockTypeConfidenceScore": 0.9995897307968937
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 310,
+      "bottomRightX": 390,
+      "bottomRightY": 380,
+      "content": "(II) Malamāsa-tattva of Raghunandana. in Smṛtitattva) quoted from Kūrma-P. (12th). \"anyāni upapurāṇani .. Kālikā-purāṇādini, yathā. . . . .\").",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9524412425891098,
+        "minimumContentConfidenceScore": 0.6795776037942267,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 386,
+      "bottomRightX": 391,
+      "bottomRightY": 457,
+      "content": "(III) Vīra-mitrodaya, Paribhāṣā-prakāśa, by Mitra Miśra, quoted from Kūrma-P. pp. 13-14 (12th); quoted from Brah. V.P. 14 (11th) (Here it is called Kāli-P.)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9836665784781465,
+        "minimumContentConfidenceScore": 0.8820085675734024,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 462,
+      "bottomRightX": 393,
+      "bottomRightY": 510,
+      "content": "(IV) Caturvarga-cintāmaṇi of Hemādri, quoted from Kūrma-P. 1 pp 532-33 (12th).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936032836928661,
+        "minimumContentConfidenceScore": 0.9478732727720974,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 513,
+      "bottomRightX": 394,
+      "bottomRightY": 588,
+      "content": "(V) Bhaktiratnākara of Gopāla Dāsa, quoted from Brah. V.P., Notices, IX. No. 2918, p. 32 (12th) (Here it is called Kāli-P.)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960841352366697,
+        "minimumContentConfidenceScore": 0.9687835579515658,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 591,
+      "bottomRightX": 395,
+      "bottomRightY": 683,
+      "content": "(VI) Madhusūdana Sārasvatī in his Prasthāna-bheda quotes verses anonymously enumerating upa-purāṇas, p. 10 (12th). Here it is called Kāli-P. and stated to be declared by Vaśiṣṭha (Vāśiṣṭham).¹",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818799809149715,
+        "minimumContentConfidenceScore": 0.6255842897049628,
+        "blockTypeConfidenceScore": 0.999985218266486
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 190,
+      "topLeftY": 691,
+      "bottomRightX": 278,
+      "bottomRightY": 710,
+      "content": "### 3. THE NAME",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999593650886665,
+        "minimumContentConfidenceScore": 0.9998519639783835,
+        "blockTypeConfidenceScore": 0.9999456435183514
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 714,
+      "bottomRightX": 401,
+      "bottomRightY": 840,
+      "content": "The name of this work of Kālikā-P. which is also referred to or mentioned as Kāli-P. in some works. R.C. Hazra and some other scholars are of opinion that Kālipurāṇa is a different work from the extant Kālikā-P. and that Kāli-P. is older than the extant one. We do not subscribe to this",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983249185614234,
+        "minimumContentConfidenceScore": 0.9519164878859961,
+        "blockTypeConfidenceScore": 0.9999803308534772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 845,
+      "bottomRightX": 402,
+      "bottomRightY": 959,
+      "content": "1. tatoḥ kālipurāṇākhyam vāśiṣṭham munīpumgavāḥ |\nIt is suggested that 'vāśiṣṭham' might be a wrong reading for 'vīśiṣṭam'.\ncf. tatoḥ kālī purāṇākhyam vīśiṣṭam munīpumgavāḥ |\nSūta-sa, 1.15b",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9310151997265704,
+        "minimumContentConfidenceScore": 0.5442969410447333,
+        "blockTypeConfidenceScore": 0.5069394715783854
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 92,
+      "bottomRightX": 751,
+      "bottomRightY": 182,
+      "content": "view and hold that Kālikā-P. and Kāli-P. is the same work referred to by these names. The point that there existed one older Kāli-P. is discussed in a subsequent para in some details.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999268035244261,
+        "minimumContentConfidenceScore": 0.9806207696975442,
+        "blockTypeConfidenceScore": 0.9999572056975242
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 192,
+      "bottomRightX": 753,
+      "bottomRightY": 336,
+      "content": "That Satī-purāṇa, Caṇḍipurāṇa, Kālyāpurāṇa, Devī-bhāgavata, Māhāmāyā-tantra, Kālakaṇṭha and Meuleyapurāṇa are also often presumed to be the alternative names of the Kālikā-P. On scrutiny, however, it becomes evident that these are neither the synonyms of the Kālikā-P. nor the same work is referred to by these names.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912211512544272,
+        "minimumContentConfidenceScore": 0.8906227966718109,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 345,
+      "bottomRightX": 753,
+      "bottomRightY": 441,
+      "content": "Dr. Hazra has given Kālakaṇṭha as an alternative name of the extant Kālikā-P. by interpreting a verse of the Saura-saṃhitā¹. It deserves in depth examination. While listing eighteen upa-purāṇas the said saṃhitā says:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954046284096979,
+        "minimumContentConfidenceScore": 0.868528516143264,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 451,
+      "bottomRightX": 722,
+      "bottomRightY": 499,
+      "content": "tatoḥ kālipurāṇākhyam kālakaṇṭham ca nāmataḥ |\ntato vāśiṣṭha-liṅgākhyam nāmnā māheśvaram tvīṭ ||",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.93530259703418,
+        "minimumContentConfidenceScore": 0.8152486417574986,
+        "blockTypeConfidenceScore": 0.8594092751341755
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 655,
+      "topLeftY": 502,
+      "bottomRightX": 753,
+      "bottomRightY": 521,
+      "content": "—Saura. sa.—1.19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9947854605158102,
+        "minimumContentConfidenceScore": 0.9919145911184939,
+        "blockTypeConfidenceScore": 0.9476161455431323
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 529,
+      "bottomRightX": 754,
+      "bottomRightY": 691,
+      "content": "It is to be noted that in 'Kālakaṇṭham ca nāmataḥ' 'ca kāra' does not refer to the previous one, it means 'and'. Thus the simple meaning of the above quoted verse is: \"then follows the purāṇa called Kālī and the other one Kālakaṇṭha by name.\" It is the common practice in versification in listing names. Hence Kālakaṇṭha should not be confused as an alternative name of the Kālikā-P.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965806371195431,
+        "minimumContentConfidenceScore": 0.848967899475565,
+        "blockTypeConfidenceScore": 0.9999796156266157
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 699,
+      "bottomRightX": 754,
+      "bottomRightY": 744,
+      "content": "V. Raghavan and K.K. Raja have expressed the same view.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999596760353153,
+        "minimumContentConfidenceScore": 0.9997831033893178,
+        "blockTypeConfidenceScore": 0.9996009274262334
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 753,
+      "bottomRightX": 756,
+      "bottomRightY": 847,
+      "content": "\"The reference to Kālakaṇṭha in the Saura-saṃhitā of Skanda-P. does not seem to be an alternative name of KP. as has been assumed (ABORI, XXI, p. 43) but should naturally be taken to refer to one more upa-purāṇa text. (10 ip. 1382b)\"².",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988462317992645,
+        "minimumContentConfidenceScore": 0.9871674755402922,
+        "blockTypeConfidenceScore": 0.9973278117070765
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 862,
+      "bottomRightX": 754,
+      "bottomRightY": 934,
+      "content": "1. Saurasaṃhitā of the Skandapurāṇa in 16 adhyāyas; 10, Cat. Sans. MSS. No. 693, 382c, pp. 1382; cf. Raj. Mitra, Notices, V. p. 84. [H.T. Colebrooke]",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9885185094551111,
+        "minimumContentConfidenceScore": 0.7774473559942968,
+        "blockTypeConfidenceScore": 0.9237792023640992
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 936,
+      "bottomRightX": 670,
+      "bottomRightY": 960,
+      "content": "2. New Cat. Cat. Sans. MSS, Madras, p. 51",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993773869451681,
+        "minimumContentConfidenceScore": 0.9953888301188705,
+        "blockTypeConfidenceScore": 0.9994281226161319
+      },
+      "type": "references"
+    }
+  ]
+}

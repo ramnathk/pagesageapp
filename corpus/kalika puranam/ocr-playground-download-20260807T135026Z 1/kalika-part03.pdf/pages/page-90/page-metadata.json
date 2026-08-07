@@ -1,0 +1,314 @@
+{
+  "index": 89,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1023,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9574246094752248,
+    "minimumPageConfidenceScore": 0.15241521746268796
+  },
+  "blocks": [
+    {
+      "topLeftX": 42,
+      "topLeftY": 59,
+      "bottomRightX": 74,
+      "bottomRightY": 80,
+      "content": "172",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998495805121227,
+        "minimumContentConfidenceScore": 0.9998495805121227,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 623,
+      "topLeftY": 55,
+      "bottomRightX": 727,
+      "bottomRightY": 77,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.990801022487752,
+        "minimumContentConfidenceScore": 0.990801022487752,
+        "blockTypeConfidenceScore": 0.9999977442014452
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 111,
+      "bottomRightX": 321,
+      "bottomRightY": 163,
+      "content": "पञ्चमं गन्धतन्मात्रमेतानि क्रमशोऽभवन् ।\nप्रत्येकं सर्वतन्मात्रमहृद्भारः समा णोत् ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8638790753196236,
+        "minimumContentConfidenceScore": 0.4945736621373617,
+        "blockTypeConfidenceScore": 0.9892982391737579
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 171,
+      "bottomRightX": 370,
+      "bottomRightY": 348,
+      "content": "The order of emergence of these subtle elements is, first emerges the subtle element of sound (*śabda-tanmātra*) followed by that of touch (*sparśa-tanmātra*) the third one is the subtle element of colour or light (*rūpa-tanmātra*) which is followed by that of taste (*rasa-tanmātra*) and the fifth one is the subtle element of smell (*ganāha-tanmātra*), all three, as they emerge one after another, are kept concealed by the self-sense (*ahaṃkāra*) within itself. 12-13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972327595675066,
+        "minimumContentConfidenceScore": 0.9329407864108628,
+        "blockTypeConfidenceScore": 0.9994234787994001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 353,
+      "bottomRightX": 343,
+      "bottomRightY": 404,
+      "content": "ससर्जं शब्दतन्मात्रादाकाशं शब्दलक्षणम् ।\nशब्दमात्रं तथाकाशं भूतादिः स समावृणोत् ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742561370439975,
+        "minimumContentConfidenceScore": 0.8695861918843925,
+        "blockTypeConfidenceScore": 0.9996000936145808
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 404,
+      "bottomRightX": 373,
+      "bottomRightY": 521,
+      "content": "From the subtle element of sound (*śabda-tanmātra*) emerged the ether, the first constituent of sound. The self-sense in its restraint form (*tāmasāhaṃkāra*) covered the ether (the gross element) along with the subtle element of sound (*śabda-tanmātra*). 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990894995164231,
+        "minimumContentConfidenceScore": 0.98799984016098,
+        "blockTypeConfidenceScore": 0.9996902710245996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 526,
+      "bottomRightX": 332,
+      "bottomRightY": 580,
+      "content": "शब्दतन्मात्रसहितात् स्पर्शतन्मात्रतस्ततः ।\nवायुः समभवत् स्पर्शगुणः शब्दसमन्वितः ॥१५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9905667474973383,
+        "minimumContentConfidenceScore": 0.9725476507567499,
+        "blockTypeConfidenceScore": 0.9998830693632708
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 579,
+      "bottomRightX": 375,
+      "bottomRightY": 652,
+      "content": "The wind endowed with the quality of touch along with the sound emerged from the subtle element of touch, and it was combined with the subtle element of sound. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999641021926877,
+        "minimumContentConfidenceScore": 0.9998741308286652,
+        "blockTypeConfidenceScore": 0.9999524377560001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 656,
+      "bottomRightX": 335,
+      "bottomRightY": 791,
+      "content": "आकाशवायुसंयुक्ता द्रू गतन्मात्रतस्ततः ।\nतेजः समभवद्दीप्तं सर्वतस्तदवर्धत ॥१६॥\nतच्छब्दवत् स्पर्शवच्च रूपवच्च व्यजायत ।\nततो वियद्वायुतेजोयुक्तात्तोयं ससर्जं ह ।\nरसतन्मात्रतः सम्यक् तेन व्याप्तं समन्तः ॥१७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9309805613654024,
+        "minimumContentConfidenceScore": 0.3273717660975918,
+        "blockTypeConfidenceScore": 0.999539110997188
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 795,
+      "bottomRightX": 381,
+      "bottomRightY": 909,
+      "content": "From the subtle element of light (*rūpa-tanmātra*) which was associated with the subtle elements of ether and wind the burning light emerged, which had grown all around. It possessed sound, touch and light. Then from the subtle element of taste (*rasa-tanmātra*), which remained associated with (the",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998158692082724,
+        "minimumContentConfidenceScore": 0.9973740604622903,
+        "blockTypeConfidenceScore": 0.9999263340864565
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 95,
+      "bottomRightX": 735,
+      "bottomRightY": 140,
+      "content": "subtle element) ether, wind and light, water was created, which enveloped everything.¹ 16-17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932768625709503,
+        "minimumContentConfidenceScore": 0.9176682342505584,
+        "blockTypeConfidenceScore": 0.9986366763605784
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 136,
+      "bottomRightX": 666,
+      "bottomRightY": 162,
+      "content": "तोयान्याधारशक्तिर्या विष्णोरमिततेजसः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9191327733174784,
+        "minimumContentConfidenceScore": 0.8189216225144985,
+        "blockTypeConfidenceScore": 0.9996122433731399
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 162,
+      "bottomRightX": 714,
+      "bottomRightY": 188,
+      "content": "सा दध्रेऽथ निराधाराभ्यनिलान्दोलितानि वै ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9208101859332866,
+        "minimumContentConfidenceScore": 0.7328570702027112,
+        "blockTypeConfidenceScore": 0.9999222815829679
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 188,
+      "bottomRightX": 735,
+      "bottomRightY": 251,
+      "content": "Then the preserving power of omnipotent Viṣṇu held that mass of water, without any substratum and had been moved by the wind. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989658643488153,
+        "minimumContentConfidenceScore": 0.9803936222292181,
+        "blockTypeConfidenceScore": 0.9999839070045525
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 247,
+      "bottomRightX": 637,
+      "bottomRightY": 274,
+      "content": "तेषु बीजं प्रथमतः ससर्जं परमेश्वरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9764351296919934,
+        "minimumContentConfidenceScore": 0.9282890758519202,
+        "blockTypeConfidenceScore": 0.9999934435319415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 274,
+      "bottomRightX": 673,
+      "bottomRightY": 300,
+      "content": "तदण्डमभवद् हैमं सहस्रांशुसमप्रभम् ॥१९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9090420223425564,
+        "minimumContentConfidenceScore": 0.7019802672988361,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 299,
+      "bottomRightX": 735,
+      "bottomRightY": 367,
+      "content": "At first the Supreme Lord (Parameśvara) cast the seed in that water, which turned into a golden egg and looked like the sun with thousand rays.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967213665341839,
+        "minimumContentConfidenceScore": 0.9159144871103712,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 367,
+      "bottomRightX": 666,
+      "bottomRightY": 395,
+      "content": "महदादिविशेषान्तैरारन्धं सर्वतो वृतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.94288822696175,
+        "minimumContentConfidenceScore": 0.8730087337346271,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 395,
+      "bottomRightX": 673,
+      "bottomRightY": 422,
+      "content": "वारिवल्लभनिलाकाशैस्तमोभूतादिना बहिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9189556511250373,
+        "minimumContentConfidenceScore": 0.8465843748046438,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 422,
+      "bottomRightX": 669,
+      "bottomRightY": 450,
+      "content": "वृतं दशगुणैर्दण्डं भूतादिर्महता तथा ॥२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8583502789973197,
+        "minimumContentConfidenceScore": 0.5636218844013922,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 454,
+      "bottomRightX": 738,
+      "bottomRightY": 522,
+      "content": "The egg was made of the elements beginning with *mahat* and ending at *viśeṣa* (particular) and was also covered by these elements. The outer side of that egg was covered by",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968186905664154,
+        "minimumContentConfidenceScore": 0.9481270095281569,
+        "blockTypeConfidenceScore": 0.99995696730009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 546,
+      "bottomRightX": 742,
+      "bottomRightY": 957,
+      "content": "1. The Sāṃkhya system of creation has been described in the verses 3-17 in the terminology of *purāṇas*. The system briefly stands: *Prakṛti* (unmanifested) possesses three qualities, *sattva*, *rajas*, and *tamas*. The respective functions of these three attributes are manifestation, activity and restraint. *Prakṛti* agitates at the proximity of *puruṣa* and from the agitated *prakṛti* the elements emerge. The first element that emerges is called 'great' or 'intellect' (*mahat*), from intellect the self same (*ahaṃkāra*) emerges, which according to *K.P.* is of three types, each type is being dominated by one of the three attributes as stated above. The five subtle elements (*pañca-tanmātra*), namely, ether, touch, light, taste and smell; the five sense organs and the five organs of action (*jñānen-driya* and *karmendriya*), and the five gross elements (*pañca mahābhūta*) all these emerge from *ahaṃkāra*. Thus the number stands at 25 beginning from the *puruṣa* to the gross elements",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954177345250088,
+        "minimumContentConfidenceScore": 0.8332653918700778,
+        "blockTypeConfidenceScore": 0.44350105516568245
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 951,
+      "bottomRightX": 190,
+      "bottomRightY": 973,
+      "content": "I. आकाशवायुसंस्तात् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9039590740797471,
+        "minimumContentConfidenceScore": 0.820281707867134,
+        "blockTypeConfidenceScore": 0.926655884906887
+      },
+      "type": "footer"
+    }
+  ]
+}

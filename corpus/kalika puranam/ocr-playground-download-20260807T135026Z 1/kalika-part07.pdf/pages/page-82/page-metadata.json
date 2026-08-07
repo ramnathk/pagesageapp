@@ -1,0 +1,470 @@
+{
+  "index": 81,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 743
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9503369729466282,
+    "minimumPageConfidenceScore": 0.17685223774370093
+  },
+  "blocks": [
+    {
+      "topLeftX": 14,
+      "topLeftY": 35,
+      "bottomRightX": 47,
+      "bottomRightY": 54,
+      "content": "536",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995736510240234,
+        "minimumContentConfidenceScore": 0.9995736510240234,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 601,
+      "topLeftY": 38,
+      "bottomRightX": 701,
+      "bottomRightY": 61,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945344043871339,
+        "minimumContentConfidenceScore": 0.9945344043871339,
+        "blockTypeConfidenceScore": 0.9999695205736039
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 86,
+      "bottomRightX": 237,
+      "bottomRightY": 111,
+      "content": "# सप्ततितमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9011949275513554,
+        "minimumContentConfidenceScore": 0.8807968631347706,
+        "blockTypeConfidenceScore": 0.7051914657658765
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 118,
+      "bottomRightX": 251,
+      "bottomRightY": 137,
+      "content": "# CHAPTER SEVENTY",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9681002278653438,
+        "minimumContentConfidenceScore": 0.9046505126460354,
+        "blockTypeConfidenceScore": 0.9977496358329442
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 147,
+      "bottomRightX": 294,
+      "bottomRightY": 171,
+      "content": "(The description of eatables (naivedya))",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988917938066436,
+        "minimumContentConfidenceScore": 0.9961081585536514,
+        "blockTypeConfidenceScore": 0.9195734117808144
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 154,
+      "topLeftY": 178,
+      "bottomRightX": 232,
+      "bottomRightY": 206,
+      "content": "श्रीभगवानुशाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8543130169328843,
+        "minimumContentConfidenceScore": 0.8543130169328843,
+        "blockTypeConfidenceScore": 0.6786825457300957
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 211,
+      "bottomRightX": 280,
+      "bottomRightY": 238,
+      "content": "निवेदनीयं यद् द्रव्यं प्रशस्तं प्रयतं तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9713946265058668,
+        "minimumContentConfidenceScore": 0.9161281387675435,
+        "blockTypeConfidenceScore": 0.9987763851902157
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 238,
+      "bottomRightX": 316,
+      "bottomRightY": 266,
+      "content": "तद्भ्रूयाच्च पञ्चविधं नैवेद्यमिति गद्यते ॥ १ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8727136910040401,
+        "minimumContentConfidenceScore": 0.5738466973192626,
+        "blockTypeConfidenceScore": 0.9999001125957424
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 32,
+      "topLeftY": 273,
+      "bottomRightX": 113,
+      "bottomRightY": 292,
+      "content": "The Lord said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9694701942197077,
+        "minimumContentConfidenceScore": 0.9084198809150841,
+        "blockTypeConfidenceScore": 0.8800809811377446
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 32,
+      "topLeftY": 293,
+      "bottomRightX": 355,
+      "bottomRightY": 362,
+      "content": "Whatever is presented to the goddess that should be the best and pure; the five kinds of food beginning with what is to be masticated, these are called eatables (naivedyas). 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998480791070507,
+        "minimumContentConfidenceScore": 0.9620295372452295,
+        "blockTypeConfidenceScore": 0.9999302674272115
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 368,
+      "bottomRightX": 300,
+      "bottomRightY": 394,
+      "content": "भक्ष्यं मोच्यं च लेह्यं च पेयं चोध्यं च पञ्चमम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8940536950919936,
+        "minimumContentConfidenceScore": 0.6123603403900507,
+        "blockTypeConfidenceScore": 0.9983312367487585
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 395,
+      "bottomRightX": 318,
+      "bottomRightY": 422,
+      "content": "सर्वत्र चेतन्नैवेद्यमाराध्येष्टे निवेदयेत् ॥ २ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9637539755700087,
+        "minimumContentConfidenceScore": 0.8057094456715619,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 35,
+      "topLeftY": 425,
+      "bottomRightX": 358,
+      "bottomRightY": 518,
+      "content": "These five kinds are eatables, that which is masticated, which is licked and the liquid to drink; along with these four that what is sucked is the fifth. In all cases these naivedyas are to be presented to the desired deities. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995923283270685,
+        "minimumContentConfidenceScore": 0.9916610255713293,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 524,
+      "bottomRightX": 285,
+      "bottomRightY": 553,
+      "content": "तेयु¹ प्रियतरं¹ देव्याः कथये शृणुतं तु वाम्³।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9215946589319711,
+        "minimumContentConfidenceScore": 0.781148514696611,
+        "blockTypeConfidenceScore": 0.9999771123402672
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 553,
+      "bottomRightX": 315,
+      "bottomRightY": 580,
+      "content": "भक्ष्यादिपञ्चकेंद्वो दत्तेरेवाभितुध्यति ॥ ३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.938626834627432,
+        "minimumContentConfidenceScore": 0.807954561835852,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 32,
+      "topLeftY": 585,
+      "bottomRightX": 358,
+      "bottomRightY": 675,
+      "content": "The choisest one, among these, I am telling you about that, listen to it. The goddess is satisfied when these five items beginning with the masticated one, are presented to her. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998235694193587,
+        "minimumContentConfidenceScore": 0.9452956429980783,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 678,
+      "bottomRightX": 283,
+      "bottomRightY": 707,
+      "content": "नादत्ते विधिवत् किंचिद् दत्तं चेतन्न विधते⁴।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9142805666462275,
+        "minimumContentConfidenceScore": 0.7611042584514993,
+        "blockTypeConfidenceScore": 0.9999372998439418
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 33,
+      "topLeftY": 711,
+      "bottomRightX": 358,
+      "bottomRightY": 781,
+      "content": "The goddess does not take anything which is not presented to her in accordance with the prescribed rules; and such item is deemed to be not offered at all. 4a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996669474445772,
+        "minimumContentConfidenceScore": 0.9931842521132754,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 783,
+      "bottomRightX": 321,
+      "bottomRightY": 810,
+      "content": "नागरं⁴ च कपिर्यं च द्राक्षां क्रमुकमेव च ॥ ४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9516582393167974,
+        "minimumContentConfidenceScore": 0.8325619311800937,
+        "blockTypeConfidenceScore": 0.999835041556443
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 810,
+      "bottomRightX": 286,
+      "bottomRightY": 838,
+      "content": "करकं वरदं कोलं कुष्माण्डं पनसं तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9673580875342479,
+        "minimumContentConfidenceScore": 0.8688163374976096,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 838,
+      "bottomRightX": 321,
+      "bottomRightY": 865,
+      "content": "वकुलं च मधुकं च रसालाम्नातकेशरम्⁵ ॥ ५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9610747967526008,
+        "minimumContentConfidenceScore": 0.8037791876873205,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 30,
+      "topLeftY": 878,
+      "bottomRightX": 365,
+      "bottomRightY": 907,
+      "content": "1. तेषां M. 2. प्रियतमं M. 3. युवाम् M, 4. वै तद् निवेदयेत् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818480281005814,
+        "minimumContentConfidenceScore": 0.8533788523020107,
+        "blockTypeConfidenceScore": 0.9466415221296484
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 30,
+      "topLeftY": 907,
+      "bottomRightX": 288,
+      "bottomRightY": 933,
+      "content": "5. लाङ्गलं M.V. 6. आन्नातकोदभवम् V. ...तथा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8982486005731296,
+        "minimumContentConfidenceScore": 0.6215874176876064,
+        "blockTypeConfidenceScore": 0.9998296789397704
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 80,
+      "bottomRightX": 630,
+      "bottomRightY": 107,
+      "content": "आक्षोडं पिण्डखर्जुरं करुणं श्रीफलं तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8350440490797284,
+        "minimumContentConfidenceScore": 0.3549979170010396,
+        "blockTypeConfidenceScore": 0.9803391269205637
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 108,
+      "bottomRightX": 663,
+      "bottomRightY": 135,
+      "content": "औदुम्बरं च पुन्नागं माधवं कर्कटीफलम् ॥ ६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9470371456620611,
+        "minimumContentConfidenceScore": 0.6683224848440203,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 135,
+      "bottomRightX": 631,
+      "bottomRightY": 160,
+      "content": "जाम्बवं पिण्डखर्जुरं बीजपूरं च जाम्बवम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705666428101141,
+        "minimumContentConfidenceScore": 0.9207670629659362,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 160,
+      "bottomRightX": 666,
+      "bottomRightY": 185,
+      "content": "हुरीतकीमामलक यद्विधं नागरङ्गकम् ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9297192628115681,
+        "minimumContentConfidenceScore": 0.761347128802451,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 185,
+      "bottomRightX": 631,
+      "bottomRightY": 212,
+      "content": "देवकं मधुकं शीतं पटोलं क्षीरवृक्षवम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9645381590416946,
+        "minimumContentConfidenceScore": 0.9248288920051266,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 212,
+      "bottomRightX": 664,
+      "bottomRightY": 236,
+      "content": "पाटलं शालजं वृन्तमन्निजं कदलोफलम् ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9093714336952556,
+        "minimumContentConfidenceScore": 0.6788272991158069,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 236,
+      "bottomRightX": 631,
+      "bottomRightY": 264,
+      "content": "तिन्दुकं कुसुमं पोतं कारविन्दं करुणकम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9427412891479696,
+        "minimumContentConfidenceScore": 0.8015448729451282,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 264,
+      "bottomRightX": 665,
+      "bottomRightY": 288,
+      "content": "गर्भावर्तं च तत्पुष्पं क्षीरसाध्यमनञ्जवम् ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9259880954755161,
+        "minimumContentConfidenceScore": 0.7086240377846194,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 288,
+      "bottomRightX": 633,
+      "bottomRightY": 315,
+      "content": "कुमुदानां पञ्जुजानां फलानि विविधानि च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9472284038287524,
+        "minimumContentConfidenceScore": 0.7820426652570239,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 315,
+      "bottomRightX": 666,
+      "bottomRightY": 337,
+      "content": "वन्यानां सकलेंद्वीं फलेः पुष्पैः प्रपूजयेत् ॥ १० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8990469034722397,
+        "minimumContentConfidenceScore": 0.5923977546890583,
+        "blockTypeConfidenceScore": 0.9999768739326302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 341,
+      "bottomRightX": 703,
+      "bottomRightY": 907,
+      "content": "The goddess should be worshipped by offering the following fruits and flowers; such as - Nāgara (an orange), kōpittha (Firenia Elephantum), drākṣā (grape), kramuka (the betel nut), karaka (pomegranate), varada (physalis Flexousa), kola (citra citraka), kuṣmāṇḍa (pumkin-ground), panasa (jak-fruit), bakula (Mimusops Elengi), madhūka (Jonesia Asoka), rasāla (mango), āmrāta (the hog pulmp), keśara (Roteria Tintoria), akṣoḍa (walnut), piṇḍakharjūra (a kind of date), karuṇa (a kind of plum), triphala (a kind of bilva), autumbara (Flicus Gomerata) punnāga (Collophyllum Inophyllum), mādhavā (the spring fruit?), karkaṭi phala (Momoradica Mixta), Jambu (rose apple), piṇḍakharjūra (a kind of date), bijapūra (Citrus Medica), Jambu (rose apple), haritakī (Terminalia Chelula), āmalaka (Emblic Myrobalan), six varieties of (nāgaraṅga (plum), devaka (the thorn apple), madhūka (a species of honey fruit), śīta (a species of aparājitā), paṭola (Tricho santhes Dioceca fruit) fruit of kṣīravṛkṣa (milk oozing plant), pāṭala (Bignonia Suvilones), śālaja (flower of śāla tree), vṛṇṭa (the flower of egg plant), agnija (fruits of species of sea plant), kadaliphala (banana), tinduka (the fruits of Diospyros Embryopteris), pita kusuṇa (yellow flowers), kāravinda (?) garbhavārta (?) and its flowers kṣīrasrāvi (the flowers of the creepers which ooze milk like juice), the flowers of anaṅga (?) kumuda (lilies), and paṅkaja (lotuses), and different varieties of fruits, and all the wild fruits and flowers. 4b-10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9663523615062235,
+        "minimumContentConfidenceScore": 0.6108494947054885,
+        "blockTypeConfidenceScore": 0.9944402865767733
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 917,
+      "bottomRightX": 486,
+      "bottomRightY": 943,
+      "content": "1. भालके कुम्भं V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9690459964250404,
+        "minimumContentConfidenceScore": 0.919349279294788,
+        "blockTypeConfidenceScore": 0.9619785692328595
+      },
+      "type": "references"
+    }
+  ]
+}

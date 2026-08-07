@@ -1,0 +1,496 @@
+{
+  "index": 17,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1024,
+    "width": 755
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9609210123806682,
+    "minimumPageConfidenceScore": 0.16647617620063743
+  },
+  "blocks": [
+    {
+      "topLeftX": 43,
+      "topLeftY": 76,
+      "bottomRightX": 74,
+      "bottomRightY": 94,
+      "content": "562",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997168389307709,
+        "minimumContentConfidenceScore": 0.9997168389307709,
+        "blockTypeConfidenceScore": 0.9999997799213883
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 620,
+      "topLeftY": 55,
+      "bottomRightX": 721,
+      "bottomRightY": 78,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945936344783197,
+        "minimumContentConfidenceScore": 0.9945936344783197,
+        "blockTypeConfidenceScore": 0.9998426829381966
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 117,
+      "bottomRightX": 311,
+      "bottomRightY": 145,
+      "content": "आपः पुनन्तु पृथिवीमुक्त्वा त्रिपुरभैरवीम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9508123399299058,
+        "minimumContentConfidenceScore": 0.8864789998067363,
+        "blockTypeConfidenceScore": 0.9987434460931824
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 145,
+      "bottomRightX": 346,
+      "bottomRightY": 169,
+      "content": "कुर्यादाचमनं विप्रो द्रुपदायां तथाचरेत् ॥१११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9092018577559509,
+        "minimumContentConfidenceScore": 0.8326025914361191,
+        "blockTypeConfidenceScore": 0.9998496996743885
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 169,
+      "bottomRightX": 372,
+      "bottomRightY": 279,
+      "content": "Having said the mantra \"āpah punantu pṛthivīm\" (let the water purify the earth) a brāhmaṇa should utter the name of Tripura-bhairavi, and sip water, the same is to be followed after saying the mantra \"drupadādīva\" (as if released from being bounded to a tree).¹ 111",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838169160472093,
+        "minimumContentConfidenceScore": 0.7940246849532804,
+        "blockTypeConfidenceScore": 0.9999696025551995
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 281,
+      "bottomRightX": 314,
+      "bottomRightY": 308,
+      "content": "इदं विष्णुभैरवस्तु विचक्रम इतीरितम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9685505754352282,
+        "minimumContentConfidenceScore": 0.9444444005973668,
+        "blockTypeConfidenceScore": 0.9999315785515103
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 309,
+      "bottomRightX": 349,
+      "bottomRightY": 335,
+      "content": "मृदालम्भनकृत्येषु नित्यमेवाप्युदीरयेत् ॥११२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9605859120576355,
+        "minimumContentConfidenceScore": 0.9337886106509163,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 336,
+      "bottomRightX": 374,
+      "bottomRightY": 400,
+      "content": "While collecting lump earth he should always say the mantra like this: \"idaṁ viṣṇur bhairvastu vicakrame\" (Viṣṇu in the form of Bhairava had circled). 112",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9829008392006405,
+        "minimumContentConfidenceScore": 0.7778824164139564,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 406,
+      "bottomRightX": 316,
+      "bottomRightY": 434,
+      "content": "गायत्रीं त्रिपुरायां तु भैरवीमाह्वयेच्छिवाम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9274408023913037,
+        "minimumContentConfidenceScore": 0.7734615973257281,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 434,
+      "bottomRightX": 350,
+      "bottomRightY": 461,
+      "content": "मार्तण्डभैरवायेति सूर्यायार्घ्यं निवेदयेत् ॥११३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.906444592165985,
+        "minimumContentConfidenceScore": 0.6518205608743116,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 464,
+      "bottomRightX": 376,
+      "bottomRightY": 551,
+      "content": "An adept should invoke Śiva, Bhairavi with the gāyatrī of Tripurā. He should offer arghya to the sun god by uttering \"mārttanda-bhairvāya\" (this is to Mārttanda-Bhairava). 113",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9833446734434,
+        "minimumContentConfidenceScore": 0.7170764945282017,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 554,
+      "bottomRightX": 316,
+      "bottomRightY": 581,
+      "content": "उदृत्यं जातवेदसं देवं वहन्ति केतवः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9016288947595917,
+        "minimumContentConfidenceScore": 0.5941756596798067,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 581,
+      "bottomRightX": 351,
+      "bottomRightY": 608,
+      "content": "दृशं विश्वाय सूर्यं शेषे भैरवमीरयेत् ॥११४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9792456179165311,
+        "minimumContentConfidenceScore": 0.9286895272187263,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 610,
+      "bottomRightX": 376,
+      "bottomRightY": 678,
+      "content": "He should also utter name Bhairava at the end the mantra: \"udyuttamaṁ jātavedasaṁ devaṁ vahanti keṭavaḥ dṛte viśvāya sūryam.\" 114",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9521562079054966,
+        "minimumContentConfidenceScore": 0.7268599303607114,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 679,
+      "bottomRightX": 317,
+      "bottomRightY": 706,
+      "content": "तर्पणादौ प्रयुंजीत तृप्यतां ब्रह्मभैरवः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.909721609453268,
+        "minimumContentConfidenceScore": 0.7926414936011119,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 706,
+      "bottomRightX": 352,
+      "bottomRightY": 733,
+      "content": "आवाहने स्वयं पितृन् भैरवानिति कीर्तयेत् ॥११५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9644935981145185,
+        "minimumContentConfidenceScore": 0.9179318344431566,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 747,
+      "bottomRightX": 379,
+      "bottomRightY": 970,
+      "content": "1. A brāhmaṇa while performing the morning ritual, the prātaḥ sandhyā he says the mantra: \"āpah punantu pṛthivīm\" etc. invoking the water to purify the earth, and with the mantra \"drupadādīva mumucānaḥ śinnaḥ snāto malādīva\" etc. he besprinkles his body. He should utter, it is instructed, the name of Tripurabhairavi after every mantra. The mantra \"idaṁ viṣṇur vicakrame tredhā nidadhe padam\" etc. is to be uttered when he collects a lump of earth. He should now improvise the said mantra as \"idaṁ viṣṇur bhairavaḥ vicakrame.\"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9840505960185534,
+        "minimumContentConfidenceScore": 0.5306395879866446,
+        "blockTypeConfidenceScore": 0.6888011372774209
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 104,
+      "bottomRightX": 723,
+      "bottomRightY": 201,
+      "content": "While offering tarpaṇa (water for satisfaction) he should utter \"let Brahmā—Bhairava be satisfied \"at the beginning, and in invocation of the ancestors he should say \"O ancestors Bhairavas.\" 115",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996317737033747,
+        "minimumContentConfidenceScore": 0.9221050200442973,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 197,
+      "bottomRightX": 667,
+      "bottomRightY": 227,
+      "content": "तृप्यतां भैरवीमातः पितर्भैरव तृप्यताम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909158197030322,
+        "minimumContentConfidenceScore": 0.9833913359847904,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 227,
+      "bottomRightX": 702,
+      "bottomRightY": 254,
+      "content": "आदौ च त्रिपुरापूर्वं तर्पणेऽपि प्रयोजयेत् ॥११६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997089063220602,
+        "minimumContentConfidenceScore": 0.9940094060789039,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 251,
+      "bottomRightX": 726,
+      "bottomRightY": 324,
+      "content": "In offering tarpaṇa he should say \"O mother Tripura-bhairavi, let thou be satisfied\" \"O father Bhairava! let thou be satisfied.\" 116",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975848426642322,
+        "minimumContentConfidenceScore": 0.9749477847340304,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 319,
+      "bottomRightX": 672,
+      "bottomRightY": 346,
+      "content": "ज्योतिष्ठोमाश्वमेधादौ यत्र यं यं प्रपूजयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9691229754105709,
+        "minimumContentConfidenceScore": 0.8726090871321183,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 345,
+      "bottomRightX": 706,
+      "bottomRightY": 374,
+      "content": "तत्र भैरवरूपेण देवीमपि च भैरवीम् ॥११७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9869273479708031,
+        "minimumContentConfidenceScore": 0.944398637723334,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 374,
+      "bottomRightX": 730,
+      "bottomRightY": 475,
+      "content": "In the performance of Jyotiṣṭoma, Aivomedha and other sacrifices, whoever is worshipped there in, the gods should be worshipped as Bhairava and the goddesses as Bhairavi. 117",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918399515233289,
+        "minimumContentConfidenceScore": 0.7915399906808177,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 470,
+      "bottomRightX": 678,
+      "bottomRightY": 498,
+      "content": "मदिरापात्रमालोक्य रक्तवस्त्रां स्त्रियं तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9570365827955483,
+        "minimumContentConfidenceScore": 0.8999520325454312,
+        "blockTypeConfidenceScore": 0.9999834301824576
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 496,
+      "bottomRightX": 712,
+      "bottomRightY": 526,
+      "content": "शिरो नरस्य दृष्ट्वा तु भैरवीं चिन्तयेद् द्विजः ॥११८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870549068473172,
+        "minimumContentConfidenceScore": 0.9491030020792044,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 522,
+      "bottomRightX": 734,
+      "bottomRightY": 590,
+      "content": "If a twice-born one perchance sees a vessel full with liquor or a woman in red garment, or the head of a man, he should meditate upon the goddess Tripurabhairavi. 118",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998848975761545,
+        "minimumContentConfidenceScore": 0.9989043570346796,
+        "blockTypeConfidenceScore": 0.9999929667012066
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 587,
+      "bottomRightX": 681,
+      "bottomRightY": 615,
+      "content": "स्त्रियो दृष्ट्वा ह्यर्थकत्र युवतीः सुमनौहराः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9784267916091866,
+        "minimumContentConfidenceScore": 0.9509379137959827,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 613,
+      "bottomRightX": 715,
+      "bottomRightY": 642,
+      "content": "ताभ्यस्त्रिपुरभैरन्याः¹ प्रीतये वन्दनादिकम्² ॥११९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9782207359033669,
+        "minimumContentConfidenceScore": 0.9282787567401395,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 640,
+      "bottomRightX": 682,
+      "bottomRightY": 668,
+      "content": "दद्याद् भक्त्या तु मनसा चिन्तयन्नथ भैरवीम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9772747383891982,
+        "minimumContentConfidenceScore": 0.9110033117367727,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 663,
+      "bottomRightX": 738,
+      "bottomRightY": 759,
+      "content": "If he comes to see a number of charming young ladies together at a place, he should offer his salutation etc. with devotion to them for the pleasure of Tripurabhairavi while he should think of Tripurabhairavi in the mind. 119-120a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996481051566542,
+        "minimumContentConfidenceScore": 0.8610988544804047,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 753,
+      "bottomRightX": 720,
+      "bottomRightY": 784,
+      "content": "भैरवीं प्रतिगृह्णामि भैरवोऽहं प्रतिगृही ॥१२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9837493159792154,
+        "minimumContentConfidenceScore": 0.9399671008496036,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 782,
+      "bottomRightX": 688,
+      "bottomRightY": 810,
+      "content": "कन्यायां भावयेद् धीमांस्त्रिपुरायाः प्रपूजकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.977621436857832,
+        "minimumContentConfidenceScore": 0.9216621268732337,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 808,
+      "bottomRightX": 722,
+      "bottomRightY": 835,
+      "content": "भैरवाय ददाम्यद्य देवीं त्रिपुरभैरवोम् ॥१२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9687474120492883,
+        "minimumContentConfidenceScore": 0.8822293061979344,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 833,
+      "bottomRightX": 690,
+      "bottomRightY": 865,
+      "content": "इतीरयेत् प्रदाने तु कन्यायास्त्रिपुरां ततः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993343934579873,
+        "minimumContentConfidenceScore": 0.9761077511586802,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 860,
+      "bottomRightX": 744,
+      "bottomRightY": 912,
+      "content": "The wise worshipper of Tripurā should in marrying a maid should think: \"I am Bhairava, the taker, I am taking",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995164538035342,
+        "minimumContentConfidenceScore": 0.9951070331734575,
+        "blockTypeConfidenceScore": 0.9999803308534772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 934,
+      "bottomRightX": 582,
+      "bottomRightY": 956,
+      "content": "1. बाधाः M. 2, चन्दनादिकं V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8645869930534319,
+        "minimumContentConfidenceScore": 0.5178815275773981,
+        "blockTypeConfidenceScore": 0.8211917126876714
+      },
+      "type": "references"
+    }
+  ]
+}

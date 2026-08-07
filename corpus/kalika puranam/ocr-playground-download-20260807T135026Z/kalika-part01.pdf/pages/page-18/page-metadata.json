@@ -1,0 +1,470 @@
+{
+  "index": 17,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1022,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9682026023508508,
+    "minimumPageConfidenceScore": 0.24614388445703922
+  },
+  "blocks": [
+    {
+      "topLeftX": 45,
+      "topLeftY": 61,
+      "bottomRightX": 68,
+      "bottomRightY": 80,
+      "content": "xii",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971151875668045,
+        "minimumContentConfidenceScore": 0.9971151875668045,
+        "blockTypeConfidenceScore": 0.9998453225706377
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 628,
+      "topLeftY": 42,
+      "bottomRightX": 718,
+      "bottomRightY": 62,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967244353917196,
+        "minimumContentConfidenceScore": 0.9967244353917196,
+        "blockTypeConfidenceScore": 0.9999327181074253
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 101,
+      "bottomRightX": 366,
+      "bottomRightY": 150,
+      "content": "Though the Beng. edn. and the Guwahati edn. have 90 chapters the number of verses differ a little.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.983513492463831,
+        "minimumContentConfidenceScore": 0.7053579768937186,
+        "blockTypeConfidenceScore": 0.9997696215271885
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 167,
+      "bottomRightX": 165,
+      "bottomRightY": 189,
+      "content": "Beng. edn. 8340",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998989100883362,
+        "minimumContentConfidenceScore": 0.9998354751331682,
+        "blockTypeConfidenceScore": 0.9976013162490028
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 198,
+      "bottomRightX": 188,
+      "bottomRightY": 219,
+      "content": "Guwahati edn. 8394",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999889389275756,
+        "minimumContentConfidenceScore": 0.9998024669282315,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 231,
+      "bottomRightX": 369,
+      "bottomRightY": 281,
+      "content": "# 7. KĀLIKĀPURĀṆA QUOTED BY THE SMṚTI DIGEST WRITERS",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9797650245211196,
+        "minimumContentConfidenceScore": 0.9058218216883854,
+        "blockTypeConfidenceScore": 0.9229249600210309
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 283,
+      "bottomRightX": 371,
+      "bottomRightY": 444,
+      "content": "A good number of smṛtinibandhakāras beginning with Nānyadeva of Mithila (1097-1133 A.D.) have drawn upon the Kālikā-P. in their treatises. V. Raghavan¹ has discussed this with reference to Bhāratabhāṣya by Nānyadeva and R.C. Hazra² has given a list of digest writers who quote from KP. He also points out that certain quotations stated to be from KP. are not traceable in the printed editions of KP³.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959015840286277,
+        "minimumContentConfidenceScore": 0.8931671688244519,
+        "blockTypeConfidenceScore": 0.9999796156266157
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 485,
+      "bottomRightX": 371,
+      "bottomRightY": 534,
+      "content": "1. V. Raghavan, Kālikā(upa)purāṇa, JOR, Madras 1938. Vol. XII, pp. 331-335.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962180897883219,
+        "minimumContentConfidenceScore": 0.9705879586873668,
+        "blockTypeConfidenceScore": 0.9961285848372975
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 541,
+      "bottomRightX": 371,
+      "bottomRightY": 592,
+      "content": "2. R.C. Hazra, Annals of the BORI, Vol. XXII, parts I-II. 1941, pp. 1-11.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995042646356526,
+        "minimumContentConfidenceScore": 0.9967610045099624,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 602,
+      "bottomRightX": 381,
+      "bottomRightY": 951,
+      "content": "3. Ibid. He states: \"an attempt to trace the quoted verses in the present Kālikā-P. creates grave doubts regarding early origin of this purāṇa by bringing to our notice the facts that not a single of the numerous quotations made in the Nānyadeva's Bhārata-bhāṣya, Lakṣmīdhara's Kṛtya-kalpaṭaru, Aparārka's commentary on Yājñavalkya smṛti (An SS ed.) Vallālasena's Dānasāgara (Ind. Off MS), Hemādri's Caturvargacintāmaṇi, (Bibl. Ind. ed.), Śridatta's Kṛtacāra (Dacca University MS. No. 4339) and Ācārādarśa (Venkt. ed.), Caṇḍeśvara's Kṛtyaratnākara (Dacca University MS. No. 1055C), Madanapāla's Madana-pārijūta (Bibl. Ind. ed.), Madhavācārya's Parāśarabhāṣya (ed. V.S. Islampurkar) and Kālanirṇaya (Bibl. Ind. ed.) and Narasimha Vajpeyin's Nityācāra-pradīpa (Bibl. Ind. ed.) is found in the present Kālikā-P...\"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9887747187064894,
+        "minimumContentConfidenceScore": 0.8253772916179324,
+        "blockTypeConfidenceScore": 0.9713115653067314
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 94,
+      "bottomRightX": 719,
+      "bottomRightY": 135,
+      "content": "The following smṛti digest writers among others quote from the KP.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999737289570151,
+        "minimumContentConfidenceScore": 0.9986156342521034,
+        "blockTypeConfidenceScore": 0.9689794264176949
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 135,
+      "bottomRightX": 680,
+      "bottomRightY": 155,
+      "content": "(1) Nānyadeva in his Bhāratabhāṣya (1097-1133)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999903911632639,
+        "minimumContentConfidenceScore": 0.9995026210160919,
+        "blockTypeConfidenceScore": 0.914635420908372
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 158,
+      "bottomRightX": 691,
+      "bottomRightY": 178,
+      "content": "(2) Lakṣmīdhara in his Kṛtyakalpaṭaru (1104-1155)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9941915501256181,
+        "minimumContentConfidenceScore": 0.965639675764712,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 180,
+      "bottomRightX": 719,
+      "bottomRightY": 217,
+      "content": "(3) Aparārka or Aparāditya in his commentary on Yājñavalkya smṛti (1115-1130).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9926529551716272,
+        "minimumContentConfidenceScore": 0.9408039732611406,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 218,
+      "bottomRightX": 663,
+      "bottomRightY": 238,
+      "content": "(4) Vallālasena in his Dānasāgara (1168-1170)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990317579828764,
+        "minimumContentConfidenceScore": 0.9945808875996832,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 240,
+      "bottomRightX": 695,
+      "bottomRightY": 260,
+      "content": "(5) Hemādri in his Caturvargacintāmaṇi (1260-1272)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996699424859009,
+        "minimumContentConfidenceScore": 0.9985451590851944,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 262,
+      "bottomRightX": 721,
+      "bottomRightY": 308,
+      "content": "(6) Śridatta Upādhyāya in his Samaya-pradīpa and Kṛtyasāra (1275-1310)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.971634580030821,
+        "minimumContentConfidenceScore": 0.8237870882501652,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 310,
+      "bottomRightX": 723,
+      "bottomRightY": 349,
+      "content": "(7) Caṇḍeśvara in his Kṛtyaratnākara and Gṛhastha-ratnākara (1320-60)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9885403235751778,
+        "minimumContentConfidenceScore": 0.9090432871852756,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 351,
+      "bottomRightX": 700,
+      "bottomRightY": 373,
+      "content": "(8) Madanapāla in his Madana-pārijūta (1360-1390)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995057021116548,
+        "minimumContentConfidenceScore": 0.9972192252799507,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 375,
+      "bottomRightX": 724,
+      "bottomRightY": 414,
+      "content": "(9) Madhavācārya in his commentary on Parāśara-smṛti and Kāla-nirṇaya (1334-1377)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9869924499986202,
+        "minimumContentConfidenceScore": 0.907322021529158,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 416,
+      "bottomRightX": 726,
+      "bottomRightY": 462,
+      "content": "(10) Vidyāpati in his Gaṅgavākyāvalī and Durgābhaktī-śaraṅgīṇī (1375-1450)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.954170377425497,
+        "minimumContentConfidenceScore": 0.7719059647938005,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 464,
+      "bottomRightX": 726,
+      "bottomRightY": 502,
+      "content": "(11) Vācaspati Miśra in his Dvaitanirṇya, Kṛtyacintāmaṇi and Śuddhicintāmaṇi (1511-1559)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9663567058603327,
+        "minimumContentConfidenceScore": 0.8288481361708923,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 504,
+      "bottomRightX": 728,
+      "bottomRightY": 525,
+      "content": "(12) Madanasiṃha in his Madanaratnapradīpa (1425-1450)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9707387029413134,
+        "minimumContentConfidenceScore": 0.8325625320057715,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 527,
+      "bottomRightX": 677,
+      "bottomRightY": 546,
+      "content": "(13) Rudradhara in his Śuddhiviveka (1360-1400)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9947145491242239,
+        "minimumContentConfidenceScore": 0.9807943247074605,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 548,
+      "bottomRightX": 726,
+      "bottomRightY": 593,
+      "content": "(14) Alladanātha in his Nirṇayāmṛta (1450, earlier than 1500)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.977361883997177,
+        "minimumContentConfidenceScore": 0.8296790357144552,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 595,
+      "bottomRightX": 688,
+      "bottomRightY": 617,
+      "content": "(15) Śūlapāṇi in his Durgotsava-viveka (1375-1460)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987537440511952,
+        "minimumContentConfidenceScore": 0.9943160543717923,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 619,
+      "bottomRightX": 728,
+      "bottomRightY": 660,
+      "content": "(16) Śrīnātha Ācāryacudāmaṇi in his Durgotsava-viveka vyākhyā (1470-1540)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9840844695526654,
+        "minimumContentConfidenceScore": 0.9483064900250479,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 662,
+      "bottomRightX": 730,
+      "bottomRightY": 702,
+      "content": "(17) Govindānanda in his Kaumudīs (Varṣa-kaumudī) (1500-1540)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9809383863411595,
+        "minimumContentConfidenceScore": 0.8751122538334015,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 704,
+      "bottomRightX": 724,
+      "bottomRightY": 725,
+      "content": "(18) Raghunandana in his Durgā-pūja-tattva (1490-1570)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985329038397815,
+        "minimumContentConfidenceScore": 0.9924250364435759,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 727,
+      "bottomRightX": 689,
+      "bottomRightY": 750,
+      "content": "(19) Kṛṣṇānanda Āgamavāgīṣa in his Tantrasāra;",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9525279409483636,
+        "minimumContentConfidenceScore": 0.8112295906110486,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 752,
+      "bottomRightX": 636,
+      "bottomRightY": 771,
+      "content": "(20) Gadādhara in his Kṛtya-kalpaṭaru;",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957968290419468,
+        "minimumContentConfidenceScore": 0.9834059833491033,
+        "blockTypeConfidenceScore": 0.9999907017622996
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 773,
+      "bottomRightX": 732,
+      "bottomRightY": 818,
+      "content": "(21) Mitramiśra in his Vīramitrodaya, Rājanitiprakāśa (1610-1640)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.97288619700961,
+        "minimumContentConfidenceScore": 0.9219598788834149,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 820,
+      "bottomRightX": 680,
+      "bottomRightY": 842,
+      "content": "(22) Anantabhaṭṭa in his Dānasāgara (1630-70)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961114595084707,
+        "minimumContentConfidenceScore": 0.981311060931434,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 845,
+      "bottomRightX": 734,
+      "bottomRightY": 892,
+      "content": "(23) Kamalākarabhaṭṭa in his Nirṇaya-sindhu; (1st half of the 17th Century)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976086827607165,
+        "minimumContentConfidenceScore": 0.979806468518895,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 893,
+      "bottomRightX": 735,
+      "bottomRightY": 960,
+      "content": "(24) Pitāmbara Siddhāntaāgīṣa (of Kāmārupa) in his Tirtha-kaumudī, Śrāddhakaumadī and other works (1560-1610)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9858241509773019,
+        "minimumContentConfidenceScore": 0.9360304006199228,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "references"
+    }
+  ]
+}

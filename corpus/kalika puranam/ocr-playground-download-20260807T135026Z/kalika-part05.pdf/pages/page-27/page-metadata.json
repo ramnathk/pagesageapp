@@ -1,0 +1,600 @@
+{
+  "index": 26,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9633397076144876,
+    "minimumPageConfidenceScore": 0.173469713403808
+  },
+  "blocks": [
+    {
+      "topLeftX": 15,
+      "topLeftY": 44,
+      "bottomRightX": 48,
+      "bottomRightY": 63,
+      "content": "296",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999198977744738,
+        "minimumContentConfidenceScore": 0.9999198977744738,
+        "blockTypeConfidenceScore": 0.9999997799213883
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 594,
+      "topLeftY": 41,
+      "bottomRightX": 696,
+      "bottomRightY": 61,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971845003013677,
+        "minimumContentConfidenceScore": 0.9971845003013677,
+        "blockTypeConfidenceScore": 0.9999980192979636
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 26,
+      "topLeftY": 86,
+      "bottomRightX": 349,
+      "bottomRightY": 152,
+      "content": "O son of vipra! you are a child how could you know\nBhava, about whom the gods headed by Indra and Brahmā\nknow nothing. 87",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705174636534328,
+        "minimumContentConfidenceScore": 0.5347103144367086,
+        "blockTypeConfidenceScore": 0.9998698403965215
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 152,
+      "bottomRightX": 263,
+      "bottomRightY": 179,
+      "content": "यच्छु तं भवता नीचवदनाद् भाषितं लघु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8023798054066038,
+        "minimumContentConfidenceScore": 0.3405836230228458,
+        "blockTypeConfidenceScore": 0.9935502086079386
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 179,
+      "bottomRightX": 297,
+      "bottomRightY": 203,
+      "content": "इतस्ततस्तु श्रुत्वैव भाषसे त्वं न दृष्टवान् ॥८८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9703642716692735,
+        "minimumContentConfidenceScore": 0.9141964104634972,
+        "blockTypeConfidenceScore": 0.9991587331033115
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 32,
+      "topLeftY": 204,
+      "bottomRightX": 349,
+      "bottomRightY": 247,
+      "content": "You have spoken after hearing the loose talks from the\nlow-characters here and there, in fact; you had not seen him. 88",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934633578062027,
+        "minimumContentConfidenceScore": 0.8561074890484334,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 265,
+      "bottomRightX": 304,
+      "bottomRightY": 293,
+      "content": "तस्मात् त्वतो वरं नाहं वाञ्छये नापि वा पतिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.982427654088755,
+        "minimumContentConfidenceScore": 0.8688410680335297,
+        "blockTypeConfidenceScore": 0.9998855721777559
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 293,
+      "bottomRightX": 301,
+      "bottomRightY": 318,
+      "content": "अन्यद् वद न च त्वतो वाञ्छये हरसंगमम् ॥८९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.98323379520509,
+        "minimumContentConfidenceScore": 0.9301156374282621,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 35,
+      "topLeftY": 319,
+      "bottomRightX": 350,
+      "bottomRightY": 382,
+      "content": "Therefore, neither do I seek a boon from you nor a\nhusband, nor do I desire you to unite me with Hara; Speak\nsomething else. 89",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997471370878503,
+        "minimumContentConfidenceScore": 0.9958627442670397,
+        "blockTypeConfidenceScore": 0.9999793772183819
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 379,
+      "bottomRightX": 282,
+      "bottomRightY": 405,
+      "content": "इत्युक्त्वा गिरिजा विप्रमवलोक्य सखीमुखम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99508184276007,
+        "minimumContentConfidenceScore": 0.9856234974108721,
+        "blockTypeConfidenceScore": 0.9999896288992495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 405,
+      "bottomRightX": 276,
+      "bottomRightY": 430,
+      "content": "इदमाह तदा काली संशयारूढचेतना ॥९०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9614275828606725,
+        "minimumContentConfidenceScore": 0.9334876400713022,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 432,
+      "bottomRightX": 353,
+      "bottomRightY": 474,
+      "content": "Kālī having said this to the vipra looked at the face of\nher friend in a perplexed mood. 90",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9850231395799185,
+        "minimumContentConfidenceScore": 0.7209329689246513,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 475,
+      "bottomRightX": 251,
+      "bottomRightY": 500,
+      "content": "महता चिन्तनेनेह तपसाराधितो हरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9693196274174914,
+        "minimumContentConfidenceScore": 0.8815047602156688,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 500,
+      "bottomRightX": 308,
+      "bottomRightY": 526,
+      "content": "तन्ममात्रे विप्रमुतो निन्दितुं वाक्यमुक्तवान् ॥९१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9171484389243224,
+        "minimumContentConfidenceScore": 0.6986277476768545,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 527,
+      "bottomRightX": 353,
+      "bottomRightY": 568,
+      "content": "I have propitiated Hara in deep meditation; this son of\nvipra had spoken to me condemning Hara. 91",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993123361854358,
+        "minimumContentConfidenceScore": 0.9945915611837032,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 570,
+      "bottomRightX": 271,
+      "bottomRightY": 595,
+      "content": "तदहं चापनेष्यामि स्तुतिवाक्येन ग्राम्प्रतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9425204325023163,
+        "minimumContentConfidenceScore": 0.8457856966596837,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 595,
+      "bottomRightX": 308,
+      "bottomRightY": 621,
+      "content": "महात्मनां च यो निन्दां शृणोति कुस्तेऽथवा ॥९२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9354606682268045,
+        "minimumContentConfidenceScore": 0.7466273707341554,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 621,
+      "bottomRightX": 273,
+      "bottomRightY": 646,
+      "content": "तयोरागः समं पूर्वं मया तातमुखाच्छ्रुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9777861620375128,
+        "minimumContentConfidenceScore": 0.8828892174229954,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 646,
+      "bottomRightX": 283,
+      "bottomRightY": 673,
+      "content": "तस्मात्तदपनेष्येऽहं तन्निषेधय विप्रकम् ॥९३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9717845928453703,
+        "minimumContentConfidenceScore": 0.9127214411500294,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 35,
+      "topLeftY": 673,
+      "bottomRightX": 350,
+      "bottomRightY": 786,
+      "content": "Now I shall get rid of that evil effect by offering prayer\nto Hara, because I have heard in the past from my father\nthat both of them equally share the sin, he who reviles the\ngreat soul and he who listen to it. Therefore, I shall wipe\nout that sin. O my friend! ask the poor vipra to stop it. 91-93",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972902267148389,
+        "minimumContentConfidenceScore": 0.8433970955806122,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 153,
+      "topLeftY": 808,
+      "bottomRightX": 233,
+      "bottomRightY": 831,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8525705604687706,
+        "minimumContentConfidenceScore": 0.5621763015187068,
+        "blockTypeConfidenceScore": 0.7294045347969011
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 834,
+      "bottomRightX": 283,
+      "bottomRightY": 862,
+      "content": "इत्युक्त्वा सा सखीं काली शम्भुसंगतमानसा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9766171161446713,
+        "minimumContentConfidenceScore": 0.878135355457508,
+        "blockTypeConfidenceScore": 0.9995723408345063
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 862,
+      "bottomRightX": 292,
+      "bottomRightY": 890,
+      "content": "आगःसंमार्जनायाशु हरं स्तोतुमुपाक्रमत् ॥९४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9652380541923645,
+        "minimumContentConfidenceScore": 0.9441741892974241,
+        "blockTypeConfidenceScore": 0.9998846187221477
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 33,
+      "topLeftY": 887,
+      "bottomRightX": 137,
+      "bottomRightY": 908,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9533572711761266,
+        "minimumContentConfidenceScore": 0.9078418595142087,
+        "blockTypeConfidenceScore": 0.985398065668335
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 911,
+      "bottomRightX": 350,
+      "bottomRightY": 938,
+      "content": "Kālī, who desires to be united with Hara, having spoken",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999662464522444,
+        "minimumContentConfidenceScore": 0.9967031024925339,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 388,
+      "topLeftY": 88,
+      "bottomRightX": 701,
+      "bottomRightY": 132,
+      "content": "thus to her friend with a view to wiping out the sin started\npraying Hara. 94",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999248125388194,
+        "minimumContentConfidenceScore": 0.999678997887192,
+        "blockTypeConfidenceScore": 0.99998354938796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 133,
+      "bottomRightX": 601,
+      "bottomRightY": 156,
+      "content": "नमः शिवाय शान्ताय कारणत्रयहेतवे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862886143506975,
+        "minimumContentConfidenceScore": 0.9360751515035289,
+        "blockTypeConfidenceScore": 0.9999825957461574
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 158,
+      "bottomRightX": 645,
+      "bottomRightY": 183,
+      "content": "निवेदयामि चात्मानं त्वं गतिः परमेश्वर ॥९५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891349483025603,
+        "minimumContentConfidenceScore": 0.9724568458129332,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 389,
+      "topLeftY": 187,
+      "bottomRightX": 447,
+      "bottomRightY": 204,
+      "content": "Kālī said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986643378178733,
+        "minimumContentConfidenceScore": 0.997167645304816,
+        "blockTypeConfidenceScore": 0.9982081629871308
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 388,
+      "topLeftY": 206,
+      "bottomRightX": 701,
+      "bottomRightY": 274,
+      "content": "I salute Śiva, the self-controlled, the cause of the three\ncauses, O great Lord! thou art the supreme resort, I surrender\nmyself to thee. 95",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984835176320476,
+        "minimumContentConfidenceScore": 0.9718166687802869,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 270,
+      "bottomRightX": 581,
+      "bottomRightY": 295,
+      "content": "विज्ञानसौभाग्यसुहृद्गताय ते",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9724338216482729,
+        "minimumContentConfidenceScore": 0.946613509381345,
+        "blockTypeConfidenceScore": 0.999763425546277
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 295,
+      "bottomRightX": 606,
+      "bottomRightY": 320,
+      "content": "प्रपञ्चहीनाय हिरण्यवाहवे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956380054286128,
+        "minimumContentConfidenceScore": 0.9900156662975211,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 322,
+      "bottomRightX": 585,
+      "bottomRightY": 346,
+      "content": "नमोऽस्तु नारायण पद्मसम्भव",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9600625037330156,
+        "minimumContentConfidenceScore": 0.8814998441138757,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 474,
+      "topLeftY": 346,
+      "bottomRightX": 642,
+      "bottomRightY": 371,
+      "content": "प्रधानबीजाय जगद्विताय ते ॥९६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.927055469413522,
+        "minimumContentConfidenceScore": 0.7753284610550047,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 388,
+      "topLeftY": 379,
+      "bottomRightX": 701,
+      "bottomRightY": 535,
+      "content": "I offer my salute to you, who reside in the good heart\n(of ascetics) in the form of consciousness and fortune, Who\nare without manifestation, and with golden arms. Thou art\nborn from the lotus in the form of Nārāyaṇa (or, thou art\nNārāyaṇa born from the lotus), thou art the cause of\nPradhāna (the force primordial) and the benefactor to the\nworld, I salute Thee. 96",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996398206794425,
+        "minimumContentConfidenceScore": 0.9897164894330449,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 536,
+      "bottomRightX": 586,
+      "bottomRightY": 562,
+      "content": "इति स्तुवन्तीं पुनरेव स द्विज-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964580181709684,
+        "minimumContentConfidenceScore": 0.9938108333682866,
+        "blockTypeConfidenceScore": 0.9999469546810004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 562,
+      "bottomRightX": 628,
+      "bottomRightY": 587,
+      "content": "स्तदा वचः किंचिदुदीरितुं पुनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.990372918993244,
+        "minimumContentConfidenceScore": 0.9580314643156653,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 587,
+      "bottomRightX": 592,
+      "bottomRightY": 612,
+      "content": "समीक्ष्य कालीमकरोत् सयलकं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9258007135777118,
+        "minimumContentConfidenceScore": 0.8432286281317609,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 613,
+      "bottomRightX": 672,
+      "bottomRightY": 640,
+      "content": "बुद्ध्वा समाचष्ट सखीं गिरेः सुता ॥९७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9733901219033297,
+        "minimumContentConfidenceScore": 0.9220854915438583,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 640,
+      "bottomRightX": 583,
+      "bottomRightY": 666,
+      "content": "अयं द्विजः किंचन वक्तुमिच्छ-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.914157628469837,
+        "minimumContentConfidenceScore": 0.6689871857926302,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 666,
+      "bottomRightX": 612,
+      "bottomRightY": 691,
+      "content": "त्युग्रं हरं चापि न संविदानः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.965862996980813,
+        "minimumContentConfidenceScore": 0.8260390084656628,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 691,
+      "bottomRightX": 571,
+      "bottomRightY": 715,
+      "content": "निन्दन्नहि प्राणहरीं हरस्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9036892520882697,
+        "minimumContentConfidenceScore": 0.8204263201465627,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 715,
+      "bottomRightX": 641,
+      "bottomRightY": 740,
+      "content": "निन्दामहं श्रोतुमिह क्षमामि ॥९८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9867077029313194,
+        "minimumContentConfidenceScore": 0.9609682143096889,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 385,
+      "topLeftY": 748,
+      "bottomRightX": 486,
+      "bottomRightY": 769,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999166210863941,
+        "minimumContentConfidenceScore": 0.9998553008697935,
+        "blockTypeConfidenceScore": 0.9994934979734932
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 383,
+      "topLeftY": 770,
+      "bottomRightX": 701,
+      "bottomRightY": 928,
+      "content": "While Kālī was thus praying (Hara) the brāhmaṇa youth\nmade a visible effort as if to speak something more to Kālī.\nThe daughter of the mountain having realised this told her\nfriend: \"This twice-born youth, who without knowing Hara\nseems to be eager to speak something terrible about him.\nI am unable to hear any more reviling words about Hara,\nwhich are killing my soul. 97-98",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987555754283934,
+        "minimumContentConfidenceScore": 0.9668105221999764,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    }
+  ]
+}

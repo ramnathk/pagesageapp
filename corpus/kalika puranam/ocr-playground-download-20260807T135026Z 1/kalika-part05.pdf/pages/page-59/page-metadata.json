@@ -1,0 +1,704 @@
+{
+  "index": 58,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9639253980355736,
+    "minimumPageConfidenceScore": 0.23446865358292981
+  },
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 42,
+      "bottomRightX": 70,
+      "bottomRightY": 60,
+      "content": "328",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999425444247136,
+        "minimumContentConfidenceScore": 0.9999425444247136,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 617,
+      "topLeftY": 43,
+      "bottomRightX": 717,
+      "bottomRightY": 65,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997338303593101,
+        "minimumContentConfidenceScore": 0.997338303593101,
+        "blockTypeConfidenceScore": 0.9999996698821269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 92,
+      "bottomRightX": 309,
+      "bottomRightY": 118,
+      "content": "यस्य तुल्यो नृपो न भूमौ न भूतो न भविष्यति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9079579556590417,
+        "minimumContentConfidenceScore": 0.618207066560244,
+        "blockTypeConfidenceScore": 0.999837067447481
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 118,
+      "bottomRightX": 323,
+      "bottomRightY": 144,
+      "content": "स पुत्रहीनो राजाभूत् पौष्यो नृपतिसत्तमः ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9765673165900298,
+        "minimumContentConfidenceScore": 0.9530763892890863,
+        "blockTypeConfidenceScore": 0.9999345583805643
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 143,
+      "bottomRightX": 365,
+      "bottomRightY": 182,
+      "content": "There was none in the past nor there shall be one in future equal to him; that test king Pausya had no son. 27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9664219547134006,
+        "minimumContentConfidenceScore": 0.6639154931980655,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 182,
+      "bottomRightX": 295,
+      "bottomRightY": 207,
+      "content": "शेषे वयसि संप्राप्ते भार्याभिस्तिसृभिः सह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.914200415183322,
+        "minimumContentConfidenceScore": 0.6662889912198929,
+        "blockTypeConfidenceScore": 0.9999458819130859
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 207,
+      "bottomRightX": 323,
+      "bottomRightY": 234,
+      "content": "पौष्यः परमया भक्त्या ब्रह्माणं पर्यतोषयत् ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9493027374795392,
+        "minimumContentConfidenceScore": 0.8168262758630475,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 234,
+      "bottomRightX": 364,
+      "bottomRightY": 271,
+      "content": "When Pausya was advanced in age, he with his three wives propitiated Brahmā with great devotion. 28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999718318011099,
+        "minimumContentConfidenceScore": 0.9980130415691597,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 275,
+      "bottomRightX": 239,
+      "bottomRightY": 297,
+      "content": "# ब्रह्मोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7638564858545622,
+        "minimumContentConfidenceScore": 0.5312087925850724,
+        "blockTypeConfidenceScore": 0.8514797331834706
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 300,
+      "bottomRightX": 294,
+      "bottomRightY": 325,
+      "content": "तस्य प्रसन्नो भगवान् ब्रह्मा लोकपितामहः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951541113290565,
+        "minimumContentConfidenceScore": 0.9853058478016133,
+        "blockTypeConfidenceScore": 0.9999727018181879
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 325,
+      "bottomRightX": 320,
+      "bottomRightY": 349,
+      "content": "तमुवाच च राजानं किमिच्छसि वदस्व मे ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9826837078986708,
+        "minimumContentConfidenceScore": 0.9592888400401164,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 350,
+      "bottomRightX": 133,
+      "bottomRightY": 367,
+      "content": "Brahmā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8430776460160767,
+        "minimumContentConfidenceScore": 0.531044711134789,
+        "blockTypeConfidenceScore": 0.7761322381951896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 372,
+      "bottomRightX": 363,
+      "bottomRightY": 425,
+      "content": "Brahmā, the progenitor of all the world having being pleased to him, said thus: \"O king! tell me, what is your desire? 29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945321978257777,
+        "minimumContentConfidenceScore": 0.951817018095309,
+        "blockTypeConfidenceScore": 0.9999884368330701
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 429,
+      "bottomRightX": 301,
+      "bottomRightY": 453,
+      "content": "प्रसन्नोऽस्मि नृपश्रेष्ठ प्रदास्यानि यथेप्सितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8978320632879726,
+        "minimumContentConfidenceScore": 0.7021573392552968,
+        "blockTypeConfidenceScore": 0.999991059383269
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 453,
+      "bottomRightX": 330,
+      "bottomRightY": 475,
+      "content": "यदिष्टं तव जायानां तद्वदिष्यसि साम्प्रतम् ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9186461813574379,
+        "minimumContentConfidenceScore": 0.7958094896372774,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 477,
+      "bottomRightX": 364,
+      "bottomRightY": 529,
+      "content": "O best of the kings! I am graciously disposed off towards you; tell me, what is your desire, and also of your wives, I shall grant you all.\" 30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973624706978697,
+        "minimumContentConfidenceScore": 0.9396635861059406,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 185,
+      "topLeftY": 531,
+      "bottomRightX": 241,
+      "bottomRightY": 551,
+      "content": "# पौष्य उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997866665782246,
+        "minimumContentConfidenceScore": 0.9938108507382845,
+        "blockTypeConfidenceScore": 0.9986056485346647
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 553,
+      "bottomRightX": 292,
+      "bottomRightY": 579,
+      "content": "हिरण्यगर्भपुत्रोऽहं पुत्रार्थी त्वामुपास्महे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9427614011088198,
+        "minimumContentConfidenceScore": 0.823404133048762,
+        "blockTypeConfidenceScore": 0.9999524377560001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 578,
+      "bottomRightX": 319,
+      "bottomRightY": 602,
+      "content": "त्वयि प्रसन्ने पुत्रो मे मृयाल्लक्षणसंयुतः ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.97673819093615,
+        "minimumContentConfidenceScore": 0.891969893920554,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 602,
+      "bottomRightX": 126,
+      "bottomRightY": 620,
+      "content": "Pausya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9840583827263418,
+        "minimumContentConfidenceScore": 0.9625491335165904,
+        "blockTypeConfidenceScore": 0.9994358624555929
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 624,
+      "bottomRightX": 361,
+      "bottomRightY": 694,
+      "content": "O Hiranyagarbha (Brahmā)! I am sonless, with a view to having a son I have propitiated you. Yourself having been favourably disposed off to me, let a son, endowed with all auspicious signs, be born to me. 31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994369310296773,
+        "minimumContentConfidenceScore": 0.8030945724051702,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 696,
+      "bottomRightX": 290,
+      "bottomRightY": 720,
+      "content": "एतदर्थं सभायोऽहं भक्त्या त्वां समुपस्थितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.96466118384276,
+        "minimumContentConfidenceScore": 0.846214985754221,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 720,
+      "bottomRightX": 317,
+      "bottomRightY": 742,
+      "content": "यथा मे जायते पुत्रस्तथा कुरु जगत्पते ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.984948956270802,
+        "minimumContentConfidenceScore": 0.9232530382458338,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 743,
+      "bottomRightX": 359,
+      "bottomRightY": 796,
+      "content": "With this end in view, I with my wives have reached you; O lord of the world! please take such steps so that I may have a son. 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998848535245648,
+        "minimumContentConfidenceScore": 0.999134217886636,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 797,
+      "bottomRightX": 289,
+      "bottomRightY": 823,
+      "content": "पुन्ताम्नो नरकात् पुत्रस्त्रायते पितरं प्रसूम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.942328212611648,
+        "minimumContentConfidenceScore": 0.7892278254253049,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 823,
+      "bottomRightX": 316,
+      "bottomRightY": 848,
+      "content": "अतस्तस्माद् भयं ब्रह्मं स्त्वं नाशयितेमर्हसि ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9568688585544817,
+        "minimumContentConfidenceScore": 0.8133776522337355,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 849,
+      "bottomRightX": 359,
+      "bottomRightY": 905,
+      "content": "\"A son saves the father, the progenitor, from the hell called puñ. Therefore, O Brahman! you may remove that horror from us (by granting a son).\" 33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963326869855138,
+        "minimumContentConfidenceScore": 0.9043872448111644,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 912,
+      "bottomRightX": 149,
+      "bottomRightY": 935,
+      "content": "1. हिरण्यगर्भपुत्रोऽहं V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964628984071604,
+        "minimumContentConfidenceScore": 0.9909408681521615,
+        "blockTypeConfidenceScore": 0.6357528376603202
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 547,
+      "topLeftY": 84,
+      "bottomRightX": 592,
+      "bottomRightY": 107,
+      "content": "# ब्रह्मोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996046865744355,
+        "minimumContentConfidenceScore": 0.9992903742048809,
+        "blockTypeConfidenceScore": 0.9995518547755045
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 110,
+      "bottomRightX": 650,
+      "bottomRightY": 135,
+      "content": "शृणु पौष्य यथा भावी पुत्रस्तव कुलोद्गहः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9369905193527341,
+        "minimumContentConfidenceScore": 0.7737093759035729,
+        "blockTypeConfidenceScore": 0.9998988015563536
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 136,
+      "bottomRightX": 677,
+      "bottomRightY": 159,
+      "content": "तदहं ते वदाम्यद्य भार्याभिस्तत् समाचार ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9814932665852223,
+        "minimumContentConfidenceScore": 0.9327559965429199,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 161,
+      "bottomRightX": 483,
+      "bottomRightY": 179,
+      "content": "Brahmā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967126712376801,
+        "minimumContentConfidenceScore": 0.9902552865422484,
+        "blockTypeConfidenceScore": 0.9994974279171848
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 183,
+      "bottomRightX": 721,
+      "bottomRightY": 245,
+      "content": "O Pausya! listen to me, a son will be born to you, who shall raise your dynasty up; practice what I am telling, with your wives, for that purpose. 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999374489978526,
+        "minimumContentConfidenceScore": 0.9994870672692076,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 247,
+      "bottomRightX": 649,
+      "bottomRightY": 272,
+      "content": "इदं फलं गृहाण त्वं मया दत्तं नृपोत्तम ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9702241263956782,
+        "minimumContentConfidenceScore": 0.8673533881040889,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 273,
+      "bottomRightX": 677,
+      "bottomRightY": 297,
+      "content": "अजीर्णं वहुले काले प्राप्तेऽपि सुरसं सदा ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9247677977838992,
+        "minimumContentConfidenceScore": 0.6682898876438981,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 299,
+      "bottomRightX": 718,
+      "bottomRightY": 363,
+      "content": "O superior most of the kings! take this fruit, given by me; this fruit shall not rot even for a long time and remain always savoury. 35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996401422016229,
+        "minimumContentConfidenceScore": 0.9922072199726181,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 366,
+      "bottomRightX": 643,
+      "bottomRightY": 390,
+      "content": "फलमेतत् समादाय तावत् संवत्सरत्रयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9628747163783171,
+        "minimumContentConfidenceScore": 0.8788136044107019,
+        "blockTypeConfidenceScore": 0.9999812844913009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 391,
+      "bottomRightX": 677,
+      "bottomRightY": 417,
+      "content": "आराध्य महादेवं स प्रसन्नो भविष्यति ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9651624276504506,
+        "minimumContentConfidenceScore": 0.856749809123211,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 418,
+      "bottomRightX": 718,
+      "bottomRightY": 462,
+      "content": "After taking this fruit propitiate Mahādeva for three years then he shall be favourably disposed off to you. 36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994840570734689,
+        "minimumContentConfidenceScore": 0.9917529881938244,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 463,
+      "bottomRightX": 649,
+      "bottomRightY": 487,
+      "content": "यथा सम्भाषते भर्गः फलमेतत् तथा भवान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.973617452542954,
+        "minimumContentConfidenceScore": 0.835167977558281,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 487,
+      "bottomRightX": 683,
+      "bottomRightY": 512,
+      "content": "करिष्यति फलं राजन् भार्याभिस्तिसृभिः सह ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991007669844333,
+        "minimumContentConfidenceScore": 0.9980942364978084,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 513,
+      "bottomRightX": 719,
+      "bottomRightY": 554,
+      "content": "Whatever Bharga (Hara) says to do with the fruit you and your wives should do that. 37",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986867434520053,
+        "minimumContentConfidenceScore": 0.9833101417617087,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 556,
+      "bottomRightX": 647,
+      "bottomRightY": 582,
+      "content": "ततस्ते लक्षणोपेतस्तनयः कुलवर्धनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9911855513906781,
+        "minimumContentConfidenceScore": 0.9709694908057905,
+        "blockTypeConfidenceScore": 0.9999854566779314
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 583,
+      "bottomRightX": 677,
+      "bottomRightY": 609,
+      "content": "भविष्यति स्वयं शास्ता चक्रवर्ती वसुन्धराम् ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9889745118703656,
+        "minimumContentConfidenceScore": 0.9666799602096273,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 610,
+      "bottomRightX": 718,
+      "bottomRightY": 672,
+      "content": "Thereafter a son, endowed with all the auspicious signs, shall be born to you, who will raise your dynasty and run their rule over the earth. 38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999746005794635,
+        "minimumContentConfidenceScore": 0.9997861954078194,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 537,
+      "topLeftY": 674,
+      "bottomRightX": 598,
+      "bottomRightY": 695,
+      "content": "# पौष्य उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8386753598907677,
+        "minimumContentConfidenceScore": 0.5162677843853167,
+        "blockTypeConfidenceScore": 0.9999113161575117
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 700,
+      "bottomRightX": 647,
+      "bottomRightY": 725,
+      "content": "इत्युक्त्वा प्रययौ ब्रह्मा राजापि सह भीरुभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9907224011748695,
+        "minimumContentConfidenceScore": 0.9698128523098625,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 726,
+      "bottomRightX": 675,
+      "bottomRightY": 754,
+      "content": "हरं यष्टुं समारेभे भक्त्या परमया युतः ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9876168735694574,
+        "minimumContentConfidenceScore": 0.9529822882049828,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 751,
+      "bottomRightX": 471,
+      "bottomRightY": 768,
+      "content": "Aurva said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984514801972374,
+        "minimumContentConfidenceScore": 0.9973128717578188,
+        "blockTypeConfidenceScore": 0.9999589936855495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 774,
+      "bottomRightX": 718,
+      "bottomRightY": 828,
+      "content": "Brahmā having said thus went away, the king also in the company of his three wives started propitiating Hara with utmost devotion. 39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999210032050297,
+        "minimumContentConfidenceScore": 0.999479581268274,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 834,
+      "bottomRightX": 647,
+      "bottomRightY": 860,
+      "content": "निराशीः संयताहारः कदाचित् फलभोजनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9749086973419026,
+        "minimumContentConfidenceScore": 0.8895715745636784,
+        "blockTypeConfidenceScore": 0.9999761587100603
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 861,
+      "bottomRightX": 677,
+      "bottomRightY": 888,
+      "content": "दृषद्वतीनदीतीरे फलं संस्थाप्य चाप्रतः ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8755672660003022,
+        "minimumContentConfidenceScore": 0.5715870044737736,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 897,
+      "bottomRightX": 592,
+      "bottomRightY": 922,
+      "content": "1. सुरसंसदि M. 2. यावत् V. 3. ह्यम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9409296802102397,
+        "minimumContentConfidenceScore": 0.7143525835436657,
+        "blockTypeConfidenceScore": 0.9990563960276412
+      },
+      "type": "references"
+    }
+  ]
+}

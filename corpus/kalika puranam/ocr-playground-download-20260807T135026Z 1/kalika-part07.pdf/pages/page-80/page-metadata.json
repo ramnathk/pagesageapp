@@ -1,0 +1,522 @@
+{
+  "index": 79,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 743
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9576744456598203,
+    "minimumPageConfidenceScore": 0.1517107005356862
+  },
+  "blocks": [
+    {
+      "topLeftX": 21,
+      "topLeftY": 54,
+      "bottomRightX": 54,
+      "bottomRightY": 74,
+      "content": "534",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999306250083795,
+        "minimumContentConfidenceScore": 0.9999306250083795,
+        "blockTypeConfidenceScore": 0.9999997799213883
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 608,
+      "topLeftY": 50,
+      "bottomRightX": 707,
+      "bottomRightY": 72,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960922353255175,
+        "minimumContentConfidenceScore": 0.9960922353255175,
+        "blockTypeConfidenceScore": 0.9999742518435872
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 103,
+      "bottomRightX": 295,
+      "bottomRightY": 129,
+      "content": "अरालः मह सूत्रेण श्रीवासः पट्टवासकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8082769171832705,
+        "minimumContentConfidenceScore": 0.6177904940238826,
+        "blockTypeConfidenceScore": 0.9873935182190959
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 130,
+      "bottomRightX": 335,
+      "bottomRightY": 157,
+      "content": "कर्पूरः श्रीकरश्चैव परागः श्रीहरामलो॥१४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9675376256524141,
+        "minimumContentConfidenceScore": 0.9446126665117054,
+        "blockTypeConfidenceScore": 0.999963523288439
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 160,
+      "bottomRightX": 297,
+      "bottomRightY": 185,
+      "content": "सर्वो षधीप जातीच वराहश्चूर्ण उत्कलः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7987260436102194,
+        "minimumContentConfidenceScore": 0.4186563039065547,
+        "blockTypeConfidenceScore": 0.9999927282861518
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 187,
+      "bottomRightX": 335,
+      "bottomRightY": 214,
+      "content": "जातीकोषस्य चूर्णं च गन्धः कस्तूरिका तथा॥१४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9769870539197333,
+        "minimumContentConfidenceScore": 0.9245178530635434,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 219,
+      "bottomRightX": 297,
+      "bottomRightY": 246,
+      "content": "क्षोदे वृत्ते च गदिताः धूपा एते उदाहृताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9126689448119495,
+        "minimumContentConfidenceScore": 0.649820765610582,
+        "blockTypeConfidenceScore": 0.9998771103264718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 41,
+      "topLeftY": 246,
+      "bottomRightX": 370,
+      "bottomRightY": 457,
+      "content": "The dust of arāla (the resin of the plant Shorea Robusta) with thread, śrīvāsa (the resin of Pinus Longifolia), pattavasaka (a species of pot herb), karpūra (camphor), śrikara (red lotus) śrīhara, amala (the tree Embiika Officinalis) sarvausadhi (a group of ten different herbs), jāti (Jasminum grandi Flouram), varāhacūrṇa (the dust of a species of Cyperus) utkala the dust of the core jāti flowers, the sandal paste and the musk (of the musk deer) when made into a round shaped after these were grinded into dust are also called incense (dhūpa). 140-142a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838286039889201,
+        "minimumContentConfidenceScore": 0.6481558587657426,
+        "blockTypeConfidenceScore": 0.9997095713444885
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 460,
+      "bottomRightX": 340,
+      "bottomRightY": 488,
+      "content": "यक्षधूपो वृक्षधूपः श्रीपिष्टोऽगुरु क्षसेरः॥१४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9546161026256628,
+        "minimumContentConfidenceScore": 0.8882984250845603,
+        "blockTypeConfidenceScore": 0.9998474353900711
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 488,
+      "bottomRightX": 303,
+      "bottomRightY": 512,
+      "content": "पत्रिवाहः पिण्डधूपः सुगोलः कण्ठ एव चः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9585645612480388,
+        "minimumContentConfidenceScore": 0.8233320769141815,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 513,
+      "bottomRightX": 340,
+      "bottomRightY": 539,
+      "content": "बन्धोन्मयोगा निर्यासा धूपा एते प्रकीर्तिताः॥१४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8812335032143143,
+        "minimumContentConfidenceScore": 0.5526624021443197,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 540,
+      "bottomRightX": 373,
+      "bottomRightY": 629,
+      "content": "Yakṣadhūpa, vṛkṣadhūpa, śrīpiṣṭa, aguru, jharjhara, patrī-vāha, piṇḍadhūpa sugola, kaṇṭha which are prepared by mixing the juice of different varieties; these are called incense (dhūpa). 142b-143",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.975823038112502,
+        "minimumContentConfidenceScore": 0.7343501833859749,
+        "blockTypeConfidenceScore": 0.9999811652878874
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 631,
+      "bottomRightX": 303,
+      "bottomRightY": 657,
+      "content": "एतैविधूपयेद् देवान् धर्मिभिः कृष्णवर्त्मना।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8723743270207815,
+        "minimumContentConfidenceScore": 0.7965478364560951,
+        "blockTypeConfidenceScore": 0.9999846222381212
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 658,
+      "bottomRightX": 340,
+      "bottomRightY": 684,
+      "content": "येषां धूपोद्भवध्राणैस्तुष्टि गच्छन्ति जन्तवः॥१४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9237901620607476,
+        "minimumContentConfidenceScore": 0.7020845534370658,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 688,
+      "bottomRightX": 374,
+      "bottomRightY": 756,
+      "content": "Deities are to be worshipped by the scented smoke of these dhūpas caused by the fire; all living beings are satisfied when they inhale the smoke of these. 144",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997066101217085,
+        "minimumContentConfidenceScore": 0.9943555866778112,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 758,
+      "bottomRightX": 303,
+      "bottomRightY": 784,
+      "content": "निर्यासश्च परागश्च काष्ठं गन्धं तथैव च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9797886401576957,
+        "minimumContentConfidenceScore": 0.9045245724190503,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 788,
+      "bottomRightX": 343,
+      "bottomRightY": 816,
+      "content": "कृत्रिमश्चेति पञ्चते धूपाः प्रीतिकराः पराः॥१४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.89516112961804,
+        "minimumContentConfidenceScore": 0.7220357548433464,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 817,
+      "bottomRightX": 380,
+      "bottomRightY": 912,
+      "content": "The extract in the form of juice, the dusts (of the above stated things), the wood, the paste, and the mixture (of some)—these are the five forms of dhūpa, which please deities excessively. 145",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937507512749622,
+        "minimumContentConfidenceScore": 0.8742166837103983,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 92,
+      "bottomRightX": 636,
+      "bottomRightY": 117,
+      "content": "न यक्षधूपं वितरेन्माधवाय कदाचन।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9596474851076119,
+        "minimumContentConfidenceScore": 0.8489392935495941,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 118,
+      "bottomRightX": 672,
+      "bottomRightY": 144,
+      "content": "न रक्तं विदुषं मह्यं सुरथं कदिलं तथा॥१४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8751491621616873,
+        "minimumContentConfidenceScore": 0.7527406010328973,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 145,
+      "bottomRightX": 637,
+      "bottomRightY": 170,
+      "content": "यक्षधूपः पुत्रिवाहः पिण्डधूपः सुगोलकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998874866614948,
+        "minimumContentConfidenceScore": 0.9970374662831942,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 171,
+      "bottomRightX": 676,
+      "bottomRightY": 196,
+      "content": "कृष्णागुरुः सकर्पूरो महामायाप्रियः स्मृतः॥१४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8889251407484252,
+        "minimumContentConfidenceScore": 0.7941912725941637,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 196,
+      "bottomRightX": 709,
+      "bottomRightY": 308,
+      "content": "Never a yakṣadhūpa should be offered to Mādhava; rakta and vidruma should on no occasion be offered to me; so also suratha and kadrila, yakṣadhūpa, putrivāka, piṇḍadhūpa, sugolaka (round shaped paste?), kṛṣṇāguru and karpūra (camphor)—these are favourite of Mahāmāyā. 146-147",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9877697525399883,
+        "minimumContentConfidenceScore": 0.8400642283579333,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 309,
+      "bottomRightX": 640,
+      "bottomRightY": 334,
+      "content": "वृक्षधूपेन वा देवीं महामायां प्रपूजयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9802888054970902,
+        "minimumContentConfidenceScore": 0.9336970643443564,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 334,
+      "bottomRightX": 684,
+      "bottomRightY": 359,
+      "content": "मेदोमज्जासमायुक्तान् न धूपान् विनियोजयेत्॥१४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9762146736972878,
+        "minimumContentConfidenceScore": 0.9556201811359517,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 363,
+      "bottomRightX": 711,
+      "bottomRightY": 434,
+      "content": "The goddess Mahāmāyā may also be worshipped by offering vṛkṣadhūpa; incense mixed with fat and marrow must not be offered to the goddess. 148",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995854367031752,
+        "minimumContentConfidenceScore": 0.9941084290752089,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 435,
+      "bottomRightX": 653,
+      "bottomRightY": 460,
+      "content": "परकीयांस्तथाघ्रातांस्तेऽपि कृत्याभिमदितान्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9383825145986452,
+        "minimumContentConfidenceScore": 0.9376003048951688,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 461,
+      "bottomRightX": 681,
+      "bottomRightY": 488,
+      "content": "पुष्पं धूपं च गन्धं च उपचारांस्तथापरान्॥१४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945277555735735,
+        "minimumContentConfidenceScore": 0.9867314225789038,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 488,
+      "bottomRightX": 645,
+      "bottomRightY": 512,
+      "content": "घ्रात्वा निवेश्य देवेभ्यो नरो नरकमाप्नुयात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9011130780179428,
+        "minimumContentConfidenceScore": 0.6909660352702942,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 516,
+      "bottomRightX": 715,
+      "bottomRightY": 609,
+      "content": "The incense which belongs to others, or which was smelled and rubbed before, should not be presented. If a person offers flowers dhūpa, perfumery, and other items to deities after they were smelled by him, he goes to the hell. 149-150a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999019601912883,
+        "minimumContentConfidenceScore": 0.9990257459786455,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 610,
+      "bottomRightX": 684,
+      "bottomRightY": 637,
+      "content": "न भूमौ वितरेद् धूपं नासने न घटे तथा॥१५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993585552582814,
+        "minimumContentConfidenceScore": 0.9743630881220862,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 637,
+      "bottomRightX": 647,
+      "bottomRightY": 664,
+      "content": "यथातथाघारगतं कृत्वा तद् विनिवेशयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9518850287049737,
+        "minimumContentConfidenceScore": 0.8897524052445446,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 668,
+      "bottomRightX": 717,
+      "bottomRightY": 737,
+      "content": "Dhūpa (incense) should not be placed on the ground, neither on the seat, nor on a pot; it should be presented by putting it on some container. 150b-151a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997874188924584,
+        "minimumContentConfidenceScore": 0.9953737698262226,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 737,
+      "bottomRightX": 685,
+      "bottomRightY": 764,
+      "content": "रक्तविद्वमशालो च सुरथः सुरलस्तथा॥१५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9207786651857066,
+        "minimumContentConfidenceScore": 0.7425647016575272,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 765,
+      "bottomRightX": 653,
+      "bottomRightY": 790,
+      "content": "सन्तानको नमेरुश्च कालागुरुसमन्वितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9282198684875911,
+        "minimumContentConfidenceScore": 0.8660232124600175,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 791,
+      "bottomRightX": 686,
+      "bottomRightY": 818,
+      "content": "जातीकोषाक्षसंयुक्तो धूपः कामेश्वरीप्रियः॥१५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9434758850128876,
+        "minimumContentConfidenceScore": 0.8977712113272447,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 822,
+      "bottomRightX": 718,
+      "bottomRightY": 895,
+      "content": "Rakta-vidruma, śāla, suratha, surala, santānaka, nameru, kālāguru, jātikoṣa and akṣa—these are the favourite dhūpas of the goddess Kāmeśvari. 151b-152",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9719343689536647,
+        "minimumContentConfidenceScore": 0.8517244122166325,
+        "blockTypeConfidenceScore": 0.9999760395072578
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 917,
+      "bottomRightX": 557,
+      "bottomRightY": 939,
+      "content": "1. सारथः M. 2. सकलस्तथा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956100150965609,
+        "minimumContentConfidenceScore": 0.9775320165173189,
+        "blockTypeConfidenceScore": 0.47887705910299994
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 41,
+      "topLeftY": 941,
+      "bottomRightX": 109,
+      "bottomRightY": 963,
+      "content": "1. जातीव V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9556446152438817,
+        "minimumContentConfidenceScore": 0.869474905669708,
+        "blockTypeConfidenceScore": 0.7237590479593529
+      },
+      "type": "footer"
+    }
+  ]
+}

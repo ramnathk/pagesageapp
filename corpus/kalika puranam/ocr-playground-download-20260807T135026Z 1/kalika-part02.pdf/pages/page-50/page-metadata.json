@@ -1,0 +1,613 @@
+{
+  "index": 49,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 786
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9655903466282272,
+    "minimumPageConfidenceScore": 0.21185063529055415
+  },
+  "blocks": [
+    {
+      "topLeftX": 61,
+      "topLeftY": 49,
+      "bottomRightX": 170,
+      "bottomRightY": 72,
+      "content": "Chapter Seven",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999946952170297,
+        "minimumContentConfidenceScore": 0.999993205116773,
+        "blockTypeConfidenceScore": 0.9997045725606859
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 713,
+      "topLeftY": 61,
+      "bottomRightX": 734,
+      "bottomRightY": 81,
+      "content": "35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999825957461574,
+        "minimumContentConfidenceScore": 0.9999825957461574,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 109,
+      "bottomRightX": 268,
+      "bottomRightY": 133,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9534734462019019,
+        "minimumContentConfidenceScore": 0.8933094388302324,
+        "blockTypeConfidenceScore": 0.9042348070046585
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 134,
+      "bottomRightX": 307,
+      "bottomRightY": 160,
+      "content": "तथाव्रवीद् द्विजश्रेष्ठा लोकेशाय मनोभवः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8561515679818552,
+        "minimumContentConfidenceScore": 0.6239311249095769,
+        "blockTypeConfidenceScore": 0.9998265805692722
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 160,
+      "bottomRightX": 326,
+      "bottomRightY": 189,
+      "content": "मधुरं यत् कृतं तेन महादेवस्य मोहने ॥ ६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910377693615194,
+        "minimumContentConfidenceScore": 0.9589363045623889,
+        "blockTypeConfidenceScore": 0.9998486271126596
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 190,
+      "bottomRightX": 163,
+      "bottomRightY": 212,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8336988070085423,
+        "minimumContentConfidenceScore": 0.6511375219115204,
+        "blockTypeConfidenceScore": 0.9143814841460224
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 214,
+      "bottomRightX": 386,
+      "bottomRightY": 281,
+      "content": "O the superior of the twice-born ones ! then Manobhava started speaking sweetly to the lord of the people (Brahmā) about what he had done for enchantment of Hara. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9856431896175359,
+        "minimumContentConfidenceScore": 0.7655503922645163,
+        "blockTypeConfidenceScore": 0.9999697217572346
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 294,
+      "bottomRightX": 256,
+      "bottomRightY": 315,
+      "content": "# मदन उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992134680390254,
+        "minimumContentConfidenceScore": 0.9978448262538177,
+        "blockTypeConfidenceScore": 0.9986672306927078
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 323,
+      "bottomRightX": 310,
+      "bottomRightY": 350,
+      "content": "शृणु ब्रह्मन् यथास्माभिः क्रियते हरमोहने ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9618834749309374,
+        "minimumContentConfidenceScore": 0.8012492804990007,
+        "blockTypeConfidenceScore": 0.9999867679437158
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 350,
+      "bottomRightX": 338,
+      "bottomRightY": 376,
+      "content": "प्रत्यक्षे वा परोक्षे वा तस्य तद्गदतो मम ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891382929161324,
+        "minimumContentConfidenceScore": 0.9008917691253873,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 381,
+      "bottomRightX": 141,
+      "bottomRightY": 402,
+      "content": "Madana said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948449679783335,
+        "minimumContentConfidenceScore": 0.9861176718353202,
+        "blockTypeConfidenceScore": 0.999898920739036
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 406,
+      "bottomRightX": 386,
+      "bottomRightY": 448,
+      "content": "O Brahman ! hear from me what we have been doing, directly or indirectly, to enchant Hara. 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996440417877055,
+        "minimumContentConfidenceScore": 0.9960779599091963,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 455,
+      "bottomRightX": 316,
+      "bottomRightY": 480,
+      "content": "यदा समाधिमाश्रित्य स्थितः शम्भुजितेन्द्रियः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9375873466900636,
+        "minimumContentConfidenceScore": 0.7130457333594072,
+        "blockTypeConfidenceScore": 0.9999318169392539
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 480,
+      "bottomRightX": 302,
+      "bottomRightY": 506,
+      "content": "तदा सुगन्धिवातेन शीतलेन विवेगिना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9651536516951265,
+        "minimumContentConfidenceScore": 0.8752751209542672,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 506,
+      "bottomRightX": 330,
+      "bottomRightY": 531,
+      "content": "तं वीजयामि लोकेश नित्यं मोहनकारिणा ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912802916440933,
+        "minimumContentConfidenceScore": 0.9409950536974574,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 537,
+      "bottomRightX": 382,
+      "bottomRightY": 602,
+      "content": "O lord of the people ! when self-controlled Śambhu is in profound meditation then I serve him always with fragrant mild breeze, which is alluring to senses. 8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968843090447587,
+        "minimumContentConfidenceScore": 0.9148430354032971,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 604,
+      "bottomRightX": 304,
+      "bottomRightY": 630,
+      "content": "स्वसायकांस्तथा पञ्च समादाय शरासनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901202767196455,
+        "minimumContentConfidenceScore": 0.9769461695297118,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 630,
+      "bottomRightX": 333,
+      "bottomRightY": 656,
+      "content": "भ्रमामि तस्य सविधे मोहयस्तद्गणानहम् ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9697249750145277,
+        "minimumContentConfidenceScore": 0.8584794334418461,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 660,
+      "bottomRightX": 382,
+      "bottomRightY": 704,
+      "content": "Then, I taking my bow and the five arrows move around him causing enchantment to his group of retinue. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9922129292521644,
+        "minimumContentConfidenceScore": 0.8476262662163521,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 704,
+      "bottomRightX": 304,
+      "bottomRightY": 732,
+      "content": "सिद्धद्वन्द्वानहं तत्र रमयामि दिवानिशम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9682408984281459,
+        "minimumContentConfidenceScore": 0.8503142007342379,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 732,
+      "bottomRightX": 341,
+      "bottomRightY": 760,
+      "content": "भावा हावाश्च ते सर्वे प्रविशन्ति च तेषु वै ॥ १० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9711188343689777,
+        "minimumContentConfidenceScore": 0.8211724055849151,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 764,
+      "bottomRightX": 380,
+      "bottomRightY": 831,
+      "content": "I get there the siddha couples engaged in sexual intercourse day and night; all the sentiments and the coquettish gestures are seen manifested in the coupling bodies. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998404000948502,
+        "minimumContentConfidenceScore": 0.9973020274950694,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 831,
+      "bottomRightX": 307,
+      "bottomRightY": 856,
+      "content": "यदि प्रविष्टे सविधे शम्भोः प्राणी पितामह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.979093275144966,
+        "minimumContentConfidenceScore": 0.9013334884493905,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 856,
+      "bottomRightX": 333,
+      "bottomRightY": 886,
+      "content": "को वा न कुरुते द्वन्द्वभावं तत्र मुहुर्मुहुः ॥ ११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9860551825665078,
+        "minimumContentConfidenceScore": 0.9121254673741732,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 904,
+      "bottomRightX": 135,
+      "bottomRightY": 927,
+      "content": "1. नियन्त्रितः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945992662122496,
+        "minimumContentConfidenceScore": 0.9855107194504276,
+        "blockTypeConfidenceScore": 0.9633088393393362
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 930,
+      "bottomRightX": 112,
+      "bottomRightY": 953,
+      "content": "2. मयि VP",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9317523254822135,
+        "minimumContentConfidenceScore": 0.8718239387722718,
+        "blockTypeConfidenceScore": 0.9994870672692076
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 115,
+      "bottomRightX": 734,
+      "bottomRightY": 182,
+      "content": "O Progenitor of the people! which creature can do else except coupling, again and again, when I enter the abode of Śambhu. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996488256885925,
+        "minimumContentConfidenceScore": 0.9970229617831128,
+        "blockTypeConfidenceScore": 0.9997132646894823
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 192,
+      "bottomRightX": 662,
+      "bottomRightY": 219,
+      "content": "मम प्रवेशमात्रेण तथा स्युः सर्वजन्तवः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9592550962792515,
+        "minimumContentConfidenceScore": 0.7938420299791022,
+        "blockTypeConfidenceScore": 0.9998694828589155
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 219,
+      "bottomRightX": 697,
+      "bottomRightY": 246,
+      "content": "न शम्भुर्न वृषस्तस्य मानसी विक्रियां गतौ ॥ १२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.967988988812055,
+        "minimumContentConfidenceScore": 0.8946260910024878,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 256,
+      "bottomRightX": 734,
+      "bottomRightY": 343,
+      "content": "As soon as I entered the abode of Śambhu all the creatures become sexually aroused; only Śambhu and his bull remained somewhat unperturbed and free from mental excitement. 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999309239623058,
+        "minimumContentConfidenceScore": 0.9991058959904164,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 347,
+      "bottomRightX": 660,
+      "bottomRightY": 374,
+      "content": "यदाहि भवतः प्रस्थं स याति प्रमथाधिपः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.990980264673867,
+        "minimumContentConfidenceScore": 0.9721174081838645,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 374,
+      "bottomRightX": 692,
+      "bottomRightY": 402,
+      "content": "तत्र गन्ता तदेवाहं सरितः समधुविधे ॥ १३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9552115470428408,
+        "minimumContentConfidenceScore": 0.7372607455079204,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 405,
+      "bottomRightX": 732,
+      "bottomRightY": 470,
+      "content": "O Brahman! when the Lord of Pramathas goes to your region I also always accompanied by Rati and Vasanta proceed there. 13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993851381314951,
+        "minimumContentConfidenceScore": 0.9951502551485488,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 471,
+      "bottomRightX": 659,
+      "bottomRightY": 498,
+      "content": "यदा मेरुं प्रयात्येष यदा वा नाटकेश्वरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9819130709875059,
+        "minimumContentConfidenceScore": 0.9143072660071819,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 498,
+      "bottomRightX": 699,
+      "bottomRightY": 523,
+      "content": "कैलासं वा यदा याति तत्र गच्छाम्यहं तदा ॥ १४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945584249610919,
+        "minimumContentConfidenceScore": 0.9543142932345305,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 524,
+      "bottomRightX": 732,
+      "bottomRightY": 568,
+      "content": "Whenever He (Śiva) visits Meru or Nāṭakeśvara or Kailāsa I also immediately come to those places. 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954754623660063,
+        "minimumContentConfidenceScore": 0.9419042998078563,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 569,
+      "bottomRightX": 659,
+      "bottomRightY": 596,
+      "content": "यदा त्यक्तममाधिस्तु हरस्तिष्ठति वै क्षणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9613810262940539,
+        "minimumContentConfidenceScore": 0.8624792719636003,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 596,
+      "bottomRightX": 693,
+      "bottomRightY": 623,
+      "content": "ततस्तस्य पुरश्चक्रमिभुनं योजयाम्यहम् ॥ १५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9648567064810386,
+        "minimumContentConfidenceScore": 0.7966865773440877,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 625,
+      "bottomRightX": 732,
+      "bottomRightY": 692,
+      "content": "When Śiva remains free from meditation for a while I do engage the couples of cakravāka birds (Anas casarca) in the act of sex in front of him. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993683485126394,
+        "minimumContentConfidenceScore": 0.9905376401608464,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 693,
+      "bottomRightX": 649,
+      "bottomRightY": 721,
+      "content": "तच्चक्रयुगलं ब्रह्मन् हावभावयुतं मुहुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812614624110934,
+        "minimumContentConfidenceScore": 0.9179405104461286,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 721,
+      "bottomRightX": 680,
+      "bottomRightY": 747,
+      "content": "नानाभावेन कुरुते दाम्पत्यक्रममुत्तमम् ॥ १६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.98646712734135,
+        "minimumContentConfidenceScore": 0.9280011994812282,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 748,
+      "bottomRightX": 732,
+      "bottomRightY": 816,
+      "content": "O Brahman ! that couple of cakravāka bird being excited with love sentiment and longing perform the best sexual intercourse in a varieties of position. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9869263607832518,
+        "minimumContentConfidenceScore": 0.7244434926008007,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 818,
+      "bottomRightX": 641,
+      "bottomRightY": 846,
+      "content": "नीलकष्ठानपि मुहुः सजायानपि तत्पुरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.98862865770481,
+        "minimumContentConfidenceScore": 0.9709161313087896,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 846,
+      "bottomRightX": 690,
+      "bottomRightY": 874,
+      "content": "सम्मोहयामि सविधे मृगानन्यांश्च पक्षिणः ॥ १७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9796631414299932,
+        "minimumContentConfidenceScore": 0.8993575592351233,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 877,
+      "bottomRightX": 729,
+      "bottomRightY": 923,
+      "content": "I engaged peacocks and other birds and the forest animals in coupling with their mates in front of him. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999308875358162,
+        "minimumContentConfidenceScore": 0.9991873628803883,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 948,
+      "bottomRightX": 483,
+      "bottomRightY": 972,
+      "content": "1. सूषा: M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8484361950462708,
+        "minimumContentConfidenceScore": 0.5455941983772991,
+        "blockTypeConfidenceScore": 0.9648956659514085
+      },
+      "type": "references"
+    }
+  ]
+}

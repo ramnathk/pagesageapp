@@ -1,0 +1,574 @@
+{
+  "index": 60,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9667555037338292,
+    "minimumPageConfidenceScore": 0.22827563339272283
+  },
+  "blocks": [
+    {
+      "topLeftX": 62,
+      "topLeftY": 66,
+      "bottomRightX": 85,
+      "bottomRightY": 83,
+      "content": "46",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999131039798174,
+        "minimumContentConfidenceScore": 0.9999131039798174,
+        "blockTypeConfidenceScore": 0.9999996698821269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 638,
+      "topLeftY": 49,
+      "bottomRightX": 740,
+      "bottomRightY": 72,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986207616186834,
+        "minimumContentConfidenceScore": 0.9986207616186834,
+        "blockTypeConfidenceScore": 0.9999845948673695
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 110,
+      "bottomRightX": 150,
+      "bottomRightY": 128,
+      "content": "Brahma said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8867062011090384,
+        "minimumContentConfidenceScore": 0.8556370775879681,
+        "blockTypeConfidenceScore": 0.8462885912682386
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 128,
+      "bottomRightX": 388,
+      "bottomRightY": 195,
+      "content": "O Trilocana ! do hear the purpose of our visit, O Vṛṣadhvaja ! we have come for the sake of gods and more particularly in the interest of the world. 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9761294143561534,
+        "minimumContentConfidenceScore": 0.5193420206155384,
+        "blockTypeConfidenceScore": 0.9997675959037475
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 195,
+      "bottomRightX": 322,
+      "bottomRightY": 219,
+      "content": "अहं सृष्टिरतः शम्भो स्थितिहेतुस्तथा हरिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9402470009997121,
+        "minimumContentConfidenceScore": 0.8243475800572542,
+        "blockTypeConfidenceScore": 0.9996452398388653
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 219,
+      "bottomRightX": 328,
+      "bottomRightY": 245,
+      "content": "अन्तहेतुर्भवानस्य जगतः प्रतिसर्गकम् ॥ २४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9609098760810285,
+        "minimumContentConfidenceScore": 0.8166235412479759,
+        "blockTypeConfidenceScore": 0.9999598280839657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 243,
+      "bottomRightX": 388,
+      "bottomRightY": 310,
+      "content": "O Sambhu ! in every circle of creation I am responsible for the creation of the world, Hari for its existence and yourself for destruction. 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9845575935596969,
+        "minimumContentConfidenceScore": 0.7542744898250664,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 310,
+      "bottomRightX": 315,
+      "bottomRightY": 334,
+      "content": "तत्कर्मणि सदैवाहं भवद्भ्यां सहितो ह्यलम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9504166195627057,
+        "minimumContentConfidenceScore": 0.8202297695793007,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 334,
+      "bottomRightX": 318,
+      "bottomRightY": 358,
+      "content": "हरिः स्थितावपि तथा मयालं भवता सह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991217844132165,
+        "minimumContentConfidenceScore": 0.9816347665997445,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 358,
+      "bottomRightX": 343,
+      "bottomRightY": 381,
+      "content": "त्वमन्तकरणे शक्तो विना नावां भविष्यसि ॥ २५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9839863609200923,
+        "minimumContentConfidenceScore": 0.9357400446464945,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 383,
+      "bottomRightX": 388,
+      "bottomRightY": 472,
+      "content": "I am capable of creation with the help of both of yours, similarly Hari being helped by me and yourself is capable to hold it, and you yourself too shall not be able for the destruction without the assistance of ours (me and Hari). 25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998940925335519,
+        "minimumContentConfidenceScore": 0.9970887048537304,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 474,
+      "bottomRightX": 301,
+      "bottomRightY": 498,
+      "content": "तस्मादन्योन्यकृत्येषु सर्वेषां वृषभध्वज ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.952861117695567,
+        "minimumContentConfidenceScore": 0.8889158844981544,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 498,
+      "bottomRightX": 347,
+      "bottomRightY": 522,
+      "content": "साहाय्यं नः सदा योग्यमन्यथा न जगद्भवेत् ॥ २६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989504172796325,
+        "minimumContentConfidenceScore": 0.9351382865478143,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 523,
+      "bottomRightX": 387,
+      "bottomRightY": 586,
+      "content": "O Vṛṣabhadhvaja ! therefore each of us should always come into assistance of others in the discharge of our duties, otherwise the world will not exist. 26",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996304310008154,
+        "minimumContentConfidenceScore": 0.9905789386928623,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 588,
+      "bottomRightX": 296,
+      "bottomRightY": 614,
+      "content": "केचिद्भविष्यन्त्यसुरा मम वध्या महेश्वर ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.985074300377889,
+        "minimumContentConfidenceScore": 0.961957698258318,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 615,
+      "bottomRightX": 333,
+      "bottomRightY": 640,
+      "content": "अपरे तु हरेर्वध्या भवतोऽपि तथापरे ॥ २७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9515013635869585,
+        "minimumContentConfidenceScore": 0.7930642010442555,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 642,
+      "bottomRightX": 386,
+      "bottomRightY": 685,
+      "content": "O Maheśvara ! some of the demons are to be killed by me, while others by Hari and still others by you. 27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964939335038675,
+        "minimumContentConfidenceScore": 0.9263750663427168,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 686,
+      "bottomRightX": 296,
+      "bottomRightY": 710,
+      "content": "केचितद्वीर्यजातस्य केचिन्मेऽशंभवस्य वै ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9558396840562748,
+        "minimumContentConfidenceScore": 0.8614958517001273,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 711,
+      "bottomRightX": 331,
+      "bottomRightY": 740,
+      "content": "मायायाः केचिदपरे वध्याः स्युर्देववैरिणः ॥ २८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9877189563125788,
+        "minimumContentConfidenceScore": 0.920952265864808,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 746,
+      "bottomRightX": 386,
+      "bottomRightY": 812,
+      "content": "Some of the demons, the enemy of gods, would be killed by your son, while some others by those born of me and the rest by Māyā. 28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997962603142294,
+        "minimumContentConfidenceScore": 0.9959937716001455,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 815,
+      "bottomRightX": 295,
+      "bottomRightY": 841,
+      "content": "योगयुक्ते त्वमि सदा रागद्वेषादिवजिते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9661162062060639,
+        "minimumContentConfidenceScore": 0.8831452663409772,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 843,
+      "bottomRightX": 326,
+      "bottomRightY": 869,
+      "content": "दयामात्रैकनिरते न वध्या असुरास्तव ॥ २९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9788426394662088,
+        "minimumContentConfidenceScore": 0.8909420012554603,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 894,
+      "bottomRightX": 143,
+      "bottomRightY": 914,
+      "content": "1. मत्कर्मणि M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9253632594261477,
+        "minimumContentConfidenceScore": 0.7782060181326312,
+        "blockTypeConfidenceScore": 0.5266347172301042
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 920,
+      "bottomRightX": 179,
+      "bottomRightY": 941,
+      "content": "2. तव वध्यास्तथापरे M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9092850442541334,
+        "minimumContentConfidenceScore": 0.7207397119027269,
+        "blockTypeConfidenceScore": 0.9996990871128117
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 93,
+      "bottomRightX": 738,
+      "bottomRightY": 181,
+      "content": "If you keep yourself always engaged in meditation being free from attachment and hatred and allow only the compassionate feelings to dominate you, no demon will ever be killed by you. 29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999665921211863,
+        "minimumContentConfidenceScore": 0.9995622644219126,
+        "blockTypeConfidenceScore": 0.999958755287689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 182,
+      "bottomRightX": 666,
+      "bottomRightY": 208,
+      "content": "अवाधितेषु तेष्वीश कथं सृष्टिस्तथा स्थितिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9660906377052557,
+        "minimumContentConfidenceScore": 0.8633089703358243,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 209,
+      "bottomRightX": 702,
+      "bottomRightY": 234,
+      "content": "अन्तश्च भविता युक्तं नित्यं नित्यं वृषध्वज ॥ ३० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.983469914046935,
+        "minimumContentConfidenceScore": 0.8730735522668032,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 236,
+      "bottomRightX": 738,
+      "bottomRightY": 300,
+      "content": "O Vṛṣadhvaja ! the demons without being killed how there would be proper creation, existence and destruction of the world in cyclic order ? 30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999403852980716,
+        "minimumContentConfidenceScore": 0.9946001677454537,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 301,
+      "bottomRightX": 666,
+      "bottomRightY": 328,
+      "content": "सृष्टिस्थित्यन्तकर्माणि न कार्याणि यदा हर ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9808159836964515,
+        "minimumContentConfidenceScore": 0.9517205627729207,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 329,
+      "bottomRightX": 700,
+      "bottomRightY": 354,
+      "content": "शरीरभेदमस्माकं मायायाश्च न युज्यते ॥ ३१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992739915731219,
+        "minimumContentConfidenceScore": 0.9980471062273625,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 356,
+      "bottomRightX": 736,
+      "bottomRightY": 446,
+      "content": "O Hara ! if the creation, existence and destruction of the world are not done by us respectively there is no justification at all for assuming different bodies, by three of us, and also by Māyā. 31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999234831633219,
+        "minimumContentConfidenceScore": 0.9981602825258853,
+        "blockTypeConfidenceScore": 0.9999800924450729
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 448,
+      "bottomRightX": 661,
+      "bottomRightY": 473,
+      "content": "एकस्वरूपा हि वयं भिन्ना कार्यस्य भेदतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972937030948584,
+        "minimumContentConfidenceScore": 0.9934207694828603,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 475,
+      "bottomRightX": 679,
+      "bottomRightY": 500,
+      "content": "कार्यभेदो न सिद्धश्चेद्दृपभेदोऽप्रयोजनः ॥ ३२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9698284782992842,
+        "minimumContentConfidenceScore": 0.8583211149964975,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 502,
+      "bottomRightX": 738,
+      "bottomRightY": 588,
+      "content": "We three are one, our difference (in the three forms) is only for performing different duties; had there been no different functions, there would have been no cause for having different forms by us. 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987443258708227,
+        "minimumContentConfidenceScore": 0.9573219257935104,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 590,
+      "bottomRightX": 664,
+      "bottomRightY": 615,
+      "content": "एक एव त्रिधा भूत्वा वयं भिन्नस्वरूपिणः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945814118832587,
+        "minimumContentConfidenceScore": 0.9708057172372667,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 616,
+      "bottomRightX": 703,
+      "bottomRightY": 643,
+      "content": "भूता महेश्वर इति तत्त्वं विद्धि सनातनम् ॥ ३३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9911694515510339,
+        "minimumContentConfidenceScore": 0.952518786075333,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 648,
+      "bottomRightX": 736,
+      "bottomRightY": 712,
+      "content": "O Maheśvara ! though we are three, and are in three different forms, in reality we are one : do realise this eternal truth. 33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932436488469294,
+        "minimumContentConfidenceScore": 0.8327355339461513,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 715,
+      "bottomRightX": 664,
+      "bottomRightY": 740,
+      "content": "मायापि भिन्नरूपेण कमलाख्याः सरस्वती ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.93911029036246,
+        "minimumContentConfidenceScore": 0.6981655269741227,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 742,
+      "bottomRightX": 706,
+      "bottomRightY": 769,
+      "content": "सावित्री चाथ सन्ध्या च भूता कार्यस्य भेदतः ॥ ३४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9820724947893164,
+        "minimumContentConfidenceScore": 0.8318710182914281,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 772,
+      "bottomRightX": 738,
+      "bottomRightY": 839,
+      "content": "Similarly, Māyā also is manifested in different forms according to the different nature of work; thus she is known as Kamalā, Sarasvatī, Sāvitrī and Sandhyā. 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969933266701643,
+        "minimumContentConfidenceScore": 0.9703511837044748,
+        "blockTypeConfidenceScore": 0.9999891520726072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 846,
+      "bottomRightX": 630,
+      "bottomRightY": 872,
+      "content": "प्रवृत्तेरनुरागस्य नारी मूलं महेश्वर ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934282593599525,
+        "minimumContentConfidenceScore": 0.9710414671066843,
+        "blockTypeConfidenceScore": 0.9999876023871354
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 873,
+      "bottomRightX": 708,
+      "bottomRightY": 900,
+      "content": "रामापरिग्रहात् पश्चात् कामक्रोधादिकोद्भवः ॥ ३५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9759336360629617,
+        "minimumContentConfidenceScore": 0.8879171510846688,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 930,
+      "bottomRightX": 498,
+      "bottomRightY": 949,
+      "content": "1. कमला च M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984075169327606,
+        "minimumContentConfidenceScore": 0.9948200293001074,
+        "blockTypeConfidenceScore": 0.8942035966249274
+      },
+      "type": "list"
+    }
+  ]
+}

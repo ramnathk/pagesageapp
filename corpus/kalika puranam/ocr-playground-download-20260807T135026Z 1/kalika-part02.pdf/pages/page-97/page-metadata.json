@@ -1,0 +1,639 @@
+{
+  "index": 96,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9498207059762168,
+    "minimumPageConfidenceScore": 0.18806027947338502
+  },
+  "blocks": [
+    {
+      "topLeftX": 67,
+      "topLeftY": 60,
+      "bottomRightX": 90,
+      "bottomRightY": 78,
+      "content": "82",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999361079065316,
+        "minimumContentConfidenceScore": 0.9999361079065316,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 646,
+      "topLeftY": 50,
+      "bottomRightX": 749,
+      "bottomRightY": 73,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974406676839617,
+        "minimumContentConfidenceScore": 0.9974406676839617,
+        "blockTypeConfidenceScore": 0.9999728214522409
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 95,
+      "bottomRightX": 278,
+      "bottomRightY": 120,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.92104305191023,
+        "minimumContentConfidenceScore": 0.8175744308728488,
+        "blockTypeConfidenceScore": 0.9395388743682223
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 127,
+      "bottomRightX": 310,
+      "bottomRightY": 155,
+      "content": "इतीरिते शंकरेण तदा दाक्षायणी शनैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9299380978335221,
+        "minimumContentConfidenceScore": 0.8096179234752138,
+        "blockTypeConfidenceScore": 0.9996663253757535
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 156,
+      "bottomRightX": 353,
+      "bottomRightY": 185,
+      "content": "इदमाह महादेवं श्लक्ष्णं स्वेच्छाप्रकाशकम् ॥ ४६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8856243319341333,
+        "minimumContentConfidenceScore": 0.4294062896073171,
+        "blockTypeConfidenceScore": 0.9990371209077317
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 193,
+      "bottomRightX": 184,
+      "bottomRightY": 213,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9505354114006845,
+        "minimumContentConfidenceScore": 0.8780164812509819,
+        "blockTypeConfidenceScore": 0.9849211613013734
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 212,
+      "bottomRightX": 394,
+      "bottomRightY": 259,
+      "content": "Mahādeva having said this the daughter of Dakṣa spoke slowly in a melodious voice. 49",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.965481589333489,
+        "minimumContentConfidenceScore": 0.5808430821093702,
+        "blockTypeConfidenceScore": 0.9999847414437658
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 274,
+      "bottomRightX": 259,
+      "bottomRightY": 296,
+      "content": "# सत्युवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8952311594327036,
+        "minimumContentConfidenceScore": 0.7905856852591813,
+        "blockTypeConfidenceScore": 0.9840692747086451
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 297,
+      "bottomRightX": 298,
+      "bottomRightY": 323,
+      "content": "हिमाद्रावेव वसतिमह्मिच्छे त्वया सह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9380646599225141,
+        "minimumContentConfidenceScore": 0.7406215815952121,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 321,
+      "bottomRightX": 364,
+      "bottomRightY": 352,
+      "content": "न चिरात् कुरु वासं त्वं तस्मिन्नेव महागिरौ ॥ ५० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9758603356744928,
+        "minimumContentConfidenceScore": 0.9336252708914082,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 356,
+      "bottomRightX": 143,
+      "bottomRightY": 375,
+      "content": "Sati said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9413299732764737,
+        "minimumContentConfidenceScore": 0.8289199824157333,
+        "blockTypeConfidenceScore": 0.9999229967324447
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 380,
+      "bottomRightX": 393,
+      "bottomRightY": 453,
+      "content": "I desire much to reside in the Himālayas with you. Arrange for our residence on that great mountain without delay. 50",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.990502727133286,
+        "minimumContentConfidenceScore": 0.8360563443134637,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 460,
+      "bottomRightX": 279,
+      "bottomRightY": 483,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999331573071618,
+        "minimumContentConfidenceScore": 0.9998646757275713,
+        "blockTypeConfidenceScore": 0.9999710329823779
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 489,
+      "bottomRightX": 296,
+      "bottomRightY": 513,
+      "content": "अथ तद्वाक्यमाकर्ष्य हरः परममोदितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.897352512156346,
+        "minimumContentConfidenceScore": 0.7399457456334755,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 513,
+      "bottomRightX": 350,
+      "bottomRightY": 540,
+      "content": "हिमाद्रिशिखरं तुङ्गं दाक्षायण्या समं ययौ ॥ ५१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9644854253721722,
+        "minimumContentConfidenceScore": 0.8777871463875574,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 545,
+      "bottomRightX": 301,
+      "bottomRightY": 573,
+      "content": "सिद्धाङ्गनागणयुक्तमगम्यं मेघपक्षिभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9711322038738562,
+        "minimumContentConfidenceScore": 0.9316357548862434,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 572,
+      "bottomRightX": 335,
+      "bottomRightY": 600,
+      "content": "जगाम शिखरं तुङ्गं मरीचम्बनराजितम् ॥ ५२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9487423501157529,
+        "minimumContentConfidenceScore": 0.7734745884714526,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 606,
+      "bottomRightX": 179,
+      "bottomRightY": 627,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998247004965894,
+        "minimumContentConfidenceScore": 0.9997031707716793,
+        "blockTypeConfidenceScore": 0.999510170640444
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 630,
+      "bottomRightX": 393,
+      "bottomRightY": 749,
+      "content": "Hearing her speech Hara became highly delighted and proceeded with Sati to the highest peak of the Himālayas, covered by Marīca forest, inhabited by the wives of the siddhas, which was beyond the reach of the clouds and birds. 51-52",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9859466991342976,
+        "minimumContentConfidenceScore": 0.7028784444922503,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 769,
+      "bottomRightX": 355,
+      "bottomRightY": 796,
+      "content": "इति श्रीकालिकापुराणे हिमाद्रिनिवासवमनं पञ्चदशोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9603068531278677,
+        "minimumContentConfidenceScore": 0.9217631538943681,
+        "blockTypeConfidenceScore": 0.9620747735284092
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 803,
+      "bottomRightX": 384,
+      "bottomRightY": 872,
+      "content": "Here ends the fifteenth chapter of the holy Kālikāpurāṇa, named the description of the rainy season on the Himālayas.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998610099742552,
+        "minimumContentConfidenceScore": 0.9983657629875042,
+        "blockTypeConfidenceScore": 0.9999755626925522
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 899,
+      "bottomRightX": 155,
+      "bottomRightY": 924,
+      "content": "1. दृढमतम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7728052787835774,
+        "minimumContentConfidenceScore": 0.6143753966018737,
+        "blockTypeConfidenceScore": 0.43460332027398313
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 926,
+      "bottomRightX": 165,
+      "bottomRightY": 947,
+      "content": "2. सरसीवन M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.873883756359826,
+        "minimumContentConfidenceScore": 0.7328378450714047,
+        "blockTypeConfidenceScore": 0.9998897435685532
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 556,
+      "topLeftY": 97,
+      "bottomRightX": 624,
+      "bottomRightY": 122,
+      "content": "# षोडशोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9731727058194961,
+        "minimumContentConfidenceScore": 0.9466066501341748,
+        "blockTypeConfidenceScore": 0.9783467253308262
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 530,
+      "topLeftY": 144,
+      "bottomRightX": 648,
+      "bottomRightY": 164,
+      "content": "# CHAPTER SIXTEEN",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957949269007575,
+        "minimumContentConfidenceScore": 0.98756834804845,
+        "blockTypeConfidenceScore": 0.9996744262587631
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 172,
+      "bottomRightX": 699,
+      "bottomRightY": 195,
+      "content": "(Śiva's dalliance with Sati and her death)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838060157719214,
+        "minimumContentConfidenceScore": 0.9286007897028681,
+        "blockTypeConfidenceScore": 0.9857792726929893
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 216,
+      "bottomRightX": 629,
+      "bottomRightY": 240,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999974226688552,
+        "minimumContentConfidenceScore": 0.9999458063965597,
+        "blockTypeConfidenceScore": 0.99990261549654
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 258,
+      "bottomRightX": 663,
+      "bottomRightY": 288,
+      "content": "विचित्रं कनके रूप्यैः शिखरं रत्नकर्पूरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8776504905506753,
+        "minimumContentConfidenceScore": 0.6915246197881253,
+        "blockTypeConfidenceScore": 0.9999539873315005
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 290,
+      "bottomRightX": 677,
+      "bottomRightY": 317,
+      "content": "वालार्कसदृशं तुङ्गमाससादं सतीसखः ॥ १ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9702452151047924,
+        "minimumContentConfidenceScore": 0.8838991759750884,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 323,
+      "bottomRightX": 743,
+      "bottomRightY": 393,
+      "content": "Śambhu accompanied by Sati reached the highest peak of the Himālayas, which was as bright as the rising sun and highly dazzling with gold, silver and precious stones. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968704780054928,
+        "minimumContentConfidenceScore": 0.9615777642671033,
+        "blockTypeConfidenceScore": 0.9999228775396172
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 398,
+      "bottomRightX": 668,
+      "bottomRightY": 424,
+      "content": "स्फटिकारुमलये तस्मिन् शाद्वलदुमराजिते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9075799528618416,
+        "minimumContentConfidenceScore": 0.7385972923271147,
+        "blockTypeConfidenceScore": 0.9625797278346594
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 425,
+      "bottomRightX": 658,
+      "bottomRightY": 453,
+      "content": "विचित्रपुष्पवल्लीभिः सरसीभिश्च संयुते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.974340213850744,
+        "minimumContentConfidenceScore": 0.923285545635492,
+        "blockTypeConfidenceScore": 0.9999884368330701
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 455,
+      "bottomRightX": 672,
+      "bottomRightY": 483,
+      "content": "प्रफुल्लतरुशाखाग्रगुज्जदभ्रमरभूपिते ॥ २ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9663289346591994,
+        "minimumContentConfidenceScore": 0.8655199285870739,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 488,
+      "bottomRightX": 654,
+      "bottomRightY": 515,
+      "content": "पङ्क्तैः प्रफुल्लैश्च नीलोत्पलचयैस्तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.878869374851326,
+        "minimumContentConfidenceScore": 0.571798457486197,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 515,
+      "bottomRightX": 691,
+      "bottomRightY": 543,
+      "content": "शोभिते चक्रवाकौषैः कादम्बैर्हसमद्गुभिः ॥ ३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9551720956677004,
+        "minimumContentConfidenceScore": 0.8280196992120599,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 545,
+      "bottomRightX": 658,
+      "bottomRightY": 573,
+      "content": "प्रमत्तसारसैः कौञ्चैर्निलकण्ठैश्च शब्दिते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.91071380227107,
+        "minimumContentConfidenceScore": 0.7872623056710147,
+        "blockTypeConfidenceScore": 0.9999890328655274
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 574,
+      "bottomRightX": 670,
+      "bottomRightY": 602,
+      "content": "पुंस्कोकिलकलस्वानेर्मधुरैर्मृगसेजिते ॥ ४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9644462588202913,
+        "minimumContentConfidenceScore": 0.8578732453737503,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 606,
+      "bottomRightX": 654,
+      "bottomRightY": 634,
+      "content": "तुरङ्गवदनैः सिद्धैरप्सरोभिः सगृह्यकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9036516295219983,
+        "minimumContentConfidenceScore": 0.8320770275715755,
+        "blockTypeConfidenceScore": 0.9999904633477849
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 634,
+      "bottomRightX": 660,
+      "bottomRightY": 661,
+      "content": "विद्याधरीभिर्देवीभिः किन्नरीभिर्विहारिते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9350663385175372,
+        "minimumContentConfidenceScore": 0.8571248747044737,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 662,
+      "bottomRightX": 705,
+      "bottomRightY": 691,
+      "content": "पुरन्ध्रीभिः पार्वतीभिः कन्याभिश्च समन्विते ॥ ५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9824039361413878,
+        "minimumContentConfidenceScore": 0.8909956807822303,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 695,
+      "bottomRightX": 648,
+      "bottomRightY": 724,
+      "content": "विपञ्चीतन्त्रिकामन्द्रमृदङ्गपटहस्वनैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9462543894287521,
+        "minimumContentConfidenceScore": 0.8926395343423714,
+        "blockTypeConfidenceScore": 0.9999535105382235
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 724,
+      "bottomRightX": 698,
+      "bottomRightY": 753,
+      "content": "नृत्याद्भिरप्सरोभिश्च कौतुकोर्त्यः सुशोभिते ॥ ६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9027451901586053,
+        "minimumContentConfidenceScore": 0.742322397457883,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 755,
+      "bottomRightX": 661,
+      "bottomRightY": 786,
+      "content": "दैवीलताभिर्दिव्याभिर्गन्धिनीभिः समावृते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9595300540836003,
+        "minimumContentConfidenceScore": 0.920173467062449,
+        "blockTypeConfidenceScore": 0.9999893904859
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 786,
+      "bottomRightX": 671,
+      "bottomRightY": 815,
+      "content": "ऊर्ध्वप्रफुल्लकुसुमेनिकुञ्जैस्पशोभिते ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9573088359302843,
+        "minimumContentConfidenceScore": 0.8292798675951125,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 819,
+      "bottomRightX": 646,
+      "bottomRightY": 849,
+      "content": "शैलराजपुराभ्यासे शिखरे वृषभध्वजः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944925481377582,
+        "minimumContentConfidenceScore": 0.9844183033296608,
+        "blockTypeConfidenceScore": 0.9997118349965449
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 849,
+      "bottomRightX": 676,
+      "bottomRightY": 878,
+      "content": "सहसत्या चिरं रेमे एवम्भूते सुशोभने ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9813271493577438,
+        "minimumContentConfidenceScore": 0.9332294244688306,
+        "blockTypeConfidenceScore": 0.9999580400908106
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 904,
+      "bottomRightX": 515,
+      "bottomRightY": 929,
+      "content": "1. शंभुराससाद M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9820510223828092,
+        "minimumContentConfidenceScore": 0.9609161447664636,
+        "blockTypeConfidenceScore": 0.999799649338783
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 933,
+      "bottomRightX": 509,
+      "bottomRightY": 959,
+      "content": "2. मञ्जुमृदंग M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.965606648830882,
+        "minimumContentConfidenceScore": 0.9101793913021485,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "references"
+    }
+  ]
+}

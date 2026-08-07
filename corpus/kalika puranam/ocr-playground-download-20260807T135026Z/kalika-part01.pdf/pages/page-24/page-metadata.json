@@ -1,0 +1,275 @@
+{
+  "index": 23,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1022,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9643134261482512,
+    "minimumPageConfidenceScore": 0.14771870937755371
+  },
+  "blocks": [
+    {
+      "topLeftX": 72,
+      "topLeftY": 59,
+      "bottomRightX": 107,
+      "bottomRightY": 77,
+      "content": "xviii",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988521324973967,
+        "minimumContentConfidenceScore": 0.9988521324973967,
+        "blockTypeConfidenceScore": 0.9995545449967114
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 655,
+      "topLeftY": 46,
+      "bottomRightX": 745,
+      "bottomRightY": 66,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967608050184681,
+        "minimumContentConfidenceScore": 0.9967608050184681,
+        "blockTypeConfidenceScore": 0.9999755171954231
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 95,
+      "bottomRightX": 397,
+      "bottomRightY": 351,
+      "content": "The expression 'pāṣaṇḍa-fāstra' leaves scope for interpretation if it means Tantra fāstra? Amara¹ defines pāṣaṇḍa as a pretender. Kṣṭrasvāmin² in his commentary explains one who appears in all appearances, Kṣapaṇaka and others. The term is used to mean a heretic. The Viṣṇupurāṇa³ gives a lengthy description of pāṣaṇḍa & states \"he is a pāṣaṇḍa who opposes the authority of the Vedas.\" According to the Padmapurāṇa⁴ he is a pāṣaṇḍa, who does not follow the Vaiṣṇava faith and denounces Vaiṣṇavas. Similar description is found in Kriyāyoga-sāra,⁵ Manu provides for the banishment of pāṣaṇḍa from the state.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991108105545669,
+        "minimumContentConfidenceScore": 0.8022300577697149,
+        "blockTypeConfidenceScore": 0.9999886752461923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 357,
+      "bottomRightX": 398,
+      "bottomRightY": 537,
+      "content": "10.8. It is also seen that any rival school of thought is sometimes termed as pāṣaṇḍanaya. We find an almost parallel instance of exclusion of Pūrva-Mīmāṃsā system of philosophy from the speculative thoughts and systems of philosophy by the Jaina philosopher Siddharṣi, who while enumerating six non-Jaina systems declares that Pūrva-Mīmāṃsā is not a philosophical system at all. (Because the system opposes the concept of omniscient)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971628949634184,
+        "minimumContentConfidenceScore": 0.8983829759698276,
+        "blockTypeConfidenceScore": 0.9999675761227764
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 541,
+      "bottomRightX": 366,
+      "bottomRightY": 586,
+      "content": "arvāk-kālikam etaddhi mīmāṃsaka-puromatam /\ntena darśana-sāṃkhyāyām etallokair na gaṇyate ||⁶",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8576850469575068,
+        "minimumContentConfidenceScore": 0.5393753947088726,
+        "blockTypeConfidenceScore": 0.9878586280973655
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 589,
+      "bottomRightX": 398,
+      "bottomRightY": 681,
+      "content": "Vallālasenī says that the Dānasāgara is composed also with a view to removing the sin which is common in Kali-age (kali-kalmasāpavādam).⁷ This shows that his attack is not directed against the Tāntrika and Tāntricism alone.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9876697956218129,
+        "minimumContentConfidenceScore": 0.8689017359706075,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 702,
+      "bottomRightX": 342,
+      "bottomRightY": 724,
+      "content": "1. pāṣaṇḍaḥ sarvallāginah/—Amar. Br. V. II. 45.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9559480232075709,
+        "minimumContentConfidenceScore": 0.7264097053349945,
+        "blockTypeConfidenceScore": 0.9967463129956666
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 726,
+      "bottomRightX": 398,
+      "bottomRightY": 769,
+      "content": "2. pāṣaṇḍo vedabāhyavrataḥ sarvallāginah /—Com. Amar, Br. V. 11. 45",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744526711212851,
+        "minimumContentConfidenceScore": 0.8936393131689482,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 772,
+      "bottomRightX": 399,
+      "bottomRightY": 816,
+      "content": "3. Viṣṇupurāṇa, 3rd, p. 18 ch. See also comment by Śrīdhārasvāmi.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9803931970829463,
+        "minimumContentConfidenceScore": 0.7866235723926143,
+        "blockTypeConfidenceScore": 0.9999934435319415
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 819,
+      "bottomRightX": 257,
+      "bottomRightY": 841,
+      "content": "4. Padma, uttarakhaṇḍa, 42 ch.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812301328988392,
+        "minimumContentConfidenceScore": 0.9111671660201093,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 843,
+      "bottomRightX": 210,
+      "bottomRightY": 863,
+      "content": "5. Ibid., Kriyā, 16 ch.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986341586579857,
+        "minimumContentConfidenceScore": 0.9957417979934453,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 865,
+      "bottomRightX": 352,
+      "bottomRightY": 887,
+      "content": "6. Siddharṣi, Upamiti-bhāva-prapañca-kathā, Ch. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9840429764952516,
+        "minimumContentConfidenceScore": 0.9272537391102518,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 889,
+      "bottomRightX": 401,
+      "bottomRightY": 932,
+      "content": "7. adhigata-sakala-purāṇa-smṛti-sāraḥ iraddhaya gurorasmat /\nkali-kalmasāpavādam dāna-nibandham vidhatte nu ||",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8807464483422985,
+        "minimumContentConfidenceScore": 0.7375935680670339,
+        "blockTypeConfidenceScore": 0.9999772315450165
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 934,
+      "bottomRightX": 404,
+      "bottomRightY": 956,
+      "content": "—Dānasāgara, 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9646282022116914,
+        "minimumContentConfidenceScore": 0.9306110458409461,
+        "blockTypeConfidenceScore": 0.5390648256740137
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 91,
+      "bottomRightX": 745,
+      "bottomRightY": 246,
+      "content": "His exclusion of works from the accepted source or authority for his Dānasāgara not entirely due to his aversion to Tāntricism alone, he excludes works like the Viṣṇurahasya and the Śivarahasya on the ground that these are mere digests. \"Raghunandana who however believed that the Dānasāgara was really the work by Aniruddhabhaṭṭa stated the reason for exclusion of Viṣṇurahasya differently.\"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9949734583457087,
+        "minimumContentConfidenceScore": 0.8303297819541527,
+        "blockTypeConfidenceScore": 0.9999870063564401
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 254,
+      "bottomRightX": 745,
+      "bottomRightY": 348,
+      "content": "According to Raghunandana, Aniraddhubhaṭṭa excluded Viṣṇurahasya from the list of authoritative works in his Dānasāgara because it was not a work by a sage (anārṣa).¹ Any way, the Viṣṇurahasya is not a work on Tantra.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960707614596696,
+        "minimumContentConfidenceScore": 0.8872368097711771,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 354,
+      "bottomRightX": 745,
+      "bottomRightY": 490,
+      "content": "It is rather surprising that a work of the stature of the Kālikāpurāṇa's authority \"composed in that part of Bengal which was very near to it (Kamarūpa)\", and which \"cannot be placed before 750 A.D.\" was unknown to a scholar like Vallālasena, who composed his Dānasāgara in the third quarter of the twelfth century A.D.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997518908881317,
+        "minimumContentConfidenceScore": 0.994556053221211,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 497,
+      "bottomRightX": 747,
+      "bottomRightY": 863,
+      "content": "10.9. The reference to Raghunandana's remark in his Durgotsavatattava as \"duṣprāpa-kālikā-purāṇāntare'pi\" in Epport of the theory of existence of an earlier Kālikā-P. does not extend the expected support because 'duṣprāpa' means rare and not early or older. That it also cannot be construed as 'it becomes rare due to its early date.' What Raghunandana states is: \"in another Kālikāpurāṇa also, which is rare\" (duṣprāpa-kālikā-purāṇāntare'pi). The wording clearly means existence of another text of the Kālikā-purāṇa, which is not easily available, and not an earlier Kālikāpurāṇa. Raghunandana an erudite scholar as he had always chosen appropriate words to express his views. Had he intended to mean existence of an earlier Kālikā-P. he would have used words like 'prācīna', 'pūrvatona' etc. Raghunandana by quoting ten verses from that rare Kālikā-P. also deals with worshipping the Goddess Durgā, and it is",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9911849554485457,
+        "minimumContentConfidenceScore": 0.2955944315955092,
+        "blockTypeConfidenceScore": 0.9997311361400982
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 884,
+      "bottomRightX": 747,
+      "bottomRightY": 930,
+      "content": "1. viṣṇurahasyasya anārṣatvasya dānasāgare aniru dāhabhaṭṭena abhihitatvācca.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8960957860533869,
+        "minimumContentConfidenceScore": 0.7459765160419621,
+        "blockTypeConfidenceScore": 0.9983794766241414
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 515,
+      "topLeftY": 933,
+      "bottomRightX": 698,
+      "bottomRightY": 958,
+      "content": "—Raghunandana, Ekādaśītaṭīva.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7735591782891411,
+        "minimumContentConfidenceScore": 0.620877869520937,
+        "blockTypeConfidenceScore": 0.9937640730145207
+      },
+      "type": "references"
+    }
+  ]
+}

@@ -1,0 +1,548 @@
+{
+  "index": 29,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1023,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9575681569630858,
+    "minimumPageConfidenceScore": 0.2359563692833375
+  },
+  "blocks": [
+    {
+      "topLeftX": 47,
+      "topLeftY": 51,
+      "bottomRightX": 77,
+      "bottomRightY": 70,
+      "content": "112",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999247845974613,
+        "minimumContentConfidenceScore": 0.9999247845974613,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 631,
+      "topLeftY": 55,
+      "bottomRightX": 734,
+      "bottomRightY": 78,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968458117267747,
+        "minimumContentConfidenceScore": 0.9968458117267747,
+        "blockTypeConfidenceScore": 0.9999981293366762
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 97,
+      "bottomRightX": 257,
+      "bottomRightY": 126,
+      "content": "एतदर्थमहं कृत्वा तपः परमदारुणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9286857233116319,
+        "minimumContentConfidenceScore": 0.7866962230447758,
+        "blockTypeConfidenceScore": 0.999117557771772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 126,
+      "bottomRightX": 345,
+      "bottomRightY": 157,
+      "content": "मर्यादां स्थापयित्वैव पश्चात्यस्यामि जीवितम् ॥ ७७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9606370801866361,
+        "minimumContentConfidenceScore": 0.8772878877950987,
+        "blockTypeConfidenceScore": 0.9988971012854853
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 164,
+      "bottomRightX": 379,
+      "bottomRightY": 229,
+      "content": "In order to achieve this end I would practise severe\npenance and after establishing this restriction shall give up\nmy life. 77",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9729431019488427,
+        "minimumContentConfidenceScore": 0.5900926534396891,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 240,
+      "bottomRightX": 299,
+      "bottomRightY": 267,
+      "content": "यस्मिञ्छरीरे पित्रा मे ह्यभिलायः स्वयं कृतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8770154988335278,
+        "minimumContentConfidenceScore": 0.5674671682884996,
+        "blockTypeConfidenceScore": 0.9999811652878874
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 268,
+      "bottomRightX": 333,
+      "bottomRightY": 296,
+      "content": "भ्रातृभिस्तेन कायेन किंचिन्नास्ति प्रयोजनम् ॥ ७८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9603491602203568,
+        "minimumContentConfidenceScore": 0.8206230395808143,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 308,
+      "bottomRightX": 375,
+      "bottomRightY": 373,
+      "content": "I have got nothing to do with that body of mine which\nwas desired for sexual intercourse by my own father and\nbrothers. 78",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994290038355353,
+        "minimumContentConfidenceScore": 0.990221153842986,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 381,
+      "bottomRightX": 264,
+      "bottomRightY": 408,
+      "content": "येन स्वेन शरीरेण ताते च सहजे स्वके ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9879252932799751,
+        "minimumContentConfidenceScore": 0.9520299454282185,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 411,
+      "bottomRightX": 320,
+      "bottomRightY": 438,
+      "content": "उद्भावितः कामभावो न तत्सुकृतसाधकम् ॥ ७९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9803869875589651,
+        "minimumContentConfidenceScore": 0.8737472989247603,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 445,
+      "bottomRightX": 375,
+      "bottomRightY": 511,
+      "content": "That body of mine which aroused the sexual desire in the\nmind of my father and that of my own brothers cannot serve\nany good purpose. 79",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995988430965933,
+        "minimumContentConfidenceScore": 0.9925400426696435,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 514,
+      "bottomRightX": 287,
+      "bottomRightY": 541,
+      "content": "इति सञ्चिन्त्य मनसा सन्ध्या शैलवरं ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778867720119463,
+        "minimumContentConfidenceScore": 0.8782684746939785,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 544,
+      "bottomRightX": 313,
+      "bottomRightY": 570,
+      "content": "जगाम चन्द्रभागार्श्य चन्द्रभागा यतः सूता ॥ ८० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9420157042834333,
+        "minimumContentConfidenceScore": 0.7572342558804656,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 579,
+      "bottomRightX": 367,
+      "bottomRightY": 645,
+      "content": "Having pondered thus Sandhyā went to that great mountain,\nnamed Candrabhāga from where the river Candrabhāgā\nhad arisen. 80",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9520996918163515,
+        "minimumContentConfidenceScore": 0.5348150503292682,
+        "blockTypeConfidenceScore": 0.9999884368330701
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 652,
+      "bottomRightX": 246,
+      "bottomRightY": 679,
+      "content": "तया स शैलः समधिष्ठितः सदा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9879236286658009,
+        "minimumContentConfidenceScore": 0.9784153460216451,
+        "blockTypeConfidenceScore": 0.999960066482082
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 679,
+      "bottomRightX": 229,
+      "bottomRightY": 706,
+      "content": "सुवर्णगौर्या सुसमप्रभाभूता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9400521693706311,
+        "minimumContentConfidenceScore": 0.8465507811705141,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 706,
+      "bottomRightX": 218,
+      "bottomRightY": 729,
+      "content": "सोमेन सन्ध्यासमयोदितेन",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.977193183007325,
+        "minimumContentConfidenceScore": 0.9670001241496436,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 731,
+      "bottomRightX": 268,
+      "bottomRightY": 760,
+      "content": "यथोदयाद्विविरराज शश्वत् ॥ ८१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.925594920865868,
+        "minimumContentConfidenceScore": 0.7702725491115587,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 764,
+      "bottomRightX": 363,
+      "bottomRightY": 854,
+      "content": "Then the mountain (Candrabhāga) with Sandhyā of the\nbright golden colour had shown like Udayādri (the mountain\nwhere the sun rises) bedecked with the rising moon in the\nevening. 81",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979469333965739,
+        "minimumContentConfidenceScore": 0.9653545605992991,
+        "blockTypeConfidenceScore": 0.9999927282861518
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 890,
+      "bottomRightX": 345,
+      "bottomRightY": 918,
+      "content": "इतिथीकालिकापुराणे सन्ध्यातपश्चरणे एकोनविशोभ्यायः ॥ १६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8539918676658252,
+        "minimumContentConfidenceScore": 0.5127130451267756,
+        "blockTypeConfidenceScore": 0.9999429020102719
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 926,
+      "bottomRightX": 359,
+      "bottomRightY": 976,
+      "content": "Here ends the nineteenth chapter of the holy Kālikā-\npurāṇa, named the preparation for penance by Sandhyā.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9926744062708178,
+        "minimumContentConfidenceScore": 0.8853452328357208,
+        "blockTypeConfidenceScore": 0.9999044032887385
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 543,
+      "topLeftY": 181,
+      "bottomRightX": 604,
+      "bottomRightY": 205,
+      "content": "विशोभ्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9456164414537959,
+        "minimumContentConfidenceScore": 0.9456164414537959,
+        "blockTypeConfidenceScore": 0.6218893414524816
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 517,
+      "topLeftY": 213,
+      "bottomRightX": 631,
+      "bottomRightY": 231,
+      "content": "# CHAPTER TWENTY",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9602558018212758,
+        "minimumContentConfidenceScore": 0.8807966793862453,
+        "blockTypeConfidenceScore": 0.7055422947598535
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 239,
+      "bottomRightX": 691,
+      "bottomRightY": 262,
+      "content": "(Deliverance of Candra from the Curse of Dakṣa)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971818564529437,
+        "minimumContentConfidenceScore": 0.9855243987816965,
+        "blockTypeConfidenceScore": 0.9917526638255785
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 534,
+      "topLeftY": 308,
+      "bottomRightX": 614,
+      "bottomRightY": 331,
+      "content": "मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914556019837004,
+        "minimumContentConfidenceScore": 0.984133986379331,
+        "blockTypeConfidenceScore": 0.7055805225158945
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 340,
+      "bottomRightX": 639,
+      "bottomRightY": 365,
+      "content": "अथ तत्र गतां दृष्ट्वा सन्ध्यां गिरिवरं प्रति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9821437233519187,
+        "minimumContentConfidenceScore": 0.9247330771706281,
+        "blockTypeConfidenceScore": 0.9998381399822601
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 365,
+      "bottomRightX": 685,
+      "bottomRightY": 392,
+      "content": "तपसे नियतात्मानं वह्ना ग्रह्या प्राह स्वकं सुतम् ॥ १ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8934617799628427,
+        "minimumContentConfidenceScore": 0.5337336746708826,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 394,
+      "bottomRightX": 639,
+      "bottomRightY": 422,
+      "content": "वसिष्ठं संशितात्मानं सर्वज्ञं ज्ञानियोगिनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.97576615268786,
+        "minimumContentConfidenceScore": 0.9404880721963298,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 422,
+      "bottomRightX": 636,
+      "bottomRightY": 447,
+      "content": "समीपे सुसमासीनं वेदवेदांगपारगम् ॥ २ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932990210582738,
+        "minimumContentConfidenceScore": 0.9729615749159344,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 453,
+      "bottomRightX": 510,
+      "bottomRightY": 472,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9716821357612954,
+        "minimumContentConfidenceScore": 0.9408427295000564,
+        "blockTypeConfidenceScore": 0.9320838182355362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 475,
+      "bottomRightX": 721,
+      "bottomRightY": 580,
+      "content": "Then Brahmī having seen Sandhyā proceeding towards\nthe mountain for practising penance said to his son Vasiṣṭha,\nthe purest soul, omniscient, ascetic, seeker of knowledge, well\nversed in the Vedas and their auxiliaries, who was sitting\ncomfortably by his side. 1-2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946428339657606,
+        "minimumContentConfidenceScore": 0.8919143499380258,
+        "blockTypeConfidenceScore": 0.9999727018181879
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 545,
+      "topLeftY": 590,
+      "bottomRightX": 590,
+      "bottomRightY": 614,
+      "content": "ग्रह्मोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8341422039922491,
+        "minimumContentConfidenceScore": 0.8341422039922491,
+        "blockTypeConfidenceScore": 0.981687381291218
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 616,
+      "bottomRightX": 641,
+      "bottomRightY": 643,
+      "content": "वसिष्ठ गच्छ यत्रैषा सन्ध्या याता मत्रस्विनी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9390871227054465,
+        "minimumContentConfidenceScore": 0.6726137647951559,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 645,
+      "bottomRightX": 652,
+      "bottomRightY": 672,
+      "content": "तपसे घृतकामा सा दीक्षस्वैनां यथाविधि ॥ ३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9643532985748546,
+        "minimumContentConfidenceScore": 0.7315701488494877,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 681,
+      "bottomRightX": 481,
+      "bottomRightY": 699,
+      "content": "Brahmā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996944293685397,
+        "minimumContentConfidenceScore": 0.9912763082000329,
+        "blockTypeConfidenceScore": 0.9997183877774803
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 705,
+      "bottomRightX": 716,
+      "bottomRightY": 788,
+      "content": "O my son Vasiṣṭha ! proceed to that place where the\nshrewd Sandhyā had gone. She had made up her mind firmly\nfor practising penance, initiate her into that lore in accor-\ndance with the prescribed rules. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9883384139265621,
+        "minimumContentConfidenceScore": 0.5574922277955491,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 796,
+      "bottomRightX": 639,
+      "bottomRightY": 823,
+      "content": "मन्दाक्षमभवत् तस्याः पुरा दृष्ट्वेह कामुकान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9454948841089174,
+        "minimumContentConfidenceScore": 0.7078483633860057,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 824,
+      "bottomRightX": 677,
+      "bottomRightY": 851,
+      "content": "युष्मान् माञ्च तथात्मानं सकामान् मुनिसत्तम ॥ ४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9757281501008351,
+        "minimumContentConfidenceScore": 0.8944647616830615,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 852,
+      "bottomRightX": 716,
+      "bottomRightY": 917,
+      "content": "O superior most of the sages ! on seeing myself, yourself\n(you and other sages) and herself in a highly amorous condi-\ntion in the past, her sense organs became dull 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993350534043169,
+        "minimumContentConfidenceScore": 0.9823747891052974,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 930,
+      "bottomRightX": 487,
+      "bottomRightY": 952,
+      "content": "1. संयतात्मानं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960111587621817,
+        "minimumContentConfidenceScore": 0.9894433008643917,
+        "blockTypeConfidenceScore": 0.40128870995609844
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 956,
+      "bottomRightX": 492,
+      "bottomRightY": 979,
+      "content": "2. स्वे समासीनं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9723846743031033,
+        "minimumContentConfidenceScore": 0.9019773076211104,
+        "blockTypeConfidenceScore": 0.9999669801176596
+      },
+      "type": "references"
+    }
+  ]
+}

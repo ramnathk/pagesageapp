@@ -1,0 +1,678 @@
+{
+  "index": 51,
+  "dimensions": {
+    "dpi": 126,
+    "height": 1018,
+    "width": 774
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9479557923215982,
+    "minimumPageConfidenceScore": 0.10953030057273976
+  },
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 42,
+      "bottomRightX": 176,
+      "bottomRightY": 64,
+      "content": "Chapter Forty Six",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999892169729077,
+        "minimumContentConfidenceScore": 0.99972705195882,
+        "blockTypeConfidenceScore": 0.9934765289460475
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 681,
+      "topLeftY": 49,
+      "bottomRightX": 710,
+      "bottomRightY": 67,
+      "content": "321",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999677881073919,
+        "minimumContentConfidenceScore": 0.999677881073919,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 83,
+      "bottomRightX": 363,
+      "bottomRightY": 192,
+      "content": "Let us pay our obeisance to thee again and again: thou art lord Śāṅkara. We salute that god, who wears a trident, a *Khatvaṅga* (a club with a skull on the top), the moon, has the bull for his mount, who is powerful and the five-fold one.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901481526140672,
+        "minimumContentConfidenceScore": 0.7855527512664054,
+        "blockTypeConfidenceScore": 0.9996441677146661
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 346,
+      "topLeftY": 178,
+      "bottomRightX": 363,
+      "bottomRightY": 195,
+      "content": "38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991518306790235,
+        "minimumContentConfidenceScore": 0.9991518306790235,
+        "blockTypeConfidenceScore": 0.5277123969351721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 193,
+      "bottomRightX": 267,
+      "bottomRightY": 219,
+      "content": "ब्रह्माचिष्मान् भोगभूददैत्यहन्ता",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.773266547394843,
+        "minimumContentConfidenceScore": 0.699772907923226,
+        "blockTypeConfidenceScore": 0.9901361818032518
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 219,
+      "bottomRightX": 306,
+      "bottomRightY": 245,
+      "content": "यन्ता योद्धा वीतगर्भो जगत्याः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8751496764409585,
+        "minimumContentConfidenceScore": 0.7610691433316027,
+        "blockTypeConfidenceScore": 0.9991845586882586
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 244,
+      "bottomRightX": 267,
+      "bottomRightY": 268,
+      "content": "स त्वं स्तुतो नः प्रसीदत्वनन्तो",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9866383191655445,
+        "minimumContentConfidenceScore": 0.9589810692245201,
+        "blockTypeConfidenceScore": 0.9998489846428079
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 268,
+      "bottomRightX": 333,
+      "bottomRightY": 294,
+      "content": "नित्योद्रे कीं युक्तरूपः प्रधानः ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7280095886127881,
+        "minimumContentConfidenceScore": 0.3795078158864867,
+        "blockTypeConfidenceScore": 0.9997888057516477
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 294,
+      "bottomRightX": 364,
+      "bottomRightY": 425,
+      "content": "Thou art Brahmā and Agni, thou art the wearer of serpents, and the killers of demons, the restrainer, the warrior. The world has emanated from thy womb, (the purger of the pride of the world ?)$^{3}$; thou art without end (*Ananta*), always agitated (?) (*nityodrekin*) and ever free from bondage. O god! thou being praised by us be pleased with us.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9922897889118067,
+        "minimumContentConfidenceScore": 0.7938387818009381,
+        "blockTypeConfidenceScore": 0.9999066678402974
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 428,
+      "bottomRightX": 269,
+      "bottomRightY": 453,
+      "content": "परब्रह्मरूपी नियतैकमुक्तः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9639434459222502,
+        "minimumContentConfidenceScore": 0.9550649369420005,
+        "blockTypeConfidenceScore": 0.9996526256307561
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 453,
+      "bottomRightX": 308,
+      "bottomRightY": 480,
+      "content": "परज्योतिरूपी नियतस्त्वनन्तः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8852400858102829,
+        "minimumContentConfidenceScore": 0.8600048837135473,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 480,
+      "bottomRightX": 269,
+      "bottomRightY": 504,
+      "content": "परः पाररूपी नियतात्मभागी",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8660458224834987,
+        "minimumContentConfidenceScore": 0.7751408597601799,
+        "blockTypeConfidenceScore": 0.9999839070045525
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 504,
+      "bottomRightX": 335,
+      "bottomRightY": 531,
+      "content": "स नो भर्गरूपी गिरिशोऽस्तु भूत्यैः ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8799324232511526,
+        "minimumContentConfidenceScore": 0.5782938399926454,
+        "blockTypeConfidenceScore": 0.9999381342060671
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 534,
+      "bottomRightX": 366,
+      "bottomRightY": 642,
+      "content": "Thou art the supreme Brahman, the restrained one and free, in the form of supreme light, without the end; thou art supreme, and part of the supreme (or, thou doth enjoy in thyself).$^{7}$ Let that god Giriśa, (who is) Bharga, be pleased with us for our welfare.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960855042181219,
+        "minimumContentConfidenceScore": 0.8820701419491644,
+        "blockTypeConfidenceScore": 0.9999388493741573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 349,
+      "topLeftY": 622,
+      "bottomRightX": 366,
+      "bottomRightY": 639,
+      "content": "40",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994806366062967,
+        "minimumContentConfidenceScore": 0.9994806366062967,
+        "blockTypeConfidenceScore": 0.9996765706314049
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 642,
+      "bottomRightX": 311,
+      "bottomRightY": 666,
+      "content": "उमापति महामायं महादेवं जगत्पतिम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862089101869884,
+        "minimumContentConfidenceScore": 0.9750365015936517,
+        "blockTypeConfidenceScore": 0.9999302674272115
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 669,
+      "bottomRightX": 336,
+      "bottomRightY": 695,
+      "content": "शिवं शिवकरं शान्तं नमानः स प्रसीदतु ॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9718731652233388,
+        "minimumContentConfidenceScore": 0.8560709759583741,
+        "blockTypeConfidenceScore": 0.9999685297375228
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 698,
+      "bottomRightX": 368,
+      "bottomRightY": 793,
+      "content": "We salute the great lord (Mahādeva), the husband of Umā (Umāpati), the lord of the world, the possessor of great illusion, the auspicious one (Śiva), who causes auspicious events. May he be propitiated by us.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973117318010032,
+        "minimumContentConfidenceScore": 0.973471988734998,
+        "blockTypeConfidenceScore": 0.9998342073749112
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 352,
+      "topLeftY": 768,
+      "bottomRightX": 366,
+      "bottomRightY": 785,
+      "content": "41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995012387846677,
+        "minimumContentConfidenceScore": 0.9995012387846677,
+        "blockTypeConfidenceScore": 0.9995585245590196
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 827,
+      "bottomRightX": 287,
+      "bottomRightY": 849,
+      "content": "1. यो वा वीन्मथो जगत्याः V. 2. रूपयुक्तः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9148589062182548,
+        "minimumContentConfidenceScore": 0.4650291823718335,
+        "blockTypeConfidenceScore": 0.5510656935793673
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 853,
+      "bottomRightX": 209,
+      "bottomRightY": 873,
+      "content": "3. *Vita-garbha*, (*vita-garva*).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9894086010700199,
+        "minimumContentConfidenceScore": 0.9736823200458679,
+        "blockTypeConfidenceScore": 0.9999592320834669
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 875,
+      "bottomRightX": 313,
+      "bottomRightY": 898,
+      "content": "4. परब्रह्मरूपी V. 5. परं V. 6. मनोभंगरूपी V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9880310675146204,
+        "minimumContentConfidenceScore": 0.9084703857534276,
+        "blockTypeConfidenceScore": 0.9998679335453171
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 901,
+      "bottomRightX": 222,
+      "bottomRightY": 922,
+      "content": "7. *niyātmābhāgi*...*bhogi*).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8925063178511088,
+        "minimumContentConfidenceScore": 0.7852447186031744,
+        "blockTypeConfidenceScore": 0.9998183580434946
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 515,
+      "topLeftY": 93,
+      "bottomRightX": 580,
+      "bottomRightY": 114,
+      "content": "### श्रोत्रं उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7856312203847681,
+        "minimumContentConfidenceScore": 0.39818224013642595,
+        "blockTypeConfidenceScore": 0.9174797293077286
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 116,
+      "bottomRightX": 654,
+      "bottomRightY": 143,
+      "content": "इति स्तुतो महादेवः शक्राद्यं स्त्रिदशैः स्वयम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9062770713424908,
+        "minimumContentConfidenceScore": 0.6123382657964279,
+        "blockTypeConfidenceScore": 0.9965047646295958
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 141,
+      "bottomRightX": 681,
+      "bottomRightY": 166,
+      "content": "उमासङ्गं परित्यज्य भर्गोऽशान्तिदिवीकसः ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8499356406794537,
+        "minimumContentConfidenceScore": 0.5308938512885227,
+        "blockTypeConfidenceScore": 0.9982271685454441
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 168,
+      "bottomRightX": 463,
+      "bottomRightY": 187,
+      "content": "*Aurva said* :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8404937710452259,
+        "minimumContentConfidenceScore": 0.6215933908933122,
+        "blockTypeConfidenceScore": 0.5722539914508163
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 187,
+      "bottomRightX": 711,
+      "bottomRightY": 254,
+      "content": "Mahādeva thus being praised by the gods headed by Indra had given up his coition with Umā and had come to the gods.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987311159817039,
+        "minimumContentConfidenceScore": 0.9865287447337058,
+        "blockTypeConfidenceScore": 0.9997924996948935
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 694,
+      "topLeftY": 232,
+      "bottomRightX": 710,
+      "bottomRightY": 249,
+      "content": "42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999496962111042,
+        "minimumContentConfidenceScore": 0.9999496962111042,
+        "blockTypeConfidenceScore": 0.9993720424066977
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 255,
+      "bottomRightX": 654,
+      "bottomRightY": 280,
+      "content": "येन भावेन स तदा महामेयुनतत्परः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9565388014527756,
+        "minimumContentConfidenceScore": 0.7954312005101275,
+        "blockTypeConfidenceScore": 0.9998984440011163
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 280,
+      "bottomRightX": 681,
+      "bottomRightY": 306,
+      "content": "आसीन् तेनैव भावेन ब्रह्मादीनां ससाद ह ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9712513663415682,
+        "minimumContentConfidenceScore": 0.9116684979948227,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 306,
+      "bottomRightX": 711,
+      "bottomRightY": 372,
+      "content": "He approached Brahmā and the other gods exactly in the same state in which he had had the great sexual intercourse with Umā.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961662352374807,
+        "minimumContentConfidenceScore": 0.9387194280331864,
+        "blockTypeConfidenceScore": 0.9999870063564401
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 694,
+      "topLeftY": 352,
+      "bottomRightX": 710,
+      "bottomRightY": 368,
+      "content": "43",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999001125957424,
+        "minimumContentConfidenceScore": 0.9999001125957424,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 515,
+      "topLeftY": 374,
+      "bottomRightX": 584,
+      "bottomRightY": 397,
+      "content": "### ईश्वर उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9907811013090152,
+        "minimumContentConfidenceScore": 0.9820946951935385,
+        "blockTypeConfidenceScore": 0.9875271921703583
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 400,
+      "bottomRightX": 654,
+      "bottomRightY": 425,
+      "content": "अय तान् स सुरान् प्राह महादेवस्त्वरन्निव।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9157793816948555,
+        "minimumContentConfidenceScore": 0.673822364495985,
+        "blockTypeConfidenceScore": 0.9999883176260755
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 425,
+      "bottomRightX": 681,
+      "bottomRightY": 450,
+      "content": "किमर्थमागता यूयं तन्मे वदत निर्जरा ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8893912068223289,
+        "minimumContentConfidenceScore": 0.6566580370503254,
+        "blockTypeConfidenceScore": 0.9999849798550975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 452,
+      "bottomRightX": 465,
+      "bottomRightY": 472,
+      "content": "*Iivara said* :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8947919658973215,
+        "minimumContentConfidenceScore": 0.6852974884666053,
+        "blockTypeConfidenceScore": 0.9999552985160037
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 473,
+      "bottomRightX": 712,
+      "bottomRightY": 518,
+      "content": "Then Mahādeva asked them as if in great hurry. \"O gods! tell me quickly, why have you come to me?\" 44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9821707402589879,
+        "minimumContentConfidenceScore": 0.8405708424402604,
+        "blockTypeConfidenceScore": 0.999667278412272
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 528,
+      "topLeftY": 545,
+      "bottomRightX": 578,
+      "bottomRightY": 570,
+      "content": "### देवा ऊचुः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901271684056905,
+        "minimumContentConfidenceScore": 0.9823896307060376,
+        "blockTypeConfidenceScore": 0.9702269030207525
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 573,
+      "bottomRightX": 655,
+      "bottomRightY": 598,
+      "content": "तमूचुस्त्रिदशाः सर्वे ब्रह्मशक्र्युरोगमाः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8742267579368939,
+        "minimumContentConfidenceScore": 0.7564624576036988,
+        "blockTypeConfidenceScore": 0.9997658086034802
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 598,
+      "bottomRightX": 683,
+      "bottomRightY": 624,
+      "content": "त्वन्महामेयुनाद्भगं व्याकुलं सकलं जगत् ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9211475510608343,
+        "minimumContentConfidenceScore": 0.7166221006924366,
+        "blockTypeConfidenceScore": 0.9999873639751784
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 631,
+      "bottomRightX": 467,
+      "bottomRightY": 650,
+      "content": "*Daiva said* :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9251379016275904,
+        "minimumContentConfidenceScore": 0.7762249715534606,
+        "blockTypeConfidenceScore": 0.9994163345796981
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 652,
+      "bottomRightX": 716,
+      "bottomRightY": 714,
+      "content": "Replied the gods, led by Brahmā and Śakra, \"O Bharga! due to your great coition (with Umā) the entire world has been shaken.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984046323690573,
+        "minimumContentConfidenceScore": 0.9866106168847071,
+        "blockTypeConfidenceScore": 0.999892365596196
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 700,
+      "topLeftY": 697,
+      "bottomRightX": 716,
+      "bottomRightY": 713,
+      "content": "45",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999383725953737,
+        "minimumContentConfidenceScore": 0.9999383725953737,
+        "blockTypeConfidenceScore": 0.9999114353416858
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 716,
+      "bottomRightX": 659,
+      "bottomRightY": 742,
+      "content": "पृथिवी कम्पतेऽतीव सन्नैलवनकानना।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8460817761718028,
+        "minimumContentConfidenceScore": 0.6145464753828395,
+        "blockTypeConfidenceScore": 0.9997356636924765
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 742,
+      "bottomRightX": 688,
+      "bottomRightY": 767,
+      "content": "सागराः क्षुभिताः सर्वे नदा नद्यश्च शङ्कर ॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9334543063599361,
+        "minimumContentConfidenceScore": 0.7878323439443897,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 768,
+      "bottomRightX": 721,
+      "bottomRightY": 834,
+      "content": "The earth full of gardens, forests and mountains has kept on trembling highly. O Śāṅkara! the rivers and the rivulets, and the oceans all have been flurried (due to your coition). 46",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9905326321380474,
+        "minimumContentConfidenceScore": 0.8198407683004332,
+        "blockTypeConfidenceScore": 0.9998220521977731
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 834,
+      "bottomRightX": 664,
+      "bottomRightY": 859,
+      "content": "देवाश्च सर्वे दिक्पाला न शान्ति प्राप्नुवन्ति वै।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9107051265741645,
+        "minimumContentConfidenceScore": 0.7884621708673597,
+        "blockTypeConfidenceScore": 0.998829187493417
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 859,
+      "bottomRightX": 693,
+      "bottomRightY": 885,
+      "content": "तस्मात् त्वं सर्वलोकेश सकलानगुकम्पय ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.959133460550003,
+        "minimumContentConfidenceScore": 0.8738892796128813,
+        "blockTypeConfidenceScore": 0.9999850990607846
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 885,
+      "bottomRightX": 664,
+      "bottomRightY": 909,
+      "content": "त्यक्त्वा महामेयुनं तु रतिमात्रं नियोजय।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.957426541653413,
+        "minimumContentConfidenceScore": 0.9319084501211657,
+        "blockTypeConfidenceScore": 0.9999701985655173
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 909,
+      "bottomRightX": 722,
+      "bottomRightY": 931,
+      "content": "The gods and the protectors of the directions—all of",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935083320005111,
+        "minimumContentConfidenceScore": 0.9431776859213964,
+        "blockTypeConfidenceScore": 0.9946889736236524
+      },
+      "type": "text"
+    }
+  ]
+}

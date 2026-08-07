@@ -1,0 +1,600 @@
+{
+  "index": 70,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9633267909623583,
+    "minimumPageConfidenceScore": 0.22707464729358812
+  },
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 61,
+      "bottomRightX": 72,
+      "bottomRightY": 80,
+      "content": "340",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997294681256872,
+        "minimumContentConfidenceScore": 0.9997294681256872,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 618,
+      "topLeftY": 57,
+      "bottomRightX": 717,
+      "bottomRightY": 80,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944174043336083,
+        "minimumContentConfidenceScore": 0.9944174043336083,
+        "blockTypeConfidenceScore": 0.99997194121385
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 113,
+      "bottomRightX": 259,
+      "bottomRightY": 134,
+      "content": "# कपोत उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9048488544899823,
+        "minimumContentConfidenceScore": 0.7549147422790544,
+        "blockTypeConfidenceScore": 0.9701972782330337
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 138,
+      "bottomRightX": 332,
+      "bottomRightY": 162,
+      "content": "का त्वं कस्यासि वनिता पुत्री वा कस्य सुन्दरि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9602614894685835,
+        "minimumContentConfidenceScore": 0.8489174154559743,
+        "blockTypeConfidenceScore": 0.9997972661136226
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 165,
+      "bottomRightX": 347,
+      "bottomRightY": 190,
+      "content": "कस्मात् समागता वा त्वमुपांशु तटिनोजलम् ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9424982661278428,
+        "minimumContentConfidenceScore": 0.7263672131199745,
+        "blockTypeConfidenceScore": 0.999940398906774
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 190,
+      "bottomRightX": 139,
+      "bottomRightY": 207,
+      "content": "Kapota said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9676515147369106,
+        "minimumContentConfidenceScore": 0.9045423326210956,
+        "blockTypeConfidenceScore": 0.8926742409199382
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 209,
+      "bottomRightX": 376,
+      "bottomRightY": 271,
+      "content": "\"O beautiful one! who are you? Whose wife are you? Whose daughter are you? Where from have you come silently to the water of the river? 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9843851541675522,
+        "minimumContentConfidenceScore": 0.8333271775390845,
+        "blockTypeConfidenceScore": 0.999652983018083
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 272,
+      "bottomRightX": 312,
+      "bottomRightY": 295,
+      "content": "रूपं ते सोम्यमाह्लादि पूर्णचन्द्रनिभं मुखम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9800828734514293,
+        "minimumContentConfidenceScore": 0.9141284145652994,
+        "blockTypeConfidenceScore": 0.9859305863942935
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 297,
+      "bottomRightX": 318,
+      "bottomRightY": 320,
+      "content": "तिलपुष्पप्रतीकाशं नासिकायुगलं तव ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847143301237308,
+        "minimumContentConfidenceScore": 0.9631639981349743,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 321,
+      "bottomRightX": 305,
+      "bottomRightY": 343,
+      "content": "वातकम्पितनीलाञ्जसदृशे लोचने तव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.974421975980492,
+        "minimumContentConfidenceScore": 0.9027589515178356,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 345,
+      "bottomRightX": 305,
+      "bottomRightY": 370,
+      "content": "वाहू मनोहरो वृत्तो मृणालमुदलायती ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9124551172462334,
+        "minimumContentConfidenceScore": 0.8109821077833561,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 372,
+      "bottomRightX": 318,
+      "bottomRightY": 393,
+      "content": "ऊरू गजकरप्रस्थो मध्यं वेदिविलग्नकम् ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.915531713203195,
+        "minimumContentConfidenceScore": 0.8278860262104448,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 394,
+      "bottomRightX": 307,
+      "bottomRightY": 420,
+      "content": "ईदृशेन तु रूपेण न त्वं मानुषभामिनी¹ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9826916232155327,
+        "minimumContentConfidenceScore": 0.9437860212172523,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 421,
+      "bottomRightX": 346,
+      "bottomRightY": 444,
+      "content": "देवो वा दानवो वा त्वमप्सरोगुणशालिनी² ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9856942506481405,
+        "minimumContentConfidenceScore": 0.9197717238543544,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 446,
+      "bottomRightX": 323,
+      "bottomRightY": 469,
+      "content": "अथवा भोग्यभोगाय³ श्रीस्त्वं नारीत्वमागता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9754279648745852,
+        "minimumContentConfidenceScore": 0.915673461256103,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 471,
+      "bottomRightX": 346,
+      "bottomRightY": 494,
+      "content": "अपर्णो वा शची वा त्वं तन्मे वद मनोहरे ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9660921100691089,
+        "minimumContentConfidenceScore": 0.853175578182134,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 497,
+      "bottomRightX": 376,
+      "bottomRightY": 731,
+      "content": "Your figure is pleasing and indicates good fortune, the face resembles the full moon, the pair of nostrils looks like the sesame of flower, the two eyes of yours seem to be two blue lotuses shaken by the wind, the two long round arms of yours are charming and soft like the stem of lotus, the two thighs of yours with an alter at the root between them look like the trunk of elephant; with this figure I wonder if you are a woman or a goddess or a heavenly nymph of good qualities. O attractive one! tell me, if you are the goddess Lakṣmī herself, who has assumed the form of woman for enjoying the enjoyable things, or, are you Aparṇā or Śacī? 8-11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954001393996951,
+        "minimumContentConfidenceScore": 0.7623482695523695,
+        "blockTypeConfidenceScore": 0.9999513649749275
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 733,
+      "bottomRightX": 253,
+      "bottomRightY": 754,
+      "content": "# घोर्य उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6516219083763676,
+        "minimumContentConfidenceScore": 0.38058731349173974,
+        "blockTypeConfidenceScore": 0.9980555508341629
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 756,
+      "bottomRightX": 323,
+      "bottomRightY": 781,
+      "content": "इति वाक्यं मुनेः श्रुत्वा जलादुत्तीर्य भामिनी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9666343484150414,
+        "minimumContentConfidenceScore": 0.8613041432166014,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 782,
+      "bottomRightX": 344,
+      "bottomRightY": 807,
+      "content": "प्रणम्य तं मुनिं नभ्रा वचनं चेदमब्रवीत् ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9348504421117828,
+        "minimumContentConfidenceScore": 0.8186319972793393,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 807,
+      "bottomRightX": 134,
+      "bottomRightY": 823,
+      "content": "Aurva said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9947190535861384,
+        "minimumContentConfidenceScore": 0.9902096981506151,
+        "blockTypeConfidenceScore": 0.9998948684630514
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 830,
+      "bottomRightX": 374,
+      "bottomRightY": 893,
+      "content": "The majestic lady having heard the words of the sage came out from the water and spoke to the sage after she saluted him with humility. 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999193674932982,
+        "minimumContentConfidenceScore": 0.9990647249879635,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 919,
+      "bottomRightX": 313,
+      "bottomRightY": 940,
+      "content": "1. कामिनी M. 2. त्वमप्सरोगणकामिनी M. 3. भाग्य V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9661808129179881,
+        "minimumContentConfidenceScore": 0.7444027047895473,
+        "blockTypeConfidenceScore": 0.9797340105611562
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 104,
+      "bottomRightX": 665,
+      "bottomRightY": 129,
+      "content": "अहं तारायती नाम्ना ककुत्स्थस्य सुता सती ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9630299132881583,
+        "minimumContentConfidenceScore": 0.8487372994664591,
+        "blockTypeConfidenceScore": 0.9998457669779236
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 130,
+      "bottomRightX": 679,
+      "bottomRightY": 153,
+      "content": "चन्द्रशेखरभूपस्य भार्या जानीहि मां मुने ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9777197055491963,
+        "minimumContentConfidenceScore": 0.8800379712659667,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 154,
+      "bottomRightX": 721,
+      "bottomRightY": 196,
+      "content": "O sage! I am Tārāvatī, the chaste daughter of Kakutstha, the wife of the king Candraśekhara; be it known to you. 13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919943494790847,
+        "minimumContentConfidenceScore": 0.9362511854437097,
+        "blockTypeConfidenceScore": 0.999963523288439
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 197,
+      "bottomRightX": 657,
+      "bottomRightY": 221,
+      "content": "नाहं देवी न गन्धर्वी न यक्षी न च राक्षसी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9773660883600671,
+        "minimumContentConfidenceScore": 0.8512344326455067,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 223,
+      "bottomRightX": 680,
+      "bottomRightY": 248,
+      "content": "मानुष्यहं नृपसुता चारित्रव्रतधारिणी ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9305110179677347,
+        "minimumContentConfidenceScore": 0.7540238056007873,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 250,
+      "bottomRightX": 722,
+      "bottomRightY": 310,
+      "content": "I am neither a gandharva woman nor a woman of the yakṣas, nor am I demoness, but a woman, who has taken the vow of maintaining chastity (good conduct). 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9941648020189068,
+        "minimumContentConfidenceScore": 0.8682653715859744,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 538,
+      "topLeftY": 311,
+      "bottomRightX": 603,
+      "bottomRightY": 332,
+      "content": "# कपोत उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991997131339723,
+        "minimumContentConfidenceScore": 0.9980732443617326,
+        "blockTypeConfidenceScore": 0.9996969426627755
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 337,
+      "bottomRightX": 686,
+      "bottomRightY": 363,
+      "content": "त्वां दृष्ट्वा मां स्वयं कामः सञ्जुतः सञ्जुमाय ते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9279888308398926,
+        "minimumContentConfidenceScore": 0.7225784629490029,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 365,
+      "bottomRightX": 707,
+      "bottomRightY": 389,
+      "content": "पीडितश्चापि तेनाहं त्वया शक्त्या समक्षया ॥१५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973002343828606,
+        "minimumContentConfidenceScore": 0.9923438029571168,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 390,
+      "bottomRightX": 481,
+      "bottomRightY": 408,
+      "content": "Kapota said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995360890501873,
+        "minimumContentConfidenceScore": 0.9992871892566434,
+        "blockTypeConfidenceScore": 0.999874250008407
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 410,
+      "bottomRightX": 723,
+      "bottomRightY": 498,
+      "content": "Since I have seen you the cupid (Kāma) has occupied my mind and prompted me for having sexual intercourse with you; I have been extremely oppressed by him as well as by you who are in the form of a woman in front of me. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996415983872152,
+        "minimumContentConfidenceScore": 0.985895129071072,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 499,
+      "bottomRightX": 668,
+      "bottomRightY": 524,
+      "content": "स्मरसागरकल्लोलपतितं मां निराकुलम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995834092888189,
+        "minimumContentConfidenceScore": 0.985325443984251,
+        "blockTypeConfidenceScore": 0.9999785427891018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 525,
+      "bottomRightX": 696,
+      "bottomRightY": 549,
+      "content": "त्वदृशतरिणा त्राहि तूर्णं त्वं मृदुभाषिणी¹ ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.949749613274971,
+        "minimumContentConfidenceScore": 0.8675427427995073,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 550,
+      "bottomRightX": 724,
+      "bottomRightY": 638,
+      "content": "O soft-spoken one! I am drowning in the midst of the waves of the lustful desire, and, am unable to find the shore; please save me from drowning by the boat that is in the form of your two thighs. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999944198799661,
+        "minimumContentConfidenceScore": 0.9992091608288111,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 638,
+      "bottomRightX": 655,
+      "bottomRightY": 663,
+      "content": "मत्तः पुत्रद्वयं चारु रूपलक्षणसंयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9609349997167401,
+        "minimumContentConfidenceScore": 0.8697474744967107,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 663,
+      "bottomRightX": 685,
+      "bottomRightY": 687,
+      "content": "भविष्यति महाभागे बलवीर्ययुतं महत् ॥१७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9852289282759529,
+        "minimumContentConfidenceScore": 0.9551166862488217,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 689,
+      "bottomRightX": 724,
+      "bottomRightY": 756,
+      "content": "O excellent woman! you shall be blessed with two handsome sons with good figure and auspicious signs, strong and energetic, by me. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998573325438533,
+        "minimumContentConfidenceScore": 0.99810744554146,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 525,
+      "topLeftY": 756,
+      "bottomRightX": 609,
+      "bottomRightY": 778,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9789434678112999,
+        "minimumContentConfidenceScore": 0.9374803535917683,
+        "blockTypeConfidenceScore": 0.9999529145487657
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 785,
+      "bottomRightX": 655,
+      "bottomRightY": 811,
+      "content": "कपोतस्य वचः श्रुत्वा भयदुःखसमाकुला ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948032369259246,
+        "minimumContentConfidenceScore": 0.9843074133855189,
+        "blockTypeConfidenceScore": 0.9999145342443286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 812,
+      "bottomRightX": 697,
+      "bottomRightY": 835,
+      "content": "जगाद गद्गदं वाक्यं वामिन्यथ ककुत्स्थजा ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9215582313395482,
+        "minimumContentConfidenceScore": 0.7728311619532082,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 836,
+      "bottomRightX": 725,
+      "bottomRightY": 901,
+      "content": "The daughter of Kakutstha hearing the utterances of the sage Kapota was frightened and hurt, she spoke in a faulting voice, though she had been an elloquent speaker. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9878803159124167,
+        "minimumContentConfidenceScore": 0.7068111856609662,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 915,
+      "bottomRightX": 478,
+      "bottomRightY": 936,
+      "content": "1. भाषिणि M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9431761235192863,
+        "minimumContentConfidenceScore": 0.9076640064779342,
+        "blockTypeConfidenceScore": 0.9806342275760831
+      },
+      "type": "references"
+    }
+  ]
+}

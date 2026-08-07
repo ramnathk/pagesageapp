@@ -1,0 +1,639 @@
+{
+  "index": 88,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1023,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9564004274322704,
+    "minimumPageConfidenceScore": 0.16618549514481032
+  },
+  "blocks": [
+    {
+      "topLeftX": 13,
+      "topLeftY": 55,
+      "bottomRightX": 120,
+      "bottomRightY": 77,
+      "content": "Chapter Forty",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994119017398675,
+        "minimumContentConfidenceScore": 0.9988311944010891,
+        "blockTypeConfidenceScore": 0.9992741352121539
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 659,
+      "topLeftY": 60,
+      "bottomRightX": 687,
+      "bottomRightY": 79,
+      "content": "265",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946767070875671,
+        "minimumContentConfidenceScore": 0.9946767070875671,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 98,
+      "bottomRightX": 277,
+      "bottomRightY": 128,
+      "content": "पतिते तनये देवी पृथ्वी दुष्ट्या शरोरकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.821447713754033,
+        "minimumContentConfidenceScore": 0.5805798101696301,
+        "blockTypeConfidenceScore": 0.9995352998107653
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 128,
+      "bottomRightX": 311,
+      "bottomRightY": 154,
+      "content": "शोकयेमं तदा सेहे ज्ञाला कालं तदागतम् ॥१०६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8024593817813016,
+        "minimumContentConfidenceScore": 0.42764603620826847,
+        "blockTypeConfidenceScore": 0.9999008277075381
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 22,
+      "topLeftY": 154,
+      "bottomRightX": 343,
+      "bottomRightY": 216,
+      "content": "The goddess Prthvi having seen the body of her son thus falling some how controlled the emotion of sorrow considering that the time of his end had ripened. 109",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9890937314426977,
+        "minimumContentConfidenceScore": 0.8037564995011098,
+        "blockTypeConfidenceScore": 0.999991059383269
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 217,
+      "bottomRightX": 278,
+      "bottomRightY": 244,
+      "content": "अदितेः कुण्डलमुगं स्वयमादाय काश्यपी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9071378270799914,
+        "minimumContentConfidenceScore": 0.6434366835006903,
+        "blockTypeConfidenceScore": 0.9998616171657796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 244,
+      "bottomRightX": 313,
+      "bottomRightY": 269,
+      "content": "उपातिष्ठत गोविन्दं वचनं चेदमब्रवीत् ॥११०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9203508099894213,
+        "minimumContentConfidenceScore": 0.81672224701899,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 21,
+      "topLeftY": 269,
+      "bottomRightX": 343,
+      "bottomRightY": 312,
+      "content": "Kāśyapi (Prthvi) taking the pair of earrings of Aditi in her hands approached Govinda and spoke thus. 110",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9834517368049333,
+        "minimumContentConfidenceScore": 0.714669488750817,
+        "blockTypeConfidenceScore": 0.9999870063564401
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 154,
+      "topLeftY": 313,
+      "bottomRightX": 212,
+      "bottomRightY": 339,
+      "content": "पृथिव्युचाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6871199874659638,
+        "minimumContentConfidenceScore": 0.6871199874659638,
+        "blockTypeConfidenceScore": 0.8797941016981201
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 339,
+      "bottomRightX": 272,
+      "bottomRightY": 366,
+      "content": "त्वया वराहरूपेण यदाहं चोद्धता पुरा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9017355677441846,
+        "minimumContentConfidenceScore": 0.6888379062462898,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 366,
+      "bottomRightX": 276,
+      "bottomRightY": 390,
+      "content": "तथा त्वदुगात्रसंस्पर्शात् पुत्रो मे नरकः स्थितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9380229893842197,
+        "minimumContentConfidenceScore": 0.7330560351903155,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 390,
+      "bottomRightX": 311,
+      "bottomRightY": 417,
+      "content": "सोऽयं त्वया पालितश्च पातितश्चाधुना सुतः ॥१११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9711005274015837,
+        "minimumContentConfidenceScore": 0.9322795552206049,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 22,
+      "topLeftY": 415,
+      "bottomRightX": 88,
+      "bottomRightY": 435,
+      "content": "Prthvi said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9536972343985041,
+        "minimumContentConfidenceScore": 0.8667281934644036,
+        "blockTypeConfidenceScore": 0.9761640303235779
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 21,
+      "topLeftY": 437,
+      "bottomRightX": 343,
+      "bottomRightY": 523,
+      "content": "In the past when you had raised me, assuming the form of a boar, (from the ocean) I had physical contact with you and then Naraka was conceived by me. You brought up that son of yours and now you yourself killed him. 111",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993110585390282,
+        "minimumContentConfidenceScore": 0.9792860869286216,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 524,
+      "bottomRightX": 277,
+      "bottomRightY": 551,
+      "content": "गृह्णा कुण्डले चैते अदितेः सर्वकामदे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8331105261078867,
+        "minimumContentConfidenceScore": 0.5040065809093622,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 551,
+      "bottomRightX": 311,
+      "bottomRightY": 576,
+      "content": "सन्तति चास्य गोविन्द प्रतिपालय नित्यदा ॥११२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9188897121606275,
+        "minimumContentConfidenceScore": 0.7443131250229668,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 22,
+      "topLeftY": 576,
+      "bottomRightX": 343,
+      "bottomRightY": 616,
+      "content": "Take this pair of earrings of Aditi, which fulfils all the desires. O Govinda protect his (Naraka's) progeny for ever.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991097278646913,
+        "minimumContentConfidenceScore": 0.9866006604670902,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 617,
+      "bottomRightX": 221,
+      "bottomRightY": 643,
+      "content": "श्रीभगवानुचाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9581718678156584,
+        "minimumContentConfidenceScore": 0.9581718678156584,
+        "blockTypeConfidenceScore": 0.9998872407290764
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 643,
+      "bottomRightX": 277,
+      "bottomRightY": 670,
+      "content": "भारावतरणे देवि नरकस्य वधः पुराः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9780683502591603,
+        "minimumContentConfidenceScore": 0.9458141506630438,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 670,
+      "bottomRightX": 311,
+      "bottomRightY": 697,
+      "content": "त्वयैव प्रापितो यस्मात् तेनांसो निहृतो मया ॥११३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9139424482820655,
+        "minimumContentConfidenceScore": 0.7943257019742931,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 22,
+      "topLeftY": 697,
+      "bottomRightX": 127,
+      "bottomRightY": 718,
+      "content": "Śrī Bhagavān said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9876751748007784,
+        "minimumContentConfidenceScore": 0.9579996496967363,
+        "blockTypeConfidenceScore": 0.9998711513688372
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 21,
+      "topLeftY": 718,
+      "bottomRightX": 343,
+      "bottomRightY": 783,
+      "content": "O goddess Prthvi ! you yourself requested me, in order to remove the burden (from the earth), in the past, to kill Naraka it is why Naraka was killed by me. 113",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9933017799967755,
+        "minimumContentConfidenceScore": 0.8067568719143636,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 783,
+      "bottomRightX": 278,
+      "bottomRightY": 809,
+      "content": "पालयिष्येऽस्य सन्तानं देवि त्वहचनादहम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9403675890516393,
+        "minimumContentConfidenceScore": 0.8514095607246194,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 809,
+      "bottomRightX": 311,
+      "bottomRightY": 835,
+      "content": "प्रागज्योतिषेऽभिषेण्यामि नप्तारं भगवत्सकम् ॥११४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8751182717859727,
+        "minimumContentConfidenceScore": 0.79852283808117,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 21,
+      "topLeftY": 836,
+      "bottomRightX": 343,
+      "bottomRightY": 902,
+      "content": "O goddess Prthvi ! in order to comply with your request I shall protect his son, and anoint your grandson Bhagadatta on the throne of Prāgjyotha. 114",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.981494295533343,
+        "minimumContentConfidenceScore": 0.7800022530623828,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 903,
+      "bottomRightX": 278,
+      "bottomRightY": 931,
+      "content": "एवमुक्त्वा महाबाहुभगवान् मधुसूदनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8937658035401387,
+        "minimumContentConfidenceScore": 0.8035309631376655,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 931,
+      "bottomRightX": 311,
+      "bottomRightY": 957,
+      "content": "अन्तःपुरं विवेशाय नरकस्य धनालयम् ॥११५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9427320287008998,
+        "minimumContentConfidenceScore": 0.842969367974996,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 380,
+      "topLeftY": 101,
+      "bottomRightX": 686,
+      "bottomRightY": 146,
+      "content": "The great-armed Madhusudana having said thus entered into the treasury of Naraka located inside the seraglio. 115",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997990473478742,
+        "minimumContentConfidenceScore": 0.9988794981173796,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 146,
+      "bottomRightX": 622,
+      "bottomRightY": 170,
+      "content": "स तत्र ददृशे वांरो रत्नानि विविधानि च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.909881341659653,
+        "minimumContentConfidenceScore": 0.5558666210615241,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 170,
+      "bottomRightX": 656,
+      "bottomRightY": 196,
+      "content": "राशीभूतानि शुद्धानि पर्वतानिव राजतः ॥११६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8962296213232884,
+        "minimumContentConfidenceScore": 0.6774828601493789,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 380,
+      "topLeftY": 196,
+      "bottomRightX": 686,
+      "bottomRightY": 257,
+      "content": "The hero (Kṛṣṇa) had seen varieties of pure precious stones and gems accumulated there, and the heaps of silver, looked like a mountain. 116",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993860965988728,
+        "minimumContentConfidenceScore": 0.9870476924370186,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 258,
+      "bottomRightX": 622,
+      "bottomRightY": 286,
+      "content": "मुक्तामणिप्रवालानां वैदूर्यस्य च पर्वतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.969312753669408,
+        "minimumContentConfidenceScore": 0.8802856417748839,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 286,
+      "bottomRightX": 656,
+      "bottomRightY": 311,
+      "content": "तथा रजतकूटानि वज्रकूटानि माधवः ॥११७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9800813638882471,
+        "minimumContentConfidenceScore": 0.9367701242057382,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 311,
+      "bottomRightX": 637,
+      "bottomRightY": 336,
+      "content": "सुवर्णसंज्ञयान् रुद्रमदण्डान् रत्नमयस्त्रजान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7508219625309377,
+        "minimumContentConfidenceScore": 0.6345921403753015,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 336,
+      "bottomRightX": 656,
+      "bottomRightY": 359,
+      "content": "वाह्नानि विचित्राणि यानानि शयनानि च ॥११८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8917306904069148,
+        "minimumContentConfidenceScore": 0.5619553999773911,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 359,
+      "bottomRightX": 621,
+      "bottomRightY": 385,
+      "content": "चचितानि स्वर्णरत्नमिहाह्रीणि महान्ति च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7698167706667844,
+        "minimumContentConfidenceScore": 0.4069072200262636,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 380,
+      "topLeftY": 387,
+      "bottomRightX": 685,
+      "bottomRightY": 475,
+      "content": "Mādhava observed there the mountains of pearls, gems, corals, Lapislazuli (cat's eyes), diamonds (vajra) and also gold and silver accumulated like mountains, the golden flags flying on the poles of gold, varieties of draught animals and chariots, and costly huge beds studded with gold and gems. 117-119a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9844574398713548,
+        "minimumContentConfidenceScore": 0.6651850890628332,
+        "blockTypeConfidenceScore": 0.9999781851762466
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 641,
+      "topLeftY": 472,
+      "bottomRightX": 686,
+      "bottomRightY": 489,
+      "content": "117-119a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.986949662187614,
+        "minimumContentConfidenceScore": 0.986949662187614,
+        "blockTypeConfidenceScore": 0.9833836852232181
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 493,
+      "bottomRightX": 654,
+      "bottomRightY": 518,
+      "content": "यद् यद् दृष्टं च यावच्च धनं रलं मणिस्तथा ॥११९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9532282855046178,
+        "minimumContentConfidenceScore": 0.8650794554816594,
+        "blockTypeConfidenceScore": 0.9999860527077029
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 518,
+      "bottomRightX": 624,
+      "bottomRightY": 544,
+      "content": "भुवि तादृक् च नो दृष्टमन्यत्र नरकालयात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9026546145215318,
+        "minimumContentConfidenceScore": 0.7292162597594594,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 544,
+      "bottomRightX": 658,
+      "bottomRightY": 566,
+      "content": "न कुचेरस्य नरेन्द्रस्य न यमस्याप्यपां पतेः ॥१२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9575189139672139,
+        "minimumContentConfidenceScore": 0.8288131966004326,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 566,
+      "bottomRightX": 624,
+      "bottomRightY": 590,
+      "content": "तावन्ति धनरत्नानि यावन्ति नरकालये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9929662859833591,
+        "minimumContentConfidenceScore": 0.986884975537187,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 590,
+      "bottomRightX": 658,
+      "bottomRightY": 615,
+      "content": "केशवोऽप्यथ तत्रैव नारदेन च संगतः ॥१२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9734541486889919,
+        "minimumContentConfidenceScore": 0.9198835444407865,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 380,
+      "topLeftY": 616,
+      "bottomRightX": 690,
+      "bottomRightY": 785,
+      "content": "The accumulated wealth, the precious stones and the gems, what he had seen there, such things could not be found anywhere on this earth except in the palace of Naraka. That much quantity of gold and gems, which were stored in the treasury of Naraka had not been available either in the residence of Kub'ra, or that Indra or that of Yama or that of the lord of the water (Varuna). Nārada also came there and he met Kōśava (Kṛṣṇa). 119b-121",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9886400105019146,
+        "minimumContentConfidenceScore": 0.45872738674083396,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 785,
+      "bottomRightX": 627,
+      "bottomRightY": 811,
+      "content": "अवेश्यान्तःपुरधनं सारं सारतरं ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9507869484756484,
+        "minimumContentConfidenceScore": 0.7618126389959888,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 811,
+      "bottomRightX": 661,
+      "bottomRightY": 837,
+      "content": "तेषां समावदे ग्राह्यं प्रभूतं परवीरहा ॥१२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9517525229285377,
+        "minimumContentConfidenceScore": 0.894672115477261,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 386,
+      "topLeftY": 837,
+      "bottomRightX": 692,
+      "bottomRightY": 910,
+      "content": "The killer of the powerful enemy (Kṛṣṇa) after thoroughly examining the royal treasure of Naraka collected a huge quantity of them, the most valuable ones among the valuables. 122",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996381234543663,
+        "minimumContentConfidenceScore": 0.9924974060208755,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 378,
+      "topLeftY": 920,
+      "bottomRightX": 535,
+      "bottomRightY": 944,
+      "content": "1. राशीहृगानि M. 2. तावत् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.910785015643855,
+        "minimumContentConfidenceScore": 0.5803343794610318,
+        "blockTypeConfidenceScore": 0.7364776884494215
+      },
+      "type": "footer"
+    }
+  ]
+}

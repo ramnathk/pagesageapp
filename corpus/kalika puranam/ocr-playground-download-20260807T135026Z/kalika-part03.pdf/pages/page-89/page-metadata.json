@@ -1,0 +1,600 @@
+{
+  "index": 88,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1024,
+    "width": 780
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9611910025661322,
+    "minimumPageConfidenceScore": 0.055794577255683674
+  },
+  "blocks": [
+    {
+      "topLeftX": 60,
+      "topLeftY": 44,
+      "bottomRightX": 214,
+      "bottomRightY": 67,
+      "content": "Chapter Twenty Five",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997787266549647,
+        "minimumContentConfidenceScore": 0.9993569220465575,
+        "blockTypeConfidenceScore": 0.999993012578946
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 701,
+      "topLeftY": 57,
+      "bottomRightX": 728,
+      "bottomRightY": 76,
+      "content": "171",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999984502816872,
+        "minimumContentConfidenceScore": 0.9999984502816872,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 106,
+      "bottomRightX": 272,
+      "bottomRightY": 131,
+      "content": "पञ्चविक्षोऽध्यायः⁴",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6156606789611809,
+        "minimumContentConfidenceScore": 0.6156606789611809,
+        "blockTypeConfidenceScore": 0.6210859040304233
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 162,
+      "topLeftY": 140,
+      "bottomRightX": 300,
+      "bottomRightY": 162,
+      "content": "# CHAPTER TWENTY FIVE",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8827789390074579,
+        "minimumContentConfidenceScore": 0.5312046764745395,
+        "blockTypeConfidenceScore": 0.9323853931064104
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 172,
+      "topLeftY": 171,
+      "bottomRightX": 278,
+      "bottomRightY": 195,
+      "content": "(The Varāha-creation)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961311947712663,
+        "minimumContentConfidenceScore": 0.9927696630132082,
+        "blockTypeConfidenceScore": 0.9921596918286045
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 229,
+      "bottomRightX": 265,
+      "bottomRightY": 253,
+      "content": "मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8564461363123721,
+        "minimumContentConfidenceScore": 0.8436054918620627,
+        "blockTypeConfidenceScore": 0.9458781105108559
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 259,
+      "bottomRightX": 320,
+      "bottomRightY": 285,
+      "content": "कालो नाम स्वयं देवः सृष्टिस्थित्यन्तकारकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8701875004739484,
+        "minimumContentConfidenceScore": 0.42622237955991643,
+        "blockTypeConfidenceScore": 0.9989229133631325
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 287,
+      "bottomRightX": 340,
+      "bottomRightY": 316,
+      "content": "अविच्छिन्नः स प्रलयं स्तेन भागेन केनचित् ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9336356434559191,
+        "minimumContentConfidenceScore": 0.7621702370915628,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 317,
+      "bottomRightX": 172,
+      "bottomRightY": 337,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9350292332016723,
+        "minimumContentConfidenceScore": 0.8810693089957191,
+        "blockTypeConfidenceScore": 0.9992704948873816
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 339,
+      "bottomRightX": 380,
+      "bottomRightY": 404,
+      "content": "Kāla (Time), the god is indivisible and continuous one, the creator, preserver and the destroyer; the deluge is a part of Time.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9829868191088861,
+        "minimumContentConfidenceScore": 0.6985270177766827,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 407,
+      "bottomRightX": 297,
+      "bottomRightY": 435,
+      "content": "लयभागे व्यतीते तु सियुसा समजायत।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8900449537792063,
+        "minimumContentConfidenceScore": 0.5062563870534771,
+        "blockTypeConfidenceScore": 0.9994337191228584
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 436,
+      "bottomRightX": 322,
+      "bottomRightY": 460,
+      "content": "ज्ञानरूपस्य च तदा परमव्रह्मणो विभोः ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.936824998167022,
+        "minimumContentConfidenceScore": 0.6594676535450529,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 461,
+      "bottomRightX": 376,
+      "bottomRightY": 528,
+      "content": "That part of Time, the deluge having been over, the desire for the creation occurred in the mind of the Lord, the Supreme Brahman, the knowledge itself.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996275402066613,
+        "minimumContentConfidenceScore": 0.9922590512142783,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 530,
+      "bottomRightX": 325,
+      "bottomRightY": 555,
+      "content": "ततोऽस्य प्रकृतिस्तेन सम्यक्संक्षोभिता ध्रिया²।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9630827748003074,
+        "minimumContentConfidenceScore": 0.9173638667509231,
+        "blockTypeConfidenceScore": 0.9999891520726072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 555,
+      "bottomRightX": 340,
+      "bottomRightY": 581,
+      "content": "संक्षुब्धा सर्वकार्यार्थं मभूत् सा त्रिगुणात्मिका ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9367536261836222,
+        "minimumContentConfidenceScore": 0.7701029319436092,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 582,
+      "bottomRightX": 376,
+      "bottomRightY": 670,
+      "content": "Then the Lord caused his Primordial Force to be shaken by his intellect. The Primordial Force, composed of three attributes, thus being shaken turned to be capable of other activities.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999682324361631,
+        "minimumContentConfidenceScore": 0.99966751666427,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 671,
+      "bottomRightX": 315,
+      "bottomRightY": 695,
+      "content": "यथा सन्निधिमात्रेण गन्धः क्षोभाय जायते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9743252535253195,
+        "minimumContentConfidenceScore": 0.9381999052609087,
+        "blockTypeConfidenceScore": 0.9998312281358948
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 696,
+      "bottomRightX": 321,
+      "bottomRightY": 724,
+      "content": "मनसो लोककर्तृत्वात्तथासौ परमेश्वरः ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9612817620826964,
+        "minimumContentConfidenceScore": 0.8520459151898349,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 726,
+      "bottomRightX": 376,
+      "bottomRightY": 816,
+      "content": "By its proximity the smell causes the mind to agitate, though in reality it is not the cause; the same way, in common usages, the Supreme Being is regarded as the cause of agitation of the Primordial Force.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997923494966908,
+        "minimumContentConfidenceScore": 0.9947966859244661,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 818,
+      "bottomRightX": 317,
+      "bottomRightY": 844,
+      "content": "स एव क्षोभको ब्रह्मचर्यं परमेश्वरः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8827413877622338,
+        "minimumContentConfidenceScore": 0.4944377441479308,
+        "blockTypeConfidenceScore": 0.9999744898630243
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 845,
+      "bottomRightX": 344,
+      "bottomRightY": 870,
+      "content": "स संकोचविकाशाभ्यां स्नेहेऽपि च स्थितः ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8582523505640122,
+        "minimumContentConfidenceScore": 0.26909295524074517,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 882,
+      "bottomRightX": 165,
+      "bottomRightY": 904,
+      "content": "• पञ्चविक्षोऽध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7957636515574049,
+        "minimumContentConfidenceScore": 0.5286800880804067,
+        "blockTypeConfidenceScore": 0.7411250727084984
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 907,
+      "bottomRightX": 197,
+      "bottomRightY": 930,
+      "content": "1. अविच्छिन्नः स्वप्रलयः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9904738670699691,
+        "minimumContentConfidenceScore": 0.9649460344619228,
+        "blockTypeConfidenceScore": 0.9923480699471704
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 933,
+      "bottomRightX": 148,
+      "bottomRightY": 954,
+      "content": "2. भिषा V. M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8789500165704665,
+        "minimumContentConfidenceScore": 0.5886063365804683,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 98,
+      "bottomRightX": 725,
+      "bottomRightY": 183,
+      "content": "That Supreme Being, Brahman, is both the subject (cause) and object of agitation. The Supreme Being by his power of substraction (saṃkaca) and expansion (vikāsa) exists as Pradhāna also.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9789758762230454,
+        "minimumContentConfidenceScore": 0.70376798864126,
+        "blockTypeConfidenceScore": 0.9992464503235793
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 187,
+      "bottomRightX": 654,
+      "bottomRightY": 212,
+      "content": "इच्छामात्रेण पुरुषः भूच्छ्रयं परमेश्वरः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8367090298178098,
+        "minimumContentConfidenceScore": 0.36716908399359804,
+        "blockTypeConfidenceScore": 0.9996538169029469
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 213,
+      "bottomRightX": 657,
+      "bottomRightY": 237,
+      "content": "ततः संक्षोभयामास पुनरेव जगत्यतिः ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9802098622940273,
+        "minimumContentConfidenceScore": 0.9336108610908852,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 239,
+      "bottomRightX": 725,
+      "bottomRightY": 281,
+      "content": "The Primordial Force (Prakṛti) at the will of Parameśvara, the puruṣa (Soul) agitates for the creation.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939888464901094,
+        "minimumContentConfidenceScore": 0.9476530304470362,
+        "blockTypeConfidenceScore": 0.999952080163394
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 283,
+      "bottomRightX": 681,
+      "bottomRightY": 308,
+      "content": "गुणसाम्यात्ततस्तस्मात् क्षेत्रज्ञाधिष्ठितात् ततः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9814023794264287,
+        "minimumContentConfidenceScore": 0.9682401654605245,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 309,
+      "bottomRightX": 660,
+      "bottomRightY": 332,
+      "content": "गुणव्यञ्जनसंभूतिः सर्गकाले बभूव ह ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9244501647808365,
+        "minimumContentConfidenceScore": 0.8372409356993822,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 333,
+      "bottomRightX": 725,
+      "bottomRightY": 399,
+      "content": "The Primordial Force (Prakṛti) which maintains equilibrium having been possessed by the soul (kṣetrajña) manifests with the attributes at the time of creation.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996878263698096,
+        "minimumContentConfidenceScore": 0.9295694162572159,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 400,
+      "bottomRightX": 654,
+      "bottomRightY": 425,
+      "content": "प्रधानतत्त्वादुद्धृतमीश्वरेच्छासमीरितात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8638732803547275,
+        "minimumContentConfidenceScore": 0.8638732803547275,
+        "blockTypeConfidenceScore": 0.9999902249342363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 427,
+      "bottomRightX": 666,
+      "bottomRightY": 453,
+      "content": "महत्तत्वं प्रथमतस्तत् प्रधानं समावृणोत् ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9074058098858426,
+        "minimumContentConfidenceScore": 0.7709686087607786,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 454,
+      "bottomRightX": 725,
+      "bottomRightY": 517,
+      "content": "At first by the desire of the Supreme Being emerges 'great' or 'intellect' (mahat) from the unevolved matter (pradhāna), and pradhāna keeps it concealed within itself.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969599598154304,
+        "minimumContentConfidenceScore": 0.9472475749414844,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 518,
+      "bottomRightX": 641,
+      "bottomRightY": 542,
+      "content": "प्रधानेनावृतात्तस्मादहङ्कारो व्यजायत।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.969771921136678,
+        "minimumContentConfidenceScore": 0.9543197531502721,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 542,
+      "bottomRightX": 668,
+      "bottomRightY": 569,
+      "content": "वैकारिकस्तेजसत्त्वं भूतादिश्चैव तामसः ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8940145620135982,
+        "minimumContentConfidenceScore": 0.6864010195747714,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 575,
+      "bottomRightX": 725,
+      "bottomRightY": 663,
+      "content": "From mahat, which is kept concealed by pradsāna three types of self-sense (ahaṃkāra) namely, sāttvika (manifestation), rājasika (activity and tāmāstika (restraint) emerges, which are the source of the five gross elements.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9713451501657095,
+        "minimumContentConfidenceScore": 0.6860409629284951,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 663,
+      "bottomRightX": 661,
+      "bottomRightY": 689,
+      "content": "त्रिविधोऽयमहङ्कारो यो जातो महतोऽग्रतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9175338918948538,
+        "minimumContentConfidenceScore": 0.7519253959440748,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 690,
+      "bottomRightX": 695,
+      "bottomRightY": 715,
+      "content": "भूतानामिन्द्रियाणाञ्च स वै हेतुः सनातनः ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9921359064532843,
+        "minimumContentConfidenceScore": 0.9740746325842669,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 715,
+      "bottomRightX": 725,
+      "bottomRightY": 780,
+      "content": "The three types of self-senses which were born from intellect earlier had always been the causes of five gross elements (pañcabhāta) and the organs (indriyas).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937831024482686,
+        "minimumContentConfidenceScore": 0.9151102411280561,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 781,
+      "bottomRightX": 654,
+      "bottomRightY": 807,
+      "content": "स महास्तमहङ्कारं जातमात्रं समावृणोत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9685910498693182,
+        "minimumContentConfidenceScore": 0.8815388822412774,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 807,
+      "bottomRightX": 710,
+      "bottomRightY": 834,
+      "content": "तन्मात्राणि ततः पञ्च जज्ञिरेऽस्मात् समावृतात् ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9656395015557573,
+        "minimumContentConfidenceScore": 0.8051084909011768,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 836,
+      "bottomRightX": 725,
+      "bottomRightY": 906,
+      "content": "As soon as mahat (intellect) emerges from pradhāna (unevolved matter) it is kept concealed, and from that captive one, the intellect and the five subtle elements emerge.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999464284473608,
+        "minimumContentConfidenceScore": 0.9995229851633873,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 906,
+      "bottomRightX": 654,
+      "bottomRightY": 930,
+      "content": "प्रथमं शब्दतन्मात्रं स्पर्शतन्मात्रमन्तरम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930999083233094,
+        "minimumContentConfidenceScore": 0.9920499137552823,
+        "blockTypeConfidenceScore": 0.999937776622214
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 930,
+      "bottomRightX": 668,
+      "bottomRightY": 955,
+      "content": "तृतीयं रूपतन्मात्रं रसतन्मात्रमेव च ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942310666802344,
+        "minimumContentConfidenceScore": 0.9799273612903844,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    }
+  ]
+}

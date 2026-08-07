@@ -1,0 +1,587 @@
+{
+  "index": 89,
+  "dimensions": {
+    "dpi": 126,
+    "height": 1018,
+    "width": 774
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9591143425332417,
+    "minimumPageConfidenceScore": 0.16655319457696283
+  },
+  "blocks": [
+    {
+      "topLeftX": 47,
+      "topLeftY": 37,
+      "bottomRightX": 184,
+      "bottomRightY": 59,
+      "content": "Chapter Fifty One",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999896819255779,
+        "minimumContentConfidenceScore": 0.9999830725678546,
+        "blockTypeConfidenceScore": 0.9975807845307358
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 686,
+      "topLeftY": 35,
+      "bottomRightX": 716,
+      "bottomRightY": 53,
+      "content": "359",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999355119347216,
+        "minimumContentConfidenceScore": 0.9999355119347216,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 78,
+      "bottomRightX": 179,
+      "bottomRightY": 100,
+      "content": "The sage (Kapota) said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778914811818185,
+        "minimumContentConfidenceScore": 0.8927038780066918,
+        "blockTypeConfidenceScore": 0.9728441000246753
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 102,
+      "bottomRightX": 367,
+      "bottomRightY": 168,
+      "content": "O charming Citrāṅgadā ! I would like to go to the\npenance grove for practising austerity. What can I do for you,\nwhich may please you ?",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9810705140491021,
+        "minimumContentConfidenceScore": 0.6468896803383754,
+        "blockTypeConfidenceScore": 0.9999880792130387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 167,
+      "bottomRightX": 251,
+      "bottomRightY": 194,
+      "content": "चित्राङ्गदावाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6012970738617389,
+        "minimumContentConfidenceScore": 0.6012970738617389,
+        "blockTypeConfidenceScore": 0.9636679390152171
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 195,
+      "bottomRightX": 310,
+      "bottomRightY": 220,
+      "content": "तम्बुरश्च सुवर्चश्च तनयो तव सुवत ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8042701497591794,
+        "minimumContentConfidenceScore": 0.4516925053876107,
+        "blockTypeConfidenceScore": 0.9997615191016944
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 220,
+      "bottomRightX": 337,
+      "bottomRightY": 246,
+      "content": "एतयोस्त्वं मुनिश्रेष्ठ प्रियं कुरु यथोचितम् ॥२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9612102123159332,
+        "minimumContentConfidenceScore": 0.9272443942013872,
+        "blockTypeConfidenceScore": 0.9999715097912857
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 247,
+      "bottomRightX": 153,
+      "bottomRightY": 266,
+      "content": "Citrāṅgadā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985038891910357,
+        "minimumContentConfidenceScore": 0.9960174288474979,
+        "blockTypeConfidenceScore": 0.999912984788169
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 270,
+      "bottomRightX": 373,
+      "bottomRightY": 339,
+      "content": "O good-vowed, one (surrata) ! Tumburu and Survacas\nare your sons ; O great sage ! do good for them what is\nproper.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9694575559956772,
+        "minimumContentConfidenceScore": 0.41770483301405864,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 340,
+      "bottomRightX": 316,
+      "bottomRightY": 365,
+      "content": "मां चापि भगिनीयेहे संस्थाप्य द्विजसत्तम ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9652319117064092,
+        "minimumContentConfidenceScore": 0.8825061423945237,
+        "blockTypeConfidenceScore": 0.9998868831779733
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 369,
+      "bottomRightX": 343,
+      "bottomRightY": 395,
+      "content": "तदा तपोवनं गच्छ यदि ते रोचतेऽनघ ॥२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9423236869478789,
+        "minimumContentConfidenceScore": 0.6391526856423545,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 396,
+      "bottomRightX": 377,
+      "bottomRightY": 462,
+      "content": "O superior most of the twice-born ones ! O pious one\nafter putting me at the residence of my sister you may go for\n austerity, if you so desire.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9559008586738675,
+        "minimumContentConfidenceScore": 0.5290207456875834,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 462,
+      "bottomRightX": 319,
+      "bottomRightY": 487,
+      "content": "इति श्रुत्वा वचस्तस्याः कपोतोऽ मुनिसत्तमः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9197096935514925,
+        "minimumContentConfidenceScore": 0.652586355863395,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 487,
+      "bottomRightX": 347,
+      "bottomRightY": 512,
+      "content": "हिरण्यार्थं भ्रमालोच्य कुवेरसदनं ययौ ॥२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9073695817553444,
+        "minimumContentConfidenceScore": 0.6365254442305511,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 512,
+      "bottomRightX": 380,
+      "bottomRightY": 595,
+      "content": "Kapota, the superior most of the twice-born ones ! having\nheard these words of Citrāṅgadā thought about collecting gold,\nand then with that end in view he proceeded to the residence\nof Kubera.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976568718936356,
+        "minimumContentConfidenceScore": 0.97389697077921,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 597,
+      "bottomRightX": 351,
+      "bottomRightY": 624,
+      "content": "प्रार्थयित्वा कुवेरं तु सुवर्णानां शतानि षट् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9762905997815248,
+        "minimumContentConfidenceScore": 0.8991958590454925,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 624,
+      "bottomRightX": 352,
+      "bottomRightY": 649,
+      "content": "निष्काणां तु सहस्राणि स लेभे मुनिसत्तमः ॥२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9830372924161882,
+        "minimumContentConfidenceScore": 0.9469905132862467,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 649,
+      "bottomRightX": 384,
+      "bottomRightY": 712,
+      "content": "The superior most of the sages then asked for six hundred\ngold (coins), and thousands of niṣka from Kubera and got\nthem all.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9777768269702319,
+        "minimumContentConfidenceScore": 0.560196939517166,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 123,
+      "topLeftY": 712,
+      "bottomRightX": 329,
+      "bottomRightY": 737,
+      "content": "शतं भारांश्च रत्नानामानीय व सवीवधेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8975069465337485,
+        "minimumContentConfidenceScore": 0.6290798330726641,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 124,
+      "topLeftY": 737,
+      "bottomRightX": 356,
+      "bottomRightY": 764,
+      "content": "पुत्राभ्यां प्रददौ विप्रो भार्यायै च विश्रंपतः ॥२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9142817943838557,
+        "minimumContentConfidenceScore": 0.5484810512608367,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 763,
+      "bottomRightX": 387,
+      "bottomRightY": 832,
+      "content": "The vipra (Kapota) brought one hundred baskets full\nwith gems along with the provisions, which he gave to his two\nsons, and especially to his wife.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918290427827365,
+        "minimumContentConfidenceScore": 0.7840401814287996,
+        "blockTypeConfidenceScore": 0.9999927282861518
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 860,
+      "bottomRightX": 322,
+      "bottomRightY": 881,
+      "content": "1. कारोतः V. 2. तदालोच्य M. 3. ताया V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9292633039356859,
+        "minimumContentConfidenceScore": 0.5605570054293144,
+        "blockTypeConfidenceScore": 0.9523761306865464
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 883,
+      "bottomRightX": 391,
+      "bottomRightY": 929,
+      "content": "4. Niṣka=a particular coin varying in value at different\ntimes, such as : one Dinar=1 Karṣa of Suvarṇa of 16 Māsas.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902333645907029,
+        "minimumContentConfidenceScore": 0.8453208911207247,
+        "blockTypeConfidenceScore": 0.9888715223757137
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 76,
+      "bottomRightX": 661,
+      "bottomRightY": 104,
+      "content": "ततस्तां सहपुत्राभ्यां तैर्धनेरपि भूरिभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9808606100991136,
+        "minimumContentConfidenceScore": 0.95604704352197,
+        "blockTypeConfidenceScore": 0.9970567089399301
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 104,
+      "bottomRightX": 689,
+      "bottomRightY": 128,
+      "content": "चित्राङ्गदामतेनाय पुत्रयोरपि सम्मते ॥२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9598632269048297,
+        "minimumContentConfidenceScore": 0.912486727623715,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 128,
+      "bottomRightX": 661,
+      "bottomRightY": 156,
+      "content": "सुवर्चसं तुम्बुरुं च तथा चित्राङ्गदामपि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9623634625915156,
+        "minimumContentConfidenceScore": 0.8270712309647226,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 156,
+      "bottomRightX": 690,
+      "bottomRightY": 180,
+      "content": "आमन्त्र्य मुनिशार्दूलः करवीरपुरं ययौ ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9633179268968617,
+        "minimumContentConfidenceScore": 0.8784254671784689,
+        "blockTypeConfidenceScore": 0.99998354938796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 179,
+      "bottomRightX": 722,
+      "bottomRightY": 264,
+      "content": "The tiger of the sages had given the innumerable wealth\nto his sons Tumburu and Subarcas, and his wife Citrāṅgadā,\nand then he, with the consent of his sons and wife went to\nthe city of Karavtra after he bade farewell to them.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970266925973119,
+        "minimumContentConfidenceScore": 0.9455268039034087,
+        "blockTypeConfidenceScore": 0.9996106948654331
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 264,
+      "bottomRightX": 665,
+      "bottomRightY": 288,
+      "content": "तत्र गत्वा स 'कपोतो राजानं चन्द्रशेखरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9779649665043427,
+        "minimumContentConfidenceScore": 0.9451736145919309,
+        "blockTypeConfidenceScore": 0.9998299172741218
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 289,
+      "bottomRightX": 693,
+      "bottomRightY": 315,
+      "content": "राजोपरिचरं चैव वाक्यमेतदुवाच ह ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847400279146686,
+        "minimumContentConfidenceScore": 0.9739268414014924,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 314,
+      "bottomRightX": 724,
+      "bottomRightY": 358,
+      "content": "Kapota after he arrived there said thus to the king\nCandraśekhara and the prince Uparicara.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980241427332743,
+        "minimumContentConfidenceScore": 0.9748509750902998,
+        "blockTypeConfidenceScore": 0.9998195497023271
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 358,
+      "bottomRightX": 665,
+      "bottomRightY": 384,
+      "content": "इयं ककुत्स्थजा भूप तवैव त्रिदिताऽ पुरा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8789353656435372,
+        "minimumContentConfidenceScore": 0.6311671182922587,
+        "blockTypeConfidenceScore": 0.9999769931373511
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 384,
+      "bottomRightX": 693,
+      "bottomRightY": 409,
+      "content": "सद्योजातो तवैवास्यामेतो मे तनयो शुची ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9162990449011086,
+        "minimumContentConfidenceScore": 0.7438835767761075,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 409,
+      "bottomRightX": 725,
+      "bottomRightY": 473,
+      "content": "O king ! this lady, the daughter of the king Kakutstha\nwas intimate to you in the past, these two are my sons, born\nto her.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998749761397273,
+        "minimumContentConfidenceScore": 0.9876533984792045,
+        "blockTypeConfidenceScore": 0.9999085748308497
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 474,
+      "bottomRightX": 669,
+      "bottomRightY": 499,
+      "content": "एभिवित्तैः समं पुत्रौ मम त्वं प्रतिपालय ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.934661341073444,
+        "minimumContentConfidenceScore": 0.6097052501699523,
+        "blockTypeConfidenceScore": 0.9998968945989909
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 499,
+      "bottomRightX": 697,
+      "bottomRightY": 524,
+      "content": "राजोपरिचरश्चापि पालयत्विह मे सुतौ ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9381439610251219,
+        "minimumContentConfidenceScore": 0.8658147675980996,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 524,
+      "bottomRightX": 728,
+      "bottomRightY": 587,
+      "content": "Here is plenty of wealth, with this you should rear up\nmy two sons without any discrimination, the reigning prince\nUparicara also must protect them.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999779757153486,
+        "minimumContentConfidenceScore": 0.9977319537336173,
+        "blockTypeConfidenceScore": 0.9998729390465786
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 587,
+      "bottomRightX": 670,
+      "bottomRightY": 614,
+      "content": "अपुत्रस्य नृपः पुत्रो निर्धनस्य धनं नृपः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9880102177683314,
+        "minimumContentConfidenceScore": 0.9760640164533815,
+        "blockTypeConfidenceScore": 0.999663823633758
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 614,
+      "bottomRightX": 699,
+      "bottomRightY": 642,
+      "content": "अमातुर्जननी राजा ह्याततस्य पिता नृपः ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9477031472437542,
+        "minimumContentConfidenceScore": 0.7085816918829356,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 642,
+      "bottomRightX": 672,
+      "bottomRightY": 667,
+      "content": "अनायस्य नृपो नाथो ह्यभर्तुः पाथिवः पतिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9017949126766155,
+        "minimumContentConfidenceScore": 0.6993622580904582,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 667,
+      "bottomRightX": 673,
+      "bottomRightY": 694,
+      "content": "अभूत्यस्य नृपो भूत्यो नृप एव नृणां सखा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9615445980543187,
+        "minimumContentConfidenceScore": 0.8102679781552161,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 694,
+      "bottomRightX": 701,
+      "bottomRightY": 719,
+      "content": "सर्वदेवमयो राजा तस्मात् त्वामयेये नृप ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9763560485720092,
+        "minimumContentConfidenceScore": 0.8836850830580664,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 720,
+      "bottomRightX": 739,
+      "bottomRightY": 875,
+      "content": "The king is the son to the sonless, wealth to the poor,\nthe mother to the orphan (motherless), the father to the\norphan (fatherless), the protector to the without protector, the\nhusband to the woman without husband, the servant to those\nwho are without the servant, the king is the friend of the\npeople, and he is the embodiment of all gods ; therefore, O\nking ! I beseech you.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995130201352059,
+        "minimumContentConfidenceScore": 0.9898507377270065,
+        "blockTypeConfidenceScore": 0.9994999288355112
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 899,
+      "bottomRightX": 575,
+      "bottomRightY": 921,
+      "content": "1. कापोतो V. 2. विधये M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8670506113449998,
+        "minimumContentConfidenceScore": 0.33532817312467145,
+        "blockTypeConfidenceScore": 0.9724490417274408
+      },
+      "type": "references"
+    }
+  ]
+}

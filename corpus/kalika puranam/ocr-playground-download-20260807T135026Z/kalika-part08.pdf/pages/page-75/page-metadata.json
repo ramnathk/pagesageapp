@@ -1,0 +1,561 @@
+{
+  "index": 74,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1020,
+    "width": 794
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9623249317030614,
+    "minimumPageConfidenceScore": 0.1953366318877505
+  },
+  "blocks": [
+    {
+      "topLeftX": 60,
+      "topLeftY": 22,
+      "bottomRightX": 178,
+      "bottomRightY": 45,
+      "content": "Chapter Eighty",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999113953071019,
+        "minimumContentConfidenceScore": 0.9998348306072076,
+        "blockTypeConfidenceScore": 0.9993020771740614
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 708,
+      "topLeftY": 36,
+      "bottomRightX": 739,
+      "bottomRightY": 54,
+      "content": "619",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999890328655274,
+        "minimumContentConfidenceScore": 0.9999890328655274,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 63,
+      "bottomRightX": 334,
+      "bottomRightY": 95,
+      "content": "सोमाशनायाः पूर्वस्यां नदी नाम्ना वृषोदका ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8139780030102801,
+        "minimumContentConfidenceScore": 0.4778083080042575,
+        "blockTypeConfidenceScore": 0.9996142683618033
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 93,
+      "bottomRightX": 392,
+      "bottomRightY": 138,
+      "content": "On the east of the river Somāsanā is the river Vṛṣodakā\n(river of mass flow of water). 30a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9630275342804568,
+        "minimumContentConfidenceScore": 0.5291811737682325,
+        "blockTypeConfidenceScore": 0.9999753242852847
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 141,
+      "bottomRightX": 360,
+      "bottomRightY": 174,
+      "content": "ततः पूर्वं कामरूपं पीठं ते जगतां प्रसूः ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9409659309883811,
+        "minimumContentConfidenceScore": 0.7438337471321104,
+        "blockTypeConfidenceScore": 0.9999585168898854
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 172,
+      "bottomRightX": 331,
+      "bottomRightY": 199,
+      "content": "जगन्मयो महामाया देवी दिक्करवासिनी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9386421832410997,
+        "minimumContentConfidenceScore": 0.8645531565895476,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 200,
+      "bottomRightX": 391,
+      "bottomRightY": 274,
+      "content": "The Kāmarūpa-pītha is on the east of this river\n(Vṛṣodakā). There resides the goddess Mahāmāyā, the mother of the world in the form of Dikkaravāsinī. 30b-31a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9785957526979467,
+        "minimumContentConfidenceScore": 0.5121579124760715,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 274,
+      "bottomRightX": 358,
+      "bottomRightY": 303,
+      "content": "एता याः कथिता नद्यः सकला दक्षिणस्रवाः ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9814760292014829,
+        "minimumContentConfidenceScore": 0.9507666759189097,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 302,
+      "bottomRightX": 338,
+      "bottomRightY": 332,
+      "content": "तासु स्नात्वा च पीत्वा च स्वर्गलोकमवाप्नुयात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9545057484996785,
+        "minimumContentConfidenceScore": 0.7432406026451952,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 333,
+      "bottomRightX": 389,
+      "bottomRightY": 399,
+      "content": "All these rivers mentioned above have been flowing to\nthe south. One may obtain the heaven, if one sips the water\nor take bath in the water of these rivers. 31b-32a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.990056229618296,
+        "minimumContentConfidenceScore": 0.6786381301935241,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 401,
+      "bottomRightX": 358,
+      "bottomRightY": 431,
+      "content": "प्रान्ते दिक्करवासिन्याः सदा वहति स्वर्णदी ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9391311466922213,
+        "minimumContentConfidenceScore": 0.8480255014266429,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 430,
+      "bottomRightX": 329,
+      "bottomRightY": 457,
+      "content": "सितगङ्गाह्व्या लोके साक्षाद् गङ्गाफलप्रदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9598181674937502,
+        "minimumContentConfidenceScore": 0.8164253956832309,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 458,
+      "bottomRightX": 389,
+      "bottomRightY": 528,
+      "content": "The perennial river Svarṇadī, known as Sītāgaṅgā to the\npeople, and exactly equal to Gaṅgā in yielding merit, flows\nby the end of the seat of the goddess Dikkarvāsinī. 32b-33a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9894888792658649,
+        "minimumContentConfidenceScore": 0.7315338738820327,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 530,
+      "bottomRightX": 355,
+      "bottomRightY": 562,
+      "content": "सा भूमिपीठसंस्था च देवी दिक्करवासिनी ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909110057388414,
+        "minimumContentConfidenceScore": 0.9707765215517327,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 560,
+      "bottomRightX": 327,
+      "bottomRightY": 588,
+      "content": "अन्तर्जले प्लावयन्तो याति प्रत्यक्षतां सुरैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9351637001868062,
+        "minimumContentConfidenceScore": 0.7597486332935449,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 588,
+      "bottomRightX": 386,
+      "bottomRightY": 655,
+      "content": "The goddess Dikkaravāsinī resides in the seat located on\nthe ground though (occasionally) submerged under the water,\nis perceived by gods. 33b-34a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999281690508148,
+        "minimumContentConfidenceScore": 0.9922290489377905,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 659,
+      "bottomRightX": 358,
+      "bottomRightY": 690,
+      "content": "सितगङ्गाजले स्नात्वा दृष्ट्वा शम्भुं हरि विधिम् ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9459151825277584,
+        "minimumContentConfidenceScore": 0.8447933925172634,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 688,
+      "bottomRightX": 326,
+      "bottomRightY": 715,
+      "content": "इष्ट्वा ललितकान्तारूढां पुनर्यानो न जायते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8986025528656246,
+        "minimumContentConfidenceScore": 0.6627569964802654,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 715,
+      "bottomRightX": 353,
+      "bottomRightY": 743,
+      "content": "लिङ्गस्वरूपी भगवाञ्छम्भुस्तत्र स्वयं स्थितः ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9829034628694198,
+        "minimumContentConfidenceScore": 0.964015629018784,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 742,
+      "bottomRightX": 324,
+      "bottomRightY": 771,
+      "content": "विष्णुः शिलास्वरूपेण ब्रह्मलिङ्गस्वरूपधृक् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870337564434225,
+        "minimumContentConfidenceScore": 0.9526255032597873,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 771,
+      "bottomRightX": 353,
+      "bottomRightY": 799,
+      "content": "पीठे दिक्करवासिन्या द्विरूपा रमते शिवा ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9889543625600448,
+        "minimumContentConfidenceScore": 0.9673451436634101,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 802,
+      "bottomRightX": 384,
+      "bottomRightY": 892,
+      "content": "If a man has a darśana of Śambhu, Hari, Brahmā and\nthe goddess Lalitakāntā after he had taken a bath in the\nwater of Sītāgaṅgā he is not reborn on this earth (i.e., he\nattain mokṣa). There resides Śambhu in the form of a liṅga",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959111236199077,
+        "minimumContentConfidenceScore": 0.9486289028429901,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 904,
+      "bottomRightX": 387,
+      "bottomRightY": 933,
+      "content": "1. सोमाशनायाः V. 2...जले: M. 3. प्रत्यक्षमन्तरैः M. 4. कान्तारूढं V",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8982785421698584,
+        "minimumContentConfidenceScore": 0.47357792525735465,
+        "blockTypeConfidenceScore": 0.9197361390265333
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 76,
+      "bottomRightX": 741,
+      "bottomRightY": 143,
+      "content": "in the pītha of the goddess Dikkaravāsinī, Viṣṇu in the shape\nof a stone, and Brahmā in the form of a liṅga. Śivā (goddess)\nin the seat of Dikkaravāsinī resides in two-fold form. 34b-36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988304058387476,
+        "minimumContentConfidenceScore": 0.9830360030963291,
+        "blockTypeConfidenceScore": 0.9819755916012514
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 145,
+      "bottomRightX": 681,
+      "bottomRightY": 169,
+      "content": "तीक्ष्णकान्ताह्व्या त्वेका योयतारा प्रकीर्तिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8911131072937032,
+        "minimumContentConfidenceScore": 0.6336146334487321,
+        "blockTypeConfidenceScore": 0.9999448091463223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 173,
+      "bottomRightX": 711,
+      "bottomRightY": 197,
+      "content": "परा ललितकान्तारूढा या¹ श्रीमङ्गलचण्डिका ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8941441955841789,
+        "minimumContentConfidenceScore": 0.6696039513243071,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 200,
+      "bottomRightX": 741,
+      "bottomRightY": 289,
+      "content": "In one form she is called Tīkṣṇakāntā (terribly pleasing)\nwho is famed as the goddess Ugratārā, in other form, called\nLalitakāntā (charmingly pleasing), who is Maṅgalacapḍikā\nherself. 37",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909945559620881,
+        "minimumContentConfidenceScore": 0.8843969841584914,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 292,
+      "bottomRightX": 680,
+      "bottomRightY": 319,
+      "content": "तस्यास्तु सततं रूपं तीक्ष्णकान्ताह्वयं नृप ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9336588151537857,
+        "minimumContentConfidenceScore": 0.6640291154153042,
+        "blockTypeConfidenceScore": 0.9999886752461923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 319,
+      "bottomRightX": 708,
+      "bottomRightY": 345,
+      "content": "कृष्णा लम्बोदरो या तु सा स्यादेकजटा शिवा ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952882221815925,
+        "minimumContentConfidenceScore": 0.9863148098363184,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 347,
+      "bottomRightX": 739,
+      "bottomRightY": 437,
+      "content": "She always stands manifested in her terrible form, called\nTīkṣṇakāntā. She, who is of black complexion and with a\npot belly, is called Śivā ekajatā (the goddess having one braid\nof matted hair). 38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937632855991652,
+        "minimumContentConfidenceScore": 0.7850218122551351,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 439,
+      "bottomRightX": 678,
+      "bottomRightY": 468,
+      "content": "तेन रूपेण तां देवीं सततं परिपूजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9375164493036869,
+        "minimumContentConfidenceScore": 0.6125387276573052,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 468,
+      "bottomRightX": 707,
+      "bottomRightY": 493,
+      "content": "अङ्गमन्त्रं च रूपं च तस्याः प्राक्प्रतिपादितम् ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9893734324807694,
+        "minimumContentConfidenceScore": 0.9510015342995392,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 495,
+      "bottomRightX": 739,
+      "bottomRightY": 562,
+      "content": "She is always to be worshipped in that form of hers.\nHer appearance (image) and aṅga-mantra (mantras applied to\nthe body) had already been narrated (to you). 39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995186310796978,
+        "minimumContentConfidenceScore": 0.8831251983528938,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 564,
+      "bottomRightX": 677,
+      "bottomRightY": 590,
+      "content": "त्रिकोणं मण्डलं चास्याः कर्तव्यं मन्त्रपूर्वकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945968658557104,
+        "minimumContentConfidenceScore": 0.9877811706978554,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 591,
+      "bottomRightX": 705,
+      "bottomRightY": 617,
+      "content": "आदौ रेखे ततः पञ्चात् सुरेखेति पदं ततः ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9587352374639833,
+        "minimumContentConfidenceScore": 0.7450275045173169,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 619,
+      "bottomRightX": 677,
+      "bottomRightY": 643,
+      "content": "तथा पदं चाधिगम्य तिष्ठन्ति वति पदं ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9282569382799949,
+        "minimumContentConfidenceScore": 0.6877205363613633,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 645,
+      "bottomRightX": 706,
+      "bottomRightY": 671,
+      "content": "मण्डलस्यास्य मन्त्रोष्यं तीक्ष्णायाः परिकीर्तितः ॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9501963522082246,
+        "minimumContentConfidenceScore": 0.8775597539538269,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 676,
+      "bottomRightX": 739,
+      "bottomRightY": 804,
+      "content": "One should draw up a triangular diagram of her by\nuttering the mantras. At the beginning is the word 'rekhe'\n(two lines) followed by the word 'surekhe' and then followed\nby the word 'tiṣṭhantu', these (rekhe, surekhe, tiṣṭhantu are the\nmantras prescribed for drawing up the circle (maṇḍala) of the\ngoddess Tīkṣṇakāntā. 40-41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962244817176379,
+        "minimumContentConfidenceScore": 0.9128685116765548,
+        "blockTypeConfidenceScore": 0.9999775891557117
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 809,
+      "bottomRightX": 680,
+      "bottomRightY": 837,
+      "content": "नरत्रिपुरदेवादियमवेतालदुर्धराः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8714256169044242,
+        "minimumContentConfidenceScore": 0.7735030348083878,
+        "blockTypeConfidenceScore": 0.9996186757264984
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 838,
+      "bottomRightX": 711,
+      "bottomRightY": 862,
+      "content": "गणश्रमेत्यन्तकान्ता द्वारपालाः प्रकीर्तिताः ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.957316786836604,
+        "minimumContentConfidenceScore": 0.845230355148111,
+        "blockTypeConfidenceScore": 0.9912343324830619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 864,
+      "bottomRightX": 738,
+      "bottomRightY": 886,
+      "content": "Narāntaka, Tripurāntaka, Devāntaka, Yamāntaka,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9572119146354283,
+        "minimumContentConfidenceScore": 0.8328683105634672,
+        "blockTypeConfidenceScore": 0.9939962854557963
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 903,
+      "bottomRightX": 546,
+      "bottomRightY": 925,
+      "content": "1. सा M. 2. गणप्राये...V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9655890554340922,
+        "minimumContentConfidenceScore": 0.8352049486862855,
+        "blockTypeConfidenceScore": 0.9963359869008594
+      },
+      "type": "references"
+    }
+  ]
+}

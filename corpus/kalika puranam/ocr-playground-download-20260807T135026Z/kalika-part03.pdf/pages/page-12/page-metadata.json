@@ -1,0 +1,561 @@
+{
+  "index": 11,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1023,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9602707119988394,
+    "minimumPageConfidenceScore": 0.21293568887331482
+  },
+  "blocks": [
+    {
+      "topLeftX": 48,
+      "topLeftY": 57,
+      "bottomRightX": 70,
+      "bottomRightY": 77,
+      "content": "94",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999697217572346,
+        "minimumContentConfidenceScore": 0.9999697217572346,
+        "blockTypeConfidenceScore": 0.9999998349410235
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 633,
+      "topLeftY": 54,
+      "bottomRightX": 737,
+      "bottomRightY": 78,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945773692825579,
+        "minimumContentConfidenceScore": 0.9945773692825579,
+        "blockTypeConfidenceScore": 0.9999989546279309
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 110,
+      "bottomRightX": 265,
+      "bottomRightY": 135,
+      "content": "# अष्टादशोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8884864776437731,
+        "minimumContentConfidenceScore": 0.7981864206870775,
+        "blockTypeConfidenceScore": 0.6784130027033025
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 147,
+      "bottomRightX": 284,
+      "bottomRightY": 168,
+      "content": "# CHAPTER EIGHTEEN",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9858984021982605,
+        "minimumContentConfidenceScore": 0.9579122415395819,
+        "blockTypeConfidenceScore": 0.9974596823299062
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 179,
+      "bottomRightX": 267,
+      "bottomRightY": 202,
+      "content": "(Vijayā's Grief)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9609290495326774,
+        "minimumContentConfidenceScore": 0.951111552609525,
+        "blockTypeConfidenceScore": 0.9229426254736415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 252,
+      "bottomRightX": 260,
+      "bottomRightY": 276,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935200696344357,
+        "minimumContentConfidenceScore": 0.9872597359329448,
+        "blockTypeConfidenceScore": 0.89271071542761
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 281,
+      "bottomRightX": 293,
+      "bottomRightY": 306,
+      "content": "दाक्षायणीगुणगणान् गणयन् गोरञ्जस्तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8986215912171912,
+        "minimumContentConfidenceScore": 0.7962769415904238,
+        "blockTypeConfidenceScore": 0.9989444442109993
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 308,
+      "bottomRightX": 320,
+      "bottomRightY": 335,
+      "content": "विललापातिदुःखातो मनुजः प्राकृतो यथा ॥ १ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9649318484045565,
+        "minimumContentConfidenceScore": 0.90853816508482,
+        "blockTypeConfidenceScore": 0.9997394763702844
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 342,
+      "bottomRightX": 156,
+      "bottomRightY": 364,
+      "content": "Mārkandeya said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8960203841525214,
+        "minimumContentConfidenceScore": 0.8949114682901984,
+        "blockTypeConfidenceScore": 0.7538227271868738
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 366,
+      "bottomRightX": 373,
+      "bottomRightY": 435,
+      "content": "Then Śiva recollecting manifold virtues of Dākṣāyaṇī started wailing, in great sorrow, like a common human being.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9848962610043347,
+        "minimumContentConfidenceScore": 0.8129933833873046,
+        "blockTypeConfidenceScore": 0.9997023038401339
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 435,
+      "bottomRightX": 278,
+      "bottomRightY": 459,
+      "content": "विलपन्तं तदा भर्गं विज्ञाय मकरध्वजः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9911146607387283,
+        "minimumContentConfidenceScore": 0.9833052372483198,
+        "blockTypeConfidenceScore": 0.9796214281970211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 463,
+      "bottomRightX": 296,
+      "bottomRightY": 488,
+      "content": "रतीवसन्तसहित खाससाद महेश्वरम् ॥ २ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8865161843657631,
+        "minimumContentConfidenceScore": 0.5201740656140562,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 492,
+      "bottomRightX": 373,
+      "bottomRightY": 560,
+      "content": "Then Kāma having learnt Bharga wailing in grief approached him accompanied by his wife Rati and friend Vasanta.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986668480210734,
+        "minimumContentConfidenceScore": 0.9842076669580142,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 562,
+      "bottomRightX": 279,
+      "bottomRightY": 589,
+      "content": "तं शुचातिपरिभ्रष्टं युगपत् स रतिपतिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.983783149725732,
+        "minimumContentConfidenceScore": 0.9441416832173796,
+        "blockTypeConfidenceScore": 0.9999810460826691
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 590,
+      "bottomRightX": 299,
+      "bottomRightY": 615,
+      "content": "जथान् पंचभिर्वाणै रुदन्तं भ्रष्टचेतनम् ॥ ३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9118701504214946,
+        "minimumContentConfidenceScore": 0.5680395800963834,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 623,
+      "bottomRightX": 371,
+      "bottomRightY": 693,
+      "content": "There after Kāma, the husband of Rati pierced the grief-striken Śiva with his five arrows simultaneously who was in a highly agitated mood and was crying bitterly.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996040599060892,
+        "minimumContentConfidenceScore": 0.9940546624370803,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 694,
+      "bottomRightX": 286,
+      "bottomRightY": 721,
+      "content": "शोकाभिहृतचित्तोऽपि स्मरवाण-समाकुलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.973545455980549,
+        "minimumContentConfidenceScore": 0.9303784393779743,
+        "blockTypeConfidenceScore": 0.9999734170346474
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 722,
+      "bottomRightX": 307,
+      "bottomRightY": 749,
+      "content": "संकीर्णभावमापन्नः शुशोच च मुमोह च ॥ ४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9627742613078182,
+        "minimumContentConfidenceScore": 0.7963281189253855,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 753,
+      "bottomRightX": 369,
+      "bottomRightY": 824,
+      "content": "Though He (Śiva) was overwhelmed with grief being attacked by the arrow by Kāma developed a particular sentiment, and swooned and wailed alternately.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994109681929928,
+        "minimumContentConfidenceScore": 0.867178075802596,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 824,
+      "bottomRightX": 275,
+      "bottomRightY": 852,
+      "content": "क्षणं भूमौ निपतति क्षणमुत्थाय धावति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9867723728969616,
+        "minimumContentConfidenceScore": 0.9467060995223546,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 852,
+      "bottomRightX": 306,
+      "bottomRightY": 881,
+      "content": "क्षणं भ्रमति तत्रैव निमीलति विभुः पुनः ॥ ५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.981026601494499,
+        "minimumContentConfidenceScore": 0.871930772975122,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 885,
+      "bottomRightX": 369,
+      "bottomRightY": 983,
+      "content": "The Lord then alternately had fallen on the ground and rose from the ground, one moment He was on the ground the next moment had risen and started crying and the next moment was moving about shutting His eyes in grief.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999387682235014,
+        "minimumContentConfidenceScore": 0.9986130190019346,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 97,
+      "bottomRightX": 648,
+      "bottomRightY": 123,
+      "content": "ध्यायन् दाक्षायणी देवी हसमानः कदाचन ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9455883052550157,
+        "minimumContentConfidenceScore": 0.8032967642790451,
+        "blockTypeConfidenceScore": 0.9991717052512997
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 124,
+      "bottomRightX": 683,
+      "bottomRightY": 150,
+      "content": "परिध्वजति भूमिष्ठां रसभावैरिव स्थिताम् ॥ ६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9693572244907595,
+        "minimumContentConfidenceScore": 0.8312313500125937,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 151,
+      "bottomRightX": 728,
+      "bottomRightY": 219,
+      "content": "Remembering Dākṣāyaṇī He laughed and sometimes embraced the dead body passionately as if it was lying on the ground in an amorous mood.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997132500597397,
+        "minimumContentConfidenceScore": 0.9973843062079514,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 222,
+      "bottomRightX": 636,
+      "bottomRightY": 248,
+      "content": "सतीसतीति सततं नाम व्याहृत्य शंकरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914272779437853,
+        "minimumContentConfidenceScore": 0.9737037814620735,
+        "blockTypeConfidenceScore": 0.9999164412717095
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 250,
+      "bottomRightX": 681,
+      "bottomRightY": 276,
+      "content": "मानं त्यज वृषेत्येवमुक्त्वा स्पृशति पाणिना ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.973441721358634,
+        "minimumContentConfidenceScore": 0.8643153049354217,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 280,
+      "bottomRightX": 728,
+      "bottomRightY": 352,
+      "content": "Śaṅkara crying the name Sati incessantly often asked \"O Sati I give up your false vanity.\" thus saying He touched her body with his hands affectionately.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.980861184570039,
+        "minimumContentConfidenceScore": 0.7332681590743108,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 353,
+      "bottomRightX": 664,
+      "bottomRightY": 381,
+      "content": "पाणिनापरिमार्ज्येनामलंकारान् यथास्थितान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9819502953080607,
+        "minimumContentConfidenceScore": 0.9479985176744622,
+        "blockTypeConfidenceScore": 0.9999486234366107
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 381,
+      "bottomRightX": 676,
+      "bottomRightY": 408,
+      "content": "तस्या विश्लिष्य च पुनस्तत्रं वानुयुयोज च ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9668595622167285,
+        "minimumContentConfidenceScore": 0.9157984259894445,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 413,
+      "bottomRightX": 729,
+      "bottomRightY": 479,
+      "content": "He after massaging her with his hands took away the ornaments from her body and put them again where they were, this He did again and again.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999618972742261,
+        "minimumContentConfidenceScore": 0.9922356210542982,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 483,
+      "bottomRightX": 634,
+      "bottomRightY": 513,
+      "content": "एवं कुर्वति भूतेशे मूता नोवाच किञ्चन ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8661925606572354,
+        "minimumContentConfidenceScore": 0.39609400436920833,
+        "blockTypeConfidenceScore": 0.9995620976943403
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 513,
+      "bottomRightX": 680,
+      "bottomRightY": 539,
+      "content": "यथा सती तदा भर्गः शोकाद् गाढं रुरोद ह ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9197129363823646,
+        "minimumContentConfidenceScore": 0.717680740718355,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 541,
+      "bottomRightX": 728,
+      "bottomRightY": 611,
+      "content": "Bharga, the lord of the bhūtas, having been done this when Sati did not respond, because she was dead, He in great grief, cried loudly and bitterly.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996615489235006,
+        "minimumContentConfidenceScore": 0.9695495884593057,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 619,
+      "bottomRightX": 657,
+      "bottomRightY": 647,
+      "content": "रुदतस्तस्य पततो वाष्पान् वीक्ष्य तदा सुराः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912584352462952,
+        "minimumContentConfidenceScore": 0.9668121451127373,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 647,
+      "bottomRightX": 696,
+      "bottomRightY": 676,
+      "content": "ब्रह्मादयः परां चिन्तां जग्मुश्चिन्तापरायणाः ॥ १० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9658909590272885,
+        "minimumContentConfidenceScore": 0.8521594261009116,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 679,
+      "bottomRightX": 737,
+      "bottomRightY": 750,
+      "content": "While Śiva was crying the drops of tear were rolling down His cheeks; seeing this Brahmā and the other gods anticipating danger turned highly anxious",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996007322968685,
+        "minimumContentConfidenceScore": 0.9941891977254101,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 754,
+      "bottomRightX": 660,
+      "bottomRightY": 782,
+      "content": "वाष्पाः पतन्तो भूमौ चेहहेतुः पृथिवीमिमाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9384306674406496,
+        "minimumContentConfidenceScore": 0.6440106658792076,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 782,
+      "bottomRightX": 684,
+      "bottomRightY": 811,
+      "content": "उपायस्तत्र कः कार्य इति हाहेति चुकुशुः ॥ ११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.984504550904545,
+        "minimumContentConfidenceScore": 0.9437587348910169,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 813,
+      "bottomRightX": 734,
+      "bottomRightY": 933,
+      "content": "\"If the drops of tear (from the face of Bharga) be fallen on the ground they shall burn the entire world. What measures should we take to prevent this happening\" this thought drove them to the utter helplessness, they exclaimed pitiable sounds alas I oh.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993034236209937,
+        "minimumContentConfidenceScore": 0.9826130820688016,
+        "blockTypeConfidenceScore": 0.9999866487378297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 938,
+      "bottomRightX": 654,
+      "bottomRightY": 971,
+      "content": "ततो विमुख्यते देवा ब्रह्माच्चास्तु शनैश्चरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.942200847426907,
+        "minimumContentConfidenceScore": 0.7714222095820888,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 971,
+      "bottomRightX": 676,
+      "bottomRightY": 999,
+      "content": "तुष्टुवुमूढभर्गस्य वाष्पधारणकारणात् ॥ १२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9777559542895086,
+        "minimumContentConfidenceScore": 0.8927840099234555,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    }
+  ]
+}

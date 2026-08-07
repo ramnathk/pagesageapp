@@ -1,0 +1,561 @@
+{
+  "index": 31,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9697092262877132,
+    "minimumPageConfidenceScore": 0.17851538056191607
+  },
+  "blocks": [
+    {
+      "topLeftX": 55,
+      "topLeftY": 54,
+      "bottomRightX": 85,
+      "bottomRightY": 73,
+      "content": "668",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999127464121904,
+        "minimumContentConfidenceScore": 0.9999127464121904,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 631,
+      "topLeftY": 46,
+      "bottomRightX": 732,
+      "bottomRightY": 69,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9941654312022499,
+        "minimumContentConfidenceScore": 0.9941654312022499,
+        "blockTypeConfidenceScore": 0.9999974691052123
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 97,
+      "bottomRightX": 387,
+      "bottomRightY": 188,
+      "content": "Varddhamāna, Deva, Satākṣa, Kamadayaka, Rucika and\nSavastika—these are the twelve manśalas. An expert adept\nshould put them in proper sacrifice and in proper place\naccording to suitability. 56-57",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9619228158201752,
+        "minimumContentConfidenceScore": 0.6062033912741417,
+        "blockTypeConfidenceScore": 0.99969646608662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 188,
+      "bottomRightX": 314,
+      "bottomRightY": 215,
+      "content": "सागरे मध्यमाने तु पीयूषार्थं सुरोत्करेः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9439160283141756,
+        "minimumContentConfidenceScore": 0.8766384610999993,
+        "blockTypeConfidenceScore": 0.996881939467382
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 215,
+      "bottomRightX": 341,
+      "bottomRightY": 242,
+      "content": "पीयूषधारणार्थाय निमिता विश्वकर्मणा ॥५८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.860853479065633,
+        "minimumContentConfidenceScore": 0.6465435832779269,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 242,
+      "bottomRightX": 317,
+      "bottomRightY": 270,
+      "content": "कलां कलां तु देवानामसित्ता ते पृथक् पृथक्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9207216230626301,
+        "minimumContentConfidenceScore": 0.5424867311455466,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 270,
+      "bottomRightX": 341,
+      "bottomRightY": 297,
+      "content": "यतः कृतास्तु कलसास्ततस्ते परिकीर्तिताः ॥५९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9701917548147229,
+        "minimumContentConfidenceScore": 0.9268661275733048,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 299,
+      "bottomRightX": 387,
+      "bottomRightY": 412,
+      "content": "With a view to obtaining nectar when the ocean was\nchurned by gods Viśvakarmā, the divine architect manufac-\ntured jars. The jars were caused to emerge by eating the\ndigits (kalā) of each one of the gods separately, hence these\ncontainers are called kalasas. 58-59",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956383368446107,
+        "minimumContentConfidenceScore": 0.8737120268836176,
+        "blockTypeConfidenceScore": 0.9999890328655274
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 415,
+      "bottomRightX": 311,
+      "bottomRightY": 441,
+      "content": "नवैव कलसाः प्रोक्ता नामतस्तान्निबोधत।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9382830398737492,
+        "minimumContentConfidenceScore": 0.8780193176070171,
+        "blockTypeConfidenceScore": 0.9992847793151641
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 441,
+      "bottomRightX": 339,
+      "bottomRightY": 469,
+      "content": "गोह्योपगोह्यो महतो मयूखश्च तथापरः ॥६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9165860487193029,
+        "minimumContentConfidenceScore": 0.7644567323231781,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 471,
+      "bottomRightX": 311,
+      "bottomRightY": 500,
+      "content": "मनोहाचार्यभद्रश्च विजयस्तनु दूषकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9304868236565076,
+        "minimumContentConfidenceScore": 0.8274235968402112,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 500,
+      "bottomRightX": 339,
+      "bottomRightY": 525,
+      "content": "इन्द्रियध्नोऽथ विजयो नवमः परिकीर्तितः ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9729690032560295,
+        "minimumContentConfidenceScore": 0.8791964887179542,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 529,
+      "bottomRightX": 387,
+      "bottomRightY": 622,
+      "content": "Kalasa are nine in number. Let you know each one of\nthem by name. They are—Gohya, Upagohya, Maruta,\nMayurcha, Manohara, Acaryabhadra, Vijaya-tamdusaka,\nIndriyaghna, and the ninth is called vijaya. 60-61",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946677271054903,
+        "minimumContentConfidenceScore": 0.9158649762432388,
+        "blockTypeConfidenceScore": 0.9999810460826691
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 626,
+      "bottomRightX": 311,
+      "bottomRightY": 655,
+      "content": "तेषामेव क्रमाद् भूप नव नामानि यानि तु।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.980195180358016,
+        "minimumContentConfidenceScore": 0.9193050490828819,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 656,
+      "bottomRightX": 339,
+      "bottomRightY": 689,
+      "content": "शृणु तान्यपराण्येव शान्तिदानि सदैव हि ॥६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9719864360144993,
+        "minimumContentConfidenceScore": 0.8653743536447368,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 690,
+      "bottomRightX": 387,
+      "bottomRightY": 734,
+      "content": "O king! listen to the nine names of them in serial order.\nThis is another set of names which brings peace. 62",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991912081527674,
+        "minimumContentConfidenceScore": 0.9844661265973763,
+        "blockTypeConfidenceScore": 0.9998929615131897
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 740,
+      "bottomRightX": 311,
+      "bottomRightY": 765,
+      "content": "क्षितीन्द्रः प्रथमः प्रोक्तो द्वितीयो जलसम्भवः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9888633467188408,
+        "minimumContentConfidenceScore": 0.9526925166290825,
+        "blockTypeConfidenceScore": 0.9999399221272516
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 766,
+      "bottomRightX": 341,
+      "bottomRightY": 793,
+      "content": "पवनाग्नी ततो द्वे तु यजमानस्ततः परः ॥६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9771030212612322,
+        "minimumContentConfidenceScore": 0.8848780906414635,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 793,
+      "bottomRightX": 311,
+      "bottomRightY": 820,
+      "content": "कोषसम्भवाम्ना³ तु षष्ठः स परिकीर्तितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9833809003322385,
+        "minimumContentConfidenceScore": 0.9252602770773295,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 820,
+      "bottomRightX": 341,
+      "bottomRightY": 849,
+      "content": "सोमस्तु सप्तमः प्रोक्त आदित्यस्तु तथाष्टमः ॥६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975629686594892,
+        "minimumContentConfidenceScore": 0.9943789673535226,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 849,
+      "bottomRightX": 311,
+      "bottomRightY": 873,
+      "content": "विजयो नाम कलसो योऽसौ नवम उच्यते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9565586660770619,
+        "minimumContentConfidenceScore": 0.7520387579096347,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 873,
+      "bottomRightX": 342,
+      "bottomRightY": 903,
+      "content": "स तु पंचमुखः प्रोक्तो महाबेवस्वरूपधृक् ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902971548460284,
+        "minimumContentConfidenceScore": 0.9679835578291768,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 99,
+      "bottomRightX": 720,
+      "bottomRightY": 216,
+      "content": "The first kalasa is kṣitīndra, the second Jalasambhava,\nthen follow two others Pavana and Agni then Yajamāna,\nthen the sixth is by name Koṣasambhava, Soma is the seventh,\nĀditya the eighth, the ninth, kalasa, called Vijaya is a five\nfaced one, which stands in the shape of Mahādeva. 63-65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930380428128315,
+        "minimumContentConfidenceScore": 0.823459437404729,
+        "blockTypeConfidenceScore": 0.9999896288992495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 221,
+      "bottomRightX": 653,
+      "bottomRightY": 248,
+      "content": "घटस्य पञ्चवक्त्रेषु पञ्चवक्त्रः स्वयं तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9669313535460586,
+        "minimumContentConfidenceScore": 0.8780255046536419,
+        "blockTypeConfidenceScore": 0.9999715097912857
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 248,
+      "bottomRightX": 680,
+      "bottomRightY": 274,
+      "content": "यथाकाष्ठां स्थितः सम्यग्वामदेवादिनामतः ॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9775130220743826,
+        "minimumContentConfidenceScore": 0.9419649771704223,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 275,
+      "bottomRightX": 720,
+      "bottomRightY": 342,
+      "content": "The five faced Mahādeva resides in this kalasa by the\nname Mahādeva and others (on other forms of Śiva) corres-\nponding to different directions, respectively. 66",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996850827440297,
+        "minimumContentConfidenceScore": 0.9975714800900202,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 352,
+      "bottomRightX": 653,
+      "bottomRightY": 378,
+      "content": "मण्डलस्य तु पद्मान्ते पञ्चवक्त्रं घटं न्यसेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9575011039348214,
+        "minimumContentConfidenceScore": 0.8680657041603084,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 378,
+      "bottomRightX": 679,
+      "bottomRightY": 405,
+      "content": "क्षितीन्द्रं पूर्वतो¹ न्यस्य पश्चिमे जलसम्भवम् ॥६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931647321029308,
+        "minimumContentConfidenceScore": 0.9809692257127208,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 407,
+      "bottomRightX": 658,
+      "bottomRightY": 435,
+      "content": "वायव्ये वायवं न्यस्य आम्नेये ह्यग्निसम्भवम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.92950262115942,
+        "minimumContentConfidenceScore": 0.7538498961283092,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 435,
+      "bottomRightX": 679,
+      "bottomRightY": 462,
+      "content": "नैर्ऋत्ये यजमानं तु ऐशान्यां कोषसम्भवम् ॥६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9505513608455818,
+        "minimumContentConfidenceScore": 0.7257332056136852,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 471,
+      "bottomRightX": 653,
+      "bottomRightY": 499,
+      "content": "सोममुत्तरतो योज्यं सोरं दक्षिणतो न्यसेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9483599573866919,
+        "minimumContentConfidenceScore": 0.8052626992035999,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 499,
+      "bottomRightX": 679,
+      "bottomRightY": 526,
+      "content": "न्यस्यैवं कलसांश्चैव तेषु चैतान् विचिन्तयेत् ॥६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742401206616792,
+        "minimumContentConfidenceScore": 0.9416015039275442,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 533,
+      "bottomRightX": 722,
+      "bottomRightY": 691,
+      "content": "The five faced pot is to be placed on a lotus in the\nmaṇḍala, the pot Kṣitīndra is to be placed in the east,\nJalasambhava in the west, Vayava in the North-east,\nAgnisambhava in the South-east, Yajamāna in the South-\nwest, Koṣasambhava in the North-east, Soma in the North,\nSaura in the South. Thus the pots having been placed the\nfollowings are to be meditated upon them. 67-69",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945148120175116,
+        "minimumContentConfidenceScore": 0.7758920415493229,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 696,
+      "bottomRightX": 653,
+      "bottomRightY": 721,
+      "content": "कलसानां मुखे ब्रह्मा ग्रीवायां शङ्करः स्थितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9475568792972352,
+        "minimumContentConfidenceScore": 0.8166165994805044,
+        "blockTypeConfidenceScore": 0.9999896288992495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 721,
+      "bottomRightX": 692,
+      "bottomRightY": 749,
+      "content": "मूले तु संस्थितो विष्णुर्मध्ये मातृगणाः स्थिताः ॥७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910761433108107,
+        "minimumContentConfidenceScore": 0.9785631887230513,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 751,
+      "bottomRightX": 656,
+      "bottomRightY": 777,
+      "content": "दिक्पाला देवताः सर्वा वेष्टयन्ति दिशो दश।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9585908979988016,
+        "minimumContentConfidenceScore": 0.8930295055349363,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 777,
+      "bottomRightX": 687,
+      "bottomRightY": 804,
+      "content": "कुक्षौ तु सागराः सप्त सप्तद्वीपाश्च संस्थिताः ॥७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838692613587962,
+        "minimumContentConfidenceScore": 0.9118391453299035,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 804,
+      "bottomRightX": 653,
+      "bottomRightY": 831,
+      "content": "नक्षत्राणि ग्रहाः सर्वे तथैव कुलपर्वताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9545230870384431,
+        "minimumContentConfidenceScore": 0.8517665057187873,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 831,
+      "bottomRightX": 680,
+      "bottomRightY": 858,
+      "content": "गङ्गाधाः सरितः सर्वा वेदाश्चत्वार एव च ॥७२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9757004152220851,
+        "minimumContentConfidenceScore": 0.8760702038868388,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 859,
+      "bottomRightX": 653,
+      "bottomRightY": 889,
+      "content": "कलसे संस्थिताः सर्वे तेषु तानि विचिन्तयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975373931009522,
+        "minimumContentConfidenceScore": 0.9902799523482072,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 924,
+      "bottomRightX": 243,
+      "bottomRightY": 950,
+      "content": "1. श्लोकः M. 2. नाभ्यां B. V.M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9108568035302191,
+        "minimumContentConfidenceScore": 0.5448396324167628,
+        "blockTypeConfidenceScore": 0.9231523675311677
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 918,
+      "bottomRightX": 478,
+      "bottomRightY": 942,
+      "content": "1. पुरतो M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9708687599884888,
+        "minimumContentConfidenceScore": 0.913344337775194,
+        "blockTypeConfidenceScore": 0.9890700825138302
+      },
+      "type": "references"
+    }
+  ]
+}

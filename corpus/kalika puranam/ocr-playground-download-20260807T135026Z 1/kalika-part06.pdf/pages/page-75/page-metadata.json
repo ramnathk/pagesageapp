@@ -1,0 +1,353 @@
+{
+  "index": 74,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9509594374852326,
+    "minimumPageConfidenceScore": 0.13671009075661628
+  },
+  "blocks": [
+    {
+      "topLeftX": 26,
+      "topLeftY": 22,
+      "bottomRightX": 59,
+      "bottomRightY": 43,
+      "content": "438",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995872294793167,
+        "minimumContentConfidenceScore": 0.9995872294793167,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 611,
+      "topLeftY": 18,
+      "bottomRightX": 712,
+      "bottomRightY": 43,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958148021966108,
+        "minimumContentConfidenceScore": 0.9958148021966108,
+        "blockTypeConfidenceScore": 0.9999969189133933
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 67,
+      "bottomRightX": 341,
+      "bottomRightY": 123,
+      "content": "ततः प्रणम्य महिषो महामायां जगन्मयीम् ।\nउवाचेदं वचो नम्रमूर्तिभक्तियुतोऽपुरः ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9231830687947372,
+        "minimumContentConfidenceScore": 0.6429175569187764,
+        "blockTypeConfidenceScore": 0.9930278821528258
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 116,
+      "bottomRightX": 359,
+      "bottomRightY": 191,
+      "content": "Then the demon Mahiṣa assumed a humble posture bowed his head to the goddess Mahāmāyā in devotion and spoke thus.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912244236276733,
+        "minimumContentConfidenceScore": 0.8856893501513856,
+        "blockTypeConfidenceScore": 0.9928730893568457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 189,
+      "bottomRightX": 229,
+      "bottomRightY": 212,
+      "content": "# महिष उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9651163422578946,
+        "minimumContentConfidenceScore": 0.904630123856839,
+        "blockTypeConfidenceScore": 0.5220266841159097
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 208,
+      "bottomRightX": 338,
+      "bottomRightY": 266,
+      "content": "देवि खद्गेन सङ्ख्य शोणितानि शिरो मम ।\nत्वया मुक्तानि दृष्टानि मया स्वप्नेन निश्चितम् ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8995484790712485,
+        "minimumContentConfidenceScore": 0.5125364616076622,
+        "blockTypeConfidenceScore": 0.9979991495438404
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 266,
+      "bottomRightX": 122,
+      "bottomRightY": 288,
+      "content": "Mahiṣa said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.966800848016092,
+        "minimumContentConfidenceScore": 0.9470060703930085,
+        "blockTypeConfidenceScore": 0.6879285988703646
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 278,
+      "bottomRightX": 364,
+      "bottomRightY": 357,
+      "content": "O goddess ! I had positively seen in the dream that thou-werest drinking my blood after having cleft my head off with thy sword. 90",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9691290619811632,
+        "minimumContentConfidenceScore": 0.587707846734407,
+        "blockTypeConfidenceScore": 0.9993337066942177
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 351,
+      "bottomRightX": 322,
+      "bottomRightY": 406,
+      "content": "अवश्यं तु त्वया कार्यं मया ज्ञातं प्रमाणतः ।\nएतदु धिरपानं मे तत्रैकं देहि मे वरम् ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9404141661769211,
+        "minimumContentConfidenceScore": 0.5192870209803365,
+        "blockTypeConfidenceScore": 0.9995874676831448
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 399,
+      "bottomRightX": 366,
+      "bottomRightY": 473,
+      "content": "The drinking of my blood shall certainly have to be done by thee, as I am convinced from this evidence. Therefore, do grant me one boon. 91",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998195732738083,
+        "minimumContentConfidenceScore": 0.9972005808016835,
+        "blockTypeConfidenceScore": 0.9999077405224903
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 470,
+      "bottomRightX": 325,
+      "bottomRightY": 528,
+      "content": "वध्यस्तवाहं नात्रास्ति संशयः परमेश्वरि ।\nममापि तत्र नो दुःखं नियतिः केन लङ् ष्यते ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9110949654736813,
+        "minimumContentConfidenceScore": 0.5019442582321193,
+        "blockTypeConfidenceScore": 0.9997705747640249
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 518,
+      "bottomRightX": 369,
+      "bottomRightY": 597,
+      "content": "I may be killed by thee, O Supreme goddess ! there is no doubt about it. I on my part do not regret this, who can skip over the destiny ? 92",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980164630500229,
+        "minimumContentConfidenceScore": 0.957109255143179,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 589,
+      "bottomRightX": 327,
+      "bottomRightY": 642,
+      "content": "किन्तु त्वयैव सहितः शम्भुराराधितः पुरा ।\nमम पित्रा मदर्थेन जातः पश्चादहं ततः ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9704603500829923,
+        "minimumContentConfidenceScore": 0.8270368616104157,
+        "blockTypeConfidenceScore": 0.9999890328655274
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 635,
+      "bottomRightX": 372,
+      "bottomRightY": 689,
+      "content": "But my father formerly propitiated Sambhu and thee for my sake, then later on, (as a result of this) I was born. 93",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944327872407237,
+        "minimumContentConfidenceScore": 0.8820834722017015,
+        "blockTypeConfidenceScore": 0.9998868831779733
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 681,
+      "bottomRightX": 352,
+      "bottomRightY": 765,
+      "content": "मयाप्याराधितः शम्भुः प्राप्ताश्चेष्टास्तथाविधाः ।\nमन्वन्तरत्रयं यावदासुरं रंज्यमुत्तमम् ॥१४॥\nअकष्टकं मया भुक्तमनुतापो न विद्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9352918199686888,
+        "minimumContentConfidenceScore": 0.4276420234216003,
+        "blockTypeConfidenceScore": 0.9997267277849301
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 758,
+      "bottomRightX": 377,
+      "bottomRightY": 880,
+      "content": "I too on my part propitiated Sambhu and obtained the desired (boons) such as the extremely excellent kingdom of demons, which I enjoyed for a long period extending over the reign of three Manus without any hindrance; and I have nothing to repent. (However) I was cursed by the sage",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995839254806056,
+        "minimumContentConfidenceScore": 0.9928026597333188,
+        "blockTypeConfidenceScore": 0.9994957606999554
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 63,
+      "bottomRightX": 712,
+      "bottomRightY": 110,
+      "content": "Kātyāyana for the sake of his disciple : “A woman shall kill you, there is no doubt about it.” 94-95a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778720014090283,
+        "minimumContentConfidenceScore": 0.6257285938363615,
+        "blockTypeConfidenceScore": 0.9959151207719297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 107,
+      "bottomRightX": 685,
+      "bottomRightY": 262,
+      "content": "कात्यायनेन मुनिना शप्तोऽहं शिष्यकारणात् ॥१५॥\nसीमन्तिनी विनाशं ते करिष्यति न संशयः ।\nपुरा मुनि तपस्यन्तं रौद्राश्वं नाम सत्तमम् ॥१६॥\nमुनेः कात्यायनाश्यस्य शिष्यं हिमवदन्तिके ।\nदिव्यस्त्रीरूपमतुलं कृत्वाहं कौतुकात् तदा ॥१७॥\nमया सम्मोहितो विप्रोऽप्यजत् सच्चस्तदा तपः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9728684798084573,
+        "minimumContentConfidenceScore": 0.7631295670981291,
+        "blockTypeConfidenceScore": 0.9968196296683783
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 262,
+      "bottomRightX": 718,
+      "bottomRightY": 398,
+      "content": "In the by gone days there was an excellent sage, named Raudrāśva, disciple of the sage, Kātyāyana, who had been observing religious austerities in the neighbourhood of the Himalayas; I out of sheer curiosity disguising as a charming heavenly woman enchanted him, and the *vipra* gave up his austerity immediately. 95b-98a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891819795684946,
+        "minimumContentConfidenceScore": 0.7297006440136721,
+        "blockTypeConfidenceScore": 0.9981054266553857
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 392,
+      "bottomRightX": 701,
+      "bottomRightY": 551,
+      "content": "नदूरात् संस्थितेनाहं मुनिना कात्यसुगुना ॥१८॥\nज्ञात्वा मायां तदा शप्तः शिष्यार्थं क्रोधवल्लिना ।\nयस्मात् त्वया मे शिष्योऽयं मोहितस्तपसश्च्युतः ॥१९॥\nकृतस्त्वया स्त्रीरूपेण तत् त्वां स्त्री निहनिष्यति ।\nइति मां शप्तवान् पूर्वं मुनिः कात्यायनः स्वयम् ॥१००॥\nतस्य शापस्य कालोऽयमागत्य समुपस्थितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9687884111840903,
+        "minimumContentConfidenceScore": 0.743541467347126,
+        "blockTypeConfidenceScore": 0.999886406453068
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 550,
+      "bottomRightX": 724,
+      "bottomRightY": 733,
+      "content": "Then the seer Kātyāyana had become aware of my trick (played on his disciple), being not far away, cursed me through the fire of his wrath because of his disciple. “As you have enchanted and caused my disciple distracted from austerity by assuming the figure of a woman, you yourself shall be killed by a woman.” By uttering these words the sage Kātyāyana cursed me in the past. Now the time of fruition of that curse is approaching. 98b-101a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993663936813871,
+        "minimumContentConfidenceScore": 0.9651044622255283,
+        "blockTypeConfidenceScore": 0.9996092654646435
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 733,
+      "bottomRightX": 703,
+      "bottomRightY": 836,
+      "content": "देवेन्द्रत्वं मया प्राप्तं भुक्तं त्रिभुवनं समम् ॥१०१॥\nकिञ्चिन्न शोच्यं मेऽत्रास्ति वाञ्छनीयं हि यन्मया ।\nतस्मात् त्वां वै प्रपन्नोऽहं प्रार्थ्यं शेषं हि यन्मम ।\nयद्वा देहि देवि दुर्गं त्वं भयस्तुभ्यं नमो नमः ॥१०२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9656430584336062,
+        "minimumContentConfidenceScore": 0.5822503499426028,
+        "blockTypeConfidenceScore": 0.9999604240811819
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 832,
+      "bottomRightX": 727,
+      "bottomRightY": 876,
+      "content": "The lordship of the gods has been obtained by me, the three worlds have also been enjoyed by me equally. There",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998980246931781,
+        "minimumContentConfidenceScore": 0.9992983499491759,
+        "blockTypeConfidenceScore": 0.999774506888312
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 896,
+      "bottomRightX": 141,
+      "bottomRightY": 919,
+      "content": "1. तथा वराः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8978569596438608,
+        "minimumContentConfidenceScore": 0.7968998745051168,
+        "blockTypeConfidenceScore": 0.7736794715404374
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 888,
+      "bottomRightX": 485,
+      "bottomRightY": 911,
+      "content": "1. प्रसन्नोऽहं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9717335170270122,
+        "minimumContentConfidenceScore": 0.930944835308763,
+        "blockTypeConfidenceScore": 0.9931488264548822
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 517,
+      "topLeftY": 888,
+      "bottomRightX": 604,
+      "bottomRightY": 910,
+      "content": "2. तं M. तद V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9101880842803103,
+        "minimumContentConfidenceScore": 0.6136603529837615,
+        "blockTypeConfidenceScore": 0.9997781835944891
+      },
+      "type": "footer"
+    }
+  ]
+}

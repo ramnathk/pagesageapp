@@ -1,0 +1,574 @@
+{
+  "index": 30,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9591314932632887,
+    "minimumPageConfidenceScore": 0.13045767326832752
+  },
+  "blocks": [
+    {
+      "topLeftX": 0,
+      "topLeftY": 39,
+      "bottomRightX": 31,
+      "bottomRightY": 58,
+      "content": "300",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996861012806234,
+        "minimumContentConfidenceScore": 0.9996861012806234,
+        "blockTypeConfidenceScore": 0.9999986795306304
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 580,
+      "topLeftY": 32,
+      "bottomRightX": 683,
+      "bottomRightY": 53,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977962826329657,
+        "minimumContentConfidenceScore": 0.9977962826329657,
+        "blockTypeConfidenceScore": 0.9999996148625269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 15,
+      "topLeftY": 86,
+      "bottomRightX": 333,
+      "bottomRightY": 131,
+      "content": "by His own prowess, who (Soma)¹ by residing on the left side\n(of the body) leads (the devotee's) awakening up. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9782350839185266,
+        "minimumContentConfidenceScore": 0.5569606160291724,
+        "blockTypeConfidenceScore": 0.9998300364485936
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 133,
+      "bottomRightX": 259,
+      "bottomRightY": 156,
+      "content": "यः प्रधानात्मकः सत्वरजोभ्यां तमसान्नितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8362814683207116,
+        "minimumContentConfidenceScore": 0.4948951712192861,
+        "blockTypeConfidenceScore": 0.9975317991502324
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 158,
+      "bottomRightX": 254,
+      "bottomRightY": 186,
+      "content": "पुरुषः सर्वजगतां स हरो नः प्रसीदतु ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.921803946741666,
+        "minimumContentConfidenceScore": 0.8061420002011387,
+        "blockTypeConfidenceScore": 0.9999250229763097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 23,
+      "topLeftY": 186,
+      "bottomRightX": 333,
+      "bottomRightY": 293,
+      "content": "May Hara, who is not other than pradhāna² (the Primordial Force) endowed with saṭṭva (the attribute of illumination), rajas (the attribute of mobility) and tamas (the attribute of enveloping) who as puruṣa³ in the three worlds, favour us. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9730461526124555,
+        "minimumContentConfidenceScore": 0.7633200096285507,
+        "blockTypeConfidenceScore": 0.9999902249342363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 143,
+      "topLeftY": 295,
+      "bottomRightX": 220,
+      "bottomRightY": 318,
+      "content": "### मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9893491492899464,
+        "minimumContentConfidenceScore": 0.9694643181498602,
+        "blockTypeConfidenceScore": 0.9041323755919395
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 321,
+      "bottomRightX": 242,
+      "bottomRightY": 348,
+      "content": "इति संस्तुत्य देवेशं मुनयो विनयानताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9727234353347601,
+        "minimumContentConfidenceScore": 0.9283945832660919,
+        "blockTypeConfidenceScore": 0.9995761522785309
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 348,
+      "bottomRightX": 294,
+      "bottomRightY": 376,
+      "content": "ऊचुः किमर्थं भवता स्मृतास्तन्नो निगद्यताम् ॥१९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.977076457525424,
+        "minimumContentConfidenceScore": 0.9255121669535374,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 29,
+      "topLeftY": 377,
+      "bottomRightX": 120,
+      "bottomRightY": 396,
+      "content": "Mārkaṇḍeya said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8872267387282635,
+        "minimumContentConfidenceScore": 0.8848817926362162,
+        "blockTypeConfidenceScore": 0.9138108352326629
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 29,
+      "topLeftY": 394,
+      "bottomRightX": 335,
+      "bottomRightY": 452,
+      "content": "The sages thus praising the Lord of gods (Śambhu) by\nbowing down their heads in veneration spoke thus to Śambhu\nagain: \"O Lord! tell us why we have been called for?\"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9653489194164022,
+        "minimumContentConfidenceScore": 0.4916736303863468,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 452,
+      "bottomRightX": 238,
+      "bottomRightY": 475,
+      "content": "तेषां तद्वचनं श्रुत्वा शंकरः प्रहसन्निव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9614587710925068,
+        "minimumContentConfidenceScore": 0.8719478493615407,
+        "blockTypeConfidenceScore": 0.999853036543692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 477,
+      "bottomRightX": 307,
+      "bottomRightY": 501,
+      "content": "जगाद् तान्मुनीन् सर्वानाभाध्य च पृथक्-पृथक् ॥२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9131877622627873,
+        "minimumContentConfidenceScore": 0.8585150910934963,
+        "blockTypeConfidenceScore": 0.9999893904859
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 33,
+      "topLeftY": 501,
+      "bottomRightX": 338,
+      "bottomRightY": 540,
+      "content": "Śaṅkara having heard their words spoke, as if smiling,\nafter he addressed each of them separately. 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979568884470695,
+        "minimumContentConfidenceScore": 0.9815843414243829,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 154,
+      "topLeftY": 542,
+      "bottomRightX": 217,
+      "bottomRightY": 565,
+      "content": "### ईश्वर उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970476632185407,
+        "minimumContentConfidenceScore": 0.9919113506303313,
+        "blockTypeConfidenceScore": 0.9999138191081796
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 568,
+      "bottomRightX": 254,
+      "bottomRightY": 592,
+      "content": "हिताय सर्वजगतां सम्भोगायात्मनस्तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955618314137561,
+        "minimumContentConfidenceScore": 0.9863659026121554,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 593,
+      "bottomRightX": 289,
+      "bottomRightY": 619,
+      "content": "दारान् ग्रहीतुमिच्छामि तथा सन्तानवृद्धये ॥२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989975086048552,
+        "minimumContentConfidenceScore": 0.981338145653775,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 620,
+      "bottomRightX": 254,
+      "bottomRightY": 645,
+      "content": "सहायं तत्र कुर्वन्तु भवन्तो मम साम्प्रतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862369012320735,
+        "minimumContentConfidenceScore": 0.9254312690399492,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 646,
+      "bottomRightX": 292,
+      "bottomRightY": 672,
+      "content": "मदर्थं च ततः कालीं याचन्तां तुहिनाचलम् ॥२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9184204333516195,
+        "minimumContentConfidenceScore": 0.5112579359593885,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 32,
+      "topLeftY": 681,
+      "bottomRightX": 343,
+      "bottomRightY": 787,
+      "content": "1. Soma, the moon represents Idā, which is conceived on the\nleft side of the body. Therefore Soma is described as\nsituated on the left. Kuṇḍalini or the mystic serpent lies at\nbottom of the body, and rises along the spinal cord to the\nhead (sahṛśāra) when awakened, by piercing six psychic\nknots one after another.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.975471597244581,
+        "minimumContentConfidenceScore": 0.5377480542211288,
+        "blockTypeConfidenceScore": 0.4041913312416659
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 32,
+      "topLeftY": 789,
+      "bottomRightX": 343,
+      "bottomRightY": 845,
+      "content": "2. In the Sāṅkhya system of philosophy pradhanā, prakṛti\nand avyakta are the synonyms of nature; the Primordial\nForce possess three attributes.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9804663544225143,
+        "minimumContentConfidenceScore": 0.6775184156115169,
+        "blockTypeConfidenceScore": 0.9990804314822023
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 32,
+      "topLeftY": 847,
+      "bottomRightX": 344,
+      "bottomRightY": 936,
+      "content": "3. Puruṣa (the soul, the spirit) is neither an evolvent nor an\nevolute, the passivity. It is endowed with the characteristics of witnessing, isolation, indifference perception\nand inactivity. It is one and many. Here Śiva is described as both.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9758993618174351,
+        "minimumContentConfidenceScore": 0.5867572683836391,
+        "blockTypeConfidenceScore": 0.99996864893943
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 365,
+      "topLeftY": 83,
+      "bottomRightX": 428,
+      "bottomRightY": 101,
+      "content": "Itvara said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9573055291382992,
+        "minimumContentConfidenceScore": 0.9355881134284834,
+        "blockTypeConfidenceScore": 0.9318801424935415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 365,
+      "topLeftY": 101,
+      "bottomRightX": 684,
+      "bottomRightY": 213,
+      "content": "With a view to doing good to all the word, so also for\nmy own enjoyment, and with the desire of having the progeny, I would like to take a wife. Now you should come to\nmy help; please go and ask for Kālī from Himālaya for my\nsake. 21-22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9883987443065205,
+        "minimumContentConfidenceScore": 0.843900582014052,
+        "blockTypeConfidenceScore": 0.999977350747961
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 214,
+      "bottomRightX": 613,
+      "bottomRightY": 239,
+      "content": "महता तपसा काली मां पति लभु विन्दताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9746093339708086,
+        "minimumContentConfidenceScore": 0.8432114992798562,
+        "blockTypeConfidenceScore": 0.9999405181016902
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 239,
+      "bottomRightX": 668,
+      "bottomRightY": 265,
+      "content": "किन्तु ग्रहीध्ये विधिना तस्माद् याचन्तु तं गिरिम् ॥२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9764849405532445,
+        "minimumContentConfidenceScore": 0.8277264711975781,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 370,
+      "topLeftY": 263,
+      "bottomRightX": 688,
+      "bottomRightY": 349,
+      "content": "Kālt by her severe austerity got me for her husband at\nease; however, I would like to have her for my wife by performing the marriage rituals. Therefore, request Himālaya\n(on my behalf) to comply with. 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9900876410754,
+        "minimumContentConfidenceScore": 0.7631974931274496,
+        "blockTypeConfidenceScore": 0.9998741308286652
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 348,
+      "bottomRightX": 620,
+      "bottomRightY": 373,
+      "content": "यथा यथा स्वयं कालीं शेलो दातुं समुत्सहेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.926100397765176,
+        "minimumContentConfidenceScore": 0.6999311155829722,
+        "blockTypeConfidenceScore": 0.999991059383269
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 373,
+      "bottomRightX": 650,
+      "bottomRightY": 396,
+      "content": "तथा तथा विदध्वं हि यूयं वाग्विभवान्विताः ॥२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.978275223002243,
+        "minimumContentConfidenceScore": 0.9199014197924253,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 396,
+      "bottomRightX": 692,
+      "bottomRightY": 459,
+      "content": "You are all gifted with wealth of speech, please do everything for me so that the Mountain (Himālaya) himself offers\nKālt to me. 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967669375601674,
+        "minimumContentConfidenceScore": 0.9665392873936757,
+        "blockTypeConfidenceScore": 0.9999746090656421
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 494,
+      "topLeftY": 460,
+      "bottomRightX": 574,
+      "bottomRightY": 482,
+      "content": "### मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999195319855758,
+        "minimumContentConfidenceScore": 0.9998123997851859,
+        "blockTypeConfidenceScore": 0.9999581592914675
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 487,
+      "bottomRightX": 628,
+      "bottomRightY": 514,
+      "content": "हरं सम्बोध्य मुनयो ह्यगच्छन् गिरिराद्गृहम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9568979795795579,
+        "minimumContentConfidenceScore": 0.8767594652572206,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 514,
+      "bottomRightX": 643,
+      "bottomRightY": 540,
+      "content": "तेन प्रपूजितास्ते तु प्रोचुस्तं मुनयो गिरिम् ॥२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995019322835628,
+        "minimumContentConfidenceScore": 0.9789503414318067,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 378,
+      "topLeftY": 540,
+      "bottomRightX": 475,
+      "bottomRightY": 560,
+      "content": "Mārkaṇḍeya said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995219876052864,
+        "minimumContentConfidenceScore": 0.9993096991796586,
+        "blockTypeConfidenceScore": 0.9999833109787883
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 377,
+      "topLeftY": 560,
+      "bottomRightX": 695,
+      "bottomRightY": 628,
+      "content": "The sages proceeded to Himālaya after they addressed\nŚambhu. They after being worshipped by Himālaya spoke to\nhim. 25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992074995877959,
+        "minimumContentConfidenceScore": 0.988936222738849,
+        "blockTypeConfidenceScore": 0.9999622120822376
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 629,
+      "bottomRightX": 599,
+      "bottomRightY": 651,
+      "content": "यश्चन्द्रशेखरो देवो देवदेवश्च यो मतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932553263605248,
+        "minimumContentConfidenceScore": 0.9817386692730296,
+        "blockTypeConfidenceScore": 0.9998375441343129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 652,
+      "bottomRightX": 638,
+      "bottomRightY": 677,
+      "content": "शापानुग्रहणे शक्तो य एको जगतां पतिः ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9777354936021929,
+        "minimumContentConfidenceScore": 0.9414217292024525,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 677,
+      "bottomRightX": 600,
+      "bottomRightY": 701,
+      "content": "यः संहरति सर्वाणि जगन्ति प्रयत्नोद्भवते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9138881591045015,
+        "minimumContentConfidenceScore": 0.5947023983009019,
+        "blockTypeConfidenceScore": 0.9999653112986742
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 701,
+      "bottomRightX": 638,
+      "bottomRightY": 726,
+      "content": "यो विभूतिप्रदो भक्ते नानारूपो मनोहरः ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932608404822436,
+        "minimumContentConfidenceScore": 0.97527313839083,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 726,
+      "bottomRightX": 617,
+      "bottomRightY": 751,
+      "content": "स ते दुहितरं कालीं भार्यामादातुमिच्छति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939433642611979,
+        "minimumContentConfidenceScore": 0.9779281143975925,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 751,
+      "bottomRightX": 653,
+      "bottomRightY": 777,
+      "content": "यदि पश्यसि त्वं योग्यं वरं तं दुहितुः समम् ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9671710534645884,
+        "minimumContentConfidenceScore": 0.7402588819017469,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 777,
+      "bottomRightX": 606,
+      "bottomRightY": 802,
+      "content": "तदा प्रयच्छ तनयां कालीं शशिभूते गिरे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9911103870291066,
+        "minimumContentConfidenceScore": 0.9597970508585878,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 377,
+      "topLeftY": 803,
+      "bottomRightX": 701,
+      "bottomRightY": 915,
+      "content": "\"The God Candrasekhara, who is called Devadeva (God\nof the gods) capable of bestowing favour and bringing disaster, who alone is the Lord of the worlds, assumes\ndifferent attractive forms, bestows super-normal power to the\ndevotees, destroys the entire world at the approach of the",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902021551674883,
+        "minimumContentConfidenceScore": 0.7827034515853754,
+        "blockTypeConfidenceScore": 0.999763425546277
+      },
+      "type": "text"
+    }
+  ]
+}

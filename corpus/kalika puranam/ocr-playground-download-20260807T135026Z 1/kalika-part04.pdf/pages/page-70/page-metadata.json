@@ -1,0 +1,574 @@
+{
+  "index": 69,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1016,
+    "width": 761
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9536702010780209,
+    "minimumPageConfidenceScore": 0.1584190888775117
+  },
+  "blocks": [
+    {
+      "topLeftX": 47,
+      "topLeftY": 37,
+      "bottomRightX": 79,
+      "bottomRightY": 55,
+      "content": "246",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999896656226848,
+        "minimumContentConfidenceScore": 0.999896656226848,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 626,
+      "topLeftY": 34,
+      "bottomRightX": 727,
+      "bottomRightY": 58,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962706247478121,
+        "minimumContentConfidenceScore": 0.9962706247478121,
+        "blockTypeConfidenceScore": 0.9999946631371102
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 82,
+      "bottomRightX": 385,
+      "bottomRightY": 124,
+      "content": "The land towards west from the seat of Lalitakāntā up to the river Karatoyā is the region of Kāmākhyā. 127",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9714536215053953,
+        "minimumContentConfidenceScore": 0.49945080566295036,
+        "blockTypeConfidenceScore": 0.9999337240286982
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 126,
+      "bottomRightX": 345,
+      "bottomRightY": 151,
+      "content": "तस्मात् किरातानुत्सार्यं वेदशास्त्रातिगान् वह्न् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8188527988640665,
+        "minimumContentConfidenceScore": 0.580582929359468,
+        "blockTypeConfidenceScore": 0.9996994445458443
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 152,
+      "bottomRightX": 382,
+      "bottomRightY": 176,
+      "content": "द्विजातीन् वासयामास तत्र वर्णान् सनातनान् ॥१२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9578069125830702,
+        "minimumContentConfidenceScore": 0.9052345751553996,
+        "blockTypeConfidenceScore": 0.9999252613624905
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 178,
+      "bottomRightX": 380,
+      "bottomRightY": 260,
+      "content": "By evicting the Kirāta people from this region many people belonging to the twice-born castes, who are well versed in the Vedas, and others also of the fold of the sanātana caste-system were settled there. 128",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991281689570114,
+        "minimumContentConfidenceScore": 0.9864094557591281,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 261,
+      "bottomRightX": 306,
+      "bottomRightY": 284,
+      "content": "वेदाध्ययनदानादि सततं वर्तते यथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892529796530999,
+        "minimumContentConfidenceScore": 0.9642231955125792,
+        "blockTypeConfidenceScore": 0.9999500538028578
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 288,
+      "bottomRightX": 350,
+      "bottomRightY": 312,
+      "content": "तथा चकार भयवान् मुनिभिर्वासयन् विभुः ॥१२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.951460381321767,
+        "minimumContentConfidenceScore": 0.818484544693853,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 313,
+      "bottomRightX": 379,
+      "bottomRightY": 373,
+      "content": "The omnipotent Viṣṇu with the sages got settled them in such a way that the study of the Vedas and the offering gifts should continue for ever in the kingdom. 129",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996609430634023,
+        "minimumContentConfidenceScore": 0.9965361579930127,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 375,
+      "bottomRightX": 304,
+      "bottomRightY": 397,
+      "content": "वेदवादरता सर्वं दानधर्मपरायणाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8579397298638446,
+        "minimumContentConfidenceScore": 0.5888769822589419,
+        "blockTypeConfidenceScore": 0.9999638808887751
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 400,
+      "bottomRightX": 334,
+      "bottomRightY": 422,
+      "content": "नचिरादभवदृशः कामरूपाद्धयस्तदा ॥१३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9026040055189847,
+        "minimumContentConfidenceScore": 0.8441691764425069,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 424,
+      "bottomRightX": 380,
+      "bottomRightY": 504,
+      "content": "Within a short time all the people became firmly attached to the cult of the Vedas, to the offering of gifts and in observance of religious rituals; the country of Kāmarūpa became renowned. 130",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997653940404044,
+        "minimumContentConfidenceScore": 0.996296414568979,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 507,
+      "bottomRightX": 305,
+      "bottomRightY": 531,
+      "content": "ततो विदर्भराजस्य पुत्रौ मायाद्धयां हरिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9006983180632081,
+        "minimumContentConfidenceScore": 0.7029473251955688,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 532,
+      "bottomRightX": 341,
+      "bottomRightY": 555,
+      "content": "पुत्रार्थं वरयामम्स नरकस्य समां गुणैः ॥१३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8701558182413064,
+        "minimumContentConfidenceScore": 0.677559466913924,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 556,
+      "bottomRightX": 380,
+      "bottomRightY": 596,
+      "content": "Then Hari besought the daughter of the king of Vidarbha, equal to Naraka in merit, for his son. 131",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948801155328559,
+        "minimumContentConfidenceScore": 0.9502776857034805,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 598,
+      "bottomRightX": 311,
+      "bottomRightY": 622,
+      "content": "तामुद्राह्य हूपीकेशस्तस्मिन् पुरवरे स्वयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9229287272086522,
+        "minimumContentConfidenceScore": 0.7741275591668713,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 623,
+      "bottomRightX": 350,
+      "bottomRightY": 647,
+      "content": "तथा समं स्वतन्त्रं राजत्वेनाभ्यपेचयत् ॥१३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.901428764796593,
+        "minimumContentConfidenceScore": 0.7919220730077101,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 648,
+      "bottomRightX": 380,
+      "bottomRightY": 710,
+      "content": "Hrṣikēsa (Viṣṇu) got her married to his son and then he himself consecrated Naraka with his wife on the throne of that fine city. 132",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9787359011088869,
+        "minimumContentConfidenceScore": 0.579243845063686,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 711,
+      "bottomRightX": 305,
+      "bottomRightY": 736,
+      "content": "सूगुप्तां च पुरीं चक्रे गिरिदुर्गेण माधवः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9530828888814232,
+        "minimumContentConfidenceScore": 0.8066919085999346,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 737,
+      "bottomRightX": 344,
+      "bottomRightY": 762,
+      "content": "जलदुर्गं सर्वतो भद्रं देवैरपि दुरासदम् ॥१३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9673442034664198,
+        "minimumContentConfidenceScore": 0.8775517828679854,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 762,
+      "bottomRightX": 380,
+      "bottomRightY": 826,
+      "content": "Mādhava made the city well protected by erecting mountain-ramparts and also by the waterforts (jalodurga) well fortified from all points, inaccessible even by the gods. 133",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964874917787045,
+        "minimumContentConfidenceScore": 0.9302724785205507,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 827,
+      "bottomRightX": 306,
+      "bottomRightY": 851,
+      "content": "ततः किरातराजस्य चतुर्दन्ताः सुदन्तिनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9544941802253047,
+        "minimumContentConfidenceScore": 0.8384079748643994,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 852,
+      "bottomRightX": 350,
+      "bottomRightY": 877,
+      "content": "पञ्चविशतिसाहस्रा महामात्रकुर्भयुताः ॥१३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8848798748617757,
+        "minimumContentConfidenceScore": 0.8269029148838526,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 890,
+      "bottomRightX": 244,
+      "bottomRightY": 915,
+      "content": "1. रूप-गुणान्वितां तदा M 2. तददुर्गं V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9739372346720482,
+        "minimumContentConfidenceScore": 0.9363668691550245,
+        "blockTypeConfidenceScore": 0.8341171744925439
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 74,
+      "bottomRightX": 677,
+      "bottomRightY": 100,
+      "content": "यानि रत्नान्यनेकानि सैन्यानि विविधानि च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9484845764006438,
+        "minimumContentConfidenceScore": 0.7743717274126509,
+        "blockTypeConfidenceScore": 0.9995927085890111
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 102,
+      "bottomRightX": 708,
+      "bottomRightY": 126,
+      "content": "अश्वाश्वाभरणाश्चैव तत्सर्वं नरकोऽग्रहीत् ॥१३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9221392285186681,
+        "minimumContentConfidenceScore": 0.7821478496241633,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 128,
+      "bottomRightX": 725,
+      "bottomRightY": 247,
+      "content": "Then Naraka took possession of twenty-five thousand four-tuskers of superior breed fitted with kutha², along with māhutas (elephant drivers) innumerable gems, and jewels of different varieties, whatever were there, the army, the horses and the decorating things that belonged to the Kirāta king. 134-35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9877640910734297,
+        "minimumContentConfidenceScore": 0.7826630510416046,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 250,
+      "bottomRightX": 669,
+      "bottomRightY": 273,
+      "content": "यद्यत् सुभूयणं राज्ञो ध्वजाश्वाभरणानि च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9469371434337152,
+        "minimumContentConfidenceScore": 0.8374496813417612,
+        "blockTypeConfidenceScore": 0.9999886752461923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 273,
+      "bottomRightX": 702,
+      "bottomRightY": 294,
+      "content": "तानि तानि स्वयं विष्णुस्तनयस्य ददौ तदा ॥१३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9915966623708086,
+        "minimumContentConfidenceScore": 0.9619681982073105,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 296,
+      "bottomRightX": 727,
+      "bottomRightY": 352,
+      "content": "Viṣṇu gave all the fine ornaments, flags and decorating things of the Kirāta king, on whatever he could lay his hand, to his son. 136",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998815746551911,
+        "minimumContentConfidenceScore": 0.9991894192261751,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 353,
+      "bottomRightX": 658,
+      "bottomRightY": 377,
+      "content": "रथं च प्रददौ तस्मै त्रिषु लोकेषु दुर्लभम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9858748216796267,
+        "minimumContentConfidenceScore": 0.9152924932779356,
+        "blockTypeConfidenceScore": 0.9999644768920447
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 378,
+      "bottomRightX": 692,
+      "bottomRightY": 402,
+      "content": "लोहृष्टचक्रसञ्चन्नमर्धयोजनविस्तृतम् ॥१३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8415549879636572,
+        "minimumContentConfidenceScore": 0.683493068740397,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 403,
+      "bottomRightX": 659,
+      "bottomRightY": 426,
+      "content": "युक्तमश्वसहस्रैश्च तथाष्टाभिर्मनोजवैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9026395765120018,
+        "minimumContentConfidenceScore": 0.7963346481410526,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 428,
+      "bottomRightX": 704,
+      "bottomRightY": 452,
+      "content": "रत्नकाञ्चनचित्राद्यं वेदिकाभागविस्तरम् ॥१३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9488686036232616,
+        "minimumContentConfidenceScore": 0.8505573489179303,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 453,
+      "bottomRightX": 659,
+      "bottomRightY": 476,
+      "content": "वज्रध्वजेन महता काञ्चनेन विराजितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910130806702983,
+        "minimumContentConfidenceScore": 0.9768816990293837,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 477,
+      "bottomRightX": 691,
+      "bottomRightY": 501,
+      "content": "हेमदण्डपताकाद्यं वेदूर्यमणिकूवरम् ॥१३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.877385687259972,
+        "minimumContentConfidenceScore": 0.6783114436971734,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 502,
+      "bottomRightX": 667,
+      "bottomRightY": 526,
+      "content": "सिहव्याघ्रसमुद्भूतैश्चर्मभिरुच्छादितं सदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9115261280345991,
+        "minimumContentConfidenceScore": 0.7357632236355023,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 527,
+      "bottomRightX": 677,
+      "bottomRightY": 551,
+      "content": "लोहृजालैश्च सञ्छन्नं किञ्चुणीजालमालिनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8824727984345881,
+        "minimumContentConfidenceScore": 0.8152535779143596,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 552,
+      "bottomRightX": 701,
+      "bottomRightY": 577,
+      "content": "सर्वप्रहरणैर्युक्तं वह्नमायासमन्वितम् ॥१४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9232459033408768,
+        "minimumContentConfidenceScore": 0.8458601598569682,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 578,
+      "bottomRightX": 732,
+      "bottomRightY": 816,
+      "content": "He also gave him a chariot, which was rare in the three worlds, fitted with eight front wheels, half a yojana (6.2 kms) in length, yoked by one thousand and eight horses, having the speed of mind, decorated with gems, gold and paintings, with many covered balcony (or, with wide space between the spokes), shining with a big golden post, decorated with a golden flag flying on a golden flag staff, bedecked with the gems called cat's eye or Lapis-Lazuli (vadārya-manī), always covered with lion and tiger skins, and iron nets, fixed with hanging nets, fitted with small bells which looked like garlands, and which had many illusory movements. 137-40",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967646248173159,
+        "minimumContentConfidenceScore": 0.7572826052158868,
+        "blockTypeConfidenceScore": 0.999081978325236
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 817,
+      "bottomRightX": 674,
+      "bottomRightY": 841,
+      "content": "शक्ति च प्रददौ तस्मै सर्वशत्रुविशातनीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9820432603493877,
+        "minimumContentConfidenceScore": 0.9302961342989524,
+        "blockTypeConfidenceScore": 0.9998499380280622
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 841,
+      "bottomRightX": 732,
+      "bottomRightY": 866,
+      "content": "ज्वालामालाभिदीप्ताङ्गीं रिपुकक्षाम्निरूपिणीम् ॥१४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8996471974796035,
+        "minimumContentConfidenceScore": 0.842280316180525,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 872,
+      "bottomRightX": 734,
+      "bottomRightY": 917,
+      "content": "1. kutha—the painted or variegated cloth used for elephant's housing or decoration.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997050310874188,
+        "minimumContentConfidenceScore": 0.9975436034643118,
+        "blockTypeConfidenceScore": 0.9682570207433544
+      },
+      "type": "references"
+    }
+  ]
+}

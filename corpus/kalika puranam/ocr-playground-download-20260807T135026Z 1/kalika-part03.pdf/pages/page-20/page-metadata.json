@@ -1,0 +1,327 @@
+{
+  "index": 19,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1023,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9528301127174551,
+    "minimumPageConfidenceScore": 0.21755759013118584
+  },
+  "blocks": [
+    {
+      "topLeftX": 58,
+      "topLeftY": 22,
+      "bottomRightX": 89,
+      "bottomRightY": 40,
+      "content": "102",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998513681076482,
+        "minimumContentConfidenceScore": 0.9998513681076482,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 642,
+      "topLeftY": 29,
+      "bottomRightX": 745,
+      "bottomRightY": 52,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948443057808981,
+        "minimumContentConfidenceScore": 0.9948443057808981,
+        "blockTypeConfidenceScore": 0.9999987895695205
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 73,
+      "bottomRightX": 264,
+      "bottomRightY": 97,
+      "content": "# ब्रह्मोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8978164410490868,
+        "minimumContentConfidenceScore": 0.8670356440022565,
+        "blockTypeConfidenceScore": 0.9565096707926445
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 109,
+      "bottomRightX": 336,
+      "bottomRightY": 164,
+      "content": "त्यजं शोकं महादेव संस्मृत्यात्मानमात्मना ।\nन त्वं शोकस्य सदनं परं शोकात्तवान्तरम् ॥ ८६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.955857604705272,
+        "minimumContentConfidenceScore": 0.6364717827302717,
+        "blockTypeConfidenceScore": 0.9989521765251915
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 181,
+      "bottomRightX": 152,
+      "bottomRightY": 202,
+      "content": "Brahmā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.94080958143009,
+        "minimumContentConfidenceScore": 0.9116104847885971,
+        "blockTypeConfidenceScore": 0.9491577735249555
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 213,
+      "bottomRightX": 390,
+      "bottomRightY": 305,
+      "content": "O Mahādeva ! recollect Thyself in Thy own self and\ngive up Thy grief, Thou art not the person to be afflicted\nby the grief, Thou art far above from the purview of the\ngrief. 86",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9757085662820512,
+        "minimumContentConfidenceScore": 0.6038157703270295,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 321,
+      "bottomRightX": 338,
+      "bottomRightY": 374,
+      "content": "सशोके त्वयि भूतेश देवा भूताः ससाध्यसा ।\nभ्रंशयेज्जगतीं कोपः शोकः सर्वाश्च शोषयेत् ॥ ८७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9653764257048307,
+        "minimumContentConfidenceScore": 0.7982486206322089,
+        "blockTypeConfidenceScore": 0.9999772315450165
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 383,
+      "bottomRightX": 385,
+      "bottomRightY": 473,
+      "content": "O Lord of the gods ! when Thou remain afflicted by the\ngrief, all the gods are terrified Thy anger might destroy the\nentire world and grief might cause all others plunge into a\nstate of sorrow. 87",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99217903030796,
+        "minimumContentConfidenceScore": 0.7370821497847838,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 495,
+      "bottomRightX": 349,
+      "bottomRightY": 547,
+      "content": "त्वद्वाण्यव्याकुला पृथ्वी विदीर्णा स्यान्नचेच्छनिः ।\nअवजग्राह ते वाष्पं सोऽपि कृष्णोऽभवद् हठात् ॥ ८८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9055220632109485,
+        "minimumContentConfidenceScore": 0.44115272717233756,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 559,
+      "bottomRightX": 380,
+      "bottomRightY": 630,
+      "content": "The earth crumbled by your tears would have torn into\npieces had Śāni not contained your tears ; even he also all of\nsudden turned black (for retaining the tears). 88",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9763576156510556,
+        "minimumContentConfidenceScore": 0.6789206714612313,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 640,
+      "bottomRightX": 338,
+      "bottomRightY": 697,
+      "content": "यत्र देवाः सगन्धर्वाः सदा श्रीदन्ति सोत्सुकाः ।\nसुमेक्ष्यदृशो योऽसौ मानतः पर्वतोत्तमः ॥ ८९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9438769440597539,
+        "minimumContentConfidenceScore": 0.7210002546418626,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 702,
+      "bottomRightX": 327,
+      "bottomRightY": 760,
+      "content": "यस्मिन् प्रविश्य शिशिरे पश्चनालनिभे धनाः ।\nउत्प्रवन्ति स्म तोयानि पुष्करावर्तकादयः ॥ ९० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9140916068829712,
+        "minimumContentConfidenceScore": 0.5766588869669416,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 774,
+      "bottomRightX": 372,
+      "bottomRightY": 891,
+      "content": "The mountain Jaladhara, the best of the mountains,\nwhere the gods and the gandharvas do always play, which is\nequal Sumeru in size, where the clouds Puṣkara, Āvarttaka\nand others, of the colour of the stem of the lotus, take water\nthey entered into its caves. 89-90",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970668498780164,
+        "minimumContentConfidenceScore": 0.9355500545206351,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 924,
+      "bottomRightX": 138,
+      "bottomRightY": 948,
+      "content": "1. सुनिरो M. V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8204218635699083,
+        "minimumContentConfidenceScore": 0.34585399969454356,
+        "blockTypeConfidenceScore": 0.7323941348606562
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 73,
+      "bottomRightX": 677,
+      "bottomRightY": 127,
+      "content": "मन्दरात् सततं यत्र कुम्भयोनिर्मह्यागुनिः ।\nगत्वा गत्वा तपस्तेपे हिताय जगतो हर ॥ ९१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9754070989679896,
+        "minimumContentConfidenceScore": 0.8081363319369782,
+        "blockTypeConfidenceScore": 0.9999355119347216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 131,
+      "bottomRightX": 677,
+      "bottomRightY": 185,
+      "content": "यस्मिन् स्थित्वा गिरौ पूर्वमगस्त्यस्तोयसागरम् ।\nपपौ तपोवलात् कृत्वा करमध्यगतं किल ॥ ९२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9754961615986437,
+        "minimumContentConfidenceScore": 0.9046731096904055,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 189,
+      "bottomRightX": 698,
+      "bottomRightY": 243,
+      "content": "शर्नश्चरेण ते वोढुमसमर्थेन लोतकैः ।\nक्षिप्तैविदारितस्तेऽसौ जलधाराह्वयो गिरिः ॥ ९३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.943988479164298,
+        "minimumContentConfidenceScore": 0.7965474090232842,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 250,
+      "bottomRightX": 739,
+      "bottomRightY": 426,
+      "content": "O Hara ! the great sage Agastya going out from\nMandara used to visit that mountain very often for practising\npenance there for the welfare of the world, where the sage\nAgastya in the past sitting on this mountain drank the water\nof the oceans after putting the mass of water on his palm, by\nthe power of his penance ; that mountain, named Jaladhara\nwas asundered by your tears which Śānaśvara, being unable\nto retain anymore, threw on it. 91-93",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954835191832655,
+        "minimumContentConfidenceScore": 0.7698383041088092,
+        "blockTypeConfidenceScore": 0.999958755287689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 428,
+      "bottomRightX": 698,
+      "bottomRightY": 485,
+      "content": "विभिन्न पर्वतं शम्भो वाष्पास्ते सागरं ययुः ।\nभित्त्वा तु सागरं शीघ्रं प्रभीताष्टजसंकुलम् ॥ ९४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9575376098599785,
+        "minimumContentConfidenceScore": 0.7154208595703028,
+        "blockTypeConfidenceScore": 0.9999294330789258
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 487,
+      "bottomRightX": 705,
+      "bottomRightY": 543,
+      "content": "जग्मुस्ते पूर्वपुलिनं तस्य तद्विभिदुश्च ते ।\nभित्त्वा वेला ततः पृथ्वीं यिभिद्याशु तरंगिणीम् ॥ ९५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9452264310172137,
+        "minimumContentConfidenceScore": 0.7475707875320281,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 544,
+      "bottomRightX": 682,
+      "bottomRightY": 600,
+      "content": "चक्रवर्तरणीं नाम्ना पूर्वसागर गामिनीम् ।\nन नावा न विमानेन न श्रोष्या स्यन्दनेन च ॥ ९६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9448097579252365,
+        "minimumContentConfidenceScore": 0.6989874994594439,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 601,
+      "bottomRightX": 671,
+      "bottomRightY": 656,
+      "content": "ततुं शक्या सा तु नदी तप्ततोयातिभीषणा ।\nदुःखेन तान्तु पृथिवी विभंति महताधुना ॥ ९७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9413840028801669,
+        "minimumContentConfidenceScore": 0.39361962170578485,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 660,
+      "bottomRightX": 731,
+      "bottomRightY": 895,
+      "content": "O Sambhu ! bursting asunder it the stream of tears of\nyours had reached the sea and all the lives in the sea born of\nthe eggs were terrified (or killed), and then parting asunder\nthe sea (the stream) reached its eastern coast. The eastern\ncoast of the sea also was eroded by the tears, there after they\nby breaking a portion of the earth caused a river, named\nVaitaraṇī, to flow to the eastern sea. That highly terrible\nriver full of hot water cannot be crossed either by a boat or by\na trough, or by a chariot. The earth has been bearing it now\nunder great pain. 94-97",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960579827917996,
+        "minimumContentConfidenceScore": 0.8022963197289673,
+        "blockTypeConfidenceScore": 0.9999854566779314
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 921,
+      "bottomRightX": 474,
+      "bottomRightY": 944,
+      "content": "1. शीर्ष M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7906222852817496,
+        "minimumContentConfidenceScore": 0.5729783106244035,
+        "blockTypeConfidenceScore": 0.9981884454572656
+      },
+      "type": "references"
+    }
+  ]
+}

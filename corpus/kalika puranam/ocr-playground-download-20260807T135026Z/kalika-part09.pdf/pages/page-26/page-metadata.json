@@ -1,0 +1,483 @@
+{
+  "index": 25,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9601143119327374,
+    "minimumPageConfidenceScore": 0.25831516442794905
+  },
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 43,
+      "bottomRightX": 71,
+      "bottomRightY": 61,
+      "content": "662",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998338498645966,
+        "minimumContentConfidenceScore": 0.9998338498645966,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 626,
+      "topLeftY": 49,
+      "bottomRightX": 726,
+      "bottomRightY": 72,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952763017231001,
+        "minimumContentConfidenceScore": 0.9952763017231001,
+        "blockTypeConfidenceScore": 0.9999765624887378
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 87,
+      "bottomRightX": 377,
+      "bottomRightY": 207,
+      "content": "the high officials and the army to look into a mirror. Then the priest, the best of the brāhmaṇas, should shake the mirror and cause to reflect the entire army on it. Thus the king should perform the ceremony of lustre for peace and prosperity for himself and the four-fold army. 51-60",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993266471621764,
+        "minimumContentConfidenceScore": 0.7053298089063612,
+        "blockTypeConfidenceScore": 0.9999824765407688
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 213,
+      "bottomRightX": 318,
+      "bottomRightY": 240,
+      "content": "मृन्मयं शत्रवं कृत्वा चाभिचारिकमन्त्रकैः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8636570606041378,
+        "minimumContentConfidenceScore": 0.6597386998382708,
+        "blockTypeConfidenceScore": 0.9981639778687537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 242,
+      "bottomRightX": 346,
+      "bottomRightY": 272,
+      "content": "हृदि शूलेन विध्वा तं शिरं खड्गेन छेदयेत् ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9236041014586311,
+        "minimumContentConfidenceScore": 0.5948711743182393,
+        "blockTypeConfidenceScore": 0.9999741322534375
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 275,
+      "bottomRightX": 377,
+      "bottomRightY": 342,
+      "content": "An earthen image of the enemy should be prepared and anointed it with incantation, its chest should pierced with a spear and the head cut with a sword. 61",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998193872727066,
+        "minimumContentConfidenceScore": 0.9972041829280603,
+        "blockTypeConfidenceScore": 0.9999929667012066
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 347,
+      "bottomRightX": 318,
+      "bottomRightY": 374,
+      "content": "आचार्यः कविकां पश्चादभिमन्त्र्य ह्याय वै।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9398753224770244,
+        "minimumContentConfidenceScore": 0.8695591703065245,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 375,
+      "bottomRightX": 346,
+      "bottomRightY": 403,
+      "content": "ऐन्द्रैः प्राभाकरैर्मन्त्रैर्दद्याद् वक्त्रे स्वयं पुनः ॥६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9364808501246044,
+        "minimumContentConfidenceScore": 0.7968861085085616,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 409,
+      "bottomRightX": 378,
+      "bottomRightY": 473,
+      "content": "The priest thereafter should invoke the bridle with the mantras belonging to Indra and Sūrya, and then he himself put the bridle to the mouth of the horse. 62",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9906060876655086,
+        "minimumContentConfidenceScore": 0.7948153752811284,
+        "blockTypeConfidenceScore": 0.9999881984200047
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 477,
+      "bottomRightX": 319,
+      "bottomRightY": 505,
+      "content": "तमनेन तु मन्त्रेण समाधह्य नृपस्तदा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9318831156119124,
+        "minimumContentConfidenceScore": 0.6711218048856392,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 507,
+      "bottomRightX": 347,
+      "bottomRightY": 534,
+      "content": "गच्छेदुत्तरपूर्वा तु दिशं सर्ववैलेयुतः¹ ॥६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9113072420051754,
+        "minimumContentConfidenceScore": 0.7137322486222,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 540,
+      "bottomRightX": 377,
+      "bottomRightY": 607,
+      "content": "The king should ride the horse muttering the above said mantras and proceed to the north-east followed by the entire army. 63",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999019182519632,
+        "minimumContentConfidenceScore": 0.9989973374380918,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 609,
+      "bottomRightX": 318,
+      "bottomRightY": 636,
+      "content": "ऋत्विक् पुरोहिताचार्याः सर्वे एव नृपं तदा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9773518329812442,
+        "minimumContentConfidenceScore": 0.9140830764601747,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 636,
+      "bottomRightX": 346,
+      "bottomRightY": 663,
+      "content": "अनुगच्छेयुरत्यानि निमित्तानि विलोकितुम् ॥६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9397029228074814,
+        "minimumContentConfidenceScore": 0.8583930413961877,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 667,
+      "bottomRightX": 377,
+      "bottomRightY": 735,
+      "content": "The rīvik (one who performs oblation), the priest, the preceptor and others—all of them should follow the king for observing good and bad omens. 64",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9880375350203594,
+        "minimumContentConfidenceScore": 0.729098414434641,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 742,
+      "bottomRightX": 318,
+      "bottomRightY": 770,
+      "content": "वादित्रघोषैस्तुमुर्लेरातपत्रैवृतस्तथा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8538492627527512,
+        "minimumContentConfidenceScore": 0.8538492627527512,
+        "blockTypeConfidenceScore": 0.9999262148932311
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 770,
+      "bottomRightX": 346,
+      "bottomRightY": 798,
+      "content": "गच्छेन्नीराजने राजा दारयन्निव मेदिनीम् ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9751319425589167,
+        "minimumContentConfidenceScore": 0.9262040239401822,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 802,
+      "bottomRightX": 378,
+      "bottomRightY": 894,
+      "content": "The king being flanked by (officials) should proceed in lustre ceremony in the midst of din caused by the beating of drums and other instruments of sounds as if the earth is being as hundred. 65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980159218200417,
+        "minimumContentConfidenceScore": 0.9436087286833772,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 921,
+      "bottomRightX": 117,
+      "bottomRightY": 948,
+      "content": "1. ...पुनः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8413654939368648,
+        "minimumContentConfidenceScore": 0.5285424403310006,
+        "blockTypeConfidenceScore": 0.7730043002360851
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 81,
+      "bottomRightX": 669,
+      "bottomRightY": 109,
+      "content": "मणिविद्रुमुक्तादि-स्वर्ण-रत्नैरलङ्कृतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8976729226006589,
+        "minimumContentConfidenceScore": 0.8976729226006589,
+        "blockTypeConfidenceScore": 0.9976978968992631
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 109,
+      "bottomRightX": 694,
+      "bottomRightY": 134,
+      "content": "क्रोशमात्रं ततो गत्वा पूर्वद्वारेण पाथिवः ॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9713290229717768,
+        "minimumContentConfidenceScore": 0.8950807402915342,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 136,
+      "bottomRightX": 667,
+      "bottomRightY": 166,
+      "content": "स्वपुरं प्रविशेद् विप्रैयज्ञं यायात् पुरोहितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9601888945116668,
+        "minimumContentConfidenceScore": 0.8241579731829402,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 167,
+      "bottomRightX": 726,
+      "bottomRightY": 281,
+      "content": "The king being decorated with gems, carols pearls, golden ornaments and costly gems should cover the distance of one kroja (3.2 kms) and enter into his own city accompanied by brāhmaṇas through the eastern gate. With the priests the king should go to the sacrificial ground. 66-67a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9845926093470736,
+        "minimumContentConfidenceScore": 0.39938703964950073,
+        "blockTypeConfidenceScore": 0.9999759203026506
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 283,
+      "bottomRightX": 698,
+      "bottomRightY": 310,
+      "content": "तत्र गत्वा दक्षिणां तु हिरण्यं गां तथा तिलम् ॥६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959447200509997,
+        "minimumContentConfidenceScore": 0.9911051568122813,
+        "blockTypeConfidenceScore": 0.9999934435319415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 311,
+      "bottomRightX": 684,
+      "bottomRightY": 338,
+      "content": "दत्त्वा पश्चाद् द्विजेभ्यस्तु दद्याद् दानानि शक्तितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898854167120136,
+        "minimumContentConfidenceScore": 0.9682285823033988,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 343,
+      "bottomRightX": 728,
+      "bottomRightY": 436,
+      "content": "Having gone there the king should pay dakṣiṇā to the priests in the form of gold, cows and sesames. Having paid dakṣiṇā to the priest the king should offer gifts to other brāhmaṇas according to his mite. 67b-68a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954322369986612,
+        "minimumContentConfidenceScore": 0.8444868766731772,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 440,
+      "bottomRightX": 700,
+      "bottomRightY": 466,
+      "content": "एवं नोराजनं कृत्वा बलानां च महोक्षितः ॥६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9439435045235122,
+        "minimumContentConfidenceScore": 0.7528147603907166,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 466,
+      "bottomRightX": 672,
+      "bottomRightY": 495,
+      "content": "प्रत्येह सुस्थिरां लक्ष्मीं नृपतिः प्राप्नुयात् तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9522776069707701,
+        "minimumContentConfidenceScore": 0.8681668064802409,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 501,
+      "bottomRightX": 729,
+      "bottomRightY": 571,
+      "content": "Kings should thus perform the lustre of army. Whoever does this he in this world obtains lasting wealth and prosperity, and after death also. 68b-69a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9922214604851314,
+        "minimumContentConfidenceScore": 0.8108528040754562,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 571,
+      "bottomRightX": 700,
+      "bottomRightY": 601,
+      "content": "त्वमश्वामृतसञ्जात सागरोद्भ्रमं सैन्ध्रव ॥६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8806860866338168,
+        "minimumContentConfidenceScore": 0.7488223736732815,
+        "blockTypeConfidenceScore": 0.9999644768920447
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 603,
+      "bottomRightX": 673,
+      "bottomRightY": 630,
+      "content": "येन सत्येन बह्वसे शक्रं तेनेह मां वह।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8901672623006497,
+        "minimumContentConfidenceScore": 0.5343098341641294,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 631,
+      "bottomRightX": 700,
+      "bottomRightY": 659,
+      "content": "येन सत्येन रेभन्तं¹ येन सत्येन भास्करम् ॥७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989208535235232,
+        "minimumContentConfidenceScore": 0.9468658392479583,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 664,
+      "bottomRightX": 673,
+      "bottomRightY": 692,
+      "content": "बह्वसे तेन सत्येन विजयाय वहस्व माम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9033054988079217,
+        "minimumContentConfidenceScore": 0.5887248004040487,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 693,
+      "bottomRightX": 701,
+      "bottomRightY": 720,
+      "content": "आभ्यां तु भूप मन्त्राभ्यामश्वारोहणमाचरेत् ॥७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9883049377464064,
+        "minimumContentConfidenceScore": 0.9716979203424464,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 725,
+      "bottomRightX": 732,
+      "bottomRightY": 896,
+      "content": "\"O horse! you have born from the nectar. O saindhava! you have arisen from the ocean. Under what obligation of truth you have been carrying Indra do carry me on your back under the same obligation of truth, under what obligation of truth you have been carrying on Rebhanta and Sūrya do carry me on your back under the same obligation of thruth for my victory.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944077140586908,
+        "minimumContentConfidenceScore": 0.6874835166481016,
+        "blockTypeConfidenceScore": 0.9852660086051243
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 919,
+      "bottomRightX": 475,
+      "bottomRightY": 942,
+      "content": "1. रेभन्त V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9487085116762318,
+        "minimumContentConfidenceScore": 0.855644439524651,
+        "blockTypeConfidenceScore": 0.9943687342863343
+      },
+      "type": "references"
+    }
+  ]
+}

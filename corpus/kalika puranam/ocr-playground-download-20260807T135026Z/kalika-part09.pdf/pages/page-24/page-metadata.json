@@ -1,0 +1,535 @@
+{
+  "index": 23,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9484458483557818,
+    "minimumPageConfidenceScore": 0.1554814907112765
+  },
+  "blocks": [
+    {
+      "topLeftX": 42,
+      "topLeftY": 72,
+      "bottomRightX": 74,
+      "bottomRightY": 92,
+      "content": "660",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998681719033375,
+        "minimumContentConfidenceScore": 0.9998681719033375,
+        "blockTypeConfidenceScore": 0.999999724901756
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 626,
+      "topLeftY": 63,
+      "bottomRightX": 726,
+      "bottomRightY": 86,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948911874297669,
+        "minimumContentConfidenceScore": 0.9948911874297669,
+        "blockTypeConfidenceScore": 0.9998791449074894
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 114,
+      "bottomRightX": 378,
+      "bottomRightY": 209,
+      "content": "The priest should offer woods of samidh (a kind of sacrificial tree) palāśa (Butea Frondosa) khadira (Acacia catechu) udumbara (fig tree), Kāśmīra (the tree Ficas Elastica) and aśvattha (the holy fig tree). 35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9477722331636147,
+        "minimumContentConfidenceScore": 0.6444611546387438,
+        "blockTypeConfidenceScore": 0.9996361864464225
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 213,
+      "bottomRightX": 334,
+      "bottomRightY": 242,
+      "content": "सोवर्णान् राजतान् वापि मातिकान् वा यवेच्छया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8891180180995838,
+        "minimumContentConfidenceScore": 0.6469368765986186,
+        "blockTypeConfidenceScore": 0.9992075290890519
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 242,
+      "bottomRightX": 350,
+      "bottomRightY": 271,
+      "content": "कुर्यात् तु कलशानष्टौ फलाभ्राम्बरयोजितान् ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9084874864917396,
+        "minimumContentConfidenceScore": 0.7244208377731064,
+        "blockTypeConfidenceScore": 0.9998858105399812
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 270,
+      "bottomRightX": 383,
+      "bottomRightY": 344,
+      "content": "Eight golden or silver or earthen pots, as may be decided, decorated with cloth and fruits like mango should be placed there. 36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964258860782216,
+        "minimumContentConfidenceScore": 0.9228269844412627,
+        "blockTypeConfidenceScore": 0.9999847414437658
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 344,
+      "bottomRightX": 318,
+      "bottomRightY": 373,
+      "content": "क्षिपेत् तेषु घटेष्वेव समङ्गहृतिलोकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8385597551315357,
+        "minimumContentConfidenceScore": 0.5623024578773456,
+        "blockTypeConfidenceScore": 0.9998089440250215
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 370,
+      "bottomRightX": 347,
+      "bottomRightY": 400,
+      "content": "चन्दनं च तथा कुष्ठं प्रियदनुं च मनःशिलाम् ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9327363610998067,
+        "minimumContentConfidenceScore": 0.6884100394273074,
+        "blockTypeConfidenceScore": 0.9999841454156853
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 400,
+      "bottomRightX": 319,
+      "bottomRightY": 428,
+      "content": "अञ्जनं च हरिद्रां च श्वेतां दन्तीं तथैव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9634470477084215,
+        "minimumContentConfidenceScore": 0.9069062753025309,
+        "blockTypeConfidenceScore": 0.9979704171224073
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 428,
+      "bottomRightX": 350,
+      "bottomRightY": 459,
+      "content": "भल्लातकं पूर्णकोशं सहदेवीं शतावरीम् ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9711196772106356,
+        "minimumContentConfidenceScore": 0.9476251838846467,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 460,
+      "bottomRightX": 323,
+      "bottomRightY": 490,
+      "content": "वचां सनागकुसुमां सोमराजीं सुगुप्तिकाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.920882937456869,
+        "minimumContentConfidenceScore": 0.8290815722811732,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 490,
+      "bottomRightX": 351,
+      "bottomRightY": 519,
+      "content": "तुल्यं च करवीरं च तुलसीदलमेव च ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.985783480258122,
+        "minimumContentConfidenceScore": 0.9191143783542398,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 519,
+      "bottomRightX": 328,
+      "bottomRightY": 549,
+      "content": "एतानि निक्षिपेन्मध्ये कलशानां पुरोहितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901155105227237,
+        "minimumContentConfidenceScore": 0.9624669087660048,
+        "blockTypeConfidenceScore": 0.9999822381318528
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 550,
+      "bottomRightX": 394,
+      "bottomRightY": 810,
+      "content": "The priest should put items in the pots (such as) samaṅga (a kind of plant, Rubla Munjista), horitāla (the yellow orpiment), candana (sandal paste), Kuṣṭha (the plant Costus Speciousus) priyaṅgu (flowers of a kind of medicinal plant), manahśīlā (red arsenic), añjana (collyrium), haridrā (tremeric), śvetā (cowry), danti (?), bhallātaka (marking nut), purṇakośā (a species of plant), sahadevī (a species of plant), śatāvarī (?), vacā (a kind of aromatic root), nāgakusuma (Mesua Roxburghii), somarāji (a species of creeper), suguṭṭikā (Mucuna pruritus), tuṭha (blue vitriol), karavīra (a kind of flower), leaves of tulast (holy basil, small shurb). 37-40a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9596329709085984,
+        "minimumContentConfidenceScore": 0.6176754231103723,
+        "blockTypeConfidenceScore": 0.9998296789397704
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 810,
+      "bottomRightX": 358,
+      "bottomRightY": 839,
+      "content": "कनकरम्बूजैर्यज्ञदारुभिः सुकस्रुवौ तथा ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.859235315718911,
+        "minimumContentConfidenceScore": 0.5593000166279849,
+        "blockTypeConfidenceScore": 0.9999891520726072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 839,
+      "bottomRightX": 331,
+      "bottomRightY": 865,
+      "content": "कर्तव्ये शान्तिकामेन नीराजनविधौ नृप् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9596386921106405,
+        "minimumContentConfidenceScore": 0.907346595061441,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 867,
+      "bottomRightX": 397,
+      "bottomRightY": 895,
+      "content": "The king who desires peace by lusture ceremony should",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994239333468915,
+        "minimumContentConfidenceScore": 0.995142954041756,
+        "blockTypeConfidenceScore": 0.9999400413221109
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 914,
+      "bottomRightX": 404,
+      "bottomRightY": 942,
+      "content": "* अञ्जनं च तथा कृष्णं प्रियं च सुमनःशिलां । ...अधिकः पाण्डुलिप्याम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.94555062099507,
+        "minimumContentConfidenceScore": 0.7292434743786521,
+        "blockTypeConfidenceScore": 0.6343040669883283
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 946,
+      "bottomRightX": 202,
+      "bottomRightY": 968,
+      "content": "1. मन्दाञ्च कवरीञ्चैव M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9171706145636888,
+        "minimumContentConfidenceScore": 0.8568835650181746,
+        "blockTypeConfidenceScore": 0.9628640124633135
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 106,
+      "bottomRightX": 723,
+      "bottomRightY": 152,
+      "content": "get the sruk and sruv manufactured of gold or of the wood of holy fig tree. 40b-41a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9848518260681276,
+        "minimumContentConfidenceScore": 0.7540068094728313,
+        "blockTypeConfidenceScore": 0.992224236775195
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 159,
+      "bottomRightX": 688,
+      "bottomRightY": 188,
+      "content": "एवं सप्ताहपर्यन्तं पूषाभिर्हवनेस्तथा ॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9611055161621326,
+        "minimumContentConfidenceScore": 0.8559461880238537,
+        "blockTypeConfidenceScore": 0.9995809166330907
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 188,
+      "bottomRightX": 661,
+      "bottomRightY": 216,
+      "content": "पूर्वोक्तान् पूजयित्वा तु नृपः सप्ताहमाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914267443471344,
+        "minimumContentConfidenceScore": 0.981430109015772,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 216,
+      "bottomRightX": 690,
+      "bottomRightY": 242,
+      "content": "यावन्नीराजनं कुर्यात तावद्राजा वसेद् गृहे ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8678032387204334,
+        "minimumContentConfidenceScore": 0.7105803771457119,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 246,
+      "bottomRightX": 726,
+      "bottomRightY": 340,
+      "content": "Thus the king for seven days by worshipping the above mentioned deities by offering oblation to the fire should observe the week. So long the lusture ceremony continues, the king should stay in the royal palace. 41b-42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996504145994012,
+        "minimumContentConfidenceScore": 0.9889762088802347,
+        "blockTypeConfidenceScore": 0.9999806884689187
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 343,
+      "bottomRightX": 667,
+      "bottomRightY": 371,
+      "content": "राज्ञो न यज्ञभूमौ तु निवसेच्छान्तिमिच्छुकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9091078054416242,
+        "minimumContentConfidenceScore": 0.6496598523212181,
+        "blockTypeConfidenceScore": 0.9999725826157975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 371,
+      "bottomRightX": 695,
+      "bottomRightY": 400,
+      "content": "नारोहयेत् तुरङ्गं तं गर्जं वा तत्र पाथिवः ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9608466907895158,
+        "minimumContentConfidenceScore": 0.7780986303260091,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 400,
+      "bottomRightX": 668,
+      "bottomRightY": 430,
+      "content": "यावत् सप्ताहपर्यन्तं यानेनान्येन वै व्रजेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9947444415879522,
+        "minimumContentConfidenceScore": 0.9827758834337366,
+        "blockTypeConfidenceScore": 0.9999872447683118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 432,
+      "bottomRightX": 732,
+      "bottomRightY": 525,
+      "content": "If a king desires peace he should not stay in the sacrificial ground in the night. The king must neither ride horse nor elephant for a week and he should move by some other conveyance. 43-44a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999851592055025,
+        "minimumContentConfidenceScore": 0.9999339624169533,
+        "blockTypeConfidenceScore": 0.99998354938796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 528,
+      "bottomRightX": 699,
+      "bottomRightY": 556,
+      "content": "भक्ष्यैर्नानाविधैश्चैव मधुपायसयावकैः ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9374591145894454,
+        "minimumContentConfidenceScore": 0.8977479115346088,
+        "blockTypeConfidenceScore": 0.9998176430488769
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 556,
+      "bottomRightX": 673,
+      "bottomRightY": 583,
+      "content": "मोदकैंर्वा बलि कुर्यादन्नव्यञ्जनसम्भवैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8793426340036893,
+        "minimumContentConfidenceScore": 0.7387113275325943,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 583,
+      "bottomRightX": 700,
+      "bottomRightY": 612,
+      "content": "पूर्वोक्तानां तु देवानां सप्ताहं यालदुत्तमम् ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9740963892536477,
+        "minimumContentConfidenceScore": 0.8552432431392811,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 614,
+      "bottomRightX": 737,
+      "bottomRightY": 705,
+      "content": "For full one week the king should prepare good offerings to the deities mentioned above with various items of eatables such as hony, rice cooked with milk, barley corns, sweet meat, cooked rice and curry etc. 44b-45",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993168015096481,
+        "minimumContentConfidenceScore": 0.7551281743765912,
+        "blockTypeConfidenceScore": 0.9999077405224903
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 465,
+      "topLeftY": 707,
+      "bottomRightX": 679,
+      "bottomRightY": 736,
+      "content": "सप्तमेऽह्नि तु रेभन्तं पूजयेत् तोरणान्तरे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9318844227107067,
+        "minimumContentConfidenceScore": 0.7553053304279125,
+        "blockTypeConfidenceScore": 0.9998048924628621
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 736,
+      "bottomRightX": 719,
+      "bottomRightY": 765,
+      "content": "सूर्यपुत्रं महाबाहुं द्विभुजं कवचोज्ज्वलम् ॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9496911872697176,
+        "minimumContentConfidenceScore": 0.7904610060044281,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 766,
+      "bottomRightX": 687,
+      "bottomRightY": 795,
+      "content": "ज्वलन्तं शुक्लवस्त्रेण केशानुदग्रथ्य वासवा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9517723035003975,
+        "minimumContentConfidenceScore": 0.821723501829289,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 795,
+      "bottomRightX": 714,
+      "bottomRightY": 823,
+      "content": "कणां वामकरे विभ्रद् दक्षिणं तु करं पुनः ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9646980883702629,
+        "minimumContentConfidenceScore": 0.8094353884513057,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 826,
+      "bottomRightX": 690,
+      "bottomRightY": 853,
+      "content": "स खड्गं न्यस्य वामायां सितसँन्धवसंस्थितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9194041757259283,
+        "minimumContentConfidenceScore": 0.7359416879001579,
+        "blockTypeConfidenceScore": 0.9998314664706156
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 470,
+      "topLeftY": 853,
+      "bottomRightX": 716,
+      "bottomRightY": 877,
+      "content": "एवंविधं तु रेभन्तं प्रतिमायां घटेऽपि वा ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9829495725719001,
+        "minimumContentConfidenceScore": 0.9111641635904595,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 470,
+      "topLeftY": 877,
+      "bottomRightX": 691,
+      "bottomRightY": 907,
+      "content": "सूर्यपूजाविधानेन पूजयेत् तोरणान्तरे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9670001148803345,
+        "minimumContentConfidenceScore": 0.8973319712392395,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 928,
+      "bottomRightX": 728,
+      "bottomRightY": 955,
+      "content": "1. भवेनान्तं M. रेगन्तं V. 2. वानायां V. 3. रेवन्तं M. रेगन्तं V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9654700571955092,
+        "minimumContentConfidenceScore": 0.770208924509397,
+        "blockTypeConfidenceScore": 0.999713860390627
+      },
+      "type": "references"
+    }
+  ]
+}

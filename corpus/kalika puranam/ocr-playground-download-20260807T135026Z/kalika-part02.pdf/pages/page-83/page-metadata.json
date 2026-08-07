@@ -1,0 +1,548 @@
+{
+  "index": 82,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9634825323600906,
+    "minimumPageConfidenceScore": 0.21614166043526817
+  },
+  "blocks": [
+    {
+      "topLeftX": 45,
+      "topLeftY": 52,
+      "bottomRightX": 66,
+      "bottomRightY": 71,
+      "content": "68",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998787788491216,
+        "minimumContentConfidenceScore": 0.9998787788491216,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 622,
+      "topLeftY": 43,
+      "bottomRightX": 725,
+      "bottomRightY": 65,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992163833489411,
+        "minimumContentConfidenceScore": 0.992163833489411,
+        "blockTypeConfidenceScore": 0.999996588798741
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 116,
+      "bottomRightX": 256,
+      "bottomRightY": 139,
+      "content": "# त्रयोदशोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9114892185006571,
+        "minimumContentConfidenceScore": 0.8354835282744484,
+        "blockTypeConfidenceScore": 0.6511281297606505
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 154,
+      "topLeftY": 148,
+      "bottomRightX": 279,
+      "bottomRightY": 167,
+      "content": "# CHAPTER THIRTEEN",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9602387563012008,
+        "minimumContentConfidenceScore": 0.8807970468833343,
+        "blockTypeConfidenceScore": 0.9993544218932489
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 174,
+      "bottomRightX": 295,
+      "bottomRightY": 198,
+      "content": "(Mitigation of the anger of Śiva)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995398682988821,
+        "minimumContentConfidenceScore": 0.9982791195842624,
+        "blockTypeConfidenceScore": 0.9453604805244765
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 179,
+      "topLeftY": 203,
+      "bottomRightX": 255,
+      "bottomRightY": 227,
+      "content": "मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964323112668654,
+        "minimumContentConfidenceScore": 0.9934284028846561,
+        "blockTypeConfidenceScore": 0.6509748278746174
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 232,
+      "bottomRightX": 285,
+      "bottomRightY": 259,
+      "content": "ततो ब्रह्माण्डसंस्थानं दर्शयामास शम्भवे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9863651203684689,
+        "minimumContentConfidenceScore": 0.9670438548091214,
+        "blockTypeConfidenceScore": 0.9984581439080794
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 260,
+      "bottomRightX": 311,
+      "bottomRightY": 287,
+      "content": "ववृषे तोयराशिस्वं ब्रह्माण्डञ्च यथापूरा ॥ १ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8539956180590024,
+        "minimumContentConfidenceScore": 0.525889410889965,
+        "blockTypeConfidenceScore": 0.9998992782944437
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 289,
+      "bottomRightX": 156,
+      "bottomRightY": 310,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8815707329004022,
+        "minimumContentConfidenceScore": 0.8162385759229116,
+        "blockTypeConfidenceScore": 0.956870488475403
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 310,
+      "bottomRightX": 368,
+      "bottomRightY": 399,
+      "content": "Thereafter Nārāyaṇa had shown to him (Mahādeva) the placement of the worlds. Mahādeva observed existence of the world in the midst of an endless mass of water, which started expanding the way it had been at the time of creation. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970932768625818,
+        "minimumContentConfidenceScore": 0.9387898113415187,
+        "blockTypeConfidenceScore": 0.9999238310680846
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 400,
+      "bottomRightX": 289,
+      "bottomRightY": 423,
+      "content": "तन्मध्ये पद्मगर्भाभं ब्रह्माणञ्च जगत्पतिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9253853163679157,
+        "minimumContentConfidenceScore": 0.8192408712670718,
+        "blockTypeConfidenceScore": 0.9998296789397704
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 423,
+      "bottomRightX": 323,
+      "bottomRightY": 449,
+      "content": "ज्योतीरूपं प्रकाशार्थं सृष्टचर्यं च पृथग्गतम् ॥ २ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9164576053742242,
+        "minimumContentConfidenceScore": 0.7261710187317505,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 452,
+      "bottomRightX": 368,
+      "bottomRightY": 540,
+      "content": "In the midst of that world Mahādeva saw Brahmā, the creator of the world, of the hue of the inside of lotus. He was in the shape of light and he had assumed different forms for the creation and manifestation. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999391589643847,
+        "minimumContentConfidenceScore": 0.9989396073231958,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 542,
+      "bottomRightX": 276,
+      "bottomRightY": 569,
+      "content": "शरीरिणञ्च ददृशे ब्रह्माण्डान्तर्गतं मुहुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9536420631532654,
+        "minimumContentConfidenceScore": 0.848299225559447,
+        "blockTypeConfidenceScore": 0.9999483850412226
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 571,
+      "bottomRightX": 320,
+      "bottomRightY": 598,
+      "content": "चतुर्भुजं प्रकाशान्तं ज्योतिर्भिः कमलासनम् ॥ ३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9728696367135613,
+        "minimumContentConfidenceScore": 0.8485963436891077,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 600,
+      "bottomRightX": 364,
+      "bottomRightY": 667,
+      "content": "He also observed Brahmā possessing the physical body with four arms sitting on his lotus seat who was shining high with the light. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986980464185012,
+        "minimumContentConfidenceScore": 0.9699708925384066,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 667,
+      "bottomRightX": 272,
+      "bottomRightY": 693,
+      "content": "तत्रैव च त्रिधाभूतं वपुर्वाह्यधं ददर्श सः ;",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8559429667122604,
+        "minimumContentConfidenceScore": 0.6134174931472501,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 694,
+      "bottomRightX": 320,
+      "bottomRightY": 719,
+      "content": "ऊर्द्धमध्यान्तभागेक्ष्व ब्रह्मविष्णुशिवासनकम् ॥ ४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8891133816603085,
+        "minimumContentConfidenceScore": 0.6739992594108064,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 721,
+      "bottomRightX": 364,
+      "bottomRightY": 787,
+      "content": "Further he observed that physical body of Brahman divided into three parts—the top, the middle and the lower—being as Brahmā, Viṣṇu and Maheśvara respectively. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970395377657225,
+        "minimumContentConfidenceScore": 0.9318103882213432,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 788,
+      "bottomRightX": 258,
+      "bottomRightY": 814,
+      "content": "यथोर्ध्वभागो वपुषो ब्रह्मत्वमगमतदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9665846248023044,
+        "minimumContentConfidenceScore": 0.8922336804297832,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 815,
+      "bottomRightX": 320,
+      "bottomRightY": 841,
+      "content": "मध्यं यथा विष्णुभूतं ददर्शान्तस्य शम्भुताम् ॥ ५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9695802453559008,
+        "minimumContentConfidenceScore": 0.8945703088591175,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 843,
+      "bottomRightX": 364,
+      "bottomRightY": 909,
+      "content": "He then observed how the top portion of that body turned into Brahmā, the middle into Viṣṇu and the lower into the form of Śiva. 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999332927568265,
+        "minimumContentConfidenceScore": 0.9987218828082579,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 924,
+      "bottomRightX": 133,
+      "bottomRightY": 949,
+      "content": "1. पृथक् पृथक् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9911595695912683,
+        "minimumContentConfidenceScore": 0.9810262973003974,
+        "blockTypeConfidenceScore": 0.7426032319938255
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 82,
+      "bottomRightX": 612,
+      "bottomRightY": 111,
+      "content": "एकमेव शरीरन्तु त्रिधाभूतं मुहुर्मुहुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916794315831821,
+        "minimumContentConfidenceScore": 0.9847248174819433,
+        "blockTypeConfidenceScore": 0.99925549663828
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 111,
+      "bottomRightX": 661,
+      "bottomRightY": 136,
+      "content": "हरो ददर्श स्वे गर्भे तथा सर्वमिदं जगत् ॥ ६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705414286687543,
+        "minimumContentConfidenceScore": 0.8359921879422836,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 146,
+      "bottomRightX": 722,
+      "bottomRightY": 211,
+      "content": "Hara observed inside his own self how one body had been divided into three parts every now and then and so also the world. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999223031185856,
+        "minimumContentConfidenceScore": 0.9819939128043722,
+        "blockTypeConfidenceScore": 0.9999035689838597
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 224,
+      "bottomRightX": 651,
+      "bottomRightY": 254,
+      "content": "कदाचिद्देश्णवं कायं ब्राह्मं काये लयं व्रजेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9356638026601143,
+        "minimumContentConfidenceScore": 0.7421356257284007,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 254,
+      "bottomRightX": 678,
+      "bottomRightY": 280,
+      "content": "ब्राह्मं तथा वैष्णवे च शाम्भवे वैष्णवं तथा ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9827202420326089,
+        "minimumContentConfidenceScore": 0.8669671763286497,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 286,
+      "bottomRightX": 655,
+      "bottomRightY": 313,
+      "content": "शाम्भवं वैष्णवे काये ब्राह्मं वाप्यथ शाम्भवे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9829297021434803,
+        "minimumContentConfidenceScore": 0.8987709209443182,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 313,
+      "bottomRightX": 664,
+      "bottomRightY": 341,
+      "content": "गच्छन्तं लीनतां शम्भुरेकताञ्च मुहुर्मुहुः ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937897728341273,
+        "minimumContentConfidenceScore": 0.9720411890300241,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 349,
+      "bottomRightX": 722,
+      "bottomRightY": 534,
+      "content": "Sometimes the body of Viṣṇu has merged in the body of Brahmā, the same way the body of Brahmā has merged in that of Viṣṇu, so also the body of Viṣṇu in that of Śambhu, in turn the body of Śambhu has merged in that of Viṣṇu, the same way the body of Brahmā has completely merged in the body of Śambhu—Hara observed that this process (of merging one in another's body) constantly had been going on, he also realised the identity of the three. 7-8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952345458693345,
+        "minimumContentConfidenceScore": 0.7665450267697848,
+        "blockTypeConfidenceScore": 0.9999517225672779
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 542,
+      "bottomRightX": 639,
+      "bottomRightY": 575,
+      "content": "ददर्श वामदेवोऽपि भिन्नञ्चाप्यपृथग्गतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818118478229925,
+        "minimumContentConfidenceScore": 0.9492571776463133,
+        "blockTypeConfidenceScore": 0.9998021517262233
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 575,
+      "bottomRightX": 669,
+      "bottomRightY": 604,
+      "content": "परमात्मनि गच्छन्तं लीनतां तद्वपुः स्वयम् ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9659808554142362,
+        "minimumContentConfidenceScore": 0.8285903836002301,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 610,
+      "bottomRightX": 720,
+      "bottomRightY": 677,
+      "content": "Hara observed that though appeared in different forms the body was one, and the same body merged in the Supreme Soul. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998924886142362,
+        "minimumContentConfidenceScore": 0.9985298798449818,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 689,
+      "bottomRightX": 631,
+      "bottomRightY": 720,
+      "content": "तन्मध्ये पृथिवीं शम्भुर्ददर्श विततां जले ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9675659454508421,
+        "minimumContentConfidenceScore": 0.8350552003370134,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 720,
+      "bottomRightX": 645,
+      "bottomRightY": 748,
+      "content": "महापर्वतसंघातैर्विरलं स्थगितन्ततः ॥ १० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9783901213140869,
+        "minimumContentConfidenceScore": 0.9167545639173869,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 749,
+      "bottomRightX": 720,
+      "bottomRightY": 800,
+      "content": "Śambhu saw the earth extending in the water with rows of big mountains situated here and there. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998623560507718,
+        "minimumContentConfidenceScore": 0.9986818614782521,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 801,
+      "bottomRightX": 617,
+      "bottomRightY": 831,
+      "content": "पुनर्ददर्श ब्रह्माणं कुर्वन्तं स्वर्गमादितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969031634180034,
+        "minimumContentConfidenceScore": 0.9908948701745374,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 831,
+      "bottomRightX": 692,
+      "bottomRightY": 865,
+      "content": "आत्मानञ्च पृथग्भूतं विष्णुञ्च गरुडासनम् ॥ ११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9941588382346959,
+        "minimumContentConfidenceScore": 0.971633835925935,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 866,
+      "bottomRightX": 720,
+      "bottomRightY": 954,
+      "content": "He also perceived that there Brahmā was engaged in the process of creation from the beginning, his own self, and Viṣṇu seated on his mount Garuḍa—all three in different forms. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985124514976913,
+        "minimumContentConfidenceScore": 0.9645720285839721,
+        "blockTypeConfidenceScore": 0.9999383725953737
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 711,
+      "topLeftY": 951,
+      "bottomRightX": 724,
+      "bottomRightY": 969,
+      "content": "11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976276544010578,
+        "minimumContentConfidenceScore": 0.9976276544010578,
+        "blockTypeConfidenceScore": 0.9961839620027776
+      },
+      "type": "footer"
+    }
+  ]
+}

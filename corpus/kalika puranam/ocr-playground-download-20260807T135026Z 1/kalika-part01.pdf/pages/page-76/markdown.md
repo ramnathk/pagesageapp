@@ -1,0 +1,19 @@
+the east of it is the hill Candrakūṭa, triangular in shape. Somakuṇḍa lies in the east.
+
+Nandana mountain is by the side of Candrakūṭa. There stands the image of Indra. In the east of Nandana lies the mountain Bhasmakūṭa, which is Bharga himself. To the south of this hill stands Urvaśī, and Hara in the form of stone remains encircling her. Urvaśī carried the nectar from heaven for Kāmākhyā and even today she pours some of it on the *yāṇṇaṇḍala* of Kāmākhyā. There is a *kuṇḍa* between Bhasmācala and Urvaśī.
+
+In the north-east of Bhasmakūṭa is Maṇikūṭa, where Hara resides by the name Maṇikarṇa. There is also Candratīrtha with the image of Moon, and that of Indra. In the east of Maṇikūṭa the river Sumaṅgalā flows, which emerges from the Himālayas. In the east of Maṇikūṭa there is a hill, called Matsyadhvaja where Madana after being reduced to ashes by fiery glance of Śambhu, regained his former shape. There Kāmadeva resides in the form fish. There the river Śāśvatī flows towards south, the lake Kāmasara is also there.
+
+Towards east of Gandhamādana lies the mountain Sukānta, the pond Vāṣava is by the side of it. In the east of it is the hill Rakṣakūṭa, where Nirṛti resides. The hillock Pāṇḍunātha is in the east Rakṣakūṭa, where Hari, named Pāṇḍunātha resides. Towards north of this there is the lake named Brahmakūṭa. In the east of Pāṇḍunātha there is the hill Citrahara, where Viṣṇu resides in the form of boar incarnation. Beyond it is the abode of Kāmākhyā, and in east of this there is the hill, named Brahmagiri. In the eastern part of this hill on the plains there is the navel of Mahāmāya, where Ugratārā resides. The image of Ugratārā is described.
+
+*Mānīra* for saluting Urvaśī is stated in *Umātanīra*; her image is described. Gaṇeśa resides in the eastern gate of Kāmākhyā hill and Agnivetāla also resides there. The images
+
+of the two are described, and the procedure of worshipping them is narrated. Towards the east of Nīlaśaila and the south of Bhasmaśaila is Kapota hill, where there is a piece of black stone called Yamaśilā, and Yama resides there. In the east of Karpota is Citra hill, nine *grahas* (stars) reside there. The images of seven *grahas* are described (shape of Sun and Moon was already narrated). Towards the east of Citrakūṭa stand the hill Kajjvala where all Vidyādharas and the divine beings resides. Beyond it in the east is the hill Śubha and nearby flows the river Kapilagaṅgā, which emerges from a great lake in the south. Beyond this in the east is the river Damanikā, with black water, the river Bṛddhā is nearby. Beyond these rivers towards east is the river Divyayamunā, emerged from the southern hill, flows to the south sea.
+
+Nearby stands the big mountain Durjaya, and there resides five faced Bhairava. There is the river Bhairavagaṅgā and also a lake by that name. East of Durjaya is the city of Varāsana by the side of the hill Kṣobhaka. There resides a goddess of red hue, called Pañcapuṣkarinī with five-faced Śiva. By its side flows the river Kāntā. There is also a Śivaliṅga known as Heruka.
+
+In the north east of the hill Kṣobhaka there is the hill Sandhyācala, where the sage Vaśiṣṭha practised penance. There flows the river Sandhyā, in the east is the river Lalit, emerged from the south sea. On the eastern side of Lalita stands a hill named Bhagavan, where Viṣṇu resides in the shape of a *liṅga* (?).
+
+[Here ends the seventy-ninth chapter, called the description of sacred places, rivers and hills of Kāmarūpa; vs. 186.]
+
+The description continues. In the east of Sarasvatī there flows the river Dīpavatī emerged from the Himālayas. The mountain Srṅgāṭaka stands in the east of Dīpavatī with a *liṅga* of Śiva on it. Through the slope of this mountain three streams of water, known as Trisrotā, flow to the south

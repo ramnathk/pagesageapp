@@ -1,0 +1,574 @@
+{
+  "index": 40,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 781
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9594253568441917,
+    "minimumPageConfidenceScore": 0.20075201749008464
+  },
+  "blocks": [
+    {
+      "topLeftX": 69,
+      "topLeftY": 57,
+      "bottomRightX": 188,
+      "bottomRightY": 79,
+      "content": "Chapter Twenty",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999781257935336,
+        "minimumContentConfidenceScore": 0.9999632848858607,
+        "blockTypeConfidenceScore": 0.9942019325923421
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 710,
+      "topLeftY": 62,
+      "bottomRightX": 736,
+      "bottomRightY": 80,
+      "content": "123",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999933243243502,
+        "minimumContentConfidenceScore": 0.9999933243243502,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 92,
+      "bottomRightX": 308,
+      "bottomRightY": 122,
+      "content": "ततो दृष्ट्वा जगत्सर्वं व्याकुलं दस्युपीवितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8948129313196594,
+        "minimumContentConfidenceScore": 0.6758464882393058,
+        "blockTypeConfidenceScore": 0.9995489963478815
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 122,
+      "bottomRightX": 328,
+      "bottomRightY": 147,
+      "content": "ब्रह्माणमगमन् देवाः सर्वे शत्रुगुरोगमाः ॥ ११९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9239808323929718,
+        "minimumContentConfidenceScore": 0.8314602654112447,
+        "blockTypeConfidenceScore": 0.9986762664737685
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 152,
+      "bottomRightX": 396,
+      "bottomRightY": 219,
+      "content": "The gods had seen that the entire world had gone out of order and oppressed by the barbarians then all of them headed by Indra went to Brahmā. 119",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997277258655334,
+        "minimumContentConfidenceScore": 0.9320899225286968,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 226,
+      "bottomRightX": 278,
+      "bottomRightY": 252,
+      "content": "उपसंगम्य देवेशं स्रष्टारं जगतां पतिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9563409017093636,
+        "minimumContentConfidenceScore": 0.8506007686557613,
+        "blockTypeConfidenceScore": 0.9999359887121412
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 253,
+      "bottomRightX": 339,
+      "bottomRightY": 279,
+      "content": "प्रणम्याथ यथायोग्यमुपविष्टास्तदा सुराः ॥ १२० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9701529162028509,
+        "minimumContentConfidenceScore": 0.8579688756576402,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 286,
+      "bottomRightX": 393,
+      "bottomRightY": 351,
+      "content": "After reaching the creator, the lord of the gods and the world, the gods paid their obeisance to him duly and took their seats. 120",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919956245065129,
+        "minimumContentConfidenceScore": 0.809312886076572,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 360,
+      "bottomRightX": 324,
+      "bottomRightY": 387,
+      "content": "तान् म्लानवदनान् सर्वान् वीक्ष्य लोकपितामहः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9809273307529504,
+        "minimumContentConfidenceScore": 0.9559319071978605,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 387,
+      "bottomRightX": 277,
+      "bottomRightY": 413,
+      "content": "अभिभूतान् परेणेव हृतस्वविषयानिव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9416427214249304,
+        "minimumContentConfidenceScore": 0.8246041398756933,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 414,
+      "bottomRightX": 343,
+      "bottomRightY": 440,
+      "content": "पप्रच्छ सम्मुखीकृत्य गुरुमिन्द्र हृताशनम् ॥ १२१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9119923732070039,
+        "minimumContentConfidenceScore": 0.7507781524250591,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 451,
+      "bottomRightX": 393,
+      "bottomRightY": 541,
+      "content": "Brahmā, the progenitor of people observed them with pale faces and bereft of joy as if they had been defeated by the enemy and their wealths were stolen away, then facing Bṛhaspati, Indra and Agni he asked. 121",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988283320563007,
+        "minimumContentConfidenceScore": 0.9678104023158999,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 212,
+      "topLeftY": 566,
+      "bottomRightX": 260,
+      "bottomRightY": 594,
+      "content": "# ब्रह्मोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.679820482723545,
+        "minimumContentConfidenceScore": 0.5614548540014702,
+        "blockTypeConfidenceScore": 0.9044519218115145
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 609,
+      "bottomRightX": 291,
+      "bottomRightY": 638,
+      "content": "स्वागतं भो सुरगणाः किमर्थं युयमागताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9809433794060718,
+        "minimumContentConfidenceScore": 0.9111407796028745,
+        "blockTypeConfidenceScore": 0.9999825957461574
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 638,
+      "bottomRightX": 348,
+      "bottomRightY": 666,
+      "content": "दुःखोपहतदेहांश्च युष्मान् म्लानांश्च लक्षये ॥ १२२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9593011787770036,
+        "minimumContentConfidenceScore": 0.8576048377689004,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 676,
+      "bottomRightX": 152,
+      "bottomRightY": 695,
+      "content": "Brahmā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993853959995552,
+        "minimumContentConfidenceScore": 0.9840099413653216,
+        "blockTypeConfidenceScore": 0.9458249997158107
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 698,
+      "bottomRightX": 393,
+      "bottomRightY": 765,
+      "content": "O gods! welcome to all of you. What for you have come? You look very exhausted and your bodies appear suffered from distress. 122",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967778139329798,
+        "minimumContentConfidenceScore": 0.9254750555165773,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 772,
+      "bottomRightX": 337,
+      "bottomRightY": 800,
+      "content": "निरावाचान्निरातंकान् युष्मान् सर्वांश्च कामगान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9189471579813604,
+        "minimumContentConfidenceScore": 0.7829597297875812,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 800,
+      "bottomRightX": 374,
+      "bottomRightY": 828,
+      "content": "कृत्वा स्वविषये न्यस्तान् कथं पश्यामि दुःखितान् ॥ १२३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9761280420026015,
+        "minimumContentConfidenceScore": 0.8947055644918497,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 831,
+      "bottomRightX": 393,
+      "bottomRightY": 897,
+      "content": "You had been established in your own state as fear; you are capable of moving at your will, that being so, how is it that I find you distressed? 123",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984263131330829,
+        "minimumContentConfidenceScore": 0.9587930169057352,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 918,
+      "bottomRightX": 212,
+      "bottomRightY": 966,
+      "content": "1. प्रमुखीकृता M.\n2. सुरान् सर्वोतु कामवान् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8939115981358093,
+        "minimumContentConfidenceScore": 0.505467657587263,
+        "blockTypeConfidenceScore": 0.956117851260028
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 99,
+      "bottomRightX": 665,
+      "bottomRightY": 128,
+      "content": "यद्रोऽभवदुःखबीजं युष्मान् वा यस्तु वामते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9127546719906157,
+        "minimumContentConfidenceScore": 0.6619673816160158,
+        "blockTypeConfidenceScore": 0.9999803308534772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 128,
+      "bottomRightX": 699,
+      "bottomRightY": 154,
+      "content": "तत्कथ्यतायशेषेण सिद्धञ्चाप्यवधार्यताम् ॥ १२४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9770766719527136,
+        "minimumContentConfidenceScore": 0.9315627735918471,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 157,
+      "bottomRightX": 746,
+      "bottomRightY": 224,
+      "content": "What is the cause of your suffering? Who have been oppressing you? Speak to me all these in detail. Take it for granted that your desire has been achieved. 124",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995818313198372,
+        "minimumContentConfidenceScore": 0.989187438231645,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 555,
+      "topLeftY": 226,
+      "bottomRightX": 633,
+      "bottomRightY": 249,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8092360119870848,
+        "minimumContentConfidenceScore": 0.4490736640570216,
+        "blockTypeConfidenceScore": 0.9236444353323953
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 252,
+      "bottomRightX": 665,
+      "bottomRightY": 280,
+      "content": "ततो वृद्धश्रवा जीवः कृष्णवर्त्मां च लोकभूत ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.939684867836254,
+        "minimumContentConfidenceScore": 0.8006497477125929,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 280,
+      "bottomRightX": 696,
+      "bottomRightY": 307,
+      "content": "उवाचात्यभुवे तस्मै सुराणां दुःखकारणम् ॥ १२५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9819015547884213,
+        "minimumContentConfidenceScore": 0.8874582511327495,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 309,
+      "bottomRightX": 532,
+      "bottomRightY": 328,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9581624277284672,
+        "minimumContentConfidenceScore": 0.8887105734395997,
+        "blockTypeConfidenceScore": 0.9997143369459793
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 332,
+      "bottomRightX": 740,
+      "bottomRightY": 376,
+      "content": "Then Indra, Bṛhaspati and Agni, the upholder of the word narrated to Brahmā the cause of sufferings of the gods. 125",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994093822818803,
+        "minimumContentConfidenceScore": 0.8907879192013268,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 718,
+      "topLeftY": 380,
+      "bottomRightX": 738,
+      "bottomRightY": 398,
+      "content": "125",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986358441961102,
+        "minimumContentConfidenceScore": 0.9986358441961102,
+        "blockTypeConfidenceScore": 0.6779394132752408
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 561,
+      "topLeftY": 400,
+      "bottomRightX": 613,
+      "bottomRightY": 428,
+      "content": "# *देवा ऊचुः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.94370842061823,
+        "minimumContentConfidenceScore": 0.8437527483502693,
+        "blockTypeConfidenceScore": 0.5610735534574454
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 428,
+      "bottomRightX": 640,
+      "bottomRightY": 453,
+      "content": "शृणु सर्वं जगत्कर्तस्त्वां येन वयमागता : ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.896175216805358,
+        "minimumContentConfidenceScore": 0.7407509429244,
+        "blockTypeConfidenceScore": 0.9999611392834032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 454,
+      "bottomRightX": 701,
+      "bottomRightY": 481,
+      "content": "यद्वास्माकं दुःखबीजं यतो म्लानथियो वयम् ॥ १२६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9800787517775771,
+        "minimumContentConfidenceScore": 0.9055693923842102,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 484,
+      "bottomRightX": 513,
+      "bottomRightY": 504,
+      "content": "The gods said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987762517340516,
+        "minimumContentConfidenceScore": 0.9953352675053422,
+        "blockTypeConfidenceScore": 0.9993690659118264
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 508,
+      "bottomRightX": 743,
+      "bottomRightY": 572,
+      "content": "O creator of the world! hear everything from us why we have come to you, what is the cause of our sufferings and why we have been lack lustre. 126",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995974205268936,
+        "minimumContentConfidenceScore": 0.9922785788364962,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 578,
+      "bottomRightX": 651,
+      "bottomRightY": 606,
+      "content": "न क्वचित् सम्प्रवर्तन्ते यज्ञा लोके पितामह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9827694352159785,
+        "minimumContentConfidenceScore": 0.9448626760248677,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 606,
+      "bottomRightX": 699,
+      "bottomRightY": 633,
+      "content": "निराधारा निरातंकाः प्रजाः सर्वां क्षयं गता ॥ १२७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9922167347578418,
+        "minimumContentConfidenceScore": 0.9720160998548825,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 638,
+      "bottomRightX": 743,
+      "bottomRightY": 702,
+      "content": "O Progenitor of the people! now-a-days no sacrifice is performed anywhere in this world. The people now have no shelter, though have not apprehend' fear are perishing. 127",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977947099000563,
+        "minimumContentConfidenceScore": 0.9406408506818773,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 704,
+      "bottomRightX": 665,
+      "bottomRightY": 732,
+      "content": "न च दानादिधर्मश्च न तपांसि क्षितो क्वचित् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.977946946185305,
+        "minimumContentConfidenceScore": 0.851519744615448,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 732,
+      "bottomRightX": 693,
+      "bottomRightY": 758,
+      "content": "नैव वर्षति पर्जन्यः क्षीणतोयाभवत् क्षितिः ॥ १२८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9809167964784009,
+        "minimumContentConfidenceScore": 0.9377051198958978,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 761,
+      "bottomRightX": 743,
+      "bottomRightY": 852,
+      "content": "Now no where there is performance of religious deeds like offering gifts and others, no practise of penance etc., on this earth. The clouds do not rain and as a result there is dearth of water on the earth. 128",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999815376425466,
+        "minimumContentConfidenceScore": 0.9945463969298736,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 865,
+      "bottomRightX": 493,
+      "bottomRightY": 886,
+      "content": "* वारित V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7442899247071258,
+        "minimumContentConfidenceScore": 0.3748508892258824,
+        "blockTypeConfidenceScore": 0.8867904942680854
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 889,
+      "bottomRightX": 738,
+      "bottomRightY": 954,
+      "content": "1. Nirūdhāra nirātankāḥ—one of the two expressions is a wrong reading. It may be “who had (previously) no hindrance and fear.”",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9803321428531439,
+        "minimumContentConfidenceScore": 0.757732408515233,
+        "blockTypeConfidenceScore": 0.8310602192763412
+      },
+      "type": "text"
+    }
+  ]
+}

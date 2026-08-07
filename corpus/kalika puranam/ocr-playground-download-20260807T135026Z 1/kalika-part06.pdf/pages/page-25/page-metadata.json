@@ -1,0 +1,613 @@
+{
+  "index": 24,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9524719754025919,
+    "minimumPageConfidenceScore": 0.1614448646558848
+  },
+  "blocks": [
+    {
+      "topLeftX": 36,
+      "topLeftY": 56,
+      "bottomRightX": 68,
+      "bottomRightY": 76,
+      "content": "388",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999583976891858,
+        "minimumContentConfidenceScore": 0.9999583976891858,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 616,
+      "topLeftY": 50,
+      "bottomRightX": 714,
+      "bottomRightY": 76,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966774117733306,
+        "minimumContentConfidenceScore": 0.9966774117733306,
+        "blockTypeConfidenceScore": 0.9999878959040649
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 102,
+      "bottomRightX": 338,
+      "bottomRightY": 128,
+      "content": "आदियोऽशचक्रस्यां साधकानन्दकारिणीम् ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8697138684114613,
+        "minimumContentConfidenceScore": 0.6473247214511945,
+        "blockTypeConfidenceScore": 0.9984064502925085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 130,
+      "bottomRightX": 297,
+      "bottomRightY": 156,
+      "content": "³चिन्तयन् साधको देवीं जपकर्म समारभेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8568878549929987,
+        "minimumContentConfidenceScore": 0.4978128655909384,
+        "blockTypeConfidenceScore": 0.9998455286252442
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 156,
+      "bottomRightX": 369,
+      "bottomRightY": 224,
+      "content": "The adept meditating upon the goddess whilst staying in the ādi-ṣoḍaśacakra who causes delight to the adept, he should commence repeating the prayer. 27b-28a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9871038652598475,
+        "minimumContentConfidenceScore": 0.7546159351757573,
+        "blockTypeConfidenceScore": 0.9999777083605178
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 224,
+      "bottomRightX": 339,
+      "bottomRightY": 248,
+      "content": "भ्रवोस्परि नाडीनां त्रयाणां प्रान्त उच्यते ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9650862712368146,
+        "minimumContentConfidenceScore": 0.8208695531637217,
+        "blockTypeConfidenceScore": 0.9998650732971539
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 250,
+      "bottomRightX": 298,
+      "bottomRightY": 275,
+      "content": "तत्प्रान्तं त्रिपथस्थानं पट्कोणं चतुरङ्गुलम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9186692058329686,
+        "minimumContentConfidenceScore": 0.7665854054143262,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 275,
+      "bottomRightX": 339,
+      "bottomRightY": 299,
+      "content": "रक्तवर्णं तु योगज्ञैराज्ञाचक्रमितीयते ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8874658355674431,
+        "minimumContentConfidenceScore": 0.7474254077996083,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 297,
+      "bottomRightX": 372,
+      "bottomRightY": 408,
+      "content": "It is stated that the end of the three veins (iḍā, piṅgalā and suṣumnā) lies over the eyebrow; this is the place where the three roads meet, which is six-angled and measures four aṅgulas (digits), it is of red colour and called ājñā-ṭṭhā by yoga-experts. 28b-29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9678380333332035,
+        "minimumContentConfidenceScore": 0.297453008086725,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 408,
+      "bottomRightX": 301,
+      "bottomRightY": 434,
+      "content": "कण्ठं त्रयाणां नाडीनां वेष्टनं विद्यते नृणाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9831205980541758,
+        "minimumContentConfidenceScore": 0.9507192158033766,
+        "blockTypeConfidenceScore": 0.9999525569523512
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 434,
+      "bottomRightX": 343,
+      "bottomRightY": 460,
+      "content": "सुपुन्नेडापिङ्गलानां पट्कोणं तत्प्रयङ्गुलम् ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8907611655232188,
+        "minimumContentConfidenceScore": 0.7788429257601612,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 460,
+      "bottomRightX": 325,
+      "bottomRightY": 485,
+      "content": "तत् पट्चक्रमिति प्रोक्तं शुक्लं कण्ठस्य मध्यगम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9214896740470209,
+        "minimumContentConfidenceScore": 0.704523462633417,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 485,
+      "bottomRightX": 374,
+      "bottomRightY": 569,
+      "content": "In the neck of men there is the coiling of three veins— iḍā, piṅglā and suṣumnā, it has six angles and measures six digits; that spot in the mids of the neck is also called ṭaṭcakra; and its colour is white. 30-31a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9886613976475156,
+        "minimumContentConfidenceScore": 0.8426744018889981,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 568,
+      "bottomRightX": 344,
+      "bottomRightY": 593,
+      "content": "त्रयाणामथ नाडीनां हृदये चैकता भवेत् ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.932708762050534,
+        "minimumContentConfidenceScore": 0.8202844098823913,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 593,
+      "bottomRightX": 319,
+      "bottomRightY": 618,
+      "content": "तत्स्थानं पोडशारं स्यात् सप्ताङ्गुलप्रमाणतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8798643064958087,
+        "minimumContentConfidenceScore": 0.7223965396324357,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 618,
+      "bottomRightX": 341,
+      "bottomRightY": 645,
+      "content": "³तत्प्रयुक्तं तु योगज्ञैरादियोऽशचक्रम् ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9624302806858009,
+        "minimumContentConfidenceScore": 0.9082313139552618,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 642,
+      "bottomRightX": 377,
+      "bottomRightY": 731,
+      "content": "In the heart (of men) these three veins become united; that place is called ṣoḍaśāra (with sixteen petals) and it measures seven digits. This place is called the ā-diṣoḍaśacakra (or, of yellow colour) by the yoga-experts. 31b-32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975239154135114,
+        "minimumContentConfidenceScore": 0.9132859352876542,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 732,
+      "bottomRightX": 307,
+      "bottomRightY": 755,
+      "content": "ध्यानानामथ मन्त्राणां चिन्तनस्य जपस्य च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994569475556314,
+        "minimumContentConfidenceScore": 0.9841836699709937,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 756,
+      "bottomRightX": 347,
+      "bottomRightY": 783,
+      "content": "यस्मादाद्यं तु हृदयं तस्मादादीतिं गद्यते ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.919446566981636,
+        "minimumContentConfidenceScore": 0.7498418187665962,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 782,
+      "bottomRightX": 378,
+      "bottomRightY": 853,
+      "content": "As this (the heart) is the beginning place (ādya) of contemplation, of repetition of mantras, of the meditation, and of prayer, hence it is called the first (ēdi). 33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9874387884016519,
+        "minimumContentConfidenceScore": 0.8046171974800601,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 891,
+      "bottomRightX": 189,
+      "bottomRightY": 918,
+      "content": "1. चिन्तयेत् M. चिन्तयत् V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776748728514881,
+        "minimumContentConfidenceScore": 0.8973548023702331,
+        "blockTypeConfidenceScore": 0.4194411238319356
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 213,
+      "topLeftY": 891,
+      "bottomRightX": 291,
+      "bottomRightY": 914,
+      "content": "2. रक्तचन्दनं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989058936996126,
+        "minimumContentConfidenceScore": 0.9968070217246774,
+        "blockTypeConfidenceScore": 0.9999854566779314
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 888,
+      "bottomRightX": 381,
+      "bottomRightY": 912,
+      "content": "3. मध्यतः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951492123827109,
+        "minimumContentConfidenceScore": 0.9860679252477658,
+        "blockTypeConfidenceScore": 0.9999536297383403
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 920,
+      "bottomRightX": 139,
+      "bottomRightY": 943,
+      "content": "4. पोडशास्त्रं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9750873046498238,
+        "minimumContentConfidenceScore": 0.9253326813263266,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 212,
+      "topLeftY": 919,
+      "bottomRightX": 296,
+      "bottomRightY": 942,
+      "content": "5. तत् पीतयुक्तं M",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978936145193867,
+        "minimumContentConfidenceScore": 0.9935953386065143,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 95,
+      "bottomRightX": 646,
+      "bottomRightY": 120,
+      "content": "जपादौ पूजयन्मालां तोयरभ्युद्य यत्नतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8203135867949396,
+        "minimumContentConfidenceScore": 0.6711168204911668,
+        "blockTypeConfidenceScore": 0.9952497708793884
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 120,
+      "bottomRightX": 686,
+      "bottomRightY": 144,
+      "content": "निधाय मण्डलस्यान्तः सम्यहस्तगतां च वा ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9424927090486053,
+        "minimumContentConfidenceScore": 0.8124026064712313,
+        "blockTypeConfidenceScore": 0.9999891520726072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 146,
+      "bottomRightX": 715,
+      "bottomRightY": 233,
+      "content": "Before the commencement of japa the adept should worship the rosary after it has been carefully besprinkled with water by putting either on the middle of the maṇḍala or by holding it with his left hand. 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979199558403616,
+        "minimumContentConfidenceScore": 0.9339612484888861,
+        "blockTypeConfidenceScore": 0.9999804500586101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 231,
+      "bottomRightX": 646,
+      "bottomRightY": 257,
+      "content": "ॐ माले माले महामाये सर्वशक्तिस्वरूपिणि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9520584594707685,
+        "minimumContentConfidenceScore": 0.8664867376369582,
+        "blockTypeConfidenceScore": 0.9971955018248136
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 263,
+      "bottomRightX": 688,
+      "bottomRightY": 291,
+      "content": "चतुर्वर्गस्त्वयि न्यस्तस्तस्मान्मे सिद्धिदा भव ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744540415740055,
+        "minimumContentConfidenceScore": 0.9340050274786126,
+        "blockTypeConfidenceScore": 0.9999536297383403
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 291,
+      "bottomRightX": 717,
+      "bottomRightY": 379,
+      "content": "(He should pray) ³Oṃ O rosary! O rosary, O great rosary; thou art the embodiment of the active power of all, the four aims of life are invested in thee, therefore, be the herbringer of success to me. 35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918431076513289,
+        "minimumContentConfidenceScore": 0.7162426248361897,
+        "blockTypeConfidenceScore": 0.9997877333279853
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 378,
+      "bottomRightX": 656,
+      "bottomRightY": 406,
+      "content": "पूजयित्वा ततो मालां गृह्णीयाद् दक्षिणे करै ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9491558774060941,
+        "minimumContentConfidenceScore": 0.7749223341071,
+        "blockTypeConfidenceScore": 0.9999172755946042
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 405,
+      "bottomRightX": 689,
+      "bottomRightY": 430,
+      "content": "मध्यमाया मध्यभागे वर्जयित्वाच तर्जनीम् ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.937416765601285,
+        "minimumContentConfidenceScore": 0.7228714997938025,
+        "blockTypeConfidenceScore": 0.9999790196052284
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 430,
+      "bottomRightX": 650,
+      "bottomRightY": 454,
+      "content": "अनामिकाकनिष्ठाभ्यां युताया नन्नभागतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8797641216551236,
+        "minimumContentConfidenceScore": 0.5714372172951059,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 454,
+      "bottomRightX": 689,
+      "bottomRightY": 479,
+      "content": "स्थापयित्वा तत्र मालामङ्गुष्ठाग्रेण तद्गतम् ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.937979322001295,
+        "minimumContentConfidenceScore": 0.8114570033508947,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 478,
+      "bottomRightX": 650,
+      "bottomRightY": 501,
+      "content": "प्रत्येकं बीजमादाय जप्यादर्धनं भैरव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9684180996252094,
+        "minimumContentConfidenceScore": 0.9328858535958874,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 503,
+      "bottomRightX": 721,
+      "bottomRightY": 633,
+      "content": "After the rosary is worshipped in this manner the adept should put the rosary in his right hand by the middle part of the middle finger joined by the ring finger and the little finger which is somewhat bent whilst the fore-finger is avoided. O Bhairava! he then by touching half of eveay bead with the tip of his thumb should perform the japa. 36-38a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99330020777946,
+        "minimumContentConfidenceScore": 0.5707657134168521,
+        "blockTypeConfidenceScore": 0.9999399221272516
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 631,
+      "bottomRightX": 694,
+      "bottomRightY": 657,
+      "content": "प्रतिवारं पठेन्मन्त्रं शनैरोष्ठं च चालयेत् ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9763809359184221,
+        "minimumContentConfidenceScore": 0.9415223394231804,
+        "blockTypeConfidenceScore": 0.9977203242699851
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 657,
+      "bottomRightX": 654,
+      "bottomRightY": 684,
+      "content": "मालाबीजं तु जप्तव्यं स्पृशेन्नहि परस्परम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9299258720250595,
+        "minimumContentConfidenceScore": 0.672693760524996,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 683,
+      "bottomRightX": 695,
+      "bottomRightY": 710,
+      "content": "पूर्वजापप्रयुक्तेन नैवारुगुष्ठेन भैरव ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9224692139588717,
+        "minimumContentConfidenceScore": 0.7414174520466875,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 709,
+      "bottomRightX": 654,
+      "bottomRightY": 736,
+      "content": "पूर्वबीजं जपन् यस्तु परबीजं च संस्पृशेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9889892620416526,
+        "minimumContentConfidenceScore": 0.9740327865894335,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 735,
+      "bottomRightX": 695,
+      "bottomRightY": 761,
+      "content": "अङ्गुष्ठेन भवेत् तस्य निष्फलस्तस्य तज्जपः ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842578292911625,
+        "minimumContentConfidenceScore": 0.953075296175841,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 760,
+      "bottomRightX": 723,
+      "bottomRightY": 805,
+      "content": "Everytime he should repeat the mantra slowly while moving the lips little.⁶ O Bhairava! the adept should",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9941168655635285,
+        "minimumContentConfidenceScore": 0.9224743907947248,
+        "blockTypeConfidenceScore": 0.9999656689032875
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 829,
+      "bottomRightX": 728,
+      "bottomRightY": 854,
+      "content": "1. गृह्णीत्वा M. 2. जप्यं कुर्यात् M. जप्याद्वद्भव V. 3. न चालयेत् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9435313172502547,
+        "minimumContentConfidenceScore": 0.5876795806777056,
+        "blockTypeConfidenceScore": 0.8921076741240153
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 855,
+      "bottomRightX": 668,
+      "bottomRightY": 879,
+      "content": "4. पूर्वजापप्रयुक्तेनैवारुगुष्ठाग्रेण M. 5. निष्फलं तस्य M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968721493919851,
+        "minimumContentConfidenceScore": 0.9909098939296909,
+        "blockTypeConfidenceScore": 0.9984831013304609
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 879,
+      "bottomRightX": 726,
+      "bottomRightY": 946,
+      "content": "6. śānairoṣṭham ca (śānairoṣṭham na cālayet): repeat the mantra slowly without moving lips. Without movement of lips repeating the mantra is not prescribed.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914182001351759,
+        "minimumContentConfidenceScore": 0.9124448743032563,
+        "blockTypeConfidenceScore": 0.91391835333781
+      },
+      "type": "list"
+    }
+  ]
+}

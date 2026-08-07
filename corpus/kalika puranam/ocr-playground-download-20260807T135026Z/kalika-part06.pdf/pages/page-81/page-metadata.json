@@ -1,0 +1,366 @@
+{
+  "index": 80,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9545949192710952,
+    "minimumPageConfidenceScore": 0.1620472993797895
+  },
+  "blocks": [
+    {
+      "topLeftX": 10,
+      "topLeftY": 33,
+      "bottomRightX": 43,
+      "bottomRightY": 52,
+      "content": "444",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996445250989693,
+        "minimumContentConfidenceScore": 0.9996445250989693,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 598,
+      "topLeftY": 26,
+      "bottomRightX": 701,
+      "bottomRightY": 49,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903625977473307,
+        "minimumContentConfidenceScore": 0.9903625977473307,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 84,
+      "bottomRightX": 263,
+      "bottomRightY": 132,
+      "content": "# एकषष्टितमोऽध्यायः\nCHAPTER SIXTY ONE",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9250783955637788,
+        "minimumContentConfidenceScore": 0.781086202880944,
+        "blockTypeConfidenceScore": 0.999513267085003
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 133,
+      "bottomRightX": 229,
+      "bottomRightY": 156,
+      "content": "# सौष्ठे उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8347434104531152,
+        "minimumContentConfidenceScore": 0.5255811120080849,
+        "blockTypeConfidenceScore": 0.9393507582439597
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 156,
+      "bottomRightX": 312,
+      "bottomRightY": 217,
+      "content": "यथाह भगवान् देवो भैरवाय महात्मने ।\nवेतालाय नृपश्रेष्ठ तथा त्वं प्रस्तुतं शृणु ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9764258128279891,
+        "minimumContentConfidenceScore": 0.8960691237728214,
+        "blockTypeConfidenceScore": 0.9939021860956848
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 221,
+      "bottomRightX": 104,
+      "bottomRightY": 242,
+      "content": "Aurva said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9748468226444392,
+        "minimumContentConfidenceScore": 0.9515606039243074,
+        "blockTypeConfidenceScore": 0.7466331493755636
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 231,
+      "bottomRightX": 358,
+      "bottomRightY": 307,
+      "content": "O best of the kings I listen to now what the Lord Śiva had spoken to the noble Vetāla and Bhairava; I am telling it.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9753469818416954,
+        "minimumContentConfidenceScore": 0.5658727074272214,
+        "blockTypeConfidenceScore": 0.9817411490137751
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 162,
+      "topLeftY": 303,
+      "bottomRightX": 238,
+      "bottomRightY": 328,
+      "content": "# श्रीभगवानुवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9813110014366713,
+        "minimumContentConfidenceScore": 0.96454875851161,
+        "blockTypeConfidenceScore": 0.988136972773872
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 328,
+      "bottomRightX": 313,
+      "bottomRightY": 411,
+      "content": "उग्रचण्डा च या मूर्तिरष्टादशभुजाऽभवत् ।\nसा नवम्यां पुरा कृष्णपक्षे कन्यां गते रवौ ॥२॥\nप्रादुभूता महामाया योगिनीकोटिभिः सह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9792085129090141,
+        "minimumContentConfidenceScore": 0.9090467389811003,
+        "blockTypeConfidenceScore": 0.999826818902885
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 410,
+      "bottomRightX": 126,
+      "bottomRightY": 433,
+      "content": "The Lord said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999843424672451,
+        "minimumContentConfidenceScore": 0.9994952843360639,
+        "blockTypeConfidenceScore": 0.9995684419327884
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 423,
+      "bottomRightX": 362,
+      "bottomRightY": 531,
+      "content": "When the sun was in the house of Virgo on the ninth day of the dark half of the moon (of that month) Mahāmāyā in olden times manifested herself in her ten-armed form, called Ugrācaṇḍā, together with ten millions of Yoginis. 2-3a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.985927675351566,
+        "minimumContentConfidenceScore": 0.6591696591106898,
+        "blockTypeConfidenceScore": 0.9998859297211151
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 521,
+      "bottomRightX": 317,
+      "bottomRightY": 580,
+      "content": "आषाढस्य तु पूर्णायां सत्रं द्वादशवार्षिकम् ॥३॥\nदक्षः कर्तुं समारेभे वृताः सर्वे दिवौकसः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9571680995288487,
+        "minimumContentConfidenceScore": 0.8107310322074719,
+        "blockTypeConfidenceScore": 0.999198483615731
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 572,
+      "bottomRightX": 363,
+      "bottomRightY": 653,
+      "content": "On the full moon day of the month of Aṣāḍha Dakṣa commenced performance of a sacrifice lasting for twelve years; all the gods were invited to that sacrifice. 3b-4a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960438340739374,
+        "minimumContentConfidenceScore": 0.920394773658536,
+        "blockTypeConfidenceScore": 0.99942597935817
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 649,
+      "bottomRightX": 328,
+      "bottomRightY": 733,
+      "content": "ततोऽहं न वृतस्तेनं दक्षिणं समहात्मना ॥४॥\nकपालीति सती चापि तज्जायेति च नो वृता ।\nततो रोषसमायुक्ता प्राणास्तत्याज सा सती ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9617670517772428,
+        "minimumContentConfidenceScore": 0.7004676383585143,
+        "blockTypeConfidenceScore": 0.9999467162860101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 725,
+      "bottomRightX": 366,
+      "bottomRightY": 848,
+      "content": "However, I was not invited to the sacrifice by the noble Dakṣa accusing me as the 'skull-bearer' (kopālin); and Sati was invited either saying that \"she was his (skull-bearer's) wife.\" Because of this Sati became enraged and she gave up her life. 4b-5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9882940745320878,
+        "minimumContentConfidenceScore": 0.6815430647377411,
+        "blockTypeConfidenceScore": 0.9998942725376461
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 848,
+      "bottomRightX": 307,
+      "bottomRightY": 877,
+      "content": "त्यक्तदेहा सती चापि चण्डमूर्तिस्तदाऽभवत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9875527172118777,
+        "minimumContentConfidenceScore": 0.9689249566544256,
+        "blockTypeConfidenceScore": 0.9668740535945227
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 872,
+      "bottomRightX": 367,
+      "bottomRightY": 927,
+      "content": "Having thus abandoned her body Sati afterwards revealed herself in the fierce form (caṇḍamūrti). 6a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9852920311600596,
+        "minimumContentConfidenceScore": 0.7803104401365721,
+        "blockTypeConfidenceScore": 0.9998643582254791
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 75,
+      "bottomRightX": 658,
+      "bottomRightY": 208,
+      "content": "ततः प्रवृत्ते यज्ञेऽपि तस्मिन् द्वादशवार्षिके ॥६॥\nनवम्यां कृष्णपक्षे तु कन्यायां चण्डमूर्तिधृक् ।\nयोगनिद्रा महामाया योगिनीकोटिभिः सह ॥७॥\nसतीरूपं परित्यज्य यज्ञभङ्गमथाकरोत् ।\nशङ्करस्य गणैः सर्वैः सहिता शङ्करेण च ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9827674584068321,
+        "minimumContentConfidenceScore": 0.8695919178732825,
+        "blockTypeConfidenceScore": 0.9997591360547157
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 388,
+      "topLeftY": 208,
+      "bottomRightX": 706,
+      "bottomRightY": 366,
+      "content": "While this sacrifice of twelve years was still going on, on the ninth day in the dark half of the moon when the sun was in the house of Virgo Mahāmāyā had given up her form as Sati, assumed a terrible form and then she being associated by tens of millions of Yoginis, the retinue of Śaṅkara and with Śaṅkara himself carried on the destruction of the sacrifice. 6b-8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983599842182899,
+        "minimumContentConfidenceScore": 0.9313363841455303,
+        "blockTypeConfidenceScore": 0.997508549901718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 362,
+      "bottomRightX": 666,
+      "bottomRightY": 467,
+      "content": "स्वयं वभञ्ज सा देवी महासत्रं महात्मनः ।\nततो देव्या महाक्रोधे व्यतीते त्रिदिवौकसः ॥९॥\nपूजयाञ्चक्रतुलां देवीं पूर्वोदितेन वै ।*\nपूर्वोदितविधानेन पूजामस्या दिवौकसः ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9336061604069903,
+        "minimumContentConfidenceScore": 0.4953899236844662,
+        "blockTypeConfidenceScore": 0.9998457669779236
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 394,
+      "topLeftY": 464,
+      "bottomRightX": 711,
+      "bottomRightY": 567,
+      "content": "The goddess herself had destroyed the sacrifice of the noble Dakṣa. The violent rage of the goddess having been subsided the gods performed an unique worship of the goddess in accordance with the rules which have been stated before. 9-10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994060087274861,
+        "minimumContentConfidenceScore": 0.9869484910894462,
+        "blockTypeConfidenceScore": 0.9998501763672429
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 567,
+      "bottomRightX": 669,
+      "bottomRightY": 645,
+      "content": "कृत्वैव परमामापुनिवृत्तिं दुःखहानये ।\nएवमन्यैरपि सदा कार्यं देव्याः प्रपूजनम् ॥११॥\nविभूतिमतुलां प्राप्तुं चतुर्वर्गप्रदायिकाम् ।*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9586200399958547,
+        "minimumContentConfidenceScore": 0.7670429526049868,
+        "blockTypeConfidenceScore": 0.99995696730009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 643,
+      "bottomRightX": 715,
+      "bottomRightY": 747,
+      "content": "Worshipping the goddess for the removal of their sufferings they (gods) obtained supreme bliss. The worship of the goddess should always be performed by others too, in this way [in order to obtain unequalled prosperity which leads to the accomplishment of the fourfold-aims of life.] 11-12a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994933306226067,
+        "minimumContentConfidenceScore": 0.9908727281119363,
+        "blockTypeConfidenceScore": 0.9996367820725452
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 743,
+      "bottomRightX": 688,
+      "bottomRightY": 846,
+      "content": "यो मोहादयवाऽऽन्तस्याद् देवीं दुर्गो महोत्सवे ॥१२॥\nन पूजयति दम्भाद् वा द्वेषाद्वाऽऽन्यथ भैरव ।\nकृद्वा भगवती तस्य कामानिष्टान्निहन्ति वै ॥१३॥\nपरत्र च महामाया-बलिर्भूत्वा प्रजायते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9492282603169142,
+        "minimumContentConfidenceScore": 0.7005507484675385,
+        "blockTypeConfidenceScore": 0.9997983385620595
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 842,
+      "bottomRightX": 720,
+      "bottomRightY": 890,
+      "content": "Any person who does not worship the goddess Durgā during the period of great festival, be it out of delusion or",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916905632569469,
+        "minimumContentConfidenceScore": 0.8278967708255321,
+        "blockTypeConfidenceScore": 0.9948019789597422
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 900,
+      "bottomRightX": 541,
+      "bottomRightY": 927,
+      "content": "* मुद्रितपुस्तकेऽधिकं दृश्यते B.V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9860050856854865,
+        "minimumContentConfidenceScore": 0.9615453522463049,
+        "blockTypeConfidenceScore": 0.4603720288975827
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 579,
+      "topLeftY": 900,
+      "bottomRightX": 655,
+      "bottomRightY": 920,
+      "content": "1. स जायते M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9638447551783361,
+        "minimumContentConfidenceScore": 0.8728405754665544,
+        "blockTypeConfidenceScore": 0.9579698888421886
+      },
+      "type": "references"
+    }
+  ]
+}

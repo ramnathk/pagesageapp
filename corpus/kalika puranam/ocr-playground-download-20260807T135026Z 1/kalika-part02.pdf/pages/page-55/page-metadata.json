@@ -1,0 +1,600 @@
+{
+  "index": 54,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9665074604348494,
+    "minimumPageConfidenceScore": 0.21380943940600408
+  },
+  "blocks": [
+    {
+      "topLeftX": 63,
+      "topLeftY": 39,
+      "bottomRightX": 86,
+      "bottomRightY": 56,
+      "content": "40",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999408756865238,
+        "minimumContentConfidenceScore": 0.9999408756865238,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 637,
+      "topLeftY": 33,
+      "bottomRightX": 740,
+      "bottomRightY": 55,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974975270330175,
+        "minimumContentConfidenceScore": 0.9974975270330175,
+        "blockTypeConfidenceScore": 0.9999972490283644
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 85,
+      "bottomRightX": 258,
+      "bottomRightY": 106,
+      "content": "# दक्ष उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8379635065717351,
+        "minimumContentConfidenceScore": 0.6791786964925157,
+        "blockTypeConfidenceScore": 0.9874683713423946
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 113,
+      "bottomRightX": 296,
+      "bottomRightY": 139,
+      "content": "जगन्मयि महामाये यदि त्वं वरदा मम ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838043174997659,
+        "minimumContentConfidenceScore": 0.9407865828364955,
+        "blockTypeConfidenceScore": 0.9998485079505216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 142,
+      "bottomRightX": 330,
+      "bottomRightY": 169,
+      "content": "तदा मम सुता भूत्वा हरजाया भवाधुना ॥ ३० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.981458123356143,
+        "minimumContentConfidenceScore": 0.9119556342920616,
+        "blockTypeConfidenceScore": 0.9999378958168175
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 175,
+      "bottomRightX": 143,
+      "bottomRightY": 196,
+      "content": "Dakṣa said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942146689212624,
+        "minimumContentConfidenceScore": 0.9840299105922876,
+        "blockTypeConfidenceScore": 0.8515020263558847
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 205,
+      "bottomRightX": 374,
+      "bottomRightY": 272,
+      "content": "O Jaganmayi ! (the omnipresent) Mahāmāyā ! if you are pleased to grant me a boon, then you should now be born as my daughter and be the consort of Śiva. 30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9905378723012555,
+        "minimumContentConfidenceScore": 0.905334925785506,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 275,
+      "bottomRightX": 288,
+      "bottomRightY": 300,
+      "content": "ममेष न वरो देवि केवलं जगतामपि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.964445937602593,
+        "minimumContentConfidenceScore": 0.8359255069516617,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 301,
+      "bottomRightX": 343,
+      "bottomRightY": 331,
+      "content": "लोकेशस्य तथा विष्णोः शिवस्यापि प्रजेश्वरि ॥ ३१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9678264273562853,
+        "minimumContentConfidenceScore": 0.8999744867521122,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 337,
+      "bottomRightX": 370,
+      "bottomRightY": 404,
+      "content": "O Goddess of the people ! this is not the desire of mine alone, but of the entire world, it is the desire of Brahmā, Viṣṇu and Śiva as well. 31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985316862389265,
+        "minimumContentConfidenceScore": 0.9676021685032625,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 418,
+      "bottomRightX": 245,
+      "bottomRightY": 445,
+      "content": "# देव्युवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.975408085210614,
+        "minimumContentConfidenceScore": 0.9517271715769728,
+        "blockTypeConfidenceScore": 0.9999200169669461
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 454,
+      "bottomRightX": 300,
+      "bottomRightY": 483,
+      "content": "अहं तव सुता भूत्वा त्वज्जायायां समुद्भवा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9900734188186053,
+        "minimumContentConfidenceScore": 0.9639907440864559,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 483,
+      "bottomRightX": 325,
+      "bottomRightY": 511,
+      "content": "हरजाया भविष्यामि न चिरात्तु प्रजापते ॥ ३२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954314455913501,
+        "minimumContentConfidenceScore": 0.9813292065765071,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 517,
+      "bottomRightX": 127,
+      "bottomRightY": 537,
+      "content": "Devi said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9530423455211466,
+        "minimumContentConfidenceScore": 0.8641029539681888,
+        "blockTypeConfidenceScore": 0.9999227583468039
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 548,
+      "bottomRightX": 364,
+      "bottomRightY": 616,
+      "content": "O lord of the people ! within no time I shall be born to your wife as your daughter and then shall be the wife of Hara. 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999810094375164,
+        "minimumContentConfidenceScore": 0.9956962141978342,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 619,
+      "bottomRightX": 277,
+      "bottomRightY": 645,
+      "content": "यदा भवान्मयि पुनर्भवेन्मन्दादरस्तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9506786282170259,
+        "minimumContentConfidenceScore": 0.8313667424532762,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 645,
+      "bottomRightX": 320,
+      "bottomRightY": 673,
+      "content": "देहं त्वस्यामि सपदि सुखिन्यप्यथ वेतरा ॥ ३३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9659933404321266,
+        "minimumContentConfidenceScore": 0.8306884996683689,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 682,
+      "bottomRightX": 360,
+      "bottomRightY": 751,
+      "content": "But whenever you become less devoted to me I shall immediately give up this body, no matter, whether I remain happy or otherwise. 33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999683369091015,
+        "minimumContentConfidenceScore": 0.9997491274096325,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 761,
+      "bottomRightX": 272,
+      "bottomRightY": 787,
+      "content": "एष दत्तस्तव वरः प्रतिसर्गं प्रजापते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960347819969176,
+        "minimumContentConfidenceScore": 0.9872281520118456,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 788,
+      "bottomRightX": 316,
+      "bottomRightY": 818,
+      "content": "अहं तव सुता भूत्वा भविष्यामि हरप्रिया ॥ ३४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985193695935555,
+        "minimumContentConfidenceScore": 0.9910572578620203,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 822,
+      "bottomRightX": 356,
+      "bottomRightY": 892,
+      "content": "O lord of the people ! in every circle of creation (pratisarga) I shall be born your daughter and become the consort of Hara; this boon is granted to you. 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943593941152572,
+        "minimumContentConfidenceScore": 0.8275166106949472,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 895,
+      "bottomRightX": 275,
+      "bottomRightY": 923,
+      "content": "तथा सम्मोहयिष्यामि महादेवं प्रजापते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958930780918849,
+        "minimumContentConfidenceScore": 0.9905626471290919,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 923,
+      "bottomRightX": 320,
+      "bottomRightY": 955,
+      "content": "प्रतिसर्गं यथा मोहं सम्प्राप्स्यति निराकुलम् ॥ ३५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9928805363004582,
+        "minimumContentConfidenceScore": 0.970487077372537,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 543,
+      "topLeftY": 85,
+      "bottomRightX": 630,
+      "bottomRightY": 108,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970793705053618,
+        "minimumContentConfidenceScore": 0.9913469435138897,
+        "blockTypeConfidenceScore": 0.9999626888833015
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 111,
+      "bottomRightX": 688,
+      "bottomRightY": 136,
+      "content": "एवमुक्त्वा महामाया दक्षं मुख्यं प्रजापतिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.929380795534168,
+        "minimumContentConfidenceScore": 0.6385434148522752,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 136,
+      "bottomRightX": 715,
+      "bottomRightY": 163,
+      "content": "अन्तर्दक्षे ततो देवीं सम्यग् दक्षस्य पश्यतः ॥ ३६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9588717068899071,
+        "minimumContentConfidenceScore": 0.7913352516565552,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 165,
+      "bottomRightX": 522,
+      "bottomRightY": 186,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9665338220019933,
+        "minimumContentConfidenceScore": 0.8996868154777221,
+        "blockTypeConfidenceScore": 0.9996600115354041
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 189,
+      "bottomRightX": 741,
+      "bottomRightY": 238,
+      "content": "Then the goddess Mahāmāyā having said thus to Dakṣa, the chief prajāpati, disappeared, while Dakṣa was looking on.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995069901051505,
+        "minimumContentConfidenceScore": 0.9951415159086242,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 238,
+      "bottomRightX": 681,
+      "bottomRightY": 263,
+      "content": "अन्तर्हितायां मायायां दक्षोऽपि निजमाश्रमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916655325871933,
+        "minimumContentConfidenceScore": 0.9692649223501026,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 263,
+      "bottomRightX": 712,
+      "bottomRightY": 290,
+      "content": "जगाम लेभे च मुदं भविष्यति सुतेति सा ॥ ३७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9779072367135869,
+        "minimumContentConfidenceScore": 0.8596562429684288,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 289,
+      "bottomRightX": 741,
+      "bottomRightY": 355,
+      "content": "Mahāmāyā having disappeared Dakṣa too proceeded to his hermitage; he was happy on the thought that she (Mahāmāyā) would be his daughter. 37",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993272431542569,
+        "minimumContentConfidenceScore": 0.9884226461025446,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 361,
+      "bottomRightX": 666,
+      "bottomRightY": 388,
+      "content": "अथ चक्रे प्रजोत्पादं विना स्त्रीसंगमेन च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9811313034513693,
+        "minimumContentConfidenceScore": 0.9261866750514247,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 388,
+      "bottomRightX": 704,
+      "bottomRightY": 417,
+      "content": "संकल्पाविर्भवाभ्यान्तुः मनसा चिन्तनेन च ॥ ३८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9857913987686857,
+        "minimumContentConfidenceScore": 0.9358509062161918,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 419,
+      "bottomRightX": 739,
+      "bottomRightY": 485,
+      "content": "Then Dakṣa without the process of intercourse with women started producing children by the mental process of determination, manifestation and meditation.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999581513333291,
+        "minimumContentConfidenceScore": 0.9998376689808367,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 490,
+      "bottomRightX": 663,
+      "bottomRightY": 516,
+      "content": "तत्र ये तनया जाता बहुशो द्विजसत्तमाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9853167080735635,
+        "minimumContentConfidenceScore": 0.9117476491512293,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 516,
+      "bottomRightX": 697,
+      "bottomRightY": 543,
+      "content": "ते नारदोपदेशेन भ्रमन्ति पृथिवीमिमाम् ॥ ३९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9915410618686032,
+        "minimumContentConfidenceScore": 0.9550212805904681,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 547,
+      "bottomRightX": 736,
+      "bottomRightY": 613,
+      "content": "O the superior of the twice-born ones ! many sons were born to him; thy under the instruction of Nārada started trotting the world. 39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964455911218261,
+        "minimumContentConfidenceScore": 0.9206962391882055,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 618,
+      "bottomRightX": 669,
+      "bottomRightY": 646,
+      "content": "पुनः पुनः सुता ये ये तस्य जाता सहस्रशः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980029009433411,
+        "minimumContentConfidenceScore": 0.9874047923572296,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 646,
+      "bottomRightX": 685,
+      "bottomRightY": 673,
+      "content": "ते सर्वे भ्रातृपदवीं ययुर्नारदवाक्यतः ॥ ४० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.976349883083757,
+        "minimumContentConfidenceScore": 0.9098165249068048,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 679,
+      "bottomRightX": 735,
+      "bottomRightY": 742,
+      "content": "Thousands of sons those were born to him many times thereafter, all of them followed the footsteps of their brothers under the advice of Nārada. 40",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998867390306477,
+        "minimumContentConfidenceScore": 0.9983144845544041,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 746,
+      "bottomRightX": 660,
+      "bottomRightY": 774,
+      "content": "पृथिव्यां सृष्टिकर्तारः सर्वे यूयं द्विजोत्तमाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9770893058181812,
+        "minimumContentConfidenceScore": 0.8766529169317673,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 774,
+      "bottomRightX": 698,
+      "bottomRightY": 803,
+      "content": "पश्यच्चं पृथिवीं कृत्स्नामुपान्तप्रान्तमायताम् ॥ ४१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9276818322654794,
+        "minimumContentConfidenceScore": 0.6462666932130154,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 805,
+      "bottomRightX": 733,
+      "bottomRightY": 874,
+      "content": "\"O superiors of the twice-borns ! all of you are the creators in this world, therefore, do once have a look of the nook and corner of this extensive world.\" 41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990769180472684,
+        "minimumContentConfidenceScore": 0.9784144724672341,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 896,
+      "bottomRightX": 511,
+      "bottomRightY": 919,
+      "content": "1. अन्तर्हितवती तत्र M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.990425507284515,
+        "minimumContentConfidenceScore": 0.9815989280557067,
+        "blockTypeConfidenceScore": 0.7231319816158156
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 923,
+      "bottomRightX": 526,
+      "bottomRightY": 947,
+      "content": "2. संकल्पायुर्भवाभ्याञ्च M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9612818387832921,
+        "minimumContentConfidenceScore": 0.8852281271984263,
+        "blockTypeConfidenceScore": 0.9999846222381212
+      },
+      "type": "references"
+    }
+  ]
+}

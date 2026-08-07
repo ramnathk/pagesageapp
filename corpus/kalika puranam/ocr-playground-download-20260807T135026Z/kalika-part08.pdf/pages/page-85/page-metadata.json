@@ -1,0 +1,613 @@
+{
+  "index": 84,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1020,
+    "width": 778
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9511750735830466,
+    "minimumPageConfidenceScore": 0.1761978090928807
+  },
+  "blocks": [
+    {
+      "topLeftX": 51,
+      "topLeftY": 13,
+      "bottomRightX": 168,
+      "bottomRightY": 36,
+      "content": "Chapter Eighty",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996557513411473,
+        "minimumContentConfidenceScore": 0.999319251226082,
+        "blockTypeConfidenceScore": 0.999624933657738
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 695,
+      "topLeftY": 22,
+      "bottomRightX": 726,
+      "bottomRightY": 41,
+      "content": "629",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998862872718773,
+        "minimumContentConfidenceScore": 0.9998862872718773,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 59,
+      "bottomRightX": 308,
+      "bottomRightY": 92,
+      "content": "विनापि पूजनं यस्तु न्यासं कुर्याच्चतुर्विधम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9062599746777256,
+        "minimumContentConfidenceScore": 0.7745730268232766,
+        "blockTypeConfidenceScore": 0.9996183183805295
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 88,
+      "bottomRightX": 337,
+      "bottomRightY": 119,
+      "content": "स धीरो विष्णुसायुज्यमाप्नोति परमं पदम् ॥१६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9470310400381052,
+        "minimumContentConfidenceScore": 0.8789496173580931,
+        "blockTypeConfidenceScore": 0.9999405181016902
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 113,
+      "bottomRightX": 374,
+      "bottomRightY": 179,
+      "content": "Even if an adept performs nyāsa without doing the worship he becomes intimate with Viṣṇu and obtains the supreme abode.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9921513112796211,
+        "minimumContentConfidenceScore": 0.9293222300055531,
+        "blockTypeConfidenceScore": 0.9999718673999347
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 182,
+      "bottomRightX": 312,
+      "bottomRightY": 213,
+      "content": "योगपीठं ततो ध्यास्वा गरुडं चक्रशङ्खं च¹ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8358318843911385,
+        "minimumContentConfidenceScore": 0.5906959085885571,
+        "blockTypeConfidenceScore": 0.9980250339222951
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 210,
+      "bottomRightX": 345,
+      "bottomRightY": 242,
+      "content": "गदां लक्ष्मीं तथा पद्म² क्रमादेतेषु विन्यसेत् ॥१६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9352683866887078,
+        "minimumContentConfidenceScore": 0.7638367982637648,
+        "blockTypeConfidenceScore": 0.999984503032491
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 236,
+      "bottomRightX": 309,
+      "bottomRightY": 265,
+      "content": "पूर्वदक्षिणकोवेरपश्चात्³ कोणेषु वै क्रमात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9663598745728544,
+        "minimumContentConfidenceScore": 0.9004228475039732,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 260,
+      "bottomRightX": 346,
+      "bottomRightY": 292,
+      "content": "दक्षिणं चोत्तरे वापि विन्यसेन्मन्त्रविद् बुधः ॥१६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9256282087799258,
+        "minimumContentConfidenceScore": 0.6339517512935832,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 294,
+      "bottomRightX": 377,
+      "bottomRightY": 384,
+      "content": "Then the wise adept, the knower of mantras, should meditate upon club, Lakṣmī, and lotus on the east, south, north-west, west, on the south and the north respectively.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939217260297493,
+        "minimumContentConfidenceScore": 0.8445206205700488,
+        "blockTypeConfidenceScore": 0.9999837877990074
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 390,
+      "bottomRightX": 315,
+      "bottomRightY": 419,
+      "content": "वनमालां पद्ममध्ये श्रीवत्सं कौस्तुभं मणिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9757611874785314,
+        "minimumContentConfidenceScore": 0.9358985043937114,
+        "blockTypeConfidenceScore": 0.9997444805883478
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 418,
+      "bottomRightX": 350,
+      "bottomRightY": 447,
+      "content": "विन्यस्य दक्षिणे तस्य न्यसेच्छाङ्गं शरासनम् ॥१६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9828347697347052,
+        "minimumContentConfidenceScore": 0.939434466728691,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 450,
+      "bottomRightX": 308,
+      "bottomRightY": 478,
+      "content": "तणीरयुगलं वामे खड्गं दक्षिणतो न्यसेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9747195934599734,
+        "minimumContentConfidenceScore": 0.8750872368605306,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 478,
+      "bottomRightX": 341,
+      "bottomRightY": 505,
+      "content": "वामे चर्मं निधायाश तत्र कुर्यात् सरस्वतीम् ॥१६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9480804644838257,
+        "minimumContentConfidenceScore": 0.8195951302452968,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 505,
+      "bottomRightX": 309,
+      "bottomRightY": 532,
+      "content": "पूजयित्वा च सर्वाणि ततो मुद्रां प्रदर्शयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9857483400561495,
+        "minimumContentConfidenceScore": 0.9242934714558398,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 536,
+      "bottomRightX": 382,
+      "bottomRightY": 648,
+      "content": "One should put Vanamālā, Śrīvatsa and Kaustubha gem in the midst of the lotus, the bow called Śārūga on the right and the pair of quivers on the left, a sword on the right, and a shield of hide and Sarasvatī on the left. Having worshipped all of them the adept should exhibit mudrās.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9924773556543565,
+        "minimumContentConfidenceScore": 0.7954950312313644,
+        "blockTypeConfidenceScore": 0.99995696730009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 657,
+      "bottomRightX": 385,
+      "bottomRightY": 685,
+      "content": "मुद्राः पुटाद्या याः प्रोक्ता विष्णुर्याश्चापि योगिनाम् ॥१६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.928843435343941,
+        "minimumContentConfidenceScore": 0.7746120798108059,
+        "blockTypeConfidenceScore": 0.9999514841747886
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 686,
+      "bottomRightX": 320,
+      "bottomRightY": 714,
+      "content": "ग्रहाणां दिक्पतीनां च मुद्रास्ता दर्शयेत् पृथक् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9700565131095537,
+        "minimumContentConfidenceScore": 0.930083990189224,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 714,
+      "bottomRightX": 352,
+      "bottomRightY": 740,
+      "content": "शेषमन्त्राः पुरा प्रोक्ता अच्छिद्रस्यावधारणे ॥१६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9422610685795236,
+        "minimumContentConfidenceScore": 0.7228208127614191,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 743,
+      "bottomRightX": 348,
+      "bottomRightY": 771,
+      "content": "तन्मन्त्रान् संपतित्वं सूर्यायाध्यं निवेदयेत् ॥१६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8662191403522321,
+        "minimumContentConfidenceScore": 0.4899833013111161,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 777,
+      "bottomRightX": 386,
+      "bottomRightY": 869,
+      "content": "Puta and other mudrās which belong to Viṣṇu, his yogis, the planets, and the regents of the quarters—each one of them should be shown separately. The rest of the mantras, which are stated above should be recited at the time of",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9879506054568936,
+        "minimumContentConfidenceScore": 0.6870472964381626,
+        "blockTypeConfidenceScore": 0.9999655497017356
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 891,
+      "bottomRightX": 322,
+      "bottomRightY": 915,
+      "content": "1. चक्रशंखको V. 2. चक्रप्ये V. ...बर्ष B. 3. द्वार M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8579057545965173,
+        "minimumContentConfidenceScore": 0.41038236213947427,
+        "blockTypeConfidenceScore": 0.9436178577446382
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 64,
+      "bottomRightX": 728,
+      "bottomRightY": 108,
+      "content": "making the performance flowless (achidra). An adept should offer arghya to Sūrya by muttering those mantras.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9837635985868779,
+        "minimumContentConfidenceScore": 0.9174594310613994,
+        "blockTypeConfidenceScore": 0.9793942809915668
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 109,
+      "bottomRightX": 664,
+      "bottomRightY": 136,
+      "content": "निर्मल्यधारी विष्णोस्तु विष्वक्सेनश्चतुर्भुजः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8954519190038892,
+        "minimumContentConfidenceScore": 0.7571979526967707,
+        "blockTypeConfidenceScore": 0.9984436453375717
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 137,
+      "bottomRightX": 653,
+      "bottomRightY": 162,
+      "content": "शङ्खचक्रगदापाणिदीर्घश्मभुजटाधरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8770433230735416,
+        "minimumContentConfidenceScore": 0.8113299057982755,
+        "blockTypeConfidenceScore": 0.9999345583805643
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 162,
+      "bottomRightX": 698,
+      "bottomRightY": 189,
+      "content": "रक्तपिङ्गलवर्णस्तु सितपद्योपरिस्थितः ॥१७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9543388936082217,
+        "minimumContentConfidenceScore": 0.8894620112286398,
+        "blockTypeConfidenceScore": 0.999977350747961
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 189,
+      "bottomRightX": 729,
+      "bottomRightY": 280,
+      "content": "The bearer of niṣmālya of is Viṣvakṣena. Viṣvakṣena is with four arms, he wears conch, discuss, club, long beard and matted hair; he is of red-brown complexion and he sits on a white lotus.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9905347478094849,
+        "minimumContentConfidenceScore": 0.868319978503828,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 282,
+      "bottomRightX": 655,
+      "bottomRightY": 309,
+      "content": "यत् तृतीयस्वरान्तेन सयुक्तो विन्दुनेन्दुना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9528715975580437,
+        "minimumContentConfidenceScore": 0.801664960650004,
+        "blockTypeConfidenceScore": 0.9999893904859
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 309,
+      "bottomRightX": 696,
+      "bottomRightY": 335,
+      "content": "कोतितस्तस्य मन्त्रोऽयं तेन तं परिपूजयेत् ॥१७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9667191707520373,
+        "minimumContentConfidenceScore": 0.8438340241916581,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 335,
+      "bottomRightX": 655,
+      "bottomRightY": 361,
+      "content": "विसर्जनं तथा विष्णोरेशान्यां परिकीर्तितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8933007938472297,
+        "minimumContentConfidenceScore": 0.6852623370282023,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 361,
+      "bottomRightX": 696,
+      "bottomRightY": 389,
+      "content": "अन्येषां मनसा कुर्याद् बलादीनां विसर्जनम् ॥१७२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9927553851234614,
+        "minimumContentConfidenceScore": 0.9805490667858893,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 389,
+      "bottomRightX": 729,
+      "bottomRightY": 453,
+      "content": "The letter va provided with the third vowel and candra and bindu is his bija, he should be worshipped with that bija mantra.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9545469508888978,
+        "minimumContentConfidenceScore": 0.45365946817479824,
+        "blockTypeConfidenceScore": 0.9999765163221908
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 455,
+      "bottomRightX": 671,
+      "bottomRightY": 482,
+      "content": "एवं यः कुर्यते पूजां विष्णोः शम्भोविधेः क्वचित् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8849215082681265,
+        "minimumContentConfidenceScore": 0.47900721995160167,
+        "blockTypeConfidenceScore": 0.9999786619922026
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 482,
+      "bottomRightX": 697,
+      "bottomRightY": 507,
+      "content": "पीठं दिक्करवासिन्याः स याति परमं पदम् ॥१७३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9455620929769506,
+        "minimumContentConfidenceScore": 0.6869455973365991,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 509,
+      "bottomRightX": 729,
+      "bottomRightY": 553,
+      "content": "The dismissal rite of Viṣṇu should be performed in the north-east, while others are dismissed by mental process.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997637989467434,
+        "minimumContentConfidenceScore": 0.9976570817287032,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 555,
+      "bottomRightX": 655,
+      "bottomRightY": 583,
+      "content": "यत्र यत्र भवेद् विष्णोः पूजनं नृपसत्तम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9796141641553635,
+        "minimumContentConfidenceScore": 0.8692008971579495,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 583,
+      "bottomRightX": 692,
+      "bottomRightY": 610,
+      "content": "तत्र तत्रैव तन्त्रोऽयं ग्राह्यो वै वैष्णवैर्वधेः ॥१७४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9677086917503444,
+        "minimumContentConfidenceScore": 0.8075051932480143,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 610,
+      "bottomRightX": 731,
+      "bottomRightY": 653,
+      "content": "O best of the kings! wherever Viṣṇu is worshipped this ritual procedure should be followed by the Vaiṣṇavas.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958317577171479,
+        "minimumContentConfidenceScore": 0.9644052367967694,
+        "blockTypeConfidenceScore": 0.9999904633477849
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 654,
+      "bottomRightX": 657,
+      "bottomRightY": 683,
+      "content": "सङ्ख्येपेणैव तत्रैव पूजयेद् दधिवामनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9079505784905454,
+        "minimumContentConfidenceScore": 0.5965745019516273,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 683,
+      "bottomRightX": 698,
+      "bottomRightY": 710,
+      "content": "हृदयाद्यङ्गपूजा तु न कर्तव्याऽस्य पूजने ॥१७५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9153404050284965,
+        "minimumContentConfidenceScore": 0.6158837751822747,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 710,
+      "bottomRightX": 733,
+      "bottomRightY": 776,
+      "content": "Dadhivāmana should be worshipped there briefly; the aṅgapūjā, such as worship of bosom etc. should not be performed.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937859303514731,
+        "minimumContentConfidenceScore": 0.9289779071629297,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 777,
+      "bottomRightX": 657,
+      "bottomRightY": 805,
+      "content": "संक्षेपेविस्तरेवापि वासुदेव प्रपूजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9470487574248682,
+        "minimumContentConfidenceScore": 0.8692195558867886,
+        "blockTypeConfidenceScore": 0.9999854566779314
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 805,
+      "bottomRightX": 697,
+      "bottomRightY": 831,
+      "content": "रक्तं कोशेयवस्त्रं च पीतं शुक्लं तथैव च ॥१७६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9270553638760649,
+        "minimumContentConfidenceScore": 0.6079280392049623,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 831,
+      "bottomRightX": 660,
+      "bottomRightY": 858,
+      "content": "प्रीतिदं वासुदेवस्य वस्त्रमेतत् प्रकीर्तितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9775806594311799,
+        "minimumContentConfidenceScore": 0.9044440873066341,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 858,
+      "bottomRightX": 698,
+      "bottomRightY": 886,
+      "content": "भूतप्रदीपो दीपेषु गन्धेप मल्योद्भवः ॥१७७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8456961455979954,
+        "minimumContentConfidenceScore": 0.6928479003056928,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 900,
+      "bottomRightX": 493,
+      "bottomRightY": 925,
+      "content": "* मुद्रिते वधिकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.81355244363022,
+        "minimumContentConfidenceScore": 0.6481802367100973,
+        "blockTypeConfidenceScore": 0.6360304325998937
+      },
+      "type": "references"
+    }
+  ]
+}

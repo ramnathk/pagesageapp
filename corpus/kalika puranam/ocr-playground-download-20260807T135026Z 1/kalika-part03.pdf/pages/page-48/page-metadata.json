@@ -1,0 +1,561 @@
+{
+  "index": 47,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9632302471824858,
+    "minimumPageConfidenceScore": 0.21476264528773167
+  },
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 44,
+      "bottomRightX": 69,
+      "bottomRightY": 64,
+      "content": "130",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999595896822684,
+        "minimumContentConfidenceScore": 0.9999595896822684,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 621,
+      "topLeftY": 40,
+      "bottomRightX": 723,
+      "bottomRightY": 62,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997237337945517,
+        "minimumContentConfidenceScore": 0.997237337945517,
+        "blockTypeConfidenceScore": 0.9999994498037452
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 175,
+      "topLeftY": 86,
+      "bottomRightX": 256,
+      "bottomRightY": 107,
+      "content": "# राजयक्ष्मा उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9347895131764478,
+        "minimumContentConfidenceScore": 0.8999307701893087,
+        "blockTypeConfidenceScore": 0.995313301608717
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 109,
+      "bottomRightX": 289,
+      "bottomRightY": 136,
+      "content": "निःसृत्य राजयक्ष्मापि ब्रह्माणञ्च जगत्पतिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9411217773676122,
+        "minimumContentConfidenceScore": 0.7982966714923307,
+        "blockTypeConfidenceScore": 0.9992973975842939
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 137,
+      "bottomRightX": 333,
+      "bottomRightY": 163,
+      "content": "प्रणम्याह किं करिष्ये क्व गच्छामित्युवाच तम् ॥ ३४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8693862875035628,
+        "minimumContentConfidenceScore": 0.514794913990735,
+        "blockTypeConfidenceScore": 0.9999744898630243
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 164,
+      "bottomRightX": 286,
+      "bottomRightY": 189,
+      "content": "स्थानं पत्नीञ्च लोकेश कृत्य मम सनातनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8607166234815856,
+        "minimumContentConfidenceScore": 0.6169517518666873,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 189,
+      "bottomRightX": 301,
+      "bottomRightY": 213,
+      "content": "निदेशयानुरूपं मे स्रष्टा त्वं जगतां यतः ॥ ३५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9638444835440774,
+        "minimumContentConfidenceScore": 0.769483854897971,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 214,
+      "bottomRightX": 161,
+      "bottomRightY": 234,
+      "content": "Rājayakṣmā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9736879875073706,
+        "minimumContentConfidenceScore": 0.9462322316759317,
+        "blockTypeConfidenceScore": 0.8663718314954783
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 236,
+      "bottomRightX": 368,
+      "bottomRightY": 366,
+      "content": "Rājayakṣmā, after it came out from his body saluted Brahmā, the Lord of the world and thus spoke : \"Where shall I go now ? What shall I do ? You are the Creator of the world, therefore, please direct me as to where shall I reside, who shall be my wife, and what shall be my perpetual duty befitting to me ?\" 34-36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9834432720691602,
+        "minimumContentConfidenceScore": 0.5925751133966549,
+        "blockTypeConfidenceScore": 0.9999787811971367
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 182,
+      "topLeftY": 370,
+      "bottomRightX": 256,
+      "bottomRightY": 393,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995807975546804,
+        "minimumContentConfidenceScore": 0.9988768515878744,
+        "blockTypeConfidenceScore": 0.9998128764311587
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 395,
+      "bottomRightX": 283,
+      "bottomRightY": 422,
+      "content": "ततो ब्रह्मापि तं पुष्टं निरीक्ष्येन्द्रं शरीरगः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9358020617406365,
+        "minimumContentConfidenceScore": 0.7840440351766026,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 423,
+      "bottomRightX": 330,
+      "bottomRightY": 449,
+      "content": "अमृतैस्तेनातियुक्तैः क्षीणञ्चापि निशापतिम् ॥ ३६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9633693617022723,
+        "minimumContentConfidenceScore": 0.8813348771911176,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 449,
+      "bottomRightX": 310,
+      "bottomRightY": 476,
+      "content": "दोषिः स्वयं त्वं गृहीत्वा गिरौ निष्पीड्य वै मुहुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9096216379428245,
+        "minimumContentConfidenceScore": 0.7225716462131977,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 476,
+      "bottomRightX": 303,
+      "bottomRightY": 501,
+      "content": "अमृतं गालयामासं शरीराद्राजयक्ष्मणः ॥ ३७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.973505021591209,
+        "minimumContentConfidenceScore": 0.8926271788315145,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 505,
+      "bottomRightX": 164,
+      "bottomRightY": 525,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9587664806763682,
+        "minimumContentConfidenceScore": 0.8775778184574784,
+        "blockTypeConfidenceScore": 0.9978009053781576
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 526,
+      "bottomRightX": 374,
+      "bottomRightY": 655,
+      "content": "Then Brahmā observed Rājayakṣmā healthy and fat because of his excessive drinking of the nectar from Candra's body, and the Lord of the night famished, therefore, he caught Rājayakṣmā by both his hands and distilled the nectar from his body by thrashing him on that mountain, again and again 36-37",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997770620697972,
+        "minimumContentConfidenceScore": 0.9976389257686992,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 657,
+      "bottomRightX": 283,
+      "bottomRightY": 683,
+      "content": "अमृतानि च यान्याशु गलितानि तदा जले ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910566790659079,
+        "minimumContentConfidenceScore": 0.9556008848610349,
+        "blockTypeConfidenceScore": 0.9999855758836753
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 683,
+      "bottomRightX": 318,
+      "bottomRightY": 709,
+      "content": "क्षीरोदस्य स चिक्षेप मध्ये रहसि लोकभूत ॥ ३८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.920559539106825,
+        "minimumContentConfidenceScore": 0.7020444157299731,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 711,
+      "bottomRightX": 374,
+      "bottomRightY": 800,
+      "content": "Then the protector of the world (Brahmā) threw away the nectar, which was caused to be dropped (from the body of Rājayakṣmā) into the midst of water of Kṣiroda sea secretly. 38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994473361806079,
+        "minimumContentConfidenceScore": 0.9890891353302135,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 802,
+      "bottomRightX": 309,
+      "bottomRightY": 828,
+      "content": "तस्मादस्यामृतादिन्दोः कलाः क्षीणास्तु याः पुरा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9861249552294097,
+        "minimumContentConfidenceScore": 0.9505199849750146,
+        "blockTypeConfidenceScore": 0.9999742514560126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 829,
+      "bottomRightX": 325,
+      "bottomRightY": 856,
+      "content": "तासां जग्राह लवशश्चूर्णान् क्षीरोदसागरात् ॥ ३९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9428999394298909,
+        "minimumContentConfidenceScore": 0.7006264998639932,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 878,
+      "bottomRightX": 116,
+      "bottomRightY": 901,
+      "content": "1. ह् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.889103128605112,
+        "minimumContentConfidenceScore": 0.6830936229145331,
+        "blockTypeConfidenceScore": 0.9621957198899889
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 905,
+      "bottomRightX": 127,
+      "bottomRightY": 929,
+      "content": "2. धुक्तैः M",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8851151397131259,
+        "minimumContentConfidenceScore": 0.6561302747364706,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 934,
+      "bottomRightX": 147,
+      "bottomRightY": 954,
+      "content": "3. कामयामास M",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8609110728356376,
+        "minimumContentConfidenceScore": 0.5872444759558438,
+        "blockTypeConfidenceScore": 0.9998637623473573
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 83,
+      "bottomRightX": 717,
+      "bottomRightY": 150,
+      "content": "Thereafter, he picked up the dusts of the nectar from Kṣiroda sea, in fact, these were nothing but the nectar digits of Candra, waned earlier. 39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996005275107139,
+        "minimumContentConfidenceScore": 0.993116785539023,
+        "blockTypeConfidenceScore": 0.9997948828941432
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 154,
+      "bottomRightX": 604,
+      "bottomRightY": 177,
+      "content": "कलामात्रावशेषस्य संसर्गाद्राजयक्ष्मणः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.924646117249118,
+        "minimumContentConfidenceScore": 0.791281814127506,
+        "blockTypeConfidenceScore": 0.9989245786363531
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 179,
+      "bottomRightX": 666,
+      "bottomRightY": 204,
+      "content": "क्षीणाः कलाः पंचदश याः पूर्वममृतात्मिकाः ॥ ४० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9821775377666743,
+        "minimumContentConfidenceScore": 0.8801127827574795,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 205,
+      "bottomRightX": 624,
+      "bottomRightY": 230,
+      "content": "ता राजयक्ष्मगर्भस्थाश्चूर्णभूतास्तु पीडया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9529296508677115,
+        "minimumContentConfidenceScore": 0.8290515905114466,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 230,
+      "bottomRightX": 688,
+      "bottomRightY": 255,
+      "content": "तेजोज्योत्स्ना सुधाभिस्तु निबद्धं यत् कलापतेः ॥ ४१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9502354061920333,
+        "minimumContentConfidenceScore": 0.7883231285712735,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 256,
+      "bottomRightX": 663,
+      "bottomRightY": 281,
+      "content": "शरीरं तत् त्रिधा भूतं गर्भस्थं राजयक्ष्मणः ॥ ४२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9880824349912903,
+        "minimumContentConfidenceScore": 0.9239956777681941,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 291,
+      "bottomRightX": 722,
+      "bottomRightY": 450,
+      "content": "Candra having been suffered from Rājayakṣmā reduced to one digit, all the other fifteen digits of nectar being sucked up had gone into the stomach of Rājayakṣmā; due to the thrashing now they came out (from his stomach) in the form of powder. The body of Candra made of three elements light, splendour and nectar, resided in the womb of Rājayakṣmā. 40-42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996311199197019,
+        "minimumContentConfidenceScore": 0.9833050002706218,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 458,
+      "bottomRightX": 668,
+      "bottomRightY": 487,
+      "content": "ज्योतिश्चूर्णमभूत ज्योत्स्ना लीना राजादियक्ष्मणि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9334575061229534,
+        "minimumContentConfidenceScore": 0.8622141652981641,
+        "blockTypeConfidenceScore": 0.9999855758836753
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 488,
+      "bottomRightX": 681,
+      "bottomRightY": 515,
+      "content": "द्रवीभूताः सुधाः सर्वाः गर्भं रोगस्य च स्थिताः ॥ ४३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.95699979088976,
+        "minimumContentConfidenceScore": 0.7956265085217048,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 519,
+      "bottomRightX": 723,
+      "bottomRightY": 587,
+      "content": "The light turned into dust, the splendour merged into the body of Rājayakṣmā and the nectar melted and remained in the womb of the disease. 43",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999720528462662,
+        "minimumContentConfidenceScore": 0.9997183758054351,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 592,
+      "bottomRightX": 642,
+      "bottomRightY": 618,
+      "content": "यदा निर्गालयामास सुधां ब्रह्मा यक्ष्मान्तरात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9790747930851861,
+        "minimumContentConfidenceScore": 0.9356814913892135,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 618,
+      "bottomRightX": 694,
+      "bottomRightY": 646,
+      "content": "तदा ज्योत्स्नासुधाज्योतिः सर्वं तस्माद्वहिर्गतम् ॥ ४४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9271609521524429,
+        "minimumContentConfidenceScore": 0.746435957653062,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 651,
+      "bottomRightX": 723,
+      "bottomRightY": 723,
+      "content": "When Brahmā filtered the nectar from the body of Rājayakṣmā then all the three, light, splendour and nectar came out 44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997572779585139,
+        "minimumContentConfidenceScore": 0.9953454151885255,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 732,
+      "bottomRightX": 633,
+      "bottomRightY": 760,
+      "content": "क्षीरोदसागरे क्षिप्तं तत् सर्वं विधिना तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995247518886612,
+        "minimumContentConfidenceScore": 0.9880627426074087,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 761,
+      "bottomRightX": 679,
+      "bottomRightY": 789,
+      "content": "देवान् गिरौ परित्यज्य स्वयं गत्वा द्रुतं ततः ॥ ४५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99611197729385,
+        "minimumContentConfidenceScore": 0.9796920817626206,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 797,
+      "bottomRightX": 725,
+      "bottomRightY": 868,
+      "content": "Then the Creator threw all of them into the sea of Kṣiroda and departed away quickly, leaving the gods on the mountain 45",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999227790539994,
+        "minimumContentConfidenceScore": 0.9987742330243249,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 900,
+      "bottomRightX": 499,
+      "bottomRightY": 923,
+      "content": "1. रजो ज्योत्स्ना M",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9784431754497971,
+        "minimumContentConfidenceScore": 0.9141607650705774,
+        "blockTypeConfidenceScore": 0.9996952747345099
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 926,
+      "bottomRightX": 506,
+      "bottomRightY": 951,
+      "content": "2. क्षीणश्चूर्णमभूत M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9929069307787773,
+        "minimumContentConfidenceScore": 0.9892756932404194,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "references"
+    }
+  ]
+}

@@ -1,0 +1,548 @@
+{
+  "index": 64,
+  "dimensions": {
+    "dpi": 127,
+    "height": 1021,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9568475781382325,
+    "minimumPageConfidenceScore": 0.24668047043968971
+  },
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 33,
+      "bottomRightX": 193,
+      "bottomRightY": 57,
+      "content": "Chapter Sixty Eight",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998887620412145,
+        "minimumContentConfidenceScore": 0.999742335924553,
+        "blockTypeConfidenceScore": 0.9926219034999082
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 687,
+      "topLeftY": 45,
+      "bottomRightX": 718,
+      "bottomRightY": 64,
+      "content": "519",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996297538640136,
+        "minimumContentConfidenceScore": 0.9996297538640136,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 82,
+      "bottomRightX": 324,
+      "bottomRightY": 113,
+      "content": "शम्बरो रोहितो रामो न्यङ्कुरङ्गश्शा रुः ॥१७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7699847929409255,
+        "minimumContentConfidenceScore": 0.43861334607780783,
+        "blockTypeConfidenceScore": 0.9994931407013622
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 113,
+      "bottomRightX": 297,
+      "bottomRightY": 144,
+      "content": "एणश्च हरिणश्चेति मृगा नवविधा मताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8950489976724298,
+        "minimumContentConfidenceScore": 0.8174473879490612,
+        "blockTypeConfidenceScore": 0.9999823573372132
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 144,
+      "bottomRightX": 320,
+      "bottomRightY": 173,
+      "content": "हरिणश्चापि विवेयो पञ्चभेदोऽत्र भैरव ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.803100673247774,
+        "minimumContentConfidenceScore": 0.30162952786231134,
+        "blockTypeConfidenceScore": 0.9999547025218425
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 175,
+      "bottomRightX": 369,
+      "bottomRightY": 247,
+      "content": "*Sambara, rohita, ranku, nyanku, ranku, ena and harina*—these are nine kinds of deer. O Bhairava! *harina* itself is again of five kinds. 17a-18.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9792029866937727,
+        "minimumContentConfidenceScore": 0.7668424873378922,
+        "blockTypeConfidenceScore": 0.9649611530745319
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 247,
+      "bottomRightX": 298,
+      "bottomRightY": 276,
+      "content": "ऋष्यः खड्गो रुरुश्चैव पुपतश्च मृगस्तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8593209240710811,
+        "minimumContentConfidenceScore": 0.6753671649882381,
+        "blockTypeConfidenceScore": 0.999511599754084
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 276,
+      "bottomRightX": 325,
+      "bottomRightY": 306,
+      "content": "एते बलिप्रदानेषु चर्मदानेषु कोतिताः ॥१९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9170714289414749,
+        "minimumContentConfidenceScore": 0.7286339556801209,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 307,
+      "bottomRightX": 369,
+      "bottomRightY": 379,
+      "content": "These are *rsya, khadga, ruru, pṛṣat, and mrga*—these five kinds of *harina* are highly recommended for offering as sacrifice and for the hide for the seat. 19.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9754904021493876,
+        "minimumContentConfidenceScore": 0.7038879561844639,
+        "blockTypeConfidenceScore": 0.9999597088831099
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 379,
+      "bottomRightX": 299,
+      "bottomRightY": 410,
+      "content": "सर्वेषां तेजसानां च आसनं श्रेष्ठमुच्यते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9743079494719978,
+        "minimumContentConfidenceScore": 0.9577164739452229,
+        "blockTypeConfidenceScore": 0.9998390933571737
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 410,
+      "bottomRightX": 327,
+      "bottomRightY": 437,
+      "content": "आयसं वर्जयित्वा तु कांस्यं सीसकमेव वा ॥२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9092035726185621,
+        "minimumContentConfidenceScore": 0.7142694215319207,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 437,
+      "bottomRightX": 370,
+      "bottomRightY": 488,
+      "content": "Except the seat made of iron, brass, and lead all other metallic seats are highly recommended. 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989828210294751,
+        "minimumContentConfidenceScore": 0.9872494228981581,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 488,
+      "bottomRightX": 299,
+      "bottomRightY": 515,
+      "content": "शिलामयं मणिमयं तथा रत्नमयं मतम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9353891590631609,
+        "minimumContentConfidenceScore": 0.7465327578004177,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 515,
+      "bottomRightX": 330,
+      "bottomRightY": 544,
+      "content": "आसन देवताभ्यस्तु भुवत्यैर्मुक्त्यै समुत्सृजेत् ॥२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8683602752087476,
+        "minimumContentConfidenceScore": 0.6487812553462551,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 544,
+      "bottomRightX": 372,
+      "bottomRightY": 614,
+      "content": "Seats made of stone, of gems, and precious stones may be offered to the deities for enjoyment in this world and for liberation after death. 21",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998527756248738,
+        "minimumContentConfidenceScore": 0.9986083826926666,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 622,
+      "bottomRightX": 298,
+      "bottomRightY": 652,
+      "content": "अत्रैव साधकानां च आसनं शृणु भैरव।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9823454725880776,
+        "minimumContentConfidenceScore": 0.9090873495058367,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 652,
+      "bottomRightX": 325,
+      "bottomRightY": 682,
+      "content": "यत्रासीनः पूजयस्तु सर्वसिद्धिमवाप्नुयात् ॥२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9664886935081798,
+        "minimumContentConfidenceScore": 0.892666671736189,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 684,
+      "bottomRightX": 374,
+      "bottomRightY": 776,
+      "content": "O Bhairava! in this context listen to the description of seats suitable for the adepts. The seat sitting on which an adept may achieve all round success on worshipping the deities. 22.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999152449831702,
+        "minimumContentConfidenceScore": 0.9911042199285387,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 785,
+      "bottomRightX": 303,
+      "bottomRightY": 815,
+      "content": "ऐन्धनं चामैणं वास्त्रं तैजसं च चतुष्टयम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9126757639367704,
+        "minimumContentConfidenceScore": 0.7409621656057046,
+        "blockTypeConfidenceScore": 0.99998354938796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 815,
+      "bottomRightX": 331,
+      "bottomRightY": 843,
+      "content": "आसनं साधकानां च सततं परिकीर्तितम् ॥२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9792906173275712,
+        "minimumContentConfidenceScore": 0.8967836304163873,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 845,
+      "bottomRightX": 376,
+      "bottomRightY": 915,
+      "content": "The wooden seat, the hide seat, the cloth seat and the metallic seat—these four kinds of seats are everywhere recommended for adepts. 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996729703489795,
+        "minimumContentConfidenceScore": 0.9955438756809526,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 932,
+      "bottomRightX": 110,
+      "bottomRightY": 954,
+      "content": "1. यश्च V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7608723767519705,
+        "minimumContentConfidenceScore": 0.5047718852096723,
+        "blockTypeConfidenceScore": 0.737783004530959
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 92,
+      "bottomRightX": 644,
+      "bottomRightY": 120,
+      "content": "तत् सर्वमासनं शस्तं पूजाकर्मणि साधके।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9360822383453588,
+        "minimumContentConfidenceScore": 0.8605249226229876,
+        "blockTypeConfidenceScore": 0.9994412208366265
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 120,
+      "bottomRightX": 674,
+      "bottomRightY": 144,
+      "content": "न यथेष्टासनो भूयात् पूजाकर्मणि साधकः ॥२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937133235954586,
+        "minimumContentConfidenceScore": 0.9811198312416587,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 146,
+      "bottomRightX": 720,
+      "bottomRightY": 191,
+      "content": "While an adept worships deities all these seats are praised as good; an adept must not choose a seat at his will, 24.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972182653246848,
+        "minimumContentConfidenceScore": 0.948891737826928,
+        "blockTypeConfidenceScore": 0.9999115545331495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 191,
+      "bottomRightX": 646,
+      "bottomRightY": 218,
+      "content": "काष्ठादिकासनं कुर्यात् सितमेव सदा बुधः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9455957197015332,
+        "minimumContentConfidenceScore": 0.830757222461981,
+        "blockTypeConfidenceScore": 0.9999734170346474
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 218,
+      "bottomRightX": 674,
+      "bottomRightY": 245,
+      "content": "चतुर्विंशत्यङ्गुलेन दोषं काष्ठासनं मतम् ॥२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.87212481256653,
+        "minimumContentConfidenceScore": 0.5209132205000178,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 245,
+      "bottomRightX": 646,
+      "bottomRightY": 273,
+      "content": "पोडशाङ्गुलविस्तीर्णमुच्छ्रायं चतुरङ्गुनम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.942617713772946,
+        "minimumContentConfidenceScore": 0.9415581688091486,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 273,
+      "bottomRightX": 695,
+      "bottomRightY": 300,
+      "content": "पडङ्गुलं वा कुर्यात् तु नोच्छ्रितञ्चात आचरेत् ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9593152257414607,
+        "minimumContentConfidenceScore": 0.7864653160682953,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 306,
+      "bottomRightX": 720,
+      "bottomRightY": 398,
+      "content": "A wise man should always paint wooden and other seats white. The wooden seat should be twenty four *aṅgulas* in length, it should be sixteen *aṅgulas* in breadth and four or six *aṅgulas* in height; it must not be higher than this. 25-26",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985511918704617,
+        "minimumContentConfidenceScore": 0.9657116295353314,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 398,
+      "bottomRightX": 646,
+      "bottomRightY": 424,
+      "content": "पूर्वोक्तं वर्जयेद् वर्ज्यमासनं पूजनेष्वपि।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.970213842136684,
+        "minimumContentConfidenceScore": 0.9450430480850368,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 424,
+      "bottomRightX": 684,
+      "bottomRightY": 452,
+      "content": "वस्त्रं द्विहस्तान्नो दीर्घं साध्वहस्तान् विस्तृतम् ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9093397596910413,
+        "minimumContentConfidenceScore": 0.5908310285527739,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 452,
+      "bottomRightX": 657,
+      "bottomRightY": 478,
+      "content": "न त्र्यङ्गुलात् तयोच्छ्रायं पूजाकर्मणि संश्रयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8744762143017095,
+        "minimumContentConfidenceScore": 0.6717018732078498,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 478,
+      "bottomRightX": 691,
+      "bottomRightY": 506,
+      "content": "यथेष्टं चामैणं कुर्यात् पूर्वोक्तं सिद्धिदायकम् ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912276974230084,
+        "minimumContentConfidenceScore": 0.9540251566956847,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 506,
+      "bottomRightX": 649,
+      "bottomRightY": 533,
+      "content": "पडङ्गुलाधिकं कुर्यान्नोच्छ्रितं च कदाचन।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9926321165216031,
+        "minimumContentConfidenceScore": 0.9870287270630194,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 539,
+      "bottomRightX": 723,
+      "bottomRightY": 718,
+      "content": "The seats which have been excluded earlier are to be avoided in worshipping deities. A cloth seat must not be more than two *hasta* in length, and one half *hasta* in breadth, and more than three *aṅgulas* in height in respect of performance of worship. The hide seat may be made of any length and breadth but it, on no account be made more than six *aṅgulas* in height; this causes achieving success. 26-29a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973544937524316,
+        "minimumContentConfidenceScore": 0.8337421623908182,
+        "blockTypeConfidenceScore": 0.9999896288992495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 718,
+      "bottomRightX": 680,
+      "bottomRightY": 747,
+      "content": "काम्बलं चामैणं शैलं महाभायाप्रपूजने ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9191869012417865,
+        "minimumContentConfidenceScore": 0.714242393017829,
+        "blockTypeConfidenceScore": 0.9999855758836753
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 747,
+      "bottomRightX": 651,
+      "bottomRightY": 775,
+      "content": "प्रशस्तमासनं प्रोक्तं कामाख्यायास्तथैव च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9626631327206475,
+        "minimumContentConfidenceScore": 0.8766556996959707,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 776,
+      "bottomRightX": 726,
+      "bottomRightY": 869,
+      "content": "The seat made of *kambala* i.e. a woolen seat, a hide seat, and the stone seat—these are the highly praised seats to be used in worshipping the goddess Mahāmāyā, so also in the worship of the goddess Kāmākhyā. 29b-30a.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9845489925662477,
+        "minimumContentConfidenceScore": 0.6728594271857224,
+        "blockTypeConfidenceScore": 0.9999529145487657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 890,
+      "bottomRightX": 718,
+      "bottomRightY": 916,
+      "content": "1. पूर्वोक्तं यद् देवेभ्य आसनं परिकीर्तितम्—द्रव्यधिकः पाण्डुलिप्याम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9369549414546556,
+        "minimumContentConfidenceScore": 0.8121465642019614,
+        "blockTypeConfidenceScore": 0.8339813111611437
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 916,
+      "bottomRightX": 487,
+      "bottomRightY": 940,
+      "content": "2. द्रव्यङ्गुलात् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9757931812291267,
+        "minimumContentConfidenceScore": 0.9280536652407491,
+        "blockTypeConfidenceScore": 0.9999637441171952
+      },
+      "type": "footer"
+    }
+  ]
+}

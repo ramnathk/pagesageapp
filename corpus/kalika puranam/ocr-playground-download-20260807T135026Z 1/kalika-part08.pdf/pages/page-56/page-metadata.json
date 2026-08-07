@@ -1,0 +1,496 @@
+{
+  "index": 55,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1018,
+    "width": 775
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9605023488883337,
+    "minimumPageConfidenceScore": 0.19959606836949867
+  },
+  "blocks": [
+    {
+      "topLeftX": 53,
+      "topLeftY": 45,
+      "bottomRightX": 85,
+      "bottomRightY": 64,
+      "content": "600",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994176443029481,
+        "minimumContentConfidenceScore": 0.9994176443029481,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 635,
+      "topLeftY": 42,
+      "bottomRightX": 735,
+      "bottomRightY": 66,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919003058509293,
+        "minimumContentConfidenceScore": 0.9919003058509293,
+        "blockTypeConfidenceScore": 0.9999822841633615
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 89,
+      "bottomRightX": 329,
+      "bottomRightY": 119,
+      "content": "ततोऽभ्यकसमः प्रोक्तः कमलाकरभोगधृक्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8635703202378284,
+        "minimumContentConfidenceScore": 0.6711222932622237,
+        "blockTypeConfidenceScore": 0.9965331759614018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 118,
+      "bottomRightX": 356,
+      "bottomRightY": 145,
+      "content": "यत्रास्ति शम्भुः केदारः स गिरिर्मदनाह्नयः ॥८७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9481436390366947,
+        "minimumContentConfidenceScore": 0.786773698798608,
+        "blockTypeConfidenceScore": 0.9996386880319736
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 145,
+      "bottomRightX": 386,
+      "bottomRightY": 320,
+      "content": "There, on that very slab, resides Śāṅkara known by the name Gokarṇa. Śambhu in the past killed (the demon) Gokarṇa, the friend of Andhaka. In the south-east direction from Gokarṇa, at the end (of the hill) there resides Śambhu, called Kedāra. Śambhu also resides there in the form of Kamalākara, equal to the friend of Andhaka (?). The mountain where Śambhu resides in (different forms) is called Madana. 85b-87",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940388293323736,
+        "minimumContentConfidenceScore": 0.9040708370633831,
+        "blockTypeConfidenceScore": 0.9994931407013622
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 320,
+      "bottomRightX": 329,
+      "bottomRightY": 346,
+      "content": "तत्रैव कमलः प्रोक्तः स महात्मालयप्रदः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812328850080044,
+        "minimumContentConfidenceScore": 0.9297886266834137,
+        "blockTypeConfidenceScore": 0.9998804473745557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 346,
+      "bottomRightX": 354,
+      "bottomRightY": 373,
+      "content": "स्नात्वाऽपुनर्भवचले दृष्ट्वा गोकर्णयोगिनो ॥८८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9415477616527705,
+        "minimumContentConfidenceScore": 0.8579506165955393,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 373,
+      "bottomRightX": 329,
+      "bottomRightY": 401,
+      "content": "केदारकमलो दृष्ट्वा मुक्तिर्माघवदर्शने।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9473507296888236,
+        "minimumContentConfidenceScore": 0.8731771115590625,
+        "blockTypeConfidenceScore": 0.9999893904859
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 401,
+      "bottomRightX": 355,
+      "bottomRightY": 429,
+      "content": "दृष्ट्वा तु माधवं देवं ततः कामं विलोकयेत् ॥८९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9717653657037991,
+        "minimumContentConfidenceScore": 0.7877528619805745,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 429,
+      "bottomRightX": 385,
+      "bottomRightY": 539,
+      "content": "On that hill the great souled Kamala, who provides salvation resides. If a person takes a bath in the water of Apunarbhava and looks at Gokarṇa, Yogī, Kedāra, Kamal and Mādhva (Hayagriva) he obtains liberation. After having a *durāṇa* of Mādhava one should look at Kāma. 88-89",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9779042524485451,
+        "minimumContentConfidenceScore": 0.6710197234416477,
+        "blockTypeConfidenceScore": 0.9999623312833917
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 543,
+      "bottomRightX": 326,
+      "bottomRightY": 571,
+      "content": "कामं विलोक्य तत्रस्यो निरीक्षेदपुनर्भवम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.979295480541124,
+        "minimumContentConfidenceScore": 0.9518061883580438,
+        "blockTypeConfidenceScore": 0.9999624504845601
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 571,
+      "bottomRightX": 353,
+      "bottomRightY": 597,
+      "content": "एवं कृत्वा पीठयात्रामनेन क्रमयोगतः ॥९०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9537633266238761,
+        "minimumContentConfidenceScore": 0.8124479005143574,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 597,
+      "bottomRightX": 326,
+      "bottomRightY": 625,
+      "content": "सप्तपूर्वान् सप्त परानात्मानं दश पञ्च च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705977246092224,
+        "minimumContentConfidenceScore": 0.9376748940149363,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 625,
+      "bottomRightX": 353,
+      "bottomRightY": 652,
+      "content": "पितृनुदधृत्य त्रिदिवं नयेत् स पुरुषोत्तमः ॥९१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.958450491736834,
+        "minimumContentConfidenceScore": 0.8082005503036481,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 656,
+      "bottomRightX": 383,
+      "bottomRightY": 790,
+      "content": "After seeing Kāma (on the hill) one should have a glance of Apunarbhava kuṇḍa from there. If a person follows this procedure, in his sojourn of *pīṭha*, that excellent man raises the past seven generations, the future seven generations and including himself total fifteen generations (from the hell) and causes them to reach the heaven. 90-91",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996861214321932,
+        "minimumContentConfidenceScore": 0.9197805355286857,
+        "blockTypeConfidenceScore": 0.9999829533624089
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 790,
+      "bottomRightX": 326,
+      "bottomRightY": 817,
+      "content": "विष्णुस्थानसमुद्भूता पुनर्भवहरीश्वर।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8897626359624866,
+        "minimumContentConfidenceScore": 0.8879058549040599,
+        "blockTypeConfidenceScore": 0.9998886709202175
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 817,
+      "bottomRightX": 353,
+      "bottomRightY": 844,
+      "content": "पापं हर स्वर्गहेतोजितसङ्गमहोदधे ॥९२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9707476625291993,
+        "minimumContentConfidenceScore": 0.8987381956473769,
+        "blockTypeConfidenceScore": 0.9999907017622996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 844,
+      "bottomRightX": 385,
+      "bottomRightY": 934,
+      "content": "\"O great lake Apunarbhava I you have emerged from the bath of Viṣṇu, and you are in the form of Hari (Viṣṇu) and Iśvara (Śambhu); you have conquered all attachment, wipe out my sins—so that I may reach heaven.\" 92",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9753343751327556,
+        "minimumContentConfidenceScore": 0.35663715844340815,
+        "blockTypeConfidenceScore": 0.998007698513237
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 87,
+      "bottomRightX": 676,
+      "bottomRightY": 116,
+      "content": "अनेनैव तु मन्त्रेण स्नायाद् वीरोऽपुनर्भवे।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9476405121844454,
+        "minimumContentConfidenceScore": 0.8134775137651378,
+        "blockTypeConfidenceScore": 0.9998803281940752
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 116,
+      "bottomRightX": 704,
+      "bottomRightY": 143,
+      "content": "हयग्रीवस्य तन्त्रं तु पुरेव प्रतिपादितम् ॥९३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9487359583107905,
+        "minimumContentConfidenceScore": 0.75592010631358,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 143,
+      "bottomRightX": 735,
+      "bottomRightY": 210,
+      "content": "An adept should take his bath by uttering this *mantra*; the *tantra* for worshipping Hayagriva has already been stated. 93",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964794230147247,
+        "minimumContentConfidenceScore": 0.966145714288474,
+        "blockTypeConfidenceScore": 0.9990418801634586
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 210,
+      "bottomRightX": 679,
+      "bottomRightY": 236,
+      "content": "रूपं भृगु महाराज चिन्तयेत् तस्य यादृशम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9117852796186026,
+        "minimumContentConfidenceScore": 0.5098218909678869,
+        "blockTypeConfidenceScore": 0.9999819997211749
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 236,
+      "bottomRightX": 707,
+      "bottomRightY": 263,
+      "content": "कर्पूरकुन्दधवलः सितपद्योपरिस्थितः ॥९४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9384516099111244,
+        "minimumContentConfidenceScore": 0.8775848285580461,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 263,
+      "bottomRightX": 676,
+      "bottomRightY": 289,
+      "content": "चतुर्भुजः कुण्डलादिनानालङ्कारभूषितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9545160448958754,
+        "minimumContentConfidenceScore": 0.9147205220749428,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 289,
+      "bottomRightX": 707,
+      "bottomRightY": 316,
+      "content": "वरदाभयहस्तस्तु वामहस्तद्वयेन तु ॥९५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9728599621228914,
+        "minimumContentConfidenceScore": 0.9160378216706503,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 316,
+      "bottomRightX": 679,
+      "bottomRightY": 342,
+      "content": "पुस्तकं सितपद्यं च धत्ते हस्तद्वयेऽपरे।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9597014608779407,
+        "minimumContentConfidenceScore": 0.8656029024861507,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 342,
+      "bottomRightX": 709,
+      "bottomRightY": 369,
+      "content": "श्रीवत्सकौस्तुभोरस्कः क्वचिच्च गरुडासनः ॥९६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9137022054382866,
+        "minimumContentConfidenceScore": 0.8179168467493968,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 369,
+      "bottomRightX": 739,
+      "bottomRightY": 441,
+      "content": "O king! listen to the description as to what his (Hayagriva) shape is; on that shape he is to be meditated upon.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961242379028346,
+        "minimumContentConfidenceScore": 0.9222691916908603,
+        "blockTypeConfidenceScore": 0.9988069479828342
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 441,
+      "bottomRightX": 742,
+      "bottomRightY": 625,
+      "content": "Hayagriva is as white as the camphor and kuṇḍa flower, seated on a white lotus, he is bedecked with earrings and all kinds of ornaments, he has four arms, his two left hands are in the posture of granting boons and providing safety; in one of his right hands he holds a white lotus, in the other hand a book; he has a hairy hole in his chest (*trivatsa*) and the gem *Kaustubha* brightens it; Hayagriva also sometimes (seen as being) on the mount Garuḍa. 94-96",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980095443357222,
+        "minimumContentConfidenceScore": 0.926668838918841,
+        "blockTypeConfidenceScore": 0.9999806884689187
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 625,
+      "bottomRightX": 687,
+      "bottomRightY": 651,
+      "content": "सर्वे उत्तरतन्त्रोक्तः क्रमो ग्राह्यः प्रपूजने।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9500846850130392,
+        "minimumContentConfidenceScore": 0.8320714430989761,
+        "blockTypeConfidenceScore": 0.9999735362389561
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 651,
+      "bottomRightX": 714,
+      "bottomRightY": 678,
+      "content": "विध्वक्सेनो ह्यारस्तु निर्मल्यधृग्विसर्जने ॥९७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8664356369805143,
+        "minimumContentConfidenceScore": 0.7829772456141971,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 678,
+      "bottomRightX": 744,
+      "bottomRightY": 772,
+      "content": "All ritual produses as have been prescribed in the *Uttaratantra* are to be adopted for worshipping Hayagriva. Viṣvakṣena is the holder of refuses of flowers (nirmālyadhārī) of Hayagriva in the dismissal ritual. 97",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847854333812465,
+        "minimumContentConfidenceScore": 0.8010591280705679,
+        "blockTypeConfidenceScore": 0.9999865295319578
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 772,
+      "bottomRightX": 689,
+      "bottomRightY": 799,
+      "content": "शिलारूपप्रतिच्छन्नः सदास्ते गरुडध्वजः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9848970684439619,
+        "minimumContentConfidenceScore": 0.9662128988040465,
+        "blockTypeConfidenceScore": 0.9999731786297104
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 799,
+      "bottomRightX": 718,
+      "bottomRightY": 825,
+      "content": "क्रीडमानोऽयं गन्धर्वैः स्थितो लोकहिताय च ॥९८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9711369664819656,
+        "minimumContentConfidenceScore": 0.8776396834402949,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 825,
+      "bottomRightX": 746,
+      "bottomRightY": 893,
+      "content": "Viṣṇu, for the welfare of people, always resides here incognite in the form of stone and indulges in play with the *gandharvas*. 98",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891663954931995,
+        "minimumContentConfidenceScore": 0.786103209516294,
+        "blockTypeConfidenceScore": 0.9999750858798929
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 893,
+      "bottomRightX": 693,
+      "bottomRightY": 919,
+      "content": "हयग्रीवस्य मन्त्रस्य सिद्धिलक्षद्वयेन तु।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9329723473429918,
+        "minimumContentConfidenceScore": 0.7335605211576275,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 919,
+      "bottomRightX": 720,
+      "bottomRightY": 946,
+      "content": "यावर्कः पायसेराज्यैर्होमं कुर्वन् पुरश्चरेत् ॥९९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9114113343624648,
+        "minimumContentConfidenceScore": 0.8248030360856539,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    }
+  ]
+}

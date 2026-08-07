@@ -1,0 +1,626 @@
+{
+  "index": 72,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9609564111321142,
+    "minimumPageConfidenceScore": 0.19199103851381238
+  },
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 45,
+      "bottomRightX": 71,
+      "bottomRightY": 64,
+      "content": "342",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999595896822684,
+        "minimumContentConfidenceScore": 0.9999595896822684,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 619,
+      "topLeftY": 47,
+      "bottomRightX": 719,
+      "bottomRightY": 71,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968345284156289,
+        "minimumContentConfidenceScore": 0.9968345284156289,
+        "blockTypeConfidenceScore": 0.9999870706419806
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 88,
+      "bottomRightX": 307,
+      "bottomRightY": 115,
+      "content": "ततस्तारावती प्राह तां रूपगुणशालिनीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8478174915839152,
+        "minimumContentConfidenceScore": 0.6077500227674776,
+        "blockTypeConfidenceScore": 0.9989359982757398
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 115,
+      "bottomRightX": 333,
+      "bottomRightY": 141,
+      "content": "चित्राङ्गदां भूपपुत्रीं शस्त्रद्विनयसूनताम् ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8452469262980928,
+        "minimumContentConfidenceScore": 0.5928002110306076,
+        "blockTypeConfidenceScore": 0.9999032114269176
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 142,
+      "bottomRightX": 362,
+      "bottomRightY": 183,
+      "content": "Then Tārāvatī told the truth to Citrāṅgadā, the daughter of the king, endowed with good qualities and beauty. 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.979171251465587,
+        "minimumContentConfidenceScore": 0.7768328082514323,
+        "blockTypeConfidenceScore": 0.9999927282861518
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 184,
+      "bottomRightX": 308,
+      "bottomRightY": 207,
+      "content": "त्वमेव गच्छ भगिनी 'कपोतास्यमनिन्दिते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9434121679011765,
+        "minimumContentConfidenceScore": 0.8721777646244925,
+        "blockTypeConfidenceScore": 0.9999755626925522
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 209,
+      "bottomRightX": 332,
+      "bottomRightY": 235,
+      "content": "मद्भूषणभूययित्वा स्वशरीरं मनस्विनि ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.93600785179334,
+        "minimumContentConfidenceScore": 0.7614186136322175,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 236,
+      "bottomRightX": 359,
+      "bottomRightY": 280,
+      "content": "\"O broadminded one ! O my sister ! you alone should go to the sage Kapota after you get bedecked with my jewellery.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9749573583135431,
+        "minimumContentConfidenceScore": 0.5246459155005846,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 345,
+      "topLeftY": 280,
+      "bottomRightX": 358,
+      "bottomRightY": 295,
+      "content": "33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998582802387399,
+        "minimumContentConfidenceScore": 0.9998582802387399,
+        "blockTypeConfidenceScore": 0.9500750687768967
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 299,
+      "bottomRightX": 311,
+      "bottomRightY": 326,
+      "content": "अन्यां प्रस्थापितां विप्रः सम्वृध्य क्रोधवल्लिना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8862995266090463,
+        "minimumContentConfidenceScore": 0.6880615294002652,
+        "blockTypeConfidenceScore": 0.9999818805158571
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 327,
+      "bottomRightX": 338,
+      "bottomRightY": 352,
+      "content": "धर्मत्यवश्यं सकूलां मां तस्माद् गच्छ सुन्दरि ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8978576051679307,
+        "minimumContentConfidenceScore": 0.484115462046674,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 353,
+      "bottomRightX": 359,
+      "bottomRightY": 438,
+      "content": "Should I send some one else, the vipra (if he knows the fact) shall burn me along with my family by the fire of his anger, therefore, O beautiful one ! I beseech you to meet him. 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973215469101442,
+        "minimumContentConfidenceScore": 0.9280652075862015,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 438,
+      "bottomRightX": 304,
+      "bottomRightY": 466,
+      "content": "त्वं मत्समा सर्वगुणैः सर्वभूषणभूषिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9751748489885145,
+        "minimumContentConfidenceScore": 0.9105470867280704,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 466,
+      "bottomRightX": 329,
+      "bottomRightY": 492,
+      "content": "मुनि सङ्गमयस्वाद्य रक्ष मां सकूलां शुभे ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.969202089869466,
+        "minimumContentConfidenceScore": 0.9180069119941324,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 492,
+      "bottomRightX": 358,
+      "bottomRightY": 556,
+      "content": "O auspicious one ! you are equal to me in virtue, being bedecked with all the ornaments (of mine) to day you must give the sexual pleasure to the sage ; save me and my family.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997910352810184,
+        "minimumContentConfidenceScore": 0.9614429484779942,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 342,
+      "topLeftY": 557,
+      "bottomRightX": 356,
+      "bottomRightY": 574,
+      "content": "35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999941587791524,
+        "minimumContentConfidenceScore": 0.9999941587791524,
+        "blockTypeConfidenceScore": 0.9996844334286352
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 579,
+      "bottomRightX": 301,
+      "bottomRightY": 605,
+      "content": "ततस्तस्या वचः भूत्वा विनयं च सकातरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9518636596800415,
+        "minimumContentConfidenceScore": 0.7717021778409051,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 605,
+      "bottomRightX": 327,
+      "bottomRightY": 632,
+      "content": "तूष्णीं भूत्वा क्षणं तस्यो नातिहृष्टमना इव ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9454876293829467,
+        "minimumContentConfidenceScore": 0.8152182614211377,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 635,
+      "bottomRightX": 355,
+      "bottomRightY": 701,
+      "content": "Having heard her humble words spoken faint-heartedly Citrāṅgadā was not much delighted and remained silent for a moment. 36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994140413732252,
+        "minimumContentConfidenceScore": 0.9938453374723677,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 703,
+      "bottomRightX": 304,
+      "bottomRightY": 730,
+      "content": "जगाद् च महाभागां चित्राङ्गदा ककुत्स्यजाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9385926303421015,
+        "minimumContentConfidenceScore": 0.8282509600856889,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 730,
+      "bottomRightX": 311,
+      "bottomRightY": 754,
+      "content": "करिष्ये वचनं तेऽद्य समये मां स्मरिष्यसि ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9520021867480166,
+        "minimumContentConfidenceScore": 0.7176717926821017,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 755,
+      "bottomRightX": 283,
+      "bottomRightY": 782,
+      "content": "यदये पितरं चेयं भूपं च चन्द्रशेखरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8844269916699409,
+        "minimumContentConfidenceScore": 0.6243367513397121,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 782,
+      "bottomRightX": 336,
+      "bottomRightY": 809,
+      "content": "आस्वासयिष्यति तथा समस्तां च सखीगणान् ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9565915118204424,
+        "minimumContentConfidenceScore": 0.8937835295315685,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 810,
+      "bottomRightX": 353,
+      "bottomRightY": 898,
+      "content": "Then Citrāṅgadā spoke to the esteemed daughter of Kakutstha. \"I shall obey your words today, promise me that you shall console my father, the king Candraśekhara and these host of friends.\" 37-38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996744294241323,
+        "minimumContentConfidenceScore": 0.9360998424023084,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 919,
+      "bottomRightX": 176,
+      "bottomRightY": 943,
+      "content": "1. कापोतास्य V. 2. यदये V,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9396649231641593,
+        "minimumContentConfidenceScore": 0.8091102796779662,
+        "blockTypeConfidenceScore": 0.600200120016426
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 93,
+      "bottomRightX": 665,
+      "bottomRightY": 119,
+      "content": "एवमुक्त्वा भूषणानि तारावत्याः पिधाय सा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9873522920048448,
+        "minimumContentConfidenceScore": 0.9660664153015137,
+        "blockTypeConfidenceScore": 0.9999017811931529
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 119,
+      "bottomRightX": 689,
+      "bottomRightY": 144,
+      "content": "चित्राङ्गदा जगामाशु मुनेः कामोत्सवाय च ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9537024065528773,
+        "minimumContentConfidenceScore": 0.8786666899427352,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 145,
+      "bottomRightX": 717,
+      "bottomRightY": 209,
+      "content": "Citrāṅgadā saying thus and wearing the clothes and the ornaments of Tārāvatī proceeded for giving the joy of sexual intercourse to the sage. 39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995161700934428,
+        "minimumContentConfidenceScore": 0.9943992636911346,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 210,
+      "bottomRightX": 653,
+      "bottomRightY": 234,
+      "content": "तारावती तदा दीन वस्त्रालङ्कारवर्जिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912668699576856,
+        "minimumContentConfidenceScore": 0.9647155129131617,
+        "blockTypeConfidenceScore": 0.9999877215940446
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 235,
+      "bottomRightX": 690,
+      "bottomRightY": 259,
+      "content": "दासीमध्यगता भूत्वा तामेवानुययो प्रियाम् ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9739757954475554,
+        "minimumContentConfidenceScore": 0.8985674529004188,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 261,
+      "bottomRightX": 718,
+      "bottomRightY": 325,
+      "content": "Then the poor Tārāvatī being without her dress and ornaments followed her (Citrāṅgadā) surrounded by the maid servants. 40",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950536233226874,
+        "minimumContentConfidenceScore": 0.9436293342664804,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 327,
+      "bottomRightX": 677,
+      "bottomRightY": 353,
+      "content": "तामायान्तीं ततो दृष्ट्वा 'कपोतः काममोहितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9512218001540454,
+        "minimumContentConfidenceScore": 0.8941029303779439,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 353,
+      "bottomRightX": 677,
+      "bottomRightY": 379,
+      "content": "मुनीनां परजायासु सस्मार सङ्गमं तदा ॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9635388073113401,
+        "minimumContentConfidenceScore": 0.8671736273426447,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 381,
+      "bottomRightX": 719,
+      "bottomRightY": 436,
+      "content": "Kapota having seen her (Citrāṅgadā) approaching him was infatuated by passion, recollected the precedences of the sages having sexual intercourse with the wives of other. 41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916707701474141,
+        "minimumContentConfidenceScore": 0.79172369748259,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 436,
+      "bottomRightX": 650,
+      "bottomRightY": 462,
+      "content": "प्रम्लोचा कामिता पूर्वं वतण्डस्य सुतेन वै ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9869660145477377,
+        "minimumContentConfidenceScore": 0.9769998971569536,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 462,
+      "bottomRightX": 681,
+      "bottomRightY": 485,
+      "content": "यथा वा कामिता पदा भरद्वाजेन धीमता ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9051036254401873,
+        "minimumContentConfidenceScore": 0.4165499475155108,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 486,
+      "bottomRightX": 658,
+      "bottomRightY": 511,
+      "content": "तथाहं कामयिष्यामि साम्प्रतं वरवणिनीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9685743867173283,
+        "minimumContentConfidenceScore": 0.9254386834814669,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 512,
+      "bottomRightX": 704,
+      "bottomRightY": 538,
+      "content": "पश्चात् तपोवलात् तद्वज्जायापापाद् विमोक्षये ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9582271151347218,
+        "minimumContentConfidenceScore": 0.8724732060693065,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 539,
+      "bottomRightX": 719,
+      "bottomRightY": 668,
+      "content": "In the past the son of Vataṇḍa desired Pramlocā for sexual pleasure, so also the wise sage Bharadvāja had Padmā for his enjoyment, the same way I shall now take the sexual pleasure of this woman of bright complexion, and afterwards by the power of my austerity get myself cleansed of the sin of having sexual intercourse with other's woman. 42-43",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964462097326776,
+        "minimumContentConfidenceScore": 0.8672114427719568,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 670,
+      "bottomRightX": 662,
+      "bottomRightY": 696,
+      "content": "इति चिन्तयतस्तस्य तदा चित्राङ्गदा शुभा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978985304078032,
+        "minimumContentConfidenceScore": 0.9937583036191937,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 696,
+      "bottomRightX": 697,
+      "bottomRightY": 722,
+      "content": "समेत्य तं मुनि लज्जायुक्ता 'चैयाह किञ्चन' ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8848372074403619,
+        "minimumContentConfidenceScore": 0.5485113327100875,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 723,
+      "bottomRightX": 719,
+      "bottomRightY": 777,
+      "content": "While the sage Kapota kept on thus pondering (over the matter) the good natured Citrāṅgadā reached him and muttered something in her bashfulness. 44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986432946212643,
+        "minimumContentConfidenceScore": 0.9750635813269898,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 778,
+      "bottomRightX": 664,
+      "bottomRightY": 806,
+      "content": "तामासाद्य महाभागः कपोतो मुनिसत्तमः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.943866877562533,
+        "minimumContentConfidenceScore": 0.7690079444486662,
+        "blockTypeConfidenceScore": 0.9999322937076363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 806,
+      "bottomRightX": 692,
+      "bottomRightY": 832,
+      "content": "भृङ्गारवेषभावाय मदनं मनसास्मरत् ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9430809319004972,
+        "minimumContentConfidenceScore": 0.8439542842526944,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 845,
+      "bottomRightX": 724,
+      "bottomRightY": 871,
+      "content": "1. कापोतः V. 2. लज्जायुक्ता M. 3. चैयायवत् तदा M. नैयाह M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9771592861467,
+        "minimumContentConfidenceScore": 0.7677529691803272,
+        "blockTypeConfidenceScore": 0.999557690840919
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 871,
+      "bottomRightX": 719,
+      "bottomRightY": 912,
+      "content": "4. Lajjāmukta reading means she cast aside her bashfulness.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979441807849524,
+        "minimumContentConfidenceScore": 0.9826477421152434,
+        "blockTypeConfidenceScore": 0.9997399529669438
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 916,
+      "bottomRightX": 480,
+      "bottomRightY": 938,
+      "content": "5. कापोतः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993356317882341,
+        "minimumContentConfidenceScore": 0.9989419297971948,
+        "blockTypeConfidenceScore": 0.9991304098142882
+      },
+      "type": "references"
+    }
+  ]
+}

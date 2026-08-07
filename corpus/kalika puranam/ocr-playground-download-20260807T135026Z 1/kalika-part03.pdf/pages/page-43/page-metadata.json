@@ -1,0 +1,535 @@
+{
+  "index": 42,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 781
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.965216879699426,
+    "minimumPageConfidenceScore": 0.22227777230117787
+  },
+  "blocks": [
+    {
+      "topLeftX": 82,
+      "topLeftY": 42,
+      "bottomRightX": 199,
+      "bottomRightY": 64,
+      "content": "Chapter Twenty",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999989450091479,
+        "minimumContentConfidenceScore": 0.9999879600069962,
+        "blockTypeConfidenceScore": 0.9993057004679725
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 721,
+      "topLeftY": 50,
+      "bottomRightX": 747,
+      "bottomRightY": 67,
+      "content": "125",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999954700677164,
+        "minimumContentConfidenceScore": 0.9999954700677164,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 92,
+      "bottomRightX": 406,
+      "bottomRightY": 160,
+      "content": "However, after marrying them all Candra, due to his amorous attachment, used to stay always with Rohiṇ! and never treated others equally. 141",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9832727063662755,
+        "minimumContentConfidenceScore": 0.7423119901198793,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 166,
+      "bottomRightX": 330,
+      "bottomRightY": 192,
+      "content": "अश्विन्याखास्तु ताः सर्वा दौर्भाग्यज्वरपीडिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8349765513151451,
+        "minimumContentConfidenceScore": 0.6442391216445076,
+        "blockTypeConfidenceScore": 0.9997817754267646
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 193,
+      "bottomRightX": 366,
+      "bottomRightY": 219,
+      "content": "षड्विशतिर्वरारोहाः पितरं प्रस्थिताः स्वकम् ॥ १४२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9665724403793037,
+        "minimumContentConfidenceScore": 0.8320416923213096,
+        "blockTypeConfidenceScore": 0.9998057266053867
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 225,
+      "bottomRightX": 406,
+      "bottomRightY": 288,
+      "content": "Then Aśvin! and others, the twenty six daughters of Dakṣa with good physic having suffered from the great misfortune went to their father. 142",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914551862724829,
+        "minimumContentConfidenceScore": 0.8049792004672983,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 293,
+      "bottomRightX": 305,
+      "bottomRightY": 319,
+      "content": "प्रवर्तते निशानाथो रोहिण्यां रागतो यथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.952275130035646,
+        "minimumContentConfidenceScore": 0.802793531061827,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 321,
+      "bottomRightX": 343,
+      "bottomRightY": 346,
+      "content": "तथा न तासु भजते तद्दक्षाय न्यवेदयत् ॥ १४३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9611546832707776,
+        "minimumContentConfidenceScore": 0.7042011727860779,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 347,
+      "bottomRightX": 406,
+      "bottomRightY": 414,
+      "content": "That Candra, out of his strong passion always remains attached to Rohiṇ!, and that he does not treat them with love at all, they submitted to Dakṣa. 143",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9882789368086573,
+        "minimumContentConfidenceScore": 0.7843922913817583,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 415,
+      "bottomRightX": 331,
+      "bottomRightY": 440,
+      "content": "ततो दक्षो महाबुद्धिः साम्ना संस्तूय विट्पतिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9171153533884377,
+        "minimumContentConfidenceScore": 0.6638487609323629,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 442,
+      "bottomRightX": 328,
+      "bottomRightY": 466,
+      "content": "बहुसूनतमाभाष्य पुण्यं चान्वरोघत ॥ १४४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8770043412110243,
+        "minimumContentConfidenceScore": 0.5814530348806584,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 467,
+      "bottomRightX": 406,
+      "bottomRightY": 533,
+      "content": "Then Dakṣa, the highly intellectual one, praising Candra in conciliatory words and speaking many other palatable truths requested him for the sake of his daughters. 144",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982320287837401,
+        "minimumContentConfidenceScore": 0.9625719421323733,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 539,
+      "bottomRightX": 287,
+      "bottomRightY": 565,
+      "content": "अनुरुद्धो यथाकामं दक्षेण सुमहात्मना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.934429364258941,
+        "minimumContentConfidenceScore": 0.7840807241333602,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 566,
+      "bottomRightX": 344,
+      "bottomRightY": 593,
+      "content": "समं प्रवर्तितुं तासु समयं कृतवान् विधुः ॥ १४५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9493553756205871,
+        "minimumContentConfidenceScore": 0.6144574068905593,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 595,
+      "bottomRightX": 406,
+      "bottomRightY": 638,
+      "content": "Candra being requested by Dakṣa, the great, freely promised to be impartial to all his wives. 145",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999532508335607,
+        "minimumContentConfidenceScore": 0.9996594158954403,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 641,
+      "bottomRightX": 299,
+      "bottomRightY": 669,
+      "content": "सममंगीक्ते भावं तासु कर्तुं हिमांशुना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9172950840679789,
+        "minimumContentConfidenceScore": 0.5583623150043482,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 670,
+      "bottomRightX": 360,
+      "bottomRightY": 696,
+      "content": "स्वं जगाम ततः स्थानं दक्षोऽपि मुनिसत्तमः ॥ १४६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9779335613426006,
+        "minimumContentConfidenceScore": 0.9028407639589329,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 698,
+      "bottomRightX": 406,
+      "bottomRightY": 767,
+      "content": "Candra having been promised to behave all his wives equally, the great sage Dakṣa returned to his own place of residence. 146",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999955633913745,
+        "minimumContentConfidenceScore": 0.999608684321794,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 774,
+      "bottomRightX": 303,
+      "bottomRightY": 801,
+      "content": "गते दक्षे मुनिश्रेष्ठे वैषम्यं तासु चन्द्रमाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9878297703940933,
+        "minimumContentConfidenceScore": 0.9559207024191472,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 802,
+      "bottomRightX": 366,
+      "bottomRightY": 829,
+      "content": "जहो न भावं ताः शश्वत् कुपिताः पितरं गताः ॥ १४७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.957658800759285,
+        "minimumContentConfidenceScore": 0.8429647858522282,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 834,
+      "bottomRightX": 406,
+      "bottomRightY": 946,
+      "content": "While the great sage Dakṣa had gone away, Candra (reverted to his old style) he did not give up his discriminatory attitude towards them (seeing this) they (daughters of Dakṣa) got very angry with him constantly and went to their father again. 147",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999034886303227,
+        "minimumContentConfidenceScore": 0.998431167448328,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 90,
+      "bottomRightX": 640,
+      "bottomRightY": 117,
+      "content": "ततो दक्षः पुनश्चन्द्रमनुष्य सुतान्तरे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9497275599031247,
+        "minimumContentConfidenceScore": 0.8650362387570923,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 117,
+      "bottomRightX": 693,
+      "bottomRightY": 142,
+      "content": "समां वृत्ति प्रतिश्राव्य वचनं चेदमब्रवीत् ॥ १४८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9554133357144016,
+        "minimumContentConfidenceScore": 0.8092209797235363,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 145,
+      "bottomRightX": 753,
+      "bottomRightY": 212,
+      "content": "Then Dakṣa for the sake of his daughters once more requested Candra to treat all his wives equally, and after obtaining his assurance to that effect said to him. 148",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999977276650218,
+        "minimumContentConfidenceScore": 0.9997973852696536,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 225,
+      "bottomRightX": 660,
+      "bottomRightY": 251,
+      "content": "न समं वर्तते चन्द्र सर्वस्वासु भवान् यदि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9668582209613168,
+        "minimumContentConfidenceScore": 0.7551530380291448,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 252,
+      "bottomRightX": 716,
+      "bottomRightY": 279,
+      "content": "तदा शप्स्ये त्वहं तुभ्यं तस्मात् कुरु समंजसम् ॥ १४९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9794602090594264,
+        "minimumContentConfidenceScore": 0.9222694550041458,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 288,
+      "bottomRightX": 753,
+      "bottomRightY": 355,
+      "content": "\"O Candra! if you do not treat all of them (your wives) with equal approach I will curse you, therefore, be impartial to all.\" 149",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957573220141893,
+        "minimumContentConfidenceScore": 0.9324975823654124,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 368,
+      "bottomRightX": 630,
+      "bottomRightY": 395,
+      "content": "ततो गते पुनर्हृक्षे न समं वर्तते यदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9760096429361218,
+        "minimumContentConfidenceScore": 0.8301271221472415,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 397,
+      "bottomRightX": 702,
+      "bottomRightY": 422,
+      "content": "तासु चन्द्रस्तदा दक्षं पुनर्गत्वाणुवन् रुषा ॥ १५० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9429454659412296,
+        "minimumContentConfidenceScore": 0.7400692417443245,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 431,
+      "bottomRightX": 753,
+      "bottomRightY": 501,
+      "content": "Dakṣa had returned to his place, Candra once again proved not to be impartial towards them in his approach, they again went to Dakṣa and spoke to him in great anger. 150",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999766373806048,
+        "minimumContentConfidenceScore": 0.9998581226521142,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 510,
+      "bottomRightX": 642,
+      "bottomRightY": 536,
+      "content": "न ते वचः सत्कुरुते नैवास्मासु प्रवर्तते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9905570839981681,
+        "minimumContentConfidenceScore": 0.9539572032998245,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 536,
+      "bottomRightX": 714,
+      "bottomRightY": 560,
+      "content": "वयं तपश्चरिष्यामः स्यास्यामश्च तवान्तिके ॥ १५१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9590734241953596,
+        "minimumContentConfidenceScore": 0.7779451571323357,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 568,
+      "bottomRightX": 753,
+      "bottomRightY": 635,
+      "content": "\"Candra does neither honour your words nor he visits us, therefore, we shall practise penance and stay with you\",— they said. 151",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.986689680298739,
+        "minimumContentConfidenceScore": 0.8497173008633631,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 648,
+      "bottomRightX": 668,
+      "bottomRightY": 675,
+      "content": "तासामिति वचः श्रुत्वा कुपितः स महामुनिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942122669205714,
+        "minimumContentConfidenceScore": 0.977359266277087,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 676,
+      "bottomRightX": 697,
+      "bottomRightY": 701,
+      "content": "क्षयाय चन्द्रस्य पुनः शापायत्सुकतां गतः ॥ १५२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9739377839489666,
+        "minimumContentConfidenceScore": 0.8975301942209515,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 709,
+      "bottomRightX": 755,
+      "bottomRightY": 754,
+      "content": "The great sage Dakṣa hearing them saying thus flew in rage and was about uttering a curse on Candra. 152",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998958141349144,
+        "minimumContentConfidenceScore": 0.9992418081652724,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 765,
+      "bottomRightX": 657,
+      "bottomRightY": 792,
+      "content": "शापायोदयुक्तममनसः कुपितस्य महामुने ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9664561341840923,
+        "minimumContentConfidenceScore": 0.878014284646712,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 792,
+      "bottomRightX": 706,
+      "bottomRightY": 817,
+      "content": "क्षयो नाम महारोगो नासिकाग्राहिनिर्गतः ॥ १५३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9708491192371828,
+        "minimumContentConfidenceScore": 0.8058086057548924,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 825,
+      "bottomRightX": 755,
+      "bottomRightY": 892,
+      "content": "While the great sage was making up his mind in anger for hurling the curse to Candra a dreaded disease, named Kṣaya (wasting) emerged from the tip of his nostril. 153",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977901668328191,
+        "minimumContentConfidenceScore": 0.9336838175058298,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 916,
+      "bottomRightX": 518,
+      "bottomRightY": 937,
+      "content": "1. मनुष्य V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9122117197654105,
+        "minimumContentConfidenceScore": 0.762362578496608,
+        "blockTypeConfidenceScore": 0.5973066462232843
+      },
+      "type": "references"
+    }
+  ]
+}

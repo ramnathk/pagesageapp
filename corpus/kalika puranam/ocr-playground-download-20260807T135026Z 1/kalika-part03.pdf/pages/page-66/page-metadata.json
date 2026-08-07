@@ -1,0 +1,522 @@
+{
+  "index": 65,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1023,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9538383930127103,
+    "minimumPageConfidenceScore": 0.08964942031211229
+  },
+  "blocks": [
+    {
+      "topLeftX": 65,
+      "topLeftY": 53,
+      "bottomRightX": 96,
+      "bottomRightY": 73,
+      "content": "148",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993219208184266,
+        "minimumContentConfidenceScore": 0.9993219208184266,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 638,
+      "topLeftY": 49,
+      "bottomRightX": 740,
+      "bottomRightY": 74,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908837004462259,
+        "minimumContentConfidenceScore": 0.9908837004462259,
+        "blockTypeConfidenceScore": 0.9999988996084227
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 125,
+      "bottomRightX": 270,
+      "bottomRightY": 150,
+      "content": "# त्रयोविद्योऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8592290195328087,
+        "minimumContentConfidenceScore": 0.7294463792609281,
+        "blockTypeConfidenceScore": 0.6782581079042442
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 163,
+      "bottomRightX": 315,
+      "bottomRightY": 183,
+      "content": "# CHAPTER TWENTY-THREE",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987500834113848,
+        "minimumContentConfidenceScore": 0.9626730730490257,
+        "blockTypeConfidenceScore": 0.9996112904472744
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 189,
+      "bottomRightX": 345,
+      "bottomRightY": 212,
+      "content": "(The Marriage of Vasistha with Arundhati)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9210595611482556,
+        "minimumContentConfidenceScore": 0.5619301325820236,
+        "blockTypeConfidenceScore": 0.9173093707266406
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 237,
+      "bottomRightX": 271,
+      "bottomRightY": 259,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.985642242591033,
+        "minimumContentConfidenceScore": 0.960653176666947,
+        "blockTypeConfidenceScore": 0.9846521370949739
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 271,
+      "bottomRightX": 324,
+      "bottomRightY": 325,
+      "content": "अथ सा ववृधे देवी तस्मिन् मुनिवराश्रमे ।\nचन्द्रभागानदीतीरे तापसारण्यसंज्ञे ॥ १ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.931138494971806,
+        "minimumContentConfidenceScore": 0.6908057832652021,
+        "blockTypeConfidenceScore": 0.9602268476739411
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 339,
+      "bottomRightX": 167,
+      "bottomRightY": 360,
+      "content": "Mārkandhya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8720909630689295,
+        "minimumContentConfidenceScore": 0.7065706677060819,
+        "blockTypeConfidenceScore": 0.5138953353511085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 366,
+      "bottomRightX": 391,
+      "bottomRightY": 432,
+      "content": "In course of time Arundhati had grown up in the hermitage of that sage, called Tāpasāraṇya, situated on the bank of the river Candrabhāgā.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9947710926305638,
+        "minimumContentConfidenceScore": 0.9455209524054522,
+        "blockTypeConfidenceScore": 0.9997055205778066
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 437,
+      "bottomRightX": 309,
+      "bottomRightY": 464,
+      "content": "यथा चन्द्रकला शुक्लपक्षे नित्यं विवर्धते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9726711499695114,
+        "minimumContentConfidenceScore": 0.8864679990581164,
+        "blockTypeConfidenceScore": 0.9934734894783255
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 468,
+      "bottomRightX": 364,
+      "bottomRightY": 496,
+      "content": "यथा ज्योत्स्ना तथा सापि प्राप वृद्धिमरुचती ॥ २ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9664361555930048,
+        "minimumContentConfidenceScore": 0.7453297387715211,
+        "blockTypeConfidenceScore": 0.9998523214951752
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 502,
+      "bottomRightX": 389,
+      "bottomRightY": 549,
+      "content": "Arundhati had begun to grow like the digits and the brightness of the moon during the period of white fortnight.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991782631623403,
+        "minimumContentConfidenceScore": 0.9921711913330891,
+        "blockTypeConfidenceScore": 0.9999829533624089
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 555,
+      "bottomRightX": 314,
+      "bottomRightY": 582,
+      "content": "संप्राप्ते पञ्चमे वर्षे चन्द्रभागा तदा गुणेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9638134123705334,
+        "minimumContentConfidenceScore": 0.8719507150918786,
+        "blockTypeConfidenceScore": 0.9999423060344126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 582,
+      "bottomRightX": 338,
+      "bottomRightY": 609,
+      "content": "तापसारण्यमपि सा पवित्रमकरोत् सती ॥ ३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961534848052187,
+        "minimumContentConfidenceScore": 0.9870875737863586,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 615,
+      "bottomRightX": 391,
+      "bottomRightY": 681,
+      "content": "When Arundhati reached her fifth year she caused the river Candrabhāgā and the hermitage Tāpasāraṇya purer by her bodily contact.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963857718523752,
+        "minimumContentConfidenceScore": 0.9576419569461994,
+        "blockTypeConfidenceScore": 0.9999605432821229
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 691,
+      "bottomRightX": 309,
+      "bottomRightY": 719,
+      "content": "तत्र तीर्थं महापुण्यं मेघातिथिनिषेवितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9462312332372387,
+        "minimumContentConfidenceScore": 0.8284996770864104,
+        "blockTypeConfidenceScore": 0.9999291946990259
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 719,
+      "bottomRightX": 359,
+      "bottomRightY": 748,
+      "content": "श्रीवास्यानमरुचत्याः पूतं वाल्योचितं कृतम् ॥ ४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9271889110942314,
+        "minimumContentConfidenceScore": 0.6147025582889938,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 751,
+      "bottomRightX": 391,
+      "bottomRightY": 821,
+      "content": "The place, where Arundhati used to pass her playful childhood days, inhabited by Medhātithi, came to be known as the most sacred place of pilgrimage.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998506323335492,
+        "minimumContentConfidenceScore": 0.9654277228272881,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 827,
+      "bottomRightX": 305,
+      "bottomRightY": 854,
+      "content": "अद्यापि तापसारण्ये चन्द्रभागानदीजले ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9136364720306235,
+        "minimumContentConfidenceScore": 0.6925088814080096,
+        "blockTypeConfidenceScore": 0.9999362271009362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 854,
+      "bottomRightX": 353,
+      "bottomRightY": 881,
+      "content": "अरुचतीतीर्थतोये स्नात्वा याति हरि नरः ॥ ५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862461141245704,
+        "minimumContentConfidenceScore": 0.938291331378906,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 885,
+      "bottomRightX": 392,
+      "bottomRightY": 953,
+      "content": "The people even today attain the abode of Viṣṇu after they took a bath at that sacred spot, called Arundhattitṛtha in the river of Candrabhāgā.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923418513533818,
+        "minimumContentConfidenceScore": 0.8362520889504799,
+        "blockTypeConfidenceScore": 0.9999322937076363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 91,
+      "bottomRightX": 661,
+      "bottomRightY": 116,
+      "content": "कार्तिकं सकलं मासं चन्द्रभागानदीजले ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9933636680460094,
+        "minimumContentConfidenceScore": 0.9844192431874345,
+        "blockTypeConfidenceScore": 0.9847354756104333
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 116,
+      "bottomRightX": 723,
+      "bottomRightY": 142,
+      "content": "स्नात्वा विष्णुगृहं गत्वा ह्यन्ते मोक्षमवाप्नुयात् ॥ ६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9894349268318491,
+        "minimumContentConfidenceScore": 0.9485578234326018,
+        "blockTypeConfidenceScore": 0.9999778275635193
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 147,
+      "bottomRightX": 737,
+      "bottomRightY": 227,
+      "content": "If one takes one's bath in that sacred river Candrabhāgā for the entire period of the month of Kārttika (October-November) one reaches the abode of Viṣṇu first, and thereafter attains salvation.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9928072154550093,
+        "minimumContentConfidenceScore": 0.792330578079876,
+        "blockTypeConfidenceScore": 0.9994888535621069
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 230,
+      "bottomRightX": 681,
+      "bottomRightY": 255,
+      "content": "मात्रे मासि पौर्णगास्याममायां वा तथैव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9157216064852781,
+        "minimumContentConfidenceScore": 0.5289498588183805,
+        "blockTypeConfidenceScore": 0.9997566338767772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 255,
+      "bottomRightX": 718,
+      "bottomRightY": 281,
+      "content": "चन्द्रभागाजले स्नानं यस्तु कुर्यात् सङ्क्त्र सङ्क्त्र ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8950539675851457,
+        "minimumContentConfidenceScore": 0.33897554616958087,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 287,
+      "bottomRightX": 737,
+      "bottomRightY": 371,
+      "content": "Those, who take their bath in this river once, in the full-moon and dark-moon days of the month of Māgha (January-February) none of the members of their families ever fall a victim to tuberculosis.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993688511288683,
+        "minimumContentConfidenceScore": 0.9923278787769938,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 476,
+      "topLeftY": 379,
+      "bottomRightX": 688,
+      "bottomRightY": 404,
+      "content": "तस्य वंशे राजयरुमा न कदाचिद् भविष्यति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9728066452238406,
+        "minimumContentConfidenceScore": 0.8551169968372976,
+        "blockTypeConfidenceScore": 0.9999216856339493
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 476,
+      "topLeftY": 404,
+      "bottomRightX": 689,
+      "bottomRightY": 431,
+      "content": "देहान्ते चन्द्रभवनं गत्वा याति हरेयूं हम् ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9365861399623532,
+        "minimumContentConfidenceScore": 0.5618965599264272,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 435,
+      "bottomRightX": 737,
+      "bottomRightY": 520,
+      "content": "After death he goes to the abode of the moon (Candraloka) and thereafter reaches Viṣṇuloka when his accumulated virtues exhausted, he reborns on this earth and becomes well versed in the Vedas.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992380956168958,
+        "minimumContentConfidenceScore": 0.8434990329242266,
+        "blockTypeConfidenceScore": 0.9999849798550975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 476,
+      "topLeftY": 528,
+      "bottomRightX": 661,
+      "bottomRightY": 555,
+      "content": "पुण्यक्षयादिहागत्य वेदज्ञो ब्राह्मणो भवेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9637901785808687,
+        "minimumContentConfidenceScore": 0.8734924566628406,
+        "blockTypeConfidenceScore": 0.9999606624830781
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 476,
+      "topLeftY": 555,
+      "bottomRightX": 701,
+      "bottomRightY": 582,
+      "content": "चन्द्रभागाजलं पीत्वा चन्द्रलोकमवाप्नुयात् ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919987007699919,
+        "minimumContentConfidenceScore": 0.9719371884213768,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 586,
+      "bottomRightX": 737,
+      "bottomRightY": 696,
+      "content": "He, who drinks the water of the river Candrabhāgā once only, reaches the abode of the moon, and the person, who takes his bath in the water of that river, according to the religious rites, earns all the merits which accrues by the performance of ten thousand Aivamedha sacrifices.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930290616999907,
+        "minimumContentConfidenceScore": 0.6685495998065186,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 704,
+      "bottomRightX": 716,
+      "bottomRightY": 729,
+      "content": "सङ्क्त्र स्नात्वा तु विधिवद्वाजिमेघायुतं लभेत् ॥ १० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9713655127749745,
+        "minimumContentConfidenceScore": 0.8584108464719801,
+        "blockTypeConfidenceScore": 0.9999460011086556
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 729,
+      "bottomRightX": 687,
+      "bottomRightY": 755,
+      "content": "चन्द्रभागाजले स्नात्वा श्रीवन्तीं वाल्यलीलया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9612943587884933,
+        "minimumContentConfidenceScore": 0.8710431174843537,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 755,
+      "bottomRightX": 667,
+      "bottomRightY": 781,
+      "content": "पितुः समीपे तत्तीरे कदाचितामरुचतीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989531433590907,
+        "minimumContentConfidenceScore": 0.9689159744602325,
+        "blockTypeConfidenceScore": 0.99996864893943
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 781,
+      "bottomRightX": 690,
+      "bottomRightY": 807,
+      "content": "गच्छन्नाकाशमार्गेण ददर्श कमलासनः ॥ ११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.985056261630406,
+        "minimumContentConfidenceScore": 0.9574231954225229,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 815,
+      "bottomRightX": 737,
+      "bottomRightY": 900,
+      "content": "Once while Arundhati after taking her bath in that river Candrabhāgā was busy in the childish prank by the side of her father, Brahmā, the creator, while moving in the ethereal path saw her.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958579711412038,
+        "minimumContentConfidenceScore": 0.8852232379358077,
+        "blockTypeConfidenceScore": 0.9997024229848472
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 925,
+      "bottomRightX": 510,
+      "bottomRightY": 946,
+      "content": "1 वाजियेक्षयन् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7252981107269365,
+        "minimumContentConfidenceScore": 0.23861056707109804,
+        "blockTypeConfidenceScore": 0.8091288310214039
+      },
+      "type": "footer"
+    }
+  ]
+}

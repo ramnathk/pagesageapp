@@ -1,0 +1,626 @@
+{
+  "index": 43,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1024,
+    "width": 755
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9551638144542766,
+    "minimumPageConfidenceScore": 0.2507837744719331
+  },
+  "blocks": [
+    {
+      "topLeftX": 11,
+      "topLeftY": 62,
+      "bottomRightX": 42,
+      "bottomRightY": 80,
+      "content": "588",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995469716078068,
+        "minimumContentConfidenceScore": 0.9995469716078068,
+        "blockTypeConfidenceScore": 0.9999991196864734
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 593,
+      "topLeftY": 50,
+      "bottomRightX": 695,
+      "bottomRightY": 73,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965620194641662,
+        "minimumContentConfidenceScore": 0.9965620194641662,
+        "blockTypeConfidenceScore": 0.9999787081055395
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 99,
+      "bottomRightX": 280,
+      "bottomRightY": 127,
+      "content": "सर्वविद्याल्मिकां गुह्यां मन्त्रयन्त्रमयीं शिवाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8361076526347178,
+        "minimumContentConfidenceScore": 0.6188965085528724,
+        "blockTypeConfidenceScore": 0.9995120761548411
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 127,
+      "bottomRightX": 315,
+      "bottomRightY": 153,
+      "content": "प्रणमामि महामायां लोके वेदे च कीर्तिताम् ॥१०१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912369825490283,
+        "minimumContentConfidenceScore": 0.9803765247463954,
+        "blockTypeConfidenceScore": 0.9998299172741218
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 24,
+      "topLeftY": 154,
+      "bottomRightX": 340,
+      "bottomRightY": 216,
+      "content": "Thou art in the form of all yantras, thou art secret one; O goddess Śivā! O Mahāmāyā! thou art renowned in the Vedas and among the people as well, I salute thee. 101",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9855456312216182,
+        "minimumContentConfidenceScore": 0.7511292890462501,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 218,
+      "bottomRightX": 281,
+      "bottomRightY": 242,
+      "content": "परापरात्मिकां नित्यां साध्वाचारकेसंस्थिताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8215337856396805,
+        "minimumContentConfidenceScore": 0.596591367174653,
+        "blockTypeConfidenceScore": 0.9999650728993075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 243,
+      "bottomRightX": 318,
+      "bottomRightY": 268,
+      "content": "कामाह्लादकरीं कान्तां त्वां नमामि जगन्मयोम् ॥१०२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9563965636418094,
+        "minimumContentConfidenceScore": 0.8395689897783492,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 24,
+      "topLeftY": 269,
+      "bottomRightX": 341,
+      "bottomRightY": 355,
+      "content": "Thou art both in the form of parā (supreme) and aparā (not supreme one), thou art eternal, sodhyā, thou resideth on one base, thou giveth pleasure of sex, thou art the embodiment of the world, I salute thee. 102",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912921451411955,
+        "minimumContentConfidenceScore": 0.7153775452421574,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 369,
+      "bottomRightX": 282,
+      "bottomRightY": 393,
+      "content": "प्रपञ्चपरमव्यक्तं जगदेकविवर्धिनि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8133120493556154,
+        "minimumContentConfidenceScore": 0.610935216696361,
+        "blockTypeConfidenceScore": 0.9999239502537504
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 394,
+      "bottomRightX": 317,
+      "bottomRightY": 419,
+      "content": "प्रभावेनाधैरक्तानि देवि तुभ्यं नमोऽस्तु ते ॥१०३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9045542258292344,
+        "minimumContentConfidenceScore": 0.6073437376795044,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 23,
+      "topLeftY": 420,
+      "bottomRightX": 342,
+      "bottomRightY": 486,
+      "content": "Thou art both unmanifested and the manifested world, thou causeth the world to expand by thy power; O goddess! thou art with a half-red body, I salute thee. 103",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990720560576801,
+        "minimumContentConfidenceScore": 0.9867810561351467,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 489,
+      "bottomRightX": 283,
+      "bottomRightY": 513,
+      "content": "कामाख्या नित्यरूपाख्या महामाया सरस्वती ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9634182290671767,
+        "minimumContentConfidenceScore": 0.9294101502109317,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 514,
+      "bottomRightX": 333,
+      "bottomRightY": 540,
+      "content": "या लक्ष्मीविष्णुवक्षःस्था नमावो ह्यच्युतां शिवाम् ॥१०४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9786685151016773,
+        "minimumContentConfidenceScore": 0.9127557009632048,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 22,
+      "topLeftY": 541,
+      "bottomRightX": 342,
+      "bottomRightY": 607,
+      "content": "Thou art eternal Kāmākhyā, Mahāmāyā, Sarasvatī, thou art Lakṣmī, who resides in the bosom of Visnu, I salute the goddess Śivā, the imperishable. 104",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988229235005672,
+        "minimumContentConfidenceScore": 0.8304296087684634,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 608,
+      "bottomRightX": 283,
+      "bottomRightY": 633,
+      "content": "मन्त्राणि यस्यास्तन्त्राणि सहस्राणि च षोडश ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9815518186704214,
+        "minimumContentConfidenceScore": 0.9430918878051074,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 633,
+      "bottomRightX": 318,
+      "bottomRightY": 658,
+      "content": "मन्त्रयन्त्रात्मके तुभ्यं नमोऽस्तु मम पार्वति ॥१०५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9888674134468504,
+        "minimumContentConfidenceScore": 0.9618107511714431,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 22,
+      "topLeftY": 658,
+      "bottomRightX": 342,
+      "bottomRightY": 724,
+      "content": "The number of thy mantras and tontras is sixteen thousand, thou art in the form of mantra and yantra; O goddess Pārvatī! I salute thee. 105",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9754480910924279,
+        "minimumContentConfidenceScore": 0.7074680111907743,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 144,
+      "topLeftY": 738,
+      "bottomRightX": 212,
+      "bottomRightY": 762,
+      "content": "# और्वजवाच—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6565823544312658,
+        "minimumContentConfidenceScore": 0.49559068002226053,
+        "blockTypeConfidenceScore": 0.7047083605052025
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 771,
+      "bottomRightX": 283,
+      "bottomRightY": 798,
+      "content": "इति स्तुता ततस्ताभ्यां महामाया जगत्प्रसूः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994302888471784,
+        "minimumContentConfidenceScore": 0.9812246490062785,
+        "blockTypeConfidenceScore": 0.9999289563119074
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 798,
+      "bottomRightX": 318,
+      "bottomRightY": 824,
+      "content": "जवाच मुदिता चेति वरं वरयतं युवाम् ॥१०६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9713768814317524,
+        "minimumContentConfidenceScore": 0.9077771024098539,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 22,
+      "topLeftY": 827,
+      "bottomRightX": 85,
+      "bottomRightY": 846,
+      "content": "Aurva said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9495779186856543,
+        "minimumContentConfidenceScore": 0.9004850587665936,
+        "blockTypeConfidenceScore": 0.5896680660160947
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 19,
+      "topLeftY": 848,
+      "bottomRightX": 344,
+      "bottomRightY": 916,
+      "content": "Thus having been praised by them Mahāmāyā, the mother of the world, was delighted and told them; \"Both of you ask for boons. 106",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967517550118332,
+        "minimumContentConfidenceScore": 0.9344460308497708,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 13,
+      "topLeftY": 935,
+      "bottomRightX": 98,
+      "bottomRightY": 957,
+      "content": "1. जगदंगविवर्धनि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8789376885165416,
+        "minimumContentConfidenceScore": 0.7581019228597226,
+        "blockTypeConfidenceScore": 0.35524112959508414
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 935,
+      "bottomRightX": 214,
+      "bottomRightY": 956,
+      "content": "2. रक्तानि M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8962700711606528,
+        "minimumContentConfidenceScore": 0.6910108914617626,
+        "blockTypeConfidenceScore": 0.9996414278695652
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 89,
+      "bottomRightX": 633,
+      "bottomRightY": 116,
+      "content": "प्रत्यक्षतो महामायां पूर्ववद् ध्यानगोचराम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969117155056415,
+        "minimumContentConfidenceScore": 0.9907832710229889,
+        "blockTypeConfidenceScore": 0.999640593995036
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 116,
+      "bottomRightX": 669,
+      "bottomRightY": 145,
+      "content": "तौ दृष्ट्वा भर्गतनयो प्राहतुवचेदमुत्तमम् ॥१०७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9145413679561079,
+        "minimumContentConfidenceScore": 0.7741873020792119,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 376,
+      "topLeftY": 145,
+      "bottomRightX": 692,
+      "bottomRightY": 207,
+      "content": "The two sons of Bharga having perceived Mahāmāyā in the same form as they had visualised her in their meditation earlier said excellent words. 107",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9823150920127414,
+        "minimumContentConfidenceScore": 0.5690055644381882,
+        "blockTypeConfidenceScore": 0.9997911889420923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 484,
+      "topLeftY": 212,
+      "bottomRightX": 581,
+      "bottomRightY": 239,
+      "content": "चैतालभैरवावृचतुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8994024185153487,
+        "minimumContentConfidenceScore": 0.8346438979320764,
+        "blockTypeConfidenceScore": 0.4995009997101165
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 244,
+      "bottomRightX": 636,
+      "bottomRightY": 269,
+      "content": "देव्यनेन शरीरेण भवत्याः शङ्करस्य च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.955871415375011,
+        "minimumContentConfidenceScore": 0.8121280564105728,
+        "blockTypeConfidenceScore": 0.9999800924450729
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 270,
+      "bottomRightX": 672,
+      "bottomRightY": 294,
+      "content": "प्रार्थये शाश्वतीं सेवां नित्यं यावद्वयिः शशी ॥१०८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9242047041946281,
+        "minimumContentConfidenceScore": 0.7297702943879378,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 378,
+      "topLeftY": 302,
+      "bottomRightX": 513,
+      "bottomRightY": 322,
+      "content": "Vetāla and Bhairava said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908729612223899,
+        "minimumContentConfidenceScore": 0.9809968135609716,
+        "blockTypeConfidenceScore": 0.9938709808276275
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 378,
+      "topLeftY": 323,
+      "bottomRightX": 696,
+      "bottomRightY": 391,
+      "content": "O goddess! We pray for offering eternal services to you and Śaṅkara, remaining for ever as we are in this body, so long the sun shines and the moon beams. 108",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978674138243632,
+        "minimumContentConfidenceScore": 0.9508873686786216,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 392,
+      "bottomRightX": 639,
+      "bottomRightY": 414,
+      "content": "नान्यं वरं सोध्यावो माये त्वत्तो जगन्मयि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9503074801932863,
+        "minimumContentConfidenceScore": 0.815473571831302,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 415,
+      "bottomRightX": 675,
+      "bottomRightY": 440,
+      "content": "अन्यथा तव भक्त्येव स्यास्यावो गिरिकन्दरे ॥१०९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9398805778479226,
+        "minimumContentConfidenceScore": 0.6976752634053309,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 382,
+      "topLeftY": 442,
+      "bottomRightX": 698,
+      "bottomRightY": 507,
+      "content": "O goddess Māyā! O Jaganmayi! we do not seek other boons from you, else we shall remain devoted to you in the mountain cave. 109",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960603159025777,
+        "minimumContentConfidenceScore": 0.9201381268202938,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 509,
+      "topLeftY": 521,
+      "bottomRightX": 577,
+      "bottomRightY": 544,
+      "content": "# और्वजवाच—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989648337067203,
+        "minimumContentConfidenceScore": 0.9987338022027923,
+        "blockTypeConfidenceScore": 0.9946219845144814
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 560,
+      "bottomRightX": 643,
+      "bottomRightY": 585,
+      "content": "एवमुक्ता ततस्ताभ्यां महामाया जगन्मयी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960985517352278,
+        "minimumContentConfidenceScore": 0.9856467661501418,
+        "blockTypeConfidenceScore": 0.9999871255623688
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 585,
+      "bottomRightX": 678,
+      "bottomRightY": 611,
+      "content": "एवमस्त्विति चोवाच भवत्येवं पुहुर्मुहुः ॥११०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9476352519869751,
+        "minimumContentConfidenceScore": 0.8567999807735568,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 385,
+      "topLeftY": 614,
+      "bottomRightX": 447,
+      "bottomRightY": 632,
+      "content": "Aurva said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999941935157689,
+        "minimumContentConfidenceScore": 0.9999374637034043,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 386,
+      "topLeftY": 633,
+      "bottomRightX": 702,
+      "bottomRightY": 677,
+      "content": "The goddess thus being addressed by the two told them: Let it be so, let it materialise immediately. 110",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999518490681547,
+        "minimumContentConfidenceScore": 0.9921667360302094,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 682,
+      "bottomRightX": 646,
+      "bottomRightY": 709,
+      "content": "एवं सिद्धिर्जगद्धात्रो प्रोक्ता स्वस्याथ चूचुके ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9073229542223307,
+        "minimumContentConfidenceScore": 0.7544228784445921,
+        "blockTypeConfidenceScore": 0.9999774699527387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 709,
+      "bottomRightX": 682,
+      "bottomRightY": 733,
+      "content": "निष्पीक्ष्य कारयामास क्षीरधाराह्यं शिवा ॥१११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8225413312261637,
+        "minimumContentConfidenceScore": 0.5921965614751775,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 388,
+      "topLeftY": 734,
+      "bottomRightX": 705,
+      "bottomRightY": 801,
+      "content": "The protractress of the world, the goddess Śivā thus having said siddhi pressed the two nipples of her breasts and caused two streams of milk of flow. 111",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9890414672851816,
+        "minimumContentConfidenceScore": 0.829312192162062,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 807,
+      "bottomRightX": 649,
+      "bottomRightY": 834,
+      "content": "ततस्तु निःसृतं क्षीरं पाययामास भैरवम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9866517033962939,
+        "minimumContentConfidenceScore": 0.9673473760008613,
+        "blockTypeConfidenceScore": 0.9999907017622996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 834,
+      "bottomRightX": 685,
+      "bottomRightY": 859,
+      "content": "वेतालं च महाराज पिवतस्तो च तद् तदा ॥११२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9481098528097155,
+        "minimumContentConfidenceScore": 0.7266974212945482,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 859,
+      "bottomRightX": 707,
+      "bottomRightY": 905,
+      "content": "O King! The goddess then made Vetāla and Bhairava drink the breast milk, they drank it. 112",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998312431370349,
+        "minimumContentConfidenceScore": 0.9987556675034482,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 388,
+      "topLeftY": 921,
+      "bottomRightX": 605,
+      "bottomRightY": 944,
+      "content": "1. मन्दिरे M. 2. एवमिदं M. 3. सारयामास M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959444074840493,
+        "minimumContentConfidenceScore": 0.9826251653155587,
+        "blockTypeConfidenceScore": 0.9947380417439551
+      },
+      "type": "references"
+    }
+  ]
+}

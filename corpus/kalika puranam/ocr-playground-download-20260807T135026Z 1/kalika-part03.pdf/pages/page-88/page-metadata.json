@@ -1,0 +1,418 @@
+{
+  "index": 87,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1023,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9539021086971758,
+    "minimumPageConfidenceScore": 0.08258491898110429
+  },
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 48,
+      "bottomRightX": 71,
+      "bottomRightY": 67,
+      "content": "170",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999359887121412,
+        "minimumContentConfidenceScore": 0.9999359887121412,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 623,
+      "topLeftY": 41,
+      "bottomRightX": 723,
+      "bottomRightY": 62,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978958233106346,
+        "minimumContentConfidenceScore": 0.9978958233106346,
+        "blockTypeConfidenceScore": 0.9999924623946161
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 96,
+      "bottomRightX": 304,
+      "bottomRightY": 122,
+      "content": "निराधारं निराकारं निःसत्त्वं निरवग्रहम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9320652115160483,
+        "minimumContentConfidenceScore": 0.8130918806080303,
+        "blockTypeConfidenceScore": 0.9986683006355983
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 123,
+      "bottomRightX": 327,
+      "bottomRightY": 146,
+      "content": "आनन्दमयमद्वैतं द्वैतहीनाविशेषणम् ॥ ११७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9366786698814493,
+        "minimumContentConfidenceScore": 0.8717008069243614,
+        "blockTypeConfidenceScore": 0.9991119648382822
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 147,
+      "bottomRightX": 372,
+      "bottomRightY": 235,
+      "content": "Then there remained only monistic entity, without dualism, the embodiment of joy and the self-illumination, which was without the substratum, form, essence, body and qualifier. 117",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958706673405675,
+        "minimumContentConfidenceScore": 0.9264152756299587,
+        "blockTypeConfidenceScore": 0.9999905825550351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 233,
+      "bottomRightX": 327,
+      "bottomRightY": 257,
+      "content": "न स्थूलं न च सूक्ष्मं यज्ज्ञानं नित्यं निरञ्जनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9583493920007162,
+        "minimumContentConfidenceScore": 0.7820188385266983,
+        "blockTypeConfidenceScore": 0.9997573487841206
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 257,
+      "bottomRightX": 343,
+      "bottomRightY": 282,
+      "content": "एकमासीत् परं ब्रह्म श्वपन्नाशं समन्ततः ॥ ११८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9047644793499457,
+        "minimumContentConfidenceScore": 0.2729350848391109,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 282,
+      "bottomRightX": 372,
+      "bottomRightY": 348,
+      "content": "There exists only the eternal Supreme Being in the form of knowledge, neither gross nor subtle, unmanifest, all pervading. 118",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995131817506075,
+        "minimumContentConfidenceScore": 0.9923391150404149,
+        "blockTypeConfidenceScore": 0.9999927282861518
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 352,
+      "bottomRightX": 278,
+      "bottomRightY": 379,
+      "content": "नाहो न रात्रिर्न वियन्त पृथ्वी¹",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8951675015844873,
+        "minimumContentConfidenceScore": 0.7159023445591877,
+        "blockTypeConfidenceScore": 0.9998076332215631
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 379,
+      "bottomRightX": 291,
+      "bottomRightY": 404,
+      "content": "नासीत्तमो ज्योतिरभून्नचान्यत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9395797743142918,
+        "minimumContentConfidenceScore": 0.9080505791326702,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 404,
+      "bottomRightX": 265,
+      "bottomRightY": 430,
+      "content": "श्रोत्रादिबुद्ध्याद्युपलम्यमेकं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7362287359824699,
+        "minimumContentConfidenceScore": 0.7362287359824699,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 430,
+      "bottomRightX": 319,
+      "bottomRightY": 456,
+      "content": "प्राधानिकं ब्रह्म पुमांस्तदासीत् ॥११९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9153428679141211,
+        "minimumContentConfidenceScore": 0.8412959159869813,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 460,
+      "bottomRightX": 375,
+      "bottomRightY": 523,
+      "content": "There is neither day nor night, neither ether nor earth, neither darkness nor light, exists only the person of Brahmā, attached to prakṛti, cognizable by sound and knowledge. 119",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965919767954382,
+        "minimumContentConfidenceScore": 0.932656132439374,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 524,
+      "bottomRightX": 332,
+      "bottomRightY": 550,
+      "content": "एवं यावत्स्थिता² सृष्टिस्तावत् कालमसृष्टिकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9709507224401628,
+        "minimumContentConfidenceScore": 0.9210057544794524,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 550,
+      "bottomRightX": 332,
+      "bottomRightY": 576,
+      "content": "आसीदेकं परं तत्त्वं ततः सृष्टिः प्रवर्तते ॥१२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923943042335454,
+        "minimumContentConfidenceScore": 0.966887676073589,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 576,
+      "bottomRightX": 375,
+      "bottomRightY": 643,
+      "content": "Thus till the world (sṛṣṭi) exists the Supreme Being remains unmanifest, the world (sṛṣṭi) emerges anew from him. 120",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957413392541126,
+        "minimumContentConfidenceScore": 0.9224409374480862,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 645,
+      "bottomRightX": 317,
+      "bottomRightY": 671,
+      "content": "प्रकृतो संस्थितो यस्मात् सर्वतन्मात्रसञ्चयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9896671934635297,
+        "minimumContentConfidenceScore": 0.9802856127858639,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 671,
+      "bottomRightX": 340,
+      "bottomRightY": 696,
+      "content": "अहङ्कारं महत्तत्त्वं गतो यत् प्राकृतो लयः ॥१२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9231127597620853,
+        "minimumContentConfidenceScore": 0.690439173241112,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 696,
+      "bottomRightX": 376,
+      "bottomRightY": 764,
+      "content": "Because of the fact that the five subtle elements, self (ahaṃkāra) and great (mahat) all remain merged in Primordial Force (Prakṛti), it is called main deluge (prākṛtapralaya). 121",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989154698831365,
+        "minimumContentConfidenceScore": 0.8088410826002672,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 781,
+      "bottomRightX": 301,
+      "bottomRightY": 807,
+      "content": "प्रकृतो संस्थितं व्यक्तमतीतप्रलयन्तु तत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.990669188341436,
+        "minimumContentConfidenceScore": 0.9592264325436136,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 807,
+      "bottomRightX": 343,
+      "bottomRightY": 834,
+      "content": "तस्मात् प्राकृतसंज्ञोऽयमुच्यते प्रतिसञ्चरः ॥१२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.973725301644663,
+        "minimumContentConfidenceScore": 0.947179272806584,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 837,
+      "bottomRightX": 377,
+      "bottomRightY": 884,
+      "content": "The manifest and other elements which survive the other deluges, remain merged in the Primordial Force (prakṛti) after",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991861762334222,
+        "minimumContentConfidenceScore": 0.9862119083444684,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 904,
+      "bottomRightX": 159,
+      "bottomRightY": 927,
+      "content": "1. नमो, न भूमिः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.891132284061295,
+        "minimumContentConfidenceScore": 0.6508551681256178,
+        "blockTypeConfidenceScore": 0.9661612401968919
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 928,
+      "bottomRightX": 146,
+      "bottomRightY": 950,
+      "content": "2. यावस्थिता V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.947297653181386,
+        "minimumContentConfidenceScore": 0.8424314144232286,
+        "blockTypeConfidenceScore": 0.999937061454891
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 85,
+      "bottomRightX": 722,
+      "bottomRightY": 134,
+      "content": "this deluge, it is why, it is called main deluge (prākṛta-pralaya). 122",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985473692775383,
+        "minimumContentConfidenceScore": 0.9840940799754527,
+        "blockTypeConfidenceScore": 0.9737744229970069
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 131,
+      "bottomRightX": 668,
+      "bottomRightY": 155,
+      "content": "अयं वः कथितो विप्राः प्राकृताश्चो महालयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9196085000246451,
+        "minimumContentConfidenceScore": 0.7607243937816882,
+        "blockTypeConfidenceScore": 0.9996060493567055
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 155,
+      "bottomRightX": 701,
+      "bottomRightY": 181,
+      "content": "आदिसृष्टिं शृणुष्वेमां कथ्यमानां मया पुनः ॥१२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9563429885965403,
+        "minimumContentConfidenceScore": 0.8117918518475524,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 181,
+      "bottomRightX": 724,
+      "bottomRightY": 269,
+      "content": "O vipras! I have narrated to you the great deluge, known as prākṛta mahāpralaya; presently I am speaking about the first creation or the creation of the first universe, hear it from me. 123",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981109774890246,
+        "minimumContentConfidenceScore": 0.9472030322146328,
+        "blockTypeConfidenceScore": 0.9999783043793048
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 282,
+      "bottomRightX": 728,
+      "bottomRightY": 311,
+      "content": "इति श्रीकालिकापुराणे संहारकथनं नाम चतुर्विशोध्यायः¹ ॥२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9313252832237523,
+        "minimumContentConfidenceScore": 0.6699838256777072,
+        "blockTypeConfidenceScore": 0.9993606128380529
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 317,
+      "bottomRightX": 726,
+      "bottomRightY": 391,
+      "content": "Here ends the twenty-fourth chapter of the holy Kālikā-purāṇa, called the description of destruction of the world, prākṛta-mahāpralaya.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993036780303449,
+        "minimumContentConfidenceScore": 0.9881412843198168,
+        "blockTypeConfidenceScore": 0.9991490935209668
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 928,
+      "bottomRightX": 532,
+      "bottomRightY": 950,
+      "content": "1. पञ्चविशोध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9519569348290803,
+        "minimumContentConfidenceScore": 0.8584595617998912,
+        "blockTypeConfidenceScore": 0.9690256573282323
+      },
+      "type": "references"
+    }
+  ]
+}

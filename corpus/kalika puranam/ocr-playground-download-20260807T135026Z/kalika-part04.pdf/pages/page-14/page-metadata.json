@@ -1,0 +1,457 @@
+{
+  "index": 13,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1023,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9532241420804766,
+    "minimumPageConfidenceScore": 0.15136344436767832
+  },
+  "blocks": [
+    {
+      "topLeftX": 48,
+      "topLeftY": 61,
+      "bottomRightX": 80,
+      "bottomRightY": 80,
+      "content": "192",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997058780131393,
+        "minimumContentConfidenceScore": 0.9997058780131393,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 623,
+      "topLeftY": 50,
+      "bottomRightX": 725,
+      "bottomRightY": 73,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99164010567429,
+        "minimumContentConfidenceScore": 0.99164010567429,
+        "blockTypeConfidenceScore": 0.9999980192979636
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 111,
+      "bottomRightX": 247,
+      "bottomRightY": 136,
+      "content": "# देवा ऊचुः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9286954694567763,
+        "minimumContentConfidenceScore": 0.9108418362606858,
+        "blockTypeConfidenceScore": 0.5910626566991442
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 136,
+      "bottomRightX": 362,
+      "bottomRightY": 188,
+      "content": "शीर्यते वसुधा नित्यं क्रीडया यज्ञपौत्रिणः ।\nलोकाश्च सर्वे संश्रुब्धा नाप्नुवन्त्युपसान्त्वनम् ॥ २० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8869675443466128,
+        "minimumContentConfidenceScore": 0.5758266962926087,
+        "blockTypeConfidenceScore": 0.990866451780523
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 194,
+      "bottomRightX": 143,
+      "bottomRightY": 214,
+      "content": "# The gods said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.945299680685258,
+        "minimumContentConfidenceScore": 0.7490226489203917,
+        "blockTypeConfidenceScore": 0.46657033137787224
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 221,
+      "bottomRightX": 379,
+      "bottomRightY": 290,
+      "content": "The earth has been turned into pieces every day by the playful pastimes of the sacrificial boar. (*Yajñavarāha*), the entire world has been disturbed and there is no solace at all.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9883887149103268,
+        "minimumContentConfidenceScore": 0.83757629265895,
+        "blockTypeConfidenceScore": 0.9998355182423089
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 362,
+      "topLeftY": 290,
+      "bottomRightX": 379,
+      "bottomRightY": 307,
+      "content": "20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999344391863586,
+        "minimumContentConfidenceScore": 0.9999344391863586,
+        "blockTypeConfidenceScore": 0.8889455389258061
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 312,
+      "bottomRightX": 334,
+      "bottomRightY": 366,
+      "content": "शुष्कं तुम्बीफलं घातैर्यथा जर्जरतां गतम् ।\nवराहक्षुरधातेन तथा जर्जरिता क्षितिः ॥ २१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9489465666468169,
+        "minimumContentConfidenceScore": 0.7166675569565597,
+        "blockTypeConfidenceScore": 0.9990631781716425
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 364,
+      "bottomRightX": 379,
+      "bottomRightY": 409,
+      "content": "The earth, grinding under the hoofs of *Varāha*, has turned into a skeleton like a thrashed-dry-gourd.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983138168900696,
+        "minimumContentConfidenceScore": 0.9776249188869579,
+        "blockTypeConfidenceScore": 0.9994419352857232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 409,
+      "bottomRightX": 356,
+      "bottomRightY": 462,
+      "content": "तस्य ये वा त्रयः पुत्राः कालाग्निसमतेजसः ।\nसुवृत्तः कनको घोरस्तैर्यथाप्याघातितं जगत् ॥ २२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9438434693155195,
+        "minimumContentConfidenceScore": 0.6223149267500804,
+        "blockTypeConfidenceScore": 0.9996472649816528
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 460,
+      "bottomRightX": 379,
+      "bottomRightY": 528,
+      "content": "The three sons of *Varāha*—Suvṛtta, Kanaka and Ghora, who are like the deadly fire in their strength have also been striking the world.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964375591516148,
+        "minimumContentConfidenceScore": 0.9468236393059926,
+        "blockTypeConfidenceScore": 0.9999649536978265
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 528,
+      "bottomRightX": 365,
+      "bottomRightY": 582,
+      "content": "तेषां कर्दमलीलाभिः सरांसि जगतां पते ।\nमानसादीनि भग्नानि प्रकृति यान्ति नाधुना ॥ २३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9790041578634584,
+        "minimumContentConfidenceScore": 0.8768097819277594,
+        "blockTypeConfidenceScore": 0.9999511265788857
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 581,
+      "bottomRightX": 381,
+      "bottomRightY": 650,
+      "content": "O Lord of the world ! on account of their reckless sports the lakes *Mānasa* and others had broken, till now they had not been restored to the original shape.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908132737505079,
+        "minimumContentConfidenceScore": 0.8814558557105282,
+        "blockTypeConfidenceScore": 0.9965740201202282
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 646,
+      "bottomRightX": 365,
+      "bottomRightY": 723,
+      "content": "भग्नास्तैर्देवतरवो मन्दाराद्या महाबलैः ।\nदेव नाद्यापि रोहन्ति फलं पुष्पं दलं च वाः ॥ २४ ॥\nयदा त्रिकूटमाश्रुह्य ते सुवृत्तादयस्त्रयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9482692460014017,
+        "minimumContentConfidenceScore": 0.726195876496032,
+        "blockTypeConfidenceScore": 0.9999390877636344
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 723,
+      "bottomRightX": 382,
+      "bottomRightY": 793,
+      "content": "O God ! Mandāra and other trees of the gods were broken by these mighty sons of *Varāha*, they have not yet sprout forth buds or flowers, nor have yielded fruits.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988546559637508,
+        "minimumContentConfidenceScore": 0.6652566028907588,
+        "blockTypeConfidenceScore": 0.9999754434898208
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 793,
+      "bottomRightX": 365,
+      "bottomRightY": 846,
+      "content": "प्लुतं कृत्वा महावाहो पतन्ति लवणाणवे ।\nतदा तत् क्षुब्धतोयौषैः प्लाश्यते सकला मही ॥ २५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.934045155479695,
+        "minimumContentConfidenceScore": 0.5328353735534676,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 845,
+      "bottomRightX": 382,
+      "bottomRightY": 912,
+      "content": "O Mighty-arm ! when the three, *Suvṛtta* and others jump into the salt-sea from the peak of *Trikūṭa* (mountain) the impact of waves caused in the sea floods the entire world.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979642175557218,
+        "minimumContentConfidenceScore": 0.9628913321420818,
+        "blockTypeConfidenceScore": 0.9999725826157975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 923,
+      "bottomRightX": 141,
+      "bottomRightY": 944,
+      "content": "1. देवनद्योपि V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9111771896377135,
+        "minimumContentConfidenceScore": 0.7586293509773046,
+        "blockTypeConfidenceScore": 0.7669779441249619
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 951,
+      "bottomRightX": 182,
+      "bottomRightY": 976,
+      "content": "2. यत्र पुष्पं फलं च वा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9641177900546456,
+        "minimumContentConfidenceScore": 0.88693172671891,
+        "blockTypeConfidenceScore": 0.9971851887781954
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 101,
+      "bottomRightX": 699,
+      "bottomRightY": 152,
+      "content": "उत्प्लवन्ति जनाः सर्वे प्रयान्ति च दिशो दश ।\nजीवितं रक्षमाणास्ते प्रयान्ति च दिशो दश ॥ २६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.986814526073544,
+        "minimumContentConfidenceScore": 0.8537934549111338,
+        "blockTypeConfidenceScore": 0.9998031050231739
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 151,
+      "bottomRightX": 721,
+      "bottomRightY": 215,
+      "content": "The people are carried away by the current of the floods into the ten directions and for their safety they move to all the ten directions.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998918542792328,
+        "minimumContentConfidenceScore": 0.9994019272718468,
+        "blockTypeConfidenceScore": 0.9998648349398721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 217,
+      "bottomRightX": 699,
+      "bottomRightY": 267,
+      "content": "यदा त्रिविष्टपं यान्ति यज्ञवाराहपुत्रकाः ।\nइतस्ततस्तदा भग्ना देवाः शान्ति न लेभिरे ॥ २७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9893062634192351,
+        "minimumContentConfidenceScore": 0.9377757198143497,
+        "blockTypeConfidenceScore": 0.999984503032491
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 267,
+      "bottomRightX": 721,
+      "bottomRightY": 312,
+      "content": "Whenever the sons of *Yajñavarāha* visit the heaven the gods fled away in fear and never enjoy peace in mind.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934705214973807,
+        "minimumContentConfidenceScore": 0.9121017515318581,
+        "blockTypeConfidenceScore": 0.9999841454156853
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 312,
+      "bottomRightX": 707,
+      "bottomRightY": 366,
+      "content": "सर्वे तैः पर्वताः पुत्रैर्वराहस्य जगत्पते ।\nक्रीडद्भिः शिखरे नीता भूः विभागमधोगतिम् ॥ २८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9311275354519962,
+        "minimumContentConfidenceScore": 0.6162397227266293,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 364,
+      "bottomRightX": 721,
+      "bottomRightY": 409,
+      "content": "O Lord of the world ! the sons of *Varāha* by their sports caused all the mountains sink into the earth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999417303276442,
+        "minimumContentConfidenceScore": 0.9996872926508961,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 409,
+      "bottomRightX": 691,
+      "bottomRightY": 462,
+      "content": "एवं विक्रीडतां तेषां क्रीडाभिः सकलं जगत् ।\nनाशमायाति वेकुष्ठ तस्माद्दक्ष जगत्प्रभो ॥ २९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9500771662943485,
+        "minimumContentConfidenceScore": 0.6490253071426643,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 460,
+      "bottomRightX": 725,
+      "bottomRightY": 531,
+      "content": "O Vaikunṭha ! O Lord of the world ! those three sons of *Varāha* having been indulging thus in the perverse sports, the entire world will come to an end.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968180556164444,
+        "minimumContentConfidenceScore": 0.9090703618146553,
+        "blockTypeConfidenceScore": 0.9999700793634253
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 530,
+      "topLeftY": 531,
+      "bottomRightX": 613,
+      "bottomRightY": 555,
+      "content": "# मार्यण्वेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7815128436186303,
+        "minimumContentConfidenceScore": 0.36603866046050065,
+        "blockTypeConfidenceScore": 0.9903393427882562
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 555,
+      "bottomRightX": 684,
+      "bottomRightY": 610,
+      "content": "इति तेषां निगदतां श्रुत्वा वाक्यं जनार्दनः ।\nउवाच शंकरं देवं ब्रह्माणं च विशेषतः ॥ ३० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914435895700431,
+        "minimumContentConfidenceScore": 0.9201430366455132,
+        "blockTypeConfidenceScore": 0.9998445752441945
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 610,
+      "bottomRightX": 511,
+      "bottomRightY": 633,
+      "content": "# Mārkaṇḍeyu said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9683497378381708,
+        "minimumContentConfidenceScore": 0.8751430634803619,
+        "blockTypeConfidenceScore": 0.9923004112198963
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 631,
+      "bottomRightX": 727,
+      "bottomRightY": 681,
+      "content": "Janāradana having heard the speeches of the gods said to them, particularly to *Śaṅkara* and *Brahmā*.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9890235208427389,
+        "minimumContentConfidenceScore": 0.9342992929238901,
+        "blockTypeConfidenceScore": 0.9998463628307711
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 530,
+      "topLeftY": 681,
+      "bottomRightX": 609,
+      "bottomRightY": 706,
+      "content": "# श्रीभगवानुवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962488352324287,
+        "minimumContentConfidenceScore": 0.9925725282954644,
+        "blockTypeConfidenceScore": 0.9994996906525438
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 706,
+      "bottomRightX": 699,
+      "bottomRightY": 841,
+      "content": "यत्कृते देवताः सर्वाः प्रजाश्च सकला इमाः ।\nप्राप्नुवन्ति महदुदुःखं शीर्यते सकलं जगत् ॥ ३१ ॥\nवाराहं तदहं कायं त्यक्तुमिच्छामि शंकर ।\nनिर्वेशशक्तं तं त्यक्तुं स्वेच्छया न हि शक्यते ।\nत्वं त्याजयस्व तं कायं यत्नाद्वा शंकराधुना ॥ ३२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9740833343773342,
+        "minimumContentConfidenceScore": 0.7817160854435802,
+        "blockTypeConfidenceScore": 0.99927585150933
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 838,
+      "bottomRightX": 730,
+      "bottomRightY": 956,
+      "content": "O *Śaṅkara* ! on account of what (*Varāha*-body of mine) the gods and all the people have been suffering immensely, I desire to abandon that *varāha*-body. But, being firmly attached to the enjoyment, I cannot forsake it of my own. O *Śaṅkara* ! you compel me to abandon that body with great effort.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.986835238586818,
+        "minimumContentConfidenceScore": 0.4836743962271454,
+        "blockTypeConfidenceScore": 0.9982941688485552
+      },
+      "type": "text"
+    }
+  ]
+}

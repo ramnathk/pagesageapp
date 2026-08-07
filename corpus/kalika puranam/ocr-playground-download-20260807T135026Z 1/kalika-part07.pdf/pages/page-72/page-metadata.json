@@ -1,0 +1,561 @@
+{
+  "index": 71,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 743
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.962286970731626,
+    "minimumPageConfidenceScore": 0.12525790605953563
+  },
+  "blocks": [
+    {
+      "topLeftX": 22,
+      "topLeftY": 41,
+      "bottomRightX": 54,
+      "bottomRightY": 60,
+      "content": "526",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999811652878874,
+        "minimumContentConfidenceScore": 0.9999811652878874,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 608,
+      "topLeftY": 49,
+      "bottomRightX": 707,
+      "bottomRightY": 72,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996203998839497,
+        "minimumContentConfidenceScore": 0.996203998839497,
+        "blockTypeConfidenceScore": 0.9999891062927097
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 88,
+      "bottomRightX": 288,
+      "bottomRightY": 119,
+      "content": "ग्रोवोघ्नदेशे रोप्यं तु न कदाचिच्च भूषणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8439520892941441,
+        "minimumContentConfidenceScore": 0.408686951197208,
+        "blockTypeConfidenceScore": 0.9992603769860607
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 119,
+      "bottomRightX": 316,
+      "bottomRightY": 144,
+      "content": "प्रावारः पानपात्रं च गण्डको गृहमेव च ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9851282736060083,
+        "minimumContentConfidenceScore": 0.9675827305934783,
+        "blockTypeConfidenceScore": 0.9999860527077029
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 144,
+      "bottomRightX": 288,
+      "bottomRightY": 170,
+      "content": "पर्यच्छ्रादि यदन्यच्च सर्वं तदुपभूषणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8900673556600418,
+        "minimumContentConfidenceScore": 0.5671568462741332,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 168,
+      "bottomRightX": 358,
+      "bottomRightY": 252,
+      "content": "No silver ornaments are to be put on any part of body above the neck. Wrapper, drinking cup, *geṇḍuka* (a cusion), a house—beds and such other things are considered as associated ornaments. 32-33a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847012141507999,
+        "minimumContentConfidenceScore": 0.7104991324467227,
+        "blockTypeConfidenceScore": 0.9999735362389561
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 256,
+      "bottomRightX": 313,
+      "bottomRightY": 282,
+      "content": "अयोमयमृते कांस्यमृते यद्भूषणं भवेत् ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9400383468839564,
+        "minimumContentConfidenceScore": 0.8521715239879027,
+        "blockTypeConfidenceScore": 0.9999191826344888
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 282,
+      "bottomRightX": 290,
+      "bottomRightY": 306,
+      "content": "स्वर्णरोप्यस्य चाभावे त्वघः काये नियोजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9313698270265404,
+        "minimumContentConfidenceScore": 0.8194188053487714,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 306,
+      "bottomRightX": 358,
+      "bottomRightY": 371,
+      "content": "In the absence of golden and silver jewels, jewels made of other metals except that of iron and brass, could be used below the belt. 33b-34a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999518133569071,
+        "minimumContentConfidenceScore": 0.999407808651395,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 375,
+      "bottomRightX": 312,
+      "bottomRightY": 400,
+      "content": "एतेषां भूषणादीनां यद् दातुं शक्यते नरैः ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.981926613490707,
+        "minimumContentConfidenceScore": 0.923767428907215,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 402,
+      "bottomRightX": 285,
+      "bottomRightY": 427,
+      "content": "तत् तद् दद्यात् सम्भवे तु सर्वमेव प्रदापयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9884806407176436,
+        "minimumContentConfidenceScore": 0.9766166317515029,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 427,
+      "bottomRightX": 357,
+      "bottomRightY": 490,
+      "content": "Of the aforesaid ornaments whatever a person may afford, shall be offered, and if it be possible, he may offer all of them. 34b-35a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998936141504161,
+        "minimumContentConfidenceScore": 0.9982790329332054,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 492,
+      "bottomRightX": 312,
+      "bottomRightY": 516,
+      "content": "चतुर्वर्गप्रदं त्वित्यं भूषणं सर्वसीत्यदम् ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8406726042796308,
+        "minimumContentConfidenceScore": 0.5165377330076857,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 516,
+      "bottomRightX": 285,
+      "bottomRightY": 542,
+      "content": "तुष्टिपुष्टिप्रीतिकरं यथाशक्तीष्टये सृजेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9651729934296778,
+        "minimumContentConfidenceScore": 0.9295115666421793,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 542,
+      "bottomRightX": 312,
+      "bottomRightY": 567,
+      "content": "इदं वा भूषणं प्रोक्तं सर्वदेवस्य तुष्टिदम् ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9468471544905291,
+        "minimumContentConfidenceScore": 0.6966528207784024,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 41,
+      "topLeftY": 568,
+      "bottomRightX": 356,
+      "bottomRightY": 679,
+      "content": "Thus the ornaments fulfil the objective of four-fold aim and bring happiness to all. Ornaments cause satisfaction, enrichment and pleases all, therefore, for achieving the desired end ornaments are to be presented. I have told you about adornment, which satisfies all gods. 35b-36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983273106148404,
+        "minimumContentConfidenceScore": 0.9417680358254017,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 681,
+      "bottomRightX": 281,
+      "bottomRightY": 708,
+      "content": "गन्धं च सम्यक् भृणुतं पुत्रो वेतालभैरवौ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9423280858183324,
+        "minimumContentConfidenceScore": 0.6728821950411636,
+        "blockTypeConfidenceScore": 0.999886525634273
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 708,
+      "bottomRightX": 309,
+      "bottomRightY": 733,
+      "content": "चूर्णाकृतो वा घृष्टो वा दाहाकषित एव वा ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9370482957888372,
+        "minimumContentConfidenceScore": 0.7393812726129302,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 733,
+      "bottomRightX": 288,
+      "bottomRightY": 758,
+      "content": "रसः सम्मर्दजो वापि प्राप्यञ्जोद्भव एव वा ।*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8765584544441191,
+        "minimumContentConfidenceScore": 0.7356044950991137,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 758,
+      "bottomRightX": 313,
+      "bottomRightY": 782,
+      "content": "गन्धः पञ्चविधः प्रोक्तो देवानां प्रीतिदायकः ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898412590713201,
+        "minimumContentConfidenceScore": 0.9455482975995859,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 37,
+      "topLeftY": 784,
+      "bottomRightX": 353,
+      "bottomRightY": 874,
+      "content": "O my sons Vetāla and Bhairava! I am going to tell you about perfumery, listen to it minutely. The perfumery is either powdered grain or grinding paste, or extract by burning, or the juice by crushing, or obtained from the limbs",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999364899375773,
+        "minimumContentConfidenceScore": 0.9811918373728685,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 396,
+      "topLeftY": 97,
+      "bottomRightX": 706,
+      "bottomRightY": 139,
+      "content": "of animals. These perfumery is said to be of five kinds, which causes delight to gods. 37-38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999106267612691,
+        "minimumContentConfidenceScore": 0.9989528635246944,
+        "blockTypeConfidenceScore": 0.9999780659713836
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 139,
+      "bottomRightX": 636,
+      "bottomRightY": 165,
+      "content": "गन्धचूर्णं गन्धपत्रं चूर्णं सुमनसस्तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908605495796188,
+        "minimumContentConfidenceScore": 0.9725832187275647,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 165,
+      "bottomRightX": 663,
+      "bottomRightY": 190,
+      "content": "प्रशस्तगन्धयुक्तानां पत्रचूर्णानि यानि तु ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.98916097926971,
+        "minimumContentConfidenceScore": 0.974790562361882,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 190,
+      "bottomRightX": 636,
+      "bottomRightY": 215,
+      "content": "तानि गन्धवहानि स्युः सगन्धः प्रथमः स्मृतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.975305775912813,
+        "minimumContentConfidenceScore": 0.8679875385663274,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 396,
+      "topLeftY": 217,
+      "bottomRightX": 706,
+      "bottomRightY": 302,
+      "content": "The powder of scented elements, sweet smelling leaves, the powder of flowers, and the powder of the leaves of the trees having nice smell, these constitute the first kind of perfumery. 39-40a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999464986807306,
+        "minimumContentConfidenceScore": 0.9993839485330059,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 303,
+      "bottomRightX": 663,
+      "bottomRightY": 329,
+      "content": "घृष्टो मलयजो गन्धः सचूर्णाकृतमेरुणा ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9795747847454825,
+        "minimumContentConfidenceScore": 0.9070169490710803,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 329,
+      "bottomRightX": 634,
+      "bottomRightY": 354,
+      "content": "अगुरुप्रभृतिश्चापि यस्य पङ्क्तः प्रदीयते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9328199087581087,
+        "minimumContentConfidenceScore": 0.7218220254791939,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 354,
+      "bottomRightX": 672,
+      "bottomRightY": 380,
+      "content": "गन्धो दृष्ट्वामघृष्टोऽयं द्वितीयः परिकीर्तितः ॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9490992256639623,
+        "minimumContentConfidenceScore": 0.8791339119747427,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 396,
+      "topLeftY": 381,
+      "bottomRightX": 705,
+      "bottomRightY": 492,
+      "content": "The paste type of perfumery is that which is obtained from the wood of the trees grown on the mountain Malaya and Meru and the wood of *aguru* (fragrant *aloe* wood) and others, the paste (*paṅka*) of which is offered. This is the second variety and called paste (*ghṛṣṭa*) perfumery. 40b-41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979809275996143,
+        "minimumContentConfidenceScore": 0.9427967875518832,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 493,
+      "bottomRightX": 628,
+      "bottomRightY": 515,
+      "content": "देवदार्वगुरुपद्मगन्धसारान्तं चन्दनाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9425036563623088,
+        "minimumContentConfidenceScore": 0.85151069524662,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 516,
+      "bottomRightX": 668,
+      "bottomRightY": 542,
+      "content": "प्रियादीनां च यो दग्ध्वा गृह्यते दाहजो रसः ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9763222906091957,
+        "minimumContentConfidenceScore": 0.8728681526286772,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 542,
+      "bottomRightX": 633,
+      "bottomRightY": 566,
+      "content": "सदाहाकषितो गन्धस्तृतीयः परिकीर्तितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9788687891387542,
+        "minimumContentConfidenceScore": 0.9357670948846151,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 394,
+      "topLeftY": 567,
+      "bottomRightX": 705,
+      "bottomRightY": 676,
+      "content": "The perfumery which is obtained by burning the woods of *devadāru*, *aguru*, *padma*, *gandhasāra*, *candana*, *priya* and others is called liquid perfumery by burning, because the liquid is extracted by burning; this is the third variety of perfumery. 42-43a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992689383229669,
+        "minimumContentConfidenceScore": 0.8912651571111825,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 674,
+      "bottomRightX": 660,
+      "bottomRightY": 698,
+      "content": "सुगन्धकरवोविल्वगन्धीनि तिलकं तथा ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9861689087362628,
+        "minimumContentConfidenceScore": 0.9494894946111554,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 698,
+      "bottomRightX": 637,
+      "bottomRightY": 724,
+      "content": "प्रभृतीनां रसो योऽसौ निष्पीड्य परिगृह्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9372774301414681,
+        "minimumContentConfidenceScore": 0.7532112728000729,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 724,
+      "bottomRightX": 667,
+      "bottomRightY": 749,
+      "content": "ससम्मर्दोद्भवो गन्धः सम्मर्दज इतीध्यते ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.951555212246304,
+        "minimumContentConfidenceScore": 0.7772219592043444,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 750,
+      "bottomRightX": 704,
+      "bottomRightY": 837,
+      "content": "The juice substance which is extracted by pressing sweet smelling *karavi* flowers, *bliva*, *gandhini*, *tiloka*, and such other things is called *śammardāja*, perfumery by pressing, because the juice obtained by pressing the items. 43b-44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9875519362442489,
+        "minimumContentConfidenceScore": 0.7315906231556824,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 838,
+      "bottomRightX": 636,
+      "bottomRightY": 862,
+      "content": "मृगनाभिसमुद्भूतस्तत्कोषोद्भव एव वा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9835180900291484,
+        "minimumContentConfidenceScore": 0.9378480115175766,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 862,
+      "bottomRightX": 674,
+      "bottomRightY": 888,
+      "content": "गन्धः प्राप्यञ्जचः प्रोक्तो मोददः स्वर्गवासिनाम् ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9704916030147229,
+        "minimumContentConfidenceScore": 0.8615542300420714,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 30,
+      "topLeftY": 909,
+      "bottomRightX": 357,
+      "bottomRightY": 935,
+      "content": "1. अयोमयमृतं V. 2. नित्यं M. 3. नौ M. *मुद्रितपुस्तके अधिक B.V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9636288018850917,
+        "minimumContentConfidenceScore": 0.6747682928120258,
+        "blockTypeConfidenceScore": 0.7525891817177199
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 386,
+      "topLeftY": 906,
+      "bottomRightX": 707,
+      "bottomRightY": 929,
+      "content": "1. घृष्ट्वामघृष्टगन्धोऽयं M.B. 2. ग्रहाशालशारान्त M.V. 3. गन्धः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9614683610992396,
+        "minimumContentConfidenceScore": 0.7763884723912352,
+        "blockTypeConfidenceScore": 0.9987933907079452
+      },
+      "type": "references"
+    }
+  ]
+}

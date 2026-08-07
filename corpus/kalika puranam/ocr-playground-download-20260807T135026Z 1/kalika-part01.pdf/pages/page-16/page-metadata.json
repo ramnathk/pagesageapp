@@ -1,0 +1,405 @@
+{
+  "index": 15,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1022,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9545973605723642,
+    "minimumPageConfidenceScore": 0.20321955992261
+  },
+  "blocks": [
+    {
+      "topLeftX": 629,
+      "topLeftY": 35,
+      "bottomRightX": 719,
+      "bottomRightY": 54,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957450741051678,
+        "minimumContentConfidenceScore": 0.9957450741051678,
+        "blockTypeConfidenceScore": 0.9995708632260255
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 92,
+      "bottomRightX": 364,
+      "bottomRightY": 170,
+      "content": "IV. Shastri and Gui, Calcutta Sans. College Cat. IV. pp. 10-11, Nos 13-14, both are worn out. No. 14 calls it *Kali-purāṇa*.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9868383739195384,
+        "minimumContentConfidenceScore": 0.8224251446601197,
+        "blockTypeConfidenceScore": 0.48703069845535246
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 166,
+      "bottomRightX": 366,
+      "bottomRightY": 243,
+      "content": "V. Mitra, *Notices*, 1, p. 80, No. 149, a complete *Nāgara* MS. R.C. Hazra observes that contents of these MSS (in ASB. and Sans. College) are the same with that of the printed ones.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944698853808169,
+        "minimumContentConfidenceScore": 0.8531184175475031,
+        "blockTypeConfidenceScore": 0.9998961794900081
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 238,
+      "bottomRightX": 369,
+      "bottomRightY": 316,
+      "content": "VI. Existence of the manuscripts of *KP.* has also been noticed in some other places by scholars and listed in the Catalogues of manuscripts. Some of them are :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9879839132693304,
+        "minimumContentConfidenceScore": 0.8119964844268764,
+        "blockTypeConfidenceScore": 0.9999781851762466
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 313,
+      "bottomRightX": 318,
+      "bottomRightY": 344,
+      "content": "(a) Keith, *India Off. Cat.* 11, i. pp. 907-908 ;",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9823994362680277,
+        "minimumContentConfidenceScore": 0.9120395552191164,
+        "blockTypeConfidenceScore": 0.8408047354046443
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 332,
+      "bottomRightX": 373,
+      "bottomRightY": 413,
+      "content": "(b) Chakravarty *Bangiya Sahitya Parishad Cat.* pp. 69-70, MS. Nos. 1240, 1241, complete in Bengali script ;",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972733249781572,
+        "minimumContentConfidenceScore": 0.9717193055545184,
+        "blockTypeConfidenceScore": 0.9999803308534772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 407,
+      "bottomRightX": 375,
+      "bottomRightY": 460,
+      "content": "(c) *Benaras Sans. College Cat.*, p. 337, two complete *Nāgara* MSS ;",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9938058486695969,
+        "minimumContentConfidenceScore": 0.9520873768480331,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 457,
+      "bottomRightX": 282,
+      "bottomRightY": 486,
+      "content": "(d) Burnell, *Classified Index*, p. 187 ;",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996752065597914,
+        "minimumContentConfidenceScore": 0.9816160470374281,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 475,
+      "bottomRightX": 378,
+      "bottomRightY": 528,
+      "content": "(e) Hiralal, *Cat. of Sans. & Pkt. MSS in Central Province and Berar*, p. 81.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982920282221104,
+        "minimumContentConfidenceScore": 0.9924203425981593,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 527,
+      "bottomRightX": 260,
+      "bottomRightY": 553,
+      "content": "(f) Roth, *Tuebingen Cat.* p. 13 ;",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9866851117527778,
+        "minimumContentConfidenceScore": 0.9406545814905275,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 544,
+      "bottomRightX": 380,
+      "bottomRightY": 595,
+      "content": "(g) P.P.S. Sastri, *Tanjore Cat.* XV. pp. 7163-64. No. 10656 (incomplete) ;",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950196102030248,
+        "minimumContentConfidenceScore": 0.9619453006253534,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 589,
+      "bottomRightX": 387,
+      "bottomRightY": 775,
+      "content": "(h) Dacca Univ. MSS No. 56, 90 Cps. complete, *śaka* 1648, No. 583 B. 96 Chs. complete, *śaka* 1672 ; No. 633, 95 Chs. complete, *śaka* 1767 ; No. 877, incomplete ; No. 943, 90 chs. complete ; No. 2671, incomplete ; No. 2890, 90 chs. complete, No. 3268, 90 ch. complete, *śaka* 1716 ; and No. 4235, incomplete. All these manuscripts are in Bengali script.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954540933745667,
+        "minimumContentConfidenceScore": 0.8163783092256713,
+        "blockTypeConfidenceScore": 0.9999619736836097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 771,
+      "bottomRightX": 389,
+      "bottomRightY": 842,
+      "content": "(i) M. Rangacharya, *Madras Cat.*, IV, ii, pp. 1608-1610 Nos. 242 & 243, 90 chapters, complete, in Telugu script.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963525323779221,
+        "minimumContentConfidenceScore": 0.9434086815207343,
+        "blockTypeConfidenceScore": 0.9999874831811497
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 838,
+      "bottomRightX": 391,
+      "bottomRightY": 890,
+      "content": "(j) Welur, *Berlin Cat.* of 1853, p. 127, No. 447 complete in Bengali character.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989355529066272,
+        "minimumContentConfidenceScore": 0.9892033643504353,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 885,
+      "bottomRightX": 394,
+      "bottomRightY": 954,
+      "content": "(k) Kāmarūpa Anusandhāna Samiti (Assam Research Society) Guwahati ; *Cat. of MSS*, 86, one MS in old Assamese script, 90 chapters, complete.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956623699447099,
+        "minimumContentConfidenceScore": 0.958708108427218,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 81,
+      "bottomRightX": 719,
+      "bottomRightY": 128,
+      "content": "(l) *Ganganath Jha Kendriya Sanskrit Vidyapeeth Cat.* Purapaitihāsa, Vol. I, part I, 2 MSS.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9699188170286224,
+        "minimumContentConfidenceScore": 0.6916163413425536,
+        "blockTypeConfidenceScore": 0.9998699595757519
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 132,
+      "bottomRightX": 724,
+      "bottomRightY": 253,
+      "content": "I. S. No. 269 (Ac. No. 3303/252) in Maithili script, incomplete and illegible in some places. The work runs up to 87th Ch. (incomplete). The last verse at the end of 86th Ch. reads like *phalaśruti*.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994196531956983,
+        "minimumContentConfidenceScore": 0.9869337240001657,
+        "blockTypeConfidenceScore": 0.9999356311290551
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 259,
+      "bottomRightX": 667,
+      "bottomRightY": 309,
+      "content": "*ekāgramanaso yastu śṛṇuyād idamuttamam | tasya santati-vicchedo na kadācid bhaviṣyati ||*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8958056923780936,
+        "minimumContentConfidenceScore": 0.6357399416999268,
+        "blockTypeConfidenceScore": 0.9995747229853186
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 309,
+      "bottomRightX": 728,
+      "bottomRightY": 359,
+      "content": "[*iti śrī Kālikāpurāṇe bhairava-vaṁśānukirttanam nāmaṣadaśītiṣaṇo'dhyāyaḥ.*]",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8237294819311742,
+        "minimumContentConfidenceScore": 0.6365846318882382,
+        "blockTypeConfidenceScore": 0.9998412384322287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 357,
+      "bottomRightX": 730,
+      "bottomRightY": 454,
+      "content": "II. The second MSS. No. 4841 (Ac. No. 4836/449) is also in Maithili script, complete, the chapter number is not mentioned, scribe is Somadatta, Samvat 1972. The concluding verse reads :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977910321643888,
+        "minimumContentConfidenceScore": 0.954688839904983,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 460,
+      "bottomRightX": 684,
+      "bottomRightY": 485,
+      "content": "*iti sakala-guṇād vai varṇa-doṣasya nityam*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.971670940805617,
+        "minimumContentConfidenceScore": 0.9238840457829731,
+        "blockTypeConfidenceScore": 0.9999898673126559
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 484,
+      "bottomRightX": 671,
+      "bottomRightY": 507,
+      "content": "*bhavati kaluṣahīnaḥ śrī tri-vidāhe svamanīraḥ |*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8867888531971699,
+        "minimumContentConfidenceScore": 0.6503694864502793,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 507,
+      "bottomRightX": 633,
+      "bottomRightY": 532,
+      "content": "*satatamakhila-vettā sa bhaved etsyatu |*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9177085287356539,
+        "minimumContentConfidenceScore": 0.7805587625061329,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 532,
+      "bottomRightX": 653,
+      "bottomRightY": 556,
+      "content": "*sa ca bhavati jitārī roga-śoka-pramuktaḥ ||*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.937697763512802,
+        "minimumContentConfidenceScore": 0.702818050525596,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 556,
+      "bottomRightX": 728,
+      "bottomRightY": 581,
+      "content": "[*iti śrī kālikā-purāṇe tripura-bhairavibālā tripurā-kalpah.*]",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9195163702756511,
+        "minimumContentConfidenceScore": 0.7029562007565696,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 590,
+      "bottomRightX": 737,
+      "bottomRightY": 713,
+      "content": "These manuscripts are not mentioned by any one. These two verses from the above mentioned manuscripts are quoted to show their importance. On scrutiny it is seen that the text of these MSS begins as in the *KP.* but differs towards the end.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996131740675802,
+        "minimumContentConfidenceScore": 0.9898539072899143,
+        "blockTypeConfidenceScore": 0.9999837877990074
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 713,
+      "bottomRightX": 737,
+      "bottomRightY": 763,
+      "content": "5.2. VII. There are some manuscripts of this work which have not yet been listed in any catalogue of Sanskrit MSS.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999942184968674,
+        "minimumContentConfidenceScore": 0.9994013660860338,
+        "blockTypeConfidenceScore": 0.9984787039126899
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 765,
+      "bottomRightX": 740,
+      "bottomRightY": 836,
+      "content": "(a) Kāmarūpa Sanskrit Sañjivant Sabhā Library, Nalbari, Assam, one MS, 90 Chapters, in old Assamese script, complete.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9907541745006644,
+        "minimumContentConfidenceScore": 0.8708702722585501,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 840,
+      "bottomRightX": 740,
+      "bottomRightY": 889,
+      "content": "(b) One MS, with the present author, 90 chapters, in old Assamese script, complete.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999547836273822,
+        "minimumContentConfidenceScore": 0.9997903284709777,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 895,
+      "bottomRightX": 745,
+      "bottomRightY": 945,
+      "content": "(c) (P) Pt. Baldev Upadhyaya of Varanasi in his preface, in Hindi, to the edition of *KP.* (1972) by the present-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950208479638256,
+        "minimumContentConfidenceScore": 0.9236270827473776,
+        "blockTypeConfidenceScore": 0.9999706753740273
+      },
+      "type": "text"
+    }
+  ]
+}

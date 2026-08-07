@@ -1,0 +1,548 @@
+{
+  "index": 21,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1024,
+    "width": 755
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9598684458111632,
+    "minimumPageConfidenceScore": 0.23085551405452787
+  },
+  "blocks": [
+    {
+      "topLeftX": 59,
+      "topLeftY": 43,
+      "bottomRightX": 91,
+      "bottomRightY": 62,
+      "content": "566",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994472937574911,
+        "minimumContentConfidenceScore": 0.9994472937574911,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 639,
+      "topLeftY": 38,
+      "bottomRightX": 739,
+      "bottomRightY": 65,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991567462852221,
+        "minimumContentConfidenceScore": 0.991567462852221,
+        "blockTypeConfidenceScore": 0.9999949932496576
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 89,
+      "bottomRightX": 367,
+      "bottomRightY": 117,
+      "content": "ॐ ईं ईशानरूपाय ततो मनोभवाय वै ॥१६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8065896979837355,
+        "minimumContentConfidenceScore": 0.41583864093218836,
+        "blockTypeConfidenceScore": 0.9920538555207112
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 119,
+      "bottomRightX": 332,
+      "bottomRightY": 145,
+      "content": "नम इत्यन्ततः प्रोक्तो मूढनीशानं न्यसेत् पुनः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9411363982909339,
+        "minimumContentConfidenceScore": 0.7509206430360439,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 146,
+      "bottomRightX": 366,
+      "bottomRightY": 170,
+      "content": "वक्त्रे तत्पुरुषं चापि वीजेन मकरध्वजम् ॥१६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9443133906611392,
+        "minimumContentConfidenceScore": 0.8064209356933615,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 171,
+      "bottomRightX": 332,
+      "bottomRightY": 195,
+      "content": "हृदये घोरकन्दर्पमाखवीजेन वै न्यसेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9619874790784511,
+        "minimumContentConfidenceScore": 0.8707576619786379,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 196,
+      "bottomRightX": 366,
+      "bottomRightY": 221,
+      "content": "शिश्ने वा वामदेवं तु मन्यमयं चापि विन्यसेत् ॥१६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.878158488626852,
+        "minimumContentConfidenceScore": 0.5108073068869877,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 222,
+      "bottomRightX": 330,
+      "bottomRightY": 246,
+      "content": "सद्योजातं पादद्वये कामदेवं च विन्यसेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9657881646332367,
+        "minimumContentConfidenceScore": 0.894111521220321,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 252,
+      "bottomRightX": 388,
+      "bottomRightY": 433,
+      "content": "\"Om isānarūpāya manobhavāya namah\" (obesance to Manobhava in the form of Isāna) thus saying an adept should put Isāna on the head, and he should put Makaradhvaja (Kāma) in the form of Tatpurāsa with the first bija of Tripura on the face, Kandarpa (Kāma) in the form of Aghora with the first bija of Tripura on the bosom, Manmatha (Kāma) in the form of Vāmodeva on the penis, and Kāmadeva in the form of Sadyojāta on two feet. 162b-165a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9762750954348952,
+        "minimumContentConfidenceScore": 0.6293512263978776,
+        "blockTypeConfidenceScore": 0.999292755014804
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 435,
+      "bottomRightX": 363,
+      "bottomRightY": 461,
+      "content": "ॐकारं च हकारं च रेफमेकत्र सन्धितम् ॥१६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.933656915577609,
+        "minimumContentConfidenceScore": 0.7670141611140191,
+        "blockTypeConfidenceScore": 0.9999574440950153
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 462,
+      "bottomRightX": 327,
+      "bottomRightY": 487,
+      "content": "प्रान्तस्वरं वाग्भवायं स्वरह्ने स्वैस्तु पञ्चभिः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7008369073792522,
+        "minimumContentConfidenceScore": 0.5387458194092204,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 488,
+      "bottomRightX": 362,
+      "bottomRightY": 513,
+      "content": "एभिस्तु पञ्चभिर्मन्त्रैरीशनादीनि विन्यसेत् ॥१६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.981012860713549,
+        "minimumContentConfidenceScore": 0.9340606966229694,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 515,
+      "bottomRightX": 326,
+      "bottomRightY": 542,
+      "content": "वक्त्राणि पूर्वमुक्तानि स्वमुखोघ्रं तु पूर्वतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9403658786791496,
+        "minimumContentConfidenceScore": 0.7577175992902524,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 542,
+      "bottomRightX": 361,
+      "bottomRightY": 567,
+      "content": "दक्षिणोत्तरयोः पश्चात् पश्चिमे चापि विन्यसेत् ॥१६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9798680451794438,
+        "minimumContentConfidenceScore": 0.9010011045145208,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 571,
+      "bottomRightX": 385,
+      "bottomRightY": 706,
+      "content": "When \"Om, ha, ra are joined together and the vowel last but one, and the first syllable of vāgbhava bija, provided with the five short vowels thus that constitute five mantras; with these five mantras an adept should put Isāana and others (Tatpuruṣa, Ghora, Vāmadeva and Sadyojāta)* on the face which is stated above; such as, on above the face, on the",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946457172994106,
+        "minimumContentConfidenceScore": 0.8650358311542903,
+        "blockTypeConfidenceScore": 0.9999879600069962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 730,
+      "bottomRightX": 261,
+      "bottomRightY": 752,
+      "content": "1. ईं V. 2. ...बीज M. 3. सकारं च M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9491438092129062,
+        "minimumContentConfidenceScore": 0.6729119139063053,
+        "blockTypeConfidenceScore": 0.8704057013295738
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 756,
+      "bottomRightX": 382,
+      "bottomRightY": 800,
+      "content": "* Tatpurusa and four others are the manifestations of Śiva. only four of them are mentioned.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9867215940307146,
+        "minimumContentConfidenceScore": 0.8382732289908832,
+        "blockTypeConfidenceScore": 0.9889661866918416
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 804,
+      "bottomRightX": 259,
+      "bottomRightY": 824,
+      "content": "* The five mantras are as follows:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958499370188383,
+        "minimumContentConfidenceScore": 0.9774754033602054,
+        "blockTypeConfidenceScore": 0.9998289639225073
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 826,
+      "bottomRightX": 354,
+      "bottomRightY": 850,
+      "content": "(a) \"saharom om im isānarūpāya manobhavāya namah\".",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8968644875616345,
+        "minimumContentConfidenceScore": 0.5282569911229156,
+        "blockTypeConfidenceScore": 0.9566777724271754
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 851,
+      "bottomRightX": 351,
+      "bottomRightY": 874,
+      "content": "(b) \"saharūm om tatpuruṣāya makaradhvajāya namah.\"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.974426343658275,
+        "minimumContentConfidenceScore": 0.921832424620906,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 875,
+      "bottomRightX": 306,
+      "bottomRightY": 896,
+      "content": "(c) \"saharum om aghora-kandarpaṇa namah.\"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9713688588908426,
+        "minimumContentConfidenceScore": 0.8841665110942603,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 897,
+      "bottomRightX": 360,
+      "bottomRightY": 919,
+      "content": "(d) \"saharim om vāma vāmdevāya manmathāya namah.\"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992848977401274,
+        "minimumContentConfidenceScore": 0.9827033261038358,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 920,
+      "bottomRightX": 332,
+      "bottomRightY": 943,
+      "content": "(e) \"saharim om sadyojātāya kāmadevāya namah.\"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9725189656102309,
+        "minimumContentConfidenceScore": 0.9310734691284855,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 85,
+      "bottomRightX": 738,
+      "bottomRightY": 130,
+      "content": "eastern, the southern, northern and the western part of the face, respectively. 165b-167",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997408109178624,
+        "minimumContentConfidenceScore": 0.9979342070938824,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 130,
+      "bottomRightX": 682,
+      "bottomRightY": 157,
+      "content": "हृदयादिषडङ्गानि दीर्घराखस्वरैः पुनः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9229727597447184,
+        "minimumContentConfidenceScore": 0.8561360048123389,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 157,
+      "bottomRightX": 719,
+      "bottomRightY": 182,
+      "content": "न्यसेत् ततः पञ्चवाणान् मूर्धीदिष्वथ विन्यसेत् ॥१६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.950284488301821,
+        "minimumContentConfidenceScore": 0.7142933436992567,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 183,
+      "bottomRightX": 738,
+      "bottomRightY": 271,
+      "content": "The six long vowels provided with the first vowel are to be put on six limbs, the bosom and others. There after the five arrows of kāma should be put on the head and other parts (of the body). 168",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999254149189969,
+        "minimumContentConfidenceScore": 0.9987627912338134,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 272,
+      "bottomRightX": 682,
+      "bottomRightY": 297,
+      "content": "ॐ ह्रीं क्लीं सौं द्रावणाय न्यसेन्मूर्ध्नि ततः पुनः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9410231612514005,
+        "minimumContentConfidenceScore": 0.847885340213971,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 298,
+      "bottomRightX": 718,
+      "bottomRightY": 324,
+      "content": "ॐ ह्रीं क्षोभणवाणाय पद्भ्यां नम इतीरयेत् ॥१६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9526753380024136,
+        "minimumContentConfidenceScore": 0.8548103223604785,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 326,
+      "bottomRightX": 738,
+      "bottomRightY": 393,
+      "content": "Again \"Om hrīm klīm saum drāvaṇāya\" this mantra should be placed on the head. Om hrīm kṣobhāṇa-bāṇāya pad-bhyām namah\" saying thus it should be placed on the feet. 169",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9525256232785795,
+        "minimumContentConfidenceScore": 0.4757088671804009,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 394,
+      "bottomRightX": 702,
+      "bottomRightY": 419,
+      "content": "ॐ क्लीं क्लीं ह्रीं समाप्यन्तु षट्कारान्तार्धचन्द्रकैः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9808116666127219,
+        "minimumContentConfidenceScore": 0.9168094693041207,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 420,
+      "bottomRightX": 718,
+      "bottomRightY": 446,
+      "content": "वक्त्रे वशीकृतं लिङ्गे सम्मोहनमथो न्यसेत् ॥१७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9813682487631636,
+        "minimumContentConfidenceScore": 0.9257661169684882,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 449,
+      "bottomRightX": 738,
+      "bottomRightY": 560,
+      "content": "Om klīm klīm krīm\" these followed by sa and provided with ardhacandra (crescent moon) and bindu (dot) are intended for allurement, this mantra is to be put on the face; the sammohana (causing illusion of mind) should be put on the penis. 170",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818066165020866,
+        "minimumContentConfidenceScore": 0.5145883282657764,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 563,
+      "bottomRightX": 684,
+      "bottomRightY": 589,
+      "content": "आकर्षणं तथा वाणं हृदि मन्त्रैः क्रमान्यसेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.95179656190449,
+        "minimumContentConfidenceScore": 0.8749566002134687,
+        "blockTypeConfidenceScore": 0.999969006545237
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 590,
+      "bottomRightX": 738,
+      "bottomRightY": 655,
+      "content": "The same way the arrow called ākarṣaṇa (attraction) should be placed on the bosom by uttering mantras, one after another. 171a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982467239204108,
+        "minimumContentConfidenceScore": 0.964558691672618,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 660,
+      "bottomRightX": 718,
+      "bottomRightY": 686,
+      "content": "वाग्भवाचन्तकारान्तो वषट्कारसमन्वितः ॥१७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9213456461706381,
+        "minimumContentConfidenceScore": 0.8344137164996995,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 687,
+      "bottomRightX": 685,
+      "bottomRightY": 712,
+      "content": "त्रिःशेषस्वर एवात्र चन्द्रार्धो विन्दुसंगुतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9031563709445003,
+        "minimumContentConfidenceScore": 0.7275489768612476,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 713,
+      "bottomRightX": 718,
+      "bottomRightY": 739,
+      "content": "एभिस्तु पञ्चभिर्मन्त्रैरष्टशक्तोः क्रमादिमाः ॥१७२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9823879843339657,
+        "minimumContentConfidenceScore": 0.9411812895200307,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 739,
+      "bottomRightX": 685,
+      "bottomRightY": 765,
+      "content": "एतेषु चाष्टस्यानेषु विन्यसेन्मन्त्रवित् पुनः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818375564082148,
+        "minimumContentConfidenceScore": 0.954064937839116,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 765,
+      "bottomRightX": 740,
+      "bottomRightY": 899,
+      "content": "If Vāgbhavabīja and others added by a, and vāsaṭkāra, ending with the last three vowels, and provided with candra and bindu—these constitute the five mantras, and with these five mantras the following eight titular goddesses (śaktis) should be placed on eight parts of the body in proper order by the wise adept, the possessor of knowledge of mantras. 171b-173a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992388272970037,
+        "minimumContentConfidenceScore": 0.6942288078192866,
+        "blockTypeConfidenceScore": 0.9996432147292739
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 908,
+      "bottomRightX": 722,
+      "bottomRightY": 935,
+      "content": "1. ह्रीं V. 2. ह्रीं V. 3. प्लीं V. 4. वाग्भवाचं दकारान्तो M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9362676977960235,
+        "minimumContentConfidenceScore": 0.6659113932671314,
+        "blockTypeConfidenceScore": 0.9592285374497973
+      },
+      "type": "text"
+    }
+  ]
+}

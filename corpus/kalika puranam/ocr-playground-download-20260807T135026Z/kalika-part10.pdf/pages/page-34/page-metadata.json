@@ -1,0 +1,665 @@
+{
+  "index": 33,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1020,
+    "width": 762
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9978251169738095,
+    "minimumPageConfidenceScore": 0.22496140719621371
+  },
+  "blocks": [
+    {
+      "topLeftX": 0,
+      "topLeftY": 0,
+      "bottomRightX": 761,
+      "bottomRightY": 19,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9769081630080565,
+        "minimumContentConfidenceScore": 0.33128333591286374,
+        "blockTypeConfidenceScore": 0.9945210579020689
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 19,
+      "bottomRightX": 761,
+      "bottomRightY": 40,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932038402263615,
+        "minimumContentConfidenceScore": 0.8009892284962722,
+        "blockTypeConfidenceScore": 0.9998870737143082
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 40,
+      "bottomRightX": 761,
+      "bottomRightY": 60,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963534885327981,
+        "minimumContentConfidenceScore": 0.8915902507855021,
+        "blockTypeConfidenceScore": 0.9999964695844956
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 60,
+      "bottomRightX": 761,
+      "bottomRightY": 81,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943322987711989,
+        "minimumContentConfidenceScore": 0.6412885313587834,
+        "blockTypeConfidenceScore": 0.9999854199996635
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 81,
+      "bottomRightX": 761,
+      "bottomRightY": 101,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967622404164164,
+        "minimumContentConfidenceScore": 0.8248017202865965,
+        "blockTypeConfidenceScore": 0.9999967171748789
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 101,
+      "bottomRightX": 761,
+      "bottomRightY": 122,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998334685720821,
+        "minimumContentConfidenceScore": 0.9315199234805247,
+        "blockTypeConfidenceScore": 0.9999970748005307
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 122,
+      "bottomRightX": 761,
+      "bottomRightY": 142,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998951803121099,
+        "minimumContentConfidenceScore": 0.9459230172342945,
+        "blockTypeConfidenceScore": 0.999999009647442
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 142,
+      "bottomRightX": 761,
+      "bottomRightY": 162,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987127087172608,
+        "minimumContentConfidenceScore": 0.945817963367011,
+        "blockTypeConfidenceScore": 0.9999987803994852
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 162,
+      "bottomRightX": 761,
+      "bottomRightY": 183,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990318333764615,
+        "minimumContentConfidenceScore": 0.9518548205633058,
+        "blockTypeConfidenceScore": 0.9999991105164351
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 183,
+      "bottomRightX": 761,
+      "bottomRightY": 203,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991737663362041,
+        "minimumContentConfidenceScore": 0.9572443582793656,
+        "blockTypeConfidenceScore": 0.9999990646669562
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 203,
+      "bottomRightX": 761,
+      "bottomRightY": 224,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991186558031386,
+        "minimumContentConfidenceScore": 0.9571923672200122,
+        "blockTypeConfidenceScore": 0.9999992297255169
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 224,
+      "bottomRightX": 761,
+      "bottomRightY": 244,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992798780997678,
+        "minimumContentConfidenceScore": 0.9620137613139754,
+        "blockTypeConfidenceScore": 0.999999724901756
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 244,
+      "bottomRightX": 761,
+      "bottomRightY": 264,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992007416078278,
+        "minimumContentConfidenceScore": 0.9618766484753221,
+        "blockTypeConfidenceScore": 0.9999996698821269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 264,
+      "bottomRightX": 761,
+      "bottomRightY": 285,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988215975485889,
+        "minimumContentConfidenceScore": 0.9469135824373985,
+        "blockTypeConfidenceScore": 0.9999996607121622
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 285,
+      "bottomRightX": 761,
+      "bottomRightY": 305,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987677714810095,
+        "minimumContentConfidenceScore": 0.9517396980908923,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 305,
+      "bottomRightX": 761,
+      "bottomRightY": 326,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992752840948225,
+        "minimumContentConfidenceScore": 0.9618774188786262,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 326,
+      "bottomRightX": 761,
+      "bottomRightY": 346,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994675077743995,
+        "minimumContentConfidenceScore": 0.9701181778138156,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 346,
+      "bottomRightX": 761,
+      "bottomRightY": 367,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995303664795379,
+        "minimumContentConfidenceScore": 0.9765716627919434,
+        "blockTypeConfidenceScore": 0.9999998257710705
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 367,
+      "bottomRightX": 761,
+      "bottomRightY": 387,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995725125150503,
+        "minimumContentConfidenceScore": 0.9792406225195387,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 387,
+      "bottomRightX": 761,
+      "bottomRightY": 407,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995958323694607,
+        "minimumContentConfidenceScore": 0.9816270707375842,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 407,
+      "bottomRightX": 761,
+      "bottomRightY": 428,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994688302699458,
+        "minimumContentConfidenceScore": 0.9764787869192629,
+        "blockTypeConfidenceScore": 0.99999975241154
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 428,
+      "bottomRightX": 761,
+      "bottomRightY": 448,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994413427481031,
+        "minimumContentConfidenceScore": 0.9792021008662063,
+        "blockTypeConfidenceScore": 0.999999000477156
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 448,
+      "bottomRightX": 761,
+      "bottomRightY": 469,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993581102689129,
+        "minimumContentConfidenceScore": 0.9780094405859843,
+        "blockTypeConfidenceScore": 0.9999987437190807
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 469,
+      "bottomRightX": 761,
+      "bottomRightY": 489,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995896956762436,
+        "minimumContentConfidenceScore": 0.9836893894819789,
+        "blockTypeConfidenceScore": 0.9999995415029579
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 489,
+      "bottomRightX": 761,
+      "bottomRightY": 509,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995912687297143,
+        "minimumContentConfidenceScore": 0.9837132678397515,
+        "blockTypeConfidenceScore": 0.9999998349410235
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 509,
+      "bottomRightX": 761,
+      "bottomRightY": 530,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991857281998927,
+        "minimumContentConfidenceScore": 0.9635237130861849,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 530,
+      "bottomRightX": 761,
+      "bottomRightY": 550,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995441013901456,
+        "minimumContentConfidenceScore": 0.981562977465275,
+        "blockTypeConfidenceScore": 0.9999996698821269
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 550,
+      "bottomRightX": 761,
+      "bottomRightY": 571,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996173916925488,
+        "minimumContentConfidenceScore": 0.9836951556345354,
+        "blockTypeConfidenceScore": 0.999999724901756
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 571,
+      "bottomRightX": 761,
+      "bottomRightY": 591,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996317528115872,
+        "minimumContentConfidenceScore": 0.9836976933386975,
+        "blockTypeConfidenceScore": 0.9999998257710705
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 591,
+      "bottomRightX": 761,
+      "bottomRightY": 612,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994488105384679,
+        "minimumContentConfidenceScore": 0.9792214198695899,
+        "blockTypeConfidenceScore": 0.9999998166011284
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 612,
+      "bottomRightX": 761,
+      "bottomRightY": 632,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995592876969422,
+        "minimumContentConfidenceScore": 0.9815501136060122,
+        "blockTypeConfidenceScore": 0.9999998257710705
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 632,
+      "bottomRightX": 761,
+      "bottomRightY": 652,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996570758727178,
+        "minimumContentConfidenceScore": 0.9837209965484054,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 652,
+      "bottomRightX": 761,
+      "bottomRightY": 673,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996714265546388,
+        "minimumContentConfidenceScore": 0.985586431727133,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 673,
+      "bottomRightX": 761,
+      "bottomRightY": 693,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997044346487558,
+        "minimumContentConfidenceScore": 0.987247564696157,
+        "blockTypeConfidenceScore": 0.9999996056925364
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 693,
+      "bottomRightX": 761,
+      "bottomRightY": 714,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994969247422136,
+        "minimumContentConfidenceScore": 0.98158204319953,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 714,
+      "bottomRightX": 761,
+      "bottomRightY": 734,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997075068883354,
+        "minimumContentConfidenceScore": 0.9872503524601944,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 734,
+      "bottomRightX": 761,
+      "bottomRightY": 755,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996410998892047,
+        "minimumContentConfidenceScore": 0.9836537452586809,
+        "blockTypeConfidenceScore": 0.9999999358103885
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 755,
+      "bottomRightX": 761,
+      "bottomRightY": 775,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994826957097691,
+        "minimumContentConfidenceScore": 0.9815746933041415,
+        "blockTypeConfidenceScore": 0.9999996882219712
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 775,
+      "bottomRightX": 761,
+      "bottomRightY": 795,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997042261129793,
+        "minimumContentConfidenceScore": 0.9872859081754901,
+        "blockTypeConfidenceScore": 0.9999994773133872
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 795,
+      "bottomRightX": 761,
+      "bottomRightY": 816,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997455701206457,
+        "minimumContentConfidenceScore": 0.9887783911622842,
+        "blockTypeConfidenceScore": 0.9999996515422052
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 816,
+      "bottomRightX": 761,
+      "bottomRightY": 836,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997217549327273,
+        "minimumContentConfidenceScore": 0.9887369012403077,
+        "blockTypeConfidenceScore": 0.9999994589735149
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 836,
+      "bottomRightX": 761,
+      "bottomRightY": 857,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996711014283827,
+        "minimumContentConfidenceScore": 0.9856280051626891,
+        "blockTypeConfidenceScore": 0.999999697391893
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 857,
+      "bottomRightX": 761,
+      "bottomRightY": 877,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996617300186491,
+        "minimumContentConfidenceScore": 0.9856172350595385,
+        "blockTypeConfidenceScore": 0.9999984686223837
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 877,
+      "bottomRightX": 761,
+      "bottomRightY": 897,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996594338418792,
+        "minimumContentConfidenceScore": 0.9856266154061253,
+        "blockTypeConfidenceScore": 0.9999992388953186
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 897,
+      "bottomRightX": 761,
+      "bottomRightY": 918,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996303313043489,
+        "minimumContentConfidenceScore": 0.9837055391918191,
+        "blockTypeConfidenceScore": 0.999999697391893
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 918,
+      "bottomRightX": 761,
+      "bottomRightY": 938,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997000040108789,
+        "minimumContentConfidenceScore": 0.9872741719814165,
+        "blockTypeConfidenceScore": 0.99999959652258
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 938,
+      "bottomRightX": 761,
+      "bottomRightY": 959,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997256923428547,
+        "minimumContentConfidenceScore": 0.9887179055588988,
+        "blockTypeConfidenceScore": 0.9999991930455283
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 959,
+      "bottomRightX": 761,
+      "bottomRightY": 979,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996876495275053,
+        "minimumContentConfidenceScore": 0.9872440790827376,
+        "blockTypeConfidenceScore": 0.9999990004769549
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 979,
+      "bottomRightX": 761,
+      "bottomRightY": 1000,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993888589887866,
+        "minimumContentConfidenceScore": 0.9741098099417315,
+        "blockTypeConfidenceScore": 0.9999977533699925
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 0,
+      "topLeftY": 1000,
+      "bottomRightX": 761,
+      "bottomRightY": 1019,
+      "content": "The Ground Truth image displays a single, solid horizontal line. According to Rule 2 (UNDERSCORE & LINE RULES), this is a stylistic or background line, not a placeholder underscore. Therefore, the OCR result must ignore it and output nothing or only meaningful text. The provided OCR content is \"____\", which consists of four underscores. This is an incorrect interpretation of the line as a placeholder, violating the rule that stylistic lines must be ignored. The OCR has hallucinated underscores where none should exist based on the GT's visual context. Hence, the OCR result is inconsistent with the Ground Truth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988822644293861,
+        "minimumContentConfidenceScore": 0.9239720204360352,
+        "blockTypeConfidenceScore": 0.9999256588106067
+      },
+      "type": "footer"
+    }
+  ]
+}

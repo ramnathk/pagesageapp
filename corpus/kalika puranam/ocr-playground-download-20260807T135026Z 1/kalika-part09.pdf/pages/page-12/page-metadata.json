@@ -1,0 +1,509 @@
+{
+  "index": 11,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9628551915844725,
+    "minimumPageConfidenceScore": 0.1575096756819909
+  },
+  "blocks": [
+    {
+      "topLeftX": 52,
+      "topLeftY": 31,
+      "bottomRightX": 83,
+      "bottomRightY": 49,
+      "content": "648",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995130288988571,
+        "minimumContentConfidenceScore": 0.9995130288988571,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 637,
+      "topLeftY": 40,
+      "bottomRightX": 735,
+      "bottomRightY": 65,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.969590552422407,
+        "minimumContentConfidenceScore": 0.969590552422407,
+        "blockTypeConfidenceScore": 0.9999778278502136
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 75,
+      "bottomRightX": 334,
+      "bottomRightY": 102,
+      "content": "दृढशासनता सत्यं शौचं मतिविनिश्चयम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9260665326006738,
+        "minimumContentConfidenceScore": 0.8293986319220302,
+        "blockTypeConfidenceScore": 0.9984518452247634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 103,
+      "bottomRightX": 363,
+      "bottomRightY": 130,
+      "content": "पराभिप्रायवेदित्वं चरित्रं धैर्यमापदि ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9692366321044201,
+        "minimumContentConfidenceScore": 0.9292089793001083,
+        "blockTypeConfidenceScore": 0.9999903441405488
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 132,
+      "bottomRightX": 319,
+      "bottomRightY": 160,
+      "content": "क्लेशधारणशक्तिश्च गुरुदेवद्विजाचैनम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8916088470500425,
+        "minimumContentConfidenceScore": 0.8302138576222734,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 160,
+      "bottomRightX": 361,
+      "bottomRightY": 189,
+      "content": "अनसूया ह्यकोपित्वं गुणानेतान्नृपोऽभ्यसेत् ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9436830422269384,
+        "minimumContentConfidenceScore": 0.8568904011729285,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 194,
+      "bottomRightX": 392,
+      "bottomRightY": 359,
+      "content": "Kings should practise the virtues such as patience, resoluteness, effort, elloquency, discretion, dexterity, perseverance giving gift, friendliness, gratefulness, firm administration, truthfulness, purity, firm decision, capability to know other's intention, good conduct, patience in distress, the power to endure sufferings, worship of the preceptor, gods and brāhmaṇas, absence of envy and absence of anger. 30-32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9880319047733928,
+        "minimumContentConfidenceScore": 0.6382490225791525,
+        "blockTypeConfidenceScore": 0.9999701985655173
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 361,
+      "bottomRightX": 329,
+      "bottomRightY": 387,
+      "content": "कार्याकार्यविभागश्च धर्मार्थो काम एव च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9294855808451473,
+        "minimumContentConfidenceScore": 0.876806670504639,
+        "blockTypeConfidenceScore": 0.999892365596196
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 389,
+      "bottomRightX": 357,
+      "bottomRightY": 416,
+      "content": "सततं प्रतिबुध्येत कुर्यादवसरेऽपि तत् ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9612028112447604,
+        "minimumContentConfidenceScore": 0.8782048858340192,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 418,
+      "bottomRightX": 388,
+      "bottomRightY": 509,
+      "content": "A king should always discriminate between good and bad i.e. choose what to be done and what not to be done, he should be aware of dharma, ortha, and Kāma, and practise them at leisure. 33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9893526365544137,
+        "minimumContentConfidenceScore": 0.6448996579153591,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 511,
+      "bottomRightX": 327,
+      "bottomRightY": 539,
+      "content": "सामदानं च भेदश्च दण्डश्चेति चतुष्टयम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993904051003935,
+        "minimumContentConfidenceScore": 0.988499713238404,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 540,
+      "bottomRightX": 354,
+      "bottomRightY": 566,
+      "content": "ज्ञात्वोपायास्तु तत्काले तदुपायान् प्रयोजयेत् ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.94834174441818,
+        "minimumContentConfidenceScore": 0.8396133716310652,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 571,
+      "bottomRightX": 384,
+      "bottomRightY": 641,
+      "content": "He should know the four-fold polity of conciliation, betowing power and wealth, sowing dissension, and fight, and follow them as and when demanded. 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997023237490487,
+        "minimumContentConfidenceScore": 0.9965868410652471,
+        "blockTypeConfidenceScore": 0.9999933243243502
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 649,
+      "bottomRightX": 323,
+      "bottomRightY": 677,
+      "content": "साम्नस्तु विषये भेदो मध्यमः परिकीर्तितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9871371849831327,
+        "minimumContentConfidenceScore": 0.9586515081374565,
+        "blockTypeConfidenceScore": 0.9999858142961154
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 678,
+      "bottomRightX": 350,
+      "bottomRightY": 703,
+      "content": "दानस्य विषये साम योग्यमेवोपलक्ष्यते ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9835133385235226,
+        "minimumContentConfidenceScore": 0.9202534366640015,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 704,
+      "bottomRightX": 321,
+      "bottomRightY": 730,
+      "content": "दानस्य विषये दण्डो ह्यधनः परिकीर्तितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9837771091058005,
+        "minimumContentConfidenceScore": 0.9280825230224868,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 732,
+      "bottomRightX": 350,
+      "bottomRightY": 761,
+      "content": "दण्डस्य विषये दानं तदप्यधममुच्यते ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.959900041656684,
+        "minimumContentConfidenceScore": 0.8926776254761091,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 765,
+      "bottomRightX": 382,
+      "bottomRightY": 882,
+      "content": "The use of sowing dissension where conciliation should have been applied is considered as the second best one; use of conciliation in lien of bestowing power and wealth (dāna) is considered as the appropriate step. Taking recourse to fight in lien of conciliation is the worse step, and adoption of the",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990469728625623,
+        "minimumContentConfidenceScore": 0.9627576905039685,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 902,
+      "bottomRightX": 238,
+      "bottomRightY": 927,
+      "content": "1. ...निश्चयम् B.V. 2. धर्मधि B.V.T.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8699938760319285,
+        "minimumContentConfidenceScore": 0.5861263189800029,
+        "blockTypeConfidenceScore": 0.9654244743133101
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 82,
+      "bottomRightX": 735,
+      "bottomRightY": 130,
+      "content": "policy of bestowing wealth etc. where the fight is the proper step is also an equally bad strategy. 35-36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998426394154131,
+        "minimumContentConfidenceScore": 0.9984632237061152,
+        "blockTypeConfidenceScore": 0.9994132387553859
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 130,
+      "bottomRightX": 679,
+      "bottomRightY": 156,
+      "content": "साम्नस्तु गोचरे दण्डो ह्यधमादधमः स्मृतः।*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.981046464546931,
+        "minimumContentConfidenceScore": 0.9343820953658154,
+        "blockTypeConfidenceScore": 0.999897967263424
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 156,
+      "bottomRightX": 704,
+      "bottomRightY": 183,
+      "content": "सौजन्यं सततं ज्ञेयं भूभूतो भेददण्डयोः ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9391293321038933,
+        "minimumContentConfidenceScore": 0.7919145088828672,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 183,
+      "bottomRightX": 705,
+      "bottomRightY": 208,
+      "content": "साम्नो दानस्य च तथा सौजन्यं याति गोचरे ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970709499355989,
+        "minimumContentConfidenceScore": 0.993800758692382,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 210,
+      "bottomRightX": 733,
+      "bottomRightY": 322,
+      "content": "Adoption of the policy of fighting where the conciliation is required is considered the most diplorable one. A king should always know the fine distinction between sowing dissension and fighting, so also the distinction between conciliation and bestowing wealth etc. 37-38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972575207350127,
+        "minimumContentConfidenceScore": 0.9135816691278523,
+        "blockTypeConfidenceScore": 0.9999756818971167
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 323,
+      "bottomRightX": 677,
+      "bottomRightY": 348,
+      "content": "कामः क्रोधश्च लोभश्च ह्यधो मानो मदस्तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9246288499359744,
+        "minimumContentConfidenceScore": 0.5795594955966036,
+        "blockTypeConfidenceScore": 0.9999526761523544
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 349,
+      "bottomRightX": 670,
+      "bottomRightY": 374,
+      "content": "एतान्तिशयान् राजा शत्रूनिव विशातयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8723999340781576,
+        "minimumContentConfidenceScore": 0.6879030761708681,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 375,
+      "bottomRightX": 701,
+      "bottomRightY": 402,
+      "content": "सेव्याः काले संयूक्तो ते लोभगवो विवर्जयेत् ॥३९॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8730544092083552,
+        "minimumContentConfidenceScore": 0.41962228007189617,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 403,
+      "bottomRightX": 733,
+      "bottomRightY": 496,
+      "content": "A king should destroy the excess of lust, anger, greediness, merriment, pride and ardent passion like the enemies (are destroyed); however, he may enjoy them, except greed and pride, when the time is ripe. 39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969544149121035,
+        "minimumContentConfidenceScore": 0.8990923280320666,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 497,
+      "bottomRightX": 676,
+      "bottomRightY": 523,
+      "content": "तेज एव नृपाणां तु तीव्रं सूर्यस्य वै यथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9834939289064647,
+        "minimumContentConfidenceScore": 0.9335400929195237,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 523,
+      "bottomRightX": 706,
+      "bottomRightY": 551,
+      "content": "तत्र गर्व रोगयुक्त कायवांस्तं तु सत्यजेत् ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9288807451961262,
+        "minimumContentConfidenceScore": 0.8155742696561388,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 552,
+      "bottomRightX": 732,
+      "bottomRightY": 620,
+      "content": "The power of kings is like the hot rays of the sun, if it is infected by pride it should be abandoned like a diseased body. 40",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998456412646787,
+        "minimumContentConfidenceScore": 0.9985909079958248,
+        "blockTypeConfidenceScore": 0.9999934435319415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 616,
+      "bottomRightX": 676,
+      "bottomRightY": 644,
+      "content": "आखेटकाक्षो स्त्रोसैवा पानं चैवार्थद्वूषणम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8385310978477849,
+        "minimumContentConfidenceScore": 0.7184843433766652,
+        "blockTypeConfidenceScore": 0.9999891520726072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 644,
+      "bottomRightX": 702,
+      "bottomRightY": 670,
+      "content": "वाग्दण्डयोश्च पारुष्यं सप्तैतानि विवर्जयेत् ॥४१॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9126988443292163,
+        "minimumContentConfidenceScore": 0.7601507926728814,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 672,
+      "bottomRightX": 732,
+      "bottomRightY": 761,
+      "content": "Kings should avoid these seven, such as hunting, gambling (playing chess), excessive indulgence in sexual intercourse, drinking (intoxicating liquor), excessive spending, harsh words and severe punishment. 41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997974017320304,
+        "minimumContentConfidenceScore": 0.995935799075529,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 762,
+      "bottomRightX": 673,
+      "bottomRightY": 789,
+      "content": "परस्त्रीषु विरक्तासु सेवामेकान्ततस्त्यजेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9455786055512029,
+        "minimumContentConfidenceScore": 0.8931921044463229,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 789,
+      "bottomRightX": 701,
+      "bottomRightY": 817,
+      "content": "सतीषु निजनारोषु युक्तं कुर्यान्निवेशनम् ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9510735331659685,
+        "minimumContentConfidenceScore": 0.8667715273878062,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 817,
+      "bottomRightX": 731,
+      "bottomRightY": 909,
+      "content": "Sexual intercourse with other men's wives, and with the woman, who are not sexually inclined should be totally avoided. It is reasonable to have sexual intercourse with his own chaste wives. 42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999636212830321,
+        "minimumContentConfidenceScore": 0.999778796504017,
+        "blockTypeConfidenceScore": 0.9999822381318528
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 910,
+      "bottomRightX": 487,
+      "bottomRightY": 935,
+      "content": "* मुद्रिते अधिकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9485016883225951,
+        "minimumContentConfidenceScore": 0.8661575043596762,
+        "blockTypeConfidenceScore": 0.792893065536711
+      },
+      "type": "references"
+    }
+  ]
+}

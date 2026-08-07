@@ -1,0 +1,418 @@
+{
+  "index": 54,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.958045082398279,
+    "minimumPageConfidenceScore": 0.1500681414749273
+  },
+  "blocks": [
+    {
+      "topLeftX": 48,
+      "topLeftY": 76,
+      "bottomRightX": 80,
+      "bottomRightY": 95,
+      "content": "418",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998031050231739,
+        "minimumContentConfidenceScore": 0.9998031050231739,
+        "blockTypeConfidenceScore": 0.9999996698821269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 622,
+      "topLeftY": 56,
+      "bottomRightX": 722,
+      "bottomRightY": 80,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9897599588114323,
+        "minimumContentConfidenceScore": 0.9897599588114323,
+        "blockTypeConfidenceScore": 0.999999009647442
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 111,
+      "bottomRightX": 376,
+      "bottomRightY": 206,
+      "content": "Whenever a devotee is engaged in some work, be it a physical activity or a mental one, giving instruction and or sitting in an assembly, be he either on water or land, whenever he goes he should remember the Goddess. 12b-13a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990588731469424,
+        "minimumContentConfidenceScore": 0.9791273527540492,
+        "blockTypeConfidenceScore": 0.9998595911813487
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 201,
+      "bottomRightX": 338,
+      "bottomRightY": 231,
+      "content": "यद् यत् कर्म तु पूजाङ्गं तत्तन्मन्त्रेण चाचरेत् ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9448459164645565,
+        "minimumContentConfidenceScore": 0.7703656312748812,
+        "blockTypeConfidenceScore": 0.9864783011744249
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 228,
+      "bottomRightX": 304,
+      "bottomRightY": 256,
+      "content": "मन्त्रहीनं पूजनाङ्गं कर्म यत् तत्तु निष्फलम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9774343505240966,
+        "minimumContentConfidenceScore": 0.9283405133882462,
+        "blockTypeConfidenceScore": 0.999957563295601
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 251,
+      "bottomRightX": 378,
+      "bottomRightY": 344,
+      "content": "Whatever an adept might be doing he must do that by repeating the *mantra*, which is prescribed for that; action or worship bereft of proper *mantra* is surely bound to be without result. 13b-14a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998266293907299,
+        "minimumContentConfidenceScore": 0.978608212294461,
+        "blockTypeConfidenceScore": 0.9999209704854103
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 342,
+      "bottomRightX": 340,
+      "bottomRightY": 372,
+      "content": "यस्मिन् कर्मणि योदिष्टो मन्त्रपूजासु भैरव ॥१४॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9147371709385789,
+        "minimumContentConfidenceScore": 0.801382316290143,
+        "blockTypeConfidenceScore": 0.9999616160839557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 368,
+      "bottomRightX": 308,
+      "bottomRightY": 397,
+      "content": "नैवेद्यालोकमन्त्रेण तत् तत् कर्म समाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9458833562772749,
+        "minimumContentConfidenceScore": 0.8037929695109967,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 394,
+      "bottomRightX": 340,
+      "bottomRightY": 424,
+      "content": "देव्यास्तु मण्डलन्यासमिष्टमन्त्रेण चाचरेत् ॥१५॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9652807866593806,
+        "minimumContentConfidenceScore": 0.9258554697197475,
+        "blockTypeConfidenceScore": 0.9999866487378297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 419,
+      "bottomRightX": 384,
+      "bottomRightY": 627,
+      "content": "O Bhairava! the particular *mantra*, which is prescribed for a particular action, or for worshipping (the Goddess), all such things are to be performed by *naivedyāvalokana-mantra* (if no particular *mantra* is prescribed for a particular part of worship or action that should be done by repeating the *mantra* with which the *naivedya* is to be observed). The *maṇḍala* of the Goddess is to be drawn with her favourite *mantra* (or, with the *mantra*, which is applicable to desired god or goddess. 14b-15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979354868729372,
+        "minimumContentConfidenceScore": 0.9458578594012885,
+        "blockTypeConfidenceScore": 0.99798953224412
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 623,
+      "bottomRightX": 317,
+      "bottomRightY": 652,
+      "content": "पूजान्ते मण्डलं लिप्त्वा तिलकं तेन कारयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.976503107005578,
+        "minimumContentConfidenceScore": 0.8982757196307993,
+        "blockTypeConfidenceScore": 0.9997491274096325
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 648,
+      "bottomRightX": 340,
+      "bottomRightY": 676,
+      "content": "सर्ववश्येन मन्त्रेण धर्मकामार्थदायिना ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937683179105941,
+        "minimumContentConfidenceScore": 0.9875489228674403,
+        "blockTypeConfidenceScore": 0.9999675761227764
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 673,
+      "bottomRightX": 388,
+      "bottomRightY": 813,
+      "content": "At the end of the worship the *maṇḍala* is to be blotted out, and the adept should put a *tilaka* (a tip on the forehead) with the powder of it (taken from the *maṇḍala*) pronouncing the *sarva-vaiya-mantra* (the *mantra*, which is capable of subjugating one and all), which grants *dharma*, *artha* and *kāma*. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946245555039013,
+        "minimumContentConfidenceScore": 0.8909029001902953,
+        "blockTypeConfidenceScore": 0.9998973713361717
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 811,
+      "bottomRightX": 325,
+      "bottomRightY": 839,
+      "content": "बलिदाने बलि छित्वा खड्गस्यै दधिरैः स्वकैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8725927368189197,
+        "minimumContentConfidenceScore": 0.5191286353628033,
+        "blockTypeConfidenceScore": 0.9999378958168175
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 836,
+      "bottomRightX": 345,
+      "bottomRightY": 864,
+      "content": "सर्ववश्येन मन्त्रेण ललाटे तिलकं न्यसेत् ॥१७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995660393826996,
+        "minimumContentConfidenceScore": 0.9775873103227588,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 862,
+      "bottomRightX": 391,
+      "bottomRightY": 910,
+      "content": "On the event of an offering a sacrifice (*balicāna* after cutting the *bali* (into two parts on the neck) the adept should",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9883508501518995,
+        "minimumContentConfidenceScore": 0.8708953166423895,
+        "blockTypeConfidenceScore": 0.9998348032208699
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 101,
+      "bottomRightX": 718,
+      "bottomRightY": 150,
+      "content": "put a *tilaka* on his forehead with the blood, that is still on the sword by muttering the *sarva-vaiya mantra*. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992861508009528,
+        "minimumContentConfidenceScore": 0.9899587152012401,
+        "blockTypeConfidenceScore": 0.9994895681034318
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 140,
+      "bottomRightX": 652,
+      "bottomRightY": 172,
+      "content": "जगदवशे भवेत् तस्य चतुर्थः कस्य वह्निना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9247352886297345,
+        "minimumContentConfidenceScore": 0.7142601618789995,
+        "blockTypeConfidenceScore": 0.9995332751566155
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 166,
+      "bottomRightX": 680,
+      "bottomRightY": 197,
+      "content": "षष्ठस्वरेण संयुक्तः कलाविन्दुसमन्वितः ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9814992705477212,
+        "minimumContentConfidenceScore": 0.9563605571180075,
+        "blockTypeConfidenceScore": 0.9999892712787918
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 192,
+      "bottomRightX": 654,
+      "bottomRightY": 222,
+      "content": "अथोपान्तस्थकारान्तः सपरोऽपि तथा पुनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9599819611654208,
+        "minimumContentConfidenceScore": 0.8499644517998968,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 218,
+      "bottomRightX": 682,
+      "bottomRightY": 249,
+      "content": "द्विर्माह्रीति 'हकारास्य तुर्यो द्विस्वरसंयुतः ॥१९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8054683514831815,
+        "minimumContentConfidenceScore": 0.5838669688005991,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 244,
+      "bottomRightX": 655,
+      "bottomRightY": 275,
+      "content": "तृतीयवर्ग-प्रान्तेन तृतीयस्वरसंज्ञिना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9671791994542573,
+        "minimumContentConfidenceScore": 0.9143638456114467,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 270,
+      "bottomRightX": 684,
+      "bottomRightY": 300,
+      "content": "पूरितान्तो 'द्विधा वर्णस्तथा 'वादिचतुर्थकः ॥२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9302744048047311,
+        "minimumContentConfidenceScore": 0.802011535176603,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 295,
+      "bottomRightX": 657,
+      "bottomRightY": 326,
+      "content": "स्वरो द्वितीयश्च तथा क्षोभश्चः पुरः सरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9458530503877752,
+        "minimumContentConfidenceScore": 0.6515050190180793,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 321,
+      "bottomRightX": 685,
+      "bottomRightY": 351,
+      "content": "पुरेति सहितः सोऽपि मित्रं शत्रूश्च राक्षसः ॥२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9568324942653176,
+        "minimumContentConfidenceScore": 0.8648315100473593,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 346,
+      "bottomRightX": 658,
+      "bottomRightY": 377,
+      "content": "'दक्षप्रजा तथा राजा सर्वशास्त्र इति श्रुतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9926180288643506,
+        "minimumContentConfidenceScore": 0.9646237346693985,
+        "blockTypeConfidenceScore": 0.9999662649076229
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 372,
+      "bottomRightX": 736,
+      "bottomRightY": 716,
+      "content": "On accomplishing this the entire world will come under his power. The fourth syllable of *ka-varga* (the fourth letter beginning with *ka*) i.e. *gha* together with *Agni*'s syllable i.e. *ha* added by the sixth vowel i.e. *ā* and followed by the *ardhacandra* (crescent moon) and the *bindu* (dot) i.e. the sign then the penultimate syllable i.e. *ha* followed by *tha-kāra* (the second letter beginning with the dental *ta*) and the syllable *sa*, twice the word *mohi* with *ha-kāra*, the fourth syllable of *ta-kāra* i.e. *dha*, followed by two vowels, the last syllable of third *varga*, i.e. *ṇa* and with the third vowel being at the end, twice the syllable *a*, and the syllables *va* and *ya*, then the second vowel i.e. *ā*, and the word *kiobha* preceding, so also the word *pura*; this *mantra* is regarded as friend, foe, demon (*rākṣasa*), the progenitor *Dakṣa*, the people (progeny), the king and the like. 18-22a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989187705324015,
+        "minimumContentConfidenceScore": 0.49849498641205175,
+        "blockTypeConfidenceScore": 0.9951503580935193
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 714,
+      "bottomRightX": 699,
+      "bottomRightY": 743,
+      "content": "विनापि पूजनं कुर्याद् यो रहस्तिलकं नरः ॥२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898250410998696,
+        "minimumContentConfidenceScore": 0.9617575911585634,
+        "blockTypeConfidenceScore": 0.9998338498645966
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 740,
+      "bottomRightX": 672,
+      "bottomRightY": 769,
+      "content": "मन्त्रेणानेन सततं सर्वं तस्य वशे भवेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9824914442043778,
+        "minimumContentConfidenceScore": 0.8957809056176436,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 798,
+      "bottomRightX": 742,
+      "bottomRightY": 944,
+      "content": "1. वह्निः M. 2. बोकारस्य M. 3. द्विरावर्तः M. 4. भावि...M.\n5. यक्षपूजा M.\n6. The description given for constructing the *mantra* is difficult to follow. The English rendering of these verses is tentative. The first *bija* may be construed as *ghrūm*. The *mantra* may be composed.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9710254494578535,
+        "minimumContentConfidenceScore": 0.6200830760017632,
+        "blockTypeConfidenceScore": 0.5292777631325166
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 940,
+      "bottomRightX": 303,
+      "bottomRightY": 968,
+      "content": "* मुद्रितपुस्तके अधिको दृश्यते । 1. साधयेत् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8507912797455028,
+        "minimumContentConfidenceScore": 0.3443828631469376,
+        "blockTypeConfidenceScore": 0.875005316597248
+      },
+      "type": "footer"
+    }
+  ]
+}

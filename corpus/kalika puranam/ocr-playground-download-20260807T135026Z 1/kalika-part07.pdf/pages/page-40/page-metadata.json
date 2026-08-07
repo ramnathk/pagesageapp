@@ -1,0 +1,652 @@
+{
+  "index": 39,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9585840654890299,
+    "minimumPageConfidenceScore": 0.22277321885966242
+  },
+  "blocks": [
+    {
+      "topLeftX": 0,
+      "topLeftY": 50,
+      "bottomRightX": 34,
+      "bottomRightY": 69,
+      "content": "494",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997493657102343,
+        "minimumContentConfidenceScore": 0.9997493657102343,
+        "blockTypeConfidenceScore": 0.9999979092594731
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 595,
+      "topLeftY": 47,
+      "bottomRightX": 697,
+      "bottomRightY": 69,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980966348384357,
+        "minimumContentConfidenceScore": 0.9980966348384357,
+        "blockTypeConfidenceScore": 0.9999811288167181
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 13,
+      "topLeftY": 96,
+      "bottomRightX": 346,
+      "bottomRightY": 163,
+      "content": "all namaskāras. Now listen to the under mudrās. I am telling two of you, the names and definition of them in serial order. 23b-25a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838033720259141,
+        "minimumContentConfidenceScore": 0.7302173127211753,
+        "blockTypeConfidenceScore": 0.9997089756458994
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 167,
+      "bottomRightX": 301,
+      "bottomRightY": 194,
+      "content": "धेनुश्च सम्पुटश्चैव प्राञ्जलिविल्वपद्यको ॥२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8392473318098088,
+        "minimumContentConfidenceScore": 0.6280611286545972,
+        "blockTypeConfidenceScore": 0.962464426896609
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 194,
+      "bottomRightX": 272,
+      "bottomRightY": 218,
+      "content": "नाराचो मुष्टदण्डो च योनिरर्धं तथैव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8689913756222498,
+        "minimumContentConfidenceScore": 0.714757935955686,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 218,
+      "bottomRightX": 300,
+      "bottomRightY": 243,
+      "content": "वन्दनी च महामुद्रा महायोनिस्तथैव च ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9701420987759141,
+        "minimumContentConfidenceScore": 0.858139942775502,
+        "blockTypeConfidenceScore": 0.9999052375943134
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 243,
+      "bottomRightX": 272,
+      "bottomRightY": 270,
+      "content": "भगश्च पुटकश्चैव नियज्ञोवार्धचन्द्रकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8822370836425552,
+        "minimumContentConfidenceScore": 0.6984743522671917,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 270,
+      "bottomRightX": 300,
+      "bottomRightY": 295,
+      "content": "अङ्गुश्च द्विमुख चैव शङ्खमुद्रा च मुष्टिकः ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.922521238091165,
+        "minimumContentConfidenceScore": 0.607518242050046,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 295,
+      "bottomRightX": 272,
+      "bottomRightY": 320,
+      "content": "वज्रं चैव तथा रन्ध्रं यद्योनिविमल तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.941481626877713,
+        "minimumContentConfidenceScore": 0.6953242657186665,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 320,
+      "bottomRightX": 300,
+      "bottomRightY": 346,
+      "content": "घटः शिखरिणीतुङ्गः पुण्ड्रोऽथ ह्यर्धपुष्पकः ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8804631950450205,
+        "minimumContentConfidenceScore": 0.6049992054742351,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 346,
+      "bottomRightX": 272,
+      "bottomRightY": 372,
+      "content": "सम्मिलनी च कुण्डश्च चक्रं शूलं तथैव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9433800045823248,
+        "minimumContentConfidenceScore": 0.8329172397891681,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 372,
+      "bottomRightX": 290,
+      "bottomRightY": 396,
+      "content": "सिहवस्त्रं गोमुखं च प्रोन्नामोन्नमनं तथा ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9512764348786414,
+        "minimumContentConfidenceScore": 0.7534701360351802,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 396,
+      "bottomRightX": 283,
+      "bottomRightY": 422,
+      "content": "विम्बं पाशुपतं शुद्धं त्यागोऽयोत्सारिणी तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9141052696731932,
+        "minimumContentConfidenceScore": 0.6860027062217258,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 422,
+      "bottomRightX": 302,
+      "bottomRightY": 447,
+      "content": "प्रसारिणी चोग्रमुद्रा कुण्डलीव्यूह एव च ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9873333130930554,
+        "minimumContentConfidenceScore": 0.9697065849758819,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 447,
+      "bottomRightX": 283,
+      "bottomRightY": 473,
+      "content": "त्रिमुखा चासिवल्ली च योगो भेदोऽथ मोहनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9832163624418736,
+        "minimumContentConfidenceScore": 0.9274012409688391,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 473,
+      "bottomRightX": 304,
+      "bottomRightY": 499,
+      "content": "वाणो धनुश्च तृणीरं मुद्रा एताश्च सतमाः ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9077243405555439,
+        "minimumContentConfidenceScore": 0.6500110809448768,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 25,
+      "topLeftY": 501,
+      "bottomRightX": 352,
+      "bottomRightY": 720,
+      "content": "Dhenu, Sampuṭa, Prāñjali, Bilva, Padmaka, Nārāca, Muṇḍa, Yoni Ardha, Vandani, Mahāmudrā Mahāyoni, Bhaga, Puṭaka, Niṣaṅga, Ardhacandra, Aṅga, Dvimukha, Śaṅkha, Muṣṭika, Vajra, Ranoura, Śadyoni, Vimala, Ghaṭa, Śikhariṇi, Tuṅga, Puṇḍra, Ardhapuṇḍraka, Sammilani, Kuṇḍa, Cakra, Śūla, Sithhavaktra, Gomukha, Pronnāma, Unnamana, Bimba, Pāśupata, Śuddha, Tyāga, Utsāriṇī, Prasāriṇī, Ugramudrā Kuṇḍalī Vyūha, Trimukhā, Asivalli, Yoga, Bheda, Mohana, Bāṇa, Dhanu, Tuṇṭra these(55) are the excellent mudrās. 25b-31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9691848785538508,
+        "minimumContentConfidenceScore": 0.6446157078465399,
+        "blockTypeConfidenceScore": 0.9929399606756094
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 722,
+      "bottomRightX": 274,
+      "bottomRightY": 748,
+      "content": "अष्टोत्तरशतं मुद्रा ब्रह्मणा याः प्रकीर्तिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9629283207092626,
+        "minimumContentConfidenceScore": 0.8178620993968124,
+        "blockTypeConfidenceScore": 0.9998638815258633
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 749,
+      "bottomRightX": 304,
+      "bottomRightY": 776,
+      "content": "तासां तु पञ्चपञ्चाशदेत्ता ग्राह्यास्तु पूजने ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9569646267751195,
+        "minimumContentConfidenceScore": 0.811850805668228,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 25,
+      "topLeftY": 779,
+      "bottomRightX": 351,
+      "bottomRightY": 845,
+      "content": "Of the one hundred and eight mudrās, which have been stated by Brahmā fifty five are to be accepted for worshipping (gods and goddesses). 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997083167465617,
+        "minimumContentConfidenceScore": 0.9947869511456042,
+        "blockTypeConfidenceScore": 0.9999786619922026
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 865,
+      "bottomRightX": 122,
+      "bottomRightY": 885,
+      "content": "1. नन्दनी च M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982213584233992,
+        "minimumContentConfidenceScore": 0.9957155759420214,
+        "blockTypeConfidenceScore": 0.5600488061693972
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 890,
+      "bottomRightX": 110,
+      "bottomRightY": 910,
+      "content": "2. वद स्म V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.646801584733303,
+        "minimumContentConfidenceScore": 0.22277321885966242,
+        "blockTypeConfidenceScore": 0.9996046199625587
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 190,
+      "topLeftY": 890,
+      "bottomRightX": 271,
+      "bottomRightY": 911,
+      "content": "3. व्यर्द्धचन्द्रकः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9226879216061645,
+        "minimumContentConfidenceScore": 0.7684893022505346,
+        "blockTypeConfidenceScore": 0.9999718673999347
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 915,
+      "bottomRightX": 163,
+      "bottomRightY": 938,
+      "content": "4. धर्मार्थनीच कुण्डं च M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9247822422738239,
+        "minimumContentConfidenceScore": 0.652913013458473,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 190,
+      "topLeftY": 916,
+      "bottomRightX": 246,
+      "bottomRightY": 936,
+      "content": "5. विश्वं V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8667910215040705,
+        "minimumContentConfidenceScore": 0.6004583111042028,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 85,
+      "bottomRightX": 621,
+      "bottomRightY": 112,
+      "content": "शेषास्तु यास्त्रिपञ्चाशन्मुद्रास्ताः समयेषु च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9882424113707685,
+        "minimumContentConfidenceScore": 0.9631746321287538,
+        "blockTypeConfidenceScore": 0.999708141656833
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 111,
+      "bottomRightX": 648,
+      "bottomRightY": 136,
+      "content": "द्रव्यानयनसंकेत नटनादिषु ताः स्मृताः ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9707042042055176,
+        "minimumContentConfidenceScore": 0.8784047098882414,
+        "blockTypeConfidenceScore": 0.999967456924635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 376,
+      "topLeftY": 137,
+      "bottomRightX": 693,
+      "bottomRightY": 175,
+      "content": "The rest fifty three mudrās are exhibited at the time of invocation of the goddess and dancing and other occasions. 33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999315817851624,
+        "minimumContentConfidenceScore": 0.9992630272616969,
+        "blockTypeConfidenceScore": 0.9999338432228186
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 175,
+      "bottomRightX": 621,
+      "bottomRightY": 199,
+      "content": "देवानां चिन्तने योगे ध्याने जप्ये विसर्जने ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9734777928778089,
+        "minimumContentConfidenceScore": 0.8661936025763558,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 199,
+      "bottomRightX": 651,
+      "bottomRightY": 226,
+      "content": "आधास्तु पञ्चपञ्चाशन्मुद्रा भैरव कीर्तिता ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9741123724424658,
+        "minimumContentConfidenceScore": 0.8825858592940972,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 379,
+      "topLeftY": 226,
+      "bottomRightX": 694,
+      "bottomRightY": 264,
+      "content": "O Bhairava! the first fifty five mudrās are prescribed on meditation, japa, yoga and contemplation of the goddess. 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946475989566569,
+        "minimumContentConfidenceScore": 0.9270000122591575,
+        "blockTypeConfidenceScore": 0.9999763971175267
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 264,
+      "bottomRightX": 631,
+      "bottomRightY": 290,
+      "content": "मुद्रां विना तु यज्जप्यं प्राणायामः सुराच्चैनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9881965359549242,
+        "minimumContentConfidenceScore": 0.9631797430259544,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 290,
+      "bottomRightX": 654,
+      "bottomRightY": 312,
+      "content": "योगो ध्यानासने चापि निष्फलानि च भैरव ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992626256777438,
+        "minimumContentConfidenceScore": 0.9661476636551641,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 379,
+      "topLeftY": 315,
+      "bottomRightX": 697,
+      "bottomRightY": 371,
+      "content": "Japa, Prāṇāyāma, worship (of gods and goddesses), Yoga, meditation, āsana (posture of sitting) all of them become ineffective if performed without namaskāra. 35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976204729811908,
+        "minimumContentConfidenceScore": 0.9753921583509103,
+        "blockTypeConfidenceScore": 0.9999784235841962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 372,
+      "bottomRightX": 625,
+      "bottomRightY": 397,
+      "content": "प्रत्येकं लक्षणं तेषां शृणुतं तनयो युवाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9239403413081846,
+        "minimumContentConfidenceScore": 0.6834704453816516,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 380,
+      "topLeftY": 397,
+      "bottomRightX": 699,
+      "bottomRightY": 437,
+      "content": "O my two sons! listen to the definition of every one of them individually.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998500484294093,
+        "minimumContentConfidenceScore": 0.9985518718955505,
+        "blockTypeConfidenceScore": 0.9999810460826691
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 437,
+      "bottomRightX": 655,
+      "bottomRightY": 463,
+      "content": "दक्षिणामध्यमाग्रेण सव्यहस्तस्य तर्जनीम् ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9678241025264913,
+        "minimumContentConfidenceScore": 0.927880901273229,
+        "blockTypeConfidenceScore": 0.9996718053554161
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 463,
+      "bottomRightX": 627,
+      "bottomRightY": 488,
+      "content": "योजयेत् सव्यमध्यां तु तर्जन्या दक्षिणेन वै ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.931281227165135,
+        "minimumContentConfidenceScore": 0.6666921313879569,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 488,
+      "bottomRightX": 670,
+      "bottomRightY": 508,
+      "content": "तथा दक्षिणानामिकया वामहस्तकनिष्ठिकाम् ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914773791575848,
+        "minimumContentConfidenceScore": 0.973401996285282,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 509,
+      "bottomRightX": 629,
+      "bottomRightY": 535,
+      "content": "अनामिकां तु वामस्य दक्षिणस्य कनिष्ठया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9848844492812568,
+        "minimumContentConfidenceScore": 0.9142699490182973,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 535,
+      "bottomRightX": 661,
+      "bottomRightY": 561,
+      "content": "योजयेद् भक्तिमान् सम्यग् दक्षिणावर्तनेन तु ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9868601077725706,
+        "minimumContentConfidenceScore": 0.9559291708490409,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 561,
+      "bottomRightX": 630,
+      "bottomRightY": 588,
+      "content": "धेनुमुद्रा समाख्याता सर्वदेवस्य तुष्टिदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9571267305041833,
+        "minimumContentConfidenceScore": 0.8779517855900059,
+        "blockTypeConfidenceScore": 0.9999816421070834
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 386,
+      "topLeftY": 586,
+      "bottomRightX": 705,
+      "bottomRightY": 781,
+      "content": "In order to form Dhenumudrā a devotee should join the tip of the middle finger of the right hand with the forefinger of the left hand, the middle finger of the left hand with the fore finger of the right hand, the same way he should join the ring finger of the right hand with the little finger of the left hand, again the ring finger of the left hand with the little finger of the right hand, while the process should begin from the left to right (dakṣiṇāvarīta)...thus formed Dhenumudrā causes delight to the gods. 36.39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990973876799544,
+        "minimumContentConfidenceScore": 0.9497570475351584,
+        "blockTypeConfidenceScore": 0.9999850990607846
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 782,
+      "bottomRightX": 664,
+      "bottomRightY": 809,
+      "content": "संयोज्य ह्री तलो सर्वाण्यंगुल्यग्राणि हस्तयोः ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8485055795560578,
+        "minimumContentConfidenceScore": 0.6558022753016635,
+        "blockTypeConfidenceScore": 0.9996801445960298
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 809,
+      "bottomRightX": 645,
+      "bottomRightY": 835,
+      "content": "संयोज्य पार्वतोऽङ्गुष्ठो सम्पुटः प्रोच्यते सुरेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9381718347336615,
+        "minimumContentConfidenceScore": 0.783423573312841,
+        "blockTypeConfidenceScore": 0.9999883176260755
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 835,
+      "bottomRightX": 664,
+      "bottomRightY": 862,
+      "content": "सर्वेषामथ देवानां सम्पुटः प्रीतिदायकः ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9270730488152147,
+        "minimumContentConfidenceScore": 0.7992758398629578,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 862,
+      "bottomRightX": 637,
+      "bottomRightY": 888,
+      "content": "ध्यानचिन्तनयोगादौ सम्पुटः शस्यते सदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960814512759446,
+        "minimumContentConfidenceScore": 0.9895896788261342,
+        "blockTypeConfidenceScore": 0.9999661457096376
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 882,
+      "bottomRightX": 709,
+      "bottomRightY": 910,
+      "content": "If the palms of two hands are joined together and also",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999675017214851,
+        "minimumContentConfidenceScore": 0.9997837726292716,
+        "blockTypeConfidenceScore": 0.9999827149515604
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 388,
+      "topLeftY": 923,
+      "bottomRightX": 475,
+      "bottomRightY": 948,
+      "content": "1. प्रीतिदः सदा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957848535162127,
+        "minimumContentConfidenceScore": 0.9880788344892824,
+        "blockTypeConfidenceScore": 0.7623569913825345
+      },
+      "type": "list"
+    }
+  ]
+}

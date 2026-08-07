@@ -1,0 +1,41 @@
+{
+  "index": 35,
+  "dimensions": {
+    "dpi": 117,
+    "height": 1023,
+    "width": 778
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.8953027852008106,
+    "minimumPageConfidenceScore": 0.10624315481442026
+  },
+  "blocks": [
+    {
+      "topLeftX": 51,
+      "topLeftY": 75,
+      "bottomRightX": 69,
+      "bottomRightY": 92,
+      "content": "7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6747097762324804,
+        "minimumContentConfidenceScore": 0.6747097762324804,
+        "blockTypeConfidenceScore": 0.8969850288285595
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 595,
+      "topLeftY": 359,
+      "bottomRightX": 611,
+      "bottomRightY": 383,
+      "content": "1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.4123915309712685,
+        "minimumContentConfidenceScore": 0.4123915309712685,
+        "blockTypeConfidenceScore": 0.8888163987197301
+      },
+      "type": "footer"
+    }
+  ]
+}

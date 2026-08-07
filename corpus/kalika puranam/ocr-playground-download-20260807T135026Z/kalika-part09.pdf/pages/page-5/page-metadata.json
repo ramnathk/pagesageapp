@@ -1,0 +1,522 @@
+{
+  "index": 4,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1020,
+    "width": 778
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9500547360278776,
+    "minimumPageConfidenceScore": 0.12155844238214228
+  },
+  "blocks": [
+    {
+      "topLeftX": 25,
+      "topLeftY": 44,
+      "bottomRightX": 190,
+      "bottomRightY": 66,
+      "content": "Chapter Eighty Three",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996294608637961,
+        "minimumContentConfidenceScore": 0.99899095889702,
+        "blockTypeConfidenceScore": 0.9995185599567896
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 667,
+      "topLeftY": 69,
+      "bottomRightX": 696,
+      "bottomRightY": 88,
+      "content": "641",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999933243243502,
+        "minimumContentConfidenceScore": 0.9999933243243502,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 92,
+      "bottomRightX": 345,
+      "bottomRightY": 167,
+      "content": "propitiated the sage once more and prayed; \"Let my grand son be of that character.\" \"Let it be so.\" thus saying Bhṛgu disappeared then and there. 73-75",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9684593340346285,
+        "minimumContentConfidenceScore": 0.6200334409347366,
+        "blockTypeConfidenceScore": 0.9999727018181879
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 169,
+      "bottomRightX": 277,
+      "bottomRightY": 208,
+      "content": "अथ काले सुतं दीप्तं जमदग्निं च गाधिजा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9175383935256808,
+        "minimumContentConfidenceScore": 0.8338676808957887,
+        "blockTypeConfidenceScore": 0.9978683232687551
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 198,
+      "bottomRightX": 302,
+      "bottomRightY": 242,
+      "content": "सुषुवे जननी तस्या विश्वामित्रं तपोनिधिम् ॥७६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9602147728570808,
+        "minimumContentConfidenceScore": 0.8380956573308582,
+        "blockTypeConfidenceScore": 0.9997959553400235
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 228,
+      "bottomRightX": 345,
+      "bottomRightY": 298,
+      "content": "In course of time the daughter of Gādhi gave birth to Jamadagni and her mother to Viśvāmitra, the gem of ascetics. 76",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9884357119747793,
+        "minimumContentConfidenceScore": 0.8690948485528185,
+        "blockTypeConfidenceScore": 0.9997828478440363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 302,
+      "bottomRightX": 276,
+      "bottomRightY": 341,
+      "content": "जमदग्निस्ततो वेदांश्चतुरः प्राप मा चिरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9827851128665913,
+        "minimumContentConfidenceScore": 0.9448463693717144,
+        "blockTypeConfidenceScore": 0.999985933501902
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 334,
+      "bottomRightX": 302,
+      "bottomRightY": 372,
+      "content": "प्रादुरासीद् धनुर्वेदः स्वयं तस्मिन् महात्मनि ॥७७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9746296785522598,
+        "minimumContentConfidenceScore": 0.9320728754439139,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 367,
+      "bottomRightX": 341,
+      "bottomRightY": 444,
+      "content": "Without any delay Jamadagni acquired the (knowledge of) four Vedas, and the Veda on archery itself appeared to that great soul. 77",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995614695764137,
+        "minimumContentConfidenceScore": 0.9965147734171133,
+        "blockTypeConfidenceScore": 0.999961735281401
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 446,
+      "bottomRightX": 289,
+      "bottomRightY": 484,
+      "content": "विश्वामित्रोऽपि सकलान् वेदानाप तथाऽचिरात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9798735373015219,
+        "minimumContentConfidenceScore": 0.9425318704544824,
+        "blockTypeConfidenceScore": 0.9999763971175267
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 479,
+      "bottomRightX": 298,
+      "bottomRightY": 513,
+      "content": "धनुर्वेदं तथा कृत्स्नं विप्रश्चाभूत् तपोबलात् ॥७८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9531404845100343,
+        "minimumContentConfidenceScore": 0.868512009196071,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 514,
+      "bottomRightX": 338,
+      "bottomRightY": 615,
+      "content": "Viśvāmitra, too, within no time, the same way acquired (knowledge of) all the Vedas and of entire scriptures on archery. He turned a *vipra* (brāhmaṇa) through austerity. 78",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973962433198903,
+        "minimumContentConfidenceScore": 0.9333954600043916,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 617,
+      "bottomRightX": 270,
+      "bottomRightY": 646,
+      "content": "जाज्वल्यमानस्तेजस्वी जमदग्निर्महातपाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9790310190953636,
+        "minimumContentConfidenceScore": 0.9558065842781736,
+        "blockTypeConfidenceScore": 0.9999399221272516
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 646,
+      "bottomRightX": 294,
+      "bottomRightY": 677,
+      "content": "वेदस्तपोभिः स मुनीनत्यक्तमच्च सूर्यवत् ॥७९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8682344538120377,
+        "minimumContentConfidenceScore": 0.6877108261153773,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 682,
+      "bottomRightX": 335,
+      "bottomRightY": 758,
+      "content": "The brilliant Jamadagni, the performer of great austerity, blazed excessively and surpassed all other sages the way sun passed everything. 79",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984264253886689,
+        "minimumContentConfidenceScore": 0.9701991865676268,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 771,
+      "bottomRightX": 288,
+      "bottomRightY": 796,
+      "content": "इति श्रीकालिकापुराणे ¹इषष्ठीतितमोऽध्यायः ॥८२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.899054155860875,
+        "minimumContentConfidenceScore": 0.7758288217922901,
+        "blockTypeConfidenceScore": 0.9992255015133592
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 806,
+      "bottomRightX": 311,
+      "bottomRightY": 854,
+      "content": "Here ends the eighty second chapter of the holy Kālikāpurāṇa, called the birth of Jamadagni.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995080643849976,
+        "minimumContentConfidenceScore": 0.9931807809374733,
+        "blockTypeConfidenceScore": 0.9993070401097957
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 32,
+      "topLeftY": 879,
+      "bottomRightX": 127,
+      "bottomRightY": 904,
+      "content": "1. पञ्चाशीतितमः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818563786110354,
+        "minimumContentConfidenceScore": 0.9513624208642144,
+        "blockTypeConfidenceScore": 0.7169583572697501
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 125,
+      "bottomRightX": 618,
+      "bottomRightY": 146,
+      "content": "## CHAPTER EIGHTY-THREE",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.941982890352361,
+        "minimumContentConfidenceScore": 0.8266861110405113,
+        "blockTypeConfidenceScore": 0.9667004582494643
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 152,
+      "bottomRightX": 590,
+      "bottomRightY": 176,
+      "content": "व्यशीतितमोऽध्यायः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9292508388658144,
+        "minimumContentConfidenceScore": 0.8776982162975451,
+        "blockTypeConfidenceScore": 0.8515528574790476
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 182,
+      "bottomRightX": 639,
+      "bottomRightY": 207,
+      "content": "(The story of Rāma, son of Jamadagni)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917671362457138,
+        "minimumContentConfidenceScore": 0.9448567024676693,
+        "blockTypeConfidenceScore": 0.973169363583607
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 502,
+      "topLeftY": 212,
+      "bottomRightX": 577,
+      "bottomRightY": 236,
+      "content": "औव्यं उवाच¹",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6796191542397845,
+        "minimumContentConfidenceScore": 0.3646511165493875,
+        "blockTypeConfidenceScore": 0.985506422646231
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 240,
+      "bottomRightX": 625,
+      "bottomRightY": 270,
+      "content": "अथ काले व्यतोते तु जमदग्निर्महातपाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995757048147965,
+        "minimumContentConfidenceScore": 0.9872780061817796,
+        "blockTypeConfidenceScore": 0.9998485079505216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 266,
+      "bottomRightX": 645,
+      "bottomRightY": 297,
+      "content": "विदर्भराजस्य सुतां प्रयत्नेन जितां स्वयम् ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.982888427217706,
+        "minimumContentConfidenceScore": 0.9438471576165836,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 294,
+      "bottomRightX": 623,
+      "bottomRightY": 324,
+      "content": "भार्यार्थं प्रतिजग्राह रेणुकां लक्षणान्विताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9606698979125186,
+        "minimumContentConfidenceScore": 0.9068740974394177,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 322,
+      "bottomRightX": 642,
+      "bottomRightY": 352,
+      "content": "सा तस्मात् सुषुवे पुत्रांश्चतुरो वेदसम्मितान् ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9552153417294176,
+        "minimumContentConfidenceScore": 0.769616105771889,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 349,
+      "bottomRightX": 621,
+      "bottomRightY": 379,
+      "content": "रूपवन्तं² सुषेणं च वसुं विश्वावसुं तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9150380927382986,
+        "minimumContentConfidenceScore": 0.6226878034672684,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 376,
+      "bottomRightX": 642,
+      "bottomRightY": 405,
+      "content": "पश्चात् तस्यां स्वयं जज्ञे भगवान् मधुसूदनः ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9667615158312801,
+        "minimumContentConfidenceScore": 0.907296639593036,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 382,
+      "topLeftY": 405,
+      "bottomRightX": 445,
+      "bottomRightY": 426,
+      "content": "*Aurva said:*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.941157950181299,
+        "minimumContentConfidenceScore": 0.9264764051478247,
+        "blockTypeConfidenceScore": 0.708293006994508
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 379,
+      "topLeftY": 433,
+      "bottomRightX": 691,
+      "bottomRightY": 574,
+      "content": "In course of time the sage Jamadagni, performer of great austerities, married Reṇukā, the daughter of the king of Vidarbha, endowed with all the auspicious signs, whom he highly deserved. From him Reṇukā gave birth to four sons, namely, Ruṣanvān, Suseṇa, Vasu and Viśavasu, and lastly the lord Madhusūdana Himself was born to her. 1-3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9921696011638743,
+        "minimumContentConfidenceScore": 0.8593805677939929,
+        "blockTypeConfidenceScore": 0.999847554566631
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 570,
+      "bottomRightX": 617,
+      "bottomRightY": 599,
+      "content": "कार्तवीर्यवधायाश्च शक्रार्थः सकलैः सुरैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9355676265839792,
+        "minimumContentConfidenceScore": 0.8045323942381537,
+        "blockTypeConfidenceScore": 0.9997135029815358
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 596,
+      "bottomRightX": 643,
+      "bottomRightY": 626,
+      "content": "याचितः पंचमः सोऽभूत् तेषां रामाह्वयस्तु सः³ ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9674078589346317,
+        "minimumContentConfidenceScore": 0.8321154747199705,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 378,
+      "topLeftY": 622,
+      "bottomRightX": 686,
+      "bottomRightY": 696,
+      "content": "Being propitiated by all the gods headed by Indra for the destruction of *Kāriavīrya* without delay he was born the fifth son to Renūkā, called (by the name) Rāma. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987169111177502,
+        "minimumContentConfidenceScore": 0.770462664274248,
+        "blockTypeConfidenceScore": 0.9999891520726072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 693,
+      "bottomRightX": 615,
+      "bottomRightY": 723,
+      "content": "भारावतरणार्थाय जातः परशुना सह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9701347678095242,
+        "minimumContentConfidenceScore": 0.8693074078724109,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 720,
+      "bottomRightX": 636,
+      "bottomRightY": 749,
+      "content": "सहजं परशुं तस्य न जहाति कदाचन⁴ ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.94082834034774,
+        "minimumContentConfidenceScore": 0.7668691947848641,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 375,
+      "topLeftY": 748,
+      "bottomRightX": 687,
+      "bottomRightY": 816,
+      "content": "He was born with a battle axe for the removal of the burden (from the earth); he never parts with the inborn battle axe. 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998785901118307,
+        "minimumContentConfidenceScore": 0.9991094658793566,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 818,
+      "bottomRightX": 616,
+      "bottomRightY": 848,
+      "content": "अयं निबपितामह्याश्चरुभुक्तिविपर्ययात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9093532820624143,
+        "minimumContentConfidenceScore": 0.759074102776168,
+        "blockTypeConfidenceScore": 0.9997074268137719
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 845,
+      "bottomRightX": 643,
+      "bottomRightY": 877,
+      "content": "ब्राह्मणः क्षत्रियाचारो रामोऽभूत् क्रूरकर्मकृत् ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9192845893844492,
+        "minimumContentConfidenceScore": 0.7459697232244852,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 373,
+      "topLeftY": 887,
+      "bottomRightX": 646,
+      "bottomRightY": 935,
+      "content": "1. मार्कण्डेय उवाच . 2. मरणन्त्रं पृ. 3. यः M. 4. तं M. . कदापि न M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.880473374717249,
+        "minimumContentConfidenceScore": 0.32939205818986705,
+        "blockTypeConfidenceScore": 0.9863709382794811
+      },
+      "type": "footer"
+    }
+  ]
+}

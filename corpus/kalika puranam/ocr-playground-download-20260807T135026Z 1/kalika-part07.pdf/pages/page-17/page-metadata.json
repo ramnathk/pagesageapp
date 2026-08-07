@@ -1,0 +1,535 @@
+{
+  "index": 16,
+  "dimensions": {
+    "dpi": 128,
+    "height": 1022,
+    "width": 783
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9456756672216876,
+    "minimumPageConfidenceScore": 0.16085429529764012
+  },
+  "blocks": [
+    {
+      "topLeftX": 42,
+      "topLeftY": 0,
+      "bottomRightX": 198,
+      "bottomRightY": 26,
+      "content": "Chapter Sixty Three",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982006103157159,
+        "minimumContentConfidenceScore": 0.9946784764460458,
+        "blockTypeConfidenceScore": 0.9916512250965893
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 698,
+      "topLeftY": 0,
+      "bottomRightX": 727,
+      "bottomRightY": 14,
+      "content": "471",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995541177504423,
+        "minimumContentConfidenceScore": 0.9995541177504423,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 41,
+      "bottomRightX": 358,
+      "bottomRightY": 138,
+      "content": "A devotee having performed the act of *dahana* (burning) and *plavana* (bathing) should meditate upon the goddess in her \"first image\" by paying (silent) obcisance in his heart three times; O Bhairava ! listen to her form. 85b-86a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705455301143404,
+        "minimumContentConfidenceScore": 0.5436164285349121,
+        "blockTypeConfidenceScore": 0.9997882099621987
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 133,
+      "bottomRightX": 316,
+      "bottomRightY": 159,
+      "content": "सिन्दूरपुत्रसंकाशां त्रिनेत्रां तु चतुर्भुजाम् ॥८६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9191081148000719,
+        "minimumContentConfidenceScore": 0.7046757261715529,
+        "blockTypeConfidenceScore": 0.9883978884054224
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 159,
+      "bottomRightX": 292,
+      "bottomRightY": 186,
+      "content": "यामोघ्रं पुष्पकोदण्डं धृत्वाधः पुस्तकं तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8231901062772228,
+        "minimumContentConfidenceScore": 0.5630189406020758,
+        "blockTypeConfidenceScore": 0.9999308633958958
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 186,
+      "bottomRightX": 318,
+      "bottomRightY": 211,
+      "content": "दक्षिणोघ्रं पञ्चवाणानशमालां दक्षत्यधः ॥८७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8898433146386091,
+        "minimumContentConfidenceScore": 0.622511956240273,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 211,
+      "bottomRightX": 293,
+      "bottomRightY": 243,
+      "content": "चतुर्णां कुणपानां तु पृष्ठेऽन्यं कुणपान्तरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9649148419264266,
+        "minimumContentConfidenceScore": 0.9029779339276146,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 243,
+      "bottomRightX": 321,
+      "bottomRightY": 267,
+      "content": "निधाय तस्य पृष्ठे तु समपादेन सत्यिताम् ॥८८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9198274684373796,
+        "minimumContentConfidenceScore": 0.6206239209625366,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 267,
+      "bottomRightX": 295,
+      "bottomRightY": 290,
+      "content": "जटाजुटार्धचन्द्रेण समावद्भवशिरोधराम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8082692513857405,
+        "minimumContentConfidenceScore": 0.6575550900086338,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 290,
+      "bottomRightX": 323,
+      "bottomRightY": 313,
+      "content": "नम्नां त्रिवलिभेदेन चादमध्यां मनोहराम् ॥८९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8653312863427427,
+        "minimumContentConfidenceScore": 0.6445052078730009,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 313,
+      "bottomRightX": 298,
+      "bottomRightY": 341,
+      "content": "सर्वलिङ्गारसम्पूर्णां सर्वाङ्गसुन्दरी शुभाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9641909905895119,
+        "minimumContentConfidenceScore": 0.9041015794160776,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 341,
+      "bottomRightX": 325,
+      "bottomRightY": 369,
+      "content": "स्ववद्भवविषसन्दोहां सर्वलक्षणसंयुताम् ॥९०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8934537919809206,
+        "minimumContentConfidenceScore": 0.710209817711862,
+        "blockTypeConfidenceScore": 0.9999833109787883
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 363,
+      "bottomRightX": 382,
+      "bottomRightY": 647,
+      "content": "(Tripurā in her first form) resembles a heap of vermilion: she has three eyes and four arms, holds in the upper a bow of flowers and in her lower hand a book, and in the upper right hand five arrows (of flowers) and a rosary by the lower one; she stands on *samapada* posture on a ghost which has been laid on four other ghosts; her head is long with twisted hairs, which is decorated with the crescent moon fastened to them; she is completely naked, her waist is lovely with dividing three-fold lines, she is attractive, beautiful, in all her limbs and bedecked with all kinds of ornaments. She is provided with abundance of riches, and she possesses all auspicious signs. 86b-90",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963034602642734,
+        "minimumContentConfidenceScore": 0.7688893303904857,
+        "blockTypeConfidenceScore": 0.9997360211385865
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 638,
+      "bottomRightX": 328,
+      "bottomRightY": 672,
+      "content": "एतां तु प्रथमं ध्यात्वा त्रिधाल्मानं तु चिन्तयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.931211729960274,
+        "minimumContentConfidenceScore": 0.6663449095226177,
+        "blockTypeConfidenceScore": 0.99986304729117
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 668,
+      "bottomRightX": 341,
+      "bottomRightY": 699,
+      "content": "तद्रूपं च ततः पदचात् पुष्पं तद्वाग्भवेन तु ॥९१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9187777937027167,
+        "minimumContentConfidenceScore": 0.6716389295156678,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 696,
+      "bottomRightX": 317,
+      "bottomRightY": 724,
+      "content": "स्वमस्तके पुनर्दद्यादङ्गन्यासं पुनस्तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9206513841123143,
+        "minimumContentConfidenceScore": 0.7642845530336171,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 720,
+      "bottomRightX": 345,
+      "bottomRightY": 750,
+      "content": "मन्त्रद्वयं त्रिधा जप्त्वा वाग्भवाच्च तु साधकः ॥९२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.907260777866974,
+        "minimumContentConfidenceScore": 0.6162087009979641,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 747,
+      "bottomRightX": 320,
+      "bottomRightY": 777,
+      "content": "अध्यंपात्रस्य तोयेषु तैस्तोयैः सेचयेच्छिरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8853765792819527,
+        "minimumContentConfidenceScore": 0.8225473538120279,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 772,
+      "bottomRightX": 347,
+      "bottomRightY": 804,
+      "content": "पजोपकरणं चापि त्रिरभ्युध्य तदैव तु ॥९३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8823900068270647,
+        "minimumContentConfidenceScore": 0.5524614104231863,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 794,
+      "bottomRightX": 395,
+      "bottomRightY": 879,
+      "content": "A devotee should first meditate upon her on this form and then he should meditate upon him three times, and thereafter on her form (again). A devotee should put a flower on",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995038538064659,
+        "minimumContentConfidenceScore": 0.9858707974319937,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 898,
+      "bottomRightX": 246,
+      "bottomRightY": 927,
+      "content": "1. जिरीसहाय M. २. सद्गुणं V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8174257892178463,
+        "minimumContentConfidenceScore": 0.6673055287798741,
+        "blockTypeConfidenceScore": 0.5589100203370554
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 34,
+      "bottomRightX": 731,
+      "bottomRightY": 175,
+      "content": "his own head again by uttering the *vāgbhazabīja* and again perform *aṅganyāsa*. An adept should mutter two *mantras* i.e. *vāgabhava* and the other by touching the water of the *aṛghyapātra* (by hand) and besprinkle his head three times with that water. The same way he should besprinkle the offerings of the worship three times. 91-93",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9871948325814911,
+        "minimumContentConfidenceScore": 0.790108590048004,
+        "blockTypeConfidenceScore": 0.9996511961118199
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 178,
+      "bottomRightX": 669,
+      "bottomRightY": 205,
+      "content": "कामपीठं ततो ध्यात्वा पूजयेत् कमतस्त्विमान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9696593307036169,
+        "minimumContentConfidenceScore": 0.8576891888815755,
+        "blockTypeConfidenceScore": 0.9995164826035279
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 205,
+      "bottomRightX": 687,
+      "bottomRightY": 229,
+      "content": "गणेशं च गणाध्यक्षं गणनार्थं तथैव च ॥९४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9058499356310651,
+        "minimumContentConfidenceScore": 0.6098754138834198,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 229,
+      "bottomRightX": 660,
+      "bottomRightY": 257,
+      "content": "गणश्रीडं च पूर्वादिद्वारे मन्त्रेण पूजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9755423853565706,
+        "minimumContentConfidenceScore": 0.9214469810899939,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 257,
+      "bottomRightX": 689,
+      "bottomRightY": 282,
+      "content": "हैरम्बवीजमेतेषां मन्त्रस्तु परिकीर्तितः ॥९५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9314654679386257,
+        "minimumContentConfidenceScore": 0.8124035217580685,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 281,
+      "bottomRightX": 734,
+      "bottomRightY": 395,
+      "content": "After meditating upon Kāmapīṭha an adept should worship these deities in serial order; he should worship these deities; Gaṇeśa, Gaṇādhyakṣa, Gaṇanātha and Gaṇakriḍa in the eastern gate by pronouncing their *mantra*. There *mantra* is well known as the *bīja* of Heramba. 94-95",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9872936238369343,
+        "minimumContentConfidenceScore": 0.7941815794250751,
+        "blockTypeConfidenceScore": 0.9999394453479565
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 396,
+      "bottomRightX": 665,
+      "bottomRightY": 423,
+      "content": "विद्याशान्तिनिवृत्तिदच प्रतिष्ठा द्वारपालकाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9544061003273043,
+        "minimumContentConfidenceScore": 0.8265548764927738,
+        "blockTypeConfidenceScore": 0.9999551793156879
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 423,
+      "bottomRightX": 692,
+      "bottomRightY": 448,
+      "content": "कलान्ताः पूजयेत् सम्यक् पूर्वादिकमतस्तथा ॥९६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9765555514866027,
+        "minimumContentConfidenceScore": 0.9527483131284558,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 446,
+      "bottomRightX": 739,
+      "bottomRightY": 514,
+      "content": "The gate keepers are Vidyā. Śānti, Nivṛtti, and Pratiṣṭhā and the last one is Kalā, these are to be worshipped properly in serial order beginning with the east. 96",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942716994664205,
+        "minimumContentConfidenceScore": 0.9330000673097804,
+        "blockTypeConfidenceScore": 0.9999879600069962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 516,
+      "bottomRightX": 669,
+      "bottomRightY": 542,
+      "content": "सिद्धपुत्रं ज्ञानपुत्रं तथा सहजपुत्रकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9364065729122831,
+        "minimumContentConfidenceScore": 0.7300574217907266,
+        "blockTypeConfidenceScore": 0.9999805692637573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 541,
+      "bottomRightX": 697,
+      "bottomRightY": 568,
+      "content": "क्षेत्रं समयपुत्रं तु पूजयेद् वट्कानिमान् ॥९७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8916736677825289,
+        "minimumContentConfidenceScore": 0.4287882104915507,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 564,
+      "bottomRightX": 741,
+      "bottomRightY": 612,
+      "content": "An adept should worship these *baṭukas*, namely. Siddha-putra, Jñānaputra, Sahajaputra and Samayaputra. 97",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812530875494018,
+        "minimumContentConfidenceScore": 0.9155131245685431,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 612,
+      "bottomRightX": 670,
+      "bottomRightY": 639,
+      "content": "प्रत्येकं तु श्रियं देवीं वट्कानां परे वरे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9732105462494061,
+        "minimumContentConfidenceScore": 0.8219735505144278,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 638,
+      "bottomRightX": 698,
+      "bottomRightY": 665,
+      "content": "श्रीमित्यनेन मन्त्रेण पूर्वादौ पूजयेत् क्रमात् ॥९८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.948134494491445,
+        "minimumContentConfidenceScore": 0.7590184937031367,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 662,
+      "bottomRightX": 745,
+      "bottomRightY": 709,
+      "content": "An adept should also worship the goddess Śrī along with every *baṭuka* following from the east successively. 98",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969660247796097,
+        "minimumContentConfidenceScore": 0.9483133955249929,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 712,
+      "bottomRightX": 674,
+      "bottomRightY": 738,
+      "content": "सिद्धस्य सहजस्याथ ज्ञानस्य समयस्य च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950398957645891,
+        "minimumContentConfidenceScore": 0.9790160705983392,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 738,
+      "bottomRightX": 703,
+      "bottomRightY": 767,
+      "content": "कुमारीं पूजयेत् कोणे ऐं ज्ञान्यादौ तु मण्डले ॥९९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8677089255032229,
+        "minimumContentConfidenceScore": 0.5984584410817864,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 772,
+      "bottomRightX": 752,
+      "bottomRightY": 847,
+      "content": "An adept should worship the maidens (*kumārīs*) of (the *baṭukas*) Siddha, Sapaja, Jñāna and Samaya in the *maṇḍala* beginning with the north-eastern corner. 99",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992736908917126,
+        "minimumContentConfidenceScore": 0.9400561193250657,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 880,
+      "bottomRightX": 600,
+      "bottomRightY": 903,
+      "content": "1. *baṭuka* = One form of Śiva.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9620685576798936,
+        "minimumContentConfidenceScore": 0.8296421522744934,
+        "blockTypeConfidenceScore": 0.983506244235551
+      },
+      "type": "references"
+    }
+  ]
+}

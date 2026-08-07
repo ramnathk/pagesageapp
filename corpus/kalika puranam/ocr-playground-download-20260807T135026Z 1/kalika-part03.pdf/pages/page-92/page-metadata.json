@@ -1,0 +1,353 @@
+{
+  "index": 91,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1023,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9478629860238676,
+    "minimumPageConfidenceScore": 0.1375014787516208
+  },
+  "blocks": [
+    {
+      "topLeftX": 42,
+      "topLeftY": 55,
+      "bottomRightX": 74,
+      "bottomRightY": 76,
+      "content": "174",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999067870239174,
+        "minimumContentConfidenceScore": 0.9999067870239174,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 623,
+      "topLeftY": 55,
+      "bottomRightX": 726,
+      "bottomRightY": 80,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891963103695449,
+        "minimumContentConfidenceScore": 0.9891963103695449,
+        "blockTypeConfidenceScore": 0.9999996148625269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 97,
+      "bottomRightX": 320,
+      "bottomRightY": 151,
+      "content": "स्वयं समुद्भूततनुयंतोऽयं\nस्वभूरिति स्यातिरवाप विष्णुः ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9076000129615578,
+        "minimumContentConfidenceScore": 0.7319187371176081,
+        "blockTypeConfidenceScore": 0.9877197468701479
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 150,
+      "bottomRightX": 377,
+      "bottomRightY": 237,
+      "content": "Thus having created the world the Supreme Being himself assumed the form of Viṣṇu for its preservation. Since Viṣṇu assumed the corporeal form of his own, He was called 'Self-caused' (sva-bhū). 29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932959818300416,
+        "minimumContentConfidenceScore": 0.8822453930506381,
+        "blockTypeConfidenceScore": 0.9974523289678594
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 237,
+      "bottomRightX": 315,
+      "bottomRightY": 338,
+      "content": "ततोऽभवत् यज्ञवराहुरूपी।\nविष्णुर्भुवः प्रोदरणाय पीनः।\nनिमज्जमानां पृथिवीं स मध्ये\nभित्वा गतो धर्तुमधोऽतिवेगात् ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.91921877103094,
+        "minimumContentConfidenceScore": 0.5671808554517005,
+        "blockTypeConfidenceScore": 0.9966432855290868
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 338,
+      "bottomRightX": 375,
+      "bottomRightY": 451,
+      "content": "Thereafter with a view to lifting up the submerged earth from the water Viṣṇu assumed the form of a fat boar, known as *yajāśvarāha*, and in order to catch the earth, rushed to the nether world with a great speed by tearing open the *Brahmaṇḍa* in the middle. 30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909784385585209,
+        "minimumContentConfidenceScore": 0.7087682829388285,
+        "blockTypeConfidenceScore": 0.9998309898012309
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 451,
+      "bottomRightX": 306,
+      "bottomRightY": 552,
+      "content": "दंष्ट्राग्रदेशे विनिश्चय पृथ्वी\nस उद्गतः सर्वमतीत्य तोयम्।\nततोऽभवत् सप्तकणान्वितोऽयं-\nमनन्तमूर्तिः पृथिवीं विधर्तुम् ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9047148200251889,
+        "minimumContentConfidenceScore": 0.676055538124235,
+        "blockTypeConfidenceScore": 0.9999367038714213
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 552,
+      "bottomRightX": 373,
+      "bottomRightY": 642,
+      "content": "Then Varāha putting the earth on the tip of his tusk came out to the surface from that mass of water and thereafter in order to uphold the earth assumed the form of the seven-hooded serpent Ananta. 31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991252568904475,
+        "minimumContentConfidenceScore": 0.9746198870388171,
+        "blockTypeConfidenceScore": 0.9999275260049407
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 642,
+      "bottomRightX": 320,
+      "bottomRightY": 745,
+      "content": "प्रसारं शेषोऽपि फणाः स वैय\nमध्ये निधार्वकफणां धरित्रीम्।\nदधार तोयोपरि तोयसंस्थित-\nस्ततोऽप्यचद् यज्ञवराहु उर्वीम् ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9149677433743714,
+        "minimumContentConfidenceScore": 0.7531660627468252,
+        "blockTypeConfidenceScore": 0.9999606624830781
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 745,
+      "bottomRightX": 372,
+      "bottomRightY": 833,
+      "content": "Ananta after taking his seat in the water supported the earth on his middle hood to the surface of the water while he had spread his other six hoods to different directions; then Varāha got the earth removed from his tusk. 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997614506016839,
+        "minimumContentConfidenceScore": 0.9935530331382447,
+        "blockTypeConfidenceScore": 0.999883426905735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 833,
+      "bottomRightX": 336,
+      "bottomRightY": 887,
+      "content": "प्रसारिताः फणाः सर्वास्तासामेका तु पूर्वतः।\nअपरा पश्चिमायां तु दक्षिणोत्तरयोः परे ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742741870373838,
+        "minimumContentConfidenceScore": 0.7639780487561972,
+        "blockTypeConfidenceScore": 0.9997325658897344
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 896,
+      "bottomRightX": 190,
+      "bottomRightY": 972,
+      "content": "1. यज्ञवराहुमूर्तिः M\n2. समुद्भूतः N.\n3. फणां B. 4. सप्त M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9455760776235277,
+        "minimumContentConfidenceScore": 0.7610620068743418,
+        "blockTypeConfidenceScore": 0.8506130360801183
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 97,
+      "bottomRightX": 657,
+      "bottomRightY": 124,
+      "content": "एका गता फणैश्चान्यामाग्नेय्यामपरा दिशि।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9222495324462043,
+        "minimumContentConfidenceScore": 0.7241315142811533,
+        "blockTypeConfidenceScore": 0.9992615673254968
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 124,
+      "bottomRightX": 671,
+      "bottomRightY": 151,
+      "content": "पृथ्वीमध्ये स्थिता चैका नेत्रज्ञां तस्य वै तनुः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8840342094444251,
+        "minimumContentConfidenceScore": 0.4009961315003748,
+        "blockTypeConfidenceScore": 0.9999678145263777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 150,
+      "bottomRightX": 714,
+      "bottomRightY": 176,
+      "content": "शून्या दिव्याययी तत्र ततो नेत्रा स्थिता क्षितिः ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.849971887601488,
+        "minimumContentConfidenceScore": 0.5819492798473923,
+        "blockTypeConfidenceScore": 0.9991354079594741
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 174,
+      "bottomRightX": 714,
+      "bottomRightY": 369,
+      "content": "Ananta being seated in the south western (*nahryta*) direction had spread all his hoods to different directions one to the east, one to the west, two others to the north and south respectively, one to the north-eastern (*alśāma*) direction and the other to the south-eastern (*āgneya*) direction, while the seventh hood remained stuck to the middle part of the earth. As the north-western (*vāyavya*) direction of the earth was vacant (without the support of any hood) it bent down there. 33-34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912268550708886,
+        "minimumContentConfidenceScore": 0.6726782964894018,
+        "blockTypeConfidenceScore": 0.99906294020906
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 369,
+      "bottomRightX": 677,
+      "bottomRightY": 422,
+      "content": "स तु दीर्घतनुस्तोये यदानन्तो न चाशकत्।\nकूर्मरूपी तदा भूत्वानन्तं कायमधाढरिः ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9410894962847062,
+        "minimumContentConfidenceScore": 0.6420527865769504,
+        "blockTypeConfidenceScore": 0.9999023771230333
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 422,
+      "bottomRightX": 714,
+      "bottomRightY": 491,
+      "content": "When the long-bodied Ananta had no longer been able to support the earth on water, Viṣṇu supported Ananta on his back by assuming the form of a tortoise. 35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998896997184579,
+        "minimumContentConfidenceScore": 0.9982954880782686,
+        "blockTypeConfidenceScore": 0.999991059383269
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 491,
+      "bottomRightX": 692,
+      "bottomRightY": 542,
+      "content": "अघो ग्रहाण्यखण्डं स पट्टिराक्रम्य कच्छपः।\nग्रीवां वितत्यं वायव्यां पृष्ठेऽनन्तमधारयत् ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8887992745765921,
+        "minimumContentConfidenceScore": 0.6229804946554162,
+        "blockTypeConfidenceScore": 0.9999853374722015
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 542,
+      "bottomRightX": 714,
+      "bottomRightY": 608,
+      "content": "The tortoise, under the water, put his claws firmly on that part of *Brahmaṇḍa* and took up Ananta on its back by extending the neck to the north western (*vāyavya*) direction. 36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982345510105782,
+        "minimumContentConfidenceScore": 0.9747340232540295,
+        "blockTypeConfidenceScore": 0.9999772315450165
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 629,
+      "bottomRightX": 664,
+      "bottomRightY": 685,
+      "content": "अनन्तः कूर्मपृष्ठे तु नवभिर्वेष्टनेस्तनुम्।\nनिश्चय पृथ्वीं दध्रे सुखेनैव महातनुः ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9554794938593797,
+        "minimumContentConfidenceScore": 0.8228008263017629,
+        "blockTypeConfidenceScore": 0.9999886752461923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 685,
+      "bottomRightX": 714,
+      "bottomRightY": 753,
+      "content": "The huge-bodied Ananta putting himself on the back of the tortoise after he turned his body into nine coils, supported the earth with great ease. 37",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999894698316771,
+        "minimumContentConfidenceScore": 0.9993813291765382,
+        "blockTypeConfidenceScore": 0.9999878408000585
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 753,
+      "bottomRightX": 672,
+      "bottomRightY": 805,
+      "content": "ततः फणास्वनन्तस्य चलन्ती पृथिवी स्थिता।\nवराहुः कर्तुमचलामचलामकरोददृढाम् ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9759354148029491,
+        "minimumContentConfidenceScore": 0.9057465394440044,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 805,
+      "bottomRightX": 714,
+      "bottomRightY": 875,
+      "content": "The moving earth having been placed on the hoods of Ananta, Varāha with a view to bringing stability to the earth made the mountains firmly stable. 38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998150914182934,
+        "minimumContentConfidenceScore": 0.9983051391495816,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 875,
+      "bottomRightX": 696,
+      "bottomRightY": 929,
+      "content": "येनं चुरप्रहारेण ग्रहत्य पृथिवीतलम्।\nन्यखनत् स विवेशाय पृथ्वीं भित्त्वान्तरं ततः ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8748018508673691,
+        "minimumContentConfidenceScore": 0.2593289095787165,
+        "blockTypeConfidenceScore": 0.9999853374722015
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 957,
+      "bottomRightX": 489,
+      "bottomRightY": 979,
+      "content": "1. श्रीवान्वितस्य B.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8831268720855006,
+        "minimumContentConfidenceScore": 0.7019431533826466,
+        "blockTypeConfidenceScore": 0.7999142115901056
+      },
+      "type": "footer"
+    }
+  ]
+}

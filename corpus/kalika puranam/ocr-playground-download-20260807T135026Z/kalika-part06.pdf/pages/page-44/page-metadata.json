@@ -1,0 +1,587 @@
+{
+  "index": 43,
+  "dimensions": {
+    "dpi": 129,
+    "height": 1024,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9595299353704816,
+    "minimumPageConfidenceScore": 0.21275280022000093
+  },
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 42,
+      "bottomRightX": 192,
+      "bottomRightY": 66,
+      "content": "Chapter Fifty Seven",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999845163863275,
+        "minimumContentConfidenceScore": 0.9999746090656421,
+        "blockTypeConfidenceScore": 0.9995231196754379
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 691,
+      "topLeftY": 36,
+      "bottomRightX": 722,
+      "bottomRightY": 54,
+      "content": "407",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999877215940446,
+        "minimumContentConfidenceScore": 0.9999877215940446,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 90,
+      "bottomRightX": 365,
+      "bottomRightY": 134,
+      "content": "the most excellent of all *yantras*. An wise adept should take such posture pronouncing the *Varāhabīja* first. 68",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9825007767252681,
+        "minimumContentConfidenceScore": 0.7541418521334053,
+        "blockTypeConfidenceScore": 0.9998031050231739
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 135,
+      "bottomRightX": 308,
+      "bottomRightY": 159,
+      "content": "मायादिरग्निबीजस्य चतुर्थः समव्याप्तिकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9251487177793131,
+        "minimumContentConfidenceScore": 0.8378087884403861,
+        "blockTypeConfidenceScore": 0.99937454266226
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 160,
+      "bottomRightX": 350,
+      "bottomRightY": 187,
+      "content": "यच्छस्वरोपरिचरो वाराहं बीजमुच्यते ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.912630114438515,
+        "minimumContentConfidenceScore": 0.8179431063124631,
+        "blockTypeConfidenceScore": 0.9993387068452712
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 189,
+      "bottomRightX": 369,
+      "bottomRightY": 254,
+      "content": "The fourth syllable of *Agnibīja*, which begins with *māyā* ends with *visarga*, and the sixth vowel before, it is (called) *Varāhabīja* (bhūḥ). 69",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9854551913792252,
+        "minimumContentConfidenceScore": 0.8207268932623827,
+        "blockTypeConfidenceScore": 0.9999858142961154
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 256,
+      "bottomRightX": 286,
+      "bottomRightY": 282,
+      "content": "वाराहवीजसंशुद्धं मन्त्रपादद्वये कृतम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9535076745578103,
+        "minimumContentConfidenceScore": 0.8754837207699284,
+        "blockTypeConfidenceScore": 0.9999730594272631
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 284,
+      "bottomRightX": 355,
+      "bottomRightY": 310,
+      "content": "पश्यन्नभीष्टदेवं तु पाददोयं न पश्यति ॥७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9441310227216716,
+        "minimumContentConfidenceScore": 0.7530881114491605,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 311,
+      "bottomRightX": 374,
+      "bottomRightY": 375,
+      "content": "The *mantra* purified with *Varāhabīja* when applied to both the feet, the desired deity having seen this does not find any blemish on the feet. 70",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998075528145219,
+        "minimumContentConfidenceScore": 0.9981251710802057,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 376,
+      "bottomRightX": 276,
+      "bottomRightY": 401,
+      "content": "न युक्तमन्यथा पाददर्शनं सुरपूजने।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9767488428900281,
+        "minimumContentConfidenceScore": 0.9303257717772008,
+        "blockTypeConfidenceScore": 0.9999877215940446
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 401,
+      "bottomRightX": 359,
+      "bottomRightY": 425,
+      "content": "यन्त्रेण लभतेऽभीष्टांस्तस्मान्मन्त्रपरो भवेत् ॥७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9504853118228909,
+        "minimumContentConfidenceScore": 0.8548306218123224,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 427,
+      "bottomRightX": 379,
+      "bottomRightY": 515,
+      "content": "It is not proper to show the feet any other way while worshipping the gods. By means of these *mantras* an adept may get objects of his wishes, therefore, an adept should always be devoted to *mantras*. 71",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995246978675062,
+        "minimumContentConfidenceScore": 0.9830653554135216,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 515,
+      "bottomRightX": 323,
+      "bottomRightY": 540,
+      "content": "पाणिकच्छपिकां कुर्यात् कूर्ममन्त्रेण साधकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9728086926727547,
+        "minimumContentConfidenceScore": 0.9214333963040562,
+        "blockTypeConfidenceScore": 0.9999817613105537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 541,
+      "bottomRightX": 365,
+      "bottomRightY": 566,
+      "content": "तत्र संस्कृतपुष्पेण पूजयेदात्मनो वपुः ॥७२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9834838595129123,
+        "minimumContentConfidenceScore": 0.9612383336876545,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 566,
+      "bottomRightX": 385,
+      "bottomRightY": 630,
+      "content": "The adept (then) should form the hand tortoise *mudrā* by pronouncing the *Kūrma-mantra*; thereafter the adept should worship his own body by a purified flower. 72",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986117110506522,
+        "minimumContentConfidenceScore": 0.9776852609416281,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 630,
+      "bottomRightX": 313,
+      "bottomRightY": 656,
+      "content": "पूजिते तेन पुष्पेण देवत्वं स्वस्य जायते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9924210014935566,
+        "minimumContentConfidenceScore": 0.9841583090597998,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 656,
+      "bottomRightX": 370,
+      "bottomRightY": 682,
+      "content": "द्वितीयं वेष्णवीतन्त्रं बीजं बिन्दिन्दुसंयुतम् ॥७३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9116423230475531,
+        "minimumContentConfidenceScore": 0.7504656040614396,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 683,
+      "bottomRightX": 330,
+      "bottomRightY": 709,
+      "content": "यच्छस्वरोपरिचरं कूर्मबीजं प्रकीर्तितम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.982098045941591,
+        "minimumContentConfidenceScore": 0.9715448172287912,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 709,
+      "bottomRightX": 391,
+      "bottomRightY": 801,
+      "content": "When the adept thus worship the deity he attains godhood. The second *bīja* of *Vaiṣṇavi-tantra* added with *candra* and *bindu* and with the sixth vowel (*kum*) is widely known as *Kūrma-bīja*. 73-74a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9770597317390072,
+        "minimumContentConfidenceScore": 0.7215271249948604,
+        "blockTypeConfidenceScore": 0.9999761587100603
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 800,
+      "bottomRightX": 375,
+      "bottomRightY": 825,
+      "content": "दहनप्लवनस्यादौ रन्ध्रस्य दशमस्य तु ॥७४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9560854736037824,
+        "minimumContentConfidenceScore": 0.8313532913557611,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 825,
+      "bottomRightX": 308,
+      "bottomRightY": 851,
+      "content": "भेदनं साधकः कुर्यान्मन्त्रेण प्रणवेन तु।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9392311271502536,
+        "minimumContentConfidenceScore": 0.7449418867465065,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 848,
+      "bottomRightX": 396,
+      "bottomRightY": 924,
+      "content": "Before performing the act of burning (*dahona*) and floating (*plavona*) the adept should open the tenth door by breaking it open with the *mantra* 'om'. 74b-75a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9785722339050934,
+        "minimumContentConfidenceScore": 0.7356970206861123,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 933,
+      "bottomRightX": 165,
+      "bottomRightY": 956,
+      "content": "1. समयाप्तिकः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8811477533407445,
+        "minimumContentConfidenceScore": 0.6581671258035381,
+        "blockTypeConfidenceScore": 0.4845083948020655
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 924,
+      "bottomRightX": 400,
+      "bottomRightY": 947,
+      "content": "2. अष्ट M. 3. यन्त्रेण M. 4. \"\"पदो M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9331615382640037,
+        "minimumContentConfidenceScore": 0.6429261296225787,
+        "blockTypeConfidenceScore": 0.9976204173326605
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 90,
+      "bottomRightX": 704,
+      "bottomRightY": 117,
+      "content": "बीजेन वासुदेवस्य आकाशे विनिधाययेत् ॥७५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9286376436118913,
+        "minimumContentConfidenceScore": 0.7927426754869972,
+        "blockTypeConfidenceScore": 0.9986342986832198
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 118,
+      "bottomRightX": 650,
+      "bottomRightY": 144,
+      "content": "प्राणेन सहितं बीजं ततपूर्वं प्रतिपादितम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9714016755735813,
+        "minimumContentConfidenceScore": 0.9040333191193056,
+        "blockTypeConfidenceScore": 0.9999858142961154
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 144,
+      "bottomRightX": 723,
+      "bottomRightY": 205,
+      "content": "The adept should place this *bīja* of Vāsudeva, which has already been mentioned to you, along with adept's breath in the sky. 75b-76a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940880077784572,
+        "minimumContentConfidenceScore": 0.8686689378486524,
+        "blockTypeConfidenceScore": 0.9999146534361616
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 203,
+      "bottomRightX": 708,
+      "bottomRightY": 230,
+      "content": "अज्ञाता प्रयतानां तु मण्डलस्थानमार्जनात् ॥७६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9769796613405356,
+        "minimumContentConfidenceScore": 0.949420611843027,
+        "blockTypeConfidenceScore": 0.9999475506632682
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 230,
+      "bottomRightX": 667,
+      "bottomRightY": 252,
+      "content": "द्रव्याणां विप्रकारः स्यात् संसर्गाणां तथैव च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9846628680606982,
+        "minimumContentConfidenceScore": 0.9448774428063891,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 252,
+      "bottomRightX": 727,
+      "bottomRightY": 343,
+      "content": "Impurity not known or not intended which might occur in the items of worship, or impurity generated due to the contamination might be wiped away by cleaning the spot of *maṇḍala*. 76b-77a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99934311473933,
+        "minimumContentConfidenceScore": 0.9814790428459798,
+        "blockTypeConfidenceScore": 0.9999659073064342
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 343,
+      "bottomRightX": 711,
+      "bottomRightY": 372,
+      "content": "मधुकैटभयोर्मदःसंघातेद् दतां गता ॥७७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7894659277230249,
+        "minimumContentConfidenceScore": 0.3092501967713812,
+        "blockTypeConfidenceScore": 0.9998458861397349
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 371,
+      "bottomRightX": 642,
+      "bottomRightY": 397,
+      "content": "मेदिनी सर्वदा शुद्धा सुरपूजासु सर्वतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9355609047985519,
+        "minimumContentConfidenceScore": 0.8162180690923582,
+        "blockTypeConfidenceScore": 0.9999856950894335
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 395,
+      "bottomRightX": 712,
+      "bottomRightY": 420,
+      "content": "अद्यापि सर्वं त्रिदशा न स्पृशन्ति पदा क्षितिम् ॥७८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.932642602289519,
+        "minimumContentConfidenceScore": 0.5871769931935722,
+        "blockTypeConfidenceScore": 0.9999878408000585
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 420,
+      "bottomRightX": 733,
+      "bottomRightY": 507,
+      "content": "The earth got its firmness by the fats of the demon Madhu and Kaitabha, therefore, it was always impure in all aspects for worshipping gods. It is why even now gods do not touch the earth by their feet. 77b-78",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996831454114321,
+        "minimumContentConfidenceScore": 0.9941401028285051,
+        "blockTypeConfidenceScore": 0.999948146649529
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 465,
+      "topLeftY": 507,
+      "bottomRightX": 677,
+      "bottomRightY": 533,
+      "content": "न च स्वीयतनुच्छायां योजयन्ति च भूतले।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9628827612493414,
+        "minimumContentConfidenceScore": 0.8712568084492683,
+        "blockTypeConfidenceScore": 0.9998908162107646
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 465,
+      "topLeftY": 531,
+      "bottomRightX": 718,
+      "bottomRightY": 556,
+      "content": "तस्य दोषस्य मोक्षार्थं मन्त्रराजं लिखेत् क्षितौ ॥७९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9768016607778708,
+        "minimumContentConfidenceScore": 0.9082320147852595,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 557,
+      "bottomRightX": 737,
+      "bottomRightY": 646,
+      "content": "The (gods) never cause their shades to be reflected on the earth. In order to make the earth free from this blemish the adept should write down the king of the *mantras* (*mantrarāja* (*bīja*)) on the surface of the earth. 79",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945851817008492,
+        "minimumContentConfidenceScore": 0.870308818003219,
+        "blockTypeConfidenceScore": 0.9999905825550351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 644,
+      "bottomRightX": 694,
+      "bottomRightY": 671,
+      "content": "प्रोक्षणाद् वीक्षणाद् वापि शुद्धा भवति मेदिनी।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744919856403539,
+        "minimumContentConfidenceScore": 0.9272988431098355,
+        "blockTypeConfidenceScore": 0.9999775891557117
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 671,
+      "bottomRightX": 724,
+      "bottomRightY": 696,
+      "content": "वीक्षणं धर्मबीजेन स्वपिङ्गलस्य समाचरेत् ॥८०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8768032840783688,
+        "minimumContentConfidenceScore": 0.6782028372845096,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 696,
+      "bottomRightX": 743,
+      "bottomRightY": 766,
+      "content": "The earth becomes pure through the process of sprinkling of water or casting a divine glance. He should look at the sacrificial items while pronouncing the *dharmabīja*. 80",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987959203339,
+        "minimumContentConfidenceScore": 0.9673735490316973,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 765,
+      "bottomRightX": 671,
+      "bottomRightY": 791,
+      "content": "दान्तो बलेन संयुक्तश्चूडाबिन्दुसमन्वितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9043358755223555,
+        "minimumContentConfidenceScore": 0.864634012698798,
+        "blockTypeConfidenceScore": 0.9999790196052284
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 789,
+      "bottomRightX": 730,
+      "bottomRightY": 815,
+      "content": "धर्मबीजमिति प्रोक्तं धर्मकामार्थसाधनम् ॥८१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9906498450670909,
+        "minimumContentConfidenceScore": 0.9671854506819252,
+        "blockTypeConfidenceScore": 0.9999891520726072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 814,
+      "bottomRightX": 749,
+      "bottomRightY": 885,
+      "content": "The syllable following *da* together with the *bala-bīja*, and *candra* and *bindu* is called *dharma-bīja*, the giver of success in *dharma*, *artha*, and *kāma*. 81",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9899154434613554,
+        "minimumContentConfidenceScore": 0.8030570644849966,
+        "blockTypeConfidenceScore": 0.999909051580875
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 913,
+      "bottomRightX": 598,
+      "bottomRightY": 939,
+      "content": "1. तत्सर्वं M. 2. मंत्रबीजं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903790727268738,
+        "minimumContentConfidenceScore": 0.9596572195863947,
+        "blockTypeConfidenceScore": 0.9953908956313308
+      },
+      "type": "references"
+    }
+  ]
+}

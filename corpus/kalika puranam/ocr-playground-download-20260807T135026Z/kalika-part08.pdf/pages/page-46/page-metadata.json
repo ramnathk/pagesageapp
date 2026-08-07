@@ -1,0 +1,561 @@
+{
+  "index": 45,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1024,
+    "width": 755
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9601935697141735,
+    "minimumPageConfidenceScore": 0.1822540445727389
+  },
+  "blocks": [
+    {
+      "topLeftX": 3,
+      "topLeftY": 43,
+      "bottomRightX": 34,
+      "bottomRightY": 63,
+      "content": "590",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998891476534775,
+        "minimumContentConfidenceScore": 0.9998891476534775,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 586,
+      "topLeftY": 34,
+      "bottomRightX": 689,
+      "bottomRightY": 56,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961473986574727,
+        "minimumContentConfidenceScore": 0.9961473986574727,
+        "blockTypeConfidenceScore": 0.9999910319209726
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 79,
+      "bottomRightX": 257,
+      "bottomRightY": 105,
+      "content": "# CHAPTER SEVENTY-SEVENTH",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9512819111691425,
+        "minimumContentConfidenceScore": 0.8807970468833343,
+        "blockTypeConfidenceScore": 0.9989219617630687
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 110,
+      "bottomRightX": 224,
+      "bottomRightY": 135,
+      "content": "सप्तत्पतितमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8698193939197121,
+        "minimumContentConfidenceScore": 0.8698193939197121,
+        "blockTypeConfidenceScore": 0.7547704525350043
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 152,
+      "bottomRightX": 206,
+      "bottomRightY": 175,
+      "content": "औष्वं उवाच-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7603442850649491,
+        "minimumContentConfidenceScore": 0.6771081611132654,
+        "blockTypeConfidenceScore": 0.9509148992895852
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 178,
+      "bottomRightX": 271,
+      "bottomRightY": 208,
+      "content": "ततस्तु कामरूपस्य वायव्यां त्रिपुरान्तकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9938065799173439,
+        "minimumContentConfidenceScore": 0.9895775521296405,
+        "blockTypeConfidenceScore": 0.9995354189064848
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 209,
+      "bottomRightX": 297,
+      "bottomRightY": 234,
+      "content": "आत्मनो लिङ्गमतुलं जल्पीशाख्यं व्यवर्चयत् ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8326302096693368,
+        "minimumContentConfidenceScore": 0.5105989184568686,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 18,
+      "topLeftY": 234,
+      "bottomRightX": 328,
+      "bottomRightY": 302,
+      "content": "Then the killer of Tripura (Śiva) had shown to Vetāla and Bhairava his own unique liṅga, named Jalpiśa situated in the northwest (vāyavya) direction of Kāmarūpa. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9820325498760044,
+        "minimumContentConfidenceScore": 0.8001200791606939,
+        "blockTypeConfidenceScore": 0.9999709137801864
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 304,
+      "bottomRightX": 271,
+      "bottomRightY": 329,
+      "content": "यत्र नन्दी समाराध्य महादेवं जगत्पतिम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948666818754092,
+        "minimumContentConfidenceScore": 0.9869414543502333,
+        "blockTypeConfidenceScore": 0.9999805692637573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 331,
+      "bottomRightX": 298,
+      "bottomRightY": 357,
+      "content": "अभिन्तेन शरीरेण गाणपत्यमवाप्नुयात् ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8181719727410622,
+        "minimumContentConfidenceScore": 0.6324768999979182,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 17,
+      "topLeftY": 357,
+      "bottomRightX": 330,
+      "bottomRightY": 449,
+      "content": "Here Nandi having propitiated Mahādeva, the lord of the world, in the past, obtained the over lordship of the gaṇa (of Śiva) even in his human form (while he was living in this mortal world). 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99762666399426,
+        "minimumContentConfidenceScore": 0.9404979501827297,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 451,
+      "bottomRightX": 271,
+      "bottomRightY": 478,
+      "content": "नन्दिकुञ्जं महाकुञ्जं यत्र नन्दी पुराऽकरोत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.952922030385649,
+        "minimumContentConfidenceScore": 0.8477765397112703,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 478,
+      "bottomRightX": 299,
+      "bottomRightY": 502,
+      "content": "अभिषेकं लब्धवरं पीतं तोयमनुत्तमम् ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9810850611876649,
+        "minimumContentConfidenceScore": 0.9516197009476053,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 503,
+      "bottomRightX": 274,
+      "bottomRightY": 527,
+      "content": "तत्र स्नात्वा च पीत्वा च कृतकृत्यो नरोत्तमः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969845844346842,
+        "minimumContentConfidenceScore": 0.9903613714838514,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 529,
+      "bottomRightX": 299,
+      "bottomRightY": 556,
+      "content": "हरस्य सदनं याति नन्दिनोऽपि महाश्रयः ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9650730107502405,
+        "minimumContentConfidenceScore": 0.8363051729187592,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 17,
+      "topLeftY": 557,
+      "bottomRightX": 331,
+      "bottomRightY": 674,
+      "content": "This great Nandi-pond (kuṇḍa) was caused by Nandi in the past. If one takes one's bath in the water of this kuṇḍa and seeps its finest water one achieves success, and is blessed with boons; afterwards one reaches the abode of Hara and that of the powerful Nandi. 3-4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931517962913611,
+        "minimumContentConfidenceScore": 0.7187641637728563,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 677,
+      "bottomRightX": 273,
+      "bottomRightY": 703,
+      "content": "तस्यासन्ने महादेवो नातिद्वरे व्यवस्थिताम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9084384230617462,
+        "minimumContentConfidenceScore": 0.8667338890305231,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 703,
+      "bottomRightX": 300,
+      "bottomRightY": 729,
+      "content": "सिद्धेश्वरौ योनिरूपां महामायां जगन्मयीम् ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9039473212812004,
+        "minimumContentConfidenceScore": 0.5805070770844781,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 730,
+      "bottomRightX": 271,
+      "bottomRightY": 756,
+      "content": "त्र्यम्बको दर्शयामास भैरवाय महात्मने।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.964841107480128,
+        "minimumContentConfidenceScore": 0.9171005101899353,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 757,
+      "bottomRightX": 300,
+      "bottomRightY": 783,
+      "content": "यत्र नन्दी महामायामाज्ञया शशिधारिणः ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892544155876231,
+        "minimumContentConfidenceScore": 0.9713356952688886,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 784,
+      "bottomRightX": 273,
+      "bottomRightY": 812,
+      "content": "स्तुतिभिर्नतिभिः पूज्य गाणपत्यमवाप्नुयात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9906982349919812,
+        "minimumContentConfidenceScore": 0.985369072256745,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 17,
+      "topLeftY": 816,
+      "bottomRightX": 333,
+      "bottomRightY": 887,
+      "content": "In close proximity to it the goddess Siddhesvar! resides in the form of a pudendum (yoni); who is none else Mahāmāyā, the embodiment of the world. The goddess was",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934611088434446,
+        "minimumContentConfidenceScore": 0.8735386950824018,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 12,
+      "topLeftY": 901,
+      "bottomRightX": 323,
+      "bottomRightY": 929,
+      "content": "1. मवाप्तवान् M. 2. ममप्रियः M. 3. सिद्धेश्वर V. 4. मवाप्तवान् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9192994719458684,
+        "minimumContentConfidenceScore": 0.5208759482527489,
+        "blockTypeConfidenceScore": 0.9279003560058441
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 364,
+      "topLeftY": 81,
+      "bottomRightX": 688,
+      "bottomRightY": 170,
+      "content": "shown to the great soul Bhairava by Tryambaka. There at this spot in the past, Nandi had propitiated the goddess at the command of Mahādeva with prayers and salutations, and obtained the lordship of the gaṇa (or Śiva). 5-7a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977612119464505,
+        "minimumContentConfidenceScore": 0.9181258036582159,
+        "blockTypeConfidenceScore": 0.9993720424066977
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 171,
+      "bottomRightX": 656,
+      "bottomRightY": 197,
+      "content": "सुवर्णमानसस्तत्र नदमुख्यो मनोहरः ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.951448012480544,
+        "minimumContentConfidenceScore": 0.8239115619698398,
+        "blockTypeConfidenceScore": 0.9999610200823912
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 198,
+      "bottomRightX": 629,
+      "bottomRightY": 223,
+      "content": "नन्दिनोऽनुग्रहायाशु मानसाख्यं सरस्तु तत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9551404616998233,
+        "minimumContentConfidenceScore": 0.8771664345223866,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 223,
+      "bottomRightX": 658,
+      "bottomRightY": 247,
+      "content": "आगतं चाजया शम्भोः पूर्वमेव तपस्यतः ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9738212644042132,
+        "minimumContentConfidenceScore": 0.9284796912145964,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 367,
+      "topLeftY": 249,
+      "bottomRightX": 690,
+      "bottomRightY": 355,
+      "content": "When Nandi used to practise penance at that place in the past, Suvarṇamānasa, the charming and the principal of the rivers reached that place, at the command of Hara, for the benefit of Nandi; this river emerges from the lake Mānasa. 7b-8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983649362648274,
+        "minimumContentConfidenceScore": 0.9498259694266731,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 357,
+      "bottomRightX": 632,
+      "bottomRightY": 382,
+      "content": "जटोद्भवा तत्र नदी हिमवत्प्रभवा शुभा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9572813986942215,
+        "minimumContentConfidenceScore": 0.8768430470250174,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 382,
+      "bottomRightX": 660,
+      "bottomRightY": 405,
+      "content": "यस्यो स्नात्वा नरःपुण्यमाप्नोति जाह्नूयीसमम् ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9346493349749421,
+        "minimumContentConfidenceScore": 0.7547743428022855,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 370,
+      "topLeftY": 404,
+      "bottomRightX": 692,
+      "bottomRightY": 466,
+      "content": "Thereby flows the river Jaṭodbhavā rising from the Himālayas. A bath into this river yields equal merit that is yielded from the bath in the river Gaṅgā. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9875868106365326,
+        "minimumContentConfidenceScore": 0.7714084402736987,
+        "blockTypeConfidenceScore": 0.9999929667012066
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 466,
+      "bottomRightX": 633,
+      "bottomRightY": 493,
+      "content": "गौरीविवाहसमये सर्वमातृगणेः कृतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.937337539258699,
+        "minimumContentConfidenceScore": 0.8569384584234875,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 493,
+      "bottomRightX": 655,
+      "bottomRightY": 517,
+      "content": "जलाभिषेको भर्गस्य जटाजटेषु यः पुरा ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9698754338405907,
+        "minimumContentConfidenceScore": 0.9026541177773836,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 517,
+      "bottomRightX": 634,
+      "bottomRightY": 538,
+      "content": "तेस्तोयेरभवद्भस्माज्जटोदाख्या नदी ततः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9138306896523581,
+        "minimumContentConfidenceScore": 0.7420816327479617,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 370,
+      "topLeftY": 540,
+      "bottomRightX": 695,
+      "bottomRightY": 654,
+      "content": "In the past at the marriage ceremony of Śiva the water that was poured on the matted hairs of Bharga by the group of Mātys formed into a river, and it is called Jaṭodbhavā, because it had emerged from the jaṭā (matted hair) of Mahādeva. 10-11a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9884162530659316,
+        "minimumContentConfidenceScore": 0.6866025953700285,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 656,
+      "bottomRightX": 678,
+      "bottomRightY": 683,
+      "content": "चैत्रे मासि सिताष्टम्यां स्नात्वा यस्यां नरो व्रजेत् ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9542568427102338,
+        "minimumContentConfidenceScore": 0.6926344139416067,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 684,
+      "bottomRightX": 636,
+      "bottomRightY": 711,
+      "content": "पूर्णायुर्वे नरश्रेष्ठ शिवस्य सदनं प्रति।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9562016696647182,
+        "minimumContentConfidenceScore": 0.8527821538279451,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 372,
+      "topLeftY": 711,
+      "bottomRightX": 696,
+      "bottomRightY": 800,
+      "content": "O best of the kings! whoever takes his bath in this river on the eighth day of the bright fortnight of the moon in the month of Caitra he lives a full life and after death resides in the abode of Śiva. 11b-12a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9933352475890648,
+        "minimumContentConfidenceScore": 0.7225807677347575,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 801,
+      "bottomRightX": 680,
+      "bottomRightY": 828,
+      "content": "द्वापरस्य तु या गङ्गा त्रिःस्रोताख्या सरिद्वरा ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9379099721333236,
+        "minimumContentConfidenceScore": 0.7465817949063503,
+        "blockTypeConfidenceScore": 0.9999779467683537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 828,
+      "bottomRightX": 639,
+      "bottomRightY": 855,
+      "content": "हिमवत्प्रभवा शुद्धचन्द्रविम्वाद् विनिर्गता।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9656153250268479,
+        "minimumContentConfidenceScore": 0.9074958510717147,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 855,
+      "bottomRightX": 668,
+      "bottomRightY": 882,
+      "content": "यस्यां स्नात्वा महामाध्यां मातृयोनो न जायते ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9330990545666479,
+        "minimumContentConfidenceScore": 0.6162847733595985,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 370,
+      "topLeftY": 900,
+      "bottomRightX": 507,
+      "bottomRightY": 923,
+      "content": "1. सरः कृतम् M. 2. सा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.983825794943999,
+        "minimumContentConfidenceScore": 0.9207063853260411,
+        "blockTypeConfidenceScore": 0.9767838529367345
+      },
+      "type": "references"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "index": 20,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 788
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.958567413243468,
+    "minimumPageConfidenceScore": 0.21532939422306663
+  },
+  "blocks": [
+    {
+      "topLeftX": 43,
+      "topLeftY": 49,
+      "bottomRightX": 126,
+      "bottomRightY": 66,
+      "content": "Introduction",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999982118638471,
+        "minimumContentConfidenceScore": 0.9999982118638471,
+        "blockTypeConfidenceScore": 0.9995709181683811
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 693,
+      "topLeftY": 61,
+      "bottomRightX": 713,
+      "bottomRightY": 75,
+      "content": "XV",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5985797133587376,
+        "minimumContentConfidenceScore": 0.5985797133587376,
+        "blockTypeConfidenceScore": 0.9999865754857284
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 102,
+      "bottomRightX": 367,
+      "bottomRightY": 198,
+      "content": "(b) Sanaka, Sanat-kumara and Kavyakuta; and\n(c) Sūrya and his devotees mentioned in connection with some of the verses quoted from \\(KP\\). In some nibandhas is found in the extant \\(KP\\).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9673382509816574,
+        "minimumContentConfidenceScore": 0.6760545044194042,
+        "blockTypeConfidenceScore": 0.9994419352857232
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 201,
+      "bottomRightX": 367,
+      "bottomRightY": 288,
+      "content": "(III) That the earlier KP's contents were free from the tāntrika influence and hence quite different from the extant KP, which, for all intent and purpose was a work on tāntrika practices.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958759411720558,
+        "minimumContentConfidenceScore": 0.937511805814273,
+        "blockTypeConfidenceScore": 0.9980141102302506
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 294,
+      "bottomRightX": 367,
+      "bottomRightY": 405,
+      "content": "For arriving at this point Hazara cites Vallālasena, who in his Dānasāgara excluded Devi-P, wholly and Bhaviṣya-P, partly, and the reason for this discriminating attitude was that he excluded the purāṇas having tāntrika influence and stated it clearly, but he expressed no opinion regarding KP.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960624735379336,
+        "minimumContentConfidenceScore": 0.900204841851784,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 413,
+      "bottomRightX": 369,
+      "bottomRightY": 769,
+      "content": "\"Vallālasena not at all favourably disposed towards tāntrikas and their scriptures and practices. By way of explaining why he rejected some of the purāṇas and upapurāṇas partly or wholly in his Dānasāgara, Vallālasena says that the Devi-P,¹ which was excluded from the list of the purāṇas and upapurāṇas due its tāntrika character, and that Bhaviṣya-P, was utilised by him up to the chapters dealing with saptamī (kalpa),² while those on aṣṭamī and navamī (kalpa) were rejected on account of their imbibing tāntrika influence, but he expresses no opinion regarding Kālikā-P, known to him. On the other hand, he quoted forty verses on gift from Kālikā-P. So, it is true that the Kālikā-P, known to Vāllālasena must have been free from tāntrika elements. Although Vallālasena names a set of spurious purāṇas his silence regarding the existence of any second Kālikā-P, in his",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956703724921169,
+        "minimumContentConfidenceScore": 0.8119815283388458,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 787,
+      "bottomRightX": 371,
+      "bottomRightY": 857,
+      "content": "1. tattat purāṇapa purāṇa-sāṃkhya-bahiskṛtam kasmalakarma-yogāt pāṣaṇḍa-sāstranumatam nirupya devīpurāṇam na nibaddham-atra || - Dānasāgara, p. 7, v. 67",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9286969044816388,
+        "minimumContentConfidenceScore": 0.5306354408456776,
+        "blockTypeConfidenceScore": 0.9971886263711585
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 859,
+      "bottomRightX": 369,
+      "bottomRightY": 926,
+      "content": "2. saptamyāvadhi purāṇam bhaviṣyamapi saṃgrahitam ati-yatnat | yaktvāṣṭami-navamyoh kalpau pāṣaṇḍibhir grastau ||",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8947023790672568,
+        "minimumContentConfidenceScore": 0.6389993422457607,
+        "blockTypeConfidenceScore": 0.9999727018181879
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 233,
+      "topLeftY": 928,
+      "bottomRightX": 300,
+      "bottomRightY": 948,
+      "content": "-Ibid, v. 59",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9858405754479415,
+        "minimumContentConfidenceScore": 0.9580235395434658,
+        "blockTypeConfidenceScore": 0.6842590935599138
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 103,
+      "bottomRightX": 708,
+      "bottomRightY": 149,
+      "content": "time, is remarkable and shows that the present Kālikā-P, which is full of tāntrika elements, was unknown in his days\"¹",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978409732159162,
+        "minimumContentConfidenceScore": 0.9574870944028548,
+        "blockTypeConfidenceScore": 0.9840090176036378
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 156,
+      "bottomRightX": 716,
+      "bottomRightY": 797,
+      "content": "(IV) That Raghunandana, a sixteenth century nibandhakāra of Bengal knew one older (?) Kālikā-P, which he referred to as \"dusprāppya Kālikāpurāṇantare'pi\" and quoted ten verses from that rare \\(KP\\). In his Durgāpūjātattva, which were not found in the extant \\(KP\\).\n(V) That the nibandhakāras of Bengal used to quote the extant \\(KP\\). from the fourteenth century onward while the digest writers on smṭṭi of Mithila were seen quoting the extant \\(KP\\). from seventeenth century only. This suggests, says Hazra, that the extant \\(KP\\). had been brought to Bengal from Kāmarūpa and from Bengal to Mithila.\n(VI) The earlier Kālikā-P. was the store-house of smṭṭi materials such as donation of gold; well furnished house; duties of the people belonging to different castes; worship of Kālikā and Śiva; observance of vratas; sauradharmā; iṣṭāpūrtta, vyavahāra, irāddha, tirthas; praises of Gaṅgā for taking bath; demerits of non-worshipping pañca-devatā, etc\n(VII) The quoted verses by some of the nibandhakāras have given the prominent place to Śiva and Śiva is called the highest deity and the worship of Śiva and liṭa is prescribed. The extant Kālikā-P. has given Viṣṇu the topmost place by identifying primordial force Kālī with Yoganidra and Viṣṇumāyā.\n(VIII) \"The long quotations given in Kriya-kalpataru Caturvarga-cintamani, Kriya-ratnakara, Madana-ratnapradipa and other works on the details of the different devotional",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9719775049128739,
+        "minimumContentConfidenceScore": 0.3670811015861763,
+        "blockTypeConfidenceScore": 0.9999808076722754
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 812,
+      "bottomRightX": 716,
+      "bottomRightY": 836,
+      "content": "1. R.C., Hazra, Studies in the Upapurāṇas, Vol.II pp. 293-94.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966874867362003,
+        "minimumContentConfidenceScore": 0.9838556506810555,
+        "blockTypeConfidenceScore": 0.9998352798920728
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 837,
+      "bottomRightX": 716,
+      "bottomRightY": 880,
+      "content": "2. According to Vallālasena, this Kālikā-P, dealt with the merit of gift.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996653598180397,
+        "minimumContentConfidenceScore": 0.9984741604456338,
+        "blockTypeConfidenceScore": 0.9997320893256925
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 881,
+      "bottomRightX": 640,
+      "bottomRightY": 905,
+      "content": "uktānyupapurāṇāni vyaktadāna-vidhini ca |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9696837899222172,
+        "minimumContentConfidenceScore": 0.9287837699953506,
+        "blockTypeConfidenceScore": 0.8848829438205513
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 905,
+      "bottomRightX": 685,
+      "bottomRightY": 928,
+      "content": "ādyam purāṇam sāmbaṃ ca kālikāhvayameva ca ||",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9559422522762437,
+        "minimumContentConfidenceScore": 0.8224469278016893,
+        "blockTypeConfidenceScore": 0.9999371806494093
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 548,
+      "topLeftY": 928,
+      "bottomRightX": 705,
+      "bottomRightY": 952,
+      "content": "- Dānasāgara, p. 3, verses 13 ff",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914423723673398,
+        "minimumContentConfidenceScore": 0.970680163176604,
+        "blockTypeConfidenceScore": 0.9918531574330367
+      },
+      "type": "references"
+    }
+  ]
+}

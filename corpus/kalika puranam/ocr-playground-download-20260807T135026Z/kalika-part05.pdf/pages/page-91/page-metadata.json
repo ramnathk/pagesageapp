@@ -1,0 +1,613 @@
+{
+  "index": 90,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9600668461487502,
+    "minimumPageConfidenceScore": 0.30147888028812736
+  },
+  "blocks": [
+    {
+      "topLeftX": 31,
+      "topLeftY": 26,
+      "bottomRightX": 62,
+      "bottomRightY": 45,
+      "content": "360",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999715097912857,
+        "minimumContentConfidenceScore": 0.9999715097912857,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 613,
+      "topLeftY": 26,
+      "bottomRightX": 712,
+      "bottomRightY": 49,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952736552109727,
+        "minimumContentConfidenceScore": 0.9952736552109727,
+        "blockTypeConfidenceScore": 0.9999991196864734
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 171,
+      "topLeftY": 66,
+      "bottomRightX": 236,
+      "bottomRightY": 90,
+      "content": "# श्रोष्यं उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7319672419208034,
+        "minimumContentConfidenceScore": 0.5926664585488836,
+        "blockTypeConfidenceScore": 0.9874539577482832
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 95,
+      "bottomRightX": 307,
+      "bottomRightY": 122,
+      "content": "ततः स राजा तं प्राह मुनिमेवं द्विजोत्तमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9243709371156708,
+        "minimumContentConfidenceScore": 0.5907762351116757,
+        "blockTypeConfidenceScore": 0.9999395645427589
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 123,
+      "bottomRightX": 336,
+      "bottomRightY": 147,
+      "content": "करिष्ये त्वद्वचश्चाहं राजोपरिचरश्च सः ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9528465885433015,
+        "minimumContentConfidenceScore": 0.7893131025570399,
+        "blockTypeConfidenceScore": 0.9999790196052284
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 148,
+      "bottomRightX": 111,
+      "bottomRightY": 166,
+      "content": "Aurva said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9284864874797539,
+        "minimumContentConfidenceScore": 0.7977213499412397,
+        "blockTypeConfidenceScore": 0.8925040396049709
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 168,
+      "bottomRightX": 368,
+      "bottomRightY": 211,
+      "content": "Then the king said to the sage, the superior most of the twice-born-ones ! addressing him thus.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9773641761701936,
+        "minimumContentConfidenceScore": 0.6408073217702529,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 212,
+      "bottomRightX": 368,
+      "bottomRightY": 256,
+      "content": "\"O sage ! I shall obey your words, so also shall do the prince Uparicara.\" 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946358753908549,
+        "minimumContentConfidenceScore": 0.9626541465909324,
+        "blockTypeConfidenceScore": 0.9999206129149703
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 256,
+      "bottomRightX": 309,
+      "bottomRightY": 281,
+      "content": "अथ चित्राङ्गदा राजा जग्राह मुनिसम्मते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9731235047885894,
+        "minimumContentConfidenceScore": 0.9191087273979617,
+        "blockTypeConfidenceScore": 0.9998850954462006
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 281,
+      "bottomRightX": 337,
+      "bottomRightY": 307,
+      "content": "सुतौ च तस्य सघ्नौ ज्यायसे सूनवे ददौ ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8701412657430561,
+        "minimumContentConfidenceScore": 0.6057633039763365,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 308,
+      "bottomRightX": 368,
+      "bottomRightY": 374,
+      "content": "The king then with the consent of the sage, took Citrāṅ-gadā (for his wife) and handed over the two sons of the sage along with the gold coins to his eldest son. 33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974301495509381,
+        "minimumContentConfidenceScore": 0.917620518992814,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 375,
+      "bottomRightX": 309,
+      "bottomRightY": 400,
+      "content": "स चोपरिचरः प्रादाद्राज्यमधं सुवर्चसे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9769906675624738,
+        "minimumContentConfidenceScore": 0.9055173442819482,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 400,
+      "bottomRightX": 338,
+      "bottomRightY": 425,
+      "content": "तथैव सचिवाध्यक्षमकरोत्तुम्बुरू तदा ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9212993936660511,
+        "minimumContentConfidenceScore": 0.7890522558624145,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 426,
+      "bottomRightX": 368,
+      "bottomRightY": 470,
+      "content": "Uparicara offered half of his kingdom to Suvarcas and appointed Tumburu the chief of his ministers. 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986461803456805,
+        "minimumContentConfidenceScore": 0.9807153183188252,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 471,
+      "bottomRightX": 311,
+      "bottomRightY": 496,
+      "content": "कपोतश्चापि सुप्रीतः पुत्रार्थे समवेश्य च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.908415130623221,
+        "minimumContentConfidenceScore": 0.6973948995851506,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 497,
+      "bottomRightX": 338,
+      "bottomRightY": 521,
+      "content": "जगामामन्त्र्य नृपति तपसे च तपोवनम् ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9731413979851712,
+        "minimumContentConfidenceScore": 0.8908051787916955,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 522,
+      "bottomRightX": 369,
+      "bottomRightY": 586,
+      "content": "The sage Kapota having observed his sons prosperous became highly delighted and went to the penance-grove for practising penance after he bade farewell to the king. 35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998273802020076,
+        "minimumContentConfidenceScore": 0.9984947295692562,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 587,
+      "bottomRightX": 310,
+      "bottomRightY": 613,
+      "content": "पथि गच्छन् स कपोतः शम्भुपुत्रो मनोहरो ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9654436798403342,
+        "minimumContentConfidenceScore": 0.8998739271106344,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 613,
+      "bottomRightX": 338,
+      "bottomRightY": 638,
+      "content": "एकाकिनी चरन्ती तु सूर्याचन्द्रमसायिव ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9024106596286986,
+        "minimumContentConfidenceScore": 0.8014358659717816,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 639,
+      "bottomRightX": 369,
+      "bottomRightY": 700,
+      "content": "Kapota while moving on the road saw the two charming sons of Sambhu, equal to the sun and the moon, moving alone, on the road. 36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996255538289869,
+        "minimumContentConfidenceScore": 0.9917134797537097,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 702,
+      "bottomRightX": 309,
+      "bottomRightY": 728,
+      "content": "तयोर्दददर्श च तदा वदने वानराकृती ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9293632820882266,
+        "minimumContentConfidenceScore": 0.7808452782004058,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 729,
+      "bottomRightX": 338,
+      "bottomRightY": 755,
+      "content": "स्मृत्वा पूर्वकथां दृष्ट्वा तावपृच्छत् तपोवनः ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9384981409713075,
+        "minimumContentConfidenceScore": 0.7041363918284191,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 757,
+      "bottomRightX": 369,
+      "bottomRightY": 822,
+      "content": "He observed that the two were with the fact of the monkey. The ascetic having seen them recollected the past incident and asked them. 37",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999855685406652,
+        "minimumContentConfidenceScore": 0.9984021724635813,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 824,
+      "bottomRightX": 311,
+      "bottomRightY": 849,
+      "content": "कौ युवां देवगर्भाभी चरन्ती विजने पथि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.977977648187613,
+        "minimumContentConfidenceScore": 0.943804499328951,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 851,
+      "bottomRightX": 339,
+      "bottomRightY": 877,
+      "content": "एकाकिनी नरश्रेष्ठौ तन्मे वदतमीरितम् ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9774765454421143,
+        "minimumContentConfidenceScore": 0.9348715308594019,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 892,
+      "bottomRightX": 271,
+      "bottomRightY": 916,
+      "content": "1. कापोतः V. 2. पुत्रादि V. 3. कापोतः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9475364805432969,
+        "minimumContentConfidenceScore": 0.5917958223229148,
+        "blockTypeConfidenceScore": 0.9007160323772289
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 69,
+      "bottomRightX": 716,
+      "bottomRightY": 138,
+      "content": "I am asking you two, O superior most of men ! tell me who are you with the brilliance of gods ? Why have you been walking the road alone deserted by men ? 38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999131897519247,
+        "minimumContentConfidenceScore": 0.9781871219741581,
+        "blockTypeConfidenceScore": 0.999782609520905
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 140,
+      "bottomRightX": 655,
+      "bottomRightY": 163,
+      "content": "अथ तौ प्रणिपत्येन सम्भाष्य च समञ्जसम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9584153229022897,
+        "minimumContentConfidenceScore": 0.7580077983383094,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 164,
+      "bottomRightX": 687,
+      "bottomRightY": 191,
+      "content": "कपोताश्च मुनिश्रेष्ठमूचतुः शङ्करात्मजो ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8959486072117417,
+        "minimumContentConfidenceScore": 0.8051574825852987,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 193,
+      "bottomRightX": 716,
+      "bottomRightY": 256,
+      "content": "The two sons of Samkara hearing this paid their obeisance to the sage Kapota by prostrating on the ground and spoke smoothly addressing him. 39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961529191252869,
+        "minimumContentConfidenceScore": 0.958492409577222,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 257,
+      "bottomRightX": 659,
+      "bottomRightY": 283,
+      "content": "चन्द्रशेखरपुत्रौ नौ तारावत्यां समुद्गतौ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9477109995390574,
+        "minimumContentConfidenceScore": 0.8993557899382834,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 284,
+      "bottomRightX": 687,
+      "bottomRightY": 309,
+      "content": "विद्धि त्वं मुनिश्रादूल प्रणमावः पदं तव ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9037426996934023,
+        "minimumContentConfidenceScore": 0.6161479814998291,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 310,
+      "bottomRightX": 716,
+      "bottomRightY": 376,
+      "content": "O tiger of the sages ! let it be known to you, we are the sons of Candrasekhara born unto (his wife) Tārāvatī ; we salute thy feet. 40",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9823570921809631,
+        "minimumContentConfidenceScore": 0.7064587388889293,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 377,
+      "bottomRightX": 659,
+      "bottomRightY": 403,
+      "content": "अवज्ञां वीक्ष्य नृपतेरावयोः सततं मुने ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9615158692002485,
+        "minimumContentConfidenceScore": 0.8237251967222294,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 403,
+      "bottomRightX": 686,
+      "bottomRightY": 429,
+      "content": "एकाकिनी निर्जनेषु भ्रभावो मन्युना सदा ॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9026338599399849,
+        "minimumContentConfidenceScore": 0.6705191546635042,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 430,
+      "bottomRightX": 715,
+      "bottomRightY": 496,
+      "content": "O sage ! we have observed the utter indifference of the king towards us, therefore, have been roaming in the deserted forest all alone in grief. 41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999244098615351,
+        "minimumContentConfidenceScore": 0.9993585888576849,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 497,
+      "bottomRightX": 659,
+      "bottomRightY": 523,
+      "content": "किमर्थमात्मजौ पुत्रौ प्रणतौ सततं नृपः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9745865819417984,
+        "minimumContentConfidenceScore": 0.8928978816565096,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 523,
+      "bottomRightX": 685,
+      "bottomRightY": 547,
+      "content": "अवज्ञाय महाभाग दायमात्रं न दित्सति ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9541580851011152,
+        "minimumContentConfidenceScore": 0.8295353258311435,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 550,
+      "bottomRightX": 715,
+      "bottomRightY": 640,
+      "content": "O highly esteemed sage ! we are his legitimate sons, and we always pay our abeisance to him, even then we know not why he has preferred to ignore us, and he does not intend to give us our share of inheritance. 42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984813615812863,
+        "minimumContentConfidenceScore": 0.9382333615471475,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 641,
+      "bottomRightX": 658,
+      "bottomRightY": 667,
+      "content": "तस्मादावां तपस्तप्तुमिच्छावो द्विजसत्तम ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9726764432380861,
+        "minimumContentConfidenceScore": 0.9500454333198954,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 668,
+      "bottomRightX": 686,
+      "bottomRightY": 694,
+      "content": "उपदेशप्रदानेन चानुगृह्णाति चेद्भवान् ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9355171587596176,
+        "minimumContentConfidenceScore": 0.7654105893329045,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 695,
+      "bottomRightX": 716,
+      "bottomRightY": 762,
+      "content": "O superior most of the twice-borns ! on account of this we desire to practise penance, provided that you favour us by tendering proper advice in this regard. 43",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985214820870464,
+        "minimumContentConfidenceScore": 0.9603667913750313,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 763,
+      "bottomRightX": 657,
+      "bottomRightY": 789,
+      "content": "ततस्तयोर्वचः श्रुत्वा ग्रहस्य मुनिसत्तमः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9099309965366611,
+        "minimumContentConfidenceScore": 0.6518933255198704,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 790,
+      "bottomRightX": 685,
+      "bottomRightY": 820,
+      "content": "भूतभव्यभवज्ज्ञानस्त्राविदं मुनिरब्रवीत् ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9588538911901888,
+        "minimumContentConfidenceScore": 0.9164910853679848,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 821,
+      "bottomRightX": 715,
+      "bottomRightY": 888,
+      "content": "The superior most of the sages, the omniscient (one who knows the past, present and future) having heard these words spoke, as if laughing, in joke. 44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998938782297313,
+        "minimumContentConfidenceScore": 0.9976201643713732,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 898,
+      "bottomRightX": 465,
+      "bottomRightY": 920,
+      "content": "1. यच्छति M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9953014928543391,
+        "minimumContentConfidenceScore": 0.9866152718922788,
+        "blockTypeConfidenceScore": 0.9646488944177383
+      },
+      "type": "references"
+    }
+  ]
+}

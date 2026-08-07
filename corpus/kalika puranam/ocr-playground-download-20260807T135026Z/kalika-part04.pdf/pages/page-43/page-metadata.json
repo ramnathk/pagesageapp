@@ -1,0 +1,600 @@
+{
+  "index": 42,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 775
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9531796115156479,
+    "minimumPageConfidenceScore": 0.2720719972600817
+  },
+  "blocks": [
+    {
+      "topLeftX": 22,
+      "topLeftY": 33,
+      "bottomRightX": 177,
+      "bottomRightY": 55,
+      "content": "Chapter Thirty Four",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997838835693384,
+        "minimumContentConfidenceScore": 0.9995442694561945,
+        "blockTypeConfidenceScore": 0.999386412017887
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 663,
+      "topLeftY": 53,
+      "bottomRightX": 694,
+      "bottomRightY": 71,
+      "content": "219",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999818953880008,
+        "minimumContentConfidenceScore": 0.999818953880008,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 33,
+      "topLeftY": 76,
+      "bottomRightX": 345,
+      "bottomRightY": 142,
+      "content": "After a long time when the water receded slowly, the submerged western peak of the Himalayas, came out from the water.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9861318662511649,
+        "minimumContentConfidenceScore": 0.7465070483655821,
+        "blockTypeConfidenceScore": 0.9996352334686389
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 326,
+      "topLeftY": 142,
+      "bottomRightX": 342,
+      "bottomRightY": 158,
+      "content": "68",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992057438223901,
+        "minimumContentConfidenceScore": 0.9992057438223901,
+        "blockTypeConfidenceScore": 0.861588421637423
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 142,
+      "bottomRightX": 283,
+      "bottomRightY": 180,
+      "content": "हे सहस्रे योजनानामुच्छ्रुतस्तय हिमप्रभोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7580543084091869,
+        "minimumContentConfidenceScore": 0.37243223978831586,
+        "blockTypeConfidenceScore": 0.9940426934431572
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 172,
+      "bottomRightX": 313,
+      "bottomRightY": 208,
+      "content": "पञ्चाशतु सहस्राणि शृङ्गं ततस्य चोच्छ्रुतम् ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8866915252946407,
+        "minimumContentConfidenceScore": 0.7735237559740222,
+        "blockTypeConfidenceScore": 0.9979209109729508
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 29,
+      "topLeftY": 194,
+      "bottomRightX": 345,
+      "bottomRightY": 254,
+      "content": "While the Himalayas rose two thousand *yojanas* above the water, its peak became fifty thousand *yojanas* in height. 69",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9933864531575797,
+        "minimumContentConfidenceScore": 0.9386012450498198,
+        "blockTypeConfidenceScore": 0.9997985768743912
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 241,
+      "bottomRightX": 303,
+      "bottomRightY": 278,
+      "content": "तस्मिन् शृङ्गं ततो नावं वध्वा मत्स्यात्मधृग् हरिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744357798630273,
+        "minimumContentConfidenceScore": 0.9148502752989477,
+        "blockTypeConfidenceScore": 0.9999265724729498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 270,
+      "bottomRightX": 269,
+      "bottomRightY": 301,
+      "content": "जगाम श्रोयणायाशु जलानां जगतां पतिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9647060385054261,
+        "minimumContentConfidenceScore": 0.8224877668102893,
+        "blockTypeConfidenceScore": 0.999979258013377
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 293,
+      "bottomRightX": 295,
+      "bottomRightY": 326,
+      "content": "एवं हि मत्स्यरूपेण वेदास्त्राताश्च शाङ्गिणा ॥७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9271661762766485,
+        "minimumContentConfidenceScore": 0.7015038137006003,
+        "blockTypeConfidenceScore": 0.9999650728993075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 22,
+      "topLeftY": 319,
+      "bottomRightX": 337,
+      "bottomRightY": 408,
+      "content": "Hari, the Lord of the world, who was in the form of a fish proceeded to suck up the water after he tied up the boat to that peak. Thus Hari saved the Vedas in his fish incarnation. 70",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984453573008386,
+        "minimumContentConfidenceScore": 0.9478860502986699,
+        "blockTypeConfidenceScore": 0.9998688869777397
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 412,
+      "bottomRightX": 219,
+      "bottomRightY": 437,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8580545586883327,
+        "minimumContentConfidenceScore": 0.5926179583834347,
+        "blockTypeConfidenceScore": 0.8083194981040313
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 433,
+      "bottomRightX": 257,
+      "bottomRightY": 465,
+      "content": "कपिलस्य तु शापेन कृत आकालिको लयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9677810138130674,
+        "minimumContentConfidenceScore": 0.8137501334073041,
+        "blockTypeConfidenceScore": 0.9995869912464536
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 458,
+      "bottomRightX": 256,
+      "bottomRightY": 489,
+      "content": "अकालिकोऽयं प्रलयो यतो भगवता कृतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991875482725059,
+        "minimumContentConfidenceScore": 0.9682865198634251,
+        "blockTypeConfidenceScore": 0.9999177523560532
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 485,
+      "bottomRightX": 282,
+      "bottomRightY": 517,
+      "content": "इति वः कथितं सर्वं यथावदद्विजसत्तमाः ॥७३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9589884572531614,
+        "minimumContentConfidenceScore": 0.8098731893588238,
+        "blockTypeConfidenceScore": 0.998768893408203
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 18,
+      "topLeftY": 508,
+      "bottomRightX": 116,
+      "bottomRightY": 532,
+      "content": "*Mārkandeya said:*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8512679830649188,
+        "minimumContentConfidenceScore": 0.7806171172523078,
+        "blockTypeConfidenceScore": 0.6964937343543953
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 16,
+      "topLeftY": 532,
+      "bottomRightX": 330,
+      "bottomRightY": 632,
+      "content": "The untimely deluge was caused by the curse of the sage Kapila. This was called untimely deluge because it was caused by the Lord Kapila. O superior most ones of the twice-born ones! I have narrated everything factually to you. 71",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9941965142323664,
+        "minimumContentConfidenceScore": 0.9092895056168915,
+        "blockTypeConfidenceScore": 0.9839694286321711
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 309,
+      "topLeftY": 635,
+      "bottomRightX": 324,
+      "bottomRightY": 653,
+      "content": "71",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996047390665377,
+        "minimumContentConfidenceScore": 0.9996047390665377,
+        "blockTypeConfidenceScore": 0.9999327088178857
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 29,
+      "topLeftY": 653,
+      "bottomRightX": 315,
+      "bottomRightY": 686,
+      "content": "इति श्रीकालिकापुराणे अकालप्रलयकथने त्रयस्त्रिशोऽध्यायः ।$^{१}$",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9552753488381194,
+        "minimumContentConfidenceScore": 0.8398028071975394,
+        "blockTypeConfidenceScore": 0.9890611023286079
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 34,
+      "topLeftY": 690,
+      "bottomRightX": 300,
+      "bottomRightY": 739,
+      "content": "Here ends the thirtythird chapter of the holy Kālikā-purāṇa, called the untimely deluge.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901098600531545,
+        "minimumContentConfidenceScore": 0.9038931522093109,
+        "blockTypeConfidenceScore": 0.9741186335105901
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 150,
+      "topLeftY": 748,
+      "bottomRightX": 183,
+      "bottomRightY": 767,
+      "content": "-0-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8191395889010212,
+        "minimumContentConfidenceScore": 0.8191395889010212,
+        "blockTypeConfidenceScore": 0.9571033520484666
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 97,
+      "bottomRightX": 572,
+      "bottomRightY": 123,
+      "content": "# चतुस्त्रिशोऽध्यायः$^{१}$",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9429865604606509,
+        "minimumContentConfidenceScore": 0.8900433387607234,
+        "blockTypeConfidenceScore": 0.9493418874009858
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 129,
+      "bottomRightX": 599,
+      "bottomRightY": 150,
+      "content": "# CHAPTER THIRTYFOUR",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9941148821499112,
+        "minimumContentConfidenceScore": 0.9890125928681703,
+        "blockTypeConfidenceScore": 0.9976931504341028
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 150,
+      "bottomRightX": 631,
+      "bottomRightY": 175,
+      "content": "(The description of creation of the world)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9890359266919858,
+        "minimumContentConfidenceScore": 0.9242979431940542,
+        "blockTypeConfidenceScore": 0.5848907372750516
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 488,
+      "topLeftY": 176,
+      "bottomRightX": 572,
+      "bottomRightY": 198,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995312839647745,
+        "minimumContentConfidenceScore": 0.9991323138777265,
+        "blockTypeConfidenceScore": 0.9970962923658876
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 200,
+      "bottomRightX": 614,
+      "bottomRightY": 228,
+      "content": "यथा पुनरभूत् सृष्टिरकालप्रलये गते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9714001310160569,
+        "minimumContentConfidenceScore": 0.9363207542651053,
+        "blockTypeConfidenceScore": 0.9998164513923169
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 226,
+      "bottomRightX": 630,
+      "bottomRightY": 254,
+      "content": "येन चैवोद्धता पृथ्वी तच्छृणन्तु द्विजोत्तमाः ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9460709061654473,
+        "minimumContentConfidenceScore": 0.7144597602110747,
+        "blockTypeConfidenceScore": 0.9999595896822684
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 372,
+      "topLeftY": 249,
+      "bottomRightX": 468,
+      "bottomRightY": 272,
+      "content": "*Mārkandeya said:*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990691244216658,
+        "minimumContentConfidenceScore": 0.9984381948835929,
+        "blockTypeConfidenceScore": 0.9998576347641067
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 372,
+      "topLeftY": 273,
+      "bottomRightX": 687,
+      "bottomRightY": 360,
+      "content": "O superior most ones of the twice-born ones! the untimely destruction of the world having been ended how the world had been created a-new, and who had raised the earth (from water); hear all these from me. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997433944980912,
+        "minimumContentConfidenceScore": 0.9553675926670816,
+        "blockTypeConfidenceScore": 0.9999451667326904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 360,
+      "bottomRightX": 590,
+      "bottomRightY": 388,
+      "content": "व्यतीते प्रलये विष्णुः कर्मरूपी महावलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9073159492047416,
+        "minimumContentConfidenceScore": 0.7184501886151324,
+        "blockTypeConfidenceScore": 0.9986095714997862
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 386,
+      "bottomRightX": 593,
+      "bottomRightY": 412,
+      "content": "पृष्ठे निधाय पृथिवीमुद्धत्याथ सपर्वताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8995818540954573,
+        "minimumContentConfidenceScore": 0.6995796019709849,
+        "blockTypeConfidenceScore": 0.9999901057270286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 412,
+      "bottomRightX": 626,
+      "bottomRightY": 439,
+      "content": "समाञ्चकार सकलां पूर्ववत्परमेश्वरः ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9689423758767444,
+        "minimumContentConfidenceScore": 0.944544734561647,
+        "blockTypeConfidenceScore": 0.999942425229556
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 372,
+      "topLeftY": 438,
+      "bottomRightX": 684,
+      "bottomRightY": 505,
+      "content": "The deluge having been over, the Supreme Lord Viṣṇu assumed the form of a mighty tortoise raised the earth along with the mountains, and levelled the surface, as it was before. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983657549616965,
+        "minimumContentConfidenceScore": 0.9751204818836207,
+        "blockTypeConfidenceScore": 0.9999696025551995
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 527,
+      "bottomRightX": 614,
+      "bottomRightY": 553,
+      "content": "शरभस्य वराहस्य तत्पुत्राणां पदक्रमैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9790568868860173,
+        "minimumContentConfidenceScore": 0.9071529126865944,
+        "blockTypeConfidenceScore": 0.9855716105251475
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 553,
+      "bottomRightX": 642,
+      "bottomRightY": 581,
+      "content": "यत्र भूमिविशीर्णाभूत्तां तां समां कमठोऽकरोत् ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744032350885993,
+        "minimumContentConfidenceScore": 0.8979716899398924,
+        "blockTypeConfidenceScore": 0.9999367038714213
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 368,
+      "topLeftY": 580,
+      "bottomRightX": 683,
+      "bottomRightY": 667,
+      "content": "Wherever the topography of earth was rendered uneven and torned by the thumping of the legs of the Śarabha, Varāha and his sons, the tortoise made all those portions levelled. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956662254447983,
+        "minimumContentConfidenceScore": 0.9445279693566276,
+        "blockTypeConfidenceScore": 0.9999631656845929
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 670,
+      "bottomRightX": 596,
+      "bottomRightY": 696,
+      "content": "कृत्वा समां ततो भूमि पूर्ववत् परमेश्वरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958278582533809,
+        "minimumContentConfidenceScore": 0.98123172320153,
+        "blockTypeConfidenceScore": 0.9998619747005729
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 696,
+      "bottomRightX": 617,
+      "bottomRightY": 722,
+      "content": "अनन्तं धारयामास पृथिवीतलसंश्रितम् ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917833078551677,
+        "minimumContentConfidenceScore": 0.9770223269361833,
+        "blockTypeConfidenceScore": 0.9999886752461923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 368,
+      "topLeftY": 722,
+      "bottomRightX": 683,
+      "bottomRightY": 767,
+      "content": "The Lord tortoise after restoring the earth to its former shape supported Ananta, who was beneath the earth. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998489954188243,
+        "minimumContentConfidenceScore": 0.9985461840395969,
+        "blockTypeConfidenceScore": 0.9998498188512183
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 767,
+      "bottomRightX": 596,
+      "bottomRightY": 793,
+      "content": "ततो ब्रह्मा च विष्णुश्च हरश्च परमेश्वरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9650421526043707,
+        "minimumContentConfidenceScore": 0.8788765828887073,
+        "blockTypeConfidenceScore": 0.9999128656038103
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 793,
+      "bottomRightX": 616,
+      "bottomRightY": 820,
+      "content": "नावोदरस्यान् सप्तमुनीन्मनुं स्वायम्भुवं तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9510961315026487,
+        "minimumContentConfidenceScore": 0.8255609922858653,
+        "blockTypeConfidenceScore": 0.999961735281401
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 820,
+      "bottomRightX": 638,
+      "bottomRightY": 845,
+      "content": "नरनारायणो चोभो दक्षञ्चोचुः समागताः ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9347237918413629,
+        "minimumContentConfidenceScore": 0.8038157388581395,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 368,
+      "topLeftY": 845,
+      "bottomRightX": 684,
+      "bottomRightY": 894,
+      "content": "Then Brahmā, Viṣṇu and the Lord Hara came near to the boat and spoke to the seven sages, Svāyambhuva-Manu,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975539267075088,
+        "minimumContentConfidenceScore": 0.9621243207863259,
+        "blockTypeConfidenceScore": 0.999741621027945
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 362,
+      "topLeftY": 901,
+      "bottomRightX": 467,
+      "bottomRightY": 922,
+      "content": "$^{१}$ पञ्चत्रिशोऽध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9160292797997381,
+        "minimumContentConfidenceScore": 0.8474819425598088,
+        "blockTypeConfidenceScore": 0.7489861076918874
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 2,
+      "topLeftY": 904,
+      "bottomRightX": 110,
+      "bottomRightY": 931,
+      "content": "1. चतुस्त्रिशोऽध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9722663020349281,
+        "minimumContentConfidenceScore": 0.9298573946280654,
+        "blockTypeConfidenceScore": 0.9888901310814556
+      },
+      "type": "footer"
+    }
+  ]
+}

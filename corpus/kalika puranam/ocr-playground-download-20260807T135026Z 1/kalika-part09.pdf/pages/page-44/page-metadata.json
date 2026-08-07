@@ -1,0 +1,561 @@
+{
+  "index": 43,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9629303149457659,
+    "minimumPageConfidenceScore": 0.19619597482201348
+  },
+  "blocks": [
+    {
+      "topLeftX": 42,
+      "topLeftY": 21,
+      "bottomRightX": 71,
+      "bottomRightY": 40,
+      "content": "680",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999361079065316,
+        "minimumContentConfidenceScore": 0.9999361079065316,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 82,
+      "bottomRightX": 292,
+      "bottomRightY": 104,
+      "content": "# CHAPTER EIGHTY EIGHT",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.958768531438572,
+        "minimumContentConfidenceScore": 0.8354833539790204,
+        "blockTypeConfidenceScore": 0.9997608041913689
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 160,
+      "topLeftY": 113,
+      "bottomRightX": 265,
+      "bottomRightY": 138,
+      "content": "अष्टाशीनितमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8724466847352501,
+        "minimumContentConfidenceScore": 0.8724466847352501,
+        "blockTypeConfidenceScore": 0.7306247271412615
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 179,
+      "topLeftY": 146,
+      "bottomRightX": 257,
+      "bottomRightY": 168,
+      "content": "(Viṣṇu—Yajña)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9031793508440596,
+        "minimumContentConfidenceScore": 0.9031793508440596,
+        "blockTypeConfidenceScore": 0.9990205829582092
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 175,
+      "bottomRightX": 253,
+      "bottomRightY": 201,
+      "content": "और्वे उवाच—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8740350244159746,
+        "minimumContentConfidenceScore": 0.7503386692920514,
+        "blockTypeConfidenceScore": 0.9976267053124208
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 204,
+      "bottomRightX": 304,
+      "bottomRightY": 233,
+      "content": "ज्येष्ठ दशहरायां तु विष्णोरिष्टि नृप शृणु ।*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.931357446297114,
+        "minimumContentConfidenceScore": 0.7960437780176419,
+        "blockTypeConfidenceScore": 0.9992395466535227
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 233,
+      "bottomRightX": 323,
+      "bottomRightY": 260,
+      "content": "येन वा विधिना कुर्यादिष्टि विष्णोर्नृपः सदा ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9424313043673598,
+        "minimumContentConfidenceScore": 0.6653871586388519,
+        "blockTypeConfidenceScore": 0.999984503032491
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 261,
+      "bottomRightX": 123,
+      "bottomRightY": 281,
+      "content": "Aurva Said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7711512188007438,
+        "minimumContentConfidenceScore": 0.5461302086820445,
+        "blockTypeConfidenceScore": 0.903779852337206
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 286,
+      "bottomRightX": 367,
+      "bottomRightY": 398,
+      "content": "O king! listen to the rules and procedure as to how king should perform the Viṣṇu-yajña Daśāharā (the day of descending Gaṅgā on the earth, the tenth day of the moon in the month of Jyeṣṭha) in the month of Jyeṣṭha (May-June). 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902442304149648,
+        "minimumContentConfidenceScore": 0.8768909498424277,
+        "blockTypeConfidenceScore": 0.9998902202950495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 402,
+      "bottomRightX": 300,
+      "bottomRightY": 430,
+      "content": "प्रत्यब्दं पार्थिवः कुर्यात् प्रतिमां काञ्चनीं हरेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9734393144221433,
+        "minimumContentConfidenceScore": 0.9464548535703672,
+        "blockTypeConfidenceScore": 0.9959196136803915
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 430,
+      "bottomRightX": 314,
+      "bottomRightY": 459,
+      "content": "अन्यतेजीमयीं वापि दारवीं वा शिलामयीम् ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9632693343780154,
+        "minimumContentConfidenceScore": 0.880371495202792,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 459,
+      "bottomRightX": 364,
+      "bottomRightY": 504,
+      "content": "Every year king should get an icon of Viṣṇu made of gold or other matels or wood or stone. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9840022221912694,
+        "minimumContentConfidenceScore": 0.6811992350400812,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 504,
+      "bottomRightX": 319,
+      "bottomRightY": 531,
+      "content": "तां प्रतिष्ठाप्य विधिना मानोन्मानैस्तु शिल्पिभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9887395466781205,
+        "minimumContentConfidenceScore": 0.9771663577313134,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 531,
+      "bottomRightX": 331,
+      "bottomRightY": 559,
+      "content": "प्रतिष्ठां विधिवत् तस्याः कुर्याद् विप्रैः पुरोहितैः ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.940872923251333,
+        "minimumContentConfidenceScore": 0.6201547340119946,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 557,
+      "bottomRightX": 361,
+      "bottomRightY": 650,
+      "content": "The king should get the icon ensconed by the sculptors following the measurement both straight and reverse and then get the deity invoked on the icon following the rules by the brāhmaṇas and the priest. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9933212251030105,
+        "minimumContentConfidenceScore": 0.7988190005108264,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 651,
+      "bottomRightX": 288,
+      "bottomRightY": 679,
+      "content": "तां संस्थाप्य सुरागारे स्वयं वा यत्नतः कृते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9844672920933453,
+        "minimumContentConfidenceScore": 0.9509216901599051,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 679,
+      "bottomRightX": 308,
+      "bottomRightY": 708,
+      "content": "वासुदेवस्य बीजेन पूर्वोक्तविधिना तथा ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9896584535789751,
+        "minimumContentConfidenceScore": 0.9571953804313267,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 707,
+      "bottomRightX": 359,
+      "bottomRightY": 799,
+      "content": "Having the icon thus esconsed in a temple by the priest or having done it by the king himself with care Vāsudeva should be worshipped following the above mentioned rules applying bīṇa-mantra of Vāsudeva. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891154461420679,
+        "minimumContentConfidenceScore": 0.7753446360517238,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 800,
+      "bottomRightX": 287,
+      "bottomRightY": 829,
+      "content": "सर्वोपचारैर्भक्त्या नु वासुदेवं प्रपूजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9771387548044613,
+        "minimumContentConfidenceScore": 0.9416359940116851,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 829,
+      "bottomRightX": 309,
+      "bottomRightY": 856,
+      "content": "पूजान्ते संस्कृते वह्नौ कुण्डमध्यं स्थितो द्विजः ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9475402357791192,
+        "minimumContentConfidenceScore": 0.7580383304475273,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 856,
+      "bottomRightX": 293,
+      "bottomRightY": 885,
+      "content": "आज्यैः सहस्रं जुहुयादाहुतानां हरेः प्रियम् ।*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9566843014937109,
+        "minimumContentConfidenceScore": 0.8913621710512618,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 36,
+      "topLeftY": 888,
+      "bottomRightX": 118,
+      "bottomRightY": 914,
+      "content": "* मुद्रिते त्र्यधकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7694527410615905,
+        "minimumContentConfidenceScore": 0.38579425914996834,
+        "blockTypeConfidenceScore": 0.6209682241618755
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 622,
+      "topLeftY": 31,
+      "bottomRightX": 722,
+      "bottomRightY": 55,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988283646767538,
+        "minimumContentConfidenceScore": 0.9988283646767538,
+        "blockTypeConfidenceScore": 0.9985799502816505
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 67,
+      "bottomRightX": 723,
+      "bottomRightY": 181,
+      "content": "Vāsudeva should be worshipped by offering all items and with devotion. After the worship was over the priest should offer oblation with fire with ghee one hundred times in the purified hole where the fire is being burnt; offering of oblation in fire is favourite of Hari. 5-6a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995667112901386,
+        "minimumContentConfidenceScore": 0.9918690439588552,
+        "blockTypeConfidenceScore": 0.9999767547297425
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 183,
+      "bottomRightX": 671,
+      "bottomRightY": 210,
+      "content": "संपूज्य वासुदेवं तु होमं कृत्वा ततो द्विजः ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9810440380455225,
+        "minimumContentConfidenceScore": 0.855037661344307,
+        "blockTypeConfidenceScore": 0.9999746090656421
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 210,
+      "bottomRightX": 650,
+      "bottomRightY": 237,
+      "content": "नृपस्यानुमते तां तु प्रतिमां मण्डलं नयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964727832331839,
+        "minimumContentConfidenceScore": 0.991965653479581,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 238,
+      "bottomRightX": 722,
+      "bottomRightY": 308,
+      "content": "The priest having worshipped Vāsudeva should offer oblation with fire, and then bring the Viṣṇu-icon, with the permission of the king to the maṇḍala. 6b-7a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989708955656528,
+        "minimumContentConfidenceScore": 0.9768232228987983,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 308,
+      "bottomRightX": 687,
+      "bottomRightY": 336,
+      "content": "प्रतिमायाः कपोलो द्वौ स्पृष्ट्वा दक्षिणपाणिना ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9793407153998824,
+        "minimumContentConfidenceScore": 0.914104824187172,
+        "blockTypeConfidenceScore": 0.9999771123402672
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 336,
+      "bottomRightX": 650,
+      "bottomRightY": 363,
+      "content": "प्राणप्रतिष्ठां कुर्वीत तस्यां देवस्य वै हरेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9796717039174346,
+        "minimumContentConfidenceScore": 0.9295104714659124,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 363,
+      "bottomRightX": 670,
+      "bottomRightY": 391,
+      "content": "कृतायां तु प्रतिष्ठायां प्राणानां नृपसत्तम ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989200484826285,
+        "minimumContentConfidenceScore": 0.9971688487036107,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 390,
+      "bottomRightX": 663,
+      "bottomRightY": 416,
+      "content": "विष्णुप्राणास्तां प्रतिमामायान्ति नियतं स्वयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9825847966810052,
+        "minimumContentConfidenceScore": 0.9422160865610196,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 416,
+      "bottomRightX": 677,
+      "bottomRightY": 444,
+      "content": "प्राणेष्वधागतेष्वस्यां देवत्वं नियतं भवेत् ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847350271342641,
+        "minimumContentConfidenceScore": 0.9305488918824009,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 443,
+      "bottomRightX": 720,
+      "bottomRightY": 579,
+      "content": "The priest should invoke the spirit of the god Viṣṇu by touching the cheeks of the icon with his right hand and make the spirit to possess that icon, O king! the spirit having been made to reside in the icon, Viṣṇu Himself instantly comes to that icon. When the Viṣṇu-spirit comes to the icon it attains unfailing divinity. 7b-9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999448315181316,
+        "minimumContentConfidenceScore": 0.9704523486858397,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 580,
+      "bottomRightX": 647,
+      "bottomRightY": 605,
+      "content": "अकृतायां प्रतिष्ठायां प्राणानां प्रतिमासु च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9753144755873624,
+        "minimumContentConfidenceScore": 0.8964219368491023,
+        "blockTypeConfidenceScore": 0.9999843838268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 605,
+      "bottomRightX": 675,
+      "bottomRightY": 628,
+      "content": "यथापूर्वं तथाभावः स्वर्णादीनां न विंध्युता ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9500549478436412,
+        "minimumContentConfidenceScore": 0.7574607355566414,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 628,
+      "bottomRightX": 720,
+      "bottomRightY": 696,
+      "content": "If the spirit is not invoked to reside in the icon, the icons made of gold and other materials remain as before i.e. gold etc. and no Viṣṇuhood is there. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999437492590899,
+        "minimumContentConfidenceScore": 0.9990695025408911,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 697,
+      "bottomRightX": 646,
+      "bottomRightY": 722,
+      "content": "अन्येषामपि देवानां प्रतिमास्वपि पार्थिव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9848306483587521,
+        "minimumContentConfidenceScore": 0.9509636265163086,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 722,
+      "bottomRightX": 674,
+      "bottomRightY": 748,
+      "content": "प्राणप्रतिष्ठा कर्तव्या तस्या देवत्वसिद्धये ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9890699644771713,
+        "minimumContentConfidenceScore": 0.9724994969975316,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 749,
+      "bottomRightX": 718,
+      "bottomRightY": 810,
+      "content": "O king! in order to establish the divinity in icons of other gods also the spirit should be invoked and make it to pervade the icons. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999400041510272,
+        "minimumContentConfidenceScore": 0.9988633102870221,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 811,
+      "bottomRightX": 645,
+      "bottomRightY": 838,
+      "content": "सुवर्णं तु सुवर्णं स्याच्छिला दारु तथा शिला ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9634496774923871,
+        "minimumContentConfidenceScore": 0.7657704922762568,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 839,
+      "bottomRightX": 673,
+      "bottomRightY": 865,
+      "content": "अन्यच्च स्वस्वरूपं स्यात् प्राणस्थानमृते सदा ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959772446327381,
+        "minimumContentConfidenceScore": 0.987435263900024,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 865,
+      "bottomRightX": 716,
+      "bottomRightY": 910,
+      "content": "Without the spirit caused to pervade the icon the golden icon remains the gold, the wooden one the wood, the icon",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931807640313975,
+        "minimumContentConfidenceScore": 0.8616159729163524,
+        "blockTypeConfidenceScore": 0.9999723442092404
+      },
+      "type": "text"
+    }
+  ]
+}

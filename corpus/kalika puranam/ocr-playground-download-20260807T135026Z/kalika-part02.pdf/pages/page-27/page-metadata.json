@@ -1,0 +1,457 @@
+{
+  "index": 26,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1019,
+    "width": 767
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9490937111467938,
+    "minimumPageConfidenceScore": 0.12926508083188873
+  },
+  "blocks": [
+    {
+      "topLeftX": 41,
+      "topLeftY": 39,
+      "bottomRightX": 63,
+      "bottomRightY": 57,
+      "content": "12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992528779674659,
+        "minimumContentConfidenceScore": 0.9992528779674659,
+        "blockTypeConfidenceScore": 0.9999988996084227
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 620,
+      "topLeftY": 28,
+      "bottomRightX": 724,
+      "bottomRightY": 52,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9760402981745847,
+        "minimumContentConfidenceScore": 0.9760402981745847,
+        "blockTypeConfidenceScore": 0.9999975241245367
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 89,
+      "bottomRightX": 234,
+      "bottomRightY": 109,
+      "content": "# मन्मथ उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9189827743431409,
+        "minimumContentConfidenceScore": 0.8766548933326477,
+        "blockTypeConfidenceScore": 0.9961635993491322
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 123,
+      "bottomRightX": 310,
+      "bottomRightY": 176,
+      "content": "ब्रह्मन् किमर्थं भवता शप्तोऽहमतिरास्वम् ।\nअनागस्तव लोकेश न्यायमागानुसारिणः ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8420046293660077,
+        "minimumContentConfidenceScore": 0.5182747564864411,
+        "blockTypeConfidenceScore": 0.9758251824166099
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 190,
+      "bottomRightX": 128,
+      "bottomRightY": 208,
+      "content": "Kāma said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916936442421136,
+        "minimumContentConfidenceScore": 0.9873281261013063,
+        "blockTypeConfidenceScore": 0.502713955172272
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 210,
+      "bottomRightX": 359,
+      "bottomRightY": 277,
+      "content": "O Brahman! O lord of the people! why have you cursed me with a terrible curse? I am quite innocent and have been following the right path. 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950471743041666,
+        "minimumContentConfidenceScore": 0.9232853705277664,
+        "blockTypeConfidenceScore": 0.9998481504205439
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 281,
+      "bottomRightX": 332,
+      "bottomRightY": 337,
+      "content": "त्वर्यवोक्तन्तु तत् कर्म यत्तु कुर्यामहं विभो ।\nतत्र योग्यो न शापो मे यतो नान्यन्मया कृतम् ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8972337084712116,
+        "minimumContentConfidenceScore": 0.6234684431819804,
+        "blockTypeConfidenceScore": 0.9996926537474085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 337,
+      "bottomRightX": 359,
+      "bottomRightY": 404,
+      "content": "The duty that I am to perform, you yourself have just now ordained to me, except that I have done nothing; in view of this I do not deserve to be cursed. 8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991621353540455,
+        "minimumContentConfidenceScore": 0.9833193618672312,
+        "blockTypeConfidenceScore": 0.9996174845543703
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 407,
+      "bottomRightX": 323,
+      "bottomRightY": 464,
+      "content": "अहं विष्णुस्तथा शम्भुः सर्वे त्वच्छरयोचराः ।\nइति यद्भवता प्रोक्तं तन्मयापि परीक्षितम् ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9612945053353089,
+        "minimumContentConfidenceScore": 0.7056151143221593,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 469,
+      "bottomRightX": 361,
+      "bottomRightY": 538,
+      "content": "I have just made an experiment of your utterances: \"Myself, Vişnu, Śiva and others—all shall be the aim of your arrows.\" 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9779107162225359,
+        "minimumContentConfidenceScore": 0.6202746002870222,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 546,
+      "bottomRightX": 318,
+      "bottomRightY": 600,
+      "content": "नापराधो ममास्त्यत्र ब्रह्मन् मयि निरामसि ।\nदारुणं शमयस्वैनं शापं मम जगत्पते ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9456217531516071,
+        "minimumContentConfidenceScore": 0.7954001761847673,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 604,
+      "bottomRightX": 361,
+      "bottomRightY": 671,
+      "content": "O lord of the universe! O Brahman! by doing this no crime has been committed by me; be pleased to take away this terrible curse from me, who am not guilty at all. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982442915882794,
+        "minimumContentConfidenceScore": 0.9710811736146628,
+        "blockTypeConfidenceScore": 0.9999700793634253
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 690,
+      "bottomRightX": 250,
+      "bottomRightY": 712,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945153111820245,
+        "minimumContentConfidenceScore": 0.9933070311596691,
+        "blockTypeConfidenceScore": 0.9994488417502814
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 720,
+      "bottomRightX": 307,
+      "bottomRightY": 777,
+      "content": "इति तस्य वचः शून्य विधाता जगतां पतिः ।\nप्रत्युवाच यतात्मानं मदनं सदयं मुहुः ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9203133910869471,
+        "minimumContentConfidenceScore": 0.404430078005987,
+        "blockTypeConfidenceScore": 0.9999151301890851
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 786,
+      "bottomRightX": 160,
+      "bottomRightY": 807,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9720696334904858,
+        "minimumContentConfidenceScore": 0.917741760828556,
+        "blockTypeConfidenceScore": 0.9956276501667761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 810,
+      "bottomRightX": 362,
+      "bottomRightY": 877,
+      "content": "Brahmā, the lord of the world hearing the entreaties by Madana, who regained self-control, said to him in reply instantly, with sympathy. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9833122322199216,
+        "minimumContentConfidenceScore": 0.6729145610841014,
+        "blockTypeConfidenceScore": 0.9999750858798929
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 909,
+      "bottomRightX": 343,
+      "bottomRightY": 932,
+      "content": "1. अनागः V. अनागस्तव \"सारतः M. 2. यत् कर्म तत् तत् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8085785530322768,
+        "minimumContentConfidenceScore": 0.5296284423752984,
+        "blockTypeConfidenceScore": 0.7280617366741153
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 541,
+      "topLeftY": 74,
+      "bottomRightX": 590,
+      "bottomRightY": 99,
+      "content": "# ब्रह्मोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954847600819556,
+        "minimumContentConfidenceScore": 0.9910443779945183,
+        "blockTypeConfidenceScore": 0.9999763971175267
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 109,
+      "bottomRightX": 687,
+      "bottomRightY": 165,
+      "content": "आत्मजा मम सन्ध्येयं यस्मादेतत्सकाशतः ।\nलक्ष्मीकृतोऽहं भवता ततः शापो मया कृतः ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.963627967542027,
+        "minimumContentConfidenceScore": 0.7997989921200229,
+        "blockTypeConfidenceScore": 0.9999496962111042
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 167,
+      "bottomRightX": 484,
+      "bottomRightY": 187,
+      "content": "Brāhmā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9100752116820602,
+        "minimumContentConfidenceScore": 0.7306984825923064,
+        "blockTypeConfidenceScore": 0.9997000402096589
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 189,
+      "bottomRightX": 722,
+      "bottomRightY": 256,
+      "content": "This dains! Sandhyā is my daughter, since keeping her as the object of lust I had been made the aim of your arrows by you, it is why I have cursed you. 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9824019998123411,
+        "minimumContentConfidenceScore": 0.4423628229772048,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 259,
+      "bottomRightX": 684,
+      "bottomRightY": 308,
+      "content": "अधुना शान्तरोषोऽहं त्वां वदामि मनोभव ।\nभवतः शापशमनं भविष्यति यथा तथा ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9854561017088248,
+        "minimumContentConfidenceScore": 0.9359232502836399,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 309,
+      "bottomRightX": 722,
+      "bottomRightY": 376,
+      "content": "I am no more angry with you, O mind-born one! (Manobhava) I shall now tell you how the curse hurled on you shall extinguish. 13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965921199449069,
+        "minimumContentConfidenceScore": 0.922391305703645,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 377,
+      "bottomRightX": 684,
+      "bottomRightY": 430,
+      "content": "त्वं भस्म भूत्वा मदन भर्गलोचनवह्निना ।\nतस्यैवानुग्रहात् पश्चाच्छरोरं समवाप्स्यसि ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9590269208967155,
+        "minimumContentConfidenceScore": 0.84705002638787,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 430,
+      "bottomRightX": 724,
+      "bottomRightY": 499,
+      "content": "O Madana! after being reduced into ashes by the fiery glance of Śiva, it is by His grace only, you shall regain your previous shape. 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99355819876145,
+        "minimumContentConfidenceScore": 0.8490693963406905,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 501,
+      "bottomRightX": 686,
+      "bottomRightY": 551,
+      "content": "यदा हरो महादेवः कुर्याद्द्वारपरिग्रहम् ।\nतदा स एव भवतः शरीरं प्रापयिष्यति ॥१५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9693492053650122,
+        "minimumContentConfidenceScore": 0.7723052237131559,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 554,
+      "bottomRightX": 725,
+      "bottomRightY": 601,
+      "content": "When Śiva, the great God, takes a wife, he will enable you to regain your shape. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997658349231526,
+        "minimumContentConfidenceScore": 0.9970858628763073,
+        "blockTypeConfidenceScore": 0.9999853374722015
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 530,
+      "topLeftY": 609,
+      "bottomRightX": 610,
+      "bottomRightY": 631,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998387730905298,
+        "minimumContentConfidenceScore": 0.9996940833547248,
+        "blockTypeConfidenceScore": 0.9999451667326904
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 640,
+      "bottomRightX": 692,
+      "bottomRightY": 693,
+      "content": "एवमुक्तवाथ मदनं ब्रह्मा लोकपितामहः ।\nअन्तर्दधे मुनीन्द्राणां मानसानाञ्च पश्यताम् ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9643784397911442,
+        "minimumContentConfidenceScore": 0.8025721868380533,
+        "blockTypeConfidenceScore": 0.9999876023871354
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 694,
+      "bottomRightX": 514,
+      "bottomRightY": 713,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998204349036975,
+        "minimumContentConfidenceScore": 0.9995901568142587,
+        "blockTypeConfidenceScore": 0.9999789004002659
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 714,
+      "bottomRightX": 727,
+      "bottomRightY": 781,
+      "content": "Brahmā, the progenitor of the people, having been disappeared thus saying to Madana, while the great sages and the mind-born sons of Brahmā kept looking on. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998293006141098,
+        "minimumContentConfidenceScore": 0.9989943556136481,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 785,
+      "bottomRightX": 714,
+      "bottomRightY": 838,
+      "content": "तस्मिन्नन्तर्हिते शम्भुः सर्वपाञ्च विद्यातरि ।\nयथेष्टदेशं गतवान् ब्रह्मा (तदा ?) मास्तरंहसा ॥१७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8881672175050814,
+        "minimumContentConfidenceScore": 0.5198611818945746,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 838,
+      "bottomRightX": 728,
+      "bottomRightY": 907,
+      "content": "O Brahman! Brahmā, the creator of the people, having disappeared, Śiva proceeded to his destination on his wind-swift (bull). 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989830411336271,
+        "minimumContentConfidenceScore": 0.9906868970604034,
+        "blockTypeConfidenceScore": 0.9998518448012981
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 921,
+      "bottomRightX": 485,
+      "bottomRightY": 941,
+      "content": "1. सकायतः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9732125548348467,
+        "minimumContentConfidenceScore": 0.9204819007830067,
+        "blockTypeConfidenceScore": 0.9689734956500191
+      },
+      "type": "references"
+    }
+  ]
+}

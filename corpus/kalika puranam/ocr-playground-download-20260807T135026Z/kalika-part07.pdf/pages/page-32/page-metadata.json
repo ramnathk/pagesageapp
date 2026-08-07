@@ -1,0 +1,574 @@
+{
+  "index": 31,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9573175955758532,
+    "minimumPageConfidenceScore": 0.19688923562480584
+  },
+  "blocks": [
+    {
+      "topLeftX": 31,
+      "topLeftY": 21,
+      "bottomRightX": 64,
+      "bottomRightY": 41,
+      "content": "486",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999876633606226,
+        "minimumContentConfidenceScore": 0.999876633606226,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 622,
+      "topLeftY": 30,
+      "bottomRightX": 723,
+      "bottomRightY": 58,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971399126441419,
+        "minimumContentConfidenceScore": 0.9971399126441419,
+        "blockTypeConfidenceScore": 0.9998726551378916
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 66,
+      "bottomRightX": 325,
+      "bottomRightY": 95,
+      "content": "मन्त्रेषु षष्णां कोणानां षडिमाः परिपूजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8509295064309906,
+        "minimumContentConfidenceScore": 0.6142629413271986,
+        "blockTypeConfidenceScore": 0.9968506650150691
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 95,
+      "bottomRightX": 354,
+      "bottomRightY": 119,
+      "content": "ऐशान्यादिक्रमेणैव कामाख्यां त्रिपुरां तथा ॥८१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9502000470944226,
+        "minimumContentConfidenceScore": 0.8813023993357786,
+        "blockTypeConfidenceScore": 0.9999647152949072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 119,
+      "bottomRightX": 325,
+      "bottomRightY": 145,
+      "content": "शारदा¹ च महोत्साहां प्रकटां भुवनेश्वरीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9199303874289111,
+        "minimumContentConfidenceScore": 0.7826756663584951,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 145,
+      "bottomRightX": 354,
+      "bottomRightY": 168,
+      "content": "सिद्धकामेश्वरीं चापि देव्या रूपाणि भैरव ॥८२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9846227710810015,
+        "minimumContentConfidenceScore": 0.9501100124764543,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 168,
+      "bottomRightX": 371,
+      "bottomRightY": 300,
+      "content": "O Bhairava I a worshipper should worship the following six goddesses on the six corners (of the maṇḍala) with the prescribed mantras, in proper order, beginning with the northeast. Kāmākhyā, Tripurā, Śāradā, Mahotsāhā, the renowned Bhuvanesvarī, and Siddhakāmesvarī, all of them are the manifestation of the goddess. 81-82",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9720868229473445,
+        "minimumContentConfidenceScore": 0.6011959473685202,
+        "blockTypeConfidenceScore": 0.9998502955441295
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 305,
+      "bottomRightX": 325,
+      "bottomRightY": 332,
+      "content": "अष्टपुष्पिकया देवीं पुनः सम्पूज्य चाष्टधा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9414370818210879,
+        "minimumContentConfidenceScore": 0.8805113100543585,
+        "blockTypeConfidenceScore": 0.9998796131114907
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 332,
+      "bottomRightX": 354,
+      "bottomRightY": 356,
+      "content": "जप्त्वा स्तुत्वा वलि दत्त्वा नत्वा मुद्रां प्रदक्ष्यै च ॥८३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9108855039559892,
+        "minimumContentConfidenceScore": 0.6581520376954236,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 356,
+      "bottomRightX": 320,
+      "bottomRightY": 381,
+      "content": "देव्यास्तु सिद्धचण्डधा वै निर्माल्यं प्रतिपाद्य च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9753766418559815,
+        "minimumContentConfidenceScore": 0.8884535554468218,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 381,
+      "bottomRightX": 354,
+      "bottomRightY": 407,
+      "content": "विसृज्य मण्डलाद् देवीं स्थापयेद् योनिमण्डले ॥८४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9653089789695901,
+        "minimumContentConfidenceScore": 0.8103420355971451,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 407,
+      "bottomRightX": 371,
+      "bottomRightY": 562,
+      "content": "Thereafter the worshipper should worship the goddess eight times by presenting a wrath made of eight flowers, perform Japa, offer prayers and offer bali (sacrifice), bow down in reverence to the goddess, exhibit mudrā, appropriate the remainder of the flowers offered to Siddha Caṇḍikā, and then he should perform the act of bidding farewell to the goddess and place her on the yonimaṇḍala lifting her from the maṇḍala. 83-84",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9894100065133438,
+        "minimumContentConfidenceScore": 0.7555971062971136,
+        "blockTypeConfidenceScore": 0.9999754434898208
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 582,
+      "bottomRightX": 325,
+      "bottomRightY": 612,
+      "content": "एतत् कामेश्वरीतन्त्रं कथितं युवयोः सुतो ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9782937634847558,
+        "minimumContentConfidenceScore": 0.9452158610498919,
+        "blockTypeConfidenceScore": 0.999961735281401
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 612,
+      "bottomRightX": 354,
+      "bottomRightY": 637,
+      "content": "शारदाया महातन्त्रं समन्त्रं शृणु भैरव ॥८५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9800889550090379,
+        "minimumContentConfidenceScore": 0.9082534897346511,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 637,
+      "bottomRightX": 371,
+      "bottomRightY": 727,
+      "content": "O my sons! what has been explained to you, is Kāmesvarī-tantra (the code of worshipping the goddess Kāmesvarī). Now, O Bhairava! listen to the great tantra of Śāradā with mantras. 85",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778513974384971,
+        "minimumContentConfidenceScore": 0.6520113706258015,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 727,
+      "bottomRightX": 354,
+      "bottomRightY": 751,
+      "content": "इति श्रीकालिकापुराणे त्रिपुरापूजनं नामे चतुःषष्टितमोऽध्यायः ॥६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9362169810865802,
+        "minimumContentConfidenceScore": 0.7619276655966658,
+        "blockTypeConfidenceScore": 0.9999446899472569
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 752,
+      "bottomRightX": 328,
+      "bottomRightY": 776,
+      "content": "Here ends the sixtyfourth chapter of the holy",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973590607870617,
+        "minimumContentConfidenceScore": 0.9789469905950536,
+        "blockTypeConfidenceScore": 0.9999607816804097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 135,
+      "topLeftY": 777,
+      "bottomRightX": 290,
+      "bottomRightY": 799,
+      "content": "Kālikāpurāṇa, called the ritual",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999264035295331,
+        "minimumContentConfidenceScore": 0.9997136011156703,
+        "blockTypeConfidenceScore": 0.9999393261531683
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 147,
+      "topLeftY": 800,
+      "bottomRightX": 277,
+      "bottomRightY": 822,
+      "content": "procedure of worshipping",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999893508985451,
+        "minimumContentConfidenceScore": 0.9999724634116024,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 822,
+      "bottomRightX": 260,
+      "bottomRightY": 843,
+      "content": "the goddess Tripurā",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998748244412855,
+        "minimumContentConfidenceScore": 0.9996455729250111,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 900,
+      "bottomRightX": 262,
+      "bottomRightY": 923,
+      "content": "1. दौरदाञ्च V. 2. नामाष्टषष्टितमो...V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9018760835380298,
+        "minimumContentConfidenceScore": 0.774834681868384,
+        "blockTypeConfidenceScore": 0.8054376298659877
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 511,
+      "topLeftY": 84,
+      "bottomRightX": 620,
+      "bottomRightY": 108,
+      "content": "# पञ्चषष्टितमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8967687322707396,
+        "minimumContentConfidenceScore": 0.7981861947029236,
+        "blockTypeConfidenceScore": 0.8124007378764119
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 493,
+      "topLeftY": 114,
+      "bottomRightX": 637,
+      "bottomRightY": 134,
+      "content": "# CHAPTER SIXTY FIVE",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9197527893944538,
+        "minimumContentConfidenceScore": 0.6791783523938608,
+        "blockTypeConfidenceScore": 0.9985534641599432
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 139,
+      "bottomRightX": 706,
+      "bottomRightY": 163,
+      "content": "(The ritual procedure of worshipping the goddess Śāradā)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999420937405687,
+        "minimumContentConfidenceScore": 0.9996833774974234,
+        "blockTypeConfidenceScore": 0.9877474266186301
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 527,
+      "topLeftY": 163,
+      "bottomRightX": 603,
+      "bottomRightY": 187,
+      "content": "श्रीभगवानुवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985341864436804,
+        "minimumContentConfidenceScore": 0.9985341864436804,
+        "blockTypeConfidenceScore": 0.8668652222517559
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 188,
+      "bottomRightX": 652,
+      "bottomRightY": 215,
+      "content": "शरत्काले पुरा यस्मान्नवम्यां वोधिता सुरैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9312115345403992,
+        "minimumContentConfidenceScore": 0.8807735058975567,
+        "blockTypeConfidenceScore": 0.9998066799057459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 215,
+      "bottomRightX": 693,
+      "bottomRightY": 242,
+      "content": "शारदा सा समाख्याता पोटे लोके च मानव¹ ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9542778187501357,
+        "minimumContentConfidenceScore": 0.8207572849325427,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 242,
+      "bottomRightX": 480,
+      "bottomRightY": 261,
+      "content": "The lord said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8800474015953675,
+        "minimumContentConfidenceScore": 0.6411123443608474,
+        "blockTypeConfidenceScore": 0.9522407781331194
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 265,
+      "bottomRightX": 721,
+      "bottomRightY": 336,
+      "content": "As she was awakened in the past by the gods in the autumn on the ninth day (of the bright fortnight of the moon) she was called Śāradā on her seat and also by the people. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994971389474787,
+        "minimumContentConfidenceScore": 0.9825585709821728,
+        "blockTypeConfidenceScore": 0.9999866487378297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 337,
+      "bottomRightX": 678,
+      "bottomRightY": 363,
+      "content": "तस्यां तु नेत्रवीजाश्रयं मन्त्रं प्राक् प्रतिपादितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9639687796857715,
+        "minimumContentConfidenceScore": 0.7527723667994831,
+        "blockTypeConfidenceScore": 0.9999489810279807
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 363,
+      "bottomRightX": 691,
+      "bottomRightY": 391,
+      "content": "दुर्गतन्त्रं च तन्मन्त्रमङ्गमन्त्रं पुरोदितम् ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9478232471270609,
+        "minimumContentConfidenceScore": 0.8601238271723566,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 392,
+      "bottomRightX": 720,
+      "bottomRightY": 484,
+      "content": "The main mantra (by reciting which she is to be worshipped) of hers is netrabīja, which has been stated before, and her other mantras called Durgātantra, and also the aṅgamantra—all these have been explained before. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9888263558219808,
+        "minimumContentConfidenceScore": 0.8173687417376622,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 486,
+      "bottomRightX": 676,
+      "bottomRightY": 513,
+      "content": "ताभ्यामेव तु मन्त्राभ्यां पूजयेत् तां जगन्मयीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917836059508955,
+        "minimumContentConfidenceScore": 0.9606523355596528,
+        "blockTypeConfidenceScore": 0.9999763971175267
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 513,
+      "bottomRightX": 662,
+      "bottomRightY": 538,
+      "content": "तृतीयं पीठमन्त्रं तु शारदाया अनुत्तमम् ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9865805676831437,
+        "minimumContentConfidenceScore": 0.944259728467699,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 539,
+      "bottomRightX": 719,
+      "bottomRightY": 604,
+      "content": "She, the embodiment of the world, is to be worshipped with these mantras; the third mantra, the most excellent one is the pīṭha-mantra of Śāradā. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996107872649586,
+        "minimumContentConfidenceScore": 0.9923204833424139,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 606,
+      "bottomRightX": 643,
+      "bottomRightY": 635,
+      "content": "शृणुतं चैकमनसा चतुर्वर्गप्रदयाकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9746727825868657,
+        "minimumContentConfidenceScore": 0.9447454510386404,
+        "blockTypeConfidenceScore": 0.99986304729117
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 635,
+      "bottomRightX": 662,
+      "bottomRightY": 663,
+      "content": "चतुर्थस्वरसंयुक्तमुपान्तो वल्लिना युतः ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8970181637479033,
+        "minimumContentConfidenceScore": 0.6289551768178294,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 663,
+      "bottomRightX": 642,
+      "bottomRightY": 689,
+      "content": "कामराजं तथा नान्तमुपान्तस्वरसंयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9850599447677314,
+        "minimumContentConfidenceScore": 0.9523614248475987,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 689,
+      "bottomRightX": 667,
+      "bottomRightY": 717,
+      "content": "वल्लिना चापि सन्दीप्तः सर्वविन्द्विन्दुसंयुतः ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.976727893352107,
+        "minimumContentConfidenceScore": 0.9129291734105517,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 717,
+      "bottomRightX": 642,
+      "bottomRightY": 744,
+      "content": "हादिः समाप्तिमहित एतदबीजं चतुर्थकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9341253622418687,
+        "minimumContentConfidenceScore": 0.7843579391540597,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 744,
+      "bottomRightX": 661,
+      "bottomRightY": 770,
+      "content": "चतुर्भिरेभिः कथितो मन्त्रोक्तैश्च षडक्षरैः ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9678254588637871,
+        "minimumContentConfidenceScore": 0.9291386346488658,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 396,
+      "topLeftY": 770,
+      "bottomRightX": 717,
+      "bottomRightY": 862,
+      "content": "Now listen to this mantra with undivided attention, which fulfils the four-fold aims of life The penultimate (syllable) provided with the syllable of vahni (svāhā) and added by the fourth vowel (ī); and kāmarāja bīja the syllable following",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9827986543724113,
+        "minimumContentConfidenceScore": 0.7027868496812321,
+        "blockTypeConfidenceScore": 0.9999821189265068
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 894,
+      "bottomRightX": 459,
+      "bottomRightY": 916,
+      "content": "1. नामतः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9848151696238076,
+        "minimumContentConfidenceScore": 0.9568623645915912,
+        "blockTypeConfidenceScore": 0.9854131136948648
+      },
+      "type": "references"
+    }
+  ]
+}

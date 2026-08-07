@@ -1,0 +1,522 @@
+{
+  "index": 85,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9609212912591742,
+    "minimumPageConfidenceScore": 0.2651655521992661
+  },
+  "blocks": [
+    {
+      "topLeftX": 25,
+      "topLeftY": 20,
+      "bottomRightX": 57,
+      "bottomRightY": 40,
+      "content": "630",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996080743037288,
+        "minimumContentConfidenceScore": 0.9996080743037288,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 610,
+      "topLeftY": 32,
+      "bottomRightX": 711,
+      "bottomRightY": 54,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923129097028813,
+        "minimumContentConfidenceScore": 0.9923129097028813,
+        "blockTypeConfidenceScore": 0.9999864104331392
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 70,
+      "bottomRightX": 294,
+      "bottomRightY": 101,
+      "content": "पोनाभ्यैभोज्यपात्रेषु ताम्रं प्रीतिकरं मतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.848996236354109,
+        "minimumContentConfidenceScore": 0.6801766440820453,
+        "blockTypeConfidenceScore": 0.9987728177122572
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 101,
+      "bottomRightX": 332,
+      "bottomRightY": 130,
+      "content": "किरीटं कुण्डल हारो भूषणं विष्णुः तुष्टिदम् ॥१७८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9053267930104595,
+        "minimumContentConfidenceScore": 0.8030127374951015,
+        "blockTypeConfidenceScore": 0.9999511265788857
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 130,
+      "bottomRightX": 367,
+      "bottomRightY": 285,
+      "content": "Vāsudeva may be worshipped briefly or elaborately. Red, yellow and white silk are the favourite cloths of Viṣṇu. Among lamps the ghee-lamp, of perfumaries, which is obtained from the Malaya mountain, the copper vessel among the vessels used for drinking, offering arghya and naivedya are the favourite of Viṣṇu. The crown, the earings and the necklace give pleasure to Vāsudeva. 176-178",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9953247253948296,
+        "minimumContentConfidenceScore": 0.7864500880152928,
+        "blockTypeConfidenceScore": 0.9999707945761903
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 290,
+      "bottomRightX": 295,
+      "bottomRightY": 317,
+      "content": "शङ्खः स्नानीयपात्रेषु धूपेष्वगृहरेव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9117409541379262,
+        "minimumContentConfidenceScore": 0.6209950830713195,
+        "blockTypeConfidenceScore": 0.9997166006379222
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 317,
+      "bottomRightX": 330,
+      "bottomRightY": 342,
+      "content": "प्रीतिदो वासुदेवस्य सतत परिकीर्तितः ॥१७९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.972380364706915,
+        "minimumContentConfidenceScore": 0.9405994603771743,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 342,
+      "bottomRightX": 367,
+      "bottomRightY": 407,
+      "content": "The utensil of conch among the vessels used for drinking, and among the incense aguru incense are the favourite items of Vāsudeva. 179",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996783545668605,
+        "minimumContentConfidenceScore": 0.9968019847062604,
+        "blockTypeConfidenceScore": 0.9999655497017356
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 409,
+      "bottomRightX": 297,
+      "bottomRightY": 436,
+      "content": "कदम्बं कुब्जकं जाती मल्लिका मालतो तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9348069056775234,
+        "minimumContentConfidenceScore": 0.6944964416083759,
+        "blockTypeConfidenceScore": 0.9999816421070834
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 436,
+      "bottomRightX": 342,
+      "bottomRightY": 462,
+      "content": "पङ्कजं चेति पुष्पाणि तद् विष्णोः प्रीतिदान्युत ॥१८०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.892381989385682,
+        "minimumContentConfidenceScore": 0.6754517571316342,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 466,
+      "bottomRightX": 369,
+      "bottomRightY": 509,
+      "content": "Kadamba, kubjaka, Jāti, mallikā, mālātī and lotus—these are the flowers which cause satisfaction to Vāsudeva. 180",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9758449612669314,
+        "minimumContentConfidenceScore": 0.638956198735681,
+        "blockTypeConfidenceScore": 0.9946692767426837
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 512,
+      "bottomRightX": 298,
+      "bottomRightY": 537,
+      "content": "निर्जनं स्थण्डिलं स्थानं तोषं तोयमथापि वा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8901644141680263,
+        "minimumContentConfidenceScore": 0.6766774835530569,
+        "blockTypeConfidenceScore": 0.9998461244924994
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 538,
+      "bottomRightX": 343,
+      "bottomRightY": 564,
+      "content": "तद् विष्णोरिति मन्त्रस्तु स्तुतिः पुरुषसूक्तकम् ॥१८१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9938310044476291,
+        "minimumContentConfidenceScore": 0.9847730143654061,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 567,
+      "bottomRightX": 367,
+      "bottomRightY": 676,
+      "content": "A secluded and improvised bare ground, a ghāt on a river, or water are the places for worshipping Viṣṇu. \"tad viṣṇoḥ paramam padam\" (that supreme abode of Viṣṇu) is the mantra, and the hymn called purusaṣūkta (of the Rgveda) is the prayer of Viṣṇu in his worship. 181",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9819943251916375,
+        "minimumContentConfidenceScore": 0.7362116981297744,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 678,
+      "bottomRightX": 306,
+      "bottomRightY": 706,
+      "content": "पुत्रञ्जीवोद्भूवा माला प्रशस्ता विष्णुपूजने ।*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9284736157252036,
+        "minimumContentConfidenceScore": 0.8727589015550148,
+        "blockTypeConfidenceScore": 0.9999485042370907
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 706,
+      "bottomRightX": 347,
+      "bottomRightY": 731,
+      "content": "तिथिश्च द्वादशो प्रोक्ता वसन्तः काल उत्तमः ॥१८२॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.970432411031296,
+        "minimumContentConfidenceScore": 0.8377678669426672,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 732,
+      "bottomRightX": 365,
+      "bottomRightY": 820,
+      "content": "The garland made of the flowers, called putrañjīva is highly recommended for offering to Viṣṇu. The twelfth day of the (white) fortnight of the moon, and the spring season are the best time for worshipping Viṣṇu. 182",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997568404363243,
+        "minimumContentConfidenceScore": 0.9268261644054749,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 822,
+      "bottomRightX": 291,
+      "bottomRightY": 849,
+      "content": "शाल्योदनं हृषियान्नं यावकं पायसं घृतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8927168706938504,
+        "minimumContentConfidenceScore": 0.5132600656885623,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 849,
+      "bottomRightX": 328,
+      "bottomRightY": 875,
+      "content": "कृशरानं तथान्नेषु पानेषु क्षोरमिष्यते ॥१८३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8636726258740006,
+        "minimumContentConfidenceScore": 0.6714949223569704,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 36,
+      "topLeftY": 888,
+      "bottomRightX": 278,
+      "bottomRightY": 915,
+      "content": "1. पुष्टि...M. 2 निर्जनं B.V.T. * बधिको मुद्रिते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9365576966519752,
+        "minimumContentConfidenceScore": 0.8067800447850924,
+        "blockTypeConfidenceScore": 0.7303714269202626
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 73,
+      "bottomRightX": 711,
+      "bottomRightY": 183,
+      "content": "The cooked rice, the rice cooked with ghee, (clarified butter), the food preparation made of barley, the rice cooked in milk, the ghee, and the rice cooked with pulses are the favourite food of Viṣṇu. Condensed milk is the desired drink of Viṣṇu. 183",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995148167836724,
+        "minimumContentConfidenceScore": 0.984129770819186,
+        "blockTypeConfidenceScore": 0.9999769931373511
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 184,
+      "bottomRightX": 640,
+      "bottomRightY": 210,
+      "content": "दलेषु तुलसीपत्रं बैल्वमामलमेव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9683219878940031,
+        "minimumContentConfidenceScore": 0.859350968961908,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 210,
+      "bottomRightX": 676,
+      "bottomRightY": 237,
+      "content": "हरेः प्रीतिकराणि स्युरेतानि नृपसत्तम ॥१८४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9524848559975346,
+        "minimumContentConfidenceScore": 0.8773043815810303,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 238,
+      "bottomRightX": 711,
+      "bottomRightY": 304,
+      "content": "The leaves of tulasi, of bilba, and of āmalaka are his favourite among the leaves. O best of the kings! these causes satisfaction to Viṣṇu. 184",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903275875254425,
+        "minimumContentConfidenceScore": 0.8926421351527337,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 313,
+      "bottomRightX": 638,
+      "bottomRightY": 341,
+      "content": "सर्वाणि परकीयाणि यानि तानि च वर्जयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9884601419348288,
+        "minimumContentConfidenceScore": 0.9331146357281938,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 341,
+      "bottomRightX": 676,
+      "bottomRightY": 368,
+      "content": "एवं यः पूजयेद् विष्णुं सततं नरसत्तमः ॥१८५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9814223096195854,
+        "minimumContentConfidenceScore": 0.9057823911669198,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 368,
+      "bottomRightX": 638,
+      "bottomRightY": 394,
+      "content": "कुलकोटि समुदधृत्य स स्वयं स्याज्जनादेनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.925825286966576,
+        "minimumContentConfidenceScore": 0.7982482649933508,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 394,
+      "bottomRightX": 675,
+      "bottomRightY": 421,
+      "content": "इदं ते कथितं भूप वासुदेवस्य मन्त्रकम् ॥१८६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9356744433843837,
+        "minimumContentConfidenceScore": 0.5871735668812406,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 422,
+      "bottomRightX": 711,
+      "bottomRightY": 510,
+      "content": "All the items which belong to others should be avoided. If the best of men worship Viṣṇu thus he himself becomes Janārdana, and raises crores of his dynasty. O king! thus the mantra of Vāsudeva is stated to you. 185-186",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999310618809921,
+        "minimumContentConfidenceScore": 0.9779989679053163,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 510,
+      "bottomRightX": 638,
+      "bottomRightY": 534,
+      "content": "पीठस्य कामरूपस्य सहस्रेपान्निर्णयं तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9743526440226941,
+        "minimumContentConfidenceScore": 0.8862545731013689,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 539,
+      "bottomRightX": 675,
+      "bottomRightY": 566,
+      "content": "इति सर्वं कामरूपपीठं शम्भुरदशयत् ॥१८७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9493858975426649,
+        "minimumContentConfidenceScore": 0.8621340366555525,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 566,
+      "bottomRightX": 711,
+      "bottomRightY": 628,
+      "content": "Thus the location of the sacred places in Kāmrūpa-pīṣa are stated in brief. Śambhu had shown, as stated, the entire Kāmrūpa pīṣa to his two sons. 187",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.976645408312618,
+        "minimumContentConfidenceScore": 0.8135531974738479,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 629,
+      "bottomRightX": 647,
+      "bottomRightY": 656,
+      "content": "पुत्राभ्यां स पुनस्ताभ्यां कैलासं प्रययौ गिरिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9830753290979686,
+        "minimumContentConfidenceScore": 0.9145611339723502,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 656,
+      "bottomRightX": 675,
+      "bottomRightY": 680,
+      "content": "तत्र गत्वा यथायोगं निधाय तनयौ स्वको ॥१८८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9668496813564776,
+        "minimumContentConfidenceScore": 0.8724836774497253,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 680,
+      "bottomRightX": 640,
+      "bottomRightY": 706,
+      "content": "विमुक्तशापास्ते जाताः शम्भुगिरिसुता तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.960968546375472,
+        "minimumContentConfidenceScore": 0.8469571557480922,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 706,
+      "bottomRightX": 675,
+      "bottomRightY": 732,
+      "content": "वेतालो भैरवश्चेति नृपसत्तम निर्जराः ॥१८९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9749148908803271,
+        "minimumContentConfidenceScore": 0.928502322008584,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 394,
+      "topLeftY": 732,
+      "bottomRightX": 711,
+      "bottomRightY": 864,
+      "content": "Then Śambhu being accompanied by his two sons proceeded to the mountain Kailāśa. O best king! having reached that place he put his two sons in suitable position. Vetāla and Bhairava, the two sons of Śambhu and also the daughter of the mountain (Pārvatī) became free from the effect of the curse, and resembled gods. 188-189",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981562711686263,
+        "minimumContentConfidenceScore": 0.9615125954105997,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 865,
+      "bottomRightX": 638,
+      "bottomRightY": 890,
+      "content": "इदं यो महदाख्यानं शृणोत्येकाग्रमानसः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9568781976773225,
+        "minimumContentConfidenceScore": 0.8761011849520415,
+        "blockTypeConfidenceScore": 0.9999854566779314
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 890,
+      "bottomRightX": 675,
+      "bottomRightY": 917,
+      "content": "शापभीतिं तस्यास्ति व्याधयस्तस्य नाधयः ॥१९०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9170196751097859,
+        "minimumContentConfidenceScore": 0.72807146792199,
+        "blockTypeConfidenceScore": 0.9999933243243502
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "index": 10,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9579906358544373,
+    "minimumPageConfidenceScore": 0.18494365158923032
+  },
+  "blocks": [
+    {
+      "topLeftX": 46,
+      "topLeftY": 40,
+      "bottomRightX": 77,
+      "bottomRightY": 58,
+      "content": "374",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999871255623688,
+        "minimumContentConfidenceScore": 0.9999871255623688,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 625,
+      "topLeftY": 39,
+      "bottomRightX": 722,
+      "bottomRightY": 64,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981558384823295,
+        "minimumContentConfidenceScore": 0.9981558384823295,
+        "blockTypeConfidenceScore": 0.999985420123213
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 87,
+      "bottomRightX": 349,
+      "bottomRightY": 114,
+      "content": "सेवितुं च सुतो नित्यं शरणं व्रजतं शिवाम् ॥२१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9092445254680759,
+        "minimumContentConfidenceScore": 0.746582533428617,
+        "blockTypeConfidenceScore": 0.9997935721382175
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 115,
+      "bottomRightX": 307,
+      "bottomRightY": 139,
+      "content": "अचिराद् येन भावेन प्रीति देवी गमिष्यति।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.959930199273625,
+        "minimumContentConfidenceScore": 0.8520459355835457,
+        "blockTypeConfidenceScore": 0.9999886752461923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 141,
+      "bottomRightX": 349,
+      "bottomRightY": 164,
+      "content": "अत्र वा तत्र वा गत्वा तेन भावेन चाय्यताम् ॥२१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9609167798126693,
+        "minimumContentConfidenceScore": 0.7234445045534169,
+        "blockTypeConfidenceScore": 0.9999576824925632
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 165,
+      "bottomRightX": 379,
+      "bottomRightY": 255,
+      "content": "With a view to serve always Śiva you should take refuge on her. By whatever mood she becomes pleased with you, without delay, you must worship her in that mood here or going to some other place. 213b-14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959244885381938,
+        "minimumContentConfidenceScore": 0.8665928134043414,
+        "blockTypeConfidenceScore": 0.9999446899472569
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 124,
+      "topLeftY": 256,
+      "bottomRightX": 323,
+      "bottomRightY": 280,
+      "content": "इति श्रीकालिकापुराणे वेतालभैरवोत्पत्तिकपने",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9410493454965595,
+        "minimumContentConfidenceScore": 0.8723540091480484,
+        "blockTypeConfidenceScore": 0.9980394015129582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 283,
+      "bottomRightX": 283,
+      "bottomRightY": 304,
+      "content": "एकपञ्चाशोऽध्यायः ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9688809342158836,
+        "minimumContentConfidenceScore": 0.9611980454896497,
+        "blockTypeConfidenceScore": 0.9994837328139163
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 307,
+      "bottomRightX": 341,
+      "bottomRightY": 369,
+      "content": "Here ends the fifty-first chapter of the holy Kālikāpurāṇa, called the emergence of Vetāla and Bhairava.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991948157398769,
+        "minimumContentConfidenceScore": 0.9881420142166935,
+        "blockTypeConfidenceScore": 0.9998824734521726
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 873,
+      "bottomRightX": 181,
+      "bottomRightY": 894,
+      "content": "1. तस्यास्तां शरणं व्रजम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9093401059665384,
+        "minimumContentConfidenceScore": 0.812836358457903,
+        "blockTypeConfidenceScore": 0.7561598966829067
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 246,
+      "topLeftY": 873,
+      "bottomRightX": 334,
+      "bottomRightY": 893,
+      "content": "2. यत्र वा तत्र M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.985665416085834,
+        "minimumContentConfidenceScore": 0.9363522183126695,
+        "blockTypeConfidenceScore": 0.9997616382534651
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 900,
+      "bottomRightX": 175,
+      "bottomRightY": 920,
+      "content": "3. त्रिपञ्चाशोऽध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9789202449946856,
+        "minimumContentConfidenceScore": 0.9394099368872596,
+        "blockTypeConfidenceScore": 0.9996264184963017
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 525,
+      "topLeftY": 89,
+      "bottomRightX": 616,
+      "bottomRightY": 113,
+      "content": "# द्विपञ्चाशोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9330319695501199,
+        "minimumContentConfidenceScore": 0.8670356440022565,
+        "blockTypeConfidenceScore": 0.704199415206811
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 507,
+      "topLeftY": 122,
+      "bottomRightX": 639,
+      "bottomRightY": 141,
+      "content": "# CHAPTER FIFTY-TWO",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9875128214554613,
+        "minimumContentConfidenceScore": 0.9626730730490257,
+        "blockTypeConfidenceScore": 0.9706255476543529
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 512,
+      "topLeftY": 144,
+      "bottomRightX": 636,
+      "bottomRightY": 166,
+      "content": "(Worship of Mahāmāyā)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973022028932479,
+        "minimumContentConfidenceScore": 0.9921607031445303,
+        "blockTypeConfidenceScore": 0.8304157953591622
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 538,
+      "topLeftY": 179,
+      "bottomRightX": 601,
+      "bottomRightY": 201,
+      "content": "और्व्यं उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.863452157756823,
+        "minimumContentConfidenceScore": 0.7269698763272876,
+        "blockTypeConfidenceScore": 0.5617019569387959
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 203,
+      "bottomRightX": 656,
+      "bottomRightY": 233,
+      "content": "एवं वदति भूतेशे तदा वेतालभैरवौ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9882911232393754,
+        "minimumContentConfidenceScore": 0.9536548939102673,
+        "blockTypeConfidenceScore": 0.9999774699527387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 233,
+      "bottomRightX": 696,
+      "bottomRightY": 261,
+      "content": "प्राह्लुर्व्यामकेशं तौ हर्षोत्कुल्लविलोचनौ ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8647907336739132,
+        "minimumContentConfidenceScore": 0.6725321647631213,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 263,
+      "bottomRightX": 477,
+      "bottomRightY": 281,
+      "content": "Aurva said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9321413789370445,
+        "minimumContentConfidenceScore": 0.7981119921029488,
+        "blockTypeConfidenceScore": 0.9810271310081441
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 281,
+      "bottomRightX": 724,
+      "bottomRightY": 354,
+      "content": "The lord of the creatures (Śiva) having thus spoken Vetāla and Bhairava, their eyes blossomed in joy, said to Vyomakeśa (Śiva). 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993859095574066,
+        "minimumContentConfidenceScore": 0.8772232155270873,
+        "blockTypeConfidenceScore": 0.9999901057270286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 528,
+      "topLeftY": 353,
+      "bottomRightX": 617,
+      "bottomRightY": 380,
+      "content": "वेतालभैरवावृचतुः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8951476035142153,
+        "minimumContentConfidenceScore": 0.8951476035142153,
+        "blockTypeConfidenceScore": 0.9737185850680097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 382,
+      "bottomRightX": 672,
+      "bottomRightY": 409,
+      "content": "पार्वत्या न हि जानीवो ध्यानं मन्त्रं विधिं तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9132976723657031,
+        "minimumContentConfidenceScore": 0.5851960797512236,
+        "blockTypeConfidenceScore": 0.9999759203026506
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 410,
+      "bottomRightX": 699,
+      "bottomRightY": 437,
+      "content": "कथमाराधयिष्यावो भगवन् सम्यगुञ्च्यताम् ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9645791233862028,
+        "minimumContentConfidenceScore": 0.8863671389715805,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 439,
+      "bottomRightX": 552,
+      "bottomRightY": 459,
+      "content": "Vetāla and Bhairava said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994953369161876,
+        "minimumContentConfidenceScore": 0.9980175534691805,
+        "blockTypeConfidenceScore": 0.9999668609159512
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 460,
+      "bottomRightX": 726,
+      "bottomRightY": 528,
+      "content": "We do not know the meditation, the mantras as well as the rites, of Pārvatī; how could we worship her? O lord! please instruct us duly (on it). 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946985591284834,
+        "minimumContentConfidenceScore": 0.914670332805359,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 538,
+      "topLeftY": 529,
+      "bottomRightX": 613,
+      "bottomRightY": 554,
+      "content": "श्रीभगवानुवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939789083494415,
+        "minimumContentConfidenceScore": 0.9939789083494415,
+        "blockTypeConfidenceScore": 0.9984113223092671
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 555,
+      "bottomRightX": 662,
+      "bottomRightY": 584,
+      "content": "महामायाविधिं मन्त्रं कल्पं च भवतोः सुतो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.96364775408443,
+        "minimumContentConfidenceScore": 0.898345512734699,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 584,
+      "bottomRightX": 701,
+      "bottomRightY": 610,
+      "content": "उपदेश्यामि तत्त्वेन येन भविष्यति ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8345254449993773,
+        "minimumContentConfidenceScore": 0.26884480536641514,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 613,
+      "bottomRightX": 516,
+      "bottomRightY": 633,
+      "content": "Śrī Bhagavān said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957263315658447,
+        "minimumContentConfidenceScore": 0.9854060024213603,
+        "blockTypeConfidenceScore": 0.9998545858196574
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 634,
+      "bottomRightX": 728,
+      "bottomRightY": 703,
+      "content": "O my sons! I shall give you instruction in Mahāmāyā's rites, mantra and rituals in their true forms, (by practising which) everything could be achieved. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996103466636198,
+        "minimumContentConfidenceScore": 0.9964655408559729,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 543,
+      "topLeftY": 705,
+      "bottomRightX": 606,
+      "bottomRightY": 726,
+      "content": "और्व्यं उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996879618849914,
+        "minimumContentConfidenceScore": 0.9994100164635485,
+        "blockTypeConfidenceScore": 0.9987858986821007
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 729,
+      "bottomRightX": 676,
+      "bottomRightY": 758,
+      "content": "इत्युक्त्वा स महामायाध्यानं मन्त्रं विधिं तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9819214579745381,
+        "minimumContentConfidenceScore": 0.9211691513322156,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 758,
+      "bottomRightX": 703,
+      "bottomRightY": 784,
+      "content": "कथयामास गिरिशस्तयोः सम्यक् नृपोत्तम ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9774280181382891,
+        "minimumContentConfidenceScore": 0.9176339453869677,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 786,
+      "bottomRightX": 483,
+      "bottomRightY": 805,
+      "content": "Aurva said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988842039163425,
+        "minimumContentConfidenceScore": 0.9967221528557562,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 807,
+      "bottomRightX": 731,
+      "bottomRightY": 878,
+      "content": "O superior most of kings! Giriśa having said thus explained to them the meditation mantra and rites of Mahāmāyā in their entity. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988825616722122,
+        "minimumContentConfidenceScore": 0.9769407193403972,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 879,
+      "bottomRightX": 665,
+      "bottomRightY": 905,
+      "content": "यदष्टादशभिः पश्चात्पटलैश्च स भैरवः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9558277060322313,
+        "minimumContentConfidenceScore": 0.9157644778772907,
+        "blockTypeConfidenceScore": 0.9991333849004658
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 905,
+      "bottomRightX": 706,
+      "bottomRightY": 932,
+      "content": "स निर्णयविधिं कल्पं निवबन्ध शिवामृते ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9156187895698288,
+        "minimumContentConfidenceScore": 0.651924673246761,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    }
+  ]
+}

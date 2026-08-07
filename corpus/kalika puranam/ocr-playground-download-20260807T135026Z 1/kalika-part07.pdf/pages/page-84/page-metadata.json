@@ -1,0 +1,574 @@
+{
+  "index": 83,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 743
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9493942103366102,
+    "minimumPageConfidenceScore": 0.0859958975675614
+  },
+  "blocks": [
+    {
+      "topLeftX": 15,
+      "topLeftY": 50,
+      "bottomRightX": 48,
+      "bottomRightY": 69,
+      "content": "538",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991573050176319,
+        "minimumContentConfidenceScore": 0.9991573050176319,
+        "blockTypeConfidenceScore": 0.9999997799213883
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 604,
+      "topLeftY": 45,
+      "bottomRightX": 704,
+      "bottomRightY": 69,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954239147838804,
+        "minimumContentConfidenceScore": 0.9954239147838804,
+        "blockTypeConfidenceScore": 0.9999743068584861
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 100,
+      "bottomRightX": 308,
+      "bottomRightY": 127,
+      "content": "माधान् मुद्गान् मत्तुरांश्च-तिलान् भञ्जास्तथैव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.778706133676033,
+        "minimumContentConfidenceScore": 0.6113608768273523,
+        "blockTypeConfidenceScore": 0.9993225160537077
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 127,
+      "bottomRightX": 322,
+      "bottomRightY": 154,
+      "content": "यवादोन्मथ सर्वाणि यथायोग्यं निवेदयेत् ॥२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8978434731494046,
+        "minimumContentConfidenceScore": 0.6425483360372454,
+        "blockTypeConfidenceScore": 0.9997152900864609
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 152,
+      "bottomRightX": 353,
+      "bottomRightY": 236,
+      "content": "An adept should offer to the goddess pulses, mudga (fine variety of pulse), masura (a kind of pulse) sesames, bhahga (?) barley and others as are considered fit for offering. 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.976216909778699,
+        "minimumContentConfidenceScore": 0.7512038780948317,
+        "blockTypeConfidenceScore": 0.9999778275635193
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 239,
+      "bottomRightX": 289,
+      "bottomRightY": 264,
+      "content": "यथा यथा भवेद्भुज्यं यथा द्रव्यं तथा तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9415690976084596,
+        "minimumContentConfidenceScore": 0.6353310117735828,
+        "blockTypeConfidenceScore": 0.9995478053169665
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 265,
+      "bottomRightX": 316,
+      "bottomRightY": 290,
+      "content": "संस्कृत्य वेशवारार्धमङ्गोदव्ये निवेदयेत् ॥२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8474973301819232,
+        "minimumContentConfidenceScore": 0.4068627697002225,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 290,
+      "bottomRightX": 353,
+      "bottomRightY": 352,
+      "content": "The items which ever is considered fit for eating should be offered to the great goddess after such items were purified with veśa (?) and vāra (?). 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9810098015353617,
+        "minimumContentConfidenceScore": 0.5000766426409249,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 354,
+      "bottomRightX": 289,
+      "bottomRightY": 381,
+      "content": "महावोरो मुनिर्वापि ब्राह्मणश्चेतरोऽयं वा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9448335502171424,
+        "minimumContentConfidenceScore": 0.8763941614974226,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 382,
+      "bottomRightX": 337,
+      "bottomRightY": 408,
+      "content": "यद् यद् भक्ष्यं स्वमयं तु प्रकल्प्यं स्याद् यथा यथा ॥२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9417721200379858,
+        "minimumContentConfidenceScore": 0.6982904614858277,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 408,
+      "bottomRightX": 290,
+      "bottomRightY": 435,
+      "content": "तथा तथा महादेव्ये भक्तियुक्तो निवेदयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818366320862917,
+        "minimumContentConfidenceScore": 0.902433262632184,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 435,
+      "bottomRightX": 318,
+      "bottomRightY": 461,
+      "content": "संस्कार्याभ्यश्च संस्कृत्य यथा संस्कारकं भवेत् ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9323686540036823,
+        "minimumContentConfidenceScore": 0.6410053138802118,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 461,
+      "bottomRightX": 297,
+      "bottomRightY": 486,
+      "content": "संस्कार्यश्च यथा तस्यास्तततद् दद्यात्तथा तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742177551936481,
+        "minimumContentConfidenceScore": 0.9173182385436012,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 487,
+      "bottomRightX": 354,
+      "bottomRightY": 612,
+      "content": "An adept of high order, a sage, a brāhmaṇa or common people should offer such eatables to the great goddess with devotion whatever item might be prepared for him. The items which are to be refined, should be refined in such way as they deserve, so that they become purified, and then these should be offered to the great goddess. 25-27a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995602222046112,
+        "minimumContentConfidenceScore": 0.9800720056623908,
+        "blockTypeConfidenceScore": 0.9999849798550975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 613,
+      "bottomRightX": 315,
+      "bottomRightY": 639,
+      "content": "यत्पूतिगन्धसंयुक्तं दग्धं भोग्यविवर्जितम् ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9023241677085814,
+        "minimumContentConfidenceScore": 0.7450384810011156,
+        "blockTypeConfidenceScore": 0.999952080163394
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 639,
+      "bottomRightX": 289,
+      "bottomRightY": 665,
+      "content": "तदुक्तमपि नो दद्यान्महादेव्ये रुदाचन ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9504650909693506,
+        "minimumContentConfidenceScore": 0.8849424121505299,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 666,
+      "bottomRightX": 315,
+      "bottomRightY": 692,
+      "content": "ताम्बूलं गन्धसंयुक्तं कपूराद्यधिवासितम् ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9472028674965122,
+        "minimumContentConfidenceScore": 0.8202832157030413,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 692,
+      "bottomRightX": 288,
+      "bottomRightY": 721,
+      "content": "सञ्चूर्णजलज्ञानां च संस्कृतं विनिवेदयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9248731971839831,
+        "minimumContentConfidenceScore": 0.7107052678665448,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 721,
+      "bottomRightX": 352,
+      "bottomRightY": 788,
+      "content": "Scented betel nut mixed with camphor etc. and provided with the powder obtained by burning bivalves (oysters) should be offered to the goddess after these were purified. 28b-29a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997670670677797,
+        "minimumContentConfidenceScore": 0.9966892333128866,
+        "blockTypeConfidenceScore": 0.9999904633477849
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 788,
+      "bottomRightX": 316,
+      "bottomRightY": 817,
+      "content": "बलिदानेषु विहिता य एव मृगपक्षिणः ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9588072117939488,
+        "minimumContentConfidenceScore": 0.9096990172322776,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 816,
+      "bottomRightX": 289,
+      "bottomRightY": 843,
+      "content": "तेषां मांसानि मत्स्यानां मांसानि च निवेदयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9844817524188948,
+        "minimumContentConfidenceScore": 0.9390260073646612,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 843,
+      "bottomRightX": 354,
+      "bottomRightY": 907,
+      "content": "The meat of those animals, birds, and also that of fish, which are recommended for sacrifice should be offered to the goddess. 29b-30a.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998725074852363,
+        "minimumContentConfidenceScore": 0.9992037204464812,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 921,
+      "bottomRightX": 150,
+      "bottomRightY": 946,
+      "content": "1. भोग्यवहिः कृतम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9775545671583634,
+        "minimumContentConfidenceScore": 0.9306951851504415,
+        "blockTypeConfidenceScore": 0.76840639467264
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 84,
+      "bottomRightX": 656,
+      "bottomRightY": 113,
+      "content": "खद्गवार्ध्राणसच्छागमांसमिश्रीकृतैः कृतम् ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9097749033147998,
+        "minimumContentConfidenceScore": 0.7316287388262106,
+        "blockTypeConfidenceScore": 0.9990009524215981
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 113,
+      "bottomRightX": 628,
+      "bottomRightY": 137,
+      "content": "व्यञ्जनं स्वादुगन्धाढचं पासितं सुमनोहरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9472834707957107,
+        "minimumContentConfidenceScore": 0.7950643634188954,
+        "blockTypeConfidenceScore": 0.9999905825550351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 137,
+      "bottomRightX": 657,
+      "bottomRightY": 166,
+      "content": "सकृद् दत्त्वा महादेव्ये सार्वभौमो नृपो भवेत् ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9631803689060481,
+        "minimumContentConfidenceScore": 0.8892675482168727,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 385,
+      "topLeftY": 163,
+      "bottomRightX": 695,
+      "bottomRightY": 255,
+      "content": "If an adept offers a curry prepared with the meat of rhinoceros, vārdhriṇasa, and goat, provided with scent, sweet smelling and appealing to the mind, to the great goddess even for once, he becomes a sovereign king on the earth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967005000807413,
+        "minimumContentConfidenceScore": 0.9208901633759071,
+        "blockTypeConfidenceScore": 0.9996360673386965
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 660,
+      "topLeftY": 251,
+      "bottomRightX": 694,
+      "bottomRightY": 270,
+      "content": "30b-31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999984443477732,
+        "minimumContentConfidenceScore": 0.999984443477732,
+        "blockTypeConfidenceScore": 0.6886621981160359
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 270,
+      "bottomRightX": 633,
+      "bottomRightY": 298,
+      "content": "मूलकैरेणमसिन लोहपात्रे सुसंस्कृतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9573149677335243,
+        "minimumContentConfidenceScore": 0.8986573575627069,
+        "blockTypeConfidenceScore": 0.9998924847781113
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 296,
+      "bottomRightX": 660,
+      "bottomRightY": 324,
+      "content": "व्यञ्जनं मन्थिनं दत्त्वा देवीलोकमवाप्नुयात् ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8947870060034067,
+        "minimumContentConfidenceScore": 0.4951642007169851,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 389,
+      "topLeftY": 324,
+      "bottomRightX": 697,
+      "bottomRightY": 393,
+      "content": "If an adept cooks the meat of deer with mūlaka (radish) in a vessel of iron and offers to the goddess he goes to the abode of the goddess. 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990837588525139,
+        "minimumContentConfidenceScore": 0.9875195321926178,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 393,
+      "bottomRightX": 642,
+      "bottomRightY": 419,
+      "content": "खर्जुरं पिण्डखर्जुरं यवचूर्णं च साज्यकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9404121062013066,
+        "minimumContentConfidenceScore": 0.7662065626267834,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 418,
+      "bottomRightX": 665,
+      "bottomRightY": 445,
+      "content": "वैष्णव्ये विनिवेद्यैव राजसूयफलं लभेत् ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9735992613686582,
+        "minimumContentConfidenceScore": 0.8952134803789125,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 443,
+      "bottomRightX": 702,
+      "bottomRightY": 556,
+      "content": "By offering kharjūra (date), pīṇḍakharjūra (a kind of date), the barley powder mixed with ghee to the goddess Vaiṣṇavī, an adept obtains the merit of performing rājayāya yajña (a sacrifice which involves the grinding soma creeper: rājā soma). 33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9801766108727427,
+        "minimumContentConfidenceScore": 0.6554151396821047,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 549,
+      "bottomRightX": 639,
+      "bottomRightY": 580,
+      "content": "कुशदान्नप्रदानेन सौभाग्यमतुलं भवेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9520117325140132,
+        "minimumContentConfidenceScore": 0.8203262698001169,
+        "blockTypeConfidenceScore": 0.999979138810205
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 577,
+      "bottomRightX": 667,
+      "bottomRightY": 607,
+      "content": "दत्त्वेव नारिकेलाम्बु वह्निष्टोमफलं लभेत् ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9264159953251431,
+        "minimumContentConfidenceScore": 0.8081060758505628,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 601,
+      "bottomRightX": 706,
+      "bottomRightY": 677,
+      "content": "If an adept offers kṛśarānna to the goddess he becomes extremely lucky; by offering cocoanut water one may earn the merit of performing vahniṣṭoma (a particular sacrifice). 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9775253824591209,
+        "minimumContentConfidenceScore": 0.7744134783609035,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 671,
+      "bottomRightX": 646,
+      "bottomRightY": 698,
+      "content": "जाम्बवं लवली-धात्री-श्रीफलानि निवेद्य च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9503563950047298,
+        "minimumContentConfidenceScore": 0.8856506831434034,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 695,
+      "bottomRightX": 673,
+      "bottomRightY": 728,
+      "content": "वह्निष्टोमफलं लब्ध्वा देवीलोकमवाप्नुयात् ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9876851534544131,
+        "minimumContentConfidenceScore": 0.9520933917442324,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 721,
+      "bottomRightX": 710,
+      "bottomRightY": 822,
+      "content": "If an adept offers fruits like jambu (rose apple), dhātri lavali śrīphala (a kind of bilva) he earns the merit of performing vahniṣṭoma and there after resides in the abode of the goddess. 35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.979841874031853,
+        "minimumContentConfidenceScore": 0.705862888082965,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 815,
+      "bottomRightX": 646,
+      "bottomRightY": 845,
+      "content": "द्राक्षां सितासमायुक्तां नागरञ्जकसंयुताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9568094656661603,
+        "minimumContentConfidenceScore": 0.9001551929103639,
+        "blockTypeConfidenceScore": 0.9999675761227764
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 840,
+      "bottomRightX": 679,
+      "bottomRightY": 872,
+      "content": "विनिवेद्य महादेव्ये लक्ष्मीवान् रूपवान् भवेत् ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9886465910788131,
+        "minimumContentConfidenceScore": 0.9503556023539559,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 859,
+      "bottomRightX": 714,
+      "bottomRightY": 946,
+      "content": "By offering drākṣā provided with sugar nāgaraṅga (plum) to the great goddess an adept becomes handsome and prosperous. 36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930204872098415,
+        "minimumContentConfidenceScore": 0.921832497569842,
+        "blockTypeConfidenceScore": 0.9999785427891018
+      },
+      "type": "text"
+    }
+  ]
+}

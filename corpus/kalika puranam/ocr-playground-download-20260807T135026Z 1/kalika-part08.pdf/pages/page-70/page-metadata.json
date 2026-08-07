@@ -1,0 +1,535 @@
+{
+  "index": 69,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9643617400441226,
+    "minimumPageConfidenceScore": 0.12965769605455243
+  },
+  "blocks": [
+    {
+      "topLeftX": 46,
+      "topLeftY": 31,
+      "bottomRightX": 78,
+      "bottomRightY": 50,
+      "content": "614",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999718673999347,
+        "minimumContentConfidenceScore": 0.9999718673999347,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 628,
+      "topLeftY": 34,
+      "bottomRightX": 728,
+      "bottomRightY": 58,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937549404994969,
+        "minimumContentConfidenceScore": 0.9937549404994969,
+        "blockTypeConfidenceScore": 0.9999900415963954
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 73,
+      "bottomRightX": 383,
+      "bottomRightY": 188,
+      "content": "He enjoys all the best things of enjoyment in this world. In the midst of these there is Bhairava, born out of sexual enjoyment by Bharga in the valley of the big mountain Durjaya. This is the highly terrible middle part of Śiva in his Śarabha form. 156-157",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965615118632057,
+        "minimumContentConfidenceScore": 0.9056810397459018,
+        "blockTypeConfidenceScore": 0.9999847414437658
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 194,
+      "bottomRightX": 317,
+      "bottomRightY": 220,
+      "content": "स एव भैरवाज्योऽयं पञ्चवक्त्रस्य मन्त्रकंः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8941604281332118,
+        "minimumContentConfidenceScore": 0.6811731929688232,
+        "blockTypeConfidenceScore": 0.9988880614132188
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 221,
+      "bottomRightX": 359,
+      "bottomRightY": 246,
+      "content": "सम्पूज्य तत्र मतिमान् स याति शिवलोक्ताम् ॥१५८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9593220933896042,
+        "minimumContentConfidenceScore": 0.7788684524979027,
+        "blockTypeConfidenceScore": 0.9998692445151326
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 250,
+      "bottomRightX": 384,
+      "bottomRightY": 340,
+      "content": "This image is known as Bhairava. He should be worshipped with the *montras* belonging to five-faced Śiva. The wise adept by worshipping Śiva goes to the abode of Śiva. 158",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9904824150421437,
+        "minimumContentConfidenceScore": 0.7157733050055789,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 347,
+      "bottomRightX": 317,
+      "bottomRightY": 372,
+      "content": "कामेश्वरस्य या पूजा कथिता नोलनिर्णये।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.946169230231838,
+        "minimumContentConfidenceScore": 0.8473390189161554,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 372,
+      "bottomRightX": 353,
+      "bottomRightY": 401,
+      "content": "सम्पूज्य पर्वतश्रेष्ठे दुर्जये चाचलोत्तमे ॥१५९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9726887599914942,
+        "minimumContentConfidenceScore": 0.9106938178445296,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 405,
+      "bottomRightX": 384,
+      "bottomRightY": 473,
+      "content": "Bhairava on the slope of Durjaya mountain should be worshipped following the procedure of worship of Kāmeśwara, stated in the *Nilanirṣaya*. 159",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957609503848839,
+        "minimumContentConfidenceScore": 0.9204386152370185,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 477,
+      "bottomRightX": 318,
+      "bottomRightY": 506,
+      "content": "तत्र¹ भैरवगङ्गास्ति सरो वै भैरवाह्वयम्²।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.879802695975022,
+        "minimumContentConfidenceScore": 0.7293277559469906,
+        "blockTypeConfidenceScore": 0.9999605432821229
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 506,
+      "bottomRightX": 364,
+      "bottomRightY": 530,
+      "content": "तयोः स्नात्वा नरो याति शिवलोकं सनातनम्³ ॥१६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9924889004069251,
+        "minimumContentConfidenceScore": 0.9786661072562811,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 532,
+      "bottomRightX": 383,
+      "bottomRightY": 620,
+      "content": "There is the river Bhairava-gaṅgā and also a lake, called Bhairava-sarovara. If a person takes his bath in the water of this river and this in the water of the lake, goes to the eternal abode of Śiva. 160",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992137167117434,
+        "minimumContentConfidenceScore": 0.9740901418451259,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 630,
+      "bottomRightX": 317,
+      "bottomRightY": 658,
+      "content": "दुर्जयाव्यस्य पूर्वस्यां पुरं नाम वरासनम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9699648632739525,
+        "minimumContentConfidenceScore": 0.8982647548587553,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 658,
+      "bottomRightX": 351,
+      "bottomRightY": 683,
+      "content": "तद्दक्षिणे महाशूलः क्षोभको नाम नामतः ॥१६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8791508313334937,
+        "minimumContentConfidenceScore": 0.6674089385340445,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 685,
+      "bottomRightX": 383,
+      "bottomRightY": 751,
+      "content": "In the east of the mountain, called Durjaya there is a city named Varāsana. Towards the south of this there is a hillock named Kṣobhaka. 161",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996253217234767,
+        "minimumContentConfidenceScore": 0.9946035887998567,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 756,
+      "bottomRightX": 320,
+      "bottomRightY": 782,
+      "content": "तस्मिन् गिरो शिलापृष्ठे रक्तदेवो व्यवस्थिता।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9148458249722259,
+        "minimumContentConfidenceScore": 0.7265140342822485,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 782,
+      "bottomRightX": 351,
+      "bottomRightY": 809,
+      "content": "पञ्चपुष्करिणी नाम्ना पञ्चयोनिस्वरूपिणी ॥१६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9832248951419077,
+        "minimumContentConfidenceScore": 0.969784816853821,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 811,
+      "bottomRightX": 384,
+      "bottomRightY": 882,
+      "content": "On this hillock on a flat slab of stone there is the red-complexioned goddess in the form of five *yonis*, called Pañcapuṣkariṇī. 162",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9926407396857727,
+        "minimumContentConfidenceScore": 0.8469873262989501,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 902,
+      "bottomRightX": 332,
+      "bottomRightY": 928,
+      "content": "1. तत्रैवाकाशगंगास्ति। 2. स्थावरा\"M. 3. अमर्त्यताम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9447020716536795,
+        "minimumContentConfidenceScore": 0.7933301144745776,
+        "blockTypeConfidenceScore": 0.5153431328777759
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 79,
+      "bottomRightX": 666,
+      "bottomRightY": 107,
+      "content": "¹पञ्चभिर्दुर्गायोनिभिः पूजयेत् पंचवक्त्रकम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9372695396632927,
+        "minimumContentConfidenceScore": 0.8947614614667206,
+        "blockTypeConfidenceScore": 0.9961132075822202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 107,
+      "bottomRightX": 700,
+      "bottomRightY": 134,
+      "content": "स्थिता रमयितुं तत्र नित्यमेव हिमाद्रिजा ॥१६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9429566288188226,
+        "minimumContentConfidenceScore": 0.844370137122526,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 135,
+      "bottomRightX": 731,
+      "bottomRightY": 222,
+      "content": "With a view to having sexual intercourse with five faced Śiva at a time with five *yonis*, the daughter of Himālaya remains always there. Five faced Śiva should be worshipped with five *durgāyonis*. 163",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964163991007818,
+        "minimumContentConfidenceScore": 0.9309154616524355,
+        "blockTypeConfidenceScore": 0.9999821189265068
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 223,
+      "bottomRightX": 668,
+      "bottomRightY": 250,
+      "content": "तच्छेलपूर्वभागे तु कान्ता नाम महानदी।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9670043244837088,
+        "minimumContentConfidenceScore": 0.8936576242810405,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 250,
+      "bottomRightX": 703,
+      "bottomRightY": 272,
+      "content": "दक्षिणं सागरं याति प्रथमं चोत्तरस्रवा ॥१६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9857580215610361,
+        "minimumContentConfidenceScore": 0.9263028895722749,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 274,
+      "bottomRightX": 733,
+      "bottomRightY": 342,
+      "content": "Towards the east of this hill a big river, named Kāntā, flows to the south Sea (the Brahmaputra) after traversing a north ward course first. 164",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966328407639897,
+        "minimumContentConfidenceScore": 0.9564560164845648,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 343,
+      "bottomRightX": 670,
+      "bottomRightY": 370,
+      "content": "दिव्यं कुण्डं महाकुण्डं ²तच्छेलोपत्यकाक्षितो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9415354940818671,
+        "minimumContentConfidenceScore": 0.87355665068798,
+        "blockTypeConfidenceScore": 0.9999870063564401
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 370,
+      "bottomRightX": 705,
+      "bottomRightY": 396,
+      "content": "संस्थितं तत्र स्नात्वा तु तां देवीं परिपूजयेत् ॥१६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9888081455850275,
+        "minimumContentConfidenceScore": 0.9212822715599109,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 396,
+      "bottomRightX": 735,
+      "bottomRightY": 461,
+      "content": "There is a big lake, called Divyakunda on the slope of this hill; one should worship the goddess (pañcapuṣkariṇī) after one had taken one's bath in the lake. 165",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988608670195533,
+        "minimumContentConfidenceScore": 0.9876895299555075,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 462,
+      "bottomRightX": 678,
+      "bottomRightY": 491,
+      "content": "दिव्यकुण्डे नरः स्नात्वा पञ्चपुष्करणीं शिवाम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9896880142303559,
+        "minimumContentConfidenceScore": 0.9651373593016016,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 491,
+      "bottomRightX": 707,
+      "bottomRightY": 516,
+      "content": "यः पूजयेन्महाभागः स योनो न हि जायते ॥१६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9203676375064533,
+        "minimumContentConfidenceScore": 0.6687692547341271,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 516,
+      "bottomRightX": 736,
+      "bottomRightY": 581,
+      "content": "If a man takes a bath in the water of Divakunda and then worships the goddess Pañcapuṣkariṇī he never borns from his mother's womb. 166",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961472732202971,
+        "minimumContentConfidenceScore": 0.9330668924317862,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 581,
+      "bottomRightX": 674,
+      "bottomRightY": 609,
+      "content": "पञ्चयोन्यः पुष्करिणीः पंचैव परिसंस्थिताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9535122760686721,
+        "minimumContentConfidenceScore": 0.8683197469614335,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 610,
+      "bottomRightX": 708,
+      "bottomRightY": 635,
+      "content": "यतस्ततः पञ्चरूपा पञ्चपुष्करिणी मता ॥१६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969161560252342,
+        "minimumContentConfidenceScore": 0.9906595615892596,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 636,
+      "bottomRightX": 737,
+      "bottomRightY": 681,
+      "content": "Because the five *yonis* are, infact the five tanks, in five different forms, the goddess is called pañca-puṣkariṇī. 167",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978312772498121,
+        "minimumContentConfidenceScore": 0.9678411660224204,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 682,
+      "bottomRightX": 675,
+      "bottomRightY": 709,
+      "content": "²यथावकुल-पुष्पाणि तथैताः पञ्चयोनयः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9659749773219345,
+        "minimumContentConfidenceScore": 0.9572598679752543,
+        "blockTypeConfidenceScore": 0.999984264621273
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 709,
+      "bottomRightX": 710,
+      "bottomRightY": 734,
+      "content": "पञ्चपुष्करिणीदेव्यः प्रचण्डाः सर्वकामदाः ॥१६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.972669459272739,
+        "minimumContentConfidenceScore": 0.9087783331464263,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 734,
+      "bottomRightX": 739,
+      "bottomRightY": 804,
+      "content": "This five *yonis* exist like bakul-flowers; the goddess, called pancapuṣkarini are highly powerful, who fulfils all the desires (of adepts). 168",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940400493541846,
+        "minimumContentConfidenceScore": 0.8800021318737681,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 804,
+      "bottomRightX": 676,
+      "bottomRightY": 831,
+      "content": "त्रिपुरायास्तु तन्त्रेण ताः पूज्याः साधकोत्तमैः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9412217855006585,
+        "minimumContentConfidenceScore": 0.7860962272261021,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 831,
+      "bottomRightX": 710,
+      "bottomRightY": 858,
+      "content": "कामेश्वरीतन्त्रमन्त्रैरथवा पूजयेच्छिवाम् ॥१६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9430856065937712,
+        "minimumContentConfidenceScore": 0.9058464921760715,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 871,
+      "bottomRightX": 743,
+      "bottomRightY": 926,
+      "content": "1. एकत्र पञ्चभिर्दुर्गायोनिभिः पञ्चवक्त्रकम् V. 2. तस्यैव M. 3. यथावद्-फलपुष्पाणि V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842060846914474,
+        "minimumContentConfidenceScore": 0.9307812168065082,
+        "blockTypeConfidenceScore": 0.9979586633574102
+      },
+      "type": "references"
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "index": 67,
+  "dimensions": {
+    "dpi": 129,
+    "height": 1024,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9630494285857457,
+    "minimumPageConfidenceScore": 0.16413254372658892
+  },
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 48,
+      "bottomRightX": 146,
+      "bottomRightY": 74,
+      "content": "Chapter Sixty",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998477553557366,
+        "minimumContentConfidenceScore": 0.999700398268577,
+        "blockTypeConfidenceScore": 0.9999335432264352
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 689,
+      "topLeftY": 47,
+      "bottomRightX": 717,
+      "bottomRightY": 65,
+      "content": "431",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998302747830303,
+        "minimumContentConfidenceScore": 0.9998302747830303,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 160,
+      "topLeftY": 114,
+      "bottomRightX": 243,
+      "bottomRightY": 136,
+      "content": "षष्टितमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9124337531919097,
+        "minimumContentConfidenceScore": 0.9124337531919097,
+        "blockTypeConfidenceScore": 0.49975764571195896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 150,
+      "topLeftY": 140,
+      "bottomRightX": 251,
+      "bottomRightY": 159,
+      "content": "CHAPTER SIXTY",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997917168649774,
+        "minimumContentConfidenceScore": 0.9997452138851574,
+        "blockTypeConfidenceScore": 0.6222791912202978
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 163,
+      "bottomRightX": 347,
+      "bottomRightY": 189,
+      "content": "(The worship of the Goddess Durgā and killing of Mahisa)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99529069062721,
+        "minimumContentConfidenceScore": 0.9687069294783753,
+        "blockTypeConfidenceScore": 0.9987575966006335
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 189,
+      "bottomRightX": 242,
+      "bottomRightY": 214,
+      "content": "श्रीभगवानुवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9846534284134009,
+        "minimumContentConfidenceScore": 0.9846534284134009,
+        "blockTypeConfidenceScore": 0.995776565679363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 216,
+      "bottomRightX": 290,
+      "bottomRightY": 244,
+      "content": "दुर्गातन्त्रेण मन्त्रेण कुर्याद् दुर्गामहोत्सवम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9437802296936209,
+        "minimumContentConfidenceScore": 0.7959769090071064,
+        "blockTypeConfidenceScore": 0.9706476733657174
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 245,
+      "bottomRightX": 304,
+      "bottomRightY": 270,
+      "content": "महानवम्यां शरदि बलिदानं नृपादयः ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9774704358527915,
+        "minimumContentConfidenceScore": 0.9592411886367825,
+        "blockTypeConfidenceScore": 0.9999024963061419
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 272,
+      "bottomRightX": 314,
+      "bottomRightY": 296,
+      "content": "आश्विनस्य तु शुक्लस्य भवेद् या अष्टमी तिथिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9390452753470712,
+        "minimumContentConfidenceScore": 0.6204076867385393,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 297,
+      "bottomRightX": 334,
+      "bottomRightY": 324,
+      "content": "महाष्टमीति सा प्रोक्ता देव्याः प्रीतिकरी परा ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965090513171295,
+        "minimumContentConfidenceScore": 0.9927477815792262,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 325,
+      "bottomRightX": 308,
+      "bottomRightY": 351,
+      "content": "तनोऽनु नवमी या स्यात् सा महानवमी स्मृता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9841409177407753,
+        "minimumContentConfidenceScore": 0.9027330366503129,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 352,
+      "bottomRightX": 326,
+      "bottomRightY": 377,
+      "content": "सा तिथिः सर्वलोकानां पूजनीया शिवप्रिया¹ ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9876947315093255,
+        "minimumContentConfidenceScore": 0.9370322696181344,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 378,
+      "bottomRightX": 295,
+      "bottomRightY": 405,
+      "content": "अनयोर्वत्स पूजायां विशेषं शृणु भैरव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9706649727074926,
+        "minimumContentConfidenceScore": 0.8717290970502257,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 406,
+      "bottomRightX": 331,
+      "bottomRightY": 433,
+      "content": "सम्पूज्य मण्डले देवीं विधिवत् प्रयतो नरः ॥४॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9747823121383954,
+        "minimumContentConfidenceScore": 0.8916599594804009,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 434,
+      "bottomRightX": 292,
+      "bottomRightY": 460,
+      "content": "वैष्णवीतन्त्रमन्त्रेण दुर्गातन्त्रेण भैरव ।*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9826245953157745,
+        "minimumContentConfidenceScore": 0.9660927889246228,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 461,
+      "bottomRightX": 314,
+      "bottomRightY": 490,
+      "content": "मूर्तिभेदे यथा देवी पूजां गृह्णाति भूतये ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9405478367069288,
+        "minimumContentConfidenceScore": 0.7045864757537447,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 492,
+      "bottomRightX": 141,
+      "bottomRightY": 511,
+      "content": "The Lord said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9829943726927198,
+        "minimumContentConfidenceScore": 0.9320395962907962,
+        "blockTypeConfidenceScore": 0.902265430771598
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 513,
+      "bottomRightX": 387,
+      "bottomRightY": 849,
+      "content": "The adept should celebrate the great festival of Durgā on the ninth day (of the white moon) in the autumn with the mantras of the Durgā-tantra; and the kings and others should offer sacrifice (ball) to the goddess. The eighth day of the white fortnight of the moon in the month of Āśvina is called mahāṣṭamī, which causes extreme pleasure to the goddess; the ninth day following this is the mahānavamī, this day is the beloved of Śivā (Śiva?) and is to be honoured by one and all. O my child Bhairava! listen now to the special rites in worshipping the goddess on those two days. O Bhairava! a man well restrained should worship the goddess, following the rules, on the maṇḍala with the mantras of the Vaṣṇavtantra and Durgātantra. For obtaining success the worship should be so, as the goddess in her various shapes accepts worship. 1-5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901410375524322,
+        "minimumContentConfidenceScore": 0.5414502078241301,
+        "blockTypeConfidenceScore": 0.9997662852126928
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 849,
+      "bottomRightX": 333,
+      "bottomRightY": 876,
+      "content": "कन्यासंस्थे रवौ वत्स शुक्लामारभ्य नन्दिकाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9465726139023375,
+        "minimumContentConfidenceScore": 0.8487431278316232,
+        "blockTypeConfidenceScore": 0.9999299098534469
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 876,
+      "bottomRightX": 355,
+      "bottomRightY": 902,
+      "content": "अयाचिताशो नक्ताशी एकाशी त्वथ चापदः² ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8921915535021278,
+        "minimumContentConfidenceScore": 0.6034796218833843,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 909,
+      "bottomRightX": 357,
+      "bottomRightY": 966,
+      "content": "1. भिवा तथा M. अधिकं दृश्यते मुद्रित पुस्तकं V.B.\n2. अष वा मदः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8232856964473808,
+        "minimumContentConfidenceScore": 0.3430203474512267,
+        "blockTypeConfidenceScore": 0.9742710273215552
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 91,
+      "bottomRightX": 665,
+      "bottomRightY": 118,
+      "content": "प्रातःस्नायी जितद्वन्द्वस्त्रिकालं शिवपूजकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9616257531555703,
+        "minimumContentConfidenceScore": 0.8735888027023474,
+        "blockTypeConfidenceScore": 0.9999278835778529
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 119,
+      "bottomRightX": 684,
+      "bottomRightY": 146,
+      "content": "जपहोमसमायुक्तो भोजयेच्च कुमारिकाः ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9869970882372142,
+        "minimumContentConfidenceScore": 0.9633338252888125,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 147,
+      "bottomRightX": 725,
+      "bottomRightY": 327,
+      "content": "O my dear! when the sun is in the sign of Virgo from the first day of the bright fortnight of the month onwards, the adept should take only such foods that has been obtained without asking for them, or he should eat at night only, or once only, or he should live on only water; he should take his bath in the morning; he should conquer the opposite senses (such as pain and pleasure), worship Śivā thrice in a day, perform japa and homa and feed maids. 6-7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967298171536133,
+        "minimumContentConfidenceScore": 0.739761823859004,
+        "blockTypeConfidenceScore": 0.9999567288990747
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 327,
+      "bottomRightX": 669,
+      "bottomRightY": 353,
+      "content": "वोधयेद् बिल्वशाखाधु षष्ट्यां देवीफलेषु च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9202893757951219,
+        "minimumContentConfidenceScore": 0.778616826266228,
+        "blockTypeConfidenceScore": 0.9999817613105537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 354,
+      "bottomRightX": 695,
+      "bottomRightY": 378,
+      "content": "सप्तम्यां बिल्वशाखां तामाहूस्य प्रतिपूजयेत् ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9653152214181903,
+        "minimumContentConfidenceScore": 0.838337685346347,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 378,
+      "bottomRightX": 727,
+      "bottomRightY": 488,
+      "content": "On the sixth day the worshipper should invoke the goddess on the branches of blīva-tree (Aegle Marmelos) and on the fruits of the bigger variety blīva (śrīphala). On the seventh day he should collect the branches of blīva-tree and worship the goddess on them. 8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908912857905978,
+        "minimumContentConfidenceScore": 0.7305926527309526,
+        "blockTypeConfidenceScore": 0.9999539873315005
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 489,
+      "bottomRightX": 658,
+      "bottomRightY": 517,
+      "content": "पुनः पूजां तथाष्टम्यां विशेषेण समाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986331488927691,
+        "minimumContentConfidenceScore": 0.9967645252086436,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 517,
+      "bottomRightX": 683,
+      "bottomRightY": 543,
+      "content": "जागरं च स्वयं कुर्याद् बलिदानं महानिशि ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9619418613959251,
+        "minimumContentConfidenceScore": 0.7760565363423146,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 546,
+      "bottomRightX": 731,
+      "bottomRightY": 637,
+      "content": "The worshipper should again worship the goddess specially on the eighth day; he should himself perform the act of awakening and offering sacrifice (ball) in the midnight. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996447428411005,
+        "minimumContentConfidenceScore": 0.9925775716616742,
+        "blockTypeConfidenceScore": 0.9999898673126559
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 638,
+      "bottomRightX": 647,
+      "bottomRightY": 664,
+      "content": "प्रभूतबलिदानं तु नवम्यां विधिवच्चरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995718336859459,
+        "minimumContentConfidenceScore": 0.9857667352479729,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 664,
+      "bottomRightX": 682,
+      "bottomRightY": 690,
+      "content": "ध्यायेद् दशभूजां देवीं दुर्गातन्त्रेण पूजयेत् ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9871031024731716,
+        "minimumContentConfidenceScore": 0.951618649034826,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 691,
+      "bottomRightX": 735,
+      "bottomRightY": 779,
+      "content": "On the ninth day the worshipper should offer innumerable sacrifices (ball) following the prescribed rules; he should meditate upon her ten-armed shape and worship her with the mantras of Durgātantra. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989586725611112,
+        "minimumContentConfidenceScore": 0.6802028391563307,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 780,
+      "bottomRightX": 665,
+      "bottomRightY": 807,
+      "content": "विसर्जनं दशम्यां तु कुर्याद् वै साधकोत्तमः ।¹",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842707913928067,
+        "minimumContentConfidenceScore": 0.952870170643929,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 807,
+      "bottomRightX": 694,
+      "bottomRightY": 832,
+      "content": "कृत्वा विसर्जनं तस्यां तिथौ नक्तं ममाचरेत् ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838213638373257,
+        "minimumContentConfidenceScore": 0.9213864833901368,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 834,
+      "bottomRightX": 739,
+      "bottomRightY": 924,
+      "content": "The excellent most of the adepts should dismiss the goddess on the tenth day (by celebration the Śāvarotsara). The goddess having been dismissed the adept should act in the night as before. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936512458052512,
+        "minimumContentConfidenceScore": 0.8581422282006748,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 940,
+      "bottomRightX": 515,
+      "bottomRightY": 961,
+      "content": "1. शार्वरोत्सवः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8783401278871054,
+        "minimumContentConfidenceScore": 0.6437846165982883,
+        "blockTypeConfidenceScore": 0.583932429087192
+      },
+      "type": "text"
+    }
+  ]
+}

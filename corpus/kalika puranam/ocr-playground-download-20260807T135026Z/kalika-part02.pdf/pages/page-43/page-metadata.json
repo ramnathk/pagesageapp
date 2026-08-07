@@ -1,0 +1,418 @@
+{
+  "index": 42,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1019,
+    "width": 767
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9445487770780667,
+    "minimumPageConfidenceScore": 0.09518937146562409
+  },
+  "blocks": [
+    {
+      "topLeftX": 16,
+      "topLeftY": 44,
+      "bottomRightX": 40,
+      "bottomRightY": 63,
+      "content": "28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994450313152777,
+        "minimumContentConfidenceScore": 0.9994450313152777,
+        "blockTypeConfidenceScore": 0.9999984594528865
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 599,
+      "topLeftY": 30,
+      "bottomRightX": 703,
+      "bottomRightY": 51,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9849457432484919,
+        "minimumContentConfidenceScore": 0.9849457432484919,
+        "blockTypeConfidenceScore": 0.9999983494141376
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 107,
+      "bottomRightX": 227,
+      "bottomRightY": 130,
+      "content": "# पण्डोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.796883621639034,
+        "minimumContentConfidenceScore": 0.6013460329862803,
+        "blockTypeConfidenceScore": 0.8505197269504267
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 154,
+      "topLeftY": 139,
+      "bottomRightX": 238,
+      "bottomRightY": 159,
+      "content": "# CHAPTER SIX",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9921360023747822,
+        "minimumContentConfidenceScore": 0.9770225330147962,
+        "blockTypeConfidenceScore": 0.9998493421585343
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 166,
+      "bottomRightX": 255,
+      "bottomRightY": 190,
+      "content": "(Prayer to Yoganidrā)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9889234624088176,
+        "minimumContentConfidenceScore": 0.9719946912557531,
+        "blockTypeConfidenceScore": 0.9115164026067938
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 175,
+      "topLeftY": 205,
+      "bottomRightX": 219,
+      "bottomRightY": 231,
+      "content": "# देव्युवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6635917405637085,
+        "minimumContentConfidenceScore": 0.3303563890363208,
+        "blockTypeConfidenceScore": 0.8801179115802057
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 238,
+      "bottomRightX": 290,
+      "bottomRightY": 292,
+      "content": "यदुक्तं भवता ब्रह्मन् समस्तं सत्यमेव तत् ।\nमदृते मोहयित्रीह शंकरस्य न विद्यते ॥ १ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9570386069522225,
+        "minimumContentConfidenceScore": 0.8098410128946177,
+        "blockTypeConfidenceScore": 0.9917657953257693
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 298,
+      "bottomRightX": 174,
+      "bottomRightY": 320,
+      "content": "The Goddess (Devi) said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977177471206197,
+        "minimumContentConfidenceScore": 0.9937190671161886,
+        "blockTypeConfidenceScore": 0.6368448322862124
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 320,
+      "bottomRightX": 355,
+      "bottomRightY": 370,
+      "content": "O Brahman I what you have stated is quite correct. There is none except me who can enchant Śāṅkara. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9754700829193033,
+        "minimumContentConfidenceScore": 0.7889205472762514,
+        "blockTypeConfidenceScore": 0.9989557453415573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 373,
+      "bottomRightX": 310,
+      "bottomRightY": 428,
+      "content": "हरेऽगृहीतदारे तु सृष्टिरूपा सनातनी ।\nभविष्यतीति तत् सत्यं भवता प्रतिपादितम् ॥ २ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.961552776145615,
+        "minimumContentConfidenceScore": 0.656106384042554,
+        "blockTypeConfidenceScore": 0.9997721237812781
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 431,
+      "bottomRightX": 360,
+      "bottomRightY": 479,
+      "content": "You have spoken the truth that if Hara does not take a wife, the eternal creation will not arise. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997832321428589,
+        "minimumContentConfidenceScore": 0.9990103095122008,
+        "blockTypeConfidenceScore": 0.9999249037905161
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 479,
+      "bottomRightX": 327,
+      "bottomRightY": 536,
+      "content": "मयापि च महान् यत्नो विद्यतेऽस्य जगत्पते ।\nत्वद्वाक्याद् द्विगुणो मेञ्च प्रयत्नोऽभूत् सुनिर्भरः ॥ ३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8826916875408475,
+        "minimumContentConfidenceScore": 0.472512025109452,
+        "blockTypeConfidenceScore": 0.99985863777234
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 536,
+      "bottomRightX": 362,
+      "bottomRightY": 608,
+      "content": "I, of my own, had also made great effort to enchant Hara, the lord of the world. Now on your entreaties I shall redouble my effort; there is no doubt about it. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998872154820104,
+        "minimumContentConfidenceScore": 0.9789228198717483,
+        "blockTypeConfidenceScore": 0.9999545833252356
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 611,
+      "bottomRightX": 303,
+      "bottomRightY": 666,
+      "content": "अहं तथा यतिष्यामि यथा दारपरिग्रहम् ।\nहरः करिष्यत्यवशः स्वयमेव विमोहितः ॥ ४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9871088238254319,
+        "minimumContentConfidenceScore": 0.9296487329499628,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 667,
+      "bottomRightX": 362,
+      "bottomRightY": 734,
+      "content": "I shall take such steps that Hara will be under the influence of my power; unrestrained he of his own, shall take a wife. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989667186813488,
+        "minimumContentConfidenceScore": 0.9781855258898843,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 738,
+      "bottomRightX": 316,
+      "bottomRightY": 792,
+      "content": "चार्वीं मूर्तिमहं धृत्वा तस्यैव वशवर्तिनी ।\nभविष्यामि महाभागं यथा विष्णोर्हरिप्रिया ॥ ५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9341885348069823,
+        "minimumContentConfidenceScore": 0.4654567478283526,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 797,
+      "bottomRightX": 364,
+      "bottomRightY": 868,
+      "content": "O Great one! assuming a charming figure I shall approach Him and become his obedient consort, like Lakṣmī to Viṣṇu. 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998419242120406,
+        "minimumContentConfidenceScore": 0.9854068661184586,
+        "blockTypeConfidenceScore": 0.9998524406723174
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 879,
+      "bottomRightX": 126,
+      "bottomRightY": 953,
+      "content": "1. प्रमापि V.\n2. मोहते M.\n3. जगत्पते M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9474916541100913,
+        "minimumContentConfidenceScore": 0.6350678521701989,
+        "blockTypeConfidenceScore": 0.5852518468320179
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 82,
+      "bottomRightX": 644,
+      "bottomRightY": 140,
+      "content": "यथा सोऽपि ममैवेह वशवर्तिं सदा भवेत् ।\nतथा चाहं करिष्यामि ययेतरजनं हरम् ॥ ६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9640161123277944,
+        "minimumContentConfidenceScore": 0.675113448949392,
+        "blockTypeConfidenceScore": 0.9999283603516352
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 140,
+      "bottomRightX": 698,
+      "bottomRightY": 194,
+      "content": "I shall take such steps so that Hara too like a common human being remains always under my control. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997239555407246,
+        "minimumContentConfidenceScore": 0.9968349101371856,
+        "blockTypeConfidenceScore": 0.9999876023871354
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 192,
+      "bottomRightX": 653,
+      "bottomRightY": 245,
+      "content": "प्रतिसर्गादि मध्यं तमहं शम्भुं निराकुलम् ।\nस्त्रीरूपेणानुयास्यामि विशेषेणान्यतो विद्ये ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9060227722779509,
+        "minimumContentConfidenceScore": 0.36418139405285477,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 240,
+      "bottomRightX": 698,
+      "bottomRightY": 335,
+      "content": "O creator in every age of creation after dissolution of the world I, in the shape of a woman, shall continue to follow Hara with great earnestness (or, I shall accompany him in the process of creation and annihilation). 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990772251705897,
+        "minimumContentConfidenceScore": 0.9674904174307299,
+        "blockTypeConfidenceScore": 0.9999828341569776
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 329,
+      "bottomRightX": 644,
+      "bottomRightY": 386,
+      "content": "उत्पन्ना दक्षजायायां चारुरूपेण शंकरम् ।\nअहं सभाजयिष्यामि प्रतिसर्गं पितामहं ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9605961711598296,
+        "minimumContentConfidenceScore": 0.7704948212832478,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 381,
+      "bottomRightX": 701,
+      "bottomRightY": 457,
+      "content": "O progenitor of the people! I, being born as the lovely daughter to the wife of Dakṣa in every circle of creation, remain united with Śambhu as his consort. 8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9915859947893284,
+        "minimumContentConfidenceScore": 0.8050994113028606,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 457,
+      "bottomRightX": 653,
+      "bottomRightY": 512,
+      "content": "ततस्तु योगनिद्रां मां विष्णुमायां जगन्मयोम् ।\nशंकरीति वदिष्यन्ति रुद्राणीति दिवौकसः ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9783157615834609,
+        "minimumContentConfidenceScore": 0.9058412054563408,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 514,
+      "bottomRightX": 711,
+      "bottomRightY": 587,
+      "content": "I am Yoganidrā and Viṣṇumāyā, the embodiment of the universe; however, the gods will then call me Śāṅkārt and Rudrāṇī. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9668747824574426,
+        "minimumContentConfidenceScore": 0.6332919203224415,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 583,
+      "bottomRightX": 669,
+      "bottomRightY": 638,
+      "content": "उत्पन्नमात्रं सततं मोहये प्राणिनं यथा ।\nतथा सम्मोहयिष्यामि शंकरं प्रमथाधिपम् ॥ १० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9820087340836176,
+        "minimumContentConfidenceScore": 0.8815135532175145,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 635,
+      "bottomRightX": 711,
+      "bottomRightY": 709,
+      "content": "I enchant every living being as soon as it is born; the same way I shall enchant Śāṅkara, the lord of the pramathas$^{3}$ goblins. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955369426188136,
+        "minimumContentConfidenceScore": 0.9003813401942159,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 711,
+      "bottomRightX": 669,
+      "bottomRightY": 767,
+      "content": "यथान्यजन्तुरवनौ वर्तते वनितावशे ।\nततोऽप्यति हरो वामावशवर्तिं भविष्यति ॥ ११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9613955137374136,
+        "minimumContentConfidenceScore": 0.8066370068206838,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 772,
+      "bottomRightX": 719,
+      "bottomRightY": 823,
+      "content": "Hara shall be more hen-pecked than any other living being under the influence of a woman in this world. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995308852626629,
+        "minimumContentConfidenceScore": 0.9950716115045565,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 848,
+      "bottomRightX": 659,
+      "bottomRightY": 919,
+      "content": "1. मध्यान्तेऽवहम् M.\n2. यथानाम्या कथञ्चन M.\n3. pramathas—a class of fiends attending on Śiva.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9673693148555531,
+        "minimumContentConfidenceScore": 0.7785088893147551,
+        "blockTypeConfidenceScore": 0.9790467893458638
+      },
+      "type": "list"
+    }
+  ]
+}

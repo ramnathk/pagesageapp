@@ -1,0 +1,496 @@
+{
+  "index": 26,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9541115382826635,
+    "minimumPageConfidenceScore": 0.13358495260580147
+  },
+  "blocks": [
+    {
+      "topLeftX": 51,
+      "topLeftY": 70,
+      "bottomRightX": 84,
+      "bottomRightY": 91,
+      "content": "390",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998209796948009,
+        "minimumContentConfidenceScore": 0.9998209796948009,
+        "blockTypeConfidenceScore": 0.9999998349410235
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 622,
+      "topLeftY": 50,
+      "bottomRightX": 722,
+      "bottomRightY": 75,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962583758830932,
+        "minimumContentConfidenceScore": 0.9962583758830932,
+        "blockTypeConfidenceScore": 0.9999986245112423
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 103,
+      "bottomRightX": 379,
+      "bottomRightY": 182,
+      "content": "middle and half a turn at the end is called a *brahmagranthi*.\nOn should oneself make the rosary, but he must not knit it\nwithout repeating the *mantra*.\n50b-52",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9774132829534498,
+        "minimumContentConfidenceScore": 0.7715511373209323,
+        "blockTypeConfidenceScore": 0.9995993789360562
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 175,
+      "bottomRightX": 307,
+      "bottomRightY": 208,
+      "content": "दृढ़ं सूत्रं नियुञ्जीत जपे त्रुटयति नो यथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8530911490659959,
+        "minimumContentConfidenceScore": 0.47814768214721076,
+        "blockTypeConfidenceScore": 0.9900331144745357
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 198,
+      "bottomRightX": 349,
+      "bottomRightY": 231,
+      "content": "यथा हस्तान्तं च्यवेत जपतः स्रक् तमाचरेत् ॥५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8384800815557015,
+        "minimumContentConfidenceScore": 0.6540514134535331,
+        "blockTypeConfidenceScore": 0.9989785862775494
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 220,
+      "bottomRightX": 379,
+      "bottomRightY": 318,
+      "content": "In making the rosary the adept must use a strong cord\n(for knitting the beads) so that it does not break during *japa* ;\nhe should also take care to see that the rosary does not fall\nfrom his hand when he repeats a *mantra*.\n53",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9781963358845539,
+        "minimumContentConfidenceScore": 0.530350767315729,
+        "blockTypeConfidenceScore": 0.999763425546277
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 310,
+      "bottomRightX": 323,
+      "bottomRightY": 343,
+      "content": "हस्तच्युतायां विघ्नं स्याच्छिन्नायां मरणं भवेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9885740074025092,
+        "minimumContentConfidenceScore": 0.9717921628638014,
+        "blockTypeConfidenceScore": 0.9999728210205924
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 335,
+      "bottomRightX": 350,
+      "bottomRightY": 368,
+      "content": "एवं यः कुष्ठे मालां जपं च जपकोविदः ॥५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9525122686050831,
+        "minimumContentConfidenceScore": 0.6567262010972919,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 361,
+      "bottomRightX": 319,
+      "bottomRightY": 392,
+      "content": "स प्राप्नोतीप्सितं कामं हीने स्यात् तु विपर्ययः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9592791318923183,
+        "minimumContentConfidenceScore": 0.7702035016055347,
+        "blockTypeConfidenceScore": 0.9998809241038948
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 383,
+      "bottomRightX": 386,
+      "bottomRightY": 505,
+      "content": "In the event of falling the rosary from the hand there\nshall be obstacle, and if it be broken (during *japa*) death shall\noccur (to the adept). When a wise adept knits the rosary\nfollowing this method, and performs *japa*, he gets his desires-\nfulfilled ; if something is lacking it is other way round.\n54-55a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9846277144983377,
+        "minimumContentConfidenceScore": 0.5615323726326044,
+        "blockTypeConfidenceScore": 0.9997335190475957
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 521,
+      "bottomRightX": 354,
+      "bottomRightY": 553,
+      "content": "अन्यत्रापि जपेन्मालां जप्यं देवमनोहरम् ॥५५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9797908371845478,
+        "minimumContentConfidenceScore": 0.959391364263687,
+        "blockTypeConfidenceScore": 0.9992646621565016
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 547,
+      "bottomRightX": 313,
+      "bottomRightY": 578,
+      "content": "तादृशः साधकः कुर्यान्नान्यथा तु कदाचन ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9359220490325834,
+        "minimumContentConfidenceScore": 0.6562909812164202,
+        "blockTypeConfidenceScore": 0.9999873639751784
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 572,
+      "bottomRightX": 354,
+      "bottomRightY": 603,
+      "content": "यथाशक्ति जपं कुर्यात् सङ् ह्ययेव प्रयत्नतः ॥५६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8864562508730554,
+        "minimumContentConfidenceScore": 0.5322656158891729,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 597,
+      "bottomRightX": 327,
+      "bottomRightY": 628,
+      "content": "असङ् ह्यातं च यज्जप्तं तस्य तन्निष्फलं भवेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917362485578904,
+        "minimumContentConfidenceScore": 0.9707936939624263,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 622,
+      "bottomRightX": 362,
+      "bottomRightY": 652,
+      "content": "जप्त्वा मालां शिरोदेशे प्रांशुस्थानेऽथ वा न्यसेत् ॥५७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9817200366355666,
+        "minimumContentConfidenceScore": 0.9075553591919463,
+        "blockTypeConfidenceScore": 0.9999821189265068
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 645,
+      "bottomRightX": 389,
+      "bottomRightY": 849,
+      "content": "An adept can repeat the *mantra* with a rosary elsewhere\nalso ; the *japa* turns to be pleasant to the gods provided he\nperforms it in this manner, and not otherwise. An adept\nshould carefully perform the *japa* in accordance with his\npower upto the definite number, if however, the *japa* is carried\non without following a given number (or, without calculation)\nsuch *japa* are bound to be without any result. After the\nadept has accomplished *japa* he should put the rosary on his\nhead or on a hight pag.\n55b-57",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992100990080076,
+        "minimumContentConfidenceScore": 0.6740234401418642,
+        "blockTypeConfidenceScore": 0.9990804314822023
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 846,
+      "bottomRightX": 318,
+      "bottomRightY": 877,
+      "content": "स्तुतिपाठं ततः कुर्यादिष्टं कामं निवेश च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9047146976105669,
+        "minimumContentConfidenceScore": 0.4871850716602498,
+        "blockTypeConfidenceScore": 0.9980486635250543
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 872,
+      "bottomRightX": 359,
+      "bottomRightY": 905,
+      "content": "स्तुतिश्चापि महामन्त्रं साधनं सर्वकर्मणाम् ॥५८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9741862937490773,
+        "minimumContentConfidenceScore": 0.9568940299169266,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 96,
+      "bottomRightX": 725,
+      "bottomRightY": 173,
+      "content": "After this an adept should recite a hymn praying to the\ngoddess and signify the object of his desire ; this prayer is\nindeed *mahāmantra*, which brings success to all rites (per-\nformed by an adept).\n58",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939031057948748,
+        "minimumContentConfidenceScore": 0.905274288181576,
+        "blockTypeConfidenceScore": 0.9852673969356224
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 165,
+      "bottomRightX": 659,
+      "bottomRightY": 196,
+      "content": "वश्यं युवां महाभागौ सर्वसिद्धिप्रदायकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8633370475977277,
+        "minimumContentConfidenceScore": 0.512695738337937,
+        "blockTypeConfidenceScore": 0.9997224386253953
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 190,
+      "bottomRightX": 701,
+      "bottomRightY": 221,
+      "content": "सर्वमञ्जलमञ्जल्ये शिवे सर्वार्थसाधिके ॥५९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9161986026670692,
+        "minimumContentConfidenceScore": 0.7804146529701623,
+        "blockTypeConfidenceScore": 0.9999804500586101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 213,
+      "bottomRightX": 665,
+      "bottomRightY": 244,
+      "content": "शरथे त्र्यम्बके गौरि नारायणि नमोऽस्तु ते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9111000569183194,
+        "minimumContentConfidenceScore": 0.6226014261596575,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 238,
+      "bottomRightX": 701,
+      "bottomRightY": 269,
+      "content": "सप्तधावर्तनं कृत्वा स्तुतिमेनां च साधकः ॥६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9869414551904377,
+        "minimumContentConfidenceScore": 0.9566937158120951,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 262,
+      "bottomRightX": 672,
+      "bottomRightY": 293,
+      "content": "पञ्चप्रणामान् कृत्वाथ ए ह्रीं श्रीमितिमन्त्रकैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8931796003116258,
+        "minimumContentConfidenceScore": 0.7426295630606446,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 287,
+      "bottomRightX": 701,
+      "bottomRightY": 318,
+      "content": "अन्येषां पुरतश्चैव अधिकं वा यथेच्छया ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9752595064429962,
+        "minimumContentConfidenceScore": 0.9005513266123062,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 311,
+      "bottomRightX": 665,
+      "bottomRightY": 342,
+      "content": "योनिमुद्रा ततः पश्चाद् दशमित्वा विसर्जयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.962864162850514,
+        "minimumContentConfidenceScore": 0.9202364660517287,
+        "blockTypeConfidenceScore": 0.9999243078326592
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 335,
+      "bottomRightX": 735,
+      "bottomRightY": 600,
+      "content": "Now I shall relate you, O noble ones ! that *mahāmantra*,\nwhich brings all the success. 'O Śivā ! thou art the most\nauspicious one,—in one and all auspicious ones, thou art the\ngiver of success in every cause, O Tryambakā (with three\neyes). O Gaur ! O Nārāyaṇī ! thou art the resort of all, I\nsalute thee'. After an adept had recited this hymn of praise\nto the goddess repeatedly for seven times and prostrates before\nthe goddess in five-fold posture by repeating the *mantras* of\n*aiṃ hriṃ, śrīṃ*. The adept may however bow many times\nafter he had accomplished other rituals, if he so desires. There\nafter he should bid farewell to the goddess by showing the\n*yonimudrā*.\n59-62a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9796120663789515,
+        "minimumContentConfidenceScore": 0.39921112532792125,
+        "blockTypeConfidenceScore": 0.9980423700972192
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 595,
+      "bottomRightX": 712,
+      "bottomRightY": 626,
+      "content": "द्वौ पाणी प्रसूतीकृत्य कृत्वा चोताममञ्जलिम् ॥६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8127413290083164,
+        "minimumContentConfidenceScore": 0.5406185827717507,
+        "blockTypeConfidenceScore": 0.9994511042592961
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 620,
+      "bottomRightX": 672,
+      "bottomRightY": 650,
+      "content": "अङ् गुछाप्रद्वयं न्यस्य कनिष्ठाशद्वयोस्ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8564344193042744,
+        "minimumContentConfidenceScore": 0.580002492636924,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 644,
+      "bottomRightX": 713,
+      "bottomRightY": 675,
+      "content": "अनामिकायां वामस्य तत्कनिष्ठां पुरो न्यसेत् ॥६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9927811281350366,
+        "minimumContentConfidenceScore": 0.9675777327412349,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 669,
+      "bottomRightX": 674,
+      "bottomRightY": 699,
+      "content": "दक्षिणस्यानामिकायां कनिष्ठां दक्षिणस्य च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9874317798735015,
+        "minimumContentConfidenceScore": 0.9385364230461776,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 693,
+      "bottomRightX": 714,
+      "bottomRightY": 724,
+      "content": "अनामिकायाः पृष्ठं तु मध्यमे द्वे निवेशयेत् ॥६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.983365114240871,
+        "minimumContentConfidenceScore": 0.9211409819606332,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 718,
+      "bottomRightX": 676,
+      "bottomRightY": 748,
+      "content": "द्वे तर्जन्यौ कनिष्ठाग्रे तदग्रेणैव योजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9580590791193466,
+        "minimumContentConfidenceScore": 0.875603130100842,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 742,
+      "bottomRightX": 716,
+      "bottomRightY": 773,
+      "content": "योनिमुद्रा समाख्याता देव्याः प्रीतिकरी मता ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9735452009672853,
+        "minimumContentConfidenceScore": 0.9163802468874527,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 768,
+      "bottomRightX": 743,
+      "bottomRightY": 838,
+      "content": "(In order to form the *yonimudrā*) the adept should stretch\nout his both hands (foreward), turn the palms upward and join\nthem together to form an *añjali* (cavity of palms), after that",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912923587195931,
+        "minimumContentConfidenceScore": 0.8713534670197043,
+        "blockTypeConfidenceScore": 0.9689452898056531
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 843,
+      "bottomRightX": 743,
+      "bottomRightY": 936,
+      "content": "1. ...माञ्जल्ये V. 2. देवि M.\n3. The reading *purataḥ* means in front or before other activities ; *parataḥ* meaning after, which seems to be logical.\n4. प्रयोजयेत् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9525547023445984,
+        "minimumContentConfidenceScore": 0.5273512386701408,
+        "blockTypeConfidenceScore": 0.5148224077394014
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 936,
+      "bottomRightX": 324,
+      "bottomRightY": 962,
+      "content": "1. तमाचरेत् V. 2. मयकोदितं M. 3. मन्त्रः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937983929064854,
+        "minimumContentConfidenceScore": 0.9819356687994246,
+        "blockTypeConfidenceScore": 0.7238830412176539
+      },
+      "type": "footer"
+    }
+  ]
+}

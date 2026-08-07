@@ -1,0 +1,652 @@
+{
+  "index": 75,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1016,
+    "width": 761
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9527985049854636,
+    "minimumPageConfidenceScore": 0.05743110914480165
+  },
+  "blocks": [
+    {
+      "topLeftX": 42,
+      "topLeftY": 42,
+      "bottomRightX": 75,
+      "bottomRightY": 62,
+      "content": "252",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999075021477618,
+        "minimumContentConfidenceScore": 0.9999075021477618,
+        "blockTypeConfidenceScore": 0.9999998349410235
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 622,
+      "topLeftY": 35,
+      "bottomRightX": 724,
+      "bottomRightY": 59,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9925393568005196,
+        "minimumContentConfidenceScore": 0.9925393568005196,
+        "blockTypeConfidenceScore": 0.9999989546279309
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 82,
+      "bottomRightX": 374,
+      "bottomRightY": 175,
+      "content": "iron wheels and golden parts shining brightly, decorated with the tiger and peacock flags, bedecked with small bells and variety of bright gems, covered by an umbrella fitted on a golden staff. 37-38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931106360082043,
+        "minimumContentConfidenceScore": 0.7974691244530726,
+        "blockTypeConfidenceScore": 0.9996726392850753
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 173,
+      "bottomRightX": 303,
+      "bottomRightY": 199,
+      "content": "स सहस्रभुजः श्रीमांश्चतुरंगवर्तयुतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8446881879444685,
+        "minimumContentConfidenceScore": 0.6758100124330378,
+        "blockTypeConfidenceScore": 0.9884026631400149
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 197,
+      "bottomRightX": 331,
+      "bottomRightY": 224,
+      "content": "प्राग्ज्योतिषं भीमपुरमचिरादाजगाम$^{१}$ ह ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7899675034605286,
+        "minimumContentConfidenceScore": 0.7461078208042442,
+        "blockTypeConfidenceScore": 0.999326563697922
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 220,
+      "bottomRightX": 376,
+      "bottomRightY": 291,
+      "content": "Bāṇa with thousand hands, shining high in the midst of his four-fold armies reached Pāgjyotiṣapura, the city of the son of Bhūmi (Naraka). 39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9859494250451358,
+        "minimumContentConfidenceScore": 0.6938286337307769,
+        "blockTypeConfidenceScore": 0.999949934606805
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 282,
+      "bottomRightX": 318,
+      "bottomRightY": 309,
+      "content": "तमासाद्य महाबाहुर्वाणः प्राग्ज्योतिषेश्वरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9023703385687075,
+        "minimumContentConfidenceScore": 0.7900338548851058,
+        "blockTypeConfidenceScore": 0.9999846222381212
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 306,
+      "bottomRightX": 331,
+      "bottomRightY": 333,
+      "content": "हीनं पूर्वश्रिया मित्रमपश्यन्नगरं च तत् ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9353466689571374,
+        "minimumContentConfidenceScore": 0.7602743525135831,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 328,
+      "bottomRightX": 377,
+      "bottomRightY": 396,
+      "content": "Bāṇa having arrived at the city of Pāgjyotiṣa observed that his friend has been bereft of lustre of the past and the city too plunged into the same condition. 40",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971976427983302,
+        "minimumContentConfidenceScore": 0.9340501392406519,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 392,
+      "bottomRightX": 312,
+      "bottomRightY": 418,
+      "content": "स तेन तूजितो वाणो यथायोग्यं सुतेन कोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9511680624487373,
+        "minimumContentConfidenceScore": 0.6795511143930616,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 416,
+      "bottomRightX": 347,
+      "bottomRightY": 442,
+      "content": "प्रच्छक् किं निमित्तं ते हीनश्रीकमभूत् पुरम् ॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8963787950544664,
+        "minimumContentConfidenceScore": 0.4969475607837598,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 442,
+      "bottomRightX": 381,
+      "bottomRightY": 512,
+      "content": "Bāṇa after he was received with veneration by the son of Bhūmi enquired into the cause why the city had been turned lustreless. 41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995464919103633,
+        "minimumContentConfidenceScore": 0.9925219460453608,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 513,
+      "bottomRightX": 256,
+      "bottomRightY": 532,
+      "content": "### वाण उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9315838904820696,
+        "minimumContentConfidenceScore": 0.8485857631031274,
+        "blockTypeConfidenceScore": 0.938523553392558
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 536,
+      "bottomRightX": 309,
+      "bottomRightY": 562,
+      "content": "शरीरं च यथापूर्वं तथा न तव राजते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945967416321508,
+        "minimumContentConfidenceScore": 0.9814676580049504,
+        "blockTypeConfidenceScore": 0.9999862911193472
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 560,
+      "bottomRightX": 337,
+      "bottomRightY": 587,
+      "content": "मनश्च ते नाति हृष्टं तत्र हेतुं वदस्व मे ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9570726725801129,
+        "minimumContentConfidenceScore": 0.6931356218954828,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 587,
+      "bottomRightX": 382,
+      "bottomRightY": 634,
+      "content": "Neither your body shines as before nor your mind seems to be delightful. O my friend ! tell me the cause of this. 42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9793862589498339,
+        "minimumContentConfidenceScore": 0.5110853113743645,
+        "blockTypeConfidenceScore": 0.999925142169393
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 634,
+      "bottomRightX": 264,
+      "bottomRightY": 655,
+      "content": "### मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9852904108818216,
+        "minimumContentConfidenceScore": 0.9570697397421251,
+        "blockTypeConfidenceScore": 0.9997444805883478
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 658,
+      "bottomRightX": 325,
+      "bottomRightY": 684,
+      "content": "एवमादीनि पृष्टः स नरकः क्षितिनन्दनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9546469132622292,
+        "minimumContentConfidenceScore": 0.756616051149636,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 682,
+      "bottomRightX": 368,
+      "bottomRightY": 709,
+      "content": "यथा वसिष्ठशापोऽभूत् तत् सर्वं तस्य चात्रवीत् ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.898627553795949,
+        "minimumContentConfidenceScore": 0.618037649758078,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 712,
+      "bottomRightX": 168,
+      "bottomRightY": 733,
+      "content": "*Mārkandeya said :*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8633089144785479,
+        "minimumContentConfidenceScore": 0.7089982829475989,
+        "blockTypeConfidenceScore": 0.5085395994089693
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 733,
+      "bottomRightX": 385,
+      "bottomRightY": 778,
+      "content": "Naraka, the son of Kṣiti thus being questioned (by Bāṇa) told everything about Vasiṣṭha's curse. 43",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9953846911106781,
+        "minimumContentConfidenceScore": 0.9652944315382711,
+        "blockTypeConfidenceScore": 0.999948861828418
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 778,
+      "bottomRightX": 315,
+      "bottomRightY": 804,
+      "content": "यच्छ्रुतं भीमवदनात्तददूतावेदितं पुरा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8941395549489168,
+        "minimumContentConfidenceScore": 0.7839359004192809,
+        "blockTypeConfidenceScore": 0.9999731786297104
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 803,
+      "bottomRightX": 357,
+      "bottomRightY": 830,
+      "content": "ज्ञात्वां तथा तं प्रोवाच वाणो वच्छध्वजं पुनः ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9507980278831558,
+        "minimumContentConfidenceScore": 0.7699575371553911,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 830,
+      "bottomRightX": 389,
+      "bottomRightY": 896,
+      "content": "What he (Bāṇa) heard from the mouth of Naraka all that had previously been stated by the messenger. Bāṇa understood everything and told Vajradhvaja (Naraka) thus.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.98732048833586,
+        "minimumContentConfidenceScore": 0.7193177508125415,
+        "blockTypeConfidenceScore": 0.9999754434898208
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 906,
+      "bottomRightX": 270,
+      "bottomRightY": 929,
+      "content": "1. प्राग्ज्योतिषास्यं स पुरी नचिरादाससाद M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9170797219355702,
+        "minimumContentConfidenceScore": 0.7960201191378296,
+        "blockTypeConfidenceScore": 0.6177773668922634
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 534,
+      "topLeftY": 72,
+      "bottomRightX": 593,
+      "bottomRightY": 93,
+      "content": "### वाण उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980261188827875,
+        "minimumContentConfidenceScore": 0.9960481734831785,
+        "blockTypeConfidenceScore": 0.9999605432821229
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 97,
+      "bottomRightX": 672,
+      "bottomRightY": 123,
+      "content": "नहि मन्युस्त्वया कार्यः सुखे दुःखं शरीरिणाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9321377248139601,
+        "minimumContentConfidenceScore": 0.8153593275462945,
+        "blockTypeConfidenceScore": 0.9999740130508765
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 121,
+      "bottomRightX": 692,
+      "bottomRightY": 148,
+      "content": "चक्रवत् परिवर्तते नैताभ्यां कौऽपि हीयते ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9252798872439487,
+        "minimumContentConfidenceScore": 0.7653688392113823,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 151,
+      "bottomRightX": 471,
+      "bottomRightY": 171,
+      "content": "*Bāṇa said :*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996859091335229,
+        "minimumContentConfidenceScore": 0.991301818210127,
+        "blockTypeConfidenceScore": 0.9988577316103057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 169,
+      "bottomRightX": 721,
+      "bottomRightY": 234,
+      "content": "O my friend ! you should not grieve over pleasure and pain, these two move in cyclic order like a wheel. In fact, no body can avoid it. 45",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975784771233426,
+        "minimumContentConfidenceScore": 0.9463840334349684,
+        "blockTypeConfidenceScore": 0.9999672185211188
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 230,
+      "bottomRightX": 652,
+      "bottomRightY": 256,
+      "content": "परं तत्र प्रतीकारः कार्यो धीरैर्विभूतये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9235910065763742,
+        "minimumContentConfidenceScore": 0.7702281142497973,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 254,
+      "bottomRightX": 681,
+      "bottomRightY": 279,
+      "content": "भवानपि प्रतीकारं कर्तुं महति सम्प्रति ॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9205765040452354,
+        "minimumContentConfidenceScore": 0.5991815847165076,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 279,
+      "bottomRightX": 724,
+      "bottomRightY": 318,
+      "content": "However, the wise always adopt protective measures against such happenings, you should now take the same. 46",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997385495395558,
+        "minimumContentConfidenceScore": 0.9977653008606306,
+        "blockTypeConfidenceScore": 0.9998618555222942
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 316,
+      "bottomRightX": 655,
+      "bottomRightY": 342,
+      "content": "य एष मानुषः पृथ्यामसाधारणभूतिभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9583267105404151,
+        "minimumContentConfidenceScore": 0.8962072247194407,
+        "blockTypeConfidenceScore": 0.9999756818971167
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 340,
+      "bottomRightX": 682,
+      "bottomRightY": 365,
+      "content": "वर्धते दानवो वापि दैत्यो वाप्यथवासुरः ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9620858046325523,
+        "minimumContentConfidenceScore": 0.8933441130526801,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 363,
+      "bottomRightX": 669,
+      "bottomRightY": 390,
+      "content": "राक्षसः किन्नरो वापि शक्रस्तान् सहते नहि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9775204768060365,
+        "minimumContentConfidenceScore": 0.9461409609948206,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 387,
+      "bottomRightX": 655,
+      "bottomRightY": 414,
+      "content": "स कौटिल्यं देवगणैः सार्धं कुर्वन्नितस्ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9420140336199694,
+        "minimumContentConfidenceScore": 0.8150760246963359,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 412,
+      "bottomRightX": 684,
+      "bottomRightY": 439,
+      "content": "यथा तथा प्रकारेण भ्रंशयत्येव तं श्रियः ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9695525419132982,
+        "minimumContentConfidenceScore": 0.857397335468187,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 442,
+      "bottomRightX": 727,
+      "bottomRightY": 549,
+      "content": "Indra does not tolerate any one, who prospers on this earth with uncommon fortune, be he a man or a *dāneva* or a *daltya* or a *rākṣasā* or a *kinnara*. He, in collusion with the host of gods conspires against those fortunate ones, and by hook or crook causes them fall from the fortune. 47-48",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9852423773891509,
+        "minimumContentConfidenceScore": 0.7725457362852235,
+        "blockTypeConfidenceScore": 0.9999694833531786
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 548,
+      "bottomRightX": 662,
+      "bottomRightY": 574,
+      "content": "तस्य चेष्टतमो देवो विष्णुनित्यं सनातनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9921547662649295,
+        "minimumContentConfidenceScore": 0.9668862189129398,
+        "blockTypeConfidenceScore": 0.9999266916589424
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 572,
+      "bottomRightX": 695,
+      "bottomRightY": 600,
+      "content": "स न शक्तस्य$^{१}$ कुरुते मनोऽनिष्टं मनागपि ॥४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9791776262590343,
+        "minimumContentConfidenceScore": 0.9309755802453639,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 599,
+      "bottomRightX": 731,
+      "bottomRightY": 660,
+      "content": "Viṣṇu, the Eternal is always the most propitiated god of Indra. He does never do the least harm to the powerful (or, Indra). 49",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995008979704162,
+        "minimumContentConfidenceScore": 0.9972451006781023,
+        "blockTypeConfidenceScore": 0.9998393316937694
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 660,
+      "bottomRightX": 676,
+      "bottomRightY": 686,
+      "content": "यः समाराधयेद् विष्णुं शक्रस्यानिष्टकारकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9480326218251763,
+        "minimumContentConfidenceScore": 0.8810768801765257,
+        "blockTypeConfidenceScore": 0.9997977427523806
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 684,
+      "bottomRightX": 699,
+      "bottomRightY": 711,
+      "content": "तस्मै वरं तु सच्छिद्रं दत्त्वा तं शातयस्वितः ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9288942071226477,
+        "minimumContentConfidenceScore": 0.7145987098774791,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 711,
+      "bottomRightX": 732,
+      "bottomRightY": 778,
+      "content": "Should any one propitiates Viṣṇu with a desire of doing harm to Indra, he is granted the boons with lacunae, and thus he is punished. 50",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999321435496022,
+        "minimumContentConfidenceScore": 0.9872467515614854,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 778,
+      "bottomRightX": 695,
+      "bottomRightY": 804,
+      "content": "चिरमाराधितो विष्णुरिष्टान् कामान् प्रयच्छति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969639523613452,
+        "minimumContentConfidenceScore": 0.9948411699219106,
+        "blockTypeConfidenceScore": 0.999941829250343
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 803,
+      "bottomRightX": 705,
+      "bottomRightY": 830,
+      "content": "महता कायदुःखेन पूजितः सम्प्रसीदति$^{१}$ ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9893410835953349,
+        "minimumContentConfidenceScore": 0.9742865857506711,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 830,
+      "bottomRightX": 734,
+      "bottomRightY": 895,
+      "content": "Viṣṇu grants the desired boons only after being propitiated for a very long time. He is pleased only when one propitiates him taking great physical strains and pain. 51",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959584047369109,
+        "minimumContentConfidenceScore": 0.8903613403197743,
+        "blockTypeConfidenceScore": 0.9999573248944438
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 903,
+      "bottomRightX": 574,
+      "bottomRightY": 925,
+      "content": "1. शक्रस्य मनः 2. स प्रसीदति M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8590796412781722,
+        "minimumContentConfidenceScore": 0.11133546541065126,
+        "blockTypeConfidenceScore": 0.999206623720195
+      },
+      "type": "footer"
+    }
+  ]
+}

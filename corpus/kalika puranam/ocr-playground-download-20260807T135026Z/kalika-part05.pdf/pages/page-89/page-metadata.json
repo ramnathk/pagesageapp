@@ -1,0 +1,613 @@
+{
+  "index": 88,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9549058356771665,
+    "minimumPageConfidenceScore": 0.16171857821032826
+  },
+  "blocks": [
+    {
+      "topLeftX": 40,
+      "topLeftY": 47,
+      "bottomRightX": 72,
+      "bottomRightY": 66,
+      "content": "358",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996668018793521,
+        "minimumContentConfidenceScore": 0.9996668018793521,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 620,
+      "topLeftY": 46,
+      "bottomRightX": 720,
+      "bottomRightY": 71,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968113806490205,
+        "minimumContentConfidenceScore": 0.9968113806490205,
+        "blockTypeConfidenceScore": 0.9999493859597784
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 91,
+      "bottomRightX": 317,
+      "bottomRightY": 117,
+      "content": "न तो दृष्ट्वा स नृपतिः कदाचिच्चन्द्रशेखरः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8282935069046032,
+        "minimumContentConfidenceScore": 0.5524737942299284,
+        "blockTypeConfidenceScore": 0.9992691854732993
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 117,
+      "bottomRightX": 341,
+      "bottomRightY": 143,
+      "content": "अत्याह्लादयतेऽजसः पुत्रबुद्धयेय्यतेऽपवा ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7456640044531128,
+        "minimumContentConfidenceScore": 0.7366323701594997,
+        "blockTypeConfidenceScore": 0.999523151918293
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 143,
+      "bottomRightX": 374,
+      "bottomRightY": 207,
+      "content": "The king Candrasekhara when he beholds the two (Vetāla and Bhairava) never considers them his real sons, and never rejoices immensely (on seeing them). 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963314330733773,
+        "minimumContentConfidenceScore": 0.9400438119545509,
+        "blockTypeConfidenceScore": 0.9999743706604208
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 207,
+      "bottomRightX": 317,
+      "bottomRightY": 233,
+      "content": "तो वीरो धर्मकुशलो महाबलपराक्रमो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8064487671045071,
+        "minimumContentConfidenceScore": 0.7228551256685228,
+        "blockTypeConfidenceScore": 0.9999744898630243
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 233,
+      "bottomRightX": 338,
+      "bottomRightY": 256,
+      "content": "त्रैलोक्यविजये दक्षो शस्त्रास्त्रग्रामपारगौ ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9086116527216259,
+        "minimumContentConfidenceScore": 0.704517258651509,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 261,
+      "bottomRightX": 374,
+      "bottomRightY": 346,
+      "content": "The two are heroes, well adept in religious performance, of great strength and prowess, experts, skilled in the use of weapons and missiles, and capable of subjugating the three worlds. 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967376484576518,
+        "minimumContentConfidenceScore": 0.9031036435264048,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 347,
+      "bottomRightX": 317,
+      "bottomRightY": 372,
+      "content": "ताभ्यां विभेति च नृपः कदा किंवा करिष्यतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9329883426681794,
+        "minimumContentConfidenceScore": 0.6029087787440196,
+        "blockTypeConfidenceScore": 0.9999401605169844
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 372,
+      "bottomRightX": 338,
+      "bottomRightY": 396,
+      "content": "वेतालभैरवावेतो मां सुतान् राज्यमेव वा ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9793495688765606,
+        "minimumContentConfidenceScore": 0.9645348871634216,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 396,
+      "bottomRightX": 319,
+      "bottomRightY": 420,
+      "content": "इति चिन्तापरो राजा नित्यमेव निरीक्षते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9841339129261095,
+        "minimumContentConfidenceScore": 0.9671230928122316,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 420,
+      "bottomRightX": 338,
+      "bottomRightY": 444,
+      "content": "प्रणतावपि तत्पुत्रो सम्यग् वेतालभैरवौ ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9566422931091452,
+        "minimumContentConfidenceScore": 0.8782508962794302,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 444,
+      "bottomRightX": 377,
+      "bottomRightY": 550,
+      "content": "\"It is not knowing when and what these Vetāla and Bhairava shall do to me, to my sons, and to the kingdom\" thus pondering the king became mortally afraid of the two, therefore, he did not behold them properly even when they paid their obeisance to him. 8-9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995777359207052,
+        "minimumContentConfidenceScore": 0.994870287034606,
+        "blockTypeConfidenceScore": 0.9998625705776293
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 551,
+      "bottomRightX": 320,
+      "bottomRightY": 577,
+      "content": "अथोपरिचरं राजा यौवराज्येऽभ्ययेचयत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9484288256787715,
+        "minimumContentConfidenceScore": 0.9184354043224359,
+        "blockTypeConfidenceScore": 0.9999033306101257
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 577,
+      "bottomRightX": 347,
+      "bottomRightY": 603,
+      "content": "ज्यायांसमोरसं पुत्रं सर्वराजगुर्भैर्युतम् ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9244060439940227,
+        "minimumContentConfidenceScore": 0.7878130723606038,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 603,
+      "bottomRightX": 347,
+      "bottomRightY": 628,
+      "content": "यः पश्चात् सर्वभूपालान् योजयिष्यति नीतिभिः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9743895572144223,
+        "minimumContentConfidenceScore": 0.9440767715301007,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 628,
+      "bottomRightX": 376,
+      "bottomRightY": 651,
+      "content": "राजोपरिचरो नाम सर्वशास्त्रार्थपारगः ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945395413140627,
+        "minimumContentConfidenceScore": 0.9810885431619859,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 651,
+      "bottomRightX": 376,
+      "bottomRightY": 755,
+      "content": "Then the king anointed Uparicara, the eldest of three legitimate sons, endowed with all the princely qualities, as the ruling prince, who, later on would be renowned by the name Uparicara and well versed in the scriptures, and caused all other kings to follow justice. 10-11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994600979769607,
+        "minimumContentConfidenceScore": 0.9907470293121884,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 756,
+      "bottomRightX": 320,
+      "bottomRightY": 782,
+      "content": "दमनाय ददौ दानं तथालर्काय भूमिभूत।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7479707598248403,
+        "minimumContentConfidenceScore": 0.5610979202575038,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 782,
+      "bottomRightX": 347,
+      "bottomRightY": 809,
+      "content": "प्रभूतधनरत्नानि तथासनरथान् बहून् ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8943728681973715,
+        "minimumContentConfidenceScore": 0.7165505266750605,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 809,
+      "bottomRightX": 376,
+      "bottomRightY": 874,
+      "content": "The king gave immense wealth and gems, many seats and chariots to Daman and Alurka as their share of inheritance. 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9814162916724098,
+        "minimumContentConfidenceScore": 0.612926028542954,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 885,
+      "bottomRightX": 344,
+      "bottomRightY": 910,
+      "content": "1. सु V. 2. आह्लादयतेऽजसः M. 3. पुत्रबुद्धयेय ते वा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8917005732471956,
+        "minimumContentConfidenceScore": 0.4184441600278349,
+        "blockTypeConfidenceScore": 0.9417483088854676
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 910,
+      "bottomRightX": 192,
+      "bottomRightY": 933,
+      "content": "4. यः पाशात् सर्वभूतानि M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8814247395062276,
+        "minimumContentConfidenceScore": 0.4471591900302218,
+        "blockTypeConfidenceScore": 0.9956823654771898
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 90,
+      "bottomRightX": 667,
+      "bottomRightY": 115,
+      "content": "तावन्ति नन्ददौ ताभ्यां दायवितानि भागशः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9412147624968125,
+        "minimumContentConfidenceScore": 0.8489612203241603,
+        "blockTypeConfidenceScore": 0.9998415959451853
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 116,
+      "bottomRightX": 695,
+      "bottomRightY": 142,
+      "content": "वेतालभैरवाभ्यां तु ततस्तौ मन्युराविशत् ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.94485346134708,
+        "minimumContentConfidenceScore": 0.841094118862226,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 142,
+      "bottomRightX": 719,
+      "bottomRightY": 182,
+      "content": "The king did not give that amount of wealth to Vetāla and Bhairava as their share, whereupon they grew angry. 13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999097488966396,
+        "minimumContentConfidenceScore": 0.9993790669999916,
+        "blockTypeConfidenceScore": 0.9999903441405488
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 182,
+      "bottomRightX": 664,
+      "bottomRightY": 205,
+      "content": "मन्युनाभिपरीतो¹ तो विचरन्तावितस्ततः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8439128209576129,
+        "minimumContentConfidenceScore": 0.6586600908056149,
+        "blockTypeConfidenceScore": 0.9999885560391694
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 205,
+      "bottomRightX": 664,
+      "bottomRightY": 230,
+      "content": "न भोगमीप्सतां वीरो तपसे च कृतोक्षमौ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9539826324119351,
+        "minimumContentConfidenceScore": 0.745948082380626,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 230,
+      "bottomRightX": 692,
+      "bottomRightY": 256,
+      "content": "अनूढभावौ सततं निर्जने वसतः सदा ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9405683589258446,
+        "minimumContentConfidenceScore": 0.7382520221485098,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 257,
+      "bottomRightX": 722,
+      "bottomRightY": 345,
+      "content": "Even being the subject of anger the two heroes did not long for enjoying pleasure, and kept on moving here and there; they remained celibates and were determined residing in a forest not infested by men. 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999184936247121,
+        "minimumContentConfidenceScore": 0.9988902030815487,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 345,
+      "bottomRightX": 665,
+      "bottomRightY": 372,
+      "content": "तथाभूतौ तदा पुत्रो देवौ वेतालभैरवौ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9517905983269112,
+        "minimumContentConfidenceScore": 0.8990812475680933,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 372,
+      "bottomRightX": 695,
+      "bottomRightY": 400,
+      "content": "बुबुधे चिन्तयाक्रान्ता देवी तारावती तदा ॥१५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9319768405425748,
+        "minimumContentConfidenceScore": 0.7448138273850956,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 400,
+      "bottomRightX": 722,
+      "bottomRightY": 466,
+      "content": "The lady Tārāvati having known this pitiable plight of her two sons, Vetāla and Bhairava became afflicted with anxious thoughts. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9810851183769698,
+        "minimumContentConfidenceScore": 0.7070106922279163,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 466,
+      "bottomRightX": 669,
+      "bottomRightY": 491,
+      "content": "राजोपरिचराद् भीता पत्युश्च चन्द्रशेखरात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.930020747281474,
+        "minimumContentConfidenceScore": 0.7331892371905445,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 491,
+      "bottomRightX": 706,
+      "bottomRightY": 515,
+      "content": "नोवाच किञ्चित् सुदतीच्छन्नं तौ यौधयत्यपि ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8910003758829976,
+        "minimumContentConfidenceScore": 0.7182874272869604,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 516,
+      "bottomRightX": 724,
+      "bottomRightY": 580,
+      "content": "She, with good teeth, being afraid of the king Uparicara and her husband Candrasekhara did say nothing but consoled her two sons secretly. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999524961815783,
+        "minimumContentConfidenceScore": 0.9894822292596676,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 580,
+      "bottomRightX": 669,
+      "bottomRightY": 606,
+      "content": "एतस्मिन्नन्तरे विद्वान् कपोतो¹ मुनिसतमः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8582507227715694,
+        "minimumContentConfidenceScore": 0.6283739122709777,
+        "blockTypeConfidenceScore": 0.9999136999237214
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 606,
+      "bottomRightX": 697,
+      "bottomRightY": 633,
+      "content": "चित्राङ्गदासङ्गभोगी सन्तुष्टः सुरतोत्सवैः ॥१७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9275111672997598,
+        "minimumContentConfidenceScore": 0.750317903913614,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 633,
+      "bottomRightX": 671,
+      "bottomRightY": 659,
+      "content": "चित्राङ्गदां परित्यज्य सपुत्रां सहचारिणीम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744809314143874,
+        "minimumContentConfidenceScore": 0.9101634937915842,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 658,
+      "bottomRightX": 698,
+      "bottomRightY": 684,
+      "content": "इयेय गन्तुं स प्रोचे तदा चित्राङ्गदां वचः ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9297255376438603,
+        "minimumContentConfidenceScore": 0.577192721850936,
+        "blockTypeConfidenceScore": 0.9999556561097608
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 680,
+      "bottomRightX": 726,
+      "bottomRightY": 793,
+      "content": "Meanwhile the learned Kapota, the superior most of the sages, who enjoyed the company of Citrāṅgadā, was content with the pleasure of sexual intercourse which he had to have with her, and wanted to go way leaving her alone with the sons, and spoke thus. 17-18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948477941205567,
+        "minimumContentConfidenceScore": 0.86547713390176,
+        "blockTypeConfidenceScore": 0.9999451667326904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 548,
+      "topLeftY": 793,
+      "bottomRightX": 600,
+      "bottomRightY": 821,
+      "content": "मुनिश्रवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8287086955201305,
+        "minimumContentConfidenceScore": 0.8287086955201305,
+        "blockTypeConfidenceScore": 0.6186912915950378
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 822,
+      "bottomRightX": 667,
+      "bottomRightY": 849,
+      "content": "चित्राङ्गदे तपस्तप्तुं गमिष्यामि तपोवनम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9593913033567717,
+        "minimumContentConfidenceScore": 0.8609047876397521,
+        "blockTypeConfidenceScore": 0.9997726003935014
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 848,
+      "bottomRightX": 701,
+      "bottomRightY": 875,
+      "content": "किं ते प्रियं करोमीह तं मे वद मनोहरे ॥१९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9517785911905075,
+        "minimumContentConfidenceScore": 0.7552925817913144,
+        "blockTypeConfidenceScore": 0.9999474314675137
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 892,
+      "bottomRightX": 684,
+      "bottomRightY": 922,
+      "content": "1. सु: V. 2. मन्युनातिपरीतो M. 3. कपोत: V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9527136280687836,
+        "minimumContentConfidenceScore": 0.7647684118782786,
+        "blockTypeConfidenceScore": 0.9998775870469447
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 922,
+      "bottomRightX": 568,
+      "bottomRightY": 948,
+      "content": "4. तपसे प्रोचे चित्राङ्ग दांच सः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9588612751039263,
+        "minimumContentConfidenceScore": 0.806489447353067,
+        "blockTypeConfidenceScore": 0.9971823439386781
+      },
+      "type": "references"
+    }
+  ]
+}

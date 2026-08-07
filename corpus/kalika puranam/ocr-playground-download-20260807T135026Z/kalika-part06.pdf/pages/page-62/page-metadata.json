@@ -1,0 +1,548 @@
+{
+  "index": 61,
+  "dimensions": {
+    "dpi": 129,
+    "height": 1024,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9552726185400172,
+    "minimumPageConfidenceScore": 0.22380162758173425
+  },
+  "blocks": [
+    {
+      "topLeftX": 31,
+      "topLeftY": 35,
+      "bottomRightX": 177,
+      "bottomRightY": 59,
+      "content": "Chapter Fifty Nine",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999835627452827,
+        "minimumContentConfidenceScore": 0.9999717481958249,
+        "blockTypeConfidenceScore": 0.9985286325521651
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 682,
+      "topLeftY": 41,
+      "bottomRightX": 712,
+      "bottomRightY": 58,
+      "content": "425",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999643576942727,
+        "minimumContentConfidenceScore": 0.9999643576942727,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 79,
+      "bottomRightX": 311,
+      "bottomRightY": 106,
+      "content": "वल्लिभायां स्वरः षष्ठो¹ ह्यन्तः प्रान्तोऽग्निरेव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.799845486027657,
+        "minimumContentConfidenceScore": 0.44805757364320653,
+        "blockTypeConfidenceScore": 0.9991242217494873
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 106,
+      "bottomRightX": 319,
+      "bottomRightY": 133,
+      "content": "दुर्गादिरिति सोच्चारं दुर्गामन्त्रं² मिति श्रुतम् ॥२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9072337489676282,
+        "minimumContentConfidenceScore": 0.7265084823374487,
+        "blockTypeConfidenceScore": 0.999905475968502
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 133,
+      "bottomRightX": 363,
+      "bottomRightY": 220,
+      "content": "(At the end) Vahni's wife (Svāhā) then the sixth vowel the syllable following dha, (n), the last syllable (kṣ) and the bija of Vahni, twice invocation of Durgā and oṅkāra—the combination (of these) is known as Durgā-mantra.² 25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9771120206603294,
+        "minimumContentConfidenceScore": 0.6598696964932118,
+        "blockTypeConfidenceScore": 0.9998666225917704
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 220,
+      "bottomRightX": 293,
+      "bottomRightY": 246,
+      "content": "रवौ मकरराशिस्थे या भवेत् सितपञ्चमी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9390827067532945,
+        "minimumContentConfidenceScore": 0.8079771053322176,
+        "blockTypeConfidenceScore": 0.9963505426704807
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 248,
+      "bottomRightX": 320,
+      "bottomRightY": 275,
+      "content": "तस्यामनेन मन्त्रेण सम्पूज्य विधिवच्छिदाम् ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9364624856515702,
+        "minimumContentConfidenceScore": 0.8279999035984253,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 275,
+      "bottomRightX": 294,
+      "bottomRightY": 301,
+      "content": "शुक्लाष्टम्यां पुनर्देवीं पूजयित्वा यथाविधि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988748498999934,
+        "minimumContentConfidenceScore": 0.9714300727087,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 301,
+      "bottomRightX": 323,
+      "bottomRightY": 327,
+      "content": "नवम्यां बलिदानानि प्रभूतानि समाचरेत् ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9905806183538861,
+        "minimumContentConfidenceScore": 0.9772968075311004,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 329,
+      "bottomRightX": 369,
+      "bottomRightY": 475,
+      "content": "On the bright fifth day of the bright fort-night of the moon when the sun resides in the house of Capricorn (Makara) the adept should worship the Goddess Śivā by this mantra following the rules, he should again worship the Goddess on the eighth day (of the bright fort-night of the moon) as per prescribed rules, and thereafter on the ninth day he should offer innumerable balī (sacrifice) to the Goddess. 26-27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944133694158683,
+        "minimumContentConfidenceScore": 0.6417059408074277,
+        "blockTypeConfidenceScore": 0.9999529145487657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 475,
+      "bottomRightX": 302,
+      "bottomRightY": 501,
+      "content": "सन्ध्यायां च बलि कुर्याम्निजगात्रासुगृक्षितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9447131093985721,
+        "minimumContentConfidenceScore": 0.8484283927844262,
+        "blockTypeConfidenceScore": 0.9999684105356298
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 501,
+      "bottomRightX": 326,
+      "bottomRightY": 528,
+      "content": "एवं कृते तु कल्याणं युक्तो नित्यं प्रमोदते ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9668050620798869,
+        "minimumContentConfidenceScore": 0.8786907973807587,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 528,
+      "bottomRightX": 372,
+      "bottomRightY": 604,
+      "content": "In the twilight the devotee should make the balī to be besprinkled with blood from his own body; having worshipped the Goddess this way the devotee becomes blessed for ever and rejoices. 28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963558356842651,
+        "minimumContentConfidenceScore": 0.8969504721338342,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 603,
+      "bottomRightX": 299,
+      "bottomRightY": 630,
+      "content": "पुत्रपौत्रसमृद्धस्तु धनधान्यसमृद्धिभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9718516864920738,
+        "minimumContentConfidenceScore": 0.9472890087772712,
+        "blockTypeConfidenceScore": 0.9996364246910103
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 629,
+      "bottomRightX": 309,
+      "bottomRightY": 656,
+      "content": "[न तस्य जायते शोको न च पारी प्रजायते ।*]",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9675855564462855,
+        "minimumContentConfidenceScore": 0.746626654254388,
+        "blockTypeConfidenceScore": 0.9999070253984754
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 655,
+      "bottomRightX": 329,
+      "bottomRightY": 684,
+      "content": "दीर्घायुः सर्वसुभगो लोकेऽस्मिन् स च जायते ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9570054577066756,
+        "minimumContentConfidenceScore": 0.8487718541932947,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 681,
+      "bottomRightX": 374,
+      "bottomRightY": 761,
+      "content": "Should a devotee perform this he prospers with sons and grand-sons, with riches, grains and wealth. [He does not experience sorrow nor suffers from any dreaded disease.]⁴ He lives a long life, becomes popular with all in this world. 29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961321938274157,
+        "minimumContentConfidenceScore": 0.9156928955239306,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 776,
+      "bottomRightX": 217,
+      "bottomRightY": 802,
+      "content": "1. स्वरे तुजं M. 2. तन्तं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9517007716062521,
+        "minimumContentConfidenceScore": 0.8574750260063182,
+        "blockTypeConfidenceScore": 0.4975383569960592
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 796,
+      "bottomRightX": 378,
+      "bottomRightY": 874,
+      "content": "3. Following the description in reverse order the mantra stands as \"om durgā Durge rakṣaṇī sv. hū.\" It seems to be imperfect.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9728972592901688,
+        "minimumContentConfidenceScore": 0.8278444559435139,
+        "blockTypeConfidenceScore": 0.531013692364001
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 876,
+      "bottomRightX": 170,
+      "bottomRightY": 902,
+      "content": "* मुद्रित पुस्तके नास्ति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9403728648162373,
+        "minimumContentConfidenceScore": 0.7233927301183083,
+        "blockTypeConfidenceScore": 0.8988550637547132
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 896,
+      "bottomRightX": 303,
+      "bottomRightY": 925,
+      "content": "4. 'na tasya jayate śoko n aça mārī prajāyate'",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8612417436583565,
+        "minimumContentConfidenceScore": 0.3907801266731029,
+        "blockTypeConfidenceScore": 0.6504750867196952
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 924,
+      "bottomRightX": 287,
+      "bottomRightY": 947,
+      "content": "This line is not found in some editions.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999892134280529,
+        "minimumContentConfidenceScore": 0.999948516222886,
+        "blockTypeConfidenceScore": 0.9990104701459211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 92,
+      "bottomRightX": 650,
+      "bottomRightY": 121,
+      "content": "सिताष्टम्यां तु चैत्रस्य पुष्पैस्तत्कालसम्भवेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9784442174717469,
+        "minimumContentConfidenceScore": 0.8985321006211272,
+        "blockTypeConfidenceScore": 0.9997752218229847
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 120,
+      "bottomRightX": 677,
+      "bottomRightY": 146,
+      "content": "अशोकैरपि यः कुर्याम्नित्रेणानेन पूजनम् ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9660931191517654,
+        "minimumContentConfidenceScore": 0.8510043083733497,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 146,
+      "bottomRightX": 648,
+      "bottomRightY": 172,
+      "content": "न तस्य जायते शोको रोगो वाग्यथ दुर्गतिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9681947207021065,
+        "minimumContentConfidenceScore": 0.7526909172970719,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 172,
+      "bottomRightX": 725,
+      "bottomRightY": 306,
+      "content": "Should the Goddess is worshipped by a devotee on the eighth day of the bright fort-night of the moon in the month of Caltra (March-April) with those flowers which grow at this time, and also with aloka flowers, by uttering the mantra as stated, he shall have neither sorrow nor illness nor misfortune. 30-31a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918570609480801,
+        "minimumContentConfidenceScore": 0.6009391052043077,
+        "blockTypeConfidenceScore": 0.9999793772183819
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 309,
+      "bottomRightX": 679,
+      "bottomRightY": 336,
+      "content": "ज्येष्ठे तु शुक्लपक्षस्य अष्टाम्यां समुपोषितः ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9522829201729645,
+        "minimumContentConfidenceScore": 0.8263247093841246,
+        "blockTypeConfidenceScore": 0.9999486234366107
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 335,
+      "bottomRightX": 651,
+      "bottomRightY": 359,
+      "content": "नवम्यां सतिलैरनर्थावर्करथ मोदकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.871145318069778,
+        "minimumContentConfidenceScore": 0.6478986859263414,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 361,
+      "bottomRightX": 681,
+      "bottomRightY": 386,
+      "content": "क्षौरैराज्यैस्तथा क्षोद्रैः शर्कराभिः सपिष्टकः ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9212434717808854,
+        "minimumContentConfidenceScore": 0.8559144251772015,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 387,
+      "bottomRightX": 651,
+      "bottomRightY": 414,
+      "content": "नानापशूनां रुधिरैर्मांसैरपि च पूजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9591095665670517,
+        "minimumContentConfidenceScore": 0.8065533238581806,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 414,
+      "bottomRightX": 683,
+      "bottomRightY": 440,
+      "content": "ततो दशम्यां शुक्लायामद्भिस्तु तिलमिश्रितेः ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9678825043868706,
+        "minimumContentConfidenceScore": 0.9154187103469892,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 441,
+      "bottomRightX": 652,
+      "bottomRightY": 467,
+      "content": "दुर्गतन्त्रेण मन्त्रेण दातव्यमञ्जलित्रयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9673880172855959,
+        "minimumContentConfidenceScore": 0.8951579974914998,
+        "blockTypeConfidenceScore": 0.99995911288632
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 466,
+      "bottomRightX": 729,
+      "bottomRightY": 674,
+      "content": "A devotee should observe fast on the eighth day of the bright fort-night of the moon in the month of Jyesṭha (May-June), and he should worship her the (next day) ninth day, with rice and wheat mixed with sesam seeds with sweet-meat, milk, ghee, honey with sugar and pastries with blood and meat of various animals. Thereafter on the tenth day of that bright fort-night (of that month) handful of water mixed with sesam is to be offered to the Goddess thrice by pronouncing the Durgā-tantra-mantra. 31a-34b",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972163454882353,
+        "minimumContentConfidenceScore": 0.7792991713526279,
+        "blockTypeConfidenceScore": 0.9999750858798929
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 675,
+      "bottomRightX": 685,
+      "bottomRightY": 702,
+      "content": "एव कृते दशम्यां तु यत्पापं दशजन्मभिः ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916793865552788,
+        "minimumContentConfidenceScore": 0.9747600190434887,
+        "blockTypeConfidenceScore": 0.9999860527077029
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 702,
+      "bottomRightX": 654,
+      "bottomRightY": 728,
+      "content": "कृतं तत्प्रलयं याति दीर्घायुरपि जायते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954716524171426,
+        "minimumContentConfidenceScore": 0.9883797050140477,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 728,
+      "bottomRightX": 734,
+      "bottomRightY": 796,
+      "content": "When this has been accomplished on the tenth day, all the accumulated sins committed during the past ten births shall be annihilated and the devotee lives a long life. 34b-35a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999669406344684,
+        "minimumContentConfidenceScore": 0.9997021846954348,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 797,
+      "bottomRightX": 688,
+      "bottomRightY": 825,
+      "content": "आपाढे शुक्लपक्षस्य याष्टमी श्रावणस्य च । ३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9166215682957599,
+        "minimumContentConfidenceScore": 0.4755879199591653,
+        "blockTypeConfidenceScore": 0.9998432643503727
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 825,
+      "bottomRightX": 662,
+      "bottomRightY": 853,
+      "content": "पवित्रारोपणं कुर्याद् देवोप्रीतिकरं परम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9286978151704661,
+        "minimumContentConfidenceScore": 0.7010635501236514,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 852,
+      "bottomRightX": 689,
+      "bottomRightY": 878,
+      "content": "दुर्गतन्त्रेण मन्त्रेण दुर्गावोजेन भैरव ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9788559255354903,
+        "minimumContentConfidenceScore": 0.9093638085909813,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 877,
+      "bottomRightX": 662,
+      "bottomRightY": 904,
+      "content": "*वैष्णवोतन्त्रमन्त्रेण दुर्गावोजेन भैरव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9899642668166773,
+        "minimumContentConfidenceScore": 0.967025649521762,
+        "blockTypeConfidenceScore": 0.9999836685934766
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 923,
+      "bottomRightX": 571,
+      "bottomRightY": 947,
+      "content": "1. रोहणं M. ² नास्ति V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9259090827769919,
+        "minimumContentConfidenceScore": 0.747245402823916,
+        "blockTypeConfidenceScore": 0.6690026901863872
+      },
+      "type": "references"
+    }
+  ]
+}

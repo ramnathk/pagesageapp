@@ -1,0 +1,509 @@
+{
+  "index": 15,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9536776635687637,
+    "minimumPageConfidenceScore": 0.12102037258467886
+  },
+  "blocks": [
+    {
+      "topLeftX": 42,
+      "topLeftY": 48,
+      "bottomRightX": 74,
+      "bottomRightY": 66,
+      "content": "652",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999929671466158,
+        "minimumContentConfidenceScore": 0.999929671466158,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 629,
+      "topLeftY": 50,
+      "bottomRightX": 728,
+      "bottomRightY": 73,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967955564015953,
+        "minimumContentConfidenceScore": 0.9967955564015953,
+        "blockTypeConfidenceScore": 0.9999792032486612
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 90,
+      "bottomRightX": 377,
+      "bottomRightY": 160,
+      "content": "By adoption of this method or by performance of sacrifices your enemy kings shall meet with death, and you shall become the sovereign king, there is no doubt about it. 80",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988911820871745,
+        "minimumContentConfidenceScore": 0.9800809830440976,
+        "blockTypeConfidenceScore": 0.9999879600069962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 163,
+      "bottomRightX": 319,
+      "bottomRightY": 191,
+      "content": "इति धर्मो नृपस्यैव अश्वमेधादिवश्च यः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9374004789134984,
+        "minimumContentConfidenceScore": 0.8706511879757264,
+        "blockTypeConfidenceScore": 0.9939154932363395
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 193,
+      "bottomRightX": 348,
+      "bottomRightY": 220,
+      "content": "स्वयं न कुरुते भूपस्तस्मात् त्वं कुरु सत्तम ॥८१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9682244242639655,
+        "minimumContentConfidenceScore": 0.9215322191749902,
+        "blockTypeConfidenceScore": 0.9999836685934766
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 220,
+      "bottomRightX": 381,
+      "bottomRightY": 287,
+      "content": "While the enemy king does not practise this State polity and does not perform *Aśvan.edha* and other sacrifices, O best one! you should perform all these. 81",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9782683234312378,
+        "minimumContentConfidenceScore": 0.69901288936176,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 287,
+      "bottomRightX": 323,
+      "bottomRightY": 314,
+      "content": "एवं मन्त्रैर्मन्त्रयित्वा नृपः कार्यान्विताद् द्विजात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9330196977420047,
+        "minimumContentConfidenceScore": 0.7428963402464996,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 314,
+      "bottomRightX": 351,
+      "bottomRightY": 342,
+      "content": "तैरज्ञातान् स्वयं ज्ञात्वा गृह्णीयात् तस्य तैर्मनः ॥८२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9716758783959094,
+        "minimumContentConfidenceScore": 0.9206363098563626,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 346,
+      "bottomRightX": 384,
+      "bottomRightY": 468,
+      "content": "A king thus pondering over these means should know the secret affairs from the *brāhmāṇas*, well versed in astrology, which is not known to the ministers and others; the king thereafter with the secret informations which he obtains, should try to know their minds. 82",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996436331758149,
+        "minimumContentConfidenceScore": 0.8905808364603299,
+        "blockTypeConfidenceScore": 0.9999746090656421
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 468,
+      "bottomRightX": 329,
+      "bottomRightY": 495,
+      "content": "यदि राज्याभिलाषेण सचिवोऽधर्ममाचरेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989095572598266,
+        "minimumContentConfidenceScore": 0.9827134439541919,
+        "blockTypeConfidenceScore": 0.9999786619922026
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 495,
+      "bottomRightX": 354,
+      "bottomRightY": 528,
+      "content": "नृपतौ बाधकं कुर्याद् धर्मं तं ह्योनतां नयेत् ॥८३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9053766397667029,
+        "minimumContentConfidenceScore": 0.7556669639403784,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 527,
+      "bottomRightX": 385,
+      "bottomRightY": 602,
+      "content": "If a minister with a view to have the kingdom for himself practises incantation aiming at harming the king, the king should take measures to reduce the efficacy. 83",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999949442283524,
+        "minimumContentConfidenceScore": 0.9995246532827695,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 602,
+      "bottomRightX": 327,
+      "bottomRightY": 632,
+      "content": "आभिचारिकमत्यर्थं कुर्वाणं तु विधातयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9455514919611401,
+        "minimumContentConfidenceScore": 0.8716648014640245,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 632,
+      "bottomRightX": 354,
+      "bottomRightY": 663,
+      "content": "प्रवासयेद् ब्राह्मणं तु पार्थिवश्चाभिचारिकम् ॥८४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9627626971382648,
+        "minimumContentConfidenceScore": 0.833181466360122,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 661,
+      "bottomRightX": 385,
+      "bottomRightY": 756,
+      "content": "If a minister for melovelont purpose performs incantation (*abhlcāra*) excessively the king should get him killed, if that person happens to be a *brāhmaṇa*, he should be banished from the country. 84",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914872668936426,
+        "minimumContentConfidenceScore": 0.8230010501758016,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 756,
+      "bottomRightX": 327,
+      "bottomRightY": 785,
+      "content": "एषा धर्मोपधा ज्ञेया तैरमात्यान् सतार्ज्जयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8322164924339791,
+        "minimumContentConfidenceScore": 0.4499903843088404,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 785,
+      "bottomRightX": 355,
+      "bottomRightY": 816,
+      "content": "एतादृशीं तथैवान्यामुपधां धर्मतश्चरेत् ॥८५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9743057193569806,
+        "minimumContentConfidenceScore": 0.9321419388458577,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 815,
+      "bottomRightX": 386,
+      "bottomRightY": 890,
+      "content": "This is to be known as *dharmaṇḍadhā*, with this a king should subjugate the ministers. A king should follow this kind of *upadhā* in right manner. 85",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9849162481119921,
+        "minimumContentConfidenceScore": 0.74530955409529,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 918,
+      "bottomRightX": 391,
+      "bottomRightY": 947,
+      "content": "1. तरज्ञाता स्वयं ज्ञाता न गृह्णीयात् M. 2. बाधिकं B.V.T 3. सुतान् B.T.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9518230789837153,
+        "minimumContentConfidenceScore": 0.5287165799912559,
+        "blockTypeConfidenceScore": 0.9366109529398982
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 87,
+      "bottomRightX": 677,
+      "bottomRightY": 118,
+      "content": "कोशाध्यक्षान् समामन्त्र्य राजामात्यान् प्रतारयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9773902552399683,
+        "minimumContentConfidenceScore": 0.9512291579193798,
+        "blockTypeConfidenceScore": 0.9974116499213461
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 118,
+      "bottomRightX": 693,
+      "bottomRightY": 150,
+      "content": "पुत्रानन्यान् प्रति तथा मन्त्रसंवरणाक्षमान् ॥८६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9888460939319852,
+        "minimumContentConfidenceScore": 0.9740234129312848,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 143,
+      "bottomRightX": 726,
+      "bottomRightY": 240,
+      "content": "The king should have secret agreement with the treasurers, who are trusted and capable of maintaining secrecy, and with their help deceive the ministers, his sons and others (with the following device). 86",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983836046822092,
+        "minimumContentConfidenceScore": 0.9670023432936564,
+        "blockTypeConfidenceScore": 0.99996864893943
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 236,
+      "bottomRightX": 670,
+      "bottomRightY": 268,
+      "content": "अयं हि प्रचुरः कोषो मदायतो नरोत्तम।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8738668733137173,
+        "minimumContentConfidenceScore": 0.6270897207785489,
+        "blockTypeConfidenceScore": 0.9999625696857427
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 265,
+      "bottomRightX": 698,
+      "bottomRightY": 293,
+      "content": "आनये तव संमत्या तद् यदि त्वं प्रतीक्षसि ॥८७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9537964868765824,
+        "minimumContentConfidenceScore": 0.6719117822276139,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 291,
+      "bottomRightX": 669,
+      "bottomRightY": 319,
+      "content": "तवार्थलग्नादस्माकं जोवनं च भविष्यति।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9465426790315445,
+        "minimumContentConfidenceScore": 0.8892762554835786,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 319,
+      "bottomRightX": 700,
+      "bottomRightY": 351,
+      "content": "त्वं चापि प्रचुरैः कोषैः किं किं वा न करिष्यसि ॥८८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9703017690906381,
+        "minimumContentConfidenceScore": 0.7547479139713487,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 347,
+      "bottomRightX": 731,
+      "bottomRightY": 494,
+      "content": "(The treasurer will say) \"O best of men! I have abundant wealth with me, if you want to have them, I may bring them to you with your consent. When these wealths will be with you, we shall be able to live a comfortable life by your grace. What is there you shall never be able to obtain such amount of wealth (in your life). 87-8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982284030079989,
+        "minimumContentConfidenceScore": 0.9505096993966127,
+        "blockTypeConfidenceScore": 0.9992532350373858
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 490,
+      "bottomRightX": 677,
+      "bottomRightY": 520,
+      "content": "एवमन्यैः कोषगतैरुपायैर्नृपसत्तमः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.945136424673161,
+        "minimumContentConfidenceScore": 0.9085312691173695,
+        "blockTypeConfidenceScore": 0.9998886709202175
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 518,
+      "bottomRightX": 704,
+      "bottomRightY": 551,
+      "content": "पुत्रामात्यादिकान् सर्वान् सततं परिशोधयेत् ॥८९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.990704213650897,
+        "minimumContentConfidenceScore": 0.9818618156919652,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 546,
+      "bottomRightX": 734,
+      "bottomRightY": 597,
+      "content": "Thus the king by this and similar means relating to treasury should test the ministers, sons and all others. 89",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999936397415748,
+        "minimumContentConfidenceScore": 0.9996457113076649,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 592,
+      "bottomRightX": 681,
+      "bottomRightY": 624,
+      "content": "कोषदोपकरान् हन्यात् कर्तुमिच्छन् विवासयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9532950961803589,
+        "minimumContentConfidenceScore": 0.9193090007765127,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 622,
+      "bottomRightX": 708,
+      "bottomRightY": 654,
+      "content": "द्वैधचित्तान् विमन्येत कुर्याद् वै कोशरक्षणम् ॥९०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9657460923175517,
+        "minimumContentConfidenceScore": 0.9132665931630318,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 651,
+      "bottomRightX": 738,
+      "bottomRightY": 796,
+      "content": "The king should kill those who waste the treasure, banish those who are bent upon to destroy the treasury; they should be banish from the country. Those who are in divided mind (not sincere) in preserving the treasury they should be removed from their positions; the king must protect the treasury. 90",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969718512961412,
+        "minimumContentConfidenceScore": 0.8805641369795919,
+        "blockTypeConfidenceScore": 0.9999927282861518
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 791,
+      "bottomRightX": 685,
+      "bottomRightY": 823,
+      "content": "दासीश्च शिल्पिनीवृंढा मेधाद्युतिमतीः स्त्रियः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.911981752253113,
+        "minimumContentConfidenceScore": 0.7766413700506406,
+        "blockTypeConfidenceScore": 0.9998885517387568
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 818,
+      "bottomRightX": 712,
+      "bottomRightY": 852,
+      "content": "अन्तर्वहिश्च या यान्ति विदिताः सचिवादिभिः ॥९१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.968724424308068,
+        "minimumContentConfidenceScore": 0.8492343583806329,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 847,
+      "bottomRightX": 687,
+      "bottomRightY": 878,
+      "content": "ता राजा रहसि स्थित्वा भार्यादिभिरलक्षितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9707828715685368,
+        "minimumContentConfidenceScore": 0.9263793359783684,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 872,
+      "bottomRightX": 713,
+      "bottomRightY": 905,
+      "content": "अभिमन्त्र्याथ संमन्त्र्य प्रेषयेत् सचिवान् प्रति ॥९२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9502972587508817,
+        "minimumContentConfidenceScore": 0.8483906920856088,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 901,
+      "bottomRightX": 742,
+      "bottomRightY": 936,
+      "content": "A king without being observed by his wives should invite",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998264870882633,
+        "minimumContentConfidenceScore": 0.998514359228314,
+        "blockTypeConfidenceScore": 0.9997208897724099
+      },
+      "type": "text"
+    }
+  ]
+}

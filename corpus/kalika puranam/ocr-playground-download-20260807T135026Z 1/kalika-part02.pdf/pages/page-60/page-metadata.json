@@ -1,0 +1,600 @@
+{
+  "index": 59,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 786
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9577142520738585,
+    "minimumPageConfidenceScore": 0.1401917082171302
+  },
+  "blocks": [
+    {
+      "topLeftX": 49,
+      "topLeftY": 42,
+      "bottomRightX": 151,
+      "bottomRightY": 63,
+      "content": "Chapter Nine",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999879600193025,
+        "minimumContentConfidenceScore": 0.9999843838268748,
+        "blockTypeConfidenceScore": 0.9994558844077962
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 703,
+      "topLeftY": 56,
+      "bottomRightX": 724,
+      "bottomRightY": 74,
+      "content": "45",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999761587100603,
+        "minimumContentConfidenceScore": 0.9999761587100603,
+        "blockTypeConfidenceScore": 0.999999724901756
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 98,
+      "bottomRightX": 370,
+      "bottomRightY": 186,
+      "content": "On the fourteenth day of the bright fortnight of the moon in the month of Caitra (March-April) she worshipped Śiva, day and night with the flowers of palāśa (the tree Butea Frondosa); thus passed that day. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9695443988042663,
+        "minimumContentConfidenceScore": 0.5618316066357079,
+        "blockTypeConfidenceScore": 0.9999337240286982
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 187,
+      "bottomRightX": 297,
+      "bottomRightY": 214,
+      "content": "वैशाखस्य तृतीयायां शुक्लायां सयवोदनैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8647999954597552,
+        "minimumContentConfidenceScore": 0.49826782580646994,
+        "blockTypeConfidenceScore": 0.9982701713105476
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 214,
+      "bottomRightX": 297,
+      "bottomRightY": 240,
+      "content": "पूजयित्वा हरं देवं हव्यैर्मासं चरन्त्यनु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9492567619982678,
+        "minimumContentConfidenceScore": 0.8602798232110743,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 240,
+      "bottomRightX": 331,
+      "bottomRightY": 264,
+      "content": "निनाय सा निराहारा स्मरन्ती वृषवाहनम् ॥ १२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916612469506151,
+        "minimumContentConfidenceScore": 0.9625516314727561,
+        "blockTypeConfidenceScore": 0.9999719866022398
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 264,
+      "bottomRightX": 366,
+      "bottomRightY": 373,
+      "content": "In the third day of the bright fortnight of the moon in the month Vaiśākha (April-May) she worshipped Hara with the rice cooked with barley, and for the entire month offered him the oblation of ghee; passed the time thinking about him without taking food. 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9924324377223549,
+        "minimumContentConfidenceScore": 0.6595035099493441,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 378,
+      "bottomRightX": 300,
+      "bottomRightY": 407,
+      "content": "ज्येष्ठस्य पूणिमारात्रौ सम्पूज्य वृषवाहनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9587822456376603,
+        "minimumContentConfidenceScore": 0.899108030795692,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 407,
+      "bottomRightX": 312,
+      "bottomRightY": 432,
+      "content": "वसनैर्वृ हतीपुष्पैनिराहारा निनाय ताम् ॥ १३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9456305761874885,
+        "minimumContentConfidenceScore": 0.7478370078396683,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 432,
+      "bottomRightX": 367,
+      "bottomRightY": 499,
+      "content": "On the full-moon night of the month of Jyeṣṭha (May-June) she worshipped Śiva with the offerings of clothes and Vṛhatī flowers; thus she passed that night. 13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9804381447696623,
+        "minimumContentConfidenceScore": 0.7381582401774799,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 500,
+      "bottomRightX": 300,
+      "bottomRightY": 524,
+      "content": "आपाढस्य चतुर्दश्यां शुक्लायां कृत्तिवाससः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9535183843880901,
+        "minimumContentConfidenceScore": 0.8174777875744813,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 524,
+      "bottomRightX": 333,
+      "bottomRightY": 551,
+      "content": "वृहतीकुसुमैः पूजा देवस्याकारि वै तया ॥ १४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9852151969328611,
+        "minimumContentConfidenceScore": 0.9590877541081351,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 551,
+      "bottomRightX": 363,
+      "bottomRightY": 617,
+      "content": "On the fourteenth day of the bright fortnight of the moon in the month of Āsādha (June-July) she worshipped Hara with Vṛhatī flowers. 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9922388356024324,
+        "minimumContentConfidenceScore": 0.8146376344601546,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 618,
+      "bottomRightX": 308,
+      "bottomRightY": 646,
+      "content": "श्रावणस्य सिताष्टम्यां चतुर्दश्याञ्च सा शिवम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9792482314409683,
+        "minimumContentConfidenceScore": 0.9089911211770885,
+        "blockTypeConfidenceScore": 0.9999874831811497
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 646,
+      "bottomRightX": 331,
+      "bottomRightY": 674,
+      "content": "यज्ञोपवीतैर्वासोभिः पवित्रैरप्यपूजयत् ॥ १५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9747212143913252,
+        "minimumContentConfidenceScore": 0.8954621348422998,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 672,
+      "bottomRightX": 362,
+      "bottomRightY": 758,
+      "content": "On the eighth day and the fourteenth day of the bright fortnight of the moon in the month of Śrāvaṇa (July-August) she worshipped Śiva with the offerings of sacred thread (yajñopavita), clothes and kuda grass. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9614671442922115,
+        "minimumContentConfidenceScore": 0.1401917082171302,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 758,
+      "bottomRightX": 297,
+      "bottomRightY": 785,
+      "content": "भाद्रं कृष्णत्रयोदश्यां पुष्पैर्नानाविधैः फलैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.970383747947051,
+        "minimumContentConfidenceScore": 0.9285046753595153,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 785,
+      "bottomRightX": 320,
+      "bottomRightY": 814,
+      "content": "संपूज्याध चतुर्दश्यां चकार जलभोजनम् ॥ १६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9761374734291068,
+        "minimumContentConfidenceScore": 0.8609872952597845,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 815,
+      "bottomRightX": 362,
+      "bottomRightY": 907,
+      "content": "On the thirteenth day of the dark fortnight of the moon in the month of Bhādra (August-September) she offered a variety of flowers and fruits to Śiva and worshipped him again on the fourteenth day (of the same month) and then she took water. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961157003994258,
+        "minimumContentConfidenceScore": 0.8290258174871185,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 918,
+      "bottomRightX": 138,
+      "bottomRightY": 939,
+      "content": "1. यज्यैर्मासं V. M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9173063842542911,
+        "minimumContentConfidenceScore": 0.6801265553502169,
+        "blockTypeConfidenceScore": 0.8248300258015793
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 945,
+      "bottomRightX": 101,
+      "bottomRightY": 966,
+      "content": "2. फल V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948252914503888,
+        "minimumContentConfidenceScore": 0.9878920160074129,
+        "blockTypeConfidenceScore": 0.999515887136354
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 94,
+      "bottomRightX": 651,
+      "bottomRightY": 123,
+      "content": "इति व्रतं यदारब्धं पुरा सत्या तदेव तु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.969604673047564,
+        "minimumContentConfidenceScore": 0.8103003537725124,
+        "blockTypeConfidenceScore": 0.9995532840069266
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 122,
+      "bottomRightX": 688,
+      "bottomRightY": 148,
+      "content": "सावित्रीसहितो ब्रह्मा जगामाध हरान्तिकम् ॥ १७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9788558548183838,
+        "minimumContentConfidenceScore": 0.9309126849270095,
+        "blockTypeConfidenceScore": 0.9999893904859
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 151,
+      "bottomRightX": 716,
+      "bottomRightY": 214,
+      "content": "In the past when Satī thus commenced the observance of the religious vow (vrata) Brahmā along with Sāvitri come to Hara. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9673787813443945,
+        "minimumContentConfidenceScore": 0.5248238779424198,
+        "blockTypeConfidenceScore": 0.9999905825550351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 217,
+      "bottomRightX": 651,
+      "bottomRightY": 244,
+      "content": "वासुदेवोऽपि भगवान् सह लक्ष्म्या तदन्तिकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9623201350560507,
+        "minimumContentConfidenceScore": 0.8013919926861206,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 244,
+      "bottomRightX": 685,
+      "bottomRightY": 271,
+      "content": "प्रस्थं हिमवतः शम्भुः स्थितो यत्र गर्भः सह ॥ १८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9688205141860621,
+        "minimumContentConfidenceScore": 0.7578619460449653,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 275,
+      "bottomRightX": 713,
+      "bottomRightY": 342,
+      "content": "Lord Vāsudeva too, accompanied by Lakṣmī, came down to the slope of the Himālayas where Hara was residing with his retinue (gaṇa). 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940692105878647,
+        "minimumContentConfidenceScore": 0.9178543865079862,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 343,
+      "bottomRightX": 651,
+      "bottomRightY": 373,
+      "content": "तो तु दृष्ट्वा ब्रह्मकृष्णो सस्त्रोको संगतो हरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9279536472082287,
+        "minimumContentConfidenceScore": 0.752704545783776,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 372,
+      "bottomRightX": 681,
+      "bottomRightY": 399,
+      "content": "यवोचितं समाभाष्य पप्रच्छागमनं तयोः ॥ १९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9533289474818397,
+        "minimumContentConfidenceScore": 0.8600105516862674,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 399,
+      "bottomRightX": 710,
+      "bottomRightY": 464,
+      "content": "Hara having seen Brahmā and Kṛṣṇa, accompanied by their consorts, coming towards him, with due regard, enquired about the purpose of their visit. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990715866642114,
+        "minimumContentConfidenceScore": 0.9830210142025693,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 466,
+      "bottomRightX": 658,
+      "bottomRightY": 495,
+      "content": "तथाविधांस्तु तान् दृष्ट्वा दाम्पत्यभावसंयुतान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.957895701597408,
+        "minimumContentConfidenceScore": 0.7988414596529082,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 494,
+      "bottomRightX": 680,
+      "bottomRightY": 518,
+      "content": "काञ्चिदीहाञ्च मनसा चक्रे दारपरिग्रहे ॥ २० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9660644175409122,
+        "minimumContentConfidenceScore": 0.8910190964842968,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 517,
+      "bottomRightX": 713,
+      "bottomRightY": 563,
+      "content": "After Hara had seen them in conjugal position with their respective wives he strongly felt the desire for having a wife. 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998353873786836,
+        "minimumContentConfidenceScore": 0.9971016112743128,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 563,
+      "bottomRightX": 647,
+      "bottomRightY": 589,
+      "content": "अथागमनहेतु न कथयध्वञ्च तत्त्वतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8480943603414648,
+        "minimumContentConfidenceScore": 0.5876819950763276,
+        "blockTypeConfidenceScore": 0.999967456924635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 589,
+      "bottomRightX": 673,
+      "bottomRightY": 614,
+      "content": "किमर्थमागता यूयं किं कार्यं वोऽत्र विद्यते ॥ २१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9092070968722441,
+        "minimumContentConfidenceScore": 0.47003568231661663,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 613,
+      "bottomRightX": 706,
+      "bottomRightY": 676,
+      "content": "Then he asked: \"Sirs! tell me really the purpose of your visit. Why have you come here? What business have you got here?\" 21",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960529007105188,
+        "minimumContentConfidenceScore": 0.9068633472244227,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 677,
+      "bottomRightX": 640,
+      "bottomRightY": 704,
+      "content": "इति पृष्ठौ त्र्यम्बकेन ब्रह्मा लोकपितामहः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8775459250392356,
+        "minimumContentConfidenceScore": 0.47815829522577236,
+        "blockTypeConfidenceScore": 0.9999880792130387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 704,
+      "bottomRightX": 668,
+      "bottomRightY": 731,
+      "content": "उवाच च महादेवं विष्णुना परिचोदितः ॥ २२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9723920958675857,
+        "minimumContentConfidenceScore": 0.829289966227398,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 730,
+      "bottomRightX": 706,
+      "bottomRightY": 794,
+      "content": "The two thus having been asked by Tryambaka (Śiva) Brahmā, the progenitor of the people, being goaded by Viṣṇu, spoke to Mahādeva. 22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986116591907281,
+        "minimumContentConfidenceScore": 0.9858354519124852,
+        "blockTypeConfidenceScore": 0.9999779467683537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 536,
+      "topLeftY": 798,
+      "bottomRightX": 580,
+      "bottomRightY": 823,
+      "content": "ब्रह्मोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957458489979549,
+        "minimumContentConfidenceScore": 0.9957458489979549,
+        "blockTypeConfidenceScore": 0.5562220978876978
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 824,
+      "bottomRightX": 618,
+      "bottomRightY": 851,
+      "content": "यदर्थमागतवावां तच्छृणुस्त्र त्रिलोचन ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9021677387173915,
+        "minimumContentConfidenceScore": 0.6553388833364566,
+        "blockTypeConfidenceScore": 0.9998477929052435
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 851,
+      "bottomRightX": 658,
+      "bottomRightY": 881,
+      "content": "विशेषतत्त्व देवार्थं विश्वार्थञ्च वृषध्वज ॥ २३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9039472536327124,
+        "minimumContentConfidenceScore": 0.6100466620980485,
+        "blockTypeConfidenceScore": 0.999952795348734
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 895,
+      "bottomRightX": 454,
+      "bottomRightY": 917,
+      "content": "1. वेद M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8428338770219056,
+        "minimumContentConfidenceScore": 0.6983137840835004,
+        "blockTypeConfidenceScore": 0.9990653199537421
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 919,
+      "bottomRightX": 482,
+      "bottomRightY": 941,
+      "content": "2. सर्वलोक M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8563335499801443,
+        "minimumContentConfidenceScore": 0.5749382555778156,
+        "blockTypeConfidenceScore": 0.9999725826157975
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 945,
+      "bottomRightX": 481,
+      "bottomRightY": 967,
+      "content": "3. परिचोदितः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776883473433823,
+        "minimumContentConfidenceScore": 0.933289394176023,
+        "blockTypeConfidenceScore": 0.9999825957461574
+      },
+      "type": "references"
+    }
+  ]
+}

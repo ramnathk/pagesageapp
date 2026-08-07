@@ -1,0 +1,626 @@
+{
+  "index": 91,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 743
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.949789980816297,
+    "minimumPageConfidenceScore": 0.12180590861235524
+  },
+  "blocks": [
+    {
+      "topLeftX": 33,
+      "topLeftY": 65,
+      "bottomRightX": 67,
+      "bottomRightY": 84,
+      "content": "546",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999678238470275,
+        "minimumContentConfidenceScore": 0.999678238470275,
+        "blockTypeConfidenceScore": 0.9999998349410235
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 621,
+      "topLeftY": 53,
+      "bottomRightX": 721,
+      "bottomRightY": 76,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952497510584831,
+        "minimumContentConfidenceScore": 0.9952497510584831,
+        "blockTypeConfidenceScore": 0.9997723556669511
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 106,
+      "bottomRightX": 382,
+      "bottomRightY": 175,
+      "content": "to great that I along with my mount Garuḍa reached the bottom of the ocean. O slayer of Andhaka! since then I am here, in the deep water of the ocean for a long time. 35-38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931557017151091,
+        "minimumContentConfidenceScore": 0.8652262379734093,
+        "blockTypeConfidenceScore": 0.9998435027025123
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 176,
+      "bottomRightX": 317,
+      "bottomRightY": 203,
+      "content": "नाधापि सा महामाया नुदते। मां महेश्वर।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8668371323090969,
+        "minimumContentConfidenceScore": 0.5631478110685478,
+        "blockTypeConfidenceScore": 0.9954917745865179
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 204,
+      "bottomRightX": 344,
+      "bottomRightY": 228,
+      "content": "मदर्थमागता देवा ब्रह्मेन्द्रायाः समन्ततः ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8264417514444464,
+        "minimumContentConfidenceScore": 0.6738303016697574,
+        "blockTypeConfidenceScore": 0.9999500538028578
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 228,
+      "bottomRightX": 317,
+      "bottomRightY": 253,
+      "content": "तेऽपि बद्धा महादेव्या मायापाशेन वै हठात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9320166837408569,
+        "minimumContentConfidenceScore": 0.7750466223215755,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 253,
+      "bottomRightX": 344,
+      "bottomRightY": 278,
+      "content": "तस्मान्तो ह्यनुगृह्णीष्व नयेदानीं शिवालये ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8206547844080412,
+        "minimumContentConfidenceScore": 0.6571656939404781,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 278,
+      "bottomRightX": 318,
+      "bottomRightY": 301,
+      "content": "तां च प्रसादयिष्यामः सम्यग्वन्धविहिसया।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9218958801950421,
+        "minimumContentConfidenceScore": 0.7399306584200867,
+        "blockTypeConfidenceScore": 0.9999401605169844
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 304,
+      "bottomRightX": 385,
+      "bottomRightY": 437,
+      "content": "O Maheśvara! the gods headed by Brahmā and Indra, who had come here from all directions for my sake, had also been bounded by the noose of māyā by the goddess, Mahāmāyā suddenly. Therefore, please favour us, take us to the abode of Śivā (Mahāmāyā). We shall propitiate her once we become free from the bondage. 39-41a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974011631389614,
+        "minimumContentConfidenceScore": 0.9546582139015017,
+        "blockTypeConfidenceScore": 0.9999802116501774
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 439,
+      "bottomRightX": 348,
+      "bottomRightY": 464,
+      "content": "हरेस्तद्वचनं श्रुत्वा ह्यहं च करुणायुतः ॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9605291857786881,
+        "minimumContentConfidenceScore": 0.8854007529992813,
+        "blockTypeConfidenceScore": 0.9998765144262002
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 465,
+      "bottomRightX": 321,
+      "bottomRightY": 490,
+      "content": "उवाच परमप्रोत्या विधिविष्णू प्रति स्वयम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9275567636541633,
+        "minimumContentConfidenceScore": 0.7147730762078476,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 490,
+      "bottomRightX": 348,
+      "bottomRightY": 516,
+      "content": "ईश्वर्याः कामपूर्वायाः कवचं सुमनोहरम् ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9821757182498297,
+        "minimumContentConfidenceScore": 0.9417512494913949,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 519,
+      "bottomRightX": 387,
+      "bottomRightY": 606,
+      "content": "Having heard those words of Hari I (Mahādeva) being compassionate to them revealed the kavaca of the goddess, whose epithet began with the word kāma (Kāmākhyā) to Brahmā and Viṣṇu. 41b-42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910039077864854,
+        "minimumContentConfidenceScore": 0.7907126963899225,
+        "blockTypeConfidenceScore": 0.9999824765407688
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 613,
+      "bottomRightX": 355,
+      "bottomRightY": 639,
+      "content": "बद्ध्वा शरीरे चाप्लाव्य पश्चाद् गच्छन्तु तां प्रति।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9685265277047216,
+        "minimumContentConfidenceScore": 0.9000941105984943,
+        "blockTypeConfidenceScore": 0.9999567288990747
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 639,
+      "bottomRightX": 383,
+      "bottomRightY": 666,
+      "content": "अहं निवदकवचस्तेनाहं मायया त्विह ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9189125825511132,
+        "minimumContentConfidenceScore": 0.7573570296133034,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 666,
+      "bottomRightX": 348,
+      "bottomRightY": 691,
+      "content": "न बद्धो मम संसर्गात् तथा चेह वृहस्पतिः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.933087025892985,
+        "minimumContentConfidenceScore": 0.7487035703090573,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 691,
+      "bottomRightX": 376,
+      "bottomRightY": 719,
+      "content": "तस्माद् यूयं तु कवचं ³शृणुष्व ⁴वचनान्मम ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.938399337001035,
+        "minimumContentConfidenceScore": 0.6187363661250016,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 724,
+      "bottomRightX": 389,
+      "bottomRightY": 855,
+      "content": "You fasten the kavaca to your body and then shall be able to come out to the surface of the water, then shall proceed towards here. I have got that kavaca fastened to my body, and hence, am not bounded by māyā, so also Bṛhaspati, due to my companionship. Therefore I am telling the kavaca, all of you listen to it. 43-44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993234424041071,
+        "minimumContentConfidenceScore": 0.9673569815311707,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 859,
+      "bottomRightX": 353,
+      "bottomRightY": 886,
+      "content": "येन सौख्यात् समुत्स्तव्य द्रव्यामः परमेश्वरीम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8791157716268264,
+        "minimumContentConfidenceScore": 0.5805102375816134,
+        "blockTypeConfidenceScore": 0.9998419534582696
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 886,
+      "bottomRightX": 382,
+      "bottomRightY": 912,
+      "content": "ॐ कामाख्याकवचस्य ⁵ऋषिर्वृहस्पतिः स्मृतः ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9634844701866884,
+        "minimumContentConfidenceScore": 0.9141724160600067,
+        "blockTypeConfidenceScore": 0.9998547049825197
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 935,
+      "bottomRightX": 376,
+      "bottomRightY": 963,
+      "content": "1. दयते M. 2. ...लयम् M. 3. शृणन्तु M 4. वदनात् 5. मुनिः V",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9313639447756049,
+        "minimumContentConfidenceScore": 0.5472676026001111,
+        "blockTypeConfidenceScore": 0.8298823064166956
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 99,
+      "bottomRightX": 689,
+      "bottomRightY": 125,
+      "content": "देवी कामेश्वरी तस्य अनुष्टुप्छन्द इष्यते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9617378057456067,
+        "minimumContentConfidenceScore": 0.8690719025332727,
+        "blockTypeConfidenceScore": 0.9995293449265248
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 126,
+      "bottomRightX": 715,
+      "bottomRightY": 153,
+      "content": "विनियोगः सर्वसिद्धौ तं च शृण्वन्तु देवताः ॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912997224435979,
+        "minimumContentConfidenceScore": 0.9748235898389771,
+        "blockTypeConfidenceScore": 0.999977350747961
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 158,
+      "bottomRightX": 728,
+      "bottomRightY": 293,
+      "content": "After you hear this you shall easily come up to the surface from the bottom of the sea, and then all of us shall behold the great goddess. Om, of this Kāmākhyā-kavaca Bṛhaspati is the sage (seer), Kāmeśvarī is the goddess, and anuṣṭup is the metre. It's use is for achieving all objectives; all gods listen to it. 45-46",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9924764211147338,
+        "minimumContentConfidenceScore": 0.6802119784994549,
+        "blockTypeConfidenceScore": 0.9995625741191665
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 295,
+      "bottomRightX": 697,
+      "bottomRightY": 321,
+      "content": "²शिरः कामेश्वरी देवी कामाख्या चक्षुषी मम।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9408913380581728,
+        "minimumContentConfidenceScore": 0.7215502998103988,
+        "blockTypeConfidenceScore": 0.9960544238106477
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 322,
+      "bottomRightX": 722,
+      "bottomRightY": 347,
+      "content": "सारदा ³कर्णयुगलं त्रिपुरावदनं तथा ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9643367928543084,
+        "minimumContentConfidenceScore": 0.8850047274563381,
+        "blockTypeConfidenceScore": 0.9999899865198352
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 347,
+      "bottomRightX": 698,
+      "bottomRightY": 375,
+      "content": "कण्ठे पातु महामाया हृदि कामेश्वरी पुनः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954343600704921,
+        "minimumContentConfidenceScore": 0.9843522694081198,
+        "blockTypeConfidenceScore": 0.9999933243243502
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 375,
+      "bottomRightX": 723,
+      "bottomRightY": 399,
+      "content": "कामाख्या जठरे पातु शारदा मां तु नाभितः ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9922804525694506,
+        "minimumContentConfidenceScore": 0.9570932794749228,
+        "blockTypeConfidenceScore": 0.9999837877990074
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 400,
+      "bottomRightX": 700,
+      "bottomRightY": 428,
+      "content": "त्रिपुरा पार्श्वयोः पातु महामाया तु मेहने।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9800868252458367,
+        "minimumContentConfidenceScore": 0.8889379430788619,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 428,
+      "bottomRightX": 724,
+      "bottomRightY": 454,
+      "content": "गुदे कामेश्वरी पातु कामाख्योरुद्धये तु माम् ॥४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9505059041709564,
+        "minimumContentConfidenceScore": 0.7281852893673413,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 454,
+      "bottomRightX": 695,
+      "bottomRightY": 479,
+      "content": "जानुनोः शारदा पातु त्रिपुरा पातु जङ्घ्योः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8978356326298754,
+        "minimumContentConfidenceScore": 0.5815756249892976,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 479,
+      "bottomRightX": 721,
+      "bottomRightY": 505,
+      "content": "महामाया पादयुगे नित्यं रक्षतु कामदा ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9643762542825886,
+        "minimumContentConfidenceScore": 0.8931148676077091,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 505,
+      "bottomRightX": 697,
+      "bottomRightY": 530,
+      "content": "केशे कोटेश्वरी पातु नासायां पातु दीपिका।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9364563221399206,
+        "minimumContentConfidenceScore": 0.688567692362981,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 530,
+      "bottomRightX": 722,
+      "bottomRightY": 557,
+      "content": "भैरवी दन्तसंघाते मातंग्यवतु चाञ्चयोः ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9280181553603415,
+        "minimumContentConfidenceScore": 0.7465858961753669,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 557,
+      "bottomRightX": 699,
+      "bottomRightY": 584,
+      "content": "बाह्योर्मा ललिता पातु पाण्योस्तु वनवासिनी।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8656554352779178,
+        "minimumContentConfidenceScore": 0.6170574888467231,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 584,
+      "bottomRightX": 724,
+      "bottomRightY": 611,
+      "content": "विन्ध्यवासिन्यङ्गुलिषु श्लोकामा नखकोटिषु ॥५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8585631414631975,
+        "minimumContentConfidenceScore": 0.7777290343599305,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 611,
+      "bottomRightX": 701,
+      "bottomRightY": 637,
+      "content": "रोमकृपेषु सर्वेषु गुप्तकामा सदावतु।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9687952849122881,
+        "minimumContentConfidenceScore": 0.9404820605341926,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 465,
+      "topLeftY": 637,
+      "bottomRightX": 726,
+      "bottomRightY": 664,
+      "content": "पादाङ्गुलिपार्णिभागे पातु मां भुवनेश्वरी ॥५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9623538419757288,
+        "minimumContentConfidenceScore": 0.8206521887921367,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 664,
+      "bottomRightX": 701,
+      "bottomRightY": 691,
+      "content": "जिह्वायां पातु मां सेतुः कः कण्ठाभ्यन्तरेऽवतु।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9864249497307066,
+        "minimumContentConfidenceScore": 0.9443021284977567,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 691,
+      "bottomRightX": 727,
+      "bottomRightY": 717,
+      "content": "लः पातु चान्तरे वक्ष हः पातु जठरान्तरे ॥५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9895091119992986,
+        "minimumContentConfidenceScore": 0.9579050515199223,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 717,
+      "bottomRightX": 704,
+      "bottomRightY": 742,
+      "content": "सामोन्दुः पातु मां ⁵वस्ताविन्दुविन्द्वन्तरेऽवतु।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9442285615187591,
+        "minimumContentConfidenceScore": 0.8439598262118735,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 742,
+      "bottomRightX": 729,
+      "bottomRightY": 767,
+      "content": "⁶तकारस्त्वचि मां पातु रकारोऽस्यिषु सर्वदा ॥५५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9665101212826048,
+        "minimumContentConfidenceScore": 0.8347578164827897,
+        "blockTypeConfidenceScore": 0.9999541065280364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 767,
+      "bottomRightX": 706,
+      "bottomRightY": 794,
+      "content": "लकारः सर्वनाडीषु ईकारः सर्वसन्धिषु।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9252725281282197,
+        "minimumContentConfidenceScore": 0.8285832404034156,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 470,
+      "topLeftY": 794,
+      "bottomRightX": 730,
+      "bottomRightY": 820,
+      "content": "चन्द्रः स्नायुषु मां पातु विन्दुमज्जासु सन्ततम् ॥५६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917541850938392,
+        "minimumContentConfidenceScore": 0.9497535854858875,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 820,
+      "bottomRightX": 708,
+      "bottomRightY": 846,
+      "content": "पूर्वस्यां विजि चाग्नेय्यां दक्षिणे नैऋते तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9100761999988065,
+        "minimumContentConfidenceScore": 0.7121032101219064,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 846,
+      "bottomRightX": 733,
+      "bottomRightY": 874,
+      "content": "वारुणे चैव वायध्यां कौवेरे हरमन्दिरे ॥५७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.865439431167459,
+        "minimumContentConfidenceScore": 0.7039878177981079,
+        "blockTypeConfidenceScore": 0.9999747282700929
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 887,
+      "bottomRightX": 733,
+      "bottomRightY": 947,
+      "content": "1. उच्यते M 2. शिवः V 3. वर्ण V 4. कोटिकां M 5. दन्तौ दुष्टं\nविन्द्वन्तरेऽवतु M. 6. ककारः V",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9139936757479147,
+        "minimumContentConfidenceScore": 0.521000499193662,
+        "blockTypeConfidenceScore": 0.9768186568919976
+      },
+      "type": "references"
+    }
+  ]
+}

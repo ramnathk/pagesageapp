@@ -1,0 +1,665 @@
+{
+  "index": 2,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1024,
+    "width": 757
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9444359271418845,
+    "minimumPageConfidenceScore": 0.19167895197898735
+  },
+  "blocks": [
+    {
+      "topLeftX": 53,
+      "topLeftY": 30,
+      "bottomRightX": 84,
+      "bottomRightY": 48,
+      "content": "272",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962244073085407,
+        "minimumContentConfidenceScore": 0.9962244073085407,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 635,
+      "topLeftY": 33,
+      "bottomRightX": 735,
+      "bottomRightY": 57,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9922481580990826,
+        "minimumContentConfidenceScore": 0.9922481580990826,
+        "blockTypeConfidenceScore": 0.9999982943947677
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 72,
+      "bottomRightX": 380,
+      "bottomRightY": 138,
+      "content": "The mother of the world (Pārvatī) always used to be by the side of her father the way Kālindī remains by the side of the sun. 56",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9696429977063805,
+        "minimumContentConfidenceScore": 0.5916660329670931,
+        "blockTypeConfidenceScore": 0.9999109585905241
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 139,
+      "bottomRightX": 311,
+      "bottomRightY": 165,
+      "content": "अर्थकदा तां निकटे निधान हिमवदुमिरिः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7211043333261739,
+        "minimumContentConfidenceScore": 0.29812234845178975,
+        "blockTypeConfidenceScore": 0.9976219596505026
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 166,
+      "bottomRightX": 336,
+      "bottomRightY": 192,
+      "content": "तनयेः सह सङ्गम्य स्थितः परमकौतुकात् ॥५७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.854957440441685,
+        "minimumContentConfidenceScore": 0.6140677109253987,
+        "blockTypeConfidenceScore": 0.9999873639751784
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 193,
+      "bottomRightX": 293,
+      "bottomRightY": 216,
+      "content": "अचागतस्तत्र मुनिर्निरदो देवलोकतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8912513763458362,
+        "minimumContentConfidenceScore": 0.7947644241258975,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 217,
+      "bottomRightX": 336,
+      "bottomRightY": 243,
+      "content": "हिमवन्तं सुखासीनं सुतैः सार्धं ददर्श सः ॥५८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.871117673240413,
+        "minimumContentConfidenceScore": 0.6318775612531701,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 244,
+      "bottomRightX": 379,
+      "bottomRightY": 329,
+      "content": "One day while the mountain Himavat was with her in the company of his sons in a joyous mood there arrived the divine sage Nārada from the abode of gods, and he found Himavat sitting comfortably with his sons. 57-58.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996923197725707,
+        "minimumContentConfidenceScore": 0.9908407653900635,
+        "blockTypeConfidenceScore": 0.999967456924635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 330,
+      "bottomRightX": 314,
+      "bottomRightY": 354,
+      "content": "अपश्यन्निकटे कालीं श्लालिकामिव सूर्यः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7354678857408399,
+        "minimumContentConfidenceScore": 0.5374703201867779,
+        "blockTypeConfidenceScore": 0.999984503032491
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 355,
+      "bottomRightX": 362,
+      "bottomRightY": 380,
+      "content": "ज्योत्स्नामिव सुखांशोस्तु सम्यग्बुद्धां शरन्निशि ॥५९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8452066690469238,
+        "minimumContentConfidenceScore": 0.5642666696387795,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 381,
+      "bottomRightX": 379,
+      "bottomRightY": 443,
+      "content": "He beheld Kālikā by the side of Himavat, who resembled the realm of the sun, who was like the splendour of the moon increasing in autumnal nights. 59",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997225077121809,
+        "minimumContentConfidenceScore": 0.9968347887775659,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 445,
+      "bottomRightX": 301,
+      "bottomRightY": 469,
+      "content": "पूजितस्तेन गिरिणा कृतासन-परिग्रहः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9668010711751801,
+        "minimumContentConfidenceScore": 0.9271406372748794,
+        "blockTypeConfidenceScore": 0.9999781851762466
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 470,
+      "bottomRightX": 321,
+      "bottomRightY": 496,
+      "content": "नारदः प्रथमं श्वेतं वृत्तान्तं पर्यपूच्छत ॥६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9235412865393403,
+        "minimumContentConfidenceScore": 0.8320665521755716,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 497,
+      "bottomRightX": 379,
+      "bottomRightY": 560,
+      "content": "Nārada took his seat after he was worshipped by the mountain (Himavat), and first enquired from the mountain about the happenings (at that moment). 60",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998023511824045,
+        "minimumContentConfidenceScore": 0.9979097666310552,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 561,
+      "bottomRightX": 311,
+      "bottomRightY": 585,
+      "content": "ततो विदितवृत्तान्तो नारदो मेनकां प्रति।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9671693641199786,
+        "minimumContentConfidenceScore": 0.8962488765235347,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 586,
+      "bottomRightX": 337,
+      "bottomRightY": 611,
+      "content": "उवाच ह्येयन् वाच्यं मुनिवनियविशारदः ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.809842014654096,
+        "minimumContentConfidenceScore": 0.6476399646063715,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 613,
+      "bottomRightX": 377,
+      "bottomRightY": 656,
+      "content": "Nārada, the expert in speech, having known the details about them said to Menakā delighting her. 61",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971607446700013,
+        "minimumContentConfidenceScore": 0.9759836768646052,
+        "blockTypeConfidenceScore": 0.9999907017622996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 185,
+      "topLeftY": 659,
+      "bottomRightX": 248,
+      "bottomRightY": 680,
+      "content": "नारद उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8795514225159056,
+        "minimumContentConfidenceScore": 0.7659705649741574,
+        "blockTypeConfidenceScore": 0.7531964424802323
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 683,
+      "bottomRightX": 306,
+      "bottomRightY": 709,
+      "content": "एषा ते मनया रुच्यां शुद्धांशोरिव वधिता।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7354291678879399,
+        "minimumContentConfidenceScore": 0.36194314622524637,
+        "blockTypeConfidenceScore": 0.9998824734521726
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 709,
+      "bottomRightX": 330,
+      "bottomRightY": 735,
+      "content": "आज्ञा कला शैलराज सर्वलक्षणशालिनी ॥६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8148832414732091,
+        "minimumContentConfidenceScore": 0.5155929916384472,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 735,
+      "bottomRightX": 311,
+      "bottomRightY": 759,
+      "content": "शम्भोर्भवित्री वधिता सानुकूला सदा हरेः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8950434664052358,
+        "minimumContentConfidenceScore": 0.8515794415256709,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 759,
+      "bottomRightX": 336,
+      "bottomRightY": 785,
+      "content": "तस्य चित्तं वधे चैषा करिष्यति तपस्विनी ॥६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8982838795971431,
+        "minimumContentConfidenceScore": 0.5041848750204814,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 785,
+      "bottomRightX": 127,
+      "bottomRightY": 805,
+      "content": "Nārada said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9588803696506951,
+        "minimumContentConfidenceScore": 0.923332559754529,
+        "blockTypeConfidenceScore": 0.9854757420904751
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 809,
+      "bottomRightX": 375,
+      "bottomRightY": 877,
+      "content": "This charming daughter of yours has grown up like the first digit of the moon. O king of the mountains! (this daughter of yours) possesses all the auspicious signs shall be",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994263688006638,
+        "minimumContentConfidenceScore": 0.9875832881020432,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 896,
+      "bottomRightX": 371,
+      "bottomRightY": 926,
+      "content": "1. स्वामीनं M. 2. नारदो मुनिवनियः M. 3. मेनकापतिम् 4. हरेः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8522999423295031,
+        "minimumContentConfidenceScore": 0.3765412269066721,
+        "blockTypeConfidenceScore": 0.5270385457764737
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 74,
+      "bottomRightX": 730,
+      "bottomRightY": 139,
+      "content": "the consort of Sambhu and shall always remain favourably inclined so him. This ascetic daughter of yours shall also keep his (Sambhu) mind under her control. 62-63",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987397170292927,
+        "minimumContentConfidenceScore": 0.8175223997539697,
+        "blockTypeConfidenceScore": 0.9999929667012066
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 139,
+      "bottomRightX": 665,
+      "bottomRightY": 165,
+      "content": "स चाप्येनामृते जायां नान्यायुद्वाहमिष्यति।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8804823302883873,
+        "minimumContentConfidenceScore": 0.7299602582032545,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 165,
+      "bottomRightX": 687,
+      "bottomRightY": 191,
+      "content": "एतयोर्गादृशः प्रेमा व्योदिवन्नय तादृशः ॥६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7958265267271893,
+        "minimumContentConfidenceScore": 0.3402044043886739,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 192,
+      "bottomRightX": 659,
+      "bottomRightY": 216,
+      "content": "भूतो वा भविता वापि माधुना च प्रवर्तते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9180132073072385,
+        "minimumContentConfidenceScore": 0.8210979848377306,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 217,
+      "bottomRightX": 683,
+      "bottomRightY": 243,
+      "content": "अनया सुरकार्याणि कर्तथ्यानि यहूनि च ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9027611969142285,
+        "minimumContentConfidenceScore": 0.6896280054017015,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 244,
+      "bottomRightX": 730,
+      "bottomRightY": 315,
+      "content": "He shall never marry any other wife except her. The type of conjugal love as of these two had never been before, nor exists now, nor shall ever be in future, she shall accomplish many a deeds for the gods. 64-65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992975686377034,
+        "minimumContentConfidenceScore": 0.9795653735883844,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 316,
+      "bottomRightX": 653,
+      "bottomRightY": 339,
+      "content": "अनयेन गिरिश्रेष्ठ अर्धनारीस्वरो हरः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8999984722780507,
+        "minimumContentConfidenceScore": 0.8007512402486349,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 340,
+      "bottomRightX": 700,
+      "bottomRightY": 365,
+      "content": "भविष्यति च सोहृदज्योत्स्नर्यवामृतात्मनः ॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9409539187929439,
+        "minimumContentConfidenceScore": 0.7672875728694285,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 366,
+      "bottomRightX": 731,
+      "bottomRightY": 385,
+      "content": "O Lord of the mountains! with this (daughter of yours)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992396436830976,
+        "minimumContentConfidenceScore": 0.9936179390894058,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 387,
+      "bottomRightX": 731,
+      "bottomRightY": 429,
+      "content": "Hara shall remain as arddhanārtśvara (half-male-half-female) like the nectar-soul (moon) with the splendour. 66",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9874004011746518,
+        "minimumContentConfidenceScore": 0.835495043816617,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 431,
+      "bottomRightX": 659,
+      "bottomRightY": 455,
+      "content": "शरीरार्धं हुरस्यैषा करिष्यति निजास्पदे।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8117196657041682,
+        "minimumContentConfidenceScore": 0.663790828570166,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 455,
+      "bottomRightX": 687,
+      "bottomRightY": 481,
+      "content": "स्वर्णगौरी सुवर्णाभा तपसा तोमिते हरेः ॥६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9102607609605441,
+        "minimumContentConfidenceScore": 0.6667144971041604,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 482,
+      "bottomRightX": 730,
+      "bottomRightY": 534,
+      "content": "The Kālī of the hue of golden-white, who glitters like the gold, shall acquire the half of the body of Hara for her own, after she would make Hara pleased by her austerity. 67",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962563642282042,
+        "minimumContentConfidenceScore": 0.8849376468985308,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 536,
+      "bottomRightX": 683,
+      "bottomRightY": 562,
+      "content": "विश्वं दग्धौरी रिवयं काली तव पुत्री भविष्यति।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8308716356835009,
+        "minimumContentConfidenceScore": 0.40960614483972796,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 563,
+      "bottomRightX": 715,
+      "bottomRightY": 588,
+      "content": "गौरीति नाम्ना पश्चात्तु स्वातिमेषा ममिष्यति ॥६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8822036379504282,
+        "minimumContentConfidenceScore": 0.699563993136386,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 590,
+      "bottomRightX": 729,
+      "bottomRightY": 636,
+      "content": "This Kālī shall shine as the bright lightning, and hence she shall be known by the name Gauri. 68",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980447842579827,
+        "minimumContentConfidenceScore": 0.9730650057701673,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 636,
+      "bottomRightX": 668,
+      "bottomRightY": 661,
+      "content": "मान्यस्यै त्वमिमां दातुं मनः कर्तुं मिहाह्येति।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7181284297549185,
+        "minimumContentConfidenceScore": 0.5031343618547888,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 661,
+      "bottomRightX": 687,
+      "bottomRightY": 687,
+      "content": "इदं घोषाशु देवानां न प्रकाशं करिष्यति ॥६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.851585109249067,
+        "minimumContentConfidenceScore": 0.45334010054367496,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 688,
+      "bottomRightX": 729,
+      "bottomRightY": 744,
+      "content": "You must not harbour the idea of giving her in marriage to any one else; this is the secret of the gods, and you should not divulge it. 69",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999823520586328,
+        "minimumContentConfidenceScore": 0.9973741134177133,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 533,
+      "topLeftY": 745,
+      "bottomRightX": 612,
+      "bottomRightY": 768,
+      "content": "मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9014415570720973,
+        "minimumContentConfidenceScore": 0.81237772134296,
+        "blockTypeConfidenceScore": 0.9985407458975983
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 769,
+      "bottomRightX": 658,
+      "bottomRightY": 794,
+      "content": "इति तस्य वचः श्रुत्वा देवर्षणैरवस्य च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.916721555368427,
+        "minimumContentConfidenceScore": 0.7149245846705458,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 794,
+      "bottomRightX": 700,
+      "bottomRightY": 820,
+      "content": "उवाच हिमवान् वाच्यं मुनि प्रति विशारदः ॥७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.964571663096507,
+        "minimumContentConfidenceScore": 0.8400911691841038,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 820,
+      "bottomRightX": 511,
+      "bottomRightY": 839,
+      "content": "Mārkandeya said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8404758469902089,
+        "minimumContentConfidenceScore": 0.6828490837901615,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 844,
+      "bottomRightX": 730,
+      "bottomRightY": 883,
+      "content": "Himavān, the wise, having heard these words of the divine sage Nārada said thus. 70",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989484845923589,
+        "minimumContentConfidenceScore": 0.9871768361511033,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 893,
+      "bottomRightX": 473,
+      "bottomRightY": 913,
+      "content": "1. प्रकाश्य V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9182886978532706,
+        "minimumContentConfidenceScore": 0.760286060701564,
+        "blockTypeConfidenceScore": 0.9932512826823363
+      },
+      "type": "text"
+    }
+  ]
+}

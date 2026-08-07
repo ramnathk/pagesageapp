@@ -1,0 +1,587 @@
+{
+  "index": 87,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1016,
+    "width": 761
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9548958832629715,
+    "minimumPageConfidenceScore": 0.17682957558397153
+  },
+  "blocks": [
+    {
+      "topLeftX": 31,
+      "topLeftY": 52,
+      "bottomRightX": 62,
+      "bottomRightY": 71,
+      "content": "264",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972347406231211,
+        "minimumContentConfidenceScore": 0.9972347406231211,
+        "blockTypeConfidenceScore": 0.9999997799213883
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 609,
+      "topLeftY": 51,
+      "bottomRightX": 711,
+      "bottomRightY": 74,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9915771338844935,
+        "minimumContentConfidenceScore": 0.9915771338844935,
+        "blockTypeConfidenceScore": 0.999994002912762
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 94,
+      "bottomRightX": 369,
+      "bottomRightY": 201,
+      "content": "Naraka hearing the massacre of good many *asuras* and also observing the mighty Kṛṣṇa on the mount Garuḍa recollected the curse by Vasiṣṭha, the condition given by Mādhava, the words of the sage Nārada and also the boons with lacuna, granted by Vidhi (Brahmā). 93-94",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838279660884267,
+        "minimumContentConfidenceScore": 0.8259295364027281,
+        "blockTypeConfidenceScore": 0.999893676619871
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 198,
+      "bottomRightX": 331,
+      "bottomRightY": 225,
+      "content": "स प्राप्तकालश्च तथा केशवेन समागतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9207649150988673,
+        "minimumContentConfidenceScore": 0.7630285984869775,
+        "blockTypeConfidenceScore": 0.9973384833691177
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 225,
+      "bottomRightX": 358,
+      "bottomRightY": 253,
+      "content": "युद्धमेव परं मेने स्मरन् वाणवचस्तदा ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9544762794671903,
+        "minimumContentConfidenceScore": 0.8393939034190773,
+        "blockTypeConfidenceScore": 0.9997782007205326
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 249,
+      "bottomRightX": 368,
+      "bottomRightY": 341,
+      "content": "Naraka having observed Keśava approaching him and remembering the words of Bāṇa was convinced that his end was drawing nigh, and he decided that the fighting was the only best course left to him. 95",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902873562139527,
+        "minimumContentConfidenceScore": 0.7833231202675527,
+        "blockTypeConfidenceScore": 0.9999680529300359
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 340,
+      "bottomRightX": 336,
+      "bottomRightY": 366,
+      "content": "स काञ्चनं समागृह्य रथं वज्रध्वजं वरम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8960458046746654,
+        "minimumContentConfidenceScore": 0.5348605499022437,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 364,
+      "bottomRightX": 357,
+      "bottomRightY": 392,
+      "content": "लौहश्चक्राष्टसंयुक्तं विनलवप्रमितं रथम् ॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8021560466500728,
+        "minimumContentConfidenceScore": 0.5981469120065195,
+        "blockTypeConfidenceScore": 0.9999883176260755
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 392,
+      "bottomRightX": 329,
+      "bottomRightY": 418,
+      "content": "युक्तमध्यसहस्रस्तु वज्रध्वजविराजितम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8633402437772443,
+        "minimumContentConfidenceScore": 0.7315616952255426,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 418,
+      "bottomRightX": 329,
+      "bottomRightY": 444,
+      "content": "नानाप्रहरणोपेतं बहुतूणीरसंयुतम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8040184051827831,
+        "minimumContentConfidenceScore": 0.7094230074136129,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 444,
+      "bottomRightX": 358,
+      "bottomRightY": 471,
+      "content": "अगच्छत् समारायाशु नरकः पृथिवीसुतः ॥६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9681221593565985,
+        "minimumContentConfidenceScore": 0.8578563862558719,
+        "blockTypeConfidenceScore": 0.9999881984200047
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 471,
+      "bottomRightX": 369,
+      "bottomRightY": 577,
+      "content": "Naraka, the son of Prṛthvī then immediately rushed to the battlefield riding the best chariot of gold fitted with the flag of thunder (*vajra*), three *nalas* in length, fitted with eight iron wheels, drawn by one thousand horses, equipped with varieties of missiles and many quivers. 96-97",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9783804040436721,
+        "minimumContentConfidenceScore": 0.4483623629049349,
+        "blockTypeConfidenceScore": 0.9999933243243502
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 577,
+      "bottomRightX": 329,
+      "bottomRightY": 604,
+      "content": "स गच्छन् समरायाशु मानुषं भावमचितम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9402083927548057,
+        "minimumContentConfidenceScore": 0.8578584604027996,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 604,
+      "bottomRightX": 358,
+      "bottomRightY": 631,
+      "content": "निन्द्यं तथासुरं मेने स्मरन् पूर्ववचो हरेः ॥६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8967666184715035,
+        "minimumContentConfidenceScore": 0.6119709319540095,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 631,
+      "bottomRightX": 369,
+      "bottomRightY": 713,
+      "content": "Naraka having recollected the words of Hari, spoken to him in the past, while going out for fighting, had forsaken his demonical character and quickly assumed that of the human being. 98",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966529344043136,
+        "minimumContentConfidenceScore": 0.9535636695593929,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 713,
+      "bottomRightX": 329,
+      "bottomRightY": 740,
+      "content": "क्षणात् कृष्णं स ददर्श गरुडोपरि संस्थितम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9718542343404737,
+        "minimumContentConfidenceScore": 0.9147588643743603,
+        "blockTypeConfidenceScore": 0.9999934435319415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 740,
+      "bottomRightX": 358,
+      "bottomRightY": 767,
+      "content": "शङ्खचक्रगदाशाङ्गं वरासिधरमच्युतम् ॥६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9323534510869059,
+        "minimumContentConfidenceScore": 0.8423468430223717,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 767,
+      "bottomRightX": 329,
+      "bottomRightY": 793,
+      "content": "किरोटकुण्डलयुतं श्रीवत्सवक्षसं हरिम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8909113198052232,
+        "minimumContentConfidenceScore": 0.8479902366636896,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 793,
+      "bottomRightX": 366,
+      "bottomRightY": 820,
+      "content": "कौस्तुभोद्भूतमितोरस्कं पीताम्बरधरं परम् ॥७००॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8762248035758319,
+        "minimumContentConfidenceScore": 0.6813641680534773,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 820,
+      "bottomRightX": 369,
+      "bottomRightY": 912,
+      "content": "He immediately perceived Kṛṣṇa, Hari seated on Garuḍa, wearing conch, disc, mace, the bow of horn and a good sword, (in his hand), a crown and earrings; who was shining with the gem *kaustubha* and with *trivatsa* (a hairy hole) on his chest, who was attired in yellow robe. 99-100",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937054867038051,
+        "minimumContentConfidenceScore": 0.752314594148298,
+        "blockTypeConfidenceScore": 0.999719102628379
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 921,
+      "bottomRightX": 135,
+      "bottomRightY": 946,
+      "content": "1. चिपुरप्रतिमं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8524477984230797,
+        "minimumContentConfidenceScore": 0.6103295344603391,
+        "blockTypeConfidenceScore": 0.6442444429709964
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 94,
+      "bottomRightX": 670,
+      "bottomRightY": 122,
+      "content": "स तेन युयुधे वीरो विष्णुना प्रभविष्णुना।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9487495367497655,
+        "minimumContentConfidenceScore": 0.7760101113084501,
+        "blockTypeConfidenceScore": 0.9996725201439116
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 122,
+      "bottomRightX": 705,
+      "bottomRightY": 148,
+      "content": "प्राम्योतिषाधिपो वीरो नरकः पृथिवीसुतः ॥७०१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8760453011941556,
+        "minimumContentConfidenceScore": 0.7112128291379198,
+        "blockTypeConfidenceScore": 0.9999849798550975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 148,
+      "bottomRightX": 708,
+      "bottomRightY": 193,
+      "content": "Heroic Naraka, the son of Prṛthvī, the king of Prāgīyotiṣa fought with the powerful Viṣṇu. 101",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9698859282031004,
+        "minimumContentConfidenceScore": 0.7031580337053044,
+        "blockTypeConfidenceScore": 0.9997528210462462
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 193,
+      "bottomRightX": 670,
+      "bottomRightY": 220,
+      "content": "स युध्यत् कृष्णनिकटे कालिकां कालिकोपमाम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9501366765609938,
+        "minimumContentConfidenceScore": 0.8586804963496932,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 220,
+      "bottomRightX": 705,
+      "bottomRightY": 246,
+      "content": "रक्तास्यनयनां दीर्घां खड्गशक्तिधरा तदा ॥७०२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8901965346303893,
+        "minimumContentConfidenceScore": 0.7580056250652397,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 246,
+      "bottomRightX": 705,
+      "bottomRightY": 273,
+      "content": "अपश्यज्जगतां धात्रां कामास्यामपि मोहिनीम् ॥७०३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8414925086105602,
+        "minimumContentConfidenceScore": 0.5734733123482967,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 273,
+      "bottomRightX": 708,
+      "bottomRightY": 341,
+      "content": "While fighting he observed tall Kālikā by the side of Kṛṣṇa, similar to Kālikā, with red face and red eyes, wearing sword and *sakri* (lance) and also Kāmākhyā, the protractress of the world, the enchantress. 102-103",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9770014122007699,
+        "minimumContentConfidenceScore": 0.6842508597413359,
+        "blockTypeConfidenceScore": 0.9999827149515604
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 341,
+      "bottomRightX": 670,
+      "bottomRightY": 367,
+      "content": "स विस्मितस्तदा भीतस्तां दृष्ट्वा जगता प्रसूम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8591172997605252,
+        "minimumContentConfidenceScore": 0.5247010862452582,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 367,
+      "bottomRightX": 705,
+      "bottomRightY": 394,
+      "content": "योद्ध्यभिमित्ये तदा युयुधे नरकोऽसुरः ॥७०४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8219438347072533,
+        "minimumContentConfidenceScore": 0.43394780535962585,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 394,
+      "bottomRightX": 708,
+      "bottomRightY": 478,
+      "content": "The demon Naraka having seen Kāmākhyā, the mother of the world siding Kṛṣṇa was surprised and frightened, he then fought the battle for its sake as the fighting was the only course left. 104",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999174470711715,
+        "minimumContentConfidenceScore": 0.9848649621186344,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 478,
+      "bottomRightX": 670,
+      "bottomRightY": 504,
+      "content": "तेन सार्धं तदा कृष्णः कृत्वा सुमहदद्भुतम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9331385235367052,
+        "minimumContentConfidenceScore": 0.7990793806327015,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 504,
+      "bottomRightX": 705,
+      "bottomRightY": 531,
+      "content": "युद्धं यादृक् पुरा भूतं न देवे न च मानुषे ॥७०५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9752794131873749,
+        "minimumContentConfidenceScore": 0.9085461592643324,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 531,
+      "bottomRightX": 708,
+      "bottomRightY": 598,
+      "content": "Then Kṛṣṇa fought an unprecedented terrible battle with Naraka, never before such a fight was fought by the god or the man. 105",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988726767961898,
+        "minimumContentConfidenceScore": 0.7545343483793633,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 598,
+      "bottomRightX": 661,
+      "bottomRightY": 624,
+      "content": "ततस्तेनाथ भीमेन युद्धकेलि स माधवः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9280574913728572,
+        "minimumContentConfidenceScore": 0.7858453991373012,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 624,
+      "bottomRightX": 682,
+      "bottomRightY": 651,
+      "content": "चिरं कृत्वा जपानाथ देवेन्द्रं प्रतिहर्षयन् ॥७०६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9607266267476123,
+        "minimumContentConfidenceScore": 0.8556533865794759,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 651,
+      "bottomRightX": 640,
+      "bottomRightY": 677,
+      "content": "सुदर्शनेन चक्रेण मध्यदेशे तदा हरिः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.973699468936611,
+        "minimumContentConfidenceScore": 0.9205362781627381,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 677,
+      "bottomRightX": 682,
+      "bottomRightY": 704,
+      "content": "द्विधा चिच्छेद नरकंखण्डितोऽन्यपतद् भुवि ॥७०७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8991998020760248,
+        "minimumContentConfidenceScore": 0.8479029155428593,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 704,
+      "bottomRightX": 711,
+      "bottomRightY": 778,
+      "content": "Mādhava sportingly fighting with him for a long time killed him by cutting him into pieces at the middle with his disc Sādarśana Naraka being killed fell on the ground to the delight of Devendra. 106-107",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9921893023782489,
+        "minimumContentConfidenceScore": 0.834507471054081,
+        "blockTypeConfidenceScore": 0.9999120312845954
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 778,
+      "bottomRightX": 647,
+      "bottomRightY": 804,
+      "content": "विभक्ततच्छरीरं तु भूमौ निपतितं तदा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9689944561213487,
+        "minimumContentConfidenceScore": 0.8943349922066098,
+        "blockTypeConfidenceScore": 0.9999907017622996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 804,
+      "bottomRightX": 682,
+      "bottomRightY": 831,
+      "content": "विराजन्ते वज्रभिन्नो यथा गौरिकपर्यतः ॥७०८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9273967076197515,
+        "minimumContentConfidenceScore": 0.7718254443794087,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 831,
+      "bottomRightX": 711,
+      "bottomRightY": 889,
+      "content": "After the body of Naraka was cut into two pieces the two parts fell on the ground which looked like a safron colour mountain, divided by Indra with *vajra* (thunder). 108",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993359636073583,
+        "minimumContentConfidenceScore": 0.9897276805624808,
+        "blockTypeConfidenceScore": 0.9998553008697935
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 897,
+      "bottomRightX": 699,
+      "bottomRightY": 921,
+      "content": "1. भीमः B. V. 2. \"पाशकरां तथा M. 3. कामाख्यां कामरूपिणीम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8985390800120846,
+        "minimumContentConfidenceScore": 0.5165006025665455,
+        "blockTypeConfidenceScore": 0.9655693060015617
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 921,
+      "bottomRightX": 510,
+      "bottomRightY": 946,
+      "content": "4. सहतोऽन्यपतद् भुवि V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9569770869615697,
+        "minimumContentConfidenceScore": 0.8329892662531762,
+        "blockTypeConfidenceScore": 0.9998524167122075
+      },
+      "type": "footer"
+    }
+  ]
+}

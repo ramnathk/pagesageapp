@@ -1,0 +1,613 @@
+{
+  "index": 83,
+  "dimensions": {
+    "dpi": 126,
+    "height": 1018,
+    "width": 770
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9574271434184,
+    "minimumPageConfidenceScore": 0.20417033282138128
+  },
+  "blocks": [
+    {
+      "topLeftX": 48,
+      "topLeftY": 60,
+      "bottomRightX": 191,
+      "bottomRightY": 84,
+      "content": "Chapter Sixty One",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999635053410211,
+        "minimumContentConfidenceScore": 0.999920198566023,
+        "blockTypeConfidenceScore": 0.9905499358930511
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 699,
+      "topLeftY": 54,
+      "bottomRightX": 729,
+      "bottomRightY": 71,
+      "content": "447",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999723442092404,
+        "minimumContentConfidenceScore": 0.9999723442092404,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 103,
+      "bottomRightX": 343,
+      "bottomRightY": 130,
+      "content": "भद्रकात्यास्तु मन्त्रेण भद्रकालीं प्रपूजयेत् ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8534740069674974,
+        "minimumContentConfidenceScore": 0.5279795367132856,
+        "blockTypeConfidenceScore": 0.9985690356729218
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 131,
+      "bottomRightX": 375,
+      "bottomRightY": 173,
+      "content": "An adept should worship Bhadrakālī with mantras prescribed for Bhadrakālī. 37b",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9789849820277045,
+        "minimumContentConfidenceScore": 0.8897128405684516,
+        "blockTypeConfidenceScore": 0.999924546211394
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 173,
+      "bottomRightX": 303,
+      "bottomRightY": 199,
+      "content": "पूजयेद् भूतिवृद्धं ययमेत्ता एवाष्टयोगिनीः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7364468646131619,
+        "minimumContentConfidenceScore": 0.4299930173114547,
+        "blockTypeConfidenceScore": 0.9998377824705392
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 199,
+      "bottomRightX": 352,
+      "bottomRightY": 224,
+      "content": "जयन्तीं मङ्गलां कालीं भद्रकालीं कपालिनीम् ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9658437028776022,
+        "minimumContentConfidenceScore": 0.8357375721567158,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 224,
+      "bottomRightX": 319,
+      "bottomRightY": 252,
+      "content": "दुर्गो शिवां क्षमां धात्रीं दलेष्वष्टसु पूजयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8956574971215469,
+        "minimumContentConfidenceScore": 0.6155574112587806,
+        "blockTypeConfidenceScore": 0.9999883176260755
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 253,
+      "bottomRightX": 382,
+      "bottomRightY": 337,
+      "content": "An adept should worship the following eight yoginīs for the sake of welfare and prosperity: Jayantī, Maṅgalā, Kālī, Bhadrakālī, Kapālīnī, Durgā, Śivā, Kṣamā and Dhātrī—these are to be worshipped on the eight petals (of the lotus). 38-39a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9841569869341716,
+        "minimumContentConfidenceScore": 0.869599957866979,
+        "blockTypeConfidenceScore": 0.9999862911193472
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 338,
+      "bottomRightX": 346,
+      "bottomRightY": 365,
+      "content": "यदोग्रचण्डातन्त्रेण सा देवो तत्र पूज्यते ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9712545657655117,
+        "minimumContentConfidenceScore": 0.8908792424223893,
+        "blockTypeConfidenceScore": 0.9998547049825197
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 365,
+      "bottomRightX": 323,
+      "bottomRightY": 390,
+      "content": "योगिन्यस्तत्र पूज्याः स्युरष्टावन्याश्च भैरव।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9582407476564407,
+        "minimumContentConfidenceScore": 0.8681869054710213,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 390,
+      "bottomRightX": 352,
+      "bottomRightY": 416,
+      "content": "कौशिकी शिवदूती च उमा हैमवतीश्वरी ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9531105710155664,
+        "minimumContentConfidenceScore": 0.8533261960476611,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 416,
+      "bottomRightX": 326,
+      "bottomRightY": 441,
+      "content": "धाकम्भरी च दुर्गा च सप्तमी च महौदरी।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9543363646258353,
+        "minimumContentConfidenceScore": 0.8559007965480436,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 442,
+      "bottomRightX": 388,
+      "bottomRightY": 528,
+      "content": "O Bhairava! if the goddess is worshipped according to the Ugrācaṇḍā-tantra, then eight different yoginīs are also to be worshipped there: Kauśikī, Śivadūtī, Umā, Haimavatī, Iśvarī, Śākambharī, and the seventh is Durgā, and Mahodarī.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9849103638261404,
+        "minimumContentConfidenceScore": 0.8665663333287549,
+        "blockTypeConfidenceScore": 0.9999434979901243
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 343,
+      "topLeftY": 529,
+      "bottomRightX": 388,
+      "bottomRightY": 546,
+      "content": "39b-41a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998663896862012,
+        "minimumContentConfidenceScore": 0.9998663896862012,
+        "blockTypeConfidenceScore": 0.9966618760838811
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 550,
+      "bottomRightX": 357,
+      "bottomRightY": 578,
+      "content": "उमायाः सौम्यमूर्तस्तु तन्त्रं त्वं शृणु भैरव ॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.926618920098314,
+        "minimumContentConfidenceScore": 0.8280609975135318,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 579,
+      "bottomRightX": 329,
+      "bottomRightY": 603,
+      "content": "पादिः समाप्तिसहितः फडन्तो नान्त एव च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9869246464949134,
+        "minimumContentConfidenceScore": 0.9731570958774848,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 604,
+      "bottomRightX": 358,
+      "bottomRightY": 631,
+      "content": "एकाक्षरस्त्यक्षरस्य उमामन्त्र इति स्मृतः ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9491475145854252,
+        "minimumContentConfidenceScore": 0.7523885041922979,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 630,
+      "bottomRightX": 392,
+      "bottomRightY": 744,
+      "content": "O Bhairava! listen to the tantra of the gentle shape of Umā: the syllable beginning with pa and together with visarga, and in addition to this the syllable ending with phat, or without it, thus the mantra of Umā is called of one syllable or three syllables. 41b-42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9879443936239226,
+        "minimumContentConfidenceScore": 0.614985400906733,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 744,
+      "bottomRightX": 321,
+      "bottomRightY": 769,
+      "content": "सुवर्णसदृशीं गौरीं भुजद्वयसमन्विताम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9572748722185765,
+        "minimumContentConfidenceScore": 0.942839872668678,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 769,
+      "bottomRightX": 362,
+      "bottomRightY": 794,
+      "content": "नीलारविन्दं वामेन पाणिना विभ्रतीं सदा ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9802642832955434,
+        "minimumContentConfidenceScore": 0.9105937693144979,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 795,
+      "bottomRightX": 340,
+      "bottomRightY": 821,
+      "content": "शुक्लं तु चामरं धृत्वा भर्गस्याङ्गेऽभ्रं दक्षिणे।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9451560296021578,
+        "minimumContentConfidenceScore": 0.7652357266755064,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 821,
+      "bottomRightX": 368,
+      "bottomRightY": 848,
+      "content": "विन्यस्य दक्षिणं ह्रस्तं तिष्ठन्तीं परिचिन्तयेत् ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.928323590461588,
+        "minimumContentConfidenceScore": 0.6156997274723149,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 848,
+      "bottomRightX": 399,
+      "bottomRightY": 918,
+      "content": "One should meditate upon Gauri, with two arms, resembling gold, always holding a blue lotus in her left hand, putting down her right hand with a white cāmara (hairy tail of yak)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9899163014343108,
+        "minimumContentConfidenceScore": 0.7410832594676279,
+        "blockTypeConfidenceScore": 0.9999759203026506
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 939,
+      "bottomRightX": 140,
+      "bottomRightY": 964,
+      "content": "1. प्रपूजने M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9833483994175682,
+        "minimumContentConfidenceScore": 0.9512757634718013,
+        "blockTypeConfidenceScore": 0.7890005434401212
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 934,
+      "bottomRightX": 404,
+      "bottomRightY": 960,
+      "content": "2. प्रतिगृह्यते M. 3. भर्गस्यांथे M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9372900394138274,
+        "minimumContentConfidenceScore": 0.7092692178670389,
+        "blockTypeConfidenceScore": 0.9960674407947397
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 94,
+      "bottomRightX": 730,
+      "bottomRightY": 142,
+      "content": "in it on the right part of the body of Śiva and in standing posture. 43-44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999688176664497,
+        "minimumContentConfidenceScore": 0.9974014932623085,
+        "blockTypeConfidenceScore": 0.9923049890162671
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 141,
+      "bottomRightX": 674,
+      "bottomRightY": 166,
+      "content": "विनापि शम्भुं रुद्राणीं भक्तस्तु परिचिन्तयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812745885243238,
+        "minimumContentConfidenceScore": 0.9535220391376739,
+        "blockTypeConfidenceScore": 0.9998362332642592
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 166,
+      "bottomRightX": 701,
+      "bottomRightY": 192,
+      "content": "द्विभुजां स्वर्णगौराङ्गीं पद्मचामरधारिणीम् ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.942595375869403,
+        "minimumContentConfidenceScore": 0.8683581445901428,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 192,
+      "bottomRightX": 661,
+      "bottomRightY": 213,
+      "content": "व्याघ्रचर्मस्थिते पद्मे पद्मासनगता सदा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9729659190205572,
+        "minimumContentConfidenceScore": 0.9228563096857569,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 216,
+      "bottomRightX": 732,
+      "bottomRightY": 303,
+      "content": "A devotee should always meditate upon Rudrāṇī, even without Śambhu, as having two arms, with a body of gold reddish colour, wearing a lotus and a cāmara, always sitting in a lotus-posture on a lotus lying upon a tiger skin. 45-46a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971702483373801,
+        "minimumContentConfidenceScore": 0.9505634175817638,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 304,
+      "bottomRightX": 701,
+      "bottomRightY": 330,
+      "content": "एतस्याः पूजने प्रोक्ता बष्टौ वेतालभैरव ॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9449800459046197,
+        "minimumContentConfidenceScore": 0.6852492266384226,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 465,
+      "topLeftY": 330,
+      "bottomRightX": 691,
+      "bottomRightY": 356,
+      "content": "योगिन्यो नार्यिकाश्चापि पृथक्त्वेन व्यवस्थिताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9054407836767882,
+        "minimumContentConfidenceScore": 0.8156296641614788,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 357,
+      "bottomRightX": 701,
+      "bottomRightY": 381,
+      "content": "जया च विजया चैव मातङ्गी ललिता तथा ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9938212444590547,
+        "minimumContentConfidenceScore": 0.9800554257739577,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 382,
+      "bottomRightX": 684,
+      "bottomRightY": 407,
+      "content": "नारायण्यथ सावित्री स्वधा स्वाहा तथाऽष्टमी।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9289245589381725,
+        "minimumContentConfidenceScore": 0.7578972431925115,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 409,
+      "bottomRightX": 733,
+      "bottomRightY": 497,
+      "content": "O Vetāla and Bhairava! with regard to her worship eight yoginīs are mentioned, and also eight nāyikās stated separately: Jayā and Vijayā, Mātaṅgī and Lalitā, Nārāyaṇī and Sāvitrī, Svadhā and Svāhā is the eighth. 46b-48a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943512636065882,
+        "minimumContentConfidenceScore": 0.906476618618392,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 497,
+      "bottomRightX": 704,
+      "bottomRightY": 523,
+      "content": "पूर्वं शुम्भो निशुम्भश्च दानवौ भ्रातरावुभौ ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9428886215555671,
+        "minimumContentConfidenceScore": 0.887587966145564,
+        "blockTypeConfidenceScore": 0.9999839070045525
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 523,
+      "bottomRightX": 673,
+      "bottomRightY": 547,
+      "content": "वभूवतुर्महासत्त्वौ महाकायो महावलो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8320093630474896,
+        "minimumContentConfidenceScore": 0.7273040428492673,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 547,
+      "bottomRightX": 704,
+      "bottomRightY": 573,
+      "content": "अन्यकस्य सुतौ द्वौ तौ दन्तिनाविव दुर्मदौ ॥४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9309411534969287,
+        "minimumContentConfidenceScore": 0.8155578154811941,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 575,
+      "bottomRightX": 734,
+      "bottomRightY": 664,
+      "content": "In ancient times there were two demon brothers, namely, Śumbha and Niśumbha, of great courage, with huge bodies and great strength; they were the two sons of the demon Andhaka, who were like two mad elephants. 48b-49",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9953472730111073,
+        "minimumContentConfidenceScore": 0.8670456227103531,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 665,
+      "bottomRightX": 664,
+      "bottomRightY": 691,
+      "content": "मया विनिहते तस्मिन्नन्यकाश्ये महावले।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9699322435861587,
+        "minimumContentConfidenceScore": 0.9018125563417737,
+        "blockTypeConfidenceScore": 0.9999841454156853
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 691,
+      "bottomRightX": 707,
+      "bottomRightY": 717,
+      "content": "ससेन्यवाहनो तौ तु पातालतलमाश्रितौ ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9576684855534975,
+        "minimumContentConfidenceScore": 0.8794215649445695,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 718,
+      "bottomRightX": 738,
+      "bottomRightY": 787,
+      "content": "The one called Andhaka of great prowess having been killed by me, these two along with their army and mounts had gone to the nether world and settled there. 50",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998482524744723,
+        "minimumContentConfidenceScore": 0.9980684627206535,
+        "blockTypeConfidenceScore": 0.9999850990607846
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 788,
+      "bottomRightX": 681,
+      "bottomRightY": 814,
+      "content": "ततस्तप्त्वा तपस्तोत्रं ब्रह्मणन्तो महासुरौ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9214844101347065,
+        "minimumContentConfidenceScore": 0.7594953592660528,
+        "blockTypeConfidenceScore": 0.9994515805439553
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 814,
+      "bottomRightX": 711,
+      "bottomRightY": 841,
+      "content": "सम्यक् तदाज्ञोपयतां स मुप्रीतो वरं ददौ ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9311858887646,
+        "minimumContentConfidenceScore": 0.7357973690306763,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 842,
+      "bottomRightX": 741,
+      "bottomRightY": 911,
+      "content": "Afterwards these two great demons by practising severe austerities fully satisfied Brahmā, and being satisfied he granted a boon (to them). 51",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996760933252891,
+        "minimumContentConfidenceScore": 0.9975466852359857,
+        "blockTypeConfidenceScore": 0.9994946888815189
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 930,
+      "bottomRightX": 644,
+      "bottomRightY": 957,
+      "content": "* वभतुर्महाकायो महासत्त्वो महावलो। अधिकः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9331449093909617,
+        "minimumContentConfidenceScore": 0.8537449981464285,
+        "blockTypeConfidenceScore": 0.988151010737294
+      },
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "index": 40,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9533603000482785,
+    "minimumPageConfidenceScore": 0.16693221437619138
+  },
+  "blocks": [
+    {
+      "topLeftX": 44,
+      "topLeftY": 57,
+      "bottomRightX": 76,
+      "bottomRightY": 77,
+      "content": "310",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999728210205924,
+        "minimumContentConfidenceScore": 0.9999728210205924,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 623,
+      "topLeftY": 53,
+      "bottomRightX": 725,
+      "bottomRightY": 77,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972509702308209,
+        "minimumContentConfidenceScore": 0.9972509702308209,
+        "blockTypeConfidenceScore": 0.9999978542401274
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 103,
+      "bottomRightX": 380,
+      "bottomRightY": 224,
+      "content": "Thou art Brahmā, Viṣṇu, Hara, Mahendra, Sūrya (the sun), Soma (the moon), Vāyu (the wind), Kubera (the lord of wealth), Varuṇa (the lord of the oceans), Śamana (the destroyer) and the (lord of) rākṣasas (the demons); and neither Śeṣa (the mythical serpent Ananta) nor any one else is different from Thee. 88",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918455486547884,
+        "minimumContentConfidenceScore": 0.7989015402138065,
+        "blockTypeConfidenceScore": 0.9999580400908106
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 225,
+      "bottomRightX": 331,
+      "bottomRightY": 320,
+      "content": "त्वं भूमिधौ च सदां चापि पन्था-\nस्त्व स्थावरो जङ्गमो भूवलस्थः ।\nज्ञानं ज्ञेयं ध्यानगम्यं च तत्त्वं\nपरात्परं व्यक्तरूपं परेषाम् ॥८६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8420668538759876,
+        "minimumContentConfidenceScore": 0.2572743197182754,
+        "blockTypeConfidenceScore": 0.9953800295083591
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 321,
+      "bottomRightX": 378,
+      "bottomRightY": 429,
+      "content": "Thou art bhāmi (the earth), dyau (the heaven), the pāsha of those who live in the heaven (gods), movable and immovable, the earth in the water(?), the knowledge and the knowable, the essence of reality, that might be known by meditation only, the supreme of the supremes, and manifestation of others. 89",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9826803587587662,
+        "minimumContentConfidenceScore": 0.6073418253875512,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 431,
+      "bottomRightX": 323,
+      "bottomRightY": 478,
+      "content": "त्वं पुरुषः परमात्मा प्रधानं\nत्वं हि व्यायानागमो ज्ञानगम्यः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9796542263217347,
+        "minimumContentConfidenceScore": 0.815529452433037,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 482,
+      "bottomRightX": 338,
+      "bottomRightY": 529,
+      "content": "भावः कृत्यं पञ्चरूपी समस्तं-\nरासाद्यस्ते गोचरास्तद्भवाय ॥६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9378678525072954,
+        "minimumContentConfidenceScore": 0.7761022303992768,
+        "blockTypeConfidenceScore": 0.9999815229018083
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 533,
+      "bottomRightX": 380,
+      "bottomRightY": 655,
+      "content": "Thou art puruṣa (passive entity), i oramātmā (the supreme soul), pradhāna, (the Primordial Force), the superior (part) of āgama, knowable by pure knowledge only, the real and conceivable, in the form equilibrium of five (senses), the object of the sense organs which could be obtained (by the sense organs) as real entity. 90",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847126217357637,
+        "minimumContentConfidenceScore": 0.314826012167716,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 657,
+      "bottomRightX": 350,
+      "bottomRightY": 755,
+      "content": "कीर्तिः कोव्यः स्तुत्यरूपी स्तुतिश्च\nद्रष्टा दृश्यः स्वयेयुक् स्थावरश्च ।\nनित्योऽनित्यो मुक्तयोगो वियोगो\nदानादाने भेदसामप्रयोगः ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.918988028738237,
+        "minimumContentConfidenceScore": 0.3540201518062119,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 757,
+      "bottomRightX": 380,
+      "bottomRightY": 882,
+      "content": "Thou art the glory and glorious, the praise, the object of the praise, the seer, the object of vision, the repository of calmness, the immovable, the eternal, non-eternal, the liberated one, the attachment and the detached one, the strategy of applying dāna (liberal gift), adāna (absence of it i.e. fight), bheda (dividing) and sāma (conciliation). 91",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898397075383748,
+        "minimumContentConfidenceScore": 0.7658433552856105,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 884,
+      "bottomRightX": 323,
+      "bottomRightY": 936,
+      "content": "नीतिनयो दीक्षितो दक्षिणाश्च\nसारात् सारः सविधाता विधेयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9489282595978332,
+        "minimumContentConfidenceScore": 0.7750815733252933,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 90,
+      "bottomRightX": 695,
+      "bottomRightY": 143,
+      "content": "आयोऽनायो रूपधूपहीनो\nदिव्यो देवो मानुषोऽमानुषाश्च ॥६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9002833929737574,
+        "minimumContentConfidenceScore": 0.6447807794024908,
+        "blockTypeConfidenceScore": 0.999710524451331
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 143,
+      "bottomRightX": 725,
+      "bottomRightY": 269,
+      "content": "Thou art niti (the justice), the neya (one who is led by justice), the dikṣita (spiritually initiated), the gift (offered in the sacrifice), the supreme essence of all the creators of destiny and the destined, ārya (noble) and anārya with form, without form, divinity, god, human-being, and the other than the human being. 92",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989300277851807,
+        "minimumContentConfidenceScore": 0.6588441652847757,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 481,
+      "topLeftY": 272,
+      "bottomRightX": 668,
+      "bottomRightY": 370,
+      "content": "सृज्यः स्रष्टा पालकः पात्यरूप-\nश्चेता चेयो नोमियुक्तस्तथोमिः ।\nविद्याविद्यावेदवादैकरूपो\nरूपारूपस्तीक्ष्णसोम्यैकरूपः ॥६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9098269000469122,
+        "minimumContentConfidenceScore": 0.7063522254373721,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 373,
+      "bottomRightX": 726,
+      "bottomRightY": 463,
+      "content": "Thou art the creator and the created, the protector and the protected one, bereft of passion (urmi), and endowed with passion, knowledge and the absence of knowledge, and the doctrines of the Vedas. 93",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998478213304653,
+        "minimumContentConfidenceScore": 0.9978257884254351,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 465,
+      "bottomRightX": 700,
+      "bottomRightY": 567,
+      "content": "भावाभावः शोभनः शुद्धरूपी\nशश्वद्वान्तः शान्तिरुया मुनीनाम् ।\nद्वन्द्वोऽद्भ्रः सर्वगोऽसर्वगश्च\nभ्रान्तोऽभ्रान्तः सिद्धसिद्धिप्रदश्च ॥६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9177897029864336,
+        "minimumContentConfidenceScore": 0.628078435275723,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 568,
+      "bottomRightX": 730,
+      "bottomRightY": 675,
+      "content": "Thou art in the form of bhāva (real) and abhāva (absence) the splendid, the original, the eternal, the restrained, the extreme tranquility of the sages, couple and single, all pervading and non-all pervading, the confused and non-confused, the perfect, doer of perfection. 94",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997593070608326,
+        "minimumContentConfidenceScore": 0.9949410811101895,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 486,
+      "topLeftY": 679,
+      "bottomRightX": 725,
+      "bottomRightY": 778,
+      "content": "एकस्यस्त्वं सर्वगोप्ता सुदेहो\nनिर्देहस्त्वं देह एकः सुराणाम् ।\nस्थूलः सूक्ष्मो निविकारः शरीरो\nविद्वातमा त्वं नास्ति भिन्नो भवतः ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9285903747791276,
+        "minimumContentConfidenceScore": 0.5410692702049371,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 783,
+      "bottomRightX": 732,
+      "bottomRightY": 889,
+      "content": "Thou doth stay at one place, and protecth one and all. Thou art with good physic and bodyless (formless); Thou art the only body of the gods, the gross and the subtle, bereft of all re-actions, with a body, the soul of the universe; there exists nothing save and except Thee. 95",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963050943639313,
+        "minimumContentConfidenceScore": 0.9403452984895817,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 487,
+      "topLeftY": 891,
+      "bottomRightX": 678,
+      "bottomRightY": 942,
+      "content": "कार्याकार्यं यस्य रूपे समस्ते\nव्याप्यव्याप्ये भागहीनोऽतिपूर्णः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9339863389305778,
+        "minimumContentConfidenceScore": 0.6782078350092041,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    }
+  ]
+}

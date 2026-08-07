@@ -1,0 +1,561 @@
+{
+  "index": 65,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 743
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9490926301095592,
+    "minimumPageConfidenceScore": 0.19550601736414844
+  },
+  "blocks": [
+    {
+      "topLeftX": 59,
+      "topLeftY": 58,
+      "bottomRightX": 91,
+      "bottomRightY": 76,
+      "content": "520",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999781537103889,
+        "minimumContentConfidenceScore": 0.999781537103889,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 641,
+      "topLeftY": 55,
+      "bottomRightX": 736,
+      "bottomRightY": 79,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9827894869281736,
+        "minimumContentConfidenceScore": 0.9827894869281736,
+        "blockTypeConfidenceScore": 0.9999383839759491
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 101,
+      "bottomRightX": 350,
+      "bottomRightY": 128,
+      "content": "त्रिपुरायाश्च सततं विष्णोश्चापि कुशासनम् ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9682240077459591,
+        "minimumContentConfidenceScore": 0.9372677630933889,
+        "blockTypeConfidenceScore": 0.9988134889023973
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 129,
+      "bottomRightX": 320,
+      "bottomRightY": 157,
+      "content": "वहुदीर्घं बहुवक्ष्यां तथैव बहुविस्तृतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6701654004795828,
+        "minimumContentConfidenceScore": 0.2905358986833743,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 157,
+      "bottomRightX": 348,
+      "bottomRightY": 184,
+      "content": "दारु भूमिसमं प्रोक्तमस्मापि सर्वकर्मणि ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9278658309803228,
+        "minimumContentConfidenceScore": 0.8206690870398671,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 185,
+      "bottomRightX": 393,
+      "bottomRightY": 277,
+      "content": "In worshipping Tripurā and Viṣṇu the seat made of Kūśa grass is recommended. The wood and stone of great length and breadth and very high are to be regarded as equal to the earth in respect of all religious performances. 30b-31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9879172051074961,
+        "minimumContentConfidenceScore": 0.6128089661887706,
+        "blockTypeConfidenceScore": 0.9999821189265068
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 282,
+      "bottomRightX": 329,
+      "bottomRightY": 309,
+      "content": "पृथक् पृथक् कल्पयेत् तु वहिर्द्वारि तयासनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.872896574266094,
+        "minimumContentConfidenceScore": 0.6278190693569208,
+        "blockTypeConfidenceScore": 0.9997146943844643
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 309,
+      "bottomRightX": 350,
+      "bottomRightY": 337,
+      "content": "न पत्रमासनं कुर्यात् कदाचिदपि पूजने ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9741204826673711,
+        "minimumContentConfidenceScore": 0.8826671529055776,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 340,
+      "bottomRightX": 396,
+      "bottomRightY": 408,
+      "content": "The seats are to be provided separately for each of the doors (of maṇḍala). On no account leaf should be used as a seat. 32.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936655310705602,
+        "minimumContentConfidenceScore": 0.8972844258599553,
+        "blockTypeConfidenceScore": 0.9999898673126559
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 408,
+      "bottomRightX": 326,
+      "bottomRightY": 436,
+      "content": "न प्राप्यङ्ग-समुद्भूतमस्यिजं द्विरदादृते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9307779236305885,
+        "minimumContentConfidenceScore": 0.7993051579888616,
+        "blockTypeConfidenceScore": 0.9999394453479565
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 436,
+      "bottomRightX": 354,
+      "bottomRightY": 461,
+      "content": "मातङ्गदन्तसञ्जातं कामिकेष्वासनं चरेत् ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9198664559627384,
+        "minimumContentConfidenceScore": 0.8192432085010245,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 461,
+      "bottomRightX": 327,
+      "bottomRightY": 489,
+      "content": "चार्यं पूर्वोदितं प्राप्य तथा गन्धमृगस्य च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8736942684716905,
+        "minimumContentConfidenceScore": 0.7412064852553457,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 494,
+      "bottomRightX": 401,
+      "bottomRightY": 605,
+      "content": "No seat is to be made of limbs and bones of any creature except that of elephant. The seat made of the tusk of elephant should be used in a worship performed for the fulfilment of desires. Seats made of hides as have been stated above and the seat made of the skin of musk deer may also be used.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985124063469348,
+        "minimumContentConfidenceScore": 0.9239154254670726,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 361,
+      "topLeftY": 607,
+      "bottomRightX": 399,
+      "bottomRightY": 625,
+      "content": "33-34a.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998419437661474,
+        "minimumContentConfidenceScore": 0.9998419437661474,
+        "blockTypeConfidenceScore": 0.9897938739562316
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 629,
+      "bottomRightX": 357,
+      "bottomRightY": 658,
+      "content": "सलिले यदि कुर्यात् देवतानां प्रपूजनम् ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8913465720410567,
+        "minimumContentConfidenceScore": 0.5216313871323333,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 658,
+      "bottomRightX": 329,
+      "bottomRightY": 686,
+      "content": "तत्राप्यासन आसीनो नोरियतस्तु कदाचन ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9072193923224561,
+        "minimumContentConfidenceScore": 0.7735518332646794,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 691,
+      "bottomRightX": 402,
+      "bottomRightY": 737,
+      "content": "When worship is performed in the water the worshipper should do it sitting on a seat, and never by standing. 34b-35a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998880617559818,
+        "minimumContentConfidenceScore": 0.9989281472378333,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 741,
+      "bottomRightX": 365,
+      "bottomRightY": 769,
+      "content": "तोये शिलामयं कुर्यादासनं कौशमेव वा ॥३५॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9687475906507604,
+        "minimumContentConfidenceScore": 0.9491807815760637,
+        "blockTypeConfidenceScore": 0.9999526761523544
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 771,
+      "bottomRightX": 340,
+      "bottomRightY": 799,
+      "content": "दारवं तैत्रस वापि नान्यदासनमाचरेत् ।*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9468681540744379,
+        "minimumContentConfidenceScore": 0.8783863244871176,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 804,
+      "bottomRightX": 359,
+      "bottomRightY": 833,
+      "content": "आसनारोपसंख्यानं स्थानाभावे तु पूजकः ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847097382359887,
+        "minimumContentConfidenceScore": 0.9525867885766429,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 833,
+      "bottomRightX": 332,
+      "bottomRightY": 859,
+      "content": "आसनं कल्पयित्वा तु मनसा पूजयेज्जले ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.972379043631593,
+        "minimumContentConfidenceScore": 0.8726047953816791,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 859,
+      "bottomRightX": 361,
+      "bottomRightY": 888,
+      "content": "यज्ञनितुं न संस्थानं विद्यते तोयमध्यतः ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8035077215742574,
+        "minimumContentConfidenceScore": 0.5013021468705255,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 888,
+      "bottomRightX": 332,
+      "bottomRightY": 915,
+      "content": "अन्यत्र वा तदा स्थित्वा देवपूजां समाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9437958152188514,
+        "minimumContentConfidenceScore": 0.7024741370372323,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 934,
+      "bottomRightX": 387,
+      "bottomRightY": 963,
+      "content": "1. वहिर्दास्त्वीचासनम् M. 2 गूढा V. *मुद्रितपुस्तके अधिका: B. V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9011418082445364,
+        "minimumContentConfidenceScore": 0.620467472703367,
+        "blockTypeConfidenceScore": 0.9188976095448107
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 96,
+      "bottomRightX": 738,
+      "bottomRightY": 277,
+      "content": "In case of worshipping in the water a stone-seat, a seat made of kūśa grass, a wooden seat, or a metallic seat may be used; any other seat must not be used. If there is suitable place for putting a seat the worshipper should cover a seat through metal process and worship the deity in the water. If there be no suitable place to sit down in the midst of water or any other (nearly) place, in that case the adept should worship the deity standing. 35b-38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976177963042553,
+        "minimumContentConfidenceScore": 0.7974496793668823,
+        "blockTypeConfidenceScore": 0.9998196688755632
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 284,
+      "bottomRightX": 698,
+      "bottomRightY": 314,
+      "content": "इत्येतत् कथितं पुत्र पूज्यपूजकसङ्गतम् ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.936150607909215,
+        "minimumContentConfidenceScore": 0.7545747257159053,
+        "blockTypeConfidenceScore": 0.9999723442092404
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 316,
+      "bottomRightX": 672,
+      "bottomRightY": 345,
+      "content": "आसनं पाद्यमधुना शृणु वेताल भैरव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9305463276965446,
+        "minimumContentConfidenceScore": 0.8334306673070015,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 345,
+      "bottomRightX": 699,
+      "bottomRightY": 374,
+      "content": "पादार्थमुदकं पाद्यं केवलं तोयमेव तत् ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9722279640637876,
+        "minimumContentConfidenceScore": 0.9135355644638198,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 379,
+      "bottomRightX": 739,
+      "bottomRightY": 470,
+      "content": "O my sons! I have stated the communion of worshipper and the worshipped, the seat. Listen now to the description of pādya (the water for washing feet). The water offered for washing feet is called pādya; this is simply plain water.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968691737151699,
+        "minimumContentConfidenceScore": 0.9444412681238038,
+        "blockTypeConfidenceScore": 0.9998401658941259
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 707,
+      "topLeftY": 472,
+      "bottomRightX": 739,
+      "bottomRightY": 490,
+      "content": "38b-39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995757212906274,
+        "minimumContentConfidenceScore": 0.9995757212906274,
+        "blockTypeConfidenceScore": 0.9999136999237214
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 497,
+      "bottomRightX": 673,
+      "bottomRightY": 524,
+      "content": "तत् तैजसेन पात्रेण शङ्कुनापि प्रवापयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9191363469660278,
+        "minimumContentConfidenceScore": 0.6781839174731531,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 524,
+      "bottomRightX": 700,
+      "bottomRightY": 547,
+      "content": "धर्मार्थकाममोक्षाणां सस्थानं पाद्यमिष्यते ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8448095586633542,
+        "minimumContentConfidenceScore": 0.6736319693066988,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 553,
+      "bottomRightX": 740,
+      "bottomRightY": 623,
+      "content": "Pādya may be offered in a metallic vessel or in a con-ch-cell; pādya is the source for achieving dharma, artha, kāma and mokṣa. 40",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9947415392755447,
+        "minimumContentConfidenceScore": 0.929003409959261,
+        "blockTypeConfidenceScore": 0.999754012554225
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 630,
+      "bottomRightX": 674,
+      "bottomRightY": 662,
+      "content": "तदासनोत्तरं दद्यान्मूलमन्त्रेण सर्वतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.953813311826565,
+        "minimumContentConfidenceScore": 0.8983905982307477,
+        "blockTypeConfidenceScore": 0.9999140574916894
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 664,
+      "bottomRightX": 740,
+      "bottomRightY": 709,
+      "content": "On all occasions pādya should be offered with the māla-mantra just after the seat was presented. 41a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930103665926232,
+        "minimumContentConfidenceScore": 0.8825843142253611,
+        "blockTypeConfidenceScore": 0.999991059383269
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 717,
+      "bottomRightX": 701,
+      "bottomRightY": 747,
+      "content": "कृशुपुष्पाक्षतैश्चैव सिद्धार्थश्चन्दनस्तथा ॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8968560106655872,
+        "minimumContentConfidenceScore": 0.8151968731452003,
+        "blockTypeConfidenceScore": 0.9999831917733143
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 747,
+      "bottomRightX": 674,
+      "bottomRightY": 776,
+      "content": "तोयैर्गन्धैर्यथालब्धैर्यथ्यं दद्यात् तु सिद्धये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9618847494988975,
+        "minimumContentConfidenceScore": 0.8305396634504073,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 776,
+      "bottomRightX": 707,
+      "bottomRightY": 803,
+      "content": "अर्घ्येण लभते कामानर्घ्येण लभते धनम् ॥४२॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9340904168180151,
+        "minimumContentConfidenceScore": 0.6448915447065564,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 804,
+      "bottomRightX": 674,
+      "bottomRightY": 839,
+      "content": "पुत्रायुःसुखमोक्षाणि दानादर्घ्यस्य वै लभेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9757233585995934,
+        "minimumContentConfidenceScore": 0.9388194894963326,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 839,
+      "bottomRightX": 710,
+      "bottomRightY": 865,
+      "content": "न दद्यात् भास्करायार्थ्यं शङ्खतोयैर्विचक्षणः ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9044144553931162,
+        "minimumContentConfidenceScore": 0.7213980880915147,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 865,
+      "bottomRightX": 677,
+      "bottomRightY": 899,
+      "content": "तथा न शुक्तिपात्रेण विष्णवेक्ष्यैर्निदेदयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8325963440706277,
+        "minimumContentConfidenceScore": 0.6389509461211523,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 926,
+      "bottomRightX": 549,
+      "bottomRightY": 954,
+      "content": "*मुद्रितपुस्तके अधिका: B.V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9687337855881281,
+        "minimumContentConfidenceScore": 0.9318140889655377,
+        "blockTypeConfidenceScore": 0.5352878457385964
+      },
+      "type": "references"
+    }
+  ]
+}

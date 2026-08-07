@@ -1,0 +1,574 @@
+{
+  "index": 67,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1023,
+    "width": 764
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9483939727492429,
+    "minimumPageConfidenceScore": 0.166520000846793
+  },
+  "blocks": [
+    {
+      "topLeftX": 70,
+      "topLeftY": 43,
+      "bottomRightX": 102,
+      "bottomRightY": 63,
+      "content": "150",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998637623473573,
+        "minimumContentConfidenceScore": 0.9998637623473573,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 645,
+      "topLeftY": 43,
+      "bottomRightX": 745,
+      "bottomRightY": 68,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9922873271196188,
+        "minimumContentConfidenceScore": 0.9922873271196188,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 87,
+      "bottomRightX": 286,
+      "bottomRightY": 111,
+      "content": "# मेघातिषिदवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7210051709330987,
+        "minimumContentConfidenceScore": 0.5178970414392076,
+        "blockTypeConfidenceScore": 0.9396381166702105
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 132,
+      "topLeftY": 111,
+      "bottomRightX": 349,
+      "bottomRightY": 162,
+      "content": "मातः सावित्रि बहुते मत्पुत्रीयं शुभाशयाः ।\nकालोऽयमुपदेशोऽस्यास्तदर्थमहमागतः ॥ २५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8861610865717998,
+        "minimumContentConfidenceScore": 0.6199020308323389,
+        "blockTypeConfidenceScore": 0.9853180865612154
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 162,
+      "bottomRightX": 178,
+      "bottomRightY": 182,
+      "content": "Medhātithi said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9773650534894464,
+        "minimumContentConfidenceScore": 0.9577727160126541,
+        "blockTypeConfidenceScore": 0.7172012444931446
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 182,
+      "bottomRightX": 403,
+      "bottomRightY": 266,
+      "content": "O mother Sāvitri ! O mother Bahulā! this is my daughter, who is endowed with fame; now time has come that she should receive lessons in good conduct from you; with that end in view I have come here. 25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9813301348760349,
+        "minimumContentConfidenceScore": 0.5727998932740438,
+        "blockTypeConfidenceScore": 0.9993552552963801
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 132,
+      "topLeftY": 264,
+      "bottomRightX": 365,
+      "bottomRightY": 312,
+      "content": "जगत्सृष्ट्वा समादिष्टा प्रयातुं तव शिष्यताम् ।\nएषा तेन भवत्यार्श्वमानीता पुत्रिका मम ॥ २६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9328053310137037,
+        "minimumContentConfidenceScore": 0.5967453139474495,
+        "blockTypeConfidenceScore": 0.99967144796136
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 310,
+      "bottomRightX": 403,
+      "bottomRightY": 375,
+      "content": "Brahmā, the creator has ordained that she should be your disciple, and as per his advice, I have brought my daughter to you. 26",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969229595562602,
+        "minimumContentConfidenceScore": 0.9330761656161406,
+        "blockTypeConfidenceScore": 0.9994825419771224
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 372,
+      "bottomRightX": 366,
+      "bottomRightY": 423,
+      "content": "सौचारित्र्यं यथाऽस्याः स्यात्तर्येनां बालिकां मम ।\nयुवां विनयतं देव्यौ मातर्मातिनमोऽस्तु वाम् ॥ २७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9214877661662613,
+        "minimumContentConfidenceScore": 0.6869995384934481,
+        "blockTypeConfidenceScore": 0.9998993974844581
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 423,
+      "bottomRightX": 401,
+      "bottomRightY": 488,
+      "content": "O mother Sāvitri ! O mother Bahulā! I pay my obeisance to both of you; you should do everything, so that my daughter bears an excellent character, Please instruct her. 27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981653908308963,
+        "minimumContentConfidenceScore": 0.9710695343891701,
+        "blockTypeConfidenceScore": 0.99985863777234
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 124,
+      "topLeftY": 488,
+      "bottomRightX": 374,
+      "bottomRightY": 539,
+      "content": "अशोवाच तदा देवी सावित्री मुनिसत्तमम् ।\nस्मितपूर्वं बहुलया सहिता ताञ्च बालिकाम् ॥ २८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9707760664474209,
+        "minimumContentConfidenceScore": 0.8010253788496958,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 539,
+      "bottomRightX": 398,
+      "bottomRightY": 584,
+      "content": "Then Sāvitri along with Bahulā spoke smilingly to the sage Medhātithi and his daughter. 28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993788427646301,
+        "minimumContentConfidenceScore": 0.9969113565066068,
+        "blockTypeConfidenceScore": 0.9997077842497862
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 210,
+      "topLeftY": 580,
+      "bottomRightX": 257,
+      "bottomRightY": 604,
+      "content": "# ते ऊचतुः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9854826729564165,
+        "minimumContentConfidenceScore": 0.9807776288814267,
+        "blockTypeConfidenceScore": 0.874091310358259
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 604,
+      "bottomRightX": 332,
+      "bottomRightY": 631,
+      "content": "ब्रह्मन् विष्णोः प्रसादेन सुचरित्रा भवत्सुता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.975601235704854,
+        "minimumContentConfidenceScore": 0.9363540268777812,
+        "blockTypeConfidenceScore": 0.9981861886535988
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 631,
+      "bottomRightX": 335,
+      "bottomRightY": 657,
+      "content": "पूर्वमेव मुने भूता तदुद्देशेन किं पुनः ॥ २९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9799361188161692,
+        "minimumContentConfidenceScore": 0.8654038693387094,
+        "blockTypeConfidenceScore": 0.9999890328655274
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 657,
+      "bottomRightX": 317,
+      "bottomRightY": 684,
+      "content": "किं त्वहं ब्रह्मवाक्येण बहुला च महासती ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9858946919298014,
+        "minimumContentConfidenceScore": 0.9506823604793896,
+        "blockTypeConfidenceScore": 0.9998728198669931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 684,
+      "bottomRightX": 379,
+      "bottomRightY": 710,
+      "content": "विनेष्यावस्तव सुतां धीरा स्यान्नचिराद् यथा ॥ ३० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9684997543667446,
+        "minimumContentConfidenceScore": 0.9166903820730908,
+        "blockTypeConfidenceScore": 0.9999533913417585
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 712,
+      "bottomRightX": 192,
+      "bottomRightY": 733,
+      "content": "The two (ladies) said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995209694923594,
+        "minimumContentConfidenceScore": 0.9988710526556457,
+        "blockTypeConfidenceScore": 0.9999199008526394
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 733,
+      "bottomRightX": 393,
+      "bottomRightY": 865,
+      "content": "O Brahmaṇa ! O sage ! your daughter already bears a good character by the divine grace of Brahmā and Viṣṇu. What should we do more ? However, as per advice of Brahmā, myself and this great lady Bahulā shall teach her all the good conduct so that within a short period of time she becomes a sober one. 30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9905910525884569,
+        "minimumContentConfidenceScore": 0.741302019546932,
+        "blockTypeConfidenceScore": 0.9996962278277224
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 880,
+      "bottomRightX": 161,
+      "bottomRightY": 900,
+      "content": "1. महायथाः V. B.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9357469455587099,
+        "minimumContentConfidenceScore": 0.8093818169428197,
+        "blockTypeConfidenceScore": 0.9593094927773063
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 905,
+      "bottomRightX": 142,
+      "bottomRightY": 926,
+      "content": "2. यात्सोः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7859068652129414,
+        "minimumContentConfidenceScore": 0.3584132663321117,
+        "blockTypeConfidenceScore": 0.9999862911193472
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 928,
+      "bottomRightX": 291,
+      "bottomRightY": 954,
+      "content": "3. सुचरित्रा यथा सा स्यात् तर्षया बालिका मम M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9249260754927927,
+        "minimumContentConfidenceScore": 0.4721129541887874,
+        "blockTypeConfidenceScore": 0.9977567562907044
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 475,
+      "topLeftY": 91,
+      "bottomRightX": 656,
+      "bottomRightY": 118,
+      "content": "ब्रह्मणः पूर्वदुहिता भवतस्तु तपोवलात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9300030442853402,
+        "minimumContentConfidenceScore": 0.8050827744676607,
+        "blockTypeConfidenceScore": 0.9901835161846675
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 475,
+      "topLeftY": 118,
+      "bottomRightX": 707,
+      "bottomRightY": 145,
+      "content": "तथा विष्णोः प्रसादेन सुता तेऽभूदरुन्धती ॥ ३१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842387244529798,
+        "minimumContentConfidenceScore": 0.8802968872709858,
+        "blockTypeConfidenceScore": 0.9999740130508765
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 145,
+      "bottomRightX": 735,
+      "bottomRightY": 232,
+      "content": "In her previous birth Arundhatt was the daughter of Brahmā; it is due to the power of your practising austerity and also by the grace of Viṣṇu she has now born a daughter to you. 31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9924927710110532,
+        "minimumContentConfidenceScore": 0.8154268678340404,
+        "blockTypeConfidenceScore": 0.9986124245961459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 232,
+      "bottomRightX": 661,
+      "bottomRightY": 260,
+      "content": "कुलं पुनाति भवतः सत्यसौ वर्धयिष्यति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778045114640169,
+        "minimumContentConfidenceScore": 0.907762619041918,
+        "blockTypeConfidenceScore": 0.999538872775793
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 473,
+      "topLeftY": 260,
+      "bottomRightX": 699,
+      "bottomRightY": 289,
+      "content": "लोकानामथ देवानां शिवमेषा करिष्यति ॥ ३२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9652850058669401,
+        "minimumContentConfidenceScore": 0.8077269858845306,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 291,
+      "bottomRightX": 733,
+      "bottomRightY": 342,
+      "content": "This chaste lady shall purify your dynasty and enhance its prestige, she shall also do good to the people and gods. 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99937314943819,
+        "minimumContentConfidenceScore": 0.9903370037738383,
+        "blockTypeConfidenceScore": 0.9999342008052653
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 538,
+      "topLeftY": 342,
+      "bottomRightX": 620,
+      "bottomRightY": 365,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963997464927788,
+        "minimumContentConfidenceScore": 0.9899123069558624,
+        "blockTypeConfidenceScore": 0.9986498727355773
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 470,
+      "topLeftY": 365,
+      "bottomRightX": 681,
+      "bottomRightY": 396,
+      "content": "अथ ताभिविसृष्टः स मुनिर्मेधातिषिः सुताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9563448628098961,
+        "minimumContentConfidenceScore": 0.8404091442662017,
+        "blockTypeConfidenceScore": 0.9994375295147337
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 470,
+      "topLeftY": 394,
+      "bottomRightX": 730,
+      "bottomRightY": 423,
+      "content": "आस्वास्यारुन्धती नत्वा ताः स्वस्थानं जगाम ह ॥ ३३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.983353778352773,
+        "minimumContentConfidenceScore": 0.946439013455074,
+        "blockTypeConfidenceScore": 0.9999841454156853
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 423,
+      "bottomRightX": 526,
+      "bottomRightY": 444,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9391821859658478,
+        "minimumContentConfidenceScore": 0.8176631372659228,
+        "blockTypeConfidenceScore": 0.9997747703497848
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 444,
+      "bottomRightX": 733,
+      "bottomRightY": 512,
+      "content": "The sage Medhātithi having been given farewell by these two ladies, he consoled his daughter, and then returned to his residence after saluting the ladies. 33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973665694364933,
+        "minimumContentConfidenceScore": 0.938701670423071,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 470,
+      "topLeftY": 512,
+      "bottomRightX": 665,
+      "bottomRightY": 543,
+      "content": "गते तस्मिन् मुनिवरे सह ताभ्यामरुन्धती ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9929490930384569,
+        "minimumContentConfidenceScore": 0.974659991188578,
+        "blockTypeConfidenceScore": 0.9999640000901282
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 470,
+      "topLeftY": 541,
+      "bottomRightX": 712,
+      "bottomRightY": 570,
+      "content": "मातृभ्यामिव निर्भीता पालिता मोदमाप सा ॥ ३४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917259441226487,
+        "minimumContentConfidenceScore": 0.974622350065696,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 570,
+      "bottomRightX": 733,
+      "bottomRightY": 637,
+      "content": "The sage having gone away, the two ladies took care of Arundhatt, as if they were her mothers; her fear vanished and she rejoiced in their company. 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992245881683897,
+        "minimumContentConfidenceScore": 0.9815410189909468,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 637,
+      "bottomRightX": 685,
+      "bottomRightY": 674,
+      "content": "कदाचित् सह सावित्र्या रात्रौ याति रवेर्गृहम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.915565612205698,
+        "minimumContentConfidenceScore": 0.47964437729039816,
+        "blockTypeConfidenceScore": 0.9999475506632682
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 672,
+      "bottomRightX": 684,
+      "bottomRightY": 699,
+      "content": "तथा बहुलया याति शक्रगेहं कदाचन ॥ ३५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9634644643274531,
+        "minimumContentConfidenceScore": 0.7142187842790051,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 705,
+      "bottomRightX": 733,
+      "bottomRightY": 770,
+      "content": "Sometimes in the night Arundhatt used to visit the abode of Ravi (sun) with Sāvitri, and at other times the residence of Śakra (Indra) with Bahulā. 35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979102204993786,
+        "minimumContentConfidenceScore": 0.9718740123859,
+        "blockTypeConfidenceScore": 0.9999637616874363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 770,
+      "bottomRightX": 656,
+      "bottomRightY": 804,
+      "content": "एवं ताभ्यां समं देवी विहरन्ती सुरालये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9863406051867482,
+        "minimumContentConfidenceScore": 0.9729822669807668,
+        "blockTypeConfidenceScore": 0.9999438555760236
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 802,
+      "bottomRightX": 702,
+      "bottomRightY": 832,
+      "content": "निनाय दिव्यमानेन सा सप्त परिवत्सरान् ॥ ३६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934888402884713,
+        "minimumContentConfidenceScore": 0.9571636637139295,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 833,
+      "bottomRightX": 733,
+      "bottomRightY": 903,
+      "content": "Thus Arundhatt in the company of two ladies residing in the abode of gods, in a joyous mood, passed seven full years by the standard of mankind. 36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998262627750851,
+        "minimumContentConfidenceScore": 0.9979560514542498,
+        "blockTypeConfidenceScore": 0.9999641192914955
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 922,
+      "bottomRightX": 489,
+      "bottomRightY": 944,
+      "content": "1. सद्यशः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8511449982551679,
+        "minimumContentConfidenceScore": 0.5627294343892657,
+        "blockTypeConfidenceScore": 0.947796341286418
+      },
+      "type": "references"
+    }
+  ]
+}

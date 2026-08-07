@@ -1,0 +1,691 @@
+{
+  "index": 0,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1024,
+    "width": 757
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9581405644579116,
+    "minimumPageConfidenceScore": 0.14902815894952112
+  },
+  "blocks": [
+    {
+      "topLeftX": 29,
+      "topLeftY": 43,
+      "bottomRightX": 60,
+      "bottomRightY": 62,
+      "content": "270",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995962819919902,
+        "minimumContentConfidenceScore": 0.9995962819919902,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 610,
+      "topLeftY": 38,
+      "bottomRightX": 712,
+      "bottomRightY": 62,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968097449746776,
+        "minimumContentConfidenceScore": 0.9968097449746776,
+        "blockTypeConfidenceScore": 0.9999981293366762
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 82,
+      "bottomRightX": 238,
+      "bottomRightY": 105,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8936706231078322,
+        "minimumContentConfidenceScore": 0.7057840181852773,
+        "blockTypeConfidenceScore": 0.9952772839267429
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 108,
+      "bottomRightX": 287,
+      "bottomRightY": 131,
+      "content": "ततः सा जगतां माता कालिका पुनरेव हि।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9721309576187235,
+        "minimumContentConfidenceScore": 0.8856931389075486,
+        "blockTypeConfidenceScore": 0.9998984440011163
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 132,
+      "bottomRightX": 305,
+      "bottomRightY": 157,
+      "content": "उवाच मेनकां देवीं वाञ्छितं वरयेत्युत ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9309437757303205,
+        "minimumContentConfidenceScore": 0.86831102325112,
+        "blockTypeConfidenceScore": 0.9999715097912857
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 157,
+      "bottomRightX": 142,
+      "bottomRightY": 175,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9221896205851484,
+        "minimumContentConfidenceScore": 0.866804680988286,
+        "blockTypeConfidenceScore": 0.9238365851444704
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 177,
+      "bottomRightX": 355,
+      "bottomRightY": 218,
+      "content": "The Goddess Kālī, the mother of the world once again asked Menakā for seeking the desired boons. 29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9679498723068158,
+        "minimumContentConfidenceScore": 0.7022283723529031,
+        "blockTypeConfidenceScore": 0.9999538681349789
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 220,
+      "bottomRightX": 273,
+      "bottomRightY": 244,
+      "content": "ततः सा प्रथमं पुत्रशतं वक्षे यशस्विनी।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9140408446613177,
+        "minimumContentConfidenceScore": 0.507545392774925,
+        "blockTypeConfidenceScore": 0.9999398029324065
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 245,
+      "bottomRightX": 314,
+      "bottomRightY": 272,
+      "content": "वीर्यवच्चायुषा युक्तमुद्भिः सिद्धिसमन्वितम् ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8672600441567556,
+        "minimumContentConfidenceScore": 0.6972582415767499,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 273,
+      "bottomRightX": 356,
+      "bottomRightY": 335,
+      "content": "Then the glorious one (Menakā) first prayed for having one hundred sons endowed with strength and long life, wealth and success. 30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999149190356712,
+        "minimumContentConfidenceScore": 0.9989910449764149,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 337,
+      "bottomRightX": 299,
+      "bottomRightY": 363,
+      "content": "पश्चात् तथैकां तनयां सुरूपां गुणशालिनीम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9225772133567102,
+        "minimumContentConfidenceScore": 0.7524956340645104,
+        "blockTypeConfidenceScore": 0.9999722250068926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 363,
+      "bottomRightX": 314,
+      "bottomRightY": 387,
+      "content": "कुलद्वयानन्दकरी भुवनत्रदुर्लभाम् ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8887323533013779,
+        "minimumContentConfidenceScore": 0.8307318296132191,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 390,
+      "bottomRightX": 358,
+      "bottomRightY": 460,
+      "content": "Then she sought the boon for having a beautiful daughter with all good qualities, who would bring joy to both the families (parents' and in-law') the type of which is rare in the three worlds. 31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994141793707239,
+        "minimumContentConfidenceScore": 0.9833833135800351,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 462,
+      "bottomRightX": 294,
+      "bottomRightY": 489,
+      "content": "ततो भगवती प्राह मेनकां मुनिसन्निभाम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9217459527605749,
+        "minimumContentConfidenceScore": 0.6563392118166428,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 489,
+      "bottomRightX": 314,
+      "bottomRightY": 514,
+      "content": "स्मितपूर्वं तदा तस्याः पूरयन्ती मनोरथम् ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.986040981134563,
+        "minimumContentConfidenceScore": 0.9579992924306472,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 515,
+      "bottomRightX": 358,
+      "bottomRightY": 551,
+      "content": "The Goddess then said to the sage-like Menakā smilingly fulfilling her desires. 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996717134050492,
+        "minimumContentConfidenceScore": 0.9978971941493945,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 555,
+      "bottomRightX": 227,
+      "bottomRightY": 581,
+      "content": "# देव्युवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9845649081373934,
+        "minimumContentConfidenceScore": 0.9758226676287745,
+        "blockTypeConfidenceScore": 0.9977994810336718
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 581,
+      "bottomRightX": 287,
+      "bottomRightY": 606,
+      "content": "शतं पुत्राः सम्भवन्तु भवत्या वीर्यसंयुताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9868918770900914,
+        "minimumContentConfidenceScore": 0.9684283210363792,
+        "blockTypeConfidenceScore": 0.9999797348316635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 606,
+      "bottomRightX": 314,
+      "bottomRightY": 630,
+      "content": "तत्रैको बलवान्मुख्यः प्रथमं सम्भविष्यति ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9538947988895776,
+        "minimumContentConfidenceScore": 0.8456151623626612,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 630,
+      "bottomRightX": 143,
+      "bottomRightY": 649,
+      "content": "The Goddess said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990109956362914,
+        "minimumContentConfidenceScore": 0.9962965821177887,
+        "blockTypeConfidenceScore": 0.9989589572639288
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 654,
+      "bottomRightX": 358,
+      "bottomRightY": 692,
+      "content": "Let you have one hundred sons of prowess, the first one among them shall be the most powerful one. 33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999688385959893,
+        "minimumContentConfidenceScore": 0.9996690633603913,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 694,
+      "bottomRightX": 291,
+      "bottomRightY": 719,
+      "content": "सुता च तव देवानां मानुषाणां च रक्षसाम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9858531021791556,
+        "minimumContentConfidenceScore": 0.9256641726006787,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 719,
+      "bottomRightX": 301,
+      "bottomRightY": 743,
+      "content": "हिताय सर्वजगतां भविष्याम्यहमेव ते ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9827157591908307,
+        "minimumContentConfidenceScore": 0.9361359198324403,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 745,
+      "bottomRightX": 358,
+      "bottomRightY": 783,
+      "content": "For the welfare of gods, men, rākṣasas and the entire world I myself shall be born your daughter. 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910430887663625,
+        "minimumContentConfidenceScore": 0.8308637149346654,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 784,
+      "bottomRightX": 292,
+      "bottomRightY": 810,
+      "content": "त्वं सुखप्रसवा नित्यं तथा नित्यं पतिव्रता।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9295434915410601,
+        "minimumContentConfidenceScore": 0.6481953645777777,
+        "blockTypeConfidenceScore": 0.9999365846769599
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 812,
+      "bottomRightX": 312,
+      "bottomRightY": 837,
+      "content": "अम्लानां रूपसन्ना सुभगा च भविष्यसि ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9221449541015015,
+        "minimumContentConfidenceScore": 0.8230033306644693,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 838,
+      "bottomRightX": 358,
+      "bottomRightY": 893,
+      "content": "You shall deliver your children comfortably, so also remain always devoted to your husband, ever beautiful with unfaded charm, and fortunate. 35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999664427684969,
+        "minimumContentConfidenceScore": 0.9957275383699251,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 909,
+      "bottomRightX": 306,
+      "bottomRightY": 936,
+      "content": "1 त्वमसुरे देवो देवेन्द्रस्पर्द्धयावतं मम। शल्यधिकः पाण्डुलिप्याम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8401391601632915,
+        "minimumContentConfidenceScore": 0.642456067298178,
+        "blockTypeConfidenceScore": 0.6897456558976685
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 511,
+      "topLeftY": 79,
+      "bottomRightX": 590,
+      "bottomRightY": 103,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999297497764176,
+        "minimumContentConfidenceScore": 0.9998955835638214,
+        "blockTypeConfidenceScore": 0.9999752050825816
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 105,
+      "bottomRightX": 621,
+      "bottomRightY": 131,
+      "content": "एवमुक्ता जगद्गात्री तत्र वान्तरधीयत।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8359147865501393,
+        "minimumContentConfidenceScore": 0.7503631234719369,
+        "blockTypeConfidenceScore": 0.9999594704850789
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 131,
+      "bottomRightX": 666,
+      "bottomRightY": 158,
+      "content": "मेनका च मुदं लब्धा स्वस्थानं प्रविवेश ह ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9708717137047459,
+        "minimumContentConfidenceScore": 0.9261811392400465,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 161,
+      "bottomRightX": 493,
+      "bottomRightY": 180,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998708533233062,
+        "minimumContentConfidenceScore": 0.9997023168805876,
+        "blockTypeConfidenceScore": 0.9999929667012066
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 181,
+      "bottomRightX": 709,
+      "bottomRightY": 239,
+      "content": "Jagaddhātri (preserver of the world) having said thus disappeared then and there. Menakā being overjoyed with this proceeded to her own place. 36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998209500041804,
+        "minimumContentConfidenceScore": 0.9675731709703416,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 241,
+      "bottomRightX": 640,
+      "bottomRightY": 268,
+      "content": "ततः काले तु सम्प्राप्ते मेनाकमचलोत्तमम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9787350216010766,
+        "minimumContentConfidenceScore": 0.9150890674293488,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 268,
+      "bottomRightX": 665,
+      "bottomRightY": 293,
+      "content": "पक्षेण सह योऽद्यापि सिन्धुमध्ये प्रवर्तते ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9272071901627491,
+        "minimumContentConfidenceScore": 0.8015020794493702,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 294,
+      "bottomRightX": 637,
+      "bottomRightY": 321,
+      "content": "मेनका सुषुवे देवी देवेन्द्रं स्पर्शयागतम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9165101623755796,
+        "minimumContentConfidenceScore": 0.7381386074485257,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 321,
+      "bottomRightX": 673,
+      "bottomRightY": 349,
+      "content": "अन्यानूनशतं पुत्रान् क्रमात् सा सुषुवे सती ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902480857221972,
+        "minimumContentConfidenceScore": 0.9753064277270412,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 350,
+      "bottomRightX": 712,
+      "bottomRightY": 458,
+      "content": "Menakā in course of time gave birth to Maināka, the superior most of the mountains, who challenged the lord of the gods and up till now lives with his wings in the midst of ocean. Subsequently Menakā gave birth to other ninety nine sons one by one. 37-38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997325885269873,
+        "minimumContentConfidenceScore": 0.9941531728957984,
+        "blockTypeConfidenceScore": 0.9999880792130387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 460,
+      "bottomRightX": 633,
+      "bottomRightY": 486,
+      "content": "महावीर्यान् महासत्त्वान् सर्वतो गुणैः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9811120332455567,
+        "minimumContentConfidenceScore": 0.9698729130615212,
+        "blockTypeConfidenceScore": 0.9998560159058911
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 486,
+      "bottomRightX": 677,
+      "bottomRightY": 508,
+      "content": "ततः सा कालिका देवी योगनिद्रा जगन्मयी ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898122004508468,
+        "minimumContentConfidenceScore": 0.9495398688203989,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 511,
+      "bottomRightX": 630,
+      "bottomRightY": 536,
+      "content": "पूर्वत्यक्तसतीरूपा जन्मार्थं मेनकां ययौ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9315060249119815,
+        "minimumContentConfidenceScore": 0.853171365532376,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 537,
+      "bottomRightX": 654,
+      "bottomRightY": 564,
+      "content": "समयस्यानुरूपेण मेनका जठरे शिवा ॥४०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.978771690246275,
+        "minimumContentConfidenceScore": 0.9464770661068349,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 565,
+      "bottomRightX": 655,
+      "bottomRightY": 590,
+      "content": "समुद्भूय समुत्पन्ना सा लक्ष्मीरिव सागरात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812617706699923,
+        "minimumContentConfidenceScore": 0.9602959899290398,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 590,
+      "bottomRightX": 640,
+      "bottomRightY": 615,
+      "content": "वसन्तसमये देवी नवम्यामूक्षयोगतः ॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9595404337005056,
+        "minimumContentConfidenceScore": 0.8556663296476991,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 616,
+      "bottomRightX": 647,
+      "bottomRightY": 642,
+      "content": "अर्धरात्रे समुत्पन्ना गजुं व शशिमण्डलात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8868179366589816,
+        "minimumContentConfidenceScore": 0.5791620318032955,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 642,
+      "bottomRightX": 684,
+      "bottomRightY": 667,
+      "content": "ततस्तस्यां तु जातायां प्रसन्ना अभवन् दिशः ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939690108789178,
+        "minimumContentConfidenceScore": 0.9828300815956961,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 667,
+      "bottomRightX": 658,
+      "bottomRightY": 693,
+      "content": "अनुकूलो ववो वायुर्गम्भीरो गन्ध्रवाञ् शुभः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8460716005130451,
+        "minimumContentConfidenceScore": 0.7241475572965558,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 693,
+      "bottomRightX": 658,
+      "bottomRightY": 719,
+      "content": "वभूव पुष्पवृष्टिश्च तोयवृष्टिस्तथापरा ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9357431853073569,
+        "minimumContentConfidenceScore": 0.8532531097804731,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 719,
+      "bottomRightX": 662,
+      "bottomRightY": 743,
+      "content": "जज्वलुच्चान्यः शान्ता जगजुं रचं धनाघनम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7056855758457478,
+        "minimumContentConfidenceScore": 0.29646610952135793,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 743,
+      "bottomRightX": 676,
+      "bottomRightY": 769,
+      "content": "तस्यां तु जातमात्रायां सर्वे स्वास्थ्यमपद्यत ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9440326967004214,
+        "minimumContentConfidenceScore": 0.7543878381219948,
+        "blockTypeConfidenceScore": 0.9999868871505255
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 770,
+      "bottomRightX": 715,
+      "bottomRightY": 903,
+      "content": "All those great souls were of great strength and they possessed all the virtues. Thereafter the Goddess Kālikā, Yoganidrā, the embodiment of the world, who had given up her former body of Satī in order to be born again, went to Menakā and was conceived by her in due course, in her womb. She was born at midnight on the ninth day (nanamī tithi)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9928766493207066,
+        "minimumContentConfidenceScore": 0.7207200077198935,
+        "blockTypeConfidenceScore": 0.9992250253945996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 396,
+      "topLeftY": 913,
+      "bottomRightX": 540,
+      "bottomRightY": 936,
+      "content": "1. यक्षे म. 2. जगजुं खे म.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6992436868081616,
+        "minimumContentConfidenceScore": 0.2228368487955324,
+        "blockTypeConfidenceScore": 0.9907809011752137
+      },
+      "type": "references"
+    }
+  ]
+}

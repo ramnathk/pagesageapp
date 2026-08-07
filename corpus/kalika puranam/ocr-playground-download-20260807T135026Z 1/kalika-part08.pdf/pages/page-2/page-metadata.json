@@ -1,0 +1,522 @@
+{
+  "index": 1,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 743
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9564546599892024,
+    "minimumPageConfidenceScore": 0.15812356867887664
+  },
+  "blocks": [
+    {
+      "topLeftX": 37,
+      "topLeftY": 45,
+      "bottomRightX": 71,
+      "bottomRightY": 65,
+      "content": "548",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992993022567985,
+        "minimumContentConfidenceScore": 0.9992993022567985,
+        "blockTypeConfidenceScore": 0.9999997799213883
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 625,
+      "topLeftY": 49,
+      "bottomRightX": 725,
+      "bottomRightY": 73,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946552404754578,
+        "minimumContentConfidenceScore": 0.9946552404754578,
+        "blockTypeConfidenceScore": 0.9999918021754988
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 83,
+      "bottomRightX": 344,
+      "bottomRightY": 114,
+      "content": "इति हरकवचं तनुस्थितं शमयति वै शमनं तथा यदि$^{१}$।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9111992311734693,
+        "minimumContentConfidenceScore": 0.7523670882178234,
+        "blockTypeConfidenceScore": 0.99968705436509
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 114,
+      "bottomRightX": 380,
+      "bottomRightY": 142,
+      "content": "इह गृहाण यतस्व विमोक्षणे सहित एष विधिः सह चामरेः ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9225571348692506,
+        "minimumContentConfidenceScore": 0.7750554186913127,
+        "blockTypeConfidenceScore": 0.9998601870569845
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 142,
+      "bottomRightX": 377,
+      "bottomRightY": 328,
+      "content": "Kāmeśvari who is full with *hāva* (dolliance) and *bhāva* (emotion), who indulges in play always with a little bent in the middle, who is endowed with all virtues, whose manifestation is in bent form, who is both *vidyā* (wisdom) and *avidyā* (absence of wisdom), and quiet one, who removes the fear of death (or purges the pride of yama), who is with a superior face, who causes welfare to all, let that goddess Kāmeśvari always protect us. 64-65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957444565246697,
+        "minimumContentConfidenceScore": 0.917757152705481,
+        "blockTypeConfidenceScore": 0.9997984577182182
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 334,
+      "bottomRightX": 330,
+      "bottomRightY": 361,
+      "content": "इत्ययं कवचं यस्तु कामाख्यायाः पठेद् बुधः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9750424332472128,
+        "minimumContentConfidenceScore": 0.9469008438846382,
+        "blockTypeConfidenceScore": 0.9995360144143852
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 361,
+      "bottomRightX": 359,
+      "bottomRightY": 388,
+      "content": "सक्तुं तं तु महादेवी त्वनुव्रजति नित्यदा ॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8894468242544675,
+        "minimumContentConfidenceScore": 0.4247783499074682,
+        "blockTypeConfidenceScore": 0.9999868871505255
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 388,
+      "bottomRightX": 330,
+      "bottomRightY": 414,
+      "content": "नाधिव्याधिभयं तस्य न ऋव्याद्भ्यो भयं तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9211232894360685,
+        "minimumContentConfidenceScore": 0.6657567177537875,
+        "blockTypeConfidenceScore": 0.9999890328655274
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 414,
+      "bottomRightX": 359,
+      "bottomRightY": 441,
+      "content": "नाग्नितो नापि$^{२}$ तोयेभ्यो न रिपुभ्यो न राजतः ॥६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9754610067861854,
+        "minimumContentConfidenceScore": 0.8605422673871227,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 441,
+      "bottomRightX": 330,
+      "bottomRightY": 467,
+      "content": "दोचोयुर्वहुभोगी च पुत्रपौत्रसमन्वितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9314335821870973,
+        "minimumContentConfidenceScore": 0.8140993283600876,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 467,
+      "bottomRightX": 359,
+      "bottomRightY": 493,
+      "content": "आवतयच्छतं देवी-मन्दिरे मोदते परे ॥६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8730832125098325,
+        "minimumContentConfidenceScore": 0.519822825909868,
+        "blockTypeConfidenceScore": 0.9999893904859
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 493,
+      "bottomRightX": 377,
+      "bottomRightY": 677,
+      "content": "A wise person, who recites this *kavaca* of Kāmākhyā once, the goddess always moves behind him. He does not suffer from any disease and from mental agony, he has no fear from demons, the fire and the water neither he has got to fear from enemies nor from the king. He lives a long life and enjoys everything. If a person recites this *kavaca* one hundred times he goes the abode of the goddess and resides in luxury. 66-68",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981449796233749,
+        "minimumContentConfidenceScore": 0.8886966919578866,
+        "blockTypeConfidenceScore": 0.9999777083605178
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 681,
+      "bottomRightX": 330,
+      "bottomRightY": 708,
+      "content": "यथा तथा भवेद् बद्धः संग्रामेऽन्यत्र वा बुधः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.975329769439715,
+        "minimumContentConfidenceScore": 0.9113100897836167,
+        "blockTypeConfidenceScore": 0.9999805692637573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 708,
+      "bottomRightX": 359,
+      "bottomRightY": 735,
+      "content": "तत् क्षणादेव मुक्तः स्यात् स्मरणात् कवचस्य तु ॥६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9854539540107633,
+        "minimumContentConfidenceScore": 0.9221862723281765,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 735,
+      "bottomRightX": 377,
+      "bottomRightY": 805,
+      "content": "If that wise person ever arrested in a battle or otherwise, he gets himself released the movement he remembers this *kavaca*. 69",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994676229917977,
+        "minimumContentConfidenceScore": 0.9926618271040394,
+        "blockTypeConfidenceScore": 0.9998985631837561
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 814,
+      "bottomRightX": 246,
+      "bottomRightY": 839,
+      "content": "### ईश्वर उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9666502944493661,
+        "minimumContentConfidenceScore": 0.9128143741345797,
+        "blockTypeConfidenceScore": 0.6137418336765883
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 847,
+      "bottomRightX": 318,
+      "bottomRightY": 875,
+      "content": "इति श्रुत्वा तु कवचं हरिव्रह्या सुरास्तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9408330154534976,
+        "minimumContentConfidenceScore": 0.74866134767225,
+        "blockTypeConfidenceScore": 0.9998516064617196
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 875,
+      "bottomRightX": 347,
+      "bottomRightY": 902,
+      "content": "शक्रोऽपि कवच देहे न्यासं चक्रुः पृथक् पृथक् ॥७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9450726130170701,
+        "minimumContentConfidenceScore": 0.7164054010205534,
+        "blockTypeConfidenceScore": 0.9998700787549966
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 917,
+      "bottomRightX": 257,
+      "bottomRightY": 942,
+      "content": "1. हरे: कवचं M 2. तथायति M 3. नाति M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9520311133197854,
+        "minimumContentConfidenceScore": 0.6257345261372357,
+        "blockTypeConfidenceScore": 0.8021798444435129
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 95,
+      "bottomRightX": 494,
+      "bottomRightY": 115,
+      "content": "### The Lord said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9754691128993579,
+        "minimumContentConfidenceScore": 0.9307014359928919,
+        "blockTypeConfidenceScore": 0.9288906473762415
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 121,
+      "bottomRightX": 727,
+      "bottomRightY": 171,
+      "content": "Having heard this *kavaca* Hari, Brahmā, the gods, and Indra, every one of them puts it on the body separately. 70",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997569329284967,
+        "minimumContentConfidenceScore": 0.9966452356117862,
+        "blockTypeConfidenceScore": 0.9996284435427739
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 176,
+      "bottomRightX": 674,
+      "bottomRightY": 203,
+      "content": "ते तु विन्यस्तकवचा महामायाप्रभावतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9716062570094204,
+        "minimumContentConfidenceScore": 0.9089034398468963,
+        "blockTypeConfidenceScore": 0.9995763905088108
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 203,
+      "bottomRightX": 701,
+      "bottomRightY": 230,
+      "content": "उत्प्लुप्य सागरस्याम्भ$^{३}$ आसेद्: क्षितिमञ्जसा ॥७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8771243443877588,
+        "minimumContentConfidenceScore": 0.7301458865783178,
+        "blockTypeConfidenceScore": 0.9999609008813933
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 230,
+      "bottomRightX": 728,
+      "bottomRightY": 297,
+      "content": "They, with the *kavaca* tied to their bodies suddenly emerged from the bottom of the sea and reached the earth by the power of Mahāmāyā. 71",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997284689282332,
+        "minimumContentConfidenceScore": 0.9949405729061239,
+        "blockTypeConfidenceScore": 0.9999769931373511
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 301,
+      "bottomRightX": 676,
+      "bottomRightY": 328,
+      "content": "आसाध पृथिवीं सर्वे ब्रह्मविष्णुवादयः सुराः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8174858900255929,
+        "minimumContentConfidenceScore": 0.5997716926102493,
+        "blockTypeConfidenceScore": 0.9999749666753994
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 328,
+      "bottomRightX": 703,
+      "bottomRightY": 354,
+      "content": "नीलकूटं समासाद्य$^{४}$ कामाख्यां द्रष्टुमागताः ॥७२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9840502463285091,
+        "minimumContentConfidenceScore": 0.9602619226923269,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 361,
+      "bottomRightX": 730,
+      "bottomRightY": 428,
+      "content": "Brahmā, Viṣṇu and other gods having reached the earth proceeded to Nilakūṭa hill to pay respect to the goddess Mahāmāyā. 72",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9924987762059887,
+        "minimumContentConfidenceScore": 0.8600582149043192,
+        "blockTypeConfidenceScore": 0.9999727018181879
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 432,
+      "bottomRightX": 678,
+      "bottomRightY": 458,
+      "content": "दृष्ट्वा कामेद्वरीं देवी केशवस्तां$^{५}$ जगन्मयोम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9161655300432006,
+        "minimumContentConfidenceScore": 0.7546976835238097,
+        "blockTypeConfidenceScore": 0.9999880792130387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 458,
+      "bottomRightX": 704,
+      "bottomRightY": 485,
+      "content": "इदमाह स्वयं ज्ञात्वा प्रभावं तत् प्रतिष्ठितम् ॥७३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.976123604094732,
+        "minimumContentConfidenceScore": 0.8604892850073327,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 490,
+      "bottomRightX": 732,
+      "bottomRightY": 536,
+      "content": "Keśava having seen the goddess Kāmeśvari, who had the experience of the power of the goddess, said thus. 73",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986982068587377,
+        "minimumContentConfidenceScore": 0.9780638930117442,
+        "blockTypeConfidenceScore": 0.999964238492877
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 536,
+      "bottomRightX": 680,
+      "bottomRightY": 564,
+      "content": "त्वमेव प्रह्लादिर्देवी त्वमेव पृथिवी जलम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9223204203930685,
+        "minimumContentConfidenceScore": 0.6697019128611899,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 564,
+      "bottomRightX": 707,
+      "bottomRightY": 590,
+      "content": "त्वमेव जगतां माता त्वमेव च जगन्मयी ॥७४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962915976717538,
+        "minimumContentConfidenceScore": 0.9902991286470691,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 590,
+      "bottomRightX": 734,
+      "bottomRightY": 658,
+      "content": "Thou art the Primordial Force, the goddess, thou art, the earth and water, thou art the matter of the world, thou art the embodiment of the world. 74",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998277790685386,
+        "minimumContentConfidenceScore": 0.9990894747818905,
+        "blockTypeConfidenceScore": 0.999985933501902
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 658,
+      "bottomRightX": 682,
+      "bottomRightY": 685,
+      "content": "त्वं कर्त्री सर्वजगतां विद्या त्वं मुक्तिदायिनी।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9405176819187778,
+        "minimumContentConfidenceScore": 0.7029626610242986,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 685,
+      "bottomRightX": 709,
+      "bottomRightY": 712,
+      "content": "परापरात्मिका देवी स्थूलसूक्ष्मात्मिका तथा ॥७५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9635217372678045,
+        "minimumContentConfidenceScore": 0.890222878560408,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 712,
+      "bottomRightX": 682,
+      "bottomRightY": 738,
+      "content": "प्रसीद त्वं महादेवि प्रसन्नायां शुभे त्वयि।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9883394630358534,
+        "minimumContentConfidenceScore": 0.9743525545419116,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 738,
+      "bottomRightX": 709,
+      "bottomRightY": 765,
+      "content": "देवाः सर्वे प्रसीदन्ति चतुर्वर्गप्रदेऽनघे ॥७६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9501068363766052,
+        "minimumContentConfidenceScore": 0.8473257652252085,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 771,
+      "bottomRightX": 737,
+      "bottomRightY": 910,
+      "content": "The entire world is created by you, thou art superior wisdom, who cause liberation. O great goddess I thou art essence of both remote and proximate, thou art the soul of subtle and gross elements, be pleased to us. O auspicious goddess; when thou art propitiated all gods become pleased. O auspicious one I thou fulfileth the four-fold aims of life. 75-76",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988501068999046,
+        "minimumContentConfidenceScore": 0.572855717402492,
+        "blockTypeConfidenceScore": 0.9995372054021602
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 917,
+      "bottomRightX": 662,
+      "bottomRightY": 942,
+      "content": "1. ...स्वान्तः M 2. ...मयासाद्य M 3. विध्वस्तां M",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8643107819457815,
+        "minimumContentConfidenceScore": 0.26683462039106726,
+        "blockTypeConfidenceScore": 0.9986201559589682
+      },
+      "type": "footer"
+    }
+  ]
+}

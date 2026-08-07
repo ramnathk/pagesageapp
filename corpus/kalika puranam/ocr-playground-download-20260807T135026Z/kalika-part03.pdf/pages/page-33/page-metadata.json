@@ -1,0 +1,574 @@
+{
+  "index": 32,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1022,
+    "width": 792
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9507873177009888,
+    "minimumPageConfidenceScore": 0.13162686901092613
+  },
+  "blocks": [
+    {
+      "topLeftX": 43,
+      "topLeftY": 31,
+      "bottomRightX": 162,
+      "bottomRightY": 52,
+      "content": "Chapter Twenty",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999932117198466,
+        "minimumContentConfidenceScore": 0.9998843803602065,
+        "blockTypeConfidenceScore": 0.9994579166135176
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 687,
+      "topLeftY": 41,
+      "bottomRightX": 715,
+      "bottomRightY": 58,
+      "content": "115",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999800924450729,
+        "minimumContentConfidenceScore": 0.9999800924450729,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 82,
+      "bottomRightX": 280,
+      "bottomRightY": 110,
+      "content": "तथा कव्ये स्थिते कस्मात् पित्रर्थं समकल्पयत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9006652549789319,
+        "minimumContentConfidenceScore": 0.6116433486230807,
+        "blockTypeConfidenceScore": 0.9998451711108814
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 110,
+      "bottomRightX": 291,
+      "bottomRightY": 138,
+      "content": "तिथिक्षये तथा वृद्धौ कथमिन्दुरभूदगुरो ॥ २६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9372754363043533,
+        "minimumContentConfidenceScore": 0.7556885561574664,
+        "blockTypeConfidenceScore": 0.9996847908273337
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 141,
+      "bottomRightX": 361,
+      "bottomRightY": 231,
+      "content": "O preceptor I similarly there is kavya (offering in the rituals to the deceased) for the progenitors, that being so, why the moon was made to be the food for them? How the moon did exist when he grows and wanes by the digits? 26",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939240746127563,
+        "minimumContentConfidenceScore": 0.8593499658336303,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 233,
+      "bottomRightX": 270,
+      "bottomRightY": 259,
+      "content": "एतन्नः संशयं ब्रह्माञ्चिन्मि सूर्यो यथा तमः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9505144683905643,
+        "minimumContentConfidenceScore": 0.8778466270075738,
+        "blockTypeConfidenceScore": 0.9999359887121412
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 259,
+      "bottomRightX": 327,
+      "bottomRightY": 284,
+      "content": "नान्योऽस्ति संशयस्यास्य छेत्ता त्वत्तो द्विजोत्तमः ॥ २७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9260796305538567,
+        "minimumContentConfidenceScore": 0.7839042303347719,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 286,
+      "bottomRightX": 361,
+      "bottomRightY": 352,
+      "content": "O great dvija I O brāhman I do dispel our doubts from our minds the way the sun removes the darkness; there is none except you who can clarify this confusion. 27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9817329113383694,
+        "minimumContentConfidenceScore": 0.6962571017556303,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 354,
+      "bottomRightX": 244,
+      "bottomRightY": 376,
+      "content": "मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9304680618267936,
+        "minimumContentConfidenceScore": 0.861230483930684,
+        "blockTypeConfidenceScore": 0.65039136540683
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 381,
+      "bottomRightX": 273,
+      "bottomRightY": 405,
+      "content": "पुरा दक्षः स्वतन्त्रया अश्विन्याखा मनोरमाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8746544128038894,
+        "minimumContentConfidenceScore": 0.62036994557782,
+        "blockTypeConfidenceScore": 0.99998354938796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 405,
+      "bottomRightX": 317,
+      "bottomRightY": 433,
+      "content": "षड्विंशति तथैकाञ्च सोमायादात् प्रजापतिः ॥ २८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9287202240877687,
+        "minimumContentConfidenceScore": 0.7349714330002834,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 436,
+      "bottomRightX": 147,
+      "bottomRightY": 457,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8882849087028916,
+        "minimumContentConfidenceScore": 0.7546473533921918,
+        "blockTypeConfidenceScore": 0.9945090200015975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 460,
+      "bottomRightX": 362,
+      "bottomRightY": 504,
+      "content": "In the past Dakṣa, the creator offered his twenty seven daughters, namely, Aśvanī and others to Soma (Moon). 28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891152754142917,
+        "minimumContentConfidenceScore": 0.7985899528547252,
+        "blockTypeConfidenceScore": 0.9999876023871354
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 505,
+      "bottomRightX": 262,
+      "bottomRightY": 529,
+      "content": "समस्तास्तास्ततः सोम एवमे यथादिधि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7720883485612446,
+        "minimumContentConfidenceScore": 0.249665322648064,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 530,
+      "bottomRightX": 301,
+      "bottomRightY": 558,
+      "content": "निनाय च स्वकं स्थानं दक्षस्यानुमते तदा ॥ २९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891712998089408,
+        "minimumContentConfidenceScore": 0.9495655016403699,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 562,
+      "bottomRightX": 358,
+      "bottomRightY": 630,
+      "content": "Then Soma married them all following the rules of the scriptures, and with the permission of Dakṣa took them to this place. 29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998744614664669,
+        "minimumContentConfidenceScore": 0.9986422113240583,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 633,
+      "bottomRightX": 266,
+      "bottomRightY": 657,
+      "content": "अथ चन्द्रः समस्तासु तासु कन्यासु रागतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987835395537857,
+        "minimumContentConfidenceScore": 0.9375925882841573,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 657,
+      "bottomRightX": 289,
+      "bottomRightY": 682,
+      "content": "रोहिण्या सार्धमवसद्गतोत्सवकसादिभिः ॥ ३० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9474142816010351,
+        "minimumContentConfidenceScore": 0.7623292963313749,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 687,
+      "bottomRightX": 358,
+      "bottomRightY": 756,
+      "content": "But Moon developed his attachment to Rohiṇī alone among his wives, and he used to take exclusive sexual pleasure in her with great delight. 30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961713423949276,
+        "minimumContentConfidenceScore": 0.9048545618514383,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 758,
+      "bottomRightX": 251,
+      "bottomRightY": 785,
+      "content": "रोहिणीमेव भजते रोहिण्या सह मोदते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934224518365328,
+        "minimumContentConfidenceScore": 0.9807207001148736,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 785,
+      "bottomRightX": 319,
+      "bottomRightY": 813,
+      "content": "विनेन्द्र रोहिणीः शान्तिं न काञ्चिल्लभते पुरा ॥ ३१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9215397208186731,
+        "minimumContentConfidenceScore": 0.7598178973567812,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 815,
+      "bottomRightX": 358,
+      "bottomRightY": 883,
+      "content": "Soma served Rohiṇī alone and enjoyed pleasure only with her, in fact, without Rohiṇī he was not content even for a moment in the past. 31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999194826461498,
+        "minimumContentConfidenceScore": 0.9992689474034837,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 913,
+      "bottomRightX": 155,
+      "bottomRightY": 939,
+      "content": "1. विनेद् रोहिणी M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8567192070943057,
+        "minimumContentConfidenceScore": 0.481600440185456,
+        "blockTypeConfidenceScore": 0.5106158781224455
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 88,
+      "bottomRightX": 629,
+      "bottomRightY": 115,
+      "content": "रोहिणीतत्परं चन्द्रं वीक्ष्य ताः सर्वकन्यकाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9696178014146964,
+        "minimumContentConfidenceScore": 0.904676220960306,
+        "blockTypeConfidenceScore": 0.9999636424897494
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 115,
+      "bottomRightX": 630,
+      "bottomRightY": 141,
+      "content": "उपचारैर्वहुविधैर्मजुचन्द्रमसं प्रति ॥ ३२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.835254694777191,
+        "minimumContentConfidenceScore": 0.4805334016500648,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 145,
+      "bottomRightX": 720,
+      "bottomRightY": 212,
+      "content": "The other daughters of Dakṣa observing Soma entirely attached to Rohiṇī commenced serving him with varied gifts. 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979793579797376,
+        "minimumContentConfidenceScore": 0.9648417030584837,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 216,
+      "bottomRightX": 615,
+      "bottomRightY": 243,
+      "content": "निषेव्यमाणोऽनुदिनं यदा नैवाकरोद्विधुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9088928307249445,
+        "minimumContentConfidenceScore": 0.8037693679653052,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 243,
+      "bottomRightX": 650,
+      "bottomRightY": 268,
+      "content": "तासु भावं तदा सर्वां अमर्यवशमागताः ॥ ३३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9622549084634174,
+        "minimumContentConfidenceScore": 0.8345252001158144,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 273,
+      "bottomRightX": 718,
+      "bottomRightY": 339,
+      "content": "Inspite of attending him day and day after with offerings when they failed to make Soma inclined to them, got enraged. 33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994413885561443,
+        "minimumContentConfidenceScore": 0.9900939243182472,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 346,
+      "bottomRightX": 634,
+      "bottomRightY": 373,
+      "content": "अथोत्तराफाल्युनीति नाम्ना या भरणी तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9800726768671688,
+        "minimumContentConfidenceScore": 0.9175717786583939,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 373,
+      "bottomRightX": 655,
+      "bottomRightY": 401,
+      "content": "कृत्तिकार्द्रा मघा चैव विशाखोत्तरभाद्रपत् ॥ ३४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9117970933231169,
+        "minimumContentConfidenceScore": 0.6722257295333124,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 402,
+      "bottomRightX": 633,
+      "bottomRightY": 431,
+      "content": "तथा ज्येष्ठोत्तरापादे नवेताः कुपिताः भूशम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8922456164858942,
+        "minimumContentConfidenceScore": 0.727866828559564,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 431,
+      "bottomRightX": 634,
+      "bottomRightY": 457,
+      "content": "हिमांशुमुपसंगम्य परिवद् समन्ततः ॥ ३५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9231219001276018,
+        "minimumContentConfidenceScore": 0.7303162749360638,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 460,
+      "bottomRightX": 718,
+      "bottomRightY": 548,
+      "content": "Then nine of them, namely, Uttarāphālgunī, Bharāṇī, Kṛttikā, Ādrā, Maghā, Viśākhā, Uttarabhādrapad, Jyeṣṭhā and Uttarāṣāḍha were highly enraged, they went to Candra and gheraoed him from all sides. 34-35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9832642765800808,
+        "minimumContentConfidenceScore": 0.8320657829149853,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 552,
+      "bottomRightX": 610,
+      "bottomRightY": 580,
+      "content": "परिवार्य निशानार्थं ददृशू रोहिणीं ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9262481277487206,
+        "minimumContentConfidenceScore": 0.8644966472104966,
+        "blockTypeConfidenceScore": 0.9999669801176596
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 580,
+      "bottomRightX": 671,
+      "bottomRightY": 608,
+      "content": "वामांकस्था तस्य तेन रममाणां स्वयण्डले ॥ ३६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9271256298338673,
+        "minimumContentConfidenceScore": 0.6651873613996461,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 612,
+      "bottomRightX": 717,
+      "bottomRightY": 678,
+      "content": "While encircling Candra, the lord of the night, they had seen Rohiṇī sitting on the left side on his lap, and she had sexual enjoyment with him in his abode. 36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980413079350481,
+        "minimumContentConfidenceScore": 0.9681310821638783,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 687,
+      "bottomRightX": 633,
+      "bottomRightY": 716,
+      "content": "तां वीक्ष्य तादृशीं सर्वां रोहिणीं वरवर्णिनीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.96410146312156,
+        "minimumContentConfidenceScore": 0.8715909338913428,
+        "blockTypeConfidenceScore": 0.9999898673126559
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 716,
+      "bottomRightX": 637,
+      "bottomRightY": 742,
+      "content": "जगवलुचातिकोपेन हविर्धव हुताशनः ॥ ३७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8718499784990676,
+        "minimumContentConfidenceScore": 0.593869182917743,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 747,
+      "bottomRightX": 715,
+      "bottomRightY": 810,
+      "content": "Seeing Rohiṇī of bright colour to be so fortunate, all of them flew highly in rage like the blazing fire with the pouring down of ghee. 37",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998884792955686,
+        "minimumContentConfidenceScore": 0.9991010517737314,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 844,
+      "bottomRightX": 460,
+      "bottomRightY": 865,
+      "content": "1. पति M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9921539591161256,
+        "minimumContentConfidenceScore": 0.9809160864605976,
+        "blockTypeConfidenceScore": 0.9803023533145783
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 872,
+      "bottomRightX": 484,
+      "bottomRightY": 893,
+      "content": "2. वामांकस्था M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9134126191965534,
+        "minimumContentConfidenceScore": 0.7409715499362113,
+        "blockTypeConfidenceScore": 0.9999763971175267
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 898,
+      "bottomRightX": 484,
+      "bottomRightY": 922,
+      "content": "3. भुज्यमाणां M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8611295651208573,
+        "minimumContentConfidenceScore": 0.5835921202210081,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "references"
+    }
+  ]
+}

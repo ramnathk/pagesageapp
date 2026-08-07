@@ -1,0 +1,535 @@
+{
+  "index": 60,
+  "dimensions": {
+    "dpi": 126,
+    "height": 1023,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9639655063297283,
+    "minimumPageConfidenceScore": 0.22295172438367433
+  },
+  "blocks": [
+    {
+      "topLeftX": 60,
+      "topLeftY": 35,
+      "bottomRightX": 170,
+      "bottomRightY": 58,
+      "content": "Chapter Ninty",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997033895060791,
+        "minimumContentConfidenceScore": 0.9940731545106715,
+        "blockTypeConfidenceScore": 0.9920168415445273
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 705,
+      "topLeftY": 58,
+      "bottomRightX": 735,
+      "bottomRightY": 77,
+      "content": "697",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998593528253739,
+        "minimumContentConfidenceScore": 0.9998593528253739,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 76,
+      "bottomRightX": 322,
+      "bottomRightY": 112,
+      "content": "एषां सूतिप्रसूतेश्च व्याप्तं सर्वमिदं जगत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8676597019005666,
+        "minimumContentConfidenceScore": 0.5549580371925317,
+        "blockTypeConfidenceScore": 0.9992568059762604
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 106,
+      "bottomRightX": 370,
+      "bottomRightY": 144,
+      "content": "चिरेण तान् कः संख्यातुं शक्नोति भूवि मानुषः ॥१५८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9572903240132826,
+        "minimumContentConfidenceScore": 0.8926041440802995,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 136,
+      "bottomRightX": 387,
+      "bottomRightY": 212,
+      "content": "In course of time the sons and grandsons of them were spread all over the world. Who among men shall ever be able to enumerate all of them? 158",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9878420889250366,
+        "minimumContentConfidenceScore": 0.7250725555922003,
+        "blockTypeConfidenceScore": 0.999963523288439
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 209,
+      "bottomRightX": 320,
+      "bottomRightY": 242,
+      "content": "क्रमाद् भैरववंशेन व्याप्तं लोकत्रयं त्विदम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812802843233367,
+        "minimumContentConfidenceScore": 0.9350427498376833,
+        "blockTypeConfidenceScore": 0.9997662852126928
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 239,
+      "bottomRightX": 356,
+      "bottomRightY": 270,
+      "content": "एतद् वः कथितं विप्राः सन्तानं भैरवस्य तु ॥१५९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955259512614478,
+        "minimumContentConfidenceScore": 0.9857723699145088,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 266,
+      "bottomRightX": 385,
+      "bottomRightY": 335,
+      "content": "Gradually descendents of Bhairava dynasty were spread over the three worlds. O Vipras! I told you all about the descendents in the Bhairava dynasty. 159",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991093996121961,
+        "minimumContentConfidenceScore": 0.9838042494810686,
+        "blockTypeConfidenceScore": 0.9999868871505255
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 333,
+      "bottomRightX": 320,
+      "bottomRightY": 363,
+      "content": "येषां श्रुत्वा कथामात्रं नापुत्रो जायते नरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9790912183772748,
+        "minimumContentConfidenceScore": 0.8764166945283504,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 360,
+      "bottomRightX": 354,
+      "bottomRightY": 391,
+      "content": "इदं यः कीर्तयेत् पुण्यं चरितं विजयस्य तु ॥१६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742302725227558,
+        "minimumContentConfidenceScore": 0.8984480139294427,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 387,
+      "bottomRightX": 318,
+      "bottomRightY": 414,
+      "content": "सततं विजयस्तस्य जायते न पराभवः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957939061655798,
+        "minimumContentConfidenceScore": 0.9820527323697829,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 415,
+      "bottomRightX": 318,
+      "bottomRightY": 443,
+      "content": "एकाग्रमनसा यस्तु शृणुयादिदमुत्तमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9365697841012839,
+        "minimumContentConfidenceScore": 0.87313072573209,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 442,
+      "bottomRightX": 358,
+      "bottomRightY": 470,
+      "content": "तस्य वंशस्य विच्छेदो न कदाचिद् भविष्यति ॥१६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991038636395616,
+        "minimumContentConfidenceScore": 0.9973745854220097,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 468,
+      "bottomRightX": 385,
+      "bottomRightY": 584,
+      "content": "Whoever simply hears this story he never becomes bereft of son. Whoever recites this pious story of Vijaya he always becomes victorious and meets never with defeat. Whoever listen to this narration with undivided attention his dynasty never ceases. 160-161",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998225899621058,
+        "minimumContentConfidenceScore": 0.9954672296878222,
+        "blockTypeConfidenceScore": 0.9999905825550351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 589,
+      "bottomRightX": 359,
+      "bottomRightY": 616,
+      "content": "इति श्रीकालिकापुराणे¹ एकोननवतितमोऽध्यायः ॥८१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9645030918233788,
+        "minimumContentConfidenceScore": 0.9119549834294323,
+        "blockTypeConfidenceScore": 0.9999388493741573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 619,
+      "bottomRightX": 359,
+      "bottomRightY": 686,
+      "content": "Here ends the eighty-ninth chapter of the holy Kālikāpurāṇa, called the emergence of Bhairava dynasty.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.986972311423146,
+        "minimumContentConfidenceScore": 0.9012689021986546,
+        "blockTypeConfidenceScore": 0.9998344457103422
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 911,
+      "bottomRightX": 150,
+      "bottomRightY": 935,
+      "content": "1. द्विनवाँ ततमः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8552381407033656,
+        "minimumContentConfidenceScore": 0.5448082118536304,
+        "blockTypeConfidenceScore": 0.7156943198628656
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 527,
+      "topLeftY": 117,
+      "bottomRightX": 633,
+      "bottomRightY": 138,
+      "content": "# CHAPTER NINTY",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9215281615012763,
+        "minimumContentConfidenceScore": 0.7772996116568069,
+        "blockTypeConfidenceScore": 0.9298784137719167
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 535,
+      "topLeftY": 146,
+      "bottomRightX": 621,
+      "bottomRightY": 170,
+      "content": "नवतितमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958422266306177,
+        "minimumContentConfidenceScore": 0.9958422266306177,
+        "blockTypeConfidenceScore": 0.797871437110627
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 525,
+      "topLeftY": 179,
+      "bottomRightX": 625,
+      "bottomRightY": 202,
+      "content": "(Dynasty of Vetāla)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989506670961634,
+        "minimumContentConfidenceScore": 0.9976004649483221,
+        "blockTypeConfidenceScore": 0.9967574460679042
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 534,
+      "topLeftY": 213,
+      "bottomRightX": 627,
+      "bottomRightY": 236,
+      "content": "मार्कण्डेय उवाच—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9834707488248455,
+        "minimumContentConfidenceScore": 0.9704697293383172,
+        "blockTypeConfidenceScore": 0.9951932140620274
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 239,
+      "bottomRightX": 661,
+      "bottomRightY": 267,
+      "content": "वेतालस्य च सन्तानं शृण्वन्तु मुनिसत्तमाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898406150075897,
+        "minimumContentConfidenceScore": 0.9642779318427159,
+        "blockTypeConfidenceScore": 0.9997168389307709
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 267,
+      "bottomRightX": 678,
+      "bottomRightY": 295,
+      "content": "यच्छ्रुत्वा सर्वपापेभ्यस्तत्क्षणादेव हीयते ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8714122729612774,
+        "minimumContentConfidenceScore": 0.7193815758216795,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 300,
+      "bottomRightX": 518,
+      "bottomRightY": 322,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8829947097346412,
+        "minimumContentConfidenceScore": 0.7979260699050509,
+        "blockTypeConfidenceScore": 0.9039869099199023
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 325,
+      "bottomRightX": 735,
+      "bottomRightY": 369,
+      "content": "O best sages! now listen to the progeny of Vetāla. If one listen to this one immediately gets rid of all sins. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991839055429972,
+        "minimumContentConfidenceScore": 0.9836635556393666,
+        "blockTypeConfidenceScore": 0.9999631656845929
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 371,
+      "bottomRightX": 658,
+      "bottomRightY": 397,
+      "content": "दक्षस्य तनया चाभूत् सुरभिर्नाम नामतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9849457801563672,
+        "minimumContentConfidenceScore": 0.9394694052813591,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 397,
+      "bottomRightX": 682,
+      "bottomRightY": 422,
+      "content": "गवां माता महाभागा सर्वलोकोपकारिणी ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957504999388982,
+        "minimumContentConfidenceScore": 0.9940680872964274,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 424,
+      "bottomRightX": 735,
+      "bottomRightY": 489,
+      "content": "Dakṣa has a daughter, called Surabhi. That illustrious Surabhi is the mother of cows, who brings welfare to all people. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997194549139876,
+        "minimumContentConfidenceScore": 0.9978582349161604,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 492,
+      "bottomRightX": 662,
+      "bottomRightY": 519,
+      "content": "तस्यां तु तनया जज्ञे कश्यपात् तु प्रजापतेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9857363812642242,
+        "minimumContentConfidenceScore": 0.9198136489791854,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 518,
+      "bottomRightX": 700,
+      "bottomRightY": 545,
+      "content": "नाम्ना सा रोहिणी शुभ्रा सर्वकामदुषा नृणाम् ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9738820602894833,
+        "minimumContentConfidenceScore": 0.9131452376955064,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 545,
+      "bottomRightX": 735,
+      "bottomRightY": 614,
+      "content": "A daughter is born to her from Kaiyapa, the progenitor of people. She is called Rohiṇī, who yields all desires of people. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870199548065315,
+        "minimumContentConfidenceScore": 0.7784289899417542,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 615,
+      "bottomRightX": 662,
+      "bottomRightY": 643,
+      "content": "तस्यां जज्ञे शूनःशेफान्मुनेरतितपोधनात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9873746134003031,
+        "minimumContentConfidenceScore": 0.9510174892468696,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 643,
+      "bottomRightX": 683,
+      "bottomRightY": 671,
+      "content": "कामधेनुरिति स्याता सर्वलक्षणसंयुता ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9476621078515605,
+        "minimumContentConfidenceScore": 0.8000600322841203,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 671,
+      "bottomRightX": 735,
+      "bottomRightY": 715,
+      "content": "Kāmadhenu, who possesses all the auspicious signs is born to her from Śunahśepha, a great ascetic. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9793506773207532,
+        "minimumContentConfidenceScore": 0.7260104661007647,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 716,
+      "bottomRightX": 662,
+      "bottomRightY": 744,
+      "content": "सा सिताभ्रत्रीकाशा चतुर्वेदचतुर्वेदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8971141923076991,
+        "minimumContentConfidenceScore": 0.7623729952229841,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 743,
+      "bottomRightX": 683,
+      "bottomRightY": 768,
+      "content": "स्तनैश्चतुर्भिधर्मार्थकामप्रसवकारिणी ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9274872560829354,
+        "minimumContentConfidenceScore": 0.855706617362615,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 770,
+      "bottomRightX": 735,
+      "bottomRightY": 838,
+      "content": "Kāmadhenu resembles white clouds, her four legs represent the four Vedas, and she yields dharma, artha, and Kāma through her four teats. 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937072808845224,
+        "minimumContentConfidenceScore": 0.898439137299092,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 839,
+      "bottomRightX": 663,
+      "bottomRightY": 867,
+      "content": "सा सुवर्णशरीरा तु कालेन महता सती ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9924039645332049,
+        "minimumContentConfidenceScore": 0.9631231669292107,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 866,
+      "bottomRightX": 684,
+      "bottomRightY": 895,
+      "content": "निर्मलं यौवनं प्राप कामधेनुर्मनोहरम् ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9632406617210132,
+        "minimumContentConfidenceScore": 0.9268956384538168,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 895,
+      "bottomRightX": 735,
+      "bottomRightY": 938,
+      "content": "The chaste Kāmadhenu of golden hue, in course of time, blossomed into youthfulness. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999141573056728,
+        "minimumContentConfidenceScore": 0.9995750260479426,
+        "blockTypeConfidenceScore": 0.9998960603076524
+      },
+      "type": "text"
+    }
+  ]
+}

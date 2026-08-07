@@ -1,0 +1,587 @@
+{
+  "index": 6,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 786
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9557266399074017,
+    "minimumPageConfidenceScore": 0.11741168289948743
+  },
+  "blocks": [
+    {
+      "topLeftX": 52,
+      "topLeftY": 29,
+      "bottomRightX": 192,
+      "bottomRightY": 50,
+      "content": "Chapter Seventeen",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999669205298501,
+        "minimumContentConfidenceScore": 0.999963523288439,
+        "blockTypeConfidenceScore": 0.9999979642786119
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 701,
+      "topLeftY": 42,
+      "bottomRightX": 721,
+      "bottomRightY": 59,
+      "content": "89",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999496962111042,
+        "minimumContentConfidenceScore": 0.9999496962111042,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 198,
+      "topLeftY": 71,
+      "bottomRightX": 275,
+      "bottomRightY": 95,
+      "content": "# सप्तदशोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9374709544746473,
+        "minimumContentConfidenceScore": 0.8933088664424541,
+        "blockTypeConfidenceScore": 0.7051434030264494
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 104,
+      "bottomRightX": 293,
+      "bottomRightY": 126,
+      "content": "# CHAPTER SEVENTEEN",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9820654576806923,
+        "minimumContentConfidenceScore": 0.9465966588755665,
+        "blockTypeConfidenceScore": 0.9997301829845089
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 144,
+      "bottomRightX": 332,
+      "bottomRightY": 170,
+      "content": "(The Destruction of the Sacrifice of Dakṣa)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992562449062676,
+        "minimumContentConfidenceScore": 0.9968235436770907,
+        "blockTypeConfidenceScore": 0.8423883828663018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 215,
+      "bottomRightX": 260,
+      "bottomRightY": 239,
+      "content": "# मार्शष्येय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.819488187381447,
+        "minimumContentConfidenceScore": 0.4769312253159096,
+        "blockTypeConfidenceScore": 0.9764332080161315
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 253,
+      "bottomRightX": 285,
+      "bottomRightY": 280,
+      "content": "एतस्मिन्नन्तरे शंभुः शोभने मानसे ह्वदे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.900139981781393,
+        "minimumContentConfidenceScore": 0.6439822984303515,
+        "blockTypeConfidenceScore": 0.9939727291164622
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 282,
+      "bottomRightX": 324,
+      "bottomRightY": 306,
+      "content": "समाप्य सन्ध्यामायातः स्वमाश्रमपदं प्रति ॥ १ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9722928256175388,
+        "minimumContentConfidenceScore": 0.8281532987332505,
+        "blockTypeConfidenceScore": 0.9993916876231653
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 310,
+      "bottomRightX": 164,
+      "bottomRightY": 330,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.966246640396994,
+        "minimumContentConfidenceScore": 0.9133051848004331,
+        "blockTypeConfidenceScore": 0.9034321715546852
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 338,
+      "bottomRightX": 376,
+      "bottomRightY": 408,
+      "content": "In the meantime Śambhu having performed his prātaḥ sandhyā (morning oblation and prayer) in the beautiful lake of Mānasa returned to his hermitage. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812034183890695,
+        "minimumContentConfidenceScore": 0.8329153210984725,
+        "blockTypeConfidenceScore": 0.999838378333178
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 417,
+      "bottomRightX": 287,
+      "bottomRightY": 443,
+      "content": "आगच्छन्नेव संरावं विजयाया वृषध्वजः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9158405686697396,
+        "minimumContentConfidenceScore": 0.6945398811914315,
+        "blockTypeConfidenceScore": 0.9989495594633161
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 444,
+      "bottomRightX": 324,
+      "bottomRightY": 469,
+      "content": "शुश्राव दारुणं तीव्रं चकितश्च ततोऽभवत् ॥ २ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.968693024203662,
+        "minimumContentConfidenceScore": 0.8382216455647143,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 474,
+      "bottomRightX": 376,
+      "bottomRightY": 519,
+      "content": "While approaching the hermitage Śambhu heard wild and pitiable wailing by Vijayā and was surprised. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991932867537592,
+        "minimumContentConfidenceScore": 0.9935448249034561,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 524,
+      "bottomRightX": 276,
+      "bottomRightY": 548,
+      "content": "तत उरुणा बलवता मनोमाश्रतरहंसा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8677746017509769,
+        "minimumContentConfidenceScore": 0.7327492956541654,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 550,
+      "bottomRightX": 312,
+      "bottomRightY": 575,
+      "content": "स्वमाश्रमपदं शर्वं आससाद त्वरान्वितः ॥ ३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9668686992487799,
+        "minimumContentConfidenceScore": 0.8506179965914472,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 581,
+      "bottomRightX": 376,
+      "bottomRightY": 625,
+      "content": "Then Śambhu by His strong bull, as speedy as the wind and the mind, within no time reached His hermitage. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996495054597303,
+        "minimumContentConfidenceScore": 0.9960399035208632,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 631,
+      "bottomRightX": 291,
+      "bottomRightY": 656,
+      "content": "आसाच देवीं दयितां तदा दाक्षायणीं हरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8672508727714502,
+        "minimumContentConfidenceScore": 0.6749160417319093,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 658,
+      "bottomRightX": 321,
+      "bottomRightY": 685,
+      "content": "मृतां दृष्ट्वापि न जहौ मृतेऽतिप्रियभावतः ॥ ४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9694280859755099,
+        "minimumContentConfidenceScore": 0.8883540706677333,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 689,
+      "bottomRightX": 371,
+      "bottomRightY": 753,
+      "content": "Śambhu hurriedly reached Dākṣāyaṇī, his beloved and found her dead, but did not cast her away due to deep attachment to her. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981213174156439,
+        "minimumContentConfidenceScore": 0.9579284940921471,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 761,
+      "bottomRightX": 280,
+      "bottomRightY": 788,
+      "content": "ततो निरीक्ष्य वदनमामृज्य च पुनः पुनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9836953917576483,
+        "minimumContentConfidenceScore": 0.9118867263818069,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 789,
+      "bottomRightX": 332,
+      "bottomRightY": 816,
+      "content": "पप्रच्छ कस्मात् सुप्तासीत्येवं द्राक्षायणीं मुहुः ॥ ५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8972279572990021,
+        "minimumContentConfidenceScore": 0.6522341965388929,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 820,
+      "bottomRightX": 371,
+      "bottomRightY": 911,
+      "content": "Then Hara constantly kept on looking at her face and massaged it with His hands. Doing this again and again He kept on asking repeatedly \"O daughter of Dakṣa! why have you gone to sleep?\" 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961943293120145,
+        "minimumContentConfidenceScore": 0.9088258889017489,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 92,
+      "bottomRightX": 637,
+      "bottomRightY": 120,
+      "content": "ततो भर्गवचः श्रुत्वा तदा तद्भगिनीसूता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9272351545565325,
+        "minimumContentConfidenceScore": 0.8184626009873617,
+        "blockTypeConfidenceScore": 0.9998357565780523
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 120,
+      "bottomRightX": 675,
+      "bottomRightY": 146,
+      "content": "विजया प्राह निधनं दाक्षायण्या यथा तथा ॥ ६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9785246433146269,
+        "minimumContentConfidenceScore": 0.9144692247252004,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 150,
+      "bottomRightX": 721,
+      "bottomRightY": 195,
+      "content": "Then Vijayā, niece of Satt hearing these words of Bharga narrated the incident how Satt was dead. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9656393775977712,
+        "minimumContentConfidenceScore": 0.6582466249542286,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 540,
+      "topLeftY": 203,
+      "bottomRightX": 594,
+      "bottomRightY": 227,
+      "content": "# विजयोवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994815734443756,
+        "minimumContentConfidenceScore": 0.9905424700432568,
+        "blockTypeConfidenceScore": 0.9980074610344214
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 234,
+      "bottomRightX": 673,
+      "bottomRightY": 262,
+      "content": "दक्षः कर्तुं ऋतुं शम्भो देवान् सर्वान् सवासवान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9407540532927505,
+        "minimumContentConfidenceScore": 0.8007878619625761,
+        "blockTypeConfidenceScore": 0.9999837877990074
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 262,
+      "bottomRightX": 692,
+      "bottomRightY": 286,
+      "content": "आजुहाव तथा दैत्यान् राक्षसान् सिद्धगुह्यकान् ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9479416340110786,
+        "minimumContentConfidenceScore": 0.8432270930985204,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 286,
+      "bottomRightX": 649,
+      "bottomRightY": 312,
+      "content": "ब्राह्मणानय गोविन्दमिन्द्रादीनपि दिक्पतीन् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9567911649558503,
+        "minimumContentConfidenceScore": 0.8994301384863823,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 312,
+      "bottomRightX": 685,
+      "bottomRightY": 340,
+      "content": "देवयोनीस्तथा सर्वान् साध्यविद्याधरादिकान् ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705004377101725,
+        "minimumContentConfidenceScore": 0.8847388680747243,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 342,
+      "bottomRightX": 478,
+      "bottomRightY": 363,
+      "content": "Vijayā said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997914532355274,
+        "minimumContentConfidenceScore": 0.9996016421058651,
+        "blockTypeConfidenceScore": 0.9875196358917555
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 368,
+      "bottomRightX": 718,
+      "bottomRightY": 484,
+      "content": "O Śambhu! Dakṣa in order to perform a sacrifice invited all the gods headed by Vāsava, the demons (daltyas), the rākṣas, the guhyakas, the siddhas, the brāhmaṇas, Govinda, the guardians of the quarter headed by Indra, the sādhyas the vidyādharas and all other heavenly beings. 7-8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9821137010354439,
+        "minimumContentConfidenceScore": 0.7141768472715944,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 489,
+      "bottomRightX": 637,
+      "bottomRightY": 513,
+      "content": "नाहृतानि ऋतौ तेन यानि सत्त्वानि शंकर ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9747145086164455,
+        "minimumContentConfidenceScore": 0.9356078813882497,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 513,
+      "bottomRightX": 658,
+      "bottomRightY": 539,
+      "content": "तानि दक्षेण नो सन्ति समस्तभुवनेष्वपि ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9441391496048657,
+        "minimumContentConfidenceScore": 0.631515661392262,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 542,
+      "bottomRightX": 717,
+      "bottomRightY": 584,
+      "content": "In fact there was not a single creature in the three worlds, who was not invited to the sacrifice by Dakṣa. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999813203075191,
+        "minimumContentConfidenceScore": 0.9997806124354874,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 588,
+      "bottomRightX": 622,
+      "bottomRightY": 613,
+      "content": "एवं प्रविततं यज्ञं श्रुत्वैषा वचनान्मम ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9652700837454499,
+        "minimumContentConfidenceScore": 0.9134741140848016,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 613,
+      "bottomRightX": 668,
+      "bottomRightY": 641,
+      "content": "विमुष्यषत्यनाह्नाने हेतु शम्भोरथात्मनः ॥ १० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8649055219314493,
+        "minimumContentConfidenceScore": 0.5551964490096231,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 647,
+      "bottomRightX": 716,
+      "bottomRightY": 712,
+      "content": "Satt hearing this elaborate preparation for the sacrifice by Dakṣa reasoned why she and Śambhu were not invited to the sacrifice. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995435763538619,
+        "minimumContentConfidenceScore": 0.9951990499643879,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 720,
+      "bottomRightX": 655,
+      "bottomRightY": 749,
+      "content": "चिन्तयानां तथाहं तां सतीं ज्ञात्वा यथाश्रुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9783067718709735,
+        "minimumContentConfidenceScore": 0.9459120822946027,
+        "blockTypeConfidenceScore": 0.9999477890584575
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 749,
+      "bottomRightX": 673,
+      "bottomRightY": 774,
+      "content": "उक्तवत्यस्मि भूतेश यज्ञानाह्नानकारणम् ॥ ११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9529116799370034,
+        "minimumContentConfidenceScore": 0.8619577440211417,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 774,
+      "bottomRightX": 717,
+      "bottomRightY": 842,
+      "content": "O Lord of the animals! having observed her seriously pondering over this question I mentioned the reason for not inviting (them) to the sacrifice as I heard before. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997960788463836,
+        "minimumContentConfidenceScore": 0.9951249537097346,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 870,
+      "bottomRightX": 487,
+      "bottomRightY": 893,
+      "content": "1. सर्वान्धवान् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9062214904681039,
+        "minimumContentConfidenceScore": 0.7201145999386288,
+        "blockTypeConfidenceScore": 0.8364865153904105
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 894,
+      "bottomRightX": 474,
+      "bottomRightY": 917,
+      "content": "2. प्रवृत्तं तं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.981018507921384,
+        "minimumContentConfidenceScore": 0.9323011571929831,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 919,
+      "bottomRightX": 515,
+      "bottomRightY": 944,
+      "content": "3. चिन्तयायाशाहं तां M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9271305244372334,
+        "minimumContentConfidenceScore": 0.7201459207895895,
+        "blockTypeConfidenceScore": 0.9999790196052284
+      },
+      "type": "references"
+    }
+  ]
+}

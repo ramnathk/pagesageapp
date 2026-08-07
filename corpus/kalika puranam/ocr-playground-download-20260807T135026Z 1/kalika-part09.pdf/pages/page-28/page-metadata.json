@@ -1,0 +1,496 @@
+{
+  "index": 27,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9555088951937234,
+    "minimumPageConfidenceScore": 0.19672768045784933
+  },
+  "blocks": [
+    {
+      "topLeftX": 52,
+      "topLeftY": 65,
+      "bottomRightX": 81,
+      "bottomRightY": 84,
+      "content": "664",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997884482721162,
+        "minimumContentConfidenceScore": 0.9997884482721162,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 625,
+      "topLeftY": 59,
+      "bottomRightX": 725,
+      "bottomRightY": 84,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9933343654372649,
+        "minimumContentConfidenceScore": 0.9933343654372649,
+        "blockTypeConfidenceScore": 0.9999619286832444
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 109,
+      "bottomRightX": 308,
+      "bottomRightY": 138,
+      "content": "इयं तु ब्रह्मणा शान्तिरहिष्टा गुरवे पुरा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.937610857098798,
+        "minimumContentConfidenceScore": 0.8310895989172008,
+        "blockTypeConfidenceScore": 0.9987199024714926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 138,
+      "bottomRightX": 328,
+      "bottomRightY": 161,
+      "content": "शक्रादिसर्वेदवानां शान्त्यर्थं च जगत्पतिः ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8811724267238239,
+        "minimumContentConfidenceScore": 0.6891241443365459,
+        "blockTypeConfidenceScore": 0.9999467162860101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 167,
+      "bottomRightX": 381,
+      "bottomRightY": 234,
+      "content": "The performance of this for peace of Indra and all other gods, in the past, was stated by Brahmā to Bṛhaspati and also by the Lord of the world. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937640738968071,
+        "minimumContentConfidenceScore": 0.8930891764924944,
+        "blockTypeConfidenceScore": 0.999947073876698
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 240,
+      "bottomRightX": 308,
+      "bottomRightY": 267,
+      "content": "तुषकेशास्थिवल्मोक-कोटदेशादिवजिते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6165048354972318,
+        "minimumContentConfidenceScore": 0.37346579944260927,
+        "blockTypeConfidenceScore": 0.8807329603341905
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 269,
+      "bottomRightX": 328,
+      "bottomRightY": 295,
+      "content": "शर्कराक्रांमकुष्माण्ड-वहुकुष्टविवजिते ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.88969074948014,
+        "minimumContentConfidenceScore": 0.7813293784684991,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 299,
+      "bottomRightX": 308,
+      "bottomRightY": 326,
+      "content": "काकोलूकैश्च कश्चैश्च काकालैर्गुं घ्रशौनकैः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7524331000844564,
+        "minimumContentConfidenceScore": 0.6516345988047253,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 328,
+      "bottomRightX": 328,
+      "bottomRightY": 354,
+      "content": "वजिते कष्टकिवने विभीतकविवजिते ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9414132836284332,
+        "minimumContentConfidenceScore": 0.8010377472504308,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 360,
+      "bottomRightX": 308,
+      "bottomRightY": 388,
+      "content": "शिशुरलेष्मातकाभ्यां तु जलौकार्थीविवजिते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8366708352231446,
+        "minimumContentConfidenceScore": 0.7417954751913818,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 388,
+      "bottomRightX": 330,
+      "bottomRightY": 413,
+      "content": "स्वस्याने चम्पकाशोक-वकुलादिविराजिते ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9394441068476281,
+        "minimumContentConfidenceScore": 0.8661940017901075,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 418,
+      "bottomRightX": 306,
+      "bottomRightY": 445,
+      "content": "हंसकारण्डवाकोर्णे सरस्तीरेयवा शुचौ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8261244976380219,
+        "minimumContentConfidenceScore": 0.7854569036776682,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 446,
+      "bottomRightX": 341,
+      "bottomRightY": 473,
+      "content": "पुष्यस्नानाय नृपतिगृह्णोयात् स्थानमुत्तमम् ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9203204416421187,
+        "minimumContentConfidenceScore": 0.841343852823011,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 477,
+      "bottomRightX": 381,
+      "bottomRightY": 750,
+      "content": "For taking the puṣya-snāna kings should select the best spot in a forest or on the bank of a lake. The spot so selected should be free from husks, hairs, bones, ant hills, worms, gravels, earth worms and ashes, it must not be heavily tilled, should not be infested by crows, owls, herons, vultures, snakes, wild pigs; it should snakes, wild pigs; it should not have trees like vibhītaka (the tree Terminalia Bellerica), sigru (the tree Moringa paterygosperma), sleṣmātaka (Cordia Nyxa) and should be free from lices etc. while the spot is desired to be covered by trees like campaka (Michelia Campaka), aloka (the tree Jonesia Asoka Rxb) and should have birds like swan, duck etc. 7-10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9872113509714304,
+        "minimumContentConfidenceScore": 0.5327915950211626,
+        "blockTypeConfidenceScore": 0.9998778254072664
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 755,
+      "bottomRightX": 311,
+      "bottomRightY": 782,
+      "content": "ततः पुरोहितो राजा नाना वादित्रनिःस्वनैः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838913369522952,
+        "minimumContentConfidenceScore": 0.9593808495037892,
+        "blockTypeConfidenceScore": 0.9999774699527387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 783,
+      "bottomRightX": 338,
+      "bottomRightY": 812,
+      "content": "प्रदोषसमये गच्छेत् तत् स्थानं पूर्ववासरे ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918956874015055,
+        "minimumContentConfidenceScore": 0.9804542198892477,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 847,
+      "bottomRightX": 214,
+      "bottomRightY": 871,
+      "content": "1. रम्याकाशोकवपासादिविभूषिते M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9502903422389094,
+        "minimumContentConfidenceScore": 0.8640926703869454,
+        "blockTypeConfidenceScore": 0.6011921489690059
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 876,
+      "bottomRightX": 377,
+      "bottomRightY": 950,
+      "content": "*iti means six kind of danger, such as heavy rains, drought, destruction of crops by grass hoppers, large numbers of mice, birds, and camping by a king in the vicinity.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980997272767185,
+        "minimumContentConfidenceScore": 0.9543534153600121,
+        "blockTypeConfidenceScore": 0.9418628227886737
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 102,
+      "bottomRightX": 726,
+      "bottomRightY": 195,
+      "content": "On the previous day, in the evening of puṣya-snāna the king accompanied by the priest should proceed to that place in the midst of din caused by the sound of musical instruments. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9857965535601692,
+        "minimumContentConfidenceScore": 0.5803658208319707,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 196,
+      "bottomRightX": 671,
+      "bottomRightY": 222,
+      "content": "तस्य स्थानस्य कौवेयां दिशि स्थित्वा पुरोहितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9375775740989983,
+        "minimumContentConfidenceScore": 0.6535820870566571,
+        "blockTypeConfidenceScore": 0.9995993789360562
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 223,
+      "bottomRightX": 691,
+      "bottomRightY": 250,
+      "content": "सुगन्धचन्दनैः पानैः कर्पूराद्यधिवासितैः ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9553704366761078,
+        "minimumContentConfidenceScore": 0.894363408975426,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 251,
+      "bottomRightX": 670,
+      "bottomRightY": 275,
+      "content": "गोरोचनाभिः सिद्धार्थरक्षतैः सफलादिभिः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.959562318511832,
+        "minimumContentConfidenceScore": 0.8938293138741009,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 277,
+      "bottomRightX": 699,
+      "bottomRightY": 304,
+      "content": "गन्धद्वारेत्यादिभिर्भेन्नैः सर्वाधिसिक्तकैः ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.934421879251249,
+        "minimumContentConfidenceScore": 0.8929417127899939,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 305,
+      "bottomRightX": 671,
+      "bottomRightY": 333,
+      "content": "अधिवास्य तु तत्स्थानं पूजयेत् तत्र देवताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9677004473950839,
+        "minimumContentConfidenceScore": 0.814027660155225,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 339,
+      "bottomRightX": 728,
+      "bottomRightY": 503,
+      "content": "The priest should take his seat in the northern direction of that place, cleanse it with water mixed with camphor and adorn it with sweet smelling sandal paste, gorocanā (bright yellow orpiment prepared from the bile of cow), mustard seeds, rice, fruits, and besprinkle all of them with the mantra \"ganḍhadvārā etc.\" and commence worshipping deities. 12-14a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961335878486284,
+        "minimumContentConfidenceScore": 0.8179814185932854,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 507,
+      "bottomRightX": 700,
+      "bottomRightY": 533,
+      "content": "गणेशं केशवं शक्रं ब्रह्माणं चापि शङ्करम् ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918926358891433,
+        "minimumContentConfidenceScore": 0.9791048204313221,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 534,
+      "bottomRightX": 672,
+      "bottomRightY": 559,
+      "content": "उमया सहितं देवं सर्वाश्च गणदेवताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.980267248539001,
+        "minimumContentConfidenceScore": 0.9153751131602956,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 561,
+      "bottomRightX": 700,
+      "bottomRightY": 589,
+      "content": "मातृश्च पूजयेत् तत्र नृपतिः सपुरोहितः ॥१५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9797151583872918,
+        "minimumContentConfidenceScore": 0.9179078873838572,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 593,
+      "bottomRightX": 730,
+      "bottomRightY": 663,
+      "content": "The king along with the priest should worship Gaṇeśa, Keśava, Indra, Brahmā, Śaṅkara with Umā, all gaṇadevatās, and all the sixteen mātrs. 14b-15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9827306610891943,
+        "minimumContentConfidenceScore": 0.7943336244906838,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 664,
+      "bottomRightX": 673,
+      "bottomRightY": 692,
+      "content": "मञ्जलान् कलशान् कृत्वा नानानेवेद्यसञ्चयान्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9186219833389058,
+        "minimumContentConfidenceScore": 0.7871904121324839,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 693,
+      "bottomRightX": 700,
+      "bottomRightY": 720,
+      "content": "प्रदद्यात् पायसं स्वादुफलं मोदकयावकौ ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9643158352196048,
+        "minimumContentConfidenceScore": 0.9043863812467869,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 725,
+      "bottomRightX": 730,
+      "bottomRightY": 797,
+      "content": "Auspicious jars and also varieties of plates full with eatables (naivedya), rice cooked with milk, sweet meats, and barley food should be prepared and offered. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983939161566426,
+        "minimumContentConfidenceScore": 0.9691220851783725,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 797,
+      "bottomRightX": 673,
+      "bottomRightY": 824,
+      "content": "अधिवास्य च तत् स्थानं दूर्वासिद्धार्थकाक्षतैः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9592649894852455,
+        "minimumContentConfidenceScore": 0.894936381682324,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 825,
+      "bottomRightX": 700,
+      "bottomRightY": 852,
+      "content": "तत्स्थानाच्चापि भूतानि सारयेन्यन्त्रमीरयन् ॥१७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9088173194760044,
+        "minimumContentConfidenceScore": 0.7865165727662113,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 853,
+      "bottomRightX": 675,
+      "bottomRightY": 879,
+      "content": "असर्पन्तु ते भूता ये भूता भूमिपालकाः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9780163722884746,
+        "minimumContentConfidenceScore": 0.8813648204244118,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 880,
+      "bottomRightX": 703,
+      "bottomRightY": 908,
+      "content": "भूतानामविरोधेन स्नानकर्म करोम्यहम् ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9286120793616717,
+        "minimumContentConfidenceScore": 0.8467624181433716,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 926,
+      "bottomRightX": 690,
+      "bottomRightY": 955,
+      "content": "1. सर्पो यद्यादिवासितैः M. 2. भूमीनामविरोधेन पूजा...V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8621863127319133,
+        "minimumContentConfidenceScore": 0.6139309469926244,
+        "blockTypeConfidenceScore": 0.9633257633495274
+      },
+      "type": "text"
+    }
+  ]
+}

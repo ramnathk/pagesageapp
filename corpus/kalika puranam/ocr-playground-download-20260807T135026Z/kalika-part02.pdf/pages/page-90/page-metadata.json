@@ -1,0 +1,600 @@
+{
+  "index": 89,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 786
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9577742479533059,
+    "minimumPageConfidenceScore": 0.183537137236019
+  },
+  "blocks": [
+    {
+      "topLeftX": 49,
+      "topLeftY": 43,
+      "bottomRightX": 182,
+      "bottomRightY": 64,
+      "content": "Chapter Fourteen",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999265783473875,
+        "minimumContentConfidenceScore": 0.9998717529982276,
+        "blockTypeConfidenceScore": 0.9994590700584415
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 701,
+      "topLeftY": 52,
+      "bottomRightX": 721,
+      "bottomRightY": 69,
+      "content": "75",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999897481064004,
+        "minimumContentConfidenceScore": 0.9999897481064004,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 99,
+      "bottomRightX": 295,
+      "bottomRightY": 127,
+      "content": "तस्मिन् प्रविष्टे कामे तु वसन्तः शंकरान्तिके ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9861442193386887,
+        "minimumContentConfidenceScore": 0.9300523400569992,
+        "blockTypeConfidenceScore": 0.999120413773395
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 127,
+      "bottomRightX": 334,
+      "bottomRightY": 154,
+      "content": "विततान निजाः श्रीश्च वृक्षे तोये तथा भुवि ॥ ३२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9638744088917865,
+        "minimumContentConfidenceScore": 0.8295777804895514,
+        "blockTypeConfidenceScore": 0.9995453041915733
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 156,
+      "bottomRightX": 371,
+      "bottomRightY": 199,
+      "content": "When Kāma entered there Vasanta exhibited his wealth in the trees, on water, and on the earth around Śaṅkara. 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99073937002439,
+        "minimumContentConfidenceScore": 0.8351513125233879,
+        "blockTypeConfidenceScore": 0.9999783043793048
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 205,
+      "bottomRightX": 302,
+      "bottomRightY": 232,
+      "content": "सर्वे सुपुष्पिता वृक्षा लताश्चान्याः सुपुष्पिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9241989949326029,
+        "minimumContentConfidenceScore": 0.8875240439098193,
+        "blockTypeConfidenceScore": 0.9996944407859681
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 232,
+      "bottomRightX": 326,
+      "bottomRightY": 258,
+      "content": "अम्भांसि फुल्लपधानि पश्ये यु भ्रमरास्तथा ॥ ३३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8195701532785611,
+        "minimumContentConfidenceScore": 0.3135135150191087,
+        "blockTypeConfidenceScore": 0.9999805692637573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 263,
+      "bottomRightX": 375,
+      "bottomRightY": 328,
+      "content": "All the trees and all the creepers started blossoming with beautiful flowers, all waters were covered by the blossoming lilies and lotuses, which were covered by the black bees. 33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998916087488553,
+        "minimumContentConfidenceScore": 0.9984244502807003,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 334,
+      "bottomRightX": 264,
+      "bottomRightY": 361,
+      "content": "प्रविष्टे तत्र सुरतो प्रववर्मलयानिलाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9605316386655082,
+        "minimumContentConfidenceScore": 0.9008644577961695,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 361,
+      "bottomRightX": 309,
+      "bottomRightY": 387,
+      "content": "सुगन्धिपुष्पगन्धेन मोहितश्च पुरन्ध्रयः ॥ ३४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9927220443981691,
+        "minimumContentConfidenceScore": 0.9699942977016717,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 391,
+      "bottomRightX": 378,
+      "bottomRightY": 458,
+      "content": "Vasanta having arrived there the breeze from Malaya mountain began blowing, which made ladies swooned by the sweet smell of the flowers. 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997701071888367,
+        "minimumContentConfidenceScore": 0.9987534456678723,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 461,
+      "bottomRightX": 279,
+      "bottomRightY": 488,
+      "content": "मुनीनामपि चेतांसि प्रमथ्य सुरभिस्तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951032978366054,
+        "minimumContentConfidenceScore": 0.9881151941864604,
+        "blockTypeConfidenceScore": 0.9999927282861518
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 488,
+      "bottomRightX": 323,
+      "bottomRightY": 513,
+      "content": "स्मरः सारं समुद्भ्रे तर्कोपादाज्यवत्कृती ॥ ३५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8812044859240904,
+        "minimumContentConfidenceScore": 0.5716343069199442,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 518,
+      "bottomRightX": 378,
+      "bottomRightY": 603,
+      "content": "Like the expert milkman, who extracts clarified butter (ghee) by churning the butter milk (takra) Kāma who is capable of causing excitement in the mind of the sages with the mild breeze made their sex-desire prominent. 35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992978078495811,
+        "minimumContentConfidenceScore": 0.9792415354636004,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 604,
+      "bottomRightX": 291,
+      "bottomRightY": 629,
+      "content": "सन्ध्याद्व चन्द्रसंकाशाः पलशाश्च विरेजिरे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8722290814877844,
+        "minimumContentConfidenceScore": 0.7139120246077731,
+        "blockTypeConfidenceScore": 0.9999927282861518
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 630,
+      "bottomRightX": 320,
+      "bottomRightY": 656,
+      "content": "कामास्त्रवत्सुमनसः प्रमोदायाभवत् सदा ॥ ३६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9953949516799221,
+        "minimumContentConfidenceScore": 0.9801261899609265,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 659,
+      "bottomRightX": 378,
+      "bottomRightY": 728,
+      "content": "Palāśa (Butea Frondosa) flowers shining like the crescent moon in the evening sky looked like the weapons of Kāma and delighted all. 36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870990120713362,
+        "minimumContentConfidenceScore": 0.8108487083276019,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 732,
+      "bottomRightX": 285,
+      "bottomRightY": 758,
+      "content": "वभुः पङ्कजपुष्पाणि सरःसु सकलं जनान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9507755688130839,
+        "minimumContentConfidenceScore": 0.8327839836767621,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 758,
+      "bottomRightX": 323,
+      "bottomRightY": 786,
+      "content": "सम्मोहयितुमुखुता सुमुखीवाम्बुदेवता ॥ ३७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9206377441098816,
+        "minimumContentConfidenceScore": 0.6414466530434391,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 788,
+      "bottomRightX": 378,
+      "bottomRightY": 857,
+      "content": "The lotuses were blossoming in the water, it looked as if the water goddess had shown her beautiful face above the water for enchanting all the people. 37",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999912233132287,
+        "minimumContentConfidenceScore": 0.998616762273444,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 857,
+      "bottomRightX": 261,
+      "bottomRightY": 884,
+      "content": "नागकेशरवृक्षाश्च स्वर्णवर्णप्रसूनकेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9844422380179605,
+        "minimumContentConfidenceScore": 0.9700074234629238,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 884,
+      "bottomRightX": 319,
+      "bottomRightY": 914,
+      "content": "वभूर्मदनकेत्वाभा मनोज्ञाः शंकरान्तिके ॥ ३८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9828500137914568,
+        "minimumContentConfidenceScore": 0.9070734285397328,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 933,
+      "bottomRightX": 134,
+      "bottomRightY": 955,
+      "content": "1. संमोदयितं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9059300474474749,
+        "minimumContentConfidenceScore": 0.7298844450663976,
+        "blockTypeConfidenceScore": 0.6432166793261886
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 89,
+      "bottomRightX": 725,
+      "bottomRightY": 133,
+      "content": "Nāgakeśara trees (Mesua Roxbroughit) with their golden flowers looked like the flag of Kāma by the side of Śaṅkara.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9876954389619018,
+        "minimumContentConfidenceScore": 0.9123958337445154,
+        "blockTypeConfidenceScore": 0.9987635422361829
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 711,
+      "topLeftY": 133,
+      "bottomRightX": 725,
+      "bottomRightY": 149,
+      "content": "38",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995468525107108,
+        "minimumContentConfidenceScore": 0.9995468525107108,
+        "blockTypeConfidenceScore": 0.5072859855705864
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 152,
+      "bottomRightX": 623,
+      "bottomRightY": 179,
+      "content": "चम्पकास्तरवो हैमपुष्पत्वं प्रकटं मुहुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.957923905498515,
+        "minimumContentConfidenceScore": 0.8561544358222946,
+        "blockTypeConfidenceScore": 0.9999855758836753
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 179,
+      "bottomRightX": 673,
+      "bottomRightY": 205,
+      "content": "कुर्वन्तः प्रचुरेः पुष्पेः सम्यग्रेजुस्तथास्फुटैः ॥ ३६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9211845282346213,
+        "minimumContentConfidenceScore": 0.7019464446289119,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 205,
+      "bottomRightX": 729,
+      "bottomRightY": 274,
+      "content": "Campaka trees (Mechelia Campaka) with their fully blossoming mass of the yellow fragrant flowers confirmed the meaning of their name, \"golden flower-bearing trees\". 39",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997330316189811,
+        "minimumContentConfidenceScore": 0.9571322704535371,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 274,
+      "bottomRightX": 635,
+      "bottomRightY": 299,
+      "content": "प्रफुल्लपाटलापुष्पेदिशः स्युः पाटलाश्चवः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9186279585970372,
+        "minimumContentConfidenceScore": 0.7554069070727568,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 299,
+      "bottomRightX": 685,
+      "bottomRightY": 328,
+      "content": "यथा तथा पुष्पितास्ते पाटलाश्चा महीरुहाः ॥ ४० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.965361747115149,
+        "minimumContentConfidenceScore": 0.8034206464080793,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 330,
+      "bottomRightX": 725,
+      "bottomRightY": 414,
+      "content": "The trumpet flower-bearing trees, named Pāṭala (Begnonia Suaveolena) were so profusely blossoming in around that place that all the directions appeared to be filled with Pāṭala flowers. 40",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971603394821137,
+        "minimumContentConfidenceScore": 0.9750209192682775,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 419,
+      "bottomRightX": 633,
+      "bottomRightY": 448,
+      "content": "लवङ्गवल्लीसुरभिर्गन्धेनोद्गास्य मारुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.922657990418394,
+        "minimumContentConfidenceScore": 0.8243210230053408,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 448,
+      "bottomRightX": 670,
+      "bottomRightY": 475,
+      "content": "सम्मोहयति चेतांसि भूशं कामिजने पुरा ॥ ४१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9899993219843727,
+        "minimumContentConfidenceScore": 0.943405698445087,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 474,
+      "bottomRightX": 725,
+      "bottomRightY": 541,
+      "content": "The clove trees (lavaṅga) being fully blossomed made the breeze fragrant and thereby caused the mind of the licentious persons highly excited. 41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923958893336361,
+        "minimumContentConfidenceScore": 0.8268560275392391,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 543,
+      "bottomRightX": 646,
+      "bottomRightY": 569,
+      "content": "वासन्तीवासितास्तत्र वल्वजाः किल रेजिरे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9171945638467228,
+        "minimumContentConfidenceScore": 0.8235920622702364,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 569,
+      "bottomRightX": 670,
+      "bottomRightY": 598,
+      "content": "तद्गन्धलुब्धभ्रमरा रतिमिश्रा मनोहराः ॥ ४२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9490683269526912,
+        "minimumContentConfidenceScore": 0.7473593442491115,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 600,
+      "bottomRightX": 725,
+      "bottomRightY": 669,
+      "content": "The bowery groves with the black bees being attracted by the sweet smell of the spring time flowers, and also with the odour of sex, were highly charming. 42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994674440487452,
+        "minimumContentConfidenceScore": 0.9905656902540803,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 670,
+      "bottomRightX": 636,
+      "bottomRightY": 698,
+      "content": "चारु पावकवर्चस्वि शिखराश्चूतशाखिनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9570462446778409,
+        "minimumContentConfidenceScore": 0.8753042352298943,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 698,
+      "bottomRightX": 637,
+      "bottomRightY": 726,
+      "content": "वभूर्मदनवाणौष-पर्यंकवदनावृताः ॥ ४३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9834820099853412,
+        "minimumContentConfidenceScore": 0.93400818510625,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 729,
+      "bottomRightX": 729,
+      "bottomRightY": 777,
+      "content": "The branches of the mango trees bearing fire-like new petals looked, as if, covered with the arrows of Kāma. 43",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998807845819631,
+        "minimumContentConfidenceScore": 0.9988893698627429,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 777,
+      "bottomRightX": 637,
+      "bottomRightY": 803,
+      "content": "अम्भांसि मलहीनानि रेजुः फुल्लकुशेशयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9740049163949618,
+        "minimumContentConfidenceScore": 0.8948100356899874,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 803,
+      "bottomRightX": 688,
+      "bottomRightY": 831,
+      "content": "मुनीनामिव चेतांसि प्रथ्यवतज्योतिरुद्गमात् ॥ ४४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9809072245394836,
+        "minimumContentConfidenceScore": 0.8958706191531773,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 832,
+      "bottomRightX": 724,
+      "bottomRightY": 882,
+      "content": "The clean water (i.e. the lakes) with the lotuses had shown brightly like the heart of the sages, filled with divine light. 44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999762383516474,
+        "minimumContentConfidenceScore": 0.9998925488546748,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 907,
+      "bottomRightX": 477,
+      "bottomRightY": 928,
+      "content": "1. वनान्ताः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778392321640722,
+        "minimumContentConfidenceScore": 0.9340548909407329,
+        "blockTypeConfidenceScore": 0.9963797736253928
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 934,
+      "bottomRightX": 483,
+      "bottomRightY": 956,
+      "content": "2. ज्वालक...M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9459359675803665,
+        "minimumContentConfidenceScore": 0.8920539205600194,
+        "blockTypeConfidenceScore": 0.9997347105325703
+      },
+      "type": "references"
+    }
+  ]
+}

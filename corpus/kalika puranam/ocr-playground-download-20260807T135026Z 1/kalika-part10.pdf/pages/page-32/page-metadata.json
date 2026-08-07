@@ -1,0 +1,69 @@
+{
+  "index": 31,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1020,
+    "width": 762
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9406775201236871,
+    "minimumPageConfidenceScore": 0.12108808184219542
+  },
+  "blocks": [
+    {
+      "topLeftX": 52,
+      "topLeftY": 77,
+      "bottomRightX": 83,
+      "bottomRightY": 95,
+      "content": "760",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999823839714983,
+        "minimumContentConfidenceScore": 0.999823839714983,
+        "blockTypeConfidenceScore": 0.9999986245112423
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 623,
+      "topLeftY": 74,
+      "bottomRightX": 722,
+      "bottomRightY": 98,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998053632668865,
+        "minimumContentConfidenceScore": 0.998053632668865,
+        "blockTypeConfidenceScore": 0.9997475056644198
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 123,
+      "bottomRightX": 374,
+      "bottomRightY": 378,
+      "content": "|  हृदयं निश्चले दत्ता | ५३.१५ | हृदि शीर्षे शिखायां | ८०.१५२  |\n| --- | --- | --- | --- |\n|  हृदयादिपह्लानि दीर्घे | ७४.१६८ | हृदि शूलेन निर्धिन्न माहिषं | ६०.१२४  |\n|  हृदयादिपह्लेषु पूर्ववत् | ७३.१४ | हृदिस्यां देवतां ध्यात्वा | ६९.९८  |\n|  हृदयापसपर्यन्तं पुनस्तानि | ८०.१५७ | हेमदण्डपताकार्यं | ३८.१३९  |\n|  हृदयाभ्यन्तरे श्रीति: पातु | ७५.५४ | हेमदण्डसितच्छत्रच्छत्रच्छादितं | ३९.३८  |\n|  हृदये घोरकन्दर्पमाघ | ७४.१६४ | होमकुण्डस्योत्तरस्यां | ८५.५३  |\n|  हृदये वा स्नेहपात्रं विना | ६७.१६७ | होमं चतुर्गुणं कुर्याद् | ८६.२५  |\n|  हृदये सर्वराजं तु पूजायित्वा | ६७.८१ | होमं च सतिलैराज्यमासैरपि | ६०.५१  |\n|  हृदि तिष्ठतु मे सेवुर्ह्रन | ५६.४० | होमानो मण्डलोदीच्यां | ८६.९०  |\n|  हृदि मास्तकाच्छायां देवी | ७५.५१ | हृस्वेकारश्चवर्गेण दीर्घे | ७३८  |\n|  हृदि विदध्या त्रिभि | ८९.१०० |  |   |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8847514440927954,
+        "minimumContentConfidenceScore": 0.4440215692880538,
+        "blockTypeConfidenceScore": 0.9862509785655388
+      },
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 680,
+      "bottomRightX": 300,
+      "bottomRightY": 744,
+      "content": "![img-0.jpeg](img-0.jpeg)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.7752006368593434
+      },
+      "type": "image",
+      "imageId": "img-0.jpeg"
+    }
+  ]
+}

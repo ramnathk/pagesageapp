@@ -1,0 +1,574 @@
+{
+  "index": 48,
+  "dimensions": {
+    "dpi": 126,
+    "height": 1023,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9626848920902885,
+    "minimumPageConfidenceScore": 0.1533009367339971
+  },
+  "blocks": [
+    {
+      "topLeftX": 59,
+      "topLeftY": 38,
+      "bottomRightX": 220,
+      "bottomRightY": 66,
+      "content": "Chapter Eighty Eight",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99989471180559,
+        "minimumContentConfidenceScore": 0.9998427876608137,
+        "blockTypeConfidenceScore": 0.9749671086550965
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 708,
+      "topLeftY": 72,
+      "bottomRightX": 737,
+      "bottomRightY": 90,
+      "content": "685",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999644768920447,
+        "minimumContentConfidenceScore": 0.9999644768920447,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 94,
+      "bottomRightX": 380,
+      "bottomRightY": 140,
+      "content": "nor should take meat on the day of religious ceremony; king should not mount ass, camel and pregnant woman. 60",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9760952269941676,
+        "minimumContentConfidenceScore": 0.6498682496012703,
+        "blockTypeConfidenceScore": 0.9997739111073838
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 139,
+      "bottomRightX": 304,
+      "bottomRightY": 167,
+      "content": "एवं नययुतो राजा चतुरङ्गं विवर्धयन् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9012048284898856,
+        "minimumContentConfidenceScore": 0.6611746209711775,
+        "blockTypeConfidenceScore": 0.9997690257637202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 166,
+      "bottomRightX": 333,
+      "bottomRightY": 195,
+      "content": "आत्मानं सततं रक्षन् सदा वीर्यं विवर्धयेत् ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951284698676879,
+        "minimumContentConfidenceScore": 0.9818478285160948,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 193,
+      "bottomRightX": 378,
+      "bottomRightY": 257,
+      "content": "Thus king following the right path should increase the strength of his four-fold army and always protect himself by enhancing his power. 61",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998231772795577,
+        "minimumContentConfidenceScore": 0.9962899976525139,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 258,
+      "bottomRightX": 302,
+      "bottomRightY": 287,
+      "content": "वीजक्षयकरन्नित्यं भक्ष्यं भोग्यं च पानकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9344402806058927,
+        "minimumContentConfidenceScore": 0.8583607984772614,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 285,
+      "bottomRightX": 345,
+      "bottomRightY": 313,
+      "content": "वर्जयेत् क्षारशाकाद्यान् बह्वम्लं बहुतिक्तकम् ॥६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8366771024706161,
+        "minimumContentConfidenceScore": 0.3544555870676328,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 314,
+      "bottomRightX": 375,
+      "bottomRightY": 429,
+      "content": "King should always avoid taking such food, food that is to be taken with and without mastication, and drink, which causes to dry up his semen, he also avoid taking vegetables, kṣāra (curry prepared with sodi bicarb), highly soar and bitter items. 62",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942926252624334,
+        "minimumContentConfidenceScore": 0.7668392848397689,
+        "blockTypeConfidenceScore": 0.9999890328655274
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 433,
+      "bottomRightX": 299,
+      "bottomRightY": 459,
+      "content": "कांस्य-राजतपात्रस्थं तोयं नद्याच्च वर्धनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9772173137822087,
+        "minimumContentConfidenceScore": 0.9171535417990351,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 458,
+      "bottomRightX": 328,
+      "bottomRightY": 484,
+      "content": "मूत्रवृद्धिकरं वीर्यक्षयकारि विवर्जयेत् ॥६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9793168646992074,
+        "minimumContentConfidenceScore": 0.9416710737883563,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 484,
+      "bottomRightX": 373,
+      "bottomRightY": 549,
+      "content": "King should not drink water kept in a vessel of brass matel or silver, this increase the flow of urine and destroys the semen, therefore, this should be avoided. 63",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986155304528886,
+        "minimumContentConfidenceScore": 0.9723805071330025,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 552,
+      "bottomRightX": 298,
+      "bottomRightY": 576,
+      "content": "ताभ्रायःस्वर्णशीसानां पात्रस्थं फलचर्मणोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9791931729518573,
+        "minimumContentConfidenceScore": 0.9335165202368938,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 578,
+      "bottomRightX": 326,
+      "bottomRightY": 603,
+      "content": "शुक्रवृद्धिकरं तोयं तदुपासीत यत्नतः ॥६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.984718611155204,
+        "minimumContentConfidenceScore": 0.9611657548589545,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 603,
+      "bottomRightX": 371,
+      "bottomRightY": 668,
+      "content": "The water kept in a vessel of copper, iron and lead and also water kept in fruit and hide increases semen, therefore, this should be taken. 64",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942890416202483,
+        "minimumContentConfidenceScore": 0.8475663234342247,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 670,
+      "bottomRightX": 297,
+      "bottomRightY": 697,
+      "content": "सर्वमूलेषु कृत्येषु सदाचारेषु तिष्ठतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9699117288350687,
+        "minimumContentConfidenceScore": 0.8989629142135843,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 696,
+      "bottomRightX": 346,
+      "bottomRightY": 723,
+      "content": "भुवत्वेह विविधान् भोगानैन्द्रं स्थानं व्रजेत् परम् ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8930301994658605,
+        "minimumContentConfidenceScore": 0.49659870756496255,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 724,
+      "bottomRightX": 370,
+      "bottomRightY": 791,
+      "content": "In all activities king should follow the good manners; if he acts like this he enjoys all enjoyable things in this world and attains Indrahood after death. 65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998422592759323,
+        "minimumContentConfidenceScore": 0.9981613674181815,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 794,
+      "bottomRightX": 262,
+      "bottomRightY": 817,
+      "content": "मार्कण्डेय उवाच—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9570609934596509,
+        "minimumContentConfidenceScore": 0.9490739445542811,
+        "blockTypeConfidenceScore": 0.7046572646236742
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 821,
+      "bottomRightX": 296,
+      "bottomRightY": 849,
+      "content": "एवमौर्वस्तु सगरं शशास मृनिपुङ्गवः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.949179420235766,
+        "minimumContentConfidenceScore": 0.7930037414834339,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 848,
+      "bottomRightX": 337,
+      "bottomRightY": 876,
+      "content": "शास्त्राणि चैव सर्वाणि सदाचारांश्च गृह्यकान् ॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9493880251067076,
+        "minimumContentConfidenceScore": 0.8274201059850722,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 46,
+      "topLeftY": 876,
+      "bottomRightX": 147,
+      "bottomRightY": 896,
+      "content": "Mārkandeya said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8932873607966044,
+        "minimumContentConfidenceScore": 0.8900688793014094,
+        "blockTypeConfidenceScore": 0.9965560247336396
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 898,
+      "bottomRightX": 369,
+      "bottomRightY": 944,
+      "content": "Thus the great sage Aurva taught that king Sagara all scriptures and good conduct. 66",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988152950261407,
+        "minimumContentConfidenceScore": 0.988178035069912,
+        "blockTypeConfidenceScore": 0.9999618544824983
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 105,
+      "bottomRightX": 654,
+      "bottomRightY": 131,
+      "content": "बहुशः कषयामास सगराय महात्मने ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9777685347554075,
+        "minimumContentConfidenceScore": 0.9481748453587847,
+        "blockTypeConfidenceScore": 0.9998948684630514
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 130,
+      "bottomRightX": 681,
+      "bottomRightY": 159,
+      "content": "तन्नास्ति यत् पुरोर्वेण कथितं सगराय न ॥६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9661397312842274,
+        "minimumContentConfidenceScore": 0.8912684674732195,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 157,
+      "bottomRightX": 726,
+      "bottomRightY": 215,
+      "content": "The sage had narrated in great detail all these to the great soul Sagara. There is nothing on which the king Sagar was not instructed by Aurva in the past. 67",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999837620796007,
+        "minimumContentConfidenceScore": 0.997307473107518,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 219,
+      "bottomRightX": 672,
+      "bottomRightY": 249,
+      "content": "राजनीतिः सतां नीतियंच्चान्यच्छास्त्रसम्भवम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8964304556878105,
+        "minimumContentConfidenceScore": 0.6908437890509931,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 247,
+      "bottomRightX": 680,
+      "bottomRightY": 275,
+      "content": "संहितासु पुराणेषु यच्चागमचये स्थितम् ॥६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9777488770665735,
+        "minimumContentConfidenceScore": 0.9192473037590433,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 273,
+      "bottomRightX": 653,
+      "bottomRightY": 300,
+      "content": "सर्वं शुश्राव सगरो मुखादौर्वस्य धीमतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9142612484136267,
+        "minimumContentConfidenceScore": 0.8377741189874626,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 299,
+      "bottomRightX": 680,
+      "bottomRightY": 329,
+      "content": "तेषां तु कथितं किंचिदुद् धृत्य द्विजसत्तमाः ॥६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9224292574202263,
+        "minimumContentConfidenceScore": 0.7250841496411357,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 328,
+      "bottomRightX": 724,
+      "bottomRightY": 439,
+      "content": "The State polity, the conduct of the honest persons, matters relating to scriptures, and whatever is there in the Veda, saṃhitās, in the purāṇas and also in the collection of Āgama—the king Sagara had listened to all from the great sage Aurava. O great brāhmaṇas! I have stated to you something from out of those discourses. 68-69",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993114340010152,
+        "minimumContentConfidenceScore": 0.6890202598331313,
+        "blockTypeConfidenceScore": 0.9999934435319415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 438,
+      "bottomRightX": 651,
+      "bottomRightY": 469,
+      "content": "विष्णुधर्मोत्तरे पूर्वं मया रङ्गसि भाषितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9204831136195081,
+        "minimumContentConfidenceScore": 0.5931240912607323,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 468,
+      "bottomRightX": 679,
+      "bottomRightY": 498,
+      "content": "राजनीति सदाचारं वेदवेदाङ्गसङ्गतम् ॥७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9925420588645221,
+        "minimumContentConfidenceScore": 0.9778534017623751,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 495,
+      "bottomRightX": 724,
+      "bottomRightY": 553,
+      "content": "I had stated the State-polity, good conduct having approval of the Vedas and ancillaries of the Vedas—all these I stated earlier in the Viṣṇudharmottara. 70",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950983599512729,
+        "minimumContentConfidenceScore": 0.9422540129699605,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 552,
+      "bottomRightX": 651,
+      "bottomRightY": 581,
+      "content": "रहस्यं सततं विष्णोर्वाक्षष्णं द्विजसत्तमाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9391247246897236,
+        "minimumContentConfidenceScore": 0.7830687320975368,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 580,
+      "bottomRightX": 677,
+      "bottomRightY": 609,
+      "content": "यच्चान्नदितमन्यत्र गदितं वा संसंशयम् ॥७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9472274282431679,
+        "minimumContentConfidenceScore": 0.794959174377517,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 607,
+      "bottomRightX": 651,
+      "bottomRightY": 635,
+      "content": "संशयच्छेदनं तेषु युष्मभ्यं कथितं द्विजाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9928841579105914,
+        "minimumContentConfidenceScore": 0.9691652315282073,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 635,
+      "bottomRightX": 639,
+      "bottomRightY": 664,
+      "content": "अनुक्तसंशयच्छेदि पुराणं कालिकाङ्क्षयम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.96839095923923,
+        "minimumContentConfidenceScore": 0.9105050189028001,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 662,
+      "bottomRightX": 684,
+      "bottomRightY": 690,
+      "content": "योऽभ्यसेत् सततं विग्रः स वेदानां फलं लभेत् ॥७२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9605436345461041,
+        "minimumContentConfidenceScore": 0.7185105171654218,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 688,
+      "bottomRightX": 724,
+      "bottomRightY": 834,
+      "content": "O best of brāhmaṇas! always read the secret narration in the Viṣṇudharmottara, and also whatever is reproduced in other scriptures, or stated in a doubtful manner. O brāhmaṇas! what I have stated to you shall remove all doubts. This purāṇa, called Kālikā, is the remover all doubts and it provides that what is not stated (in other scriptures). If a brāhmaṇa practices (reciting this) he attains the merit of reciting the Vedas.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969300249225646,
+        "minimumContentConfidenceScore": 0.829413902376451,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 838,
+      "bottomRightX": 681,
+      "bottomRightY": 864,
+      "content": "इति श्रीकालिकापुराणे अष्टाभीतितमोऽध्यायः ॥८८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9303384137453036,
+        "minimumContentConfidenceScore": 0.865381047251898,
+        "blockTypeConfidenceScore": 0.999940398906774
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 866,
+      "bottomRightX": 699,
+      "bottomRightY": 930,
+      "content": "Here ends the eighty-eighth chapter of the holy Kālikā purāṇa, called Viṣṇu yajña and good conduct.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9920584270467095,
+        "minimumContentConfidenceScore": 0.9011661894658699,
+        "blockTypeConfidenceScore": 0.999669422740487
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 944,
+      "bottomRightX": 586,
+      "bottomRightY": 970,
+      "content": "1. \"सम्भवम् M. 2. एकवर्तितम् V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.766745598872212,
+        "minimumContentConfidenceScore": 0.5608814312750745,
+        "blockTypeConfidenceScore": 0.508190805448422
+      },
+      "type": "references"
+    }
+  ]
+}

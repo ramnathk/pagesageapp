@@ -1,0 +1,600 @@
+{
+  "index": 20,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9582151333588409,
+    "minimumPageConfidenceScore": 0.20880586363116976
+  },
+  "blocks": [
+    {
+      "topLeftX": 38,
+      "topLeftY": 54,
+      "bottomRightX": 68,
+      "bottomRightY": 74,
+      "content": "290",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999805692637573,
+        "minimumContentConfidenceScore": 0.9999805692637573,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 611,
+      "topLeftY": 38,
+      "bottomRightX": 713,
+      "bottomRightY": 59,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945886634277363,
+        "minimumContentConfidenceScore": 0.9945886634277363,
+        "blockTypeConfidenceScore": 0.9999970289517748
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 91,
+      "bottomRightX": 293,
+      "bottomRightY": 118,
+      "content": "तपसा संस्कृतां त्वां तु स द्वितीयां करिष्यति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9785180877115329,
+        "minimumContentConfidenceScore": 0.9022398053417011,
+        "blockTypeConfidenceScore": 0.9992387134050489
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 118,
+      "bottomRightX": 322,
+      "bottomRightY": 146,
+      "content": "मन्त्रोऽयं तस्य सुभगे शृणु त्वं येन सोऽचिरात् ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9251667989432883,
+        "minimumContentConfidenceScore": 0.7903257410037947,
+        "blockTypeConfidenceScore": 0.9998081098798126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 146,
+      "bottomRightX": 283,
+      "bottomRightY": 169,
+      "content": "आराधितस्ते प्रत्यक्षो भविष्यति महेश्वरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9093253337848882,
+        "minimumContentConfidenceScore": 0.5866837897244784,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 169,
+      "bottomRightX": 298,
+      "bottomRightY": 194,
+      "content": "ॐ नमः शिवायेति च सर्वदा शंकरप्रियः ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9667642805597431,
+        "minimumContentConfidenceScore": 0.8704561109130378,
+        "blockTypeConfidenceScore": 0.9997905931366742
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 196,
+      "bottomRightX": 368,
+      "bottomRightY": 334,
+      "content": "After you become purified by your austerity he will make you his second. O auspicious one! listen to the mantra 'Om hail to Śiva' (Om namah Śivāya), this is the favourite mantra of Śaṅkara. Hara being propitiated by you by repeating this mantra within no time he shall appear to your perception. 7-8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9855744853913205,
+        "minimumContentConfidenceScore": 0.6552554831076483,
+        "blockTypeConfidenceScore": 0.9999611392834032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 337,
+      "bottomRightX": 279,
+      "bottomRightY": 362,
+      "content": "चिन्तयन्ती तु तद्वृपं नियमस्या षडक्षरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8844526513221997,
+        "minimumContentConfidenceScore": 0.6155828246805671,
+        "blockTypeConfidenceScore": 0.9999525569523512
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 362,
+      "bottomRightX": 297,
+      "bottomRightY": 387,
+      "content": "मन्त्रं जप त्वं गिरिजे तेन तुष्टो भवेद्भरः ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9417995546464126,
+        "minimumContentConfidenceScore": 0.8281525305584545,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 389,
+      "bottomRightX": 366,
+      "bottomRightY": 459,
+      "content": "O daughter of the mountain! while repeating this six-syllable mantra you should meditate upon his image with self-restrain; then Hara will be pleased with you. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999005332240227,
+        "minimumContentConfidenceScore": 0.998830548013217,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 460,
+      "bottomRightX": 276,
+      "bottomRightY": 485,
+      "content": "एवमुक्ता तदा काली नारदेन महात्मना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998704391755961,
+        "minimumContentConfidenceScore": 0.9972905232576007,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 485,
+      "bottomRightX": 296,
+      "bottomRightY": 511,
+      "content": "कर्तव्यमनुमेने सा हितं तथ्यञ्च तद्वचः ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8973510967616178,
+        "minimumContentConfidenceScore": 0.6479379105668678,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 512,
+      "bottomRightX": 151,
+      "bottomRightY": 531,
+      "content": "Mārkaṇḍeya said:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9535626829110601,
+        "minimumContentConfidenceScore": 0.9140491250953212,
+        "blockTypeConfidenceScore": 0.8794435982630434
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 531,
+      "bottomRightX": 366,
+      "bottomRightY": 594,
+      "content": "Kālt thus being spoken by Nārada, the great soul, considered his words as true and beneficial, and she decided what to be done. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989926575508116,
+        "minimumContentConfidenceScore": 0.7639538052601881,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 597,
+      "bottomRightX": 291,
+      "bottomRightY": 622,
+      "content": "अनुमान्य तपस्तप्तुं तदा कालीञ्च नारदः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9795200286885994,
+        "minimumContentConfidenceScore": 0.9216049139450304,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 622,
+      "bottomRightX": 326,
+      "bottomRightY": 646,
+      "content": "स्वर्गं जगाम तस्याश्च निश्चिताऽभून्मतिष्ठते ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9539714443135716,
+        "minimumContentConfidenceScore": 0.7981142073418929,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 647,
+      "bottomRightX": 367,
+      "bottomRightY": 713,
+      "content": "Then Nārada having approved the decision by Kālt for practising penance returned to heaven, and she on her part, firmly resolved to carry on austerity. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999172663914998,
+        "minimumContentConfidenceScore": 0.9989658511382383,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 714,
+      "bottomRightX": 292,
+      "bottomRightY": 739,
+      "content": "अथ याते देवमुनो काली सासाद्य मेनकाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9412430657073151,
+        "minimumContentConfidenceScore": 0.6411729148624496,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 739,
+      "bottomRightX": 303,
+      "bottomRightY": 764,
+      "content": "तपःश्रद्धां समाचर्ये चात्मनो ह्ररसंगमे ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8462643010390737,
+        "minimumContentConfidenceScore": 0.6255378548616993,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 765,
+      "bottomRightX": 371,
+      "bottomRightY": 852,
+      "content": "The divine sage having gone to the heaven Kāll reached Menakā and informed her about her (Kālt's) determination be the consort of Hara and about practising austerity for that purpose. 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977256736820109,
+        "minimumContentConfidenceScore": 0.937859805161608,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 862,
+      "bottomRightX": 242,
+      "bottomRightY": 885,
+      "content": "काल्युवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987398645701199,
+        "minimumContentConfidenceScore": 0.987398645701199,
+        "blockTypeConfidenceScore": 0.5305070137131032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 885,
+      "bottomRightX": 309,
+      "bottomRightY": 913,
+      "content": "तपस्तप्तुं गमिष्यामि मातः प्राप्तुं महेश्वरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988887100191206,
+        "minimumContentConfidenceScore": 0.9551358583559304,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 913,
+      "bottomRightX": 316,
+      "bottomRightY": 938,
+      "content": "अनुजानीहि मां गन्तुं तपसेञ्च तपोवनम् ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9437379670243841,
+        "minimumContentConfidenceScore": 0.7017143004717605,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 86,
+      "bottomRightX": 462,
+      "bottomRightY": 105,
+      "content": "Kālt said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9854333887021567,
+        "minimumContentConfidenceScore": 0.9578319571961043,
+        "blockTypeConfidenceScore": 0.9997792731339699
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 97,
+      "bottomRightX": 712,
+      "bottomRightY": 169,
+      "content": "O mother! with a view to having Maheśvara (for my husband) I am going to practise austerity, allow me to-day itself to proceed to the penance grove for practising penance. 13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982809084561137,
+        "minimumContentConfidenceScore": 0.9578576300731104,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 179,
+      "bottomRightX": 606,
+      "bottomRightY": 207,
+      "content": "तपःकरणयत्नं मे पितुरावेदग द्रुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9042944855780795,
+        "minimumContentConfidenceScore": 0.622187451587943,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 204,
+      "bottomRightX": 654,
+      "bottomRightY": 233,
+      "content": "यावन्न दह्यो जननि भूतेशविरहाम्निना ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8632584075969232,
+        "minimumContentConfidenceScore": 0.5099897562334635,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 227,
+      "bottomRightX": 717,
+      "bottomRightY": 298,
+      "content": "O mother! report immediately to my father of my endeavour for practising austerity before I am burnt by the fire of separation from the lord of the bhūtas (Śiva). 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998404780392528,
+        "minimumContentConfidenceScore": 0.9978452848565585,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 525,
+      "topLeftY": 298,
+      "bottomRightX": 602,
+      "bottomRightY": 321,
+      "content": "मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965359123687827,
+        "minimumContentConfidenceScore": 0.9930758778370107,
+        "blockTypeConfidenceScore": 0.9931827235934051
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 322,
+      "bottomRightX": 649,
+      "bottomRightY": 352,
+      "content": "इति तस्या वचः श्रुत्वा मेनका शोककर्षिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9603849339323199,
+        "minimumContentConfidenceScore": 0.7326044365015701,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 348,
+      "bottomRightX": 677,
+      "bottomRightY": 378,
+      "content": "आलिङ्गच स्वसुतामूचे मा तपः कुरु वल्लभे ॥१५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9485359626886619,
+        "minimumContentConfidenceScore": 0.6893916575379189,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 379,
+      "bottomRightX": 511,
+      "bottomRightY": 399,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991929346118932,
+        "minimumContentConfidenceScore": 0.9977846457622501,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 394,
+      "bottomRightX": 722,
+      "bottomRightY": 466,
+      "content": "Menakā having heard the words of her daughter became afflicted with grief and said: \"O my beloved!\" then embracing her told this : \"do not go for austerity.\" 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9928897467272217,
+        "minimumContentConfidenceScore": 0.7980827601470883,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 463,
+      "bottomRightX": 647,
+      "bottomRightY": 493,
+      "content": "मुदुदेहासि पुत्रि त्वं मा तपो याहि कर्कशम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9848426739448927,
+        "minimumContentConfidenceScore": 0.9365440771105388,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 444,
+      "topLeftY": 490,
+      "bottomRightX": 668,
+      "bottomRightY": 520,
+      "content": "तपः सोढुं मुनेगात्रिं शक्तं ते न कलेवरम् ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.931585303860559,
+        "minimumContentConfidenceScore": 0.554364939165646,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 513,
+      "bottomRightX": 725,
+      "bottomRightY": 584,
+      "content": "O my daughter! you are of delicate body, do not go for severe austerity; it is the body of a sage which can withstand the strain of austerity, not of yours. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989470776398216,
+        "minimumContentConfidenceScore": 0.981881686044184,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 582,
+      "bottomRightX": 624,
+      "bottomRightY": 611,
+      "content": "वनवासश्च ते पुत्रि नेष्टः शत्रुगणैरपि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9816398512522683,
+        "minimumContentConfidenceScore": 0.9226703765304712,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 606,
+      "bottomRightX": 658,
+      "bottomRightY": 635,
+      "content": "तस्मात् त्वं सम्परित्यज्य वनवासोद्भवं तपः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9937950345637008,
+        "minimumContentConfidenceScore": 0.9709315941046831,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 633,
+      "bottomRightX": 675,
+      "bottomRightY": 664,
+      "content": "आत्मनो ह्यनुरूपेण तपस्तत् कुरु यद्धितम् ॥१७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9752092381049061,
+        "minimumContentConfidenceScore": 0.9291766371826686,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 655,
+      "bottomRightX": 728,
+      "bottomRightY": 756,
+      "content": "O my daughter! even your worst enemies do not desire your going on exile. Therefore, abandon (the idea of) austerity leading to living in the forest; instead, practise such austerity here, which might be befitting to your own self. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999619765365833,
+        "minimumContentConfidenceScore": 0.999480755695503,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 752,
+      "bottomRightX": 658,
+      "bottomRightY": 783,
+      "content": "मातुः सा वचनं श्रुत्वा गिरिजा दीनमानसा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985460794594029,
+        "minimumContentConfidenceScore": 0.9939513550397171,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 779,
+      "bottomRightX": 677,
+      "bottomRightY": 814,
+      "content": "इत्यूचे च तदा वाक्यं तपोयत्नपरा प्रसूम् ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.973790125354719,
+        "minimumContentConfidenceScore": 0.912179444464892,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 549,
+      "topLeftY": 816,
+      "bottomRightX": 598,
+      "bottomRightY": 840,
+      "content": "काल्युवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999543187775048,
+        "minimumContentConfidenceScore": 0.9999543187775048,
+        "blockTypeConfidenceScore": 0.9995930659258249
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 843,
+      "bottomRightX": 482,
+      "bottomRightY": 863,
+      "content": "Kālt said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996190323495128,
+        "minimumContentConfidenceScore": 0.9989402993953544,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 857,
+      "bottomRightX": 731,
+      "bottomRightY": 932,
+      "content": "The daughter of the mountain, who was bent upon practising austerity, on hearing her mother's words became dejected and spoke thus to her mother. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999450460780072,
+        "minimumContentConfidenceScore": 0.9990274431352487,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    }
+  ]
+}

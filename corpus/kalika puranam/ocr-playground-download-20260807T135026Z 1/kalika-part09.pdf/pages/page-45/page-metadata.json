@@ -1,0 +1,613 @@
+{
+  "index": 44,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1018,
+    "width": 778
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9446826601799115,
+    "minimumPageConfidenceScore": 0.17626144295578475
+  },
+  "blocks": [
+    {
+      "topLeftX": 45,
+      "topLeftY": 7,
+      "bottomRightX": 209,
+      "bottomRightY": 36,
+      "content": "Chapter Eighty Eight",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997776757393116,
+        "minimumContentConfidenceScore": 0.9996334466231968,
+        "blockTypeConfidenceScore": 0.9778170641178384
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 682,
+      "topLeftY": 53,
+      "bottomRightX": 712,
+      "bottomRightY": 72,
+      "content": "681",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998330156695097,
+        "minimumContentConfidenceScore": 0.9998330156695097,
+        "blockTypeConfidenceScore": 0.999999724901756
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 51,
+      "bottomRightX": 362,
+      "bottomRightY": 101,
+      "content": "made of stone the stone, and the icon made of other materials in the original form.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9801351045296811,
+        "minimumContentConfidenceScore": 0.7293844274711385,
+        "blockTypeConfidenceScore": 0.9997164814915191
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 344,
+      "topLeftY": 99,
+      "bottomRightX": 363,
+      "bottomRightY": 117,
+      "content": "12.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8983472536568361,
+        "minimumContentConfidenceScore": 0.8983472536568361,
+        "blockTypeConfidenceScore": 0.7833512302538821
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 100,
+      "bottomRightX": 290,
+      "bottomRightY": 139,
+      "content": "वासुदेवस्य बीजेन तद् विष्णोरित्यनेन च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8883517127808295,
+        "minimumContentConfidenceScore": 0.6754443963952409,
+        "blockTypeConfidenceScore": 0.9969363186631971
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 127,
+      "bottomRightX": 318,
+      "bottomRightY": 169,
+      "content": "तथैवाङ्ग्राज्जिमन्त्राभ्यां प्रतिष्ठामाचरेद्वरे ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7979736911361394,
+        "minimumContentConfidenceScore": 0.7269296927558176,
+        "blockTypeConfidenceScore": 0.9973766663161232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 154,
+      "bottomRightX": 359,
+      "bottomRightY": 232,
+      "content": "The invocation of the spirit of Hari should be done with the *mantra* \"*tadvīṣṇor paramaṃ padam...*\" and also with the *btja mantra* ascribed to Vāsudeva.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.950338032740349,
+        "minimumContentConfidenceScore": 0.5043742967882527,
+        "blockTypeConfidenceScore": 0.9993010879232876
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 341,
+      "topLeftY": 222,
+      "bottomRightX": 358,
+      "bottomRightY": 240,
+      "content": "13.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9100045570716884,
+        "minimumContentConfidenceScore": 0.9100045570716884,
+        "blockTypeConfidenceScore": 0.999989601453573
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 225,
+      "bottomRightX": 288,
+      "bottomRightY": 265,
+      "content": "तथैव हृदयेऽङ्गुष्ठं दत्त्वा शश्वच्च मन्त्रवित् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9341634909775024,
+        "minimumContentConfidenceScore": 0.7963871985448363,
+        "blockTypeConfidenceScore": 0.9998623322209441
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 253,
+      "bottomRightX": 314,
+      "bottomRightY": 293,
+      "content": "एभिर्मन्त्रेः प्रतिष्ठाप्य हृदयेऽपि समाचरेत् ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9808769248687182,
+        "minimumContentConfidenceScore": 0.9239627246428577,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 280,
+      "bottomRightX": 301,
+      "bottomRightY": 319,
+      "content": "अस्य प्राणाः प्रतिष्ठन्तु अस्य प्राणाः शरन्तु यत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8678672778616068,
+        "minimumContentConfidenceScore": 0.411903096373816,
+        "blockTypeConfidenceScore": 0.9999836685934766
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 308,
+      "bottomRightX": 312,
+      "bottomRightY": 346,
+      "content": "असौ देवत्वसंख्याये स्वाहेति यजुरुच्चरन् ॥१५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8931638674698774,
+        "minimumContentConfidenceScore": 0.7264692963832893,
+        "blockTypeConfidenceScore": 0.9999718673999347
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 334,
+      "bottomRightX": 354,
+      "bottomRightY": 462,
+      "content": "The person who knows the use of *mantras* should invoke the spirit with the following *mantras* by putting his thumb on the heart of the icon, and while reciting *Yajurmantra* he should say this: Let the spirit pervade this icon, let the spirit stay within it, let *svāhā* bestow divinity on it.\" 14-15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9933310466295917,
+        "minimumContentConfidenceScore": 0.908216710667182,
+        "blockTypeConfidenceScore": 0.9999258573209157
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 451,
+      "bottomRightX": 282,
+      "bottomRightY": 484,
+      "content": "अङ्गमन्त्रैरङ्गिमन्त्रैर्वेदिकैरित्यनेन च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9693449674086692,
+        "minimumContentConfidenceScore": 0.9109463636564372,
+        "blockTypeConfidenceScore": 0.997827372861091
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 480,
+      "bottomRightX": 308,
+      "bottomRightY": 515,
+      "content": "प्राणप्रतिष्ठां सर्वत्र प्रतिमासु समाचरेत् ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943039165134303,
+        "minimumContentConfidenceScore": 0.9806533096335212,
+        "blockTypeConfidenceScore": 0.999755799818856
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 35,
+      "topLeftY": 507,
+      "bottomRightX": 349,
+      "bottomRightY": 600,
+      "content": "Invocation of spirit to all Icons should be done with the *aṅgamantra* (the part of the main *mantra*) and *aṅgimantra* (the main *mantra*), *Vedic mantras* and with this *mantra* also.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9859345687083749,
+        "minimumContentConfidenceScore": 0.8521916000357141,
+        "blockTypeConfidenceScore": 0.9999238310680846
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 329,
+      "topLeftY": 588,
+      "bottomRightX": 347,
+      "bottomRightY": 606,
+      "content": "16.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8788761456384183,
+        "minimumContentConfidenceScore": 0.8788761456384183,
+        "blockTypeConfidenceScore": 0.9999977442014452
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 601,
+      "bottomRightX": 277,
+      "bottomRightY": 634,
+      "content": "प्रतिमापूजने कुर्यादात्मन्यपि च मन्त्रवित् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9582341426002546,
+        "minimumContentConfidenceScore": 0.8366819534042529,
+        "blockTypeConfidenceScore": 0.9999446899472569
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 630,
+      "bottomRightX": 304,
+      "bottomRightY": 662,
+      "content": "प्राणप्रतिष्ठां प्रथमं पूजाभागविशुद्धये ॥१७॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9444564174971182,
+        "minimumContentConfidenceScore": 0.8776726907489671,
+        "blockTypeConfidenceScore": 0.9999771123402672
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 32,
+      "topLeftY": 657,
+      "bottomRightX": 346,
+      "bottomRightY": 709,
+      "content": "With a view to purify the worship the knower of *mantras* while worshipping icons first invoke his spirit in him. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970363577892547,
+        "minimumContentConfidenceScore": 0.9557553324706402,
+        "blockTypeConfidenceScore": 0.9999312209700014
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 705,
+      "bottomRightX": 276,
+      "bottomRightY": 738,
+      "content": "बस्मिन् प्राणप्रतिष्ठां तु प्रतिमापूजनादृते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9508447944611941,
+        "minimumContentConfidenceScore": 0.7761835360261263,
+        "blockTypeConfidenceScore": 0.9999805692637573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 735,
+      "bottomRightX": 320,
+      "bottomRightY": 765,
+      "content": "न कश्चित् तु बुधः कुर्यात् कृत्वा मृत्युमवाप्नुयात् ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9506925794618755,
+        "minimumContentConfidenceScore": 0.6811448276495995,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 28,
+      "topLeftY": 760,
+      "bottomRightX": 343,
+      "bottomRightY": 829,
+      "content": "A wise person should never invoke his spirit in case the icon is not worshipped: if he does so he meets with death. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977157905667027,
+        "minimumContentConfidenceScore": 0.9604121054114081,
+        "blockTypeConfidenceScore": 0.9999696025551995
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 326,
+      "topLeftY": 814,
+      "bottomRightX": 343,
+      "bottomRightY": 833,
+      "content": "18.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936694976034314,
+        "minimumContentConfidenceScore": 0.9936694976034314,
+        "blockTypeConfidenceScore": 0.999999724901756
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 832,
+      "bottomRightX": 284,
+      "bottomRightY": 863,
+      "content": "विष्णोरिष्टिमिमां कृत्वा दशम्यां पाथिवोत्तमः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9325666243307851,
+        "minimumContentConfidenceScore": 0.8027249419863499,
+        "blockTypeConfidenceScore": 0.9991927707671971
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 861,
+      "bottomRightX": 298,
+      "bottomRightY": 893,
+      "content": "तस्यामेव तु पूर्णायां प्रतिमां स्थापयेत् ततः ॥१९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9860251898970825,
+        "minimumContentConfidenceScore": 0.9520533838749891,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 82,
+      "bottomRightX": 713,
+      "bottomRightY": 165,
+      "content": "The best of kings should perform this sacrifice intended to *Viṣṇu* on the tenth day of the moon, and there after on the full moon day the icon of *Viṣṇu* should be placed there. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936422914702477,
+        "minimumContentConfidenceScore": 0.7985089173346983,
+        "blockTypeConfidenceScore": 0.9992639479504578
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 154,
+      "bottomRightX": 642,
+      "bottomRightY": 190,
+      "content": "एवं दशहरायां तु कृत्वेष्टि पाथिवो हरेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9385673304225814,
+        "minimumContentConfidenceScore": 0.8461735008204196,
+        "blockTypeConfidenceScore": 0.9999667417142571
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 181,
+      "bottomRightX": 683,
+      "bottomRightY": 218,
+      "content": "सर्वान् कामानवाप्नोति निर्विघ्नोऽपि स जायते ॥२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9253412275540488,
+        "minimumContentConfidenceScore": 0.7161191245384491,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 206,
+      "bottomRightX": 712,
+      "bottomRightY": 279,
+      "content": "King? who perform this sacrifice meant for *Viṣṇu* on the day of *Daśāharā* obtains all his desires fulfilled and becomes free from all obstacles. 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902978202668866,
+        "minimumContentConfidenceScore": 0.7869874577321749,
+        "blockTypeConfidenceScore": 0.999964238492877
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 275,
+      "bottomRightX": 640,
+      "bottomRightY": 310,
+      "content": "श्रोपंचम्यां श्रियं देवो कुन्दैः संपूजयेत्सदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8969667544367672,
+        "minimumContentConfidenceScore": 0.6297826277029902,
+        "blockTypeConfidenceScore": 0.9999761587100603
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 303,
+      "bottomRightX": 665,
+      "bottomRightY": 337,
+      "content": "वासवं गजरञ्जस्यमुपहारैस्तथोत्तमैः ॥२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8474859666622624,
+        "minimumContentConfidenceScore": 0.6718242335729522,
+        "blockTypeConfidenceScore": 0.9999765163221908
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 396,
+      "topLeftY": 326,
+      "bottomRightX": 709,
+      "bottomRightY": 453,
+      "content": "King should worship the goddess Śrī (the goddess of wealth) on Śrīpañcamī day (the fifth day of the white fortnight of the moon in the month of Māgha (January-February) with white kunda flowers. Similarly Indra, riding Airāvata should be worshipped by offering best presents. 21",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9841286968208666,
+        "minimumContentConfidenceScore": 0.5850053405678616,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 445,
+      "bottomRightX": 637,
+      "bottomRightY": 479,
+      "content": "लक्ष्म्यास्तन्त्रं महामन्त्रं वासवस्य पुरोदितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9620845952448509,
+        "minimumContentConfidenceScore": 0.8580075298797709,
+        "blockTypeConfidenceScore": 0.9999829533624089
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 470,
+      "bottomRightX": 664,
+      "bottomRightY": 504,
+      "content": "अत्रापि पूजने ग्राह्यं मण्डलादि यथाक्रमम् ॥२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9712361904519352,
+        "minimumContentConfidenceScore": 0.925482838000816,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 396,
+      "topLeftY": 494,
+      "bottomRightX": 707,
+      "bottomRightY": 595,
+      "content": "The great *tantra* belonging to Lakṣmī is the *tantra* (code of ritual-procedure) of Indra, this has been stated above. This is to be followed here also in worshipping Indra, and the *maṇḍala* etc. are to be in the same order. 22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9947757347274548,
+        "minimumContentConfidenceScore": 0.8210009755277404,
+        "blockTypeConfidenceScore": 0.999991059383269
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 587,
+      "bottomRightX": 634,
+      "bottomRightY": 621,
+      "content": "एवं कृते पूजने तु श्रोपंचम्यां विशेषतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9765577691871462,
+        "minimumContentConfidenceScore": 0.8530700042109457,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 612,
+      "bottomRightX": 660,
+      "bottomRightY": 647,
+      "content": "श्रीयुतो नृपतिर्भूयान्न श्रीहानिमवाप्नुयात् ॥२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8906045584833234,
+        "minimumContentConfidenceScore": 0.7795076610677727,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 394,
+      "topLeftY": 636,
+      "bottomRightX": 705,
+      "bottomRightY": 709,
+      "content": "If a king perform the worship this way, specially on the day of Śrī pañcamī that king becomes wealthy, he nevers suffers from poverty, 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956876451246393,
+        "minimumContentConfidenceScore": 0.9559363157097871,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 707,
+      "bottomRightX": 634,
+      "bottomRightY": 742,
+      "content": "सदाचारविशेषोऽयं कथितस्तव पाथिव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9815597789010155,
+        "minimumContentConfidenceScore": 0.9671308841996971,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 734,
+      "bottomRightX": 660,
+      "bottomRightY": 768,
+      "content": "निषेधे तु विशेषोऽयं शृणु येन श्रियेष्यते ॥२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.93169405812558,
+        "minimumContentConfidenceScore": 0.7718833769358571,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 760,
+      "bottomRightX": 705,
+      "bottomRightY": 842,
+      "content": "O king! I have narrated to you this special good manners. Now listen to the special features of what is prohibited, and what is desired by the goddess Lakṣmī. 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999027083872944,
+        "minimumContentConfidenceScore": 0.9992129944651036,
+        "blockTypeConfidenceScore": 0.9999749666753994
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 832,
+      "bottomRightX": 632,
+      "bottomRightY": 866,
+      "content": "असंपूज्य तथा विष्णुं शिवमन्त्रिं पुरन्दरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9175669553718615,
+        "minimumContentConfidenceScore": 0.6683423774940549,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 858,
+      "bottomRightX": 673,
+      "bottomRightY": 895,
+      "content": "अदत्त्वा च तथा दानं न भुञ्जीत नृपः क्वचित् ॥२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9765862909412297,
+        "minimumContentConfidenceScore": 0.8836788091950999,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 22,
+      "topLeftY": 903,
+      "bottomRightX": 105,
+      "bottomRightY": 929,
+      "content": "* मुद्रिते अधिका ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8905352450435037,
+        "minimumContentConfidenceScore": 0.7836993437186807,
+        "blockTypeConfidenceScore": 0.819751167546356
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 389,
+      "topLeftY": 903,
+      "bottomRightX": 462,
+      "bottomRightY": 924,
+      "content": "1. श्रियेष्यते V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9750542713335011,
+        "minimumContentConfidenceScore": 0.9337345523955748,
+        "blockTypeConfidenceScore": 0.9980602577761457
+      },
+      "type": "footer"
+    }
+  ]
+}

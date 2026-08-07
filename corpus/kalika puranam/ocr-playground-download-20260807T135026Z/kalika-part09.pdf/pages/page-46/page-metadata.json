@@ -1,0 +1,496 @@
+{
+  "index": 45,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9551114384655179,
+    "minimumPageConfidenceScore": 0.19254288316290447
+  },
+  "blocks": [
+    {
+      "topLeftX": 49,
+      "topLeftY": 60,
+      "bottomRightX": 78,
+      "bottomRightY": 79,
+      "content": "682",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999177523560532,
+        "minimumContentConfidenceScore": 0.9999177523560532,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 625,
+      "topLeftY": 42,
+      "bottomRightX": 725,
+      "bottomRightY": 62,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9868079257901993,
+        "minimumContentConfidenceScore": 0.9868079257901993,
+        "blockTypeConfidenceScore": 0.9999952683437402
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 97,
+      "bottomRightX": 382,
+      "bottomRightY": 148,
+      "content": "No king should ever take his food without worshipping\nViṣṇu Śiva, Agni, and Indra, so also without giving gifts. 25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9888175500363184,
+        "minimumContentConfidenceScore": 0.8056810783191757,
+        "blockTypeConfidenceScore": 0.9998872407290764
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 152,
+      "bottomRightX": 309,
+      "bottomRightY": 182,
+      "content": "हावयेदन्निहोत्रं तु नित्यमेव पुरोहितैः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9109492910705628,
+        "minimumContentConfidenceScore": 0.8442026723334211,
+        "blockTypeConfidenceScore": 0.9984348513338641
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 182,
+      "bottomRightX": 344,
+      "bottomRightY": 207,
+      "content": "अक्रत्वा चान्निहोत्रं तु भुञ्जन्नरकमाप्नुयात् ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8923643175727103,
+        "minimumContentConfidenceScore": 0.6695269888254323,
+        "blockTypeConfidenceScore": 0.9994892108327056
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 206,
+      "bottomRightX": 385,
+      "bottomRightY": 277,
+      "content": "King should always cause to offer oblation with the fire\nby the priests, if a king takes his food without performing\nthis he goes to the hell. 26",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977217902395615,
+        "minimumContentConfidenceScore": 0.9623733318556137,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 279,
+      "bottomRightX": 311,
+      "bottomRightY": 308,
+      "content": "नारक्षिते गृहे राजा रत्नदीपविवर्जिते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9416198449369743,
+        "minimumContentConfidenceScore": 0.8533300382471964,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 308,
+      "bottomRightX": 354,
+      "bottomRightY": 334,
+      "content": "स्वपेत् तथा स्त्रिया सार्धं न कदाचन संविशेत् ॥२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9716166763469861,
+        "minimumContentConfidenceScore": 0.8915677617815031,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 332,
+      "bottomRightX": 387,
+      "bottomRightY": 402,
+      "content": "King must not sleep in an unprotected house or in a\nhouse without gold lamp; similarly he should never sleep\nwith woman. 27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987564567947684,
+        "minimumContentConfidenceScore": 0.9834182700622213,
+        "blockTypeConfidenceScore": 0.9999896288992495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 402,
+      "bottomRightX": 326,
+      "bottomRightY": 431,
+      "content": "भुक्त्वान्नं श्रोफलं नाच्यात् तथा धात्रीफलं नृपः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8937387963926073,
+        "minimumContentConfidenceScore": 0.7532947785420738,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 431,
+      "bottomRightX": 342,
+      "bottomRightY": 459,
+      "content": "बुद्धिसयकरा ह्येतां माष आसवमृत्तिकाः ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7157024012256797,
+        "minimumContentConfidenceScore": 0.49788731810309034,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 457,
+      "bottomRightX": 389,
+      "bottomRightY": 549,
+      "content": "After meal king should not take śrīphala (big size wood\napple) and dhātrīphala (Emblica Officinalis Fruit), māsa (bean),\nāsava (a kind of liquor) and mṛttikā (?) because these things\nwhen taken destroy intelligence. 28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9804055388297743,
+        "minimumContentConfidenceScore": 0.6929155852112806,
+        "blockTypeConfidenceScore": 0.9999905825550351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 552,
+      "bottomRightX": 315,
+      "bottomRightY": 579,
+      "content": "निम्बाटरूपच्युताश्च बुद्धिबुद्धिकरा मताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.946659785974714,
+        "minimumContentConfidenceScore": 0.8723997210163964,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 579,
+      "bottomRightX": 344,
+      "bottomRightY": 607,
+      "content": "बुद्धिसयकरान् नित्यं त्वजेद्राजा च भोजने ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9532698919316016,
+        "minimumContentConfidenceScore": 0.8230808664195567,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 607,
+      "bottomRightX": 316,
+      "bottomRightY": 634,
+      "content": "भक्षयेदन्वहं बुद्धिबुद्धिहेतुं नृपोत्तमः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9347504107034049,
+        "minimumContentConfidenceScore": 0.8290096116276399,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 632,
+      "bottomRightX": 397,
+      "bottomRightY": 749,
+      "content": "Nimba (low ground) aṭarūṣa (the shrub Justicia Adhatoda)\nand syuta (m. ngo), these things cause the intelligence to grow.\nKing should avoid eating those things which destroy intelli-\ngence. The best of the kings should always eat such things\nwhich make the intelligence sharp. 29-30a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9824585335460256,
+        "minimumContentConfidenceScore": 0.7823270625511931,
+        "blockTypeConfidenceScore": 0.9999872447683118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 755,
+      "bottomRightX": 348,
+      "bottomRightY": 783,
+      "content": "न पर्यायविहीनं तु प्रापोहेदासनं नृपः ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9214575055892061,
+        "minimumContentConfidenceScore": 0.5570418772000079,
+        "blockTypeConfidenceScore": 0.9999388493741573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 781,
+      "bottomRightX": 396,
+      "bottomRightY": 832,
+      "content": "No king should ever climb up a throne, which is without\nsteps. 30b",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999574109055767,
+        "minimumContentConfidenceScore": 0.9997095840579563,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 827,
+      "bottomRightX": 322,
+      "bottomRightY": 857,
+      "content": "न यानं न गजं नाश्वमारोहेद्वोनमासनेः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9465810704201412,
+        "minimumContentConfidenceScore": 0.751273737619257,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 855,
+      "bottomRightX": 352,
+      "bottomRightY": 886,
+      "content": "नैकस्तु विचरेद्राजा कदाचिदपि निर्जने ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.986317819827304,
+        "minimumContentConfidenceScore": 0.9502770284355956,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 901,
+      "bottomRightX": 399,
+      "bottomRightY": 955,
+      "content": "*āsavamṛttikā* is not known; may be one item, on into,\nāsavamṛttikā.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.980461687329308,
+        "minimumContentConfidenceScore": 0.8715190390918681,
+        "blockTypeConfidenceScore": 0.39726688763354384
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 86,
+      "bottomRightX": 729,
+      "bottomRightY": 153,
+      "content": "King should never mount charit, elephant, and horse\nalong with meanminded persons. King must not roam alone\nin a secluded area. 31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964522140656217,
+        "minimumContentConfidenceScore": 0.9368551185205358,
+        "blockTypeConfidenceScore": 0.9997555615167206
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 151,
+      "bottomRightX": 655,
+      "bottomRightY": 182,
+      "content": "मदहेतुं न भुंजोयात् कदाचिदपि भोजने।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9815628369828167,
+        "minimumContentConfidenceScore": 0.9156000057736973,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 180,
+      "bottomRightX": 685,
+      "bottomRightY": 202,
+      "content": "कदाचिन्नापि देवेत ह्यष्टम्यां मांसमैथुने ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.949432986463233,
+        "minimumContentConfidenceScore": 0.8642250197875814,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 204,
+      "bottomRightX": 731,
+      "bottomRightY": 295,
+      "content": "King should never take such items in meal, which are\nthe cause of intoxication. King must not take meat and\nindulge in sexual intercourse on the eighth day of the\nmoon. 32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997976597045923,
+        "minimumContentConfidenceScore": 0.9969326102940788,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 295,
+      "bottomRightX": 661,
+      "bottomRightY": 322,
+      "content": "दर्शश्राद्धं गयाश्राद्धं तिलस्तर्पणमेव च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8957765212885082,
+        "minimumContentConfidenceScore": 0.7643176506311342,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 322,
+      "bottomRightX": 700,
+      "bottomRightY": 348,
+      "content": "न जोवत्पितृको भूप कुर्यात् क्रत्वाघमाप्नुयात् ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9275731517177198,
+        "minimumContentConfidenceScore": 0.8128571408554119,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 349,
+      "bottomRightX": 736,
+      "bottomRightY": 483,
+      "content": "O King I no person, having his parents alive should ever\nperform Drasa śrāddha (śrāddha i.e. offering to ancestor,\nshould be performed on the first day of the moon; the half\nmonthly śrāddha) and Gayā-śrāddha (offering to ancestor at\nGayā) and tila-tarpaṇa (offering water to the ancestors with\nsesames); if one does this, one goes to the hell. 33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892787479882612,
+        "minimumContentConfidenceScore": 0.6093102555751633,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 483,
+      "bottomRightX": 671,
+      "bottomRightY": 510,
+      "content": "न क्षेत्रजादीस्तनयान् राज्ये राजाभिषंचयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.96084967418988,
+        "minimumContentConfidenceScore": 0.879824697871412,
+        "blockTypeConfidenceScore": 0.9999856950894335
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 510,
+      "bottomRightX": 695,
+      "bottomRightY": 540,
+      "content": "पितृणां शुद्धये नित्यमौरसे तनये सति ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.942821770697635,
+        "minimumContentConfidenceScore": 0.7383348960913253,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 538,
+      "bottomRightX": 740,
+      "bottomRightY": 653,
+      "content": "A king must not anoint a kṣetraja putra (a son\nbegotten on the wife of the king by another person) on the\nthrone provided that the king has his aurasa putra (son\nbegotten on his wife by himself, lit., son born from his own\nsemen) for repaying the debt to the ancestors (pitṛṇa). 34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891002027730146,
+        "minimumContentConfidenceScore": 0.794664541918762,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 652,
+      "bottomRightX": 671,
+      "bottomRightY": 677,
+      "content": "औरसः क्षेत्रजश्चैव दत्तः कृत्रिम एव च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9872284238911361,
+        "minimumContentConfidenceScore": 0.9664806036471527,
+        "blockTypeConfidenceScore": 0.9998327773344197
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 677,
+      "bottomRightX": 700,
+      "bottomRightY": 707,
+      "content": "गूढोत्पन्नोऽपविद्धश्च भागाहस्तिनया इमे ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.951096539749804,
+        "minimumContentConfidenceScore": 0.9189933589596435,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 701,
+      "bottomRightX": 746,
+      "bottomRightY": 840,
+      "content": "Aurasa-putra, Kṣetraja-putra, datta(ka) putra (adopted\nson) Kṛtrima-putra (not real son, made to be a son by impos-\ning the quality of a son), guḍhotpanna (a son born to a man's\nwife by whom not known) apaviddha (a son abandoned by\nhis parents and adopted by other)—these six kinds of sons\nare entitled to inherit the throne. 35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9954343841869042,
+        "minimumContentConfidenceScore": 0.8672380799131487,
+        "blockTypeConfidenceScore": 0.9998287255883831
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 840,
+      "bottomRightX": 679,
+      "bottomRightY": 867,
+      "content": "कानीनश्च सहोडश्च क्रीतः पौनर्भवस्तथा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.85970122746314,
+        "minimumContentConfidenceScore": 0.8160649140894596,
+        "blockTypeConfidenceScore": 0.9998763952461884
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 867,
+      "bottomRightX": 708,
+      "bottomRightY": 894,
+      "content": "स्वयंदत्तश्च दासश्च षडते पुत्रपांसुलाः ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9820081073224649,
+        "minimumContentConfidenceScore": 0.9454368027086967,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 886,
+      "bottomRightX": 750,
+      "bottomRightY": 945,
+      "content": "Kānīna (a son begotten on an unmarried maid) sahodha\n(a boy born to a woman who was pregnant before the was",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9811997293801039,
+        "minimumContentConfidenceScore": 0.8334316564876862,
+        "blockTypeConfidenceScore": 0.9991398110610115
+      },
+      "type": "text"
+    }
+  ]
+}

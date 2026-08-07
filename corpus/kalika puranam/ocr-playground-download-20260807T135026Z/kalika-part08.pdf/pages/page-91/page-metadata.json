@@ -1,0 +1,600 @@
+{
+  "index": 90,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1020,
+    "width": 778
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9510326673916453,
+    "minimumPageConfidenceScore": 0.21331551672061486
+  },
+  "blocks": [
+    {
+      "topLeftX": 23,
+      "topLeftY": 17,
+      "bottomRightX": 178,
+      "bottomRightY": 40,
+      "content": "Chapter Eighty Two",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997727381310044,
+        "minimumContentConfidenceScore": 0.9994166917662008,
+        "blockTypeConfidenceScore": 0.9998480722192373
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 667,
+      "topLeftY": 47,
+      "bottomRightX": 697,
+      "bottomRightY": 65,
+      "content": "635",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999742514560126,
+        "minimumContentConfidenceScore": 0.9999742514560126,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 84,
+      "bottomRightX": 273,
+      "bottomRightY": 114,
+      "content": "# CHAPTER EIGHTY-TWO",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9257014422283568,
+        "minimumContentConfidenceScore": 0.77729988964086,
+        "blockTypeConfidenceScore": 0.9982212292405478
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 115,
+      "bottomRightX": 250,
+      "bottomRightY": 143,
+      "content": "द्वयशोहितमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7206697476369692,
+        "minimumContentConfidenceScore": 0.7206697476369692,
+        "blockTypeConfidenceScore": 0.7770437926528436
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 145,
+      "bottomRightX": 267,
+      "bottomRightY": 178,
+      "content": "(The birth of Brahmaputra)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902804359850061,
+        "minimumContentConfidenceScore": 0.9619386041197002,
+        "blockTypeConfidenceScore": 0.9945280028300906
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 184,
+      "bottomRightX": 239,
+      "bottomRightY": 210,
+      "content": "मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9718624802359956,
+        "minimumContentConfidenceScore": 0.9437567883401049,
+        "blockTypeConfidenceScore": 0.8167807652655723
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 208,
+      "bottomRightX": 281,
+      "bottomRightY": 247,
+      "content": "और्वस्य वचनं श्रुत्वा सगरस्तं मुनि पुनः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9644813678920933,
+        "minimumContentConfidenceScore": 0.925863770370731,
+        "blockTypeConfidenceScore": 0.9996650149483873
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 237,
+      "bottomRightX": 301,
+      "bottomRightY": 275,
+      "content": "पप्रच्छेदं द्विजश्रेष्ठा हर्षसंप्लुतमानसः ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9003601706691906,
+        "minimumContentConfidenceScore": 0.806678676583069,
+        "blockTypeConfidenceScore": 0.9998977288910255
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 37,
+      "topLeftY": 270,
+      "bottomRightX": 138,
+      "bottomRightY": 291,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9416357019370332,
+        "minimumContentConfidenceScore": 0.8591219389313189,
+        "blockTypeConfidenceScore": 0.9895994596432088
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 33,
+      "topLeftY": 295,
+      "bottomRightX": 350,
+      "bottomRightY": 369,
+      "content": "O superiormost of the twice-borns ! the king Sagra after listening to the words of Āurva became delighted, and once again asked the sage (for telling).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.976223375787511,
+        "minimumContentConfidenceScore": 0.6363595418019676,
+        "blockTypeConfidenceScore": 0.9999222815829679
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 381,
+      "bottomRightX": 224,
+      "bottomRightY": 403,
+      "content": "सगर उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950076648172065,
+        "minimumContentConfidenceScore": 0.9902275963064276,
+        "blockTypeConfidenceScore": 0.9794745591948263
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 407,
+      "bottomRightX": 276,
+      "bottomRightY": 441,
+      "content": "अमोघायां कथं यज्ञे लोहित्यो ब्रह्मणः सुतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.922370305531952,
+        "minimumContentConfidenceScore": 0.5848927709071904,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 435,
+      "bottomRightX": 295,
+      "bottomRightY": 469,
+      "content": "कथं शान्तनुजारायां रतः स कमलासनः ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9263672551865221,
+        "minimumContentConfidenceScore": 0.6551414091515866,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 30,
+      "topLeftY": 462,
+      "bottomRightX": 100,
+      "bottomRightY": 482,
+      "content": "Sagara said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973257302341915,
+        "minimumContentConfidenceScore": 0.9941790281180022,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 26,
+      "topLeftY": 493,
+      "bottomRightX": 343,
+      "bottomRightY": 557,
+      "content": "How the son of Brahmā, called Lauhitya was born to Amogha ? How it is that Brahmā turned a paramour of the wife of Śāntanu ?",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9906998766538765,
+        "minimumContentConfidenceScore": 0.7977681622199954,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 567,
+      "bottomRightX": 271,
+      "bottomRightY": 601,
+      "content": "पारस्त्रैणेयपुत्रो वा कथं जज्ञे पितामहात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9581237837284806,
+        "minimumContentConfidenceScore": 0.8725456937399808,
+        "blockTypeConfidenceScore": 0.9999362271009362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 597,
+      "bottomRightX": 290,
+      "bottomRightY": 631,
+      "content": "तत् सर्वं श्रोतुमिच्छामि कथयस्व द्विजोत्तम ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9435417242569724,
+        "minimumContentConfidenceScore": 0.7199961922088931,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 20,
+      "topLeftY": 624,
+      "bottomRightX": 338,
+      "bottomRightY": 695,
+      "content": "How it is that Brahmā had gotten an illegitimate son in another man's wife ? I would like to hear all these. O grand twice-born ! tell me all these.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993803011767313,
+        "minimumContentConfidenceScore": 0.9939175313250538,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 705,
+      "bottomRightX": 215,
+      "bottomRightY": 729,
+      "content": "और्व उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8377118297221562,
+        "minimumContentConfidenceScore": 0.6902494623530282,
+        "blockTypeConfidenceScore": 0.9973458351952403
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 734,
+      "bottomRightX": 264,
+      "bottomRightY": 768,
+      "content": "भ्रूणु त्वं राजशादूल कथयामि महत्तरम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8369185489631666,
+        "minimumContentConfidenceScore": 0.5811507591311976,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 763,
+      "bottomRightX": 281,
+      "bottomRightY": 794,
+      "content": "आरुध्यानं ब्रह्मपुत्रस्य लोहित्यत्य महात्मनः ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.905923208651453,
+        "minimumContentConfidenceScore": 0.7119395850148994,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 16,
+      "topLeftY": 787,
+      "bottomRightX": 78,
+      "bottomRightY": 810,
+      "content": "Aurva said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991646347178975,
+        "minimumContentConfidenceScore": 0.9757235635909733,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 13,
+      "topLeftY": 818,
+      "bottomRightX": 331,
+      "bottomRightY": 875,
+      "content": "O tiger of the kings ! listen to me, I am telling you that grand story of (the birth of) Lauhitya, son of Brahmā. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9879444378374223,
+        "minimumContentConfidenceScore": 0.7294017128546219,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 8,
+      "topLeftY": 882,
+      "bottomRightX": 169,
+      "bottomRightY": 918,
+      "content": "1. \"भार्यायां M. 2. (केवलं) V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8393052037117003,
+        "minimumContentConfidenceScore": 0.4080957319152293,
+        "blockTypeConfidenceScore": 0.8084933005913578
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 80,
+      "bottomRightX": 623,
+      "bottomRightY": 108,
+      "content": "हरिवर्षं महावर्षं शान्तनुर्नाम नामतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9546335775678649,
+        "minimumContentConfidenceScore": 0.8839587521904254,
+        "blockTypeConfidenceScore": 0.9998426684993716
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 108,
+      "bottomRightX": 642,
+      "bottomRightY": 136,
+      "content": "मुनिरासौम्यहाभागो ज्ञानवान् स तपोरतः ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.94599017013389,
+        "minimumContentConfidenceScore": 0.7442021240984529,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 382,
+      "topLeftY": 139,
+      "bottomRightX": 694,
+      "bottomRightY": 205,
+      "content": "O excellent one ! in the great region, called Harivarṣa once there lived a wise and noble sage by the name Śāntanu, who was engaged in practising austerity.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965986319538553,
+        "minimumContentConfidenceScore": 0.9241835836614629,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 207,
+      "bottomRightX": 626,
+      "bottomRightY": 233,
+      "content": "तस्य भार्या महाभागा अमोघारुणा महासतो।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9540405731832073,
+        "minimumContentConfidenceScore": 0.8019309924466496,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 233,
+      "bottomRightX": 641,
+      "bottomRightY": 261,
+      "content": "हिरण्यगर्भस्य मुनेस्तृणविन्दाश्रमोद्भवा ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9667552078536802,
+        "minimumContentConfidenceScore": 0.9231935289121433,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 379,
+      "topLeftY": 264,
+      "bottomRightX": 692,
+      "bottomRightY": 329,
+      "content": "The great chaste woman Amogha, daughter of the sage Hiranyagarbha, born in the hermitage of Trṇabindu, was his wife.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9817723020050512,
+        "minimumContentConfidenceScore": 0.8095587640217952,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 333,
+      "bottomRightX": 617,
+      "bottomRightY": 360,
+      "content": "तया सार्धं स कैलासं मर्यादापर्वते वसन्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9693005761424108,
+        "minimumContentConfidenceScore": 0.9326202240064975,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 360,
+      "bottomRightX": 638,
+      "bottomRightY": 387,
+      "content": "लोहिताख्यस्य सरसस्तीरे वै गन्धमादने ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8607109107907922,
+        "minimumContentConfidenceScore": 0.6001624146512712,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 376,
+      "topLeftY": 387,
+      "bottomRightX": 688,
+      "bottomRightY": 451,
+      "content": "He, with her, used to live on the bank of the lake Lauhitya in Kailāsa on the bordering mountain of the Gandhamādana range.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988686870696265,
+        "minimumContentConfidenceScore": 0.9881576599972143,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 454,
+      "bottomRightX": 617,
+      "bottomRightY": 481,
+      "content": "एकदा स तपोनिष्ठो निजपुष्पादिगोचरम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944360492154205,
+        "minimumContentConfidenceScore": 0.9874187657862402,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 481,
+      "bottomRightX": 638,
+      "bottomRightY": 507,
+      "content": "जगाम वनमध्यं तु चिन्वन् बहुफलानि च ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9413277181758837,
+        "minimumContentConfidenceScore": 0.842601391849134,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 375,
+      "topLeftY": 507,
+      "bottomRightX": 687,
+      "bottomRightY": 551,
+      "content": "One day that ascetic while collecting flowers and innumerable fruits entered into a dense forest.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958596836433287,
+        "minimumContentConfidenceScore": 0.9388005642234589,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 553,
+      "bottomRightX": 614,
+      "bottomRightY": 581,
+      "content": "तस्मिन्नवसरे ब्रह्मा सर्वलोकपितामहः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9505831984925969,
+        "minimumContentConfidenceScore": 0.8631336353914736,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 581,
+      "bottomRightX": 638,
+      "bottomRightY": 608,
+      "content": "तत्राजगाम यत्रास्ति अमोघा शान्तनोः प्रिया ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9792059126338838,
+        "minimumContentConfidenceScore": 0.8888348498955339,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 608,
+      "bottomRightX": 686,
+      "bottomRightY": 677,
+      "content": "Meanwhile Brahmā, the progenitor of the people, came to that place where Amogha, the beloved wife of Śāntanu was staying.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995409090328172,
+        "minimumContentConfidenceScore": 0.9918487675069594,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 679,
+      "bottomRightX": 614,
+      "bottomRightY": 709,
+      "content": "तां दृष्ट्वा देवगर्भायां युवतीमतिसुन्दरीम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9781999222059572,
+        "minimumContentConfidenceScore": 0.9592634050965875,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 709,
+      "bottomRightX": 636,
+      "bottomRightY": 736,
+      "content": "मोहितो मदनेनाशु तदाऽभूद् दूषितेन्द्रियः ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9556206129770434,
+        "minimumContentConfidenceScore": 0.8625019528085052,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 372,
+      "topLeftY": 736,
+      "bottomRightX": 686,
+      "bottomRightY": 845,
+      "content": "Amogha, at the prime of her youth was extremely beautiful and she appeared like a divine woman; Brahmā having observed her at once became enamoured of her under the influence of Kāma and became excited and was swollen in his organ.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959393485895425,
+        "minimumContentConfidenceScore": 0.8768924075078294,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 846,
+      "bottomRightX": 614,
+      "bottomRightY": 876,
+      "content": "उदीरितेन्द्रियो भूत्वा जिषृक्षुस्तां महासतोम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9218557316704588,
+        "minimumContentConfidenceScore": 0.7553309881492537,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 403,
+      "topLeftY": 876,
+      "bottomRightX": 642,
+      "bottomRightY": 905,
+      "content": "अषाधावत् ततो ब्रह्मा सम्मुखो मदनादितः ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9832393642746516,
+        "minimumContentConfidenceScore": 0.919979030929733,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 368,
+      "topLeftY": 918,
+      "bottomRightX": 430,
+      "bottomRightY": 939,
+      "content": "1. गोचरे M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951671833515556,
+        "minimumContentConfidenceScore": 0.9857733390165521,
+        "blockTypeConfidenceScore": 0.9876948596761396
+      },
+      "type": "references"
+    }
+  ]
+}

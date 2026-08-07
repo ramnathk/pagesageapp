@@ -1,0 +1,600 @@
+{
+  "index": 52,
+  "dimensions": {
+    "dpi": 126,
+    "height": 1023,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9573394443620743,
+    "minimumPageConfidenceScore": 0.18832587985670687
+  },
+  "blocks": [
+    {
+      "topLeftX": 24,
+      "topLeftY": 39,
+      "bottomRightX": 182,
+      "bottomRightY": 63,
+      "content": "Chapter Eighty Nine",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999554985463645,
+        "minimumContentConfidenceScore": 0.999905475968502,
+        "blockTypeConfidenceScore": 0.999626307533529
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 672,
+      "topLeftY": 49,
+      "bottomRightX": 702,
+      "bottomRightY": 70,
+      "content": "689",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999916554191085,
+        "minimumContentConfidenceScore": 0.9999916554191085,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 79,
+      "bottomRightX": 289,
+      "bottomRightY": 111,
+      "content": "तेषां कल्पोऽभवद्वाजा कल्पात् तु विजयोऽभवत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9307102907838741,
+        "minimumContentConfidenceScore": 0.8364348644291629,
+        "blockTypeConfidenceScore": 0.9995922321498218
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 109,
+      "bottomRightX": 317,
+      "bottomRightY": 138,
+      "content": "यो विजित्य क्षितिं सर्वां पार्थिवान् भूरितेजसः ॥४१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9224916605772405,
+        "minimumContentConfidenceScore": 0.7517284222369063,
+        "blockTypeConfidenceScore": 0.9999830725678546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 136,
+      "bottomRightX": 275,
+      "bottomRightY": 166,
+      "content": "शक्रस्यानुमते चक्रे खाण्डवं शतयोजनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9243157345724065,
+        "minimumContentConfidenceScore": 0.7088325612880688,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 164,
+      "bottomRightX": 280,
+      "bottomRightY": 193,
+      "content": "यत् सव्यसाची ह्यदहत् पाण्डुपुत्रः प्रतापवान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9092817024313423,
+        "minimumContentConfidenceScore": 0.7921494448929042,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 191,
+      "bottomRightX": 302,
+      "bottomRightY": 220,
+      "content": "आवहत् परामां प्रीति ज्वलनस्य महात्मनः ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9048115029175016,
+        "minimumContentConfidenceScore": 0.5395905760012358,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 31,
+      "topLeftY": 217,
+      "bottomRightX": 348,
+      "bottomRightY": 359,
+      "content": "Of these sons Kalpa became the king. Vijaya was the son of Kalpa. He having conquered the entire world and the powerful kings created with the permission of Indra the great forest Khāṇḍava. Savyasācī, son of Pāṇḍu and of great prowess set this forest into fire and thus caused satisfaction to Indra. 41-42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965796852909727,
+        "minimumContentConfidenceScore": 0.9057650681335048,
+        "blockTypeConfidenceScore": 0.9999545833252356
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 368,
+      "bottomRightX": 229,
+      "bottomRightY": 394,
+      "content": "ऋषय ऊचुः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8754713889064907,
+        "minimumContentConfidenceScore": 0.8376307506593459,
+        "blockTypeConfidenceScore": 0.5303939502038593
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 395,
+      "bottomRightX": 275,
+      "bottomRightY": 426,
+      "content": "कथं स खाण्डवं चक्रे विजयः शतयोजनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916864819822597,
+        "minimumContentConfidenceScore": 0.9699868697968745,
+        "blockTypeConfidenceScore": 0.9999806884689187
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 424,
+      "bottomRightX": 304,
+      "bottomRightY": 454,
+      "content": "तद् वयं श्रोतुमिच्छामः कथयस्य तपोधन ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9693678035693307,
+        "minimumContentConfidenceScore": 0.9450132565568063,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 34,
+      "topLeftY": 456,
+      "bottomRightX": 119,
+      "bottomRightY": 477,
+      "content": "The sages said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9383278334737939,
+        "minimumContentConfidenceScore": 0.753866087172984,
+        "blockTypeConfidenceScore": 0.9959802736388094
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 34,
+      "topLeftY": 481,
+      "bottomRightX": 348,
+      "bottomRightY": 551,
+      "content": "O great ascetic! tell us, we are eager to hear, how Vijaya created the Khāṇḍava forest extending hundred yojanas. 43",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959033158398419,
+        "minimumContentConfidenceScore": 0.9579391616747137,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 147,
+      "topLeftY": 557,
+      "bottomRightX": 240,
+      "bottomRightY": 583,
+      "content": "मार्कण्डेय उवाच—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9315738702403237,
+        "minimumContentConfidenceScore": 0.8631929545931397,
+        "blockTypeConfidenceScore": 0.9974590894234563
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 584,
+      "bottomRightX": 277,
+      "bottomRightY": 611,
+      "content": "सोमवंशेऽभवद्वाषा मङ्गलपराक्रमः ।*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8260159990429448,
+        "minimumContentConfidenceScore": 0.7318987918215984,
+        "blockTypeConfidenceScore": 0.9999811652878874
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 611,
+      "bottomRightX": 306,
+      "bottomRightY": 641,
+      "content": "धीरः सुदर्शनो नाम चारुरूपः प्रतापवान् ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9873914375372101,
+        "minimumContentConfidenceScore": 0.9560556991608177,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 35,
+      "topLeftY": 637,
+      "bottomRightX": 133,
+      "bottomRightY": 659,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9578237000444556,
+        "minimumContentConfidenceScore": 0.8999868839320987,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 34,
+      "topLeftY": 666,
+      "bottomRightX": 348,
+      "bottomRightY": 733,
+      "content": "There was a king by the name Sudarśana born in the lunar dynasty, he was good looking, of great strength and valour and of fame. 44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960779051324786,
+        "minimumContentConfidenceScore": 0.9041610542704982,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 734,
+      "bottomRightX": 280,
+      "bottomRightY": 764,
+      "content": "स वै हिमवतो नातिदूरे भड्वत्वा महावनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9125783924066276,
+        "minimumContentConfidenceScore": 0.7307677378922871,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 764,
+      "bottomRightX": 339,
+      "bottomRightY": 793,
+      "content": "सिहान् व्याघ्रान् समुत्सार्यं क्वचिच्चापि तपोधनान् ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9569069730757764,
+        "minimumContentConfidenceScore": 0.9009770307345655,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 792,
+      "bottomRightX": 279,
+      "bottomRightY": 817,
+      "content": "खाण्डवीं नाम नगरोमकरीत् तत्र शोभनाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9581022206152198,
+        "minimumContentConfidenceScore": 0.7719400542454758,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 34,
+      "topLeftY": 817,
+      "bottomRightX": 351,
+      "bottomRightY": 911,
+      "content": "He by deforesting a big forest, not very far away from the Himālayas had driven away tigers, lions and somewhere ascetics also, and established a beautiful city, called Khāṇḍavī. 45-46a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916598665446333,
+        "minimumContentConfidenceScore": 0.7601598032451675,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 90,
+      "bottomRightX": 661,
+      "bottomRightY": 121,
+      "content": "त्रिशद्योजनविस्तीर्णामायतां शतयोजनाम् ॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9732644643832974,
+        "minimumContentConfidenceScore": 0.9435179120791288,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 119,
+      "bottomRightX": 633,
+      "bottomRightY": 144,
+      "content": "उच्चप्राकारसंयुक्तां साट्टालम्बूदतोरणाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9445804957762789,
+        "minimumContentConfidenceScore": 0.8403945377997739,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 141,
+      "bottomRightX": 668,
+      "bottomRightY": 171,
+      "content": "निम्नाभिरतिदीर्घाभिः परिखाभिः समावृताम् ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9830200283233377,
+        "minimumContentConfidenceScore": 0.9693239472560025,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 168,
+      "bottomRightX": 633,
+      "bottomRightY": 196,
+      "content": "अधूव्यामपरेवीरैर्नानाजनसमावृताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8680489357435035,
+        "minimumContentConfidenceScore": 0.7525925505402828,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 193,
+      "bottomRightX": 660,
+      "bottomRightY": 220,
+      "content": "दोषिकाभिश्चोपवनैवंहुभिश्चाप्सरोगणैः ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9459251844367031,
+        "minimumContentConfidenceScore": 0.8920842798037631,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 218,
+      "bottomRightX": 633,
+      "bottomRightY": 245,
+      "content": "आकीर्णां च तथारामेरुतमैरपि मानवैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.938486679058847,
+        "minimumContentConfidenceScore": 0.7626118538944,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 243,
+      "bottomRightX": 676,
+      "bottomRightY": 272,
+      "content": "सोत्सवाः सततं यत्र जना देवान् दिवि स्थितान् ॥४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9758302864657536,
+        "minimumContentConfidenceScore": 0.8435850963910831,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 269,
+      "bottomRightX": 646,
+      "bottomRightY": 297,
+      "content": "स्पर्धन्ते स्म मुदा युवता आद्या-भोगसमन्विताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9408370647438958,
+        "minimumContentConfidenceScore": 0.7994667678060406,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 385,
+      "topLeftY": 295,
+      "bottomRightX": 704,
+      "bottomRightY": 507,
+      "content": "The city of Khāṇḍavī thirty yojanas in breadth and one hundred yojanas in length, was surrounded by high walls and full of high rising buildings with cloud-gates, covered by deep and long trenches, invincible by enemies, inhabited by many people of different kinds, full of tanks, gardens and groves, frequented by the host of nymphs, and inhabited by best persons. The people of that city living always in festive mood and enjoying sexual pleasures with women in delight challenged the gods in the heaven (in happiness). 46b-50a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978815616056509,
+        "minimumContentConfidenceScore": 0.8616967087797178,
+        "blockTypeConfidenceScore": 0.9999010660806753
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 503,
+      "bottomRightX": 672,
+      "bottomRightY": 532,
+      "content": "स वै सुदर्शनो राजा खात्वा भूमि विदार्यं च ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9426630828772926,
+        "minimumContentConfidenceScore": 0.7560110893189522,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 529,
+      "bottomRightX": 633,
+      "bottomRightY": 558,
+      "content": "गङ्गां कनखलां देवीं वाह्यामास खाण्डवीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9376827680760599,
+        "minimumContentConfidenceScore": 0.8224156673289099,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 554,
+      "bottomRightX": 665,
+      "bottomRightY": 584,
+      "content": "संप्लाव्याखाण्डवीमध्यं तेन खातैश्च वर्त्मभिः ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9129435776798411,
+        "minimumContentConfidenceScore": 0.7804108652320702,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 581,
+      "bottomRightX": 631,
+      "bottomRightY": 609,
+      "content": "वक्रानुवक्रगा भूत्वा याति सीतां नदीं प्रति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9617342406989167,
+        "minimumContentConfidenceScore": 0.8442594157657142,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 385,
+      "topLeftY": 607,
+      "bottomRightX": 703,
+      "bottomRightY": 723,
+      "content": "The king Sudarśana made the heavenly river Gaṅgā flow through the city of Khāṇḍavī from Kaṇakhala by digging earth and constructing tunnels. The river Gaṅgā flowing through the canals and ways submerges the city of Khāṇḍavī and then it runs in a zig-zag way to the river Sītā. 50b-52a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9893438930466314,
+        "minimumContentConfidenceScore": 0.7969644409371915,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 721,
+      "bottomRightX": 683,
+      "bottomRightY": 752,
+      "content": "स जित्वा सकलान् भूपान् वितान्याहृत्य भूरिशः ॥५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9476448924414408,
+        "minimumContentConfidenceScore": 0.8294874552651341,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 748,
+      "bottomRightX": 633,
+      "bottomRightY": 775,
+      "content": "वशीचकार खाण्डव्यां मध्ये रत्नैरनेकशः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9706801356833898,
+        "minimumContentConfidenceScore": 0.9328244032369547,
+        "blockTypeConfidenceScore": 0.9999644768920447
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 773,
+      "bottomRightX": 660,
+      "bottomRightY": 803,
+      "content": "अन्येषां नगरेभ्यस्तु जनानानीय भूपतिः ॥५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9751896668701706,
+        "minimumContentConfidenceScore": 0.8931040902454812,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 800,
+      "bottomRightX": 633,
+      "bottomRightY": 829,
+      "content": "खाण्डव्यां वासयामास हठादपि सुदर्शनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9534051279098824,
+        "minimumContentConfidenceScore": 0.7969579046739157,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 824,
+      "bottomRightX": 662,
+      "bottomRightY": 854,
+      "content": "देवदानवगन्धर्वात्रु जित्वा जित्वा युधा कृतो ॥५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.950161687143404,
+        "minimumContentConfidenceScore": 0.8773810848260908,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 851,
+      "bottomRightX": 640,
+      "bottomRightY": 881,
+      "content": "देववृक्षं देवरत्नं देवीं चापि तथोपधिम् ।*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8740969105063855,
+        "minimumContentConfidenceScore": 0.5201286513920933,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 878,
+      "bottomRightX": 662,
+      "bottomRightY": 908,
+      "content": "खाण्डव्यां रोपयामास स भूपालः सुदर्शनः ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970193097129875,
+        "minimumContentConfidenceScore": 0.9922211686855883,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 380,
+      "topLeftY": 908,
+      "bottomRightX": 612,
+      "bottomRightY": 942,
+      "content": "* मुद्रिते अधिकः 1. राली...V. 2. तथोपधीम् V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9477973305744016,
+        "minimumContentConfidenceScore": 0.7134010780071084,
+        "blockTypeConfidenceScore": 0.9079456558466585
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 27,
+      "topLeftY": 930,
+      "bottomRightX": 113,
+      "bottomRightY": 958,
+      "content": "* मुद्रिते अधिकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.981174757697398,
+        "minimumContentConfidenceScore": 0.942056495554934,
+        "blockTypeConfidenceScore": 0.7041109405091631
+      },
+      "type": "references"
+    }
+  ]
+}

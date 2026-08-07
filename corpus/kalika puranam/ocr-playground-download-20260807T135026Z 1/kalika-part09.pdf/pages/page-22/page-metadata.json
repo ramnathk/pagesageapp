@@ -1,0 +1,509 @@
+{
+  "index": 21,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9593531630389177,
+    "minimumPageConfidenceScore": 0.20263167991127137
+  },
+  "blocks": [
+    {
+      "topLeftX": 38,
+      "topLeftY": 59,
+      "bottomRightX": 69,
+      "bottomRightY": 78,
+      "content": "658",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999243078326592,
+        "minimumContentConfidenceScore": 0.9999243078326592,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 623,
+      "topLeftY": 58,
+      "bottomRightX": 723,
+      "bottomRightY": 82,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9953676545311969,
+        "minimumContentConfidenceScore": 0.9953676545311969,
+        "blockTypeConfidenceScore": 0.9999842647662301
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 97,
+      "bottomRightX": 300,
+      "bottomRightY": 128,
+      "content": "श्रीयज्ञं धनधान्यस्य वृद्धये नृपसत्तम ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8250603071625665,
+        "minimumContentConfidenceScore": 0.5405857887104523,
+        "blockTypeConfidenceScore": 0.9992376421530759
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 128,
+      "bottomRightX": 334,
+      "bottomRightY": 154,
+      "content": "ज्येष्ठे दशहरायां तु विष्णोरिष्टि तथाचरेत्¹ ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9223854170874303,
+        "minimumContentConfidenceScore": 0.8588878394478208,
+        "blockTypeConfidenceScore": 0.9998570884900959
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 155,
+      "bottomRightX": 374,
+      "bottomRightY": 315,
+      "content": "O best king ! kings should perform Pūgyābhīṣeka (taking ceremonial bath on the day when the star pausya falls) on the third day of the moon in the month of pausa (Dec.-Jan.), worship the goddess Śrī (the goddess of wealth), and perform śrīyājña for having grains and wealth increased. Kings should also perform sacrifice intended for Viṣṇu on the day of Daśāharū in the month of Jaśṭha (May-June). 10-11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.968305059213095,
+        "minimumContentConfidenceScore": 0.5594972815501474,
+        "blockTypeConfidenceScore": 0.9999752050825816
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 320,
+      "bottomRightX": 303,
+      "bottomRightY": 347,
+      "content": "रवौ हरिस्थे द्वादश्यां शक्रपूजां समाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8833927514195405,
+        "minimumContentConfidenceScore": 0.7176376749396366,
+        "blockTypeConfidenceScore": 0.9998763952461884
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 347,
+      "bottomRightX": 337,
+      "bottomRightY": 375,
+      "content": "विशिष्येतांस्तु नृपतिः कुर्याद् यज्ञान् बहुव्ययेः ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9552947309775802,
+        "minimumContentConfidenceScore": 0.9040531023968904,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 377,
+      "bottomRightX": 376,
+      "bottomRightY": 468,
+      "content": "Kings should perform śakrapūjā (worshipping the god Indra) on the twelfth day of the moon when the sun is in the house of Leo. Particularly kings should perform the following by spending heavy amount. 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939518807294596,
+        "minimumContentConfidenceScore": 0.8116316778610057,
+        "blockTypeConfidenceScore": 0.9999898673126559
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 470,
+      "bottomRightX": 312,
+      "bottomRightY": 495,
+      "content": "एभिः कृतैर्वैलं राज्यं कोषश्चापि विवर्धते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9459883112570657,
+        "minimumContentConfidenceScore": 0.8144518797172595,
+        "blockTypeConfidenceScore": 0.9988256195942995
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 495,
+      "bottomRightX": 340,
+      "bottomRightY": 520,
+      "content": "अकृतेष्वेषु यज्ञेषु दुर्भिक्षं मरणं² तथा ॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9650830693941748,
+        "minimumContentConfidenceScore": 0.8355270270317526,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 520,
+      "bottomRightX": 312,
+      "bottomRightY": 545,
+      "content": "जायन्ते चेतयः सर्वां विशिष्येतांस्ततञ्जरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9561393114049714,
+        "minimumContentConfidenceScore": 0.8510289138524215,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 553,
+      "bottomRightX": 377,
+      "bottomRightY": 667,
+      "content": "These having been done the army, the kingdom, and the treasure increase, if these sacrifices are not performed feminine and mass death occur, and the six kinds dangers (lit) take place, therefore, particularly these should be performed. 13-14a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9737692612467911,
+        "minimumContentConfidenceScore": 0.21351991270490017,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 669,
+      "bottomRightX": 341,
+      "bottomRightY": 696,
+      "content": "अरत्काले महाष्टम्यां दुर्गायाः पूजने विधिः ॥१४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9548570799742254,
+        "minimumContentConfidenceScore": 0.8313481491438334,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 697,
+      "bottomRightX": 311,
+      "bottomRightY": 724,
+      "content": "पुरा प्रोक्तस्तु विधिना तेन कार्यं तु पूजनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996004781116842,
+        "minimumContentConfidenceScore": 0.986427773340669,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 725,
+      "bottomRightX": 338,
+      "bottomRightY": 753,
+      "content": "विधिं नौराजनस्य त्वं शृणु पार्थिवसत्तम ॥१५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9678070369038427,
+        "minimumContentConfidenceScore": 0.9033401175882779,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 755,
+      "bottomRightX": 311,
+      "bottomRightY": 783,
+      "content": "कृतेन येन चाश्वानां गजानामपि वर्धनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9200035585376679,
+        "minimumContentConfidenceScore": 0.7465681482672281,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 787,
+      "bottomRightX": 377,
+      "bottomRightY": 903,
+      "content": "It is prescribed that the goddess Dargā is to be worshipped on the great eighth day of the moon in the autumn. It has been stated by Brahmā in the past, therefore, this worship should be done. O best king ! listen to the ritual procedure of lusture ceremony (nirājana). These having been",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950738047642818,
+        "minimumContentConfidenceScore": 0.8334161290458233,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 99,
+      "bottomRightX": 726,
+      "bottomRightY": 146,
+      "content": "performed the numerical strength of the horses and the elephants of kings increases. 14b-16a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999401384481515,
+        "minimumContentConfidenceScore": 0.9997579361660467,
+        "blockTypeConfidenceScore": 0.9999933243243502
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 148,
+      "bottomRightX": 697,
+      "bottomRightY": 174,
+      "content": "आश्विनं शुक्लपक्षे ¹तु तृतीया स्वातियोगिनो ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.901106018506384,
+        "minimumContentConfidenceScore": 0.7958950548464112,
+        "blockTypeConfidenceScore": 0.9999902249342363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 174,
+      "bottomRightX": 665,
+      "bottomRightY": 201,
+      "content": "ऐशान्यां स्वपुरस्यैव गृह्णीयात् स्थानमुत्तमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9844079268065267,
+        "minimumContentConfidenceScore": 0.9757508603621831,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 201,
+      "bottomRightX": 691,
+      "bottomRightY": 227,
+      "content": "नीराजनं ततः कुर्यात् संप्राप्ते दिवसेञ्छमे ॥१७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9374436438808026,
+        "minimumContentConfidenceScore": 0.6494720711463052,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 231,
+      "bottomRightX": 729,
+      "bottomRightY": 344,
+      "content": "On the third day of the bright fortnight of the moon in the month of Āśvina (Sept-Oct) conjoined by the star Svātī the king should prepare a place in the north-east in his own city and celebrate the lustre ceremony on the eighth day. 16b-17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902368479601216,
+        "minimumContentConfidenceScore": 0.7827052043242295,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 344,
+      "bottomRightX": 665,
+      "bottomRightY": 369,
+      "content": "नीराजनस्य कालस्तु पूर्वमुक्तो मया तव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932182855188221,
+        "minimumContentConfidenceScore": 0.967018495717774,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 369,
+      "bottomRightX": 695,
+      "bottomRightY": 397,
+      "content": "विधानमात्रं शृणु मे कृतकृत्यो भविष्यसि ॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958979113790308,
+        "minimumContentConfidenceScore": 0.9897757010420746,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 403,
+      "bottomRightX": 732,
+      "bottomRightY": 451,
+      "content": "I have stated the lusture ceremony before ; now listen to its procedure. Having done this you shall be successful. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901888684131828,
+        "minimumContentConfidenceScore": 0.7969281938727123,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 453,
+      "bottomRightX": 670,
+      "bottomRightY": 480,
+      "content": "एकं हयं महासत्त्वं सुमनोहरमेव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9386179163455761,
+        "minimumContentConfidenceScore": 0.6702614068397302,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 480,
+      "bottomRightX": 697,
+      "bottomRightY": 508,
+      "content": "पूजयेत् सप्तदिवसान् गन्धपुष्पांशुकादिभिः ॥१९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9857966882081961,
+        "minimumContentConfidenceScore": 0.9727145429661843,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 509,
+      "bottomRightX": 733,
+      "bottomRightY": 556,
+      "content": "One attractive noble horse should be worshipped for seven days by offering perfumes, flowers and cloths. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998291579223754,
+        "minimumContentConfidenceScore": 0.9980439732056048,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 448,
+      "topLeftY": 562,
+      "bottomRightX": 671,
+      "bottomRightY": 589,
+      "content": "तृतीयादो पूजयित्वा नयेत² यज्ञमण्डलम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987098065676226,
+        "minimumContentConfidenceScore": 0.9716485212407511,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 589,
+      "bottomRightX": 699,
+      "bottomRightY": 615,
+      "content": "चेष्टां निरूपयंत्रस्य जानीयात् तु शुभाशुभम् ॥२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9227366713389916,
+        "minimumContentConfidenceScore": 0.6562304112490595,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 619,
+      "bottomRightX": 736,
+      "bottomRightY": 734,
+      "content": "At the beginning of the third day (of the moon of the said month) the horse should be worshipped again and brought to the place of sacrifice. The king should know the auspicious and inauspicious omens by observing the movement of the horse. 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996788129546735,
+        "minimumContentConfidenceScore": 0.9915290229339022,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 738,
+      "bottomRightX": 674,
+      "bottomRightY": 765,
+      "content": "परराष्ट्रावमर्दः स्यादश्वो यदि पलायते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9802276542167089,
+        "minimumContentConfidenceScore": 0.942992136121942,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 766,
+      "bottomRightX": 703,
+      "bottomRightY": 793,
+      "content": "³प्रियते राजपुत्रस्तु यदि चाश्रूणि मुञ्चति ॥२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9206079367760526,
+        "minimumContentConfidenceScore": 0.7715380347753563,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 793,
+      "bottomRightX": 675,
+      "bottomRightY": 820,
+      "content": "नोयमानो न गच्छेत् तु महिधीमरणं ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9514544023958965,
+        "minimumContentConfidenceScore": 0.8303507316766892,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 823,
+      "bottomRightX": 703,
+      "bottomRightY": 852,
+      "content": "तथैव मुखनासाक्षि शब्दं कुर्याद्वयो यदि ॥२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9665027255360191,
+        "minimumContentConfidenceScore": 0.8820045269121752,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 853,
+      "bottomRightX": 737,
+      "bottomRightY": 900,
+      "content": "If the horse fleds the place the invasion by enemy is indicated ; if the horse sheds tears the prince will",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9751192531814334,
+        "minimumContentConfidenceScore": 0.5354109401408654,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 931,
+      "bottomRightX": 294,
+      "bottomRightY": 958,
+      "content": "1. समाचरेत् M. 2. मरकस्तथा M. 3. चैधनम् V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9790067451442559,
+        "minimumContentConfidenceScore": 0.8470901652008492,
+        "blockTypeConfidenceScore": 0.8925668147283062
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 923,
+      "bottomRightX": 667,
+      "bottomRightY": 951,
+      "content": "1. या दशमी M. 2. नयेत् तं M. 3. ध्रियते V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9600569566912524,
+        "minimumContentConfidenceScore": 0.7794399214151347,
+        "blockTypeConfidenceScore": 0.9962304413149556
+      },
+      "type": "references"
+    }
+  ]
+}

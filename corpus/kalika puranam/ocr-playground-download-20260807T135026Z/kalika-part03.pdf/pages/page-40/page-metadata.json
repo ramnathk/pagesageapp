@@ -1,0 +1,561 @@
+{
+  "index": 39,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.957777696567983,
+    "minimumPageConfidenceScore": 0.1278625510715314
+  },
+  "blocks": [
+    {
+      "topLeftX": 48,
+      "topLeftY": 55,
+      "bottomRightX": 78,
+      "bottomRightY": 74,
+      "content": "122",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999687681413515,
+        "minimumContentConfidenceScore": 0.9999687681413515,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 631,
+      "topLeftY": 47,
+      "bottomRightX": 733,
+      "bottomRightY": 70,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962690427973836,
+        "minimumContentConfidenceScore": 0.9962690427973836,
+        "blockTypeConfidenceScore": 0.9999948832121296
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 105,
+      "bottomRightX": 291,
+      "bottomRightY": 131,
+      "content": "स चोवाच तदा दक्षं कस्मिंस्थास्याम्यहं मुने ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8468363591739524,
+        "minimumContentConfidenceScore": 0.6584572970381318,
+        "blockTypeConfidenceScore": 0.9997356636924765
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 132,
+      "bottomRightX": 320,
+      "bottomRightY": 157,
+      "content": "किंवा चाहं करिष्यामि तन्मेवद महामते ॥ १०७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812927272121159,
+        "minimumContentConfidenceScore": 0.9419635703280517,
+        "blockTypeConfidenceScore": 0.9999039265409296
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 161,
+      "bottomRightX": 384,
+      "bottomRightY": 205,
+      "content": "He then asked Dakṣa “O great sage! where shall I reside and what shall I do, tell me”. 107",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9498885243311675,
+        "minimumContentConfidenceScore": 0.5921209281155163,
+        "blockTypeConfidenceScore": 0.9999474314675137
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 209,
+      "bottomRightX": 290,
+      "bottomRightY": 236,
+      "content": "ततो दक्षस्तु तं प्राह सोमं यातु द्रुतं भवान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9493667808563819,
+        "minimumContentConfidenceScore": 0.7668803596381711,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 236,
+      "bottomRightX": 347,
+      "bottomRightY": 262,
+      "content": "सोमंमत्तु भवानित्यं सोमे त्वं तिष्ठ स्वेच्छया ॥ १०८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9646861061001455,
+        "minimumContentConfidenceScore": 0.850131822895229,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 265,
+      "bottomRightX": 382,
+      "bottomRightY": 333,
+      "content": "Then Dakṣa told him “you shall have to go to Soma, be quick. You should always reside in his body by force and must eat him”. 108",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997207493066068,
+        "minimumContentConfidenceScore": 0.995429299517419,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 339,
+      "bottomRightX": 258,
+      "bottomRightY": 363,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9134139724956437,
+        "minimumContentConfidenceScore": 0.7549144498023482,
+        "blockTypeConfidenceScore": 0.9626345181907758
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 370,
+      "bottomRightX": 278,
+      "bottomRightY": 397,
+      "content": "इति शून्त्वा वचस्तस्य दक्षस्याथ महामुनेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9160371193375498,
+        "minimumContentConfidenceScore": 0.6260570631700022,
+        "blockTypeConfidenceScore": 0.9999095283384027
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 398,
+      "bottomRightX": 318,
+      "bottomRightY": 421,
+      "content": "शनैः शनैश्चतः सोममाससाद गदः स च ॥ १०९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9525092769766366,
+        "minimumContentConfidenceScore": 0.6765392421371287,
+        "blockTypeConfidenceScore": 0.9999856950894335
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 429,
+      "bottomRightX": 380,
+      "bottomRightY": 474,
+      "content": "The disease Yakṣmā after he heard these words of the great sage Dakṣa reached Soma slowly. 109",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992115745199224,
+        "minimumContentConfidenceScore": 0.9889639982733038,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 476,
+      "bottomRightX": 290,
+      "bottomRightY": 497,
+      "content": "ब्राह्माच्च स तदा सोमं वाल्मीकं पन्नगो यथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9225170849586681,
+        "minimumContentConfidenceScore": 0.5068129155225952,
+        "blockTypeConfidenceScore": 0.9999710329823779
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 499,
+      "bottomRightX": 304,
+      "bottomRightY": 523,
+      "content": "प्रविवेशेन्दुहृदयं छिद्रं प्राप्य महागदः ॥ ११० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9734622345253873,
+        "minimumContentConfidenceScore": 0.8318662195103068,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 524,
+      "bottomRightX": 380,
+      "bottomRightY": 586,
+      "content": "That deadly disease Yakṣmā having reached Soma found lapses on his (Soma) part and entered into his heart like a snake enters into an ant-hill. 110",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999643008442299,
+        "minimumContentConfidenceScore": 0.9926343570966356,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 587,
+      "bottomRightX": 280,
+      "bottomRightY": 613,
+      "content": "तस्मिन् प्रविष्टे हृदये दारुणं राजयक्ष्मणि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8870249164384391,
+        "minimumContentConfidenceScore": 0.7144852241713173,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 613,
+      "bottomRightX": 338,
+      "bottomRightY": 641,
+      "content": "मुमोहं चन्द्रस्तन्द्रां च विषमां प्राप्तवांश्च सः ॥ १११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9445613193329638,
+        "minimumContentConfidenceScore": 0.7605211146971289,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 641,
+      "bottomRightX": 375,
+      "bottomRightY": 683,
+      "content": "That dreaded disease Rājayakṣmā having been entered into his heart Candra fell in deep slumber and swooned. 111",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991108989917813,
+        "minimumContentConfidenceScore": 0.9896297177081798,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 685,
+      "bottomRightX": 280,
+      "bottomRightY": 708,
+      "content": "उत्पन्नं प्रथमं यस्माल्लीनो राजन्यसौ गदः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9364755202579716,
+        "minimumContentConfidenceScore": 0.7614143899201896,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 709,
+      "bottomRightX": 355,
+      "bottomRightY": 738,
+      "content": "राजयक्ष्मेति लाकेऽस्मिन्नस्य स्यातिरभूदृढिजाः ॥ ११२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9380509686892987,
+        "minimumContentConfidenceScore": 0.8022979847892676,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 741,
+      "bottomRightX": 382,
+      "bottomRightY": 809,
+      "content": "O twice-born ones! that disease had merged in the body of Rājā (Moon) after its birth, because of that the disease is known by the name Rājayakṣmā in this world. 112",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989614575714475,
+        "minimumContentConfidenceScore": 0.9801097010830395,
+        "blockTypeConfidenceScore": 0.9999865295319578
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 837,
+      "bottomRightX": 152,
+      "bottomRightY": 859,
+      "content": "1. प्राप्तवांस्ततः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9411105675910276,
+        "minimumContentConfidenceScore": 0.8698235339198147,
+        "blockTypeConfidenceScore": 0.9406332749718077
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 864,
+      "bottomRightX": 377,
+      "bottomRightY": 953,
+      "content": "2. Yakṣmā or rāja-yakṣmā is a wasting disease is also called kṣaya-roga (pulmonary consumption, atrophy). rājascondramaso yaṣmāt abhudeṣa kilāmayah taṣmāt taṁ rāja-yakṣmeti kecidāhur-maniṣṭhah”",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9294927373394941,
+        "minimumContentConfidenceScore": 0.5458739040549405,
+        "blockTypeConfidenceScore": 0.9978888590462904
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 87,
+      "bottomRightX": 637,
+      "bottomRightY": 114,
+      "content": "ततस्तेनाभिभूतः स यक्ष्मणा रोहिणीपतिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9852215622712756,
+        "minimumContentConfidenceScore": 0.9651115364158549,
+        "blockTypeConfidenceScore": 0.9998817583680537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 114,
+      "bottomRightX": 678,
+      "bottomRightY": 140,
+      "content": "क्षयं जगामानुदिनं ग्रीष्मे क्षुद्रा नदी यथा ॥ ११३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9719307990742324,
+        "minimumContentConfidenceScore": 0.930422889436676,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 147,
+      "bottomRightX": 735,
+      "bottomRightY": 212,
+      "content": "The husband of Rohiṇī being attacked by that Yakṣmā got reduced day by day like a small river during the hot summer season. 113",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959448520027007,
+        "minimumContentConfidenceScore": 0.9039950931378758,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 216,
+      "bottomRightX": 646,
+      "bottomRightY": 243,
+      "content": "अथ चन्द्रे क्षीयमाणे सर्वां पश्यो गता क्षयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9242056960064192,
+        "minimumContentConfidenceScore": 0.6868814296926745,
+        "blockTypeConfidenceScore": 0.9999907017622996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 243,
+      "bottomRightX": 666,
+      "bottomRightY": 271,
+      "content": "क्षयं यातास्वौषधिषु न यज्ञः समवर्तत ॥ ११४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.972313455032041,
+        "minimumContentConfidenceScore": 0.8875119930453664,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 279,
+      "bottomRightX": 736,
+      "bottomRightY": 344,
+      "content": "With Candra getting waned all the annual plants got reduced, and when the plants were destroyed no sacrifice could be performed. 114",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999703037896542,
+        "minimumContentConfidenceScore": 0.9998570924033955,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 349,
+      "bottomRightX": 630,
+      "bottomRightY": 377,
+      "content": "यज्ञाभावात्तु देवानामन्नं सर्वं क्षयं गतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9209923696264197,
+        "minimumContentConfidenceScore": 0.6698434893850602,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 377,
+      "bottomRightX": 690,
+      "bottomRightY": 404,
+      "content": "पर्जन्याश्च ततो नष्टास्ततो वृष्टिनैचाभवत् ॥ ११५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9466102419430085,
+        "minimumContentConfidenceScore": 0.8116696685642556,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 413,
+      "bottomRightX": 735,
+      "bottomRightY": 480,
+      "content": "In the absence of sacrifice there was no food for the gods and the clouds were also destroyed, and as a consequence there was no rain. 115",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999771032680664,
+        "minimumContentConfidenceScore": 0.9997919181181121,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 483,
+      "bottomRightX": 652,
+      "bottomRightY": 509,
+      "content": "वृष्टधभावे तु लोकानामाहाराः क्षीणतां गताः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9725614591995961,
+        "minimumContentConfidenceScore": 0.8756199815057423,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 509,
+      "bottomRightX": 671,
+      "bottomRightY": 535,
+      "content": "दुभिक्षव्यसनोपेते सर्वलोके द्विजोत्तमाः ॥ ११६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9697226475581567,
+        "minimumContentConfidenceScore": 0.8646951839465338,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 535,
+      "bottomRightX": 626,
+      "bottomRightY": 559,
+      "content": "दानक्ष्मोदिकं किंचिन्न लोकस्य प्रवर्तते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.913062449545361,
+        "minimumContentConfidenceScore": 0.6689734591268709,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 560,
+      "bottomRightX": 641,
+      "bottomRightY": 586,
+      "content": "सत्त्वहीनाः प्रजाः सर्वां लोभेनोपहतेन्द्रियाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9521432217839234,
+        "minimumContentConfidenceScore": 0.8156864528282207,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 587,
+      "bottomRightX": 671,
+      "bottomRightY": 615,
+      "content": "पापमेव तदा चक्रूः कुकर्मरतयश्च ताः ॥ ११७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8830995207139751,
+        "minimumContentConfidenceScore": 0.4857169820708581,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 619,
+      "bottomRightX": 736,
+      "bottomRightY": 778,
+      "content": "There being no rain, the food for the men also has got depleted and the people suffered from the calamity of famine. O superior most of the twice-born ones! in that circumstances there was no offering of gifts and religious performance, all the people being devoid of pure virtues lost their senses, engaged themselves in vile deeds and they kept on committing sin and sin only. 116-17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995438545344049,
+        "minimumContentConfidenceScore": 0.9860020888961334,
+        "blockTypeConfidenceScore": 0.9999138191081796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 781,
+      "bottomRightX": 679,
+      "bottomRightY": 810,
+      "content": "एतान् दृष्ट्वा तदा भावान् दिम्पालाः सपुरन्दराः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9298837339149307,
+        "minimumContentConfidenceScore": 0.6618588575731162,
+        "blockTypeConfidenceScore": 0.9998715088924898
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 810,
+      "bottomRightX": 695,
+      "bottomRightY": 837,
+      "content": "जग्मुः क्षोभं परं देवाः सागराश्च ग्रहास्तथा ॥ ११८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940466328692271,
+        "minimumContentConfidenceScore": 0.9797917057916431,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 839,
+      "bottomRightX": 742,
+      "bottomRightY": 910,
+      "content": "Having observed this condition Indra, the gods, and guardians of the quarters were annoyed, so also the oceans and the stars all of them got highly agitated. 118",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999518207699641,
+        "minimumContentConfidenceScore": 0.9994896912207077,
+        "blockTypeConfidenceScore": 0.9999638808887751
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 935,
+      "bottomRightX": 528,
+      "bottomRightY": 957,
+      "content": "1. न धर्मश्चयस्तथा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9667377726751314,
+        "minimumContentConfidenceScore": 0.8721929062434994,
+        "blockTypeConfidenceScore": 0.9458018613536489
+      },
+      "type": "references"
+    }
+  ]
+}

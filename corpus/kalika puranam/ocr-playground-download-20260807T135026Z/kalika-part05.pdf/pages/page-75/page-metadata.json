@@ -1,0 +1,639 @@
+{
+  "index": 74,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9632649512391018,
+    "minimumPageConfidenceScore": 0.24933456590344452
+  },
+  "blocks": [
+    {
+      "topLeftX": 33,
+      "topLeftY": 39,
+      "bottomRightX": 64,
+      "bottomRightY": 58,
+      "content": "344",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999735362389561,
+        "minimumContentConfidenceScore": 0.9999735362389561,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 614,
+      "topLeftY": 44,
+      "bottomRightX": 714,
+      "bottomRightY": 67,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9949252670433573,
+        "minimumContentConfidenceScore": 0.9949252670433573,
+        "blockTypeConfidenceScore": 0.9999870706419806
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 83,
+      "bottomRightX": 122,
+      "bottomRightY": 104,
+      "content": "Sagara said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9328784120477804,
+        "minimumContentConfidenceScore": 0.8165412146233235,
+        "blockTypeConfidenceScore": 0.9122421000736141
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 109,
+      "bottomRightX": 363,
+      "bottomRightY": 175,
+      "content": "O superior most of the twice-born ones ! I would like to hear from you how Citrāṅgadā had become the daughter of Kakutstha. 59",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9655754758099317,
+        "minimumContentConfidenceScore": 0.5876839566798885,
+        "blockTypeConfidenceScore": 0.9999934435319415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 178,
+      "bottomRightX": 241,
+      "bottomRightY": 201,
+      "content": "औष्वं उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7677362745172213,
+        "minimumContentConfidenceScore": 0.5370482740443523,
+        "blockTypeConfidenceScore": 0.678720491359706
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 204,
+      "bottomRightX": 307,
+      "bottomRightY": 231,
+      "content": "एकदा तु ककुत्स्योऽसौ हिमवन्तं महागिरिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9896951393509362,
+        "minimumContentConfidenceScore": 0.9693982910630194,
+        "blockTypeConfidenceScore": 0.9997878524828802
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 233,
+      "bottomRightX": 332,
+      "bottomRightY": 258,
+      "content": "मृगयायै जगामाश्र मृगाश्चापि निपातिताः ॥६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8805795631531387,
+        "minimumContentConfidenceScore": 0.7109886872967223,
+        "blockTypeConfidenceScore": 0.9999798540367254
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 259,
+      "bottomRightX": 122,
+      "bottomRightY": 278,
+      "content": "Aurva said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99925103089129,
+        "minimumContentConfidenceScore": 0.9988229539340707,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 283,
+      "bottomRightX": 359,
+      "bottomRightY": 324,
+      "content": "The king Kakutstha once went on hunting to the great mountain Himālayas, where he killed a number of animals. 60",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934834506449777,
+        "minimumContentConfidenceScore": 0.9258509454900065,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 347,
+      "bottomRightX": 311,
+      "bottomRightY": 375,
+      "content": "लम्बन्तीं सुरलोकात् तु भूमि प्रति तदोर्वशीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.972722027789417,
+        "minimumContentConfidenceScore": 0.9201777338606006,
+        "blockTypeConfidenceScore": 0.9998263422211666
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 376,
+      "bottomRightX": 330,
+      "bottomRightY": 402,
+      "content": "विश्रामायोपविष्टस्तु सानौ वेश्यां ददर्श ह ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9481933246038179,
+        "minimumContentConfidenceScore": 0.857232046851935,
+        "blockTypeConfidenceScore": 0.9999901057270286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 403,
+      "bottomRightX": 359,
+      "bottomRightY": 466,
+      "content": "The king saw the heavenly nymph Urvaśī descending to the earth from the heaven while he was resting on the slope of the mountain. 61",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963602224429522,
+        "minimumContentConfidenceScore": 0.9130375710355635,
+        "blockTypeConfidenceScore": 0.9996189139669129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 469,
+      "bottomRightX": 291,
+      "bottomRightY": 491,
+      "content": "तामासाद्य महाराजः कामवाणप्रपीडितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950766962051751,
+        "minimumContentConfidenceScore": 0.9898691162265106,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 493,
+      "bottomRightX": 316,
+      "bottomRightY": 517,
+      "content": "अवतोणां गिरो शश्वदङ्गुसङ्गमयाचत ॥६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8523429330211888,
+        "minimumContentConfidenceScore": 0.7903941554333794,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 519,
+      "bottomRightX": 358,
+      "bottomRightY": 572,
+      "content": "The great king after he had seen her, who had descended on the mountain, became highly excited by the lustful desire, and wanted to have sexual intercourse with her. 62",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998902447503307,
+        "minimumContentConfidenceScore": 0.9973629106358776,
+        "blockTypeConfidenceScore": 0.9997916655779531
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 575,
+      "bottomRightX": 307,
+      "bottomRightY": 601,
+      "content": "सा ज्ञात्वा नृपशार्द्धं ककुत्स्थं शक्रसन्निभम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8913301308990448,
+        "minimumContentConfidenceScore": 0.7427127127342545,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 601,
+      "bottomRightX": 328,
+      "bottomRightY": 627,
+      "content": "उर्वशी रमयामास गिरिकुञ्जे यथेप्सितम् ॥६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9873847349789694,
+        "minimumContentConfidenceScore": 0.9712711757456235,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 628,
+      "bottomRightX": 356,
+      "bottomRightY": 683,
+      "content": "Urvaśī having come to know Kakutstha to be a sovereign king, equal to Indra, indulged in sexual pestime with him in the creepery bowers of the mountain to their hearts delight. 63",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923142103295386,
+        "minimumContentConfidenceScore": 0.8518471753040973,
+        "blockTypeConfidenceScore": 0.9998806857355593
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 705,
+      "bottomRightX": 311,
+      "bottomRightY": 733,
+      "content": "ततो राज्ञः ककुत्स्थस्य स्वर्वश्यायां तदा सुता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.968786965041283,
+        "minimumContentConfidenceScore": 0.8567111403873738,
+        "blockTypeConfidenceScore": 0.9998774678668052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 734,
+      "bottomRightX": 326,
+      "bottomRightY": 758,
+      "content": "अभवन् नृपशार्द्धं लात् सद्योजाता मनोहरा ॥६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9650714131848738,
+        "minimumContentConfidenceScore": 0.9187452336697505,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 759,
+      "bottomRightX": 354,
+      "bottomRightY": 796,
+      "content": "Then a daughter was born to the heavenly nymph by that great king, who looked charming. 64",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999776154556552,
+        "minimumContentConfidenceScore": 0.9998381864322766,
+        "blockTypeConfidenceScore": 0.9998772295065687
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 797,
+      "bottomRightX": 298,
+      "bottomRightY": 823,
+      "content": "अथ कामेन सन्तुष्टं ककुत्स्थं सा तदोर्वशी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9525119187491654,
+        "minimumContentConfidenceScore": 0.7517905311699193,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 824,
+      "bottomRightX": 326,
+      "bottomRightY": 849,
+      "content": "अथेष्टदेशं विज्ञाप्य गन्तुमेच्छदनिन्दिता ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9465557130534231,
+        "minimumContentConfidenceScore": 0.8749493220054927,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 849,
+      "bottomRightX": 354,
+      "bottomRightY": 905,
+      "content": "The unblemished Urvaśī after she satisfied the king sexually informed him of her desire to proceed to the place, which she preferred. 65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998580083594313,
+        "minimumContentConfidenceScore": 0.9976035671222049,
+        "blockTypeConfidenceScore": 0.9999818805158571
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 48,
+      "topLeftY": 922,
+      "bottomRightX": 113,
+      "bottomRightY": 945,
+      "content": "1, यथेष्ट...V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9023885528063805,
+        "minimumContentConfidenceScore": 0.8472618250185456,
+        "blockTypeConfidenceScore": 0.8121453260439068
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 81,
+      "bottomRightX": 654,
+      "bottomRightY": 107,
+      "content": "तामाह राजा तनयां परित्यज्य कथं शुभे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930769783627779,
+        "minimumContentConfidenceScore": 0.9739334932186369,
+        "blockTypeConfidenceScore": 0.9994169299293895
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 107,
+      "bottomRightX": 681,
+      "bottomRightY": 134,
+      "content": "गन्तुमिच्छसि चार्वङ्गि सुतामेनां तु पालय् ॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9410823341538249,
+        "minimumContentConfidenceScore": 0.7875543962565865,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 134,
+      "bottomRightX": 712,
+      "bottomRightY": 197,
+      "content": "\"O beautiful one !\" The king said to her; \"How is it that you want to go away deserting your daughter here? O auspicious one ! do rear up this daughter of yours.\" 66",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870071428693389,
+        "minimumContentConfidenceScore": 0.8209552723102439,
+        "blockTypeConfidenceScore": 0.9999800924450729
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 198,
+      "bottomRightX": 668,
+      "bottomRightY": 223,
+      "content": "सा प्राहाहं स्वर्गगणिका मयि कस्य न चाभवत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9947986900818305,
+        "minimumContentConfidenceScore": 0.9830415466456337,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 223,
+      "bottomRightX": 682,
+      "bottomRightY": 247,
+      "content": "तनयस्तनया वापि सद्योजाता नृपात्मजा ॥६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9356078614110453,
+        "minimumContentConfidenceScore": 0.7912553709802579,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 247,
+      "bottomRightX": 712,
+      "bottomRightY": 289,
+      "content": "She replied : \"I am a heavenly prostitute, none has got a son or a daughter born to me by him ; this is your daughter. 67",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9852910126215003,
+        "minimumContentConfidenceScore": 0.7306006886944337,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 308,
+      "bottomRightX": 655,
+      "bottomRightY": 333,
+      "content": "स्वतेजसा शरीरस्य विकारो मे न विद्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981722645416055,
+        "minimumContentConfidenceScore": 0.9930866643800427,
+        "blockTypeConfidenceScore": 0.9999828341569776
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 442,
+      "topLeftY": 335,
+      "bottomRightX": 697,
+      "bottomRightY": 359,
+      "content": "सुताश्चापि न पात्यन्ते वेश्याभावात् स्वभावतः ॥६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9556887385993128,
+        "minimumContentConfidenceScore": 0.742713569220595,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 360,
+      "bottomRightX": 713,
+      "bottomRightY": 442,
+      "content": "Due to the inherent strength that is in me no bodily deformity occurs to me (even after the birth of a child). True to the tradition of prostitute no son or daughter has ever been brought up by us ; this is our characteristic (nature). 68",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998120239537694,
+        "minimumContentConfidenceScore": 0.9921668502429355,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 442,
+      "bottomRightX": 656,
+      "bottomRightY": 466,
+      "content": "दयास्ति यदि ते पुत्र्यां नील्वैनां वर्धय स्वयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8922841976713642,
+        "minimumContentConfidenceScore": 0.6453081809673198,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 466,
+      "bottomRightX": 675,
+      "bottomRightY": 491,
+      "content": "गन्तुं मामनुजानीहि सत्यमेतद् ब्रवीमि ते ॥६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9738289385610127,
+        "minimumContentConfidenceScore": 0.9173376748402052,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 491,
+      "bottomRightX": 713,
+      "bottomRightY": 550,
+      "content": "Should you feel any compassion to the daughter, take her and bring her up by yourself. I am telling the truth. O king ! now allow me to leave.\" 69",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960717427336642,
+        "minimumContentConfidenceScore": 0.891203972171201,
+        "blockTypeConfidenceScore": 0.9999896288992495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 550,
+      "bottomRightX": 656,
+      "bottomRightY": 577,
+      "content": "इत्युक्त्वा सा जगामाश्र यथेष्टं सोर्वशी नृपः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9824834768433223,
+        "minimumContentConfidenceScore": 0.8908770631981053,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 577,
+      "bottomRightX": 685,
+      "bottomRightY": 602,
+      "content": "पुत्रीं तां समुपादाय नगरं स्वं विवेश ह ॥७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778192866933852,
+        "minimumContentConfidenceScore": 0.8723876891620773,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 602,
+      "bottomRightX": 713,
+      "bottomRightY": 668,
+      "content": "Urvaśī having said thus proceeded to her desired destination ; and the king taking the daughter with him entered into his city. 70",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986196433480568,
+        "minimumContentConfidenceScore": 0.9704532960460766,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 669,
+      "bottomRightX": 665,
+      "bottomRightY": 694,
+      "content": "तस्याश्चित्राङ्गदा नाम स चकार नृपः स्वयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9753137773013323,
+        "minimumContentConfidenceScore": 0.8347330814470066,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 694,
+      "bottomRightX": 707,
+      "bottomRightY": 720,
+      "content": "मनोन्मथिन्ये चादात् तां भार्यायै पुत्रिकां शुभाम् ॥७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.927294777666897,
+        "minimumContentConfidenceScore": 0.7407064695063605,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 399,
+      "topLeftY": 721,
+      "bottomRightX": 715,
+      "bottomRightY": 784,
+      "content": "The king himself called (her by the name) Citrāṅgadā, and then he gave that good female baby to his wife Manon-mathint. 71",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981384932285522,
+        "minimumContentConfidenceScore": 0.9638982336282694,
+        "blockTypeConfidenceScore": 0.999985218266486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 786,
+      "bottomRightX": 644,
+      "bottomRightY": 813,
+      "content": "इदं च वचनं देवीं तदा प्राह नृपोत्तमः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9737335418939057,
+        "minimumContentConfidenceScore": 0.8077533332715041,
+        "blockTypeConfidenceScore": 0.9999933243243502
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 813,
+      "bottomRightX": 677,
+      "bottomRightY": 838,
+      "content": "देवि पुत्री ममेयं त्वमेनां पालय सद्गुणाम् ॥७२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909277984459722,
+        "minimumContentConfidenceScore": 0.97140420197087,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 838,
+      "bottomRightX": 645,
+      "bottomRightY": 864,
+      "content": "मयानीतां शैलजातां मा हेलां कर्तुं महंसि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9335570326651119,
+        "minimumContentConfidenceScore": 0.7998994536013877,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 864,
+      "bottomRightX": 690,
+      "bottomRightY": 890,
+      "content": "इत्युक्ता राजपुत्री सा पालेन चाकरोन्मतिम् ॥७३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9836583436977445,
+        "minimumContentConfidenceScore": 0.933623156580341,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 398,
+      "topLeftY": 905,
+      "bottomRightX": 690,
+      "bottomRightY": 933,
+      "content": "1. यथेष्टं भासि मत्पुत्रीमेनां त्वं प्रतिपालय् M. 2. नृपोत्तम M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9428468364813367,
+        "minimumContentConfidenceScore": 0.7308748213797028,
+        "blockTypeConfidenceScore": 0.9588360803424352
+      },
+      "type": "footer"
+    }
+  ]
+}

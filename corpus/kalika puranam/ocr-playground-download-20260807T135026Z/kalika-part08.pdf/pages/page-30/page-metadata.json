@@ -1,0 +1,600 @@
+{
+  "index": 29,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1024,
+    "width": 755
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9633453217007738,
+    "minimumPageConfidenceScore": 0.13296863293372443
+  },
+  "blocks": [
+    {
+      "topLeftX": 18,
+      "topLeftY": 55,
+      "bottomRightX": 48,
+      "bottomRightY": 74,
+      "content": "574",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996920580589,
+        "minimumContentConfidenceScore": 0.9996920580589,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 600,
+      "topLeftY": 45,
+      "bottomRightX": 701,
+      "bottomRightY": 67,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914551037539652,
+        "minimumContentConfidenceScore": 0.9914551037539652,
+        "blockTypeConfidenceScore": 0.9999898765423945
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 99,
+      "bottomRightX": 320,
+      "bottomRightY": 126,
+      "content": "यन्त्रमन्त्राणि तन्त्राणि त्रैपुराणि तु भैरव ॥२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9404156615611986,
+        "minimumContentConfidenceScore": 0.7905726368241044,
+        "blockTypeConfidenceScore": 0.9995233901068512
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 126,
+      "bottomRightX": 292,
+      "bottomRightY": 149,
+      "content": "स पञ्च षट् सहस्राणि मन्त्रौषैस्त्रिगुणीकृतेः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9409014288395952,
+        "minimumContentConfidenceScore": 0.7947626997930226,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 149,
+      "bottomRightX": 320,
+      "bottomRightY": 174,
+      "content": "तज्ज्ञात्वा पूजको धीमान् परत्रेह न सोदति ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9386986455747808,
+        "minimumContentConfidenceScore": 0.802664687040412,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 35,
+      "topLeftY": 172,
+      "bottomRightX": 354,
+      "bottomRightY": 259,
+      "content": "O Bhairava! when the yantras and mantras of Tripurā are multiplied by three they amount to thirty thousand. If an adept knows all these, he never faces distress in this and the other world. 25b-26",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910158345779034,
+        "minimumContentConfidenceScore": 0.8931527158253979,
+        "blockTypeConfidenceScore": 0.99992728761822
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 259,
+      "bottomRightX": 323,
+      "bottomRightY": 284,
+      "content": "मन्त्रौषैस्तन्त्रमन्त्रैरविजलितपदं त्रैपुरं यत् प्रधानं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9814563456287135,
+        "minimumContentConfidenceScore": 0.9373835390832053,
+        "blockTypeConfidenceScore": 0.9999814036965474
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 284,
+      "bottomRightX": 323,
+      "bottomRightY": 310,
+      "content": "यद्विप्राधैरदेयं विगतभयपदं यत्कवित्वप्रदातु।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9136032066486349,
+        "minimumContentConfidenceScore": 0.8323124291734718,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 310,
+      "bottomRightX": 323,
+      "bottomRightY": 335,
+      "content": "त्रैवर्गीयं त्रिरूपं त्रिदिवमथ सुरा यत्र सन्ति त्रयोऽपि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.919153816618535,
+        "minimumContentConfidenceScore": 0.5292147992301588,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 335,
+      "bottomRightX": 358,
+      "bottomRightY": 362,
+      "content": "तज्ज्ञानौर्धः सुभूतं सकलशुभफलं यन्महस्त्रैपुराख्यम् ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8909565688114558,
+        "minimumContentConfidenceScore": 0.7670787109195808,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 35,
+      "topLeftY": 362,
+      "bottomRightX": 358,
+      "bottomRightY": 554,
+      "content": "The group of mantras belonging to Tripurā enables an adept to obtain the supreme permanent seat of Tripurā. Brāhmanas should never impart the knowledge of these mantras. These mantras remove fear, instill the poetic skill in the mind of the adept, and enable an adept to achieve the aim of trivarga (dharma, artha, and kāma), these are of three forms, tridiva (heaven) where gods reside, these are three. The knowledge of these mantras yields auspicious result; this is called the glory of Tripurā. 27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9920956767129778,
+        "minimumContentConfidenceScore": 0.7549323276492371,
+        "blockTypeConfidenceScore": 0.9999716289935482
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 554,
+      "bottomRightX": 298,
+      "bottomRightY": 579,
+      "content": "कवचं त्रिपुरायास्तु शृणु वेताल भैरव।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9718174280518994,
+        "minimumContentConfidenceScore": 0.9137181005598501,
+        "blockTypeConfidenceScore": 0.9999489810279807
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 579,
+      "bottomRightX": 329,
+      "bottomRightY": 603,
+      "content": "यज्ज्ञात्वा मन्त्रवित् सम्यक् फलमाप्नोति पूजने ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9808744606739167,
+        "minimumContentConfidenceScore": 0.934160164635777,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 36,
+      "topLeftY": 601,
+      "bottomRightX": 360,
+      "bottomRightY": 667,
+      "content": "O Vetāla and Bhairava! listen to the kavaca of Tripurā; if an expert in mantras knows this, he obtains the result of worship. 28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995056021038891,
+        "minimumContentConfidenceScore": 0.9938311325512005,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 667,
+      "bottomRightX": 299,
+      "bottomRightY": 693,
+      "content": "उस्चाराः पुरा प्रोक्ता येन एवात्र पूजने।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9663546344413264,
+        "minimumContentConfidenceScore": 0.8038336770495909,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 693,
+      "bottomRightX": 328,
+      "bottomRightY": 719,
+      "content": "प्रतिपत्तिस्तु सैवात्र कीर्तिता नित्यपूजने ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9791441792150313,
+        "minimumContentConfidenceScore": 0.9515860311022594,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 719,
+      "bottomRightX": 360,
+      "bottomRightY": 781,
+      "content": "The items of worship of the goddess have already been stated, those are to be used in this worship also, and the result is also the same. 29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999447557301655,
+        "minimumContentConfidenceScore": 0.9993045888799095,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 781,
+      "bottomRightX": 302,
+      "bottomRightY": 806,
+      "content": "कवचस्य च माहात्म्यमहं ब्रह्मा न केशवः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997137548535258,
+        "minimumContentConfidenceScore": 0.99171999058874,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 806,
+      "bottomRightX": 329,
+      "bottomRightY": 832,
+      "content": "वक्तुं क्षमस्त्वनन्तोऽपि वह्निजिह्वः कदाचन ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9058436933066695,
+        "minimumContentConfidenceScore": 0.6445890542035142,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 831,
+      "bottomRightX": 363,
+      "bottomRightY": 895,
+      "content": "Neither Brahmā nor Keśava nor even many-tongued Ananta is ever able to tell the peculiar efficacy of this kavaca. 30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958918829183583,
+        "minimumContentConfidenceScore": 0.9287052975259369,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 35,
+      "topLeftY": 908,
+      "bottomRightX": 104,
+      "bottomRightY": 928,
+      "content": "1. ...मयं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.921212524833727,
+        "minimumContentConfidenceScore": 0.7699876129037343,
+        "blockTypeConfidenceScore": 0.7460887671227968
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 87,
+      "bottomRightX": 646,
+      "bottomRightY": 113,
+      "content": "ऋष्याद् भयं न लभते तथा तोयपरिप्लवे।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9515210004761515,
+        "minimumContentConfidenceScore": 0.767948391160844,
+        "blockTypeConfidenceScore": 0.9996707331736311
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 113,
+      "bottomRightX": 674,
+      "bottomRightY": 139,
+      "content": "कवचस्मरणादेव सर्वं कल्याणमाप्नुयात् ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9143788452924841,
+        "minimumContentConfidenceScore": 0.6952994749500886,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 396,
+      "topLeftY": 139,
+      "bottomRightX": 702,
+      "bottomRightY": 202,
+      "content": "The wearer of this kavaca should apprehend no danger from flesh eaters (demons), nor from submerging flood water, he becomes beneficiary every where. 31",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995468566053018,
+        "minimumContentConfidenceScore": 0.9965646162122067,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 202,
+      "bottomRightX": 646,
+      "bottomRightY": 228,
+      "content": "ओं त्रिपुराकवचस्यास्य ऋषिर्दक्षिण उच्यते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8649709878444497,
+        "minimumContentConfidenceScore": 0.520250687484953,
+        "blockTypeConfidenceScore": 0.9999884368330701
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 228,
+      "bottomRightX": 673,
+      "bottomRightY": 254,
+      "content": "छन्दश्चित्राह्वयं प्रोक्तं देवो त्रिपुर भैरवी ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9770876163310862,
+        "minimumContentConfidenceScore": 0.9184220977869062,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 254,
+      "bottomRightX": 646,
+      "bottomRightY": 281,
+      "content": "धर्मार्थकाममोक्षाणां विनियोगस्तु साधने।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9836097675091606,
+        "minimumContentConfidenceScore": 0.9532382824807056,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 281,
+      "bottomRightX": 673,
+      "bottomRightY": 306,
+      "content": "यथाद्यात्रिपुराख्याया बीजानि क्रमतः सुत ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9024839396669215,
+        "minimumContentConfidenceScore": 0.7343925170265437,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 396,
+      "topLeftY": 306,
+      "bottomRightX": 701,
+      "bottomRightY": 374,
+      "content": "Om, of this Tripurā-kavaca, Dakṣiṇa is the seer, Citra is the metre, and the deity is Tripurabhairavī; this is applicable in achieving dharma, artha, kāma and mokṣa. 32-33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9871726701322602,
+        "minimumContentConfidenceScore": 0.7963586122945934,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 374,
+      "bottomRightX": 646,
+      "bottomRightY": 401,
+      "content": "नामतो वाग्भवादीनि कीर्तितानि मया पुरा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9813783622522463,
+        "minimumContentConfidenceScore": 0.9546585517979783,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 401,
+      "bottomRightX": 673,
+      "bottomRightY": 426,
+      "content": "तथा त्रिपुरभैरव्या बीजानामपि नामतः ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9897577739503184,
+        "minimumContentConfidenceScore": 0.9539406889185469,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 426,
+      "bottomRightX": 673,
+      "bottomRightY": 453,
+      "content": "वाग्भवः कामराजश्च तथा त्रैलोक्यमोहनः ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9864390296559954,
+        "minimumContentConfidenceScore": 0.9676788339024546,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 396,
+      "topLeftY": 454,
+      "bottomRightX": 701,
+      "bottomRightY": 544,
+      "content": "O my sons! the names of bijaś of Ādyā Tripurā, Vāgbhava and others, as I have stated before, the same way I am telling you the names of bija of Tripurabhairavī, one by one, Vāgbhava, Kāmarāja, and Trallokyemohana. 34-35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9649229962521025,
+        "minimumContentConfidenceScore": 0.5964964972924991,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 545,
+      "bottomRightX": 646,
+      "bottomRightY": 573,
+      "content": "अवतु सकलशोर्षं वाग्भवे वाचमुग्रां",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8440177615391508,
+        "minimumContentConfidenceScore": 0.6182459564337456,
+        "blockTypeConfidenceScore": 0.9999877215940446
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 572,
+      "bottomRightX": 646,
+      "bottomRightY": 599,
+      "content": "निखिलरचितकामान् कामराजोऽवतान्ये।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7991688152035596,
+        "minimumContentConfidenceScore": 0.7028703679585331,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 599,
+      "bottomRightX": 646,
+      "bottomRightY": 626,
+      "content": "सकलकरणवर्ममीश्वरः पातु नित्यं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9264864724452541,
+        "minimumContentConfidenceScore": 0.8366581040016403,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 626,
+      "bottomRightX": 673,
+      "bottomRightY": 653,
+      "content": "तनुमतदहुतेजो वर्धयन् बुद्धिहेतुः ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.925662735235821,
+        "minimumContentConfidenceScore": 0.7790865363880819,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 396,
+      "topLeftY": 653,
+      "bottomRightX": 701,
+      "bottomRightY": 742,
+      "content": "Let Vāgbhava, first of all protect my sharp speech, Kāmarāja protect me by fulfilling all desires, itvara, the embodiment of entire energy of the body, always protect the group of karṇṇas and enhance my intelligence. 36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9786343197652564,
+        "minimumContentConfidenceScore": 0.544588621372052,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 742,
+      "bottomRightX": 646,
+      "bottomRightY": 769,
+      "content": "कुटैस्तु पञ्चभिरिदं मदितं हि यन्त्रम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9183508236560944,
+        "minimumContentConfidenceScore": 0.7319073045966702,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 769,
+      "bottomRightX": 646,
+      "bottomRightY": 793,
+      "content": "मन्त्रं ततोऽनु सततं मम तेज उग्धम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9095197104192817,
+        "minimumContentConfidenceScore": 0.5535640387673683,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 792,
+      "bottomRightX": 646,
+      "bottomRightY": 817,
+      "content": "तेजोमयं महति नित्यपरायणस्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9860124269109999,
+        "minimumContentConfidenceScore": 0.9691593975375632,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 817,
+      "bottomRightX": 673,
+      "bottomRightY": 845,
+      "content": "तन्त्रो हृदि प्रविततां तनुतां मुबुद्धिम् ॥३७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8401646396403324,
+        "minimumContentConfidenceScore": 0.49819558591813773,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 396,
+      "topLeftY": 845,
+      "bottomRightX": 701,
+      "bottomRightY": 889,
+      "content": "The mysterious yantra has been described with these five riddles. Let mantra in the form energy always protect my",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955451005175222,
+        "minimumContentConfidenceScore": 0.936561023010589,
+        "blockTypeConfidenceScore": 0.9999684105356298
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 392,
+      "topLeftY": 902,
+      "bottomRightX": 707,
+      "bottomRightY": 928,
+      "content": "1. सकलकरणवर्म दायरः V. 2. हृदयेस्तु M. 3. महति M. 4. यणस्य M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.915719088114643,
+        "minimumContentConfidenceScore": 0.6326675253897283,
+        "blockTypeConfidenceScore": 0.9984999779420464
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 394,
+      "topLeftY": 929,
+      "bottomRightX": 444,
+      "bottomRightY": 950,
+      "content": "5. तत्वे V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7793649504259165,
+        "minimumContentConfidenceScore": 0.3387302317918768,
+        "blockTypeConfidenceScore": 0.9963647437167941
+      },
+      "type": "references"
+    }
+  ]
+}

@@ -1,0 +1,600 @@
+{
+  "index": 64,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1023,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9570973848882379,
+    "minimumPageConfidenceScore": 0.24400354408909564
+  },
+  "blocks": [
+    {
+      "topLeftX": 37,
+      "topLeftY": 68,
+      "bottomRightX": 194,
+      "bottomRightY": 90,
+      "content": "Chapter Thirty Eight",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998387920873278,
+        "minimumContentConfidenceScore": 0.9996319987988648,
+        "blockTypeConfidenceScore": 0.9981155465645667
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 681,
+      "topLeftY": 76,
+      "bottomRightX": 711,
+      "bottomRightY": 94,
+      "content": "241",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997588977517851,
+        "minimumContentConfidenceScore": 0.9997588977517851,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 175,
+      "topLeftY": 114,
+      "bottomRightX": 235,
+      "bottomRightY": 134,
+      "content": "# नरक उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9822285010347942,
+        "minimumContentConfidenceScore": 0.9735021884819082,
+        "blockTypeConfidenceScore": 0.969733064507156
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 134,
+      "bottomRightX": 323,
+      "bottomRightY": 188,
+      "content": "यद्यं वं मे पिता विष्णुमाता त्वं पृथिवी शुभे ।\nआगच्छतु जगन्नाथो ममैवाभ्युपपत्तये ॥६०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9211671166815181,
+        "minimumContentConfidenceScore": 0.6630938448839239,
+        "blockTypeConfidenceScore": 0.9981688475402755
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 184,
+      "bottomRightX": 122,
+      "bottomRightY": 205,
+      "content": "Naraka said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892049893284596,
+        "minimumContentConfidenceScore": 0.9768233201958527,
+        "blockTypeConfidenceScore": 0.745896590998886
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 206,
+      "bottomRightX": 357,
+      "bottomRightY": 276,
+      "content": "O gracious one ! if Viṣṇu be my father and you Pṛthvi my mother, as you have stated now, let Viṣṇu, the lord of the world descend on earth for my prosperity. 60",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9743976856601327,
+        "minimumContentConfidenceScore": 0.6753838083797197,
+        "blockTypeConfidenceScore": 0.9998181197118986
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 276,
+      "bottomRightX": 313,
+      "bottomRightY": 328,
+      "content": "स एव सर्वं लोकेशो यदि मां भाषतेऽप्युतः ।\nपिताहं ते त्वियं माता श्रद्धये तदहं शुभे ॥६१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9611982980339294,
+        "minimumContentConfidenceScore": 0.7681851344625854,
+        "blockTypeConfidenceScore": 0.9995993789360562
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 327,
+      "bottomRightX": 357,
+      "bottomRightY": 409,
+      "content": "O auspicious one ! should Acyuta, the lord of all the people speak himself testifying 'I am your father, this Pṛthvi is your mother' then only I shall honour your words as true. 61",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994209417471797,
+        "minimumContentConfidenceScore": 0.9946665399893692,
+        "blockTypeConfidenceScore": 0.9998196688755632
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 411,
+      "bottomRightX": 313,
+      "bottomRightY": 463,
+      "content": "त्वया मानुषरूपेण धान्याहं प्रतिपालितः ।\nतद्गुणं द्रष्टुमिच्छामि यदि ते रूपमीवृशम् ॥६२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8913779005591748,
+        "minimumContentConfidenceScore": 0.5089115478285378,
+        "blockTypeConfidenceScore": 0.9999903441405488
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 462,
+      "bottomRightX": 357,
+      "bottomRightY": 501,
+      "content": "You brought me up as a human nurse, instead of this figure of yours I would like to see that figure. 62",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998892351867085,
+        "minimumContentConfidenceScore": 0.9992901361300172,
+        "blockTypeConfidenceScore": 0.9986189629630272
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 175,
+      "topLeftY": 502,
+      "bottomRightX": 231,
+      "bottomRightY": 525,
+      "content": "# पृथिव्युधान",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.840020485491538,
+        "minimumContentConfidenceScore": 0.6806672617400317,
+        "blockTypeConfidenceScore": 0.9999206129149703
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 525,
+      "bottomRightX": 318,
+      "bottomRightY": 576,
+      "content": "अहं ते जननी तात मया ज्ञातोऽसि पुत्रक ।\nपृथिव्यहं जगद्गात्री मद्गुणं मृन्मययन्त्विदम् ॥६३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9553841724206082,
+        "minimumContentConfidenceScore": 0.726193594467769,
+        "blockTypeConfidenceScore": 0.9999618544824983
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 576,
+      "bottomRightX": 113,
+      "bottomRightY": 595,
+      "content": "Pṛthvi said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923724682030177,
+        "minimumContentConfidenceScore": 0.9772762966862324,
+        "blockTypeConfidenceScore": 0.9997189623616445
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 597,
+      "bottomRightX": 354,
+      "bottomRightY": 636,
+      "content": "O my son ! I am your mother, I gave birth to you, I am Pṛthvi, I bear this world, this is my earthen figure. 63",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992425744905523,
+        "minimumContentConfidenceScore": 0.9870711497389187,
+        "blockTypeConfidenceScore": 0.9999854566779314
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 636,
+      "bottomRightX": 327,
+      "bottomRightY": 735,
+      "content": "पिता तव महावाहो प्रभुर्नारायणोऽध्यायः ।\nअच्युतो जगतां धाता महात्मा शुकरात्मधृक् ॥६४॥\nतेनाहितस्त्वं मद्गुणं सुचिरं त्वं पुरावसः ।\nसम्प्राप्ते समये जातः पालितश्चेह भूभूता ॥६५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.943257064077009,
+        "minimumContentConfidenceScore": 0.7105368342256807,
+        "blockTypeConfidenceScore": 0.9998065607486072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 736,
+      "bottomRightX": 354,
+      "bottomRightY": 842,
+      "content": "O my son of great prowess ! indeclinable Nārāyaṇa, the great preserver of the world is your father. Acyuta, in his boar incarnation caused me to conceive you, and you remained in my womb for a long long time. In course of time you were born and you had been brought up by the king. 64-65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986332543543999,
+        "minimumContentConfidenceScore": 0.9772614180480352,
+        "blockTypeConfidenceScore": 0.9998719856102921
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 843,
+      "bottomRightX": 241,
+      "bottomRightY": 864,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9926896169415186,
+        "minimumContentConfidenceScore": 0.9787337175487875,
+        "blockTypeConfidenceScore": 0.9992356187125734
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 865,
+      "bottomRightX": 320,
+      "bottomRightY": 917,
+      "content": "इति तस्य वचः श्रुत्वा हर्षशोकाकुलस्तदा ।\nनरकः पृथिवीं देवीमिदमाह धनुर्धरः ॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9721593637948458,
+        "minimumContentConfidenceScore": 0.8754009765558585,
+        "blockTypeConfidenceScore": 0.9999620928847355
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 918,
+      "bottomRightX": 145,
+      "bottomRightY": 938,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.979682218629066,
+        "minimumContentConfidenceScore": 0.9392275926140555,
+        "blockTypeConfidenceScore": 0.9999827150970912
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 940,
+      "bottomRightX": 354,
+      "bottomRightY": 962,
+      "content": "Naraka, the weilder of bow, having heard her speech",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892197467790973,
+        "minimumContentConfidenceScore": 0.9057347430091583,
+        "blockTypeConfidenceScore": 0.9999670993193821
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 118,
+      "bottomRightX": 717,
+      "bottomRightY": 161,
+      "content": "became afflicted with grief and joy and spoke thus to the goddess Pṛthvi. 66",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994712571403154,
+        "minimumContentConfidenceScore": 0.9954932650009702,
+        "blockTypeConfidenceScore": 0.9988573747398548
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 529,
+      "topLeftY": 163,
+      "bottomRightX": 590,
+      "bottomRightY": 183,
+      "content": "# नरक उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983563472886638,
+        "minimumContentConfidenceScore": 0.9958309427746778,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 186,
+      "bottomRightX": 658,
+      "bottomRightY": 211,
+      "content": "न माता विदिता पूर्वं माताहंकिति भाससे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9550623706809874,
+        "minimumContentConfidenceScore": 0.7859849866784607,
+        "blockTypeConfidenceScore": 0.9996614410669465
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 213,
+      "bottomRightX": 685,
+      "bottomRightY": 238,
+      "content": "विष्णुः पितेति च वचो न पिता विदितो मम ॥६७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971734997970905,
+        "minimumContentConfidenceScore": 0.9914550738033595,
+        "blockTypeConfidenceScore": 0.9998009601172251
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 400,
+      "topLeftY": 238,
+      "bottomRightX": 715,
+      "bottomRightY": 328,
+      "content": "You are telling me \"you are my mother.\" But I did not know you earlier to be my mother. You are further saying \"Viṣṇu is my father\" (but till now) I did not know him as my father. 67",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979629146205858,
+        "minimumContentConfidenceScore": 0.9427675640321631,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 328,
+      "bottomRightX": 666,
+      "bottomRightY": 354,
+      "content": "जानामि पितरं चाह विदेहाधिपति नृपम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9770571448743305,
+        "minimumContentConfidenceScore": 0.9047096517910691,
+        "blockTypeConfidenceScore": 0.9993899016784379
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 354,
+      "bottomRightX": 688,
+      "bottomRightY": 379,
+      "content": "तस्य भाष्यां सुमत्याख्यामहं जानाति मातरम् ॥६८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9126200068383842,
+        "minimumContentConfidenceScore": 0.4928884276769383,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 379,
+      "bottomRightX": 708,
+      "bottomRightY": 421,
+      "content": "I know that the king of Videha is my father, and his wife Sumati my mother. 68",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973650424987854,
+        "minimumContentConfidenceScore": 0.9670457363371152,
+        "blockTypeConfidenceScore": 0.9999616160839557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 421,
+      "bottomRightX": 641,
+      "bottomRightY": 447,
+      "content": "भ्रातरस्तत्सुता सर्वे सीता मे भगिनी शुभा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.926801659371504,
+        "minimumContentConfidenceScore": 0.560970726917199,
+        "blockTypeConfidenceScore": 0.9999655497017356
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 447,
+      "bottomRightX": 676,
+      "bottomRightY": 473,
+      "content": "सुमतिर्मम मातेति लोको जानाति सन्तमम् ॥६९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9863294929330291,
+        "minimumContentConfidenceScore": 0.9535341494437005,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 394,
+      "topLeftY": 473,
+      "bottomRightX": 707,
+      "bottomRightY": 517,
+      "content": "All their sons are my brothers, Sītā is my sister and Sumati is my mother; the world knows all these. 69",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989464208416103,
+        "minimumContentConfidenceScore": 0.8720650389357891,
+        "blockTypeConfidenceScore": 0.9999797348316635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 517,
+      "bottomRightX": 649,
+      "bottomRightY": 543,
+      "content": "कात्यायनी च धात्री मे याधूनेव कृता त्वया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9522825234280048,
+        "minimumContentConfidenceScore": 0.788854101702264,
+        "blockTypeConfidenceScore": 0.9997874950036895
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 543,
+      "bottomRightX": 652,
+      "bottomRightY": 568,
+      "content": "एतत् सर्वं त्वया मिथ्या शशितं मम साम्प्रतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9435987652360077,
+        "minimumContentConfidenceScore": 0.7179863662947432,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 568,
+      "bottomRightX": 675,
+      "bottomRightY": 593,
+      "content": "यथा तत्त्वाहं तनयः सत्यमाख्याहि तन्मम ॥७०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9358961893705798,
+        "minimumContentConfidenceScore": 0.7411325791194322,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 393,
+      "topLeftY": 593,
+      "bottomRightX": 705,
+      "bottomRightY": 648,
+      "content": "Kātyāyani is my nurse, whom you have imitated just now. All these are totally false what you had spoken to me. How am I your son ? Tell me in truth. 70",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9879508096235802,
+        "minimumContentConfidenceScore": 0.8032531960827071,
+        "blockTypeConfidenceScore": 0.9997854693149376
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 506,
+      "topLeftY": 650,
+      "bottomRightX": 590,
+      "bottomRightY": 671,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998246215430244,
+        "minimumContentConfidenceScore": 0.9996130825952354,
+        "blockTypeConfidenceScore": 0.9999877215940446
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 674,
+      "bottomRightX": 626,
+      "bottomRightY": 699,
+      "content": "पुत्रस्य वचनं चेति श्रुत्वा सर्वसहा तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9858749265585348,
+        "minimumContentConfidenceScore": 0.9380706052243887,
+        "blockTypeConfidenceScore": 0.9999691257472011
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 699,
+      "bottomRightX": 654,
+      "bottomRightY": 724,
+      "content": "सर्वं तत् पूर्ववृत्तान्तं तनयाय न्यवेदयत् ॥७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9873650199768259,
+        "minimumContentConfidenceScore": 0.9599544488393574,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 724,
+      "bottomRightX": 488,
+      "bottomRightY": 744,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997927635419456,
+        "minimumContentConfidenceScore": 0.9994434951267881,
+        "blockTypeConfidenceScore": 0.9999938011554831
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 391,
+      "topLeftY": 747,
+      "bottomRightX": 703,
+      "bottomRightY": 790,
+      "content": "Sarvaṃsahā (Pṛthvi) having heard the words of her son narrated to him all the incidents of the past. 71",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916924308517349,
+        "minimumContentConfidenceScore": 0.8452027776427626,
+        "blockTypeConfidenceScore": 0.9999572056975242
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 790,
+      "bottomRightX": 644,
+      "bottomRightY": 816,
+      "content": "यथा मलिन्या सम्भोगो वराहस्याभवत् पुरा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9895044151952056,
+        "minimumContentConfidenceScore": 0.9716798964971416,
+        "blockTypeConfidenceScore": 0.9999798540367254
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 816,
+      "bottomRightX": 671,
+      "bottomRightY": 842,
+      "content": "यथा गर्भ धृतो देवयेन या कारणेन सः ॥७२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9456248139427262,
+        "minimumContentConfidenceScore": 0.6775461976448619,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 842,
+      "bottomRightX": 622,
+      "bottomRightY": 865,
+      "content": "यथा च गर्भदुःखार्तां माधवं शरणं गता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9574596333497997,
+        "minimumContentConfidenceScore": 0.8038884336967871,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 865,
+      "bottomRightX": 648,
+      "bottomRightY": 891,
+      "content": "यथा तेन प्रदत्तश्च समयो जनकं प्रति ॥७३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901867309784903,
+        "minimumContentConfidenceScore": 0.9640645369676746,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 387,
+      "topLeftY": 891,
+      "bottomRightX": 701,
+      "bottomRightY": 960,
+      "content": "How in the remote past Varāha had sexual intercourse with her while she had gone through the period of her menstruation, how and why the gods prevented his birth, how she",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992492975621324,
+        "minimumContentConfidenceScore": 0.9836508753212,
+        "blockTypeConfidenceScore": 0.9999619736836097
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "index": 55,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 786
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9533436454499482,
+    "minimumPageConfidenceScore": 0.17105641711142822
+  },
+  "blocks": [
+    {
+      "topLeftX": 78,
+      "topLeftY": 29,
+      "bottomRightX": 185,
+      "bottomRightY": 52,
+      "content": "Chapter Eight",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999932832858416,
+        "minimumContentConfidenceScore": 0.9998800898331569,
+        "blockTypeConfidenceScore": 0.9972662314023747
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 727,
+      "topLeftY": 51,
+      "bottomRightX": 749,
+      "bottomRightY": 69,
+      "content": "41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998473162135255,
+        "minimumContentConfidenceScore": 0.9998473162135255,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 73,
+      "bottomRightX": 368,
+      "bottomRightY": 135,
+      "content": "इति नारदवायेन नोदिता दक्षपुत्रकाः ।\nअद्यापि न निर्तन्ते भ्रमन्तः पृथिवीमिमाम् ॥ ४२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8905873889697972,
+        "minimumContentConfidenceScore": 0.5994389351423248,
+        "blockTypeConfidenceScore": 0.996433743091837
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 134,
+      "bottomRightX": 404,
+      "bottomRightY": 205,
+      "content": "Thus inspired the words of Nārada the sons of the Dakṣa kept trottin the world and even today they have not returned from the journey. 42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9674080363122435,
+        "minimumContentConfidenceScore": 0.6657466367964102,
+        "blockTypeConfidenceScore": 0.9982529459960637
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 123,
+      "topLeftY": 206,
+      "bottomRightX": 359,
+      "bottomRightY": 265,
+      "content": "ततः समुत्पादयितुं प्रजाः मैथुनसम्भवाः ।\nउपयेमे वीरणस्य तनयां दक्ष ईप्सिताम् ॥ ४३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9758119860353439,
+        "minimumContentConfidenceScore": 0.8180237851537444,
+        "blockTypeConfidenceScore": 0.9997625914681413
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 261,
+      "bottomRightX": 400,
+      "bottomRightY": 329,
+      "content": "Then Dakṣa being desirous of producing sons born out of sexual intercourse married the daughter of Vṛtraṇa, whom he desired. 43",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.977307467155645,
+        "minimumContentConfidenceScore": 0.5425361275306282,
+        "blockTypeConfidenceScore": 0.9999552985160037
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 328,
+      "bottomRightX": 359,
+      "bottomRightY": 470,
+      "content": "वीरिणी नाम तस्यास्तु असक्नीत्यपि सत्तमाः ।\nतस्यां प्रथमसंकल्पो यदा भूतः प्रजापते ॥ ४४ ॥\nसद्योजाता महामाया तदा तस्यां द्विजोत्तमाः ।\nतस्यां तु जातमात्रायां सुप्रीतोऽभूत् प्रजापतिः ।\nसेवेपेति तदा मेने तां दृष्ट्वा तेजसोज्ज्वलाम् ॥ ४५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9640073658132007,
+        "minimumContentConfidenceScore": 0.5979256270290254,
+        "blockTypeConfidenceScore": 0.9997588977517851
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 466,
+      "bottomRightX": 394,
+      "bottomRightY": 611,
+      "content": "O superior ones! her name is Vīriṇī and called Asaknī also, when for the first time Dakṣa, the lord of the people, had the resolute desire that children should be born to her, then immediately Mahāmāyā was born to her. As soon as she was born Dakṣa became very pleased; having observed her shining in splendour, he was sure; 'she was she' (Mahāmāyā). 44-45",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9915680190743884,
+        "minimumContentConfidenceScore": 0.6193337403241673,
+        "blockTypeConfidenceScore": 0.9991808692448778
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 606,
+      "bottomRightX": 379,
+      "bottomRightY": 661,
+      "content": "बभूव पुष्पवृष्टिश्च मेघाच्च ववृषुर्वलम् ।\nदिशः शान्तास्तदा तस्यां जातायाञ्च समुद्गताः ॥ ४६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9237698431180422,
+        "minimumContentConfidenceScore": 0.6220157390030636,
+        "blockTypeConfidenceScore": 0.9997971469430569
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 659,
+      "bottomRightX": 388,
+      "bottomRightY": 708,
+      "content": "She having been born there was showering of flowers, the clouds started raining, and all the directions assumed calmness.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994837134338845,
+        "minimumContentConfidenceScore": 0.9952593242516512,
+        "blockTypeConfidenceScore": 0.9998278914121209
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 707,
+      "bottomRightX": 320,
+      "bottomRightY": 736,
+      "content": "अवादयन्तस्त्रिदशाः शुभवाच्च वियद्गताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8416183283267644,
+        "minimumContentConfidenceScore": 0.6531006481506386,
+        "blockTypeConfidenceScore": 0.9998929615131897
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 736,
+      "bottomRightX": 371,
+      "bottomRightY": 765,
+      "content": "जज्ज्वलुश्चाग्नयः शान्तास्तस्यां सत्यां नरोत्तमाः ॥ ४७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9529793335442335,
+        "minimumContentConfidenceScore": 0.6846411757320282,
+        "blockTypeConfidenceScore": 0.9999855758836753
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 763,
+      "bottomRightX": 386,
+      "bottomRightY": 832,
+      "content": "The moment she was born the gods in the heaven played the auspicious orchestra and (on the earth) the dead fire was rekindled.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993489281668897,
+        "minimumContentConfidenceScore": 0.9920560439629941,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 832,
+      "bottomRightX": 367,
+      "bottomRightY": 888,
+      "content": "वीरिण्या लक्षितो दक्षस्तां दृष्ट्वा जगदीश्वरीम् ।\nविष्णुमायां महामायां तोषयामास भक्तितः ॥ ४८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9586769068211353,
+        "minimumContentConfidenceScore": 0.75361950838831,
+        "blockTypeConfidenceScore": 0.9999656689032875
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 902,
+      "bottomRightX": 140,
+      "bottomRightY": 924,
+      "content": "1. वीरणी V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9514658487287426,
+        "minimumContentConfidenceScore": 0.9019002757699881,
+        "blockTypeConfidenceScore": 0.8032269205558806
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 929,
+      "bottomRightX": 140,
+      "bottomRightY": 952,
+      "content": "2. वीरणी V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.897552741436126,
+        "minimumContentConfidenceScore": 0.6948717040047824,
+        "blockTypeConfidenceScore": 0.9999342008052653
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 86,
+      "bottomRightX": 747,
+      "bottomRightY": 152,
+      "content": "Dakṣa having observed her to be Viṣṇumāyā, Mahāmāyā propitiated her with devotion, while Vīriṇī was looking on (or, without being noticed by Vīriṇī).$^{1}$ 48",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9953240770140064,
+        "minimumContentConfidenceScore": 0.9429121323059917,
+        "blockTypeConfidenceScore": 0.9992045536076135
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 559,
+      "topLeftY": 152,
+      "bottomRightX": 620,
+      "bottomRightY": 174,
+      "content": "# दक्ष उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9096261243307348,
+        "minimumContentConfidenceScore": 0.7549132349003203,
+        "blockTypeConfidenceScore": 0.8647356742483674
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 173,
+      "bottomRightX": 683,
+      "bottomRightY": 201,
+      "content": "शिवा शान्ता महामाया योगनिद्रा जगन्मयी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910163400093804,
+        "minimumContentConfidenceScore": 0.9708571465480687,
+        "blockTypeConfidenceScore": 0.9965053565047451
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 198,
+      "bottomRightX": 731,
+      "bottomRightY": 228,
+      "content": "या प्रोच्यते विष्णुमाया तां नमामि सनातनीम् ॥ ४९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9299840181393182,
+        "minimumContentConfidenceScore": 0.745375227201515,
+        "blockTypeConfidenceScore": 0.9996401175039297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 224,
+      "bottomRightX": 499,
+      "bottomRightY": 244,
+      "content": "Dakṣa said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9779871300665802,
+        "minimumContentConfidenceScore": 0.9395785483298899,
+        "blockTypeConfidenceScore": 0.5926896326439098
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 245,
+      "bottomRightX": 751,
+      "bottomRightY": 296,
+      "content": "I do salute that eternal Viṣṇumāyā, who is called Śivā, Śāntā, Mahāmāyā and Yoganidrā, who is omnipresent 49",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9885533236136573,
+        "minimumContentConfidenceScore": 0.8708474315131616,
+        "blockTypeConfidenceScore": 0.9995877059161213
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 293,
+      "bottomRightX": 678,
+      "bottomRightY": 322,
+      "content": "यया धाता जगत्सृष्टो नियुक्तस्तां पुराकरोत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9661538343634488,
+        "minimumContentConfidenceScore": 0.9344073425957669,
+        "blockTypeConfidenceScore": 0.9994874244809898
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 319,
+      "bottomRightX": 714,
+      "bottomRightY": 349,
+      "content": "स्थितिञ्च विष्णुरकरोदयन्नियोगाज्जगत्पतिः ॥ ५० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776568981523092,
+        "minimumContentConfidenceScore": 0.8951150040963792,
+        "blockTypeConfidenceScore": 0.9999284795451163
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 345,
+      "bottomRightX": 672,
+      "bottomRightY": 374,
+      "content": "शम्भुरन्तं ततो देवीं त्वां नमामि महीयसीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9913317393133294,
+        "minimumContentConfidenceScore": 0.9622836817397652,
+        "blockTypeConfidenceScore": 0.999974847472739
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 371,
+      "bottomRightX": 672,
+      "bottomRightY": 401,
+      "content": "विकाररहितां शुद्धामप्रमेयां प्रभावतीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930434294251808,
+        "minimumContentConfidenceScore": 0.9828257947508613,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 399,
+      "bottomRightX": 706,
+      "bottomRightY": 428,
+      "content": "प्रमाणमानमेयाख्यां प्रणमामि सुखात्मिकाम् ॥ ५१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9693006661940187,
+        "minimumContentConfidenceScore": 0.9093331087448769,
+        "blockTypeConfidenceScore": 0.9999699601613475
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 424,
+      "bottomRightX": 741,
+      "bottomRightY": 604,
+      "content": "In the days of yore at the beginning of the creation, being entrusted by whom Brahmā created the world, Viṣṇu protects it and under whose direction Śiva brings it to an end of I do salute that great Goddess. I pay my obeisance to that Goddess, who is not subjected to change, is pure and beyond cognition, who herself is the cognition (*pramā*), the means of knowledge (*pramāṇa*), the object of cognition (*prameya*) and possessor of cognition (*pramāvatī*), who is the embodiment of happiness.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983726550819159,
+        "minimumContentConfidenceScore": 0.95547264135766,
+        "blockTypeConfidenceScore": 0.9995069552004041
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 709,
+      "topLeftY": 607,
+      "bottomRightX": 740,
+      "bottomRightY": 625,
+      "content": "50-51",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999492914547463,
+        "minimumContentConfidenceScore": 0.9999492914547463,
+        "blockTypeConfidenceScore": 0.9285031068336896
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 623,
+      "bottomRightX": 680,
+      "bottomRightY": 653,
+      "content": "यस्त्वां विचिन्तयेद् वां विद्याविद्यात्मिकां पराम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8578665377647535,
+        "minimumContentConfidenceScore": 0.5364250284147605,
+        "blockTypeConfidenceScore": 0.9982820511191565
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 651,
+      "bottomRightX": 717,
+      "bottomRightY": 680,
+      "content": "तस्य भोय्यञ्च मुक्तिश्च सदा करतले स्थिता ॥ ५२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9640338856328162,
+        "minimumContentConfidenceScore": 0.7556434849839324,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 678,
+      "bottomRightX": 738,
+      "bottomRightY": 747,
+      "content": "He, who meditates upon thee as the Goddess in the form of knowledge and absence of knowledge and highest one, both enjoyment and salvation are at his command. 52",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995076030472666,
+        "minimumContentConfidenceScore": 0.9932010678370911,
+        "blockTypeConfidenceScore": 0.9999107202150285
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 746,
+      "bottomRightX": 678,
+      "bottomRightY": 776,
+      "content": "यस्त्वां प्रत्यक्षतो देवीं सकृत् पश्यति पावनीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9804025232047605,
+        "minimumContentConfidenceScore": 0.9038705921701893,
+        "blockTypeConfidenceScore": 0.9999822381318528
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 774,
+      "bottomRightX": 707,
+      "bottomRightY": 802,
+      "content": "तस्यावश्यं भवेन्मुक्तिविद्याविद्याप्रकाशिकाम् ॥ ५३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9869135450637548,
+        "minimumContentConfidenceScore": 0.9676410516195599,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 800,
+      "bottomRightX": 738,
+      "bottomRightY": 869,
+      "content": "Who even for once, has perceived thee, who causes the manifestation of knowledge and absence of knowledge and purification, he attains emancipation. 53",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998042874941223,
+        "minimumContentConfidenceScore": 0.9977659019502946,
+        "blockTypeConfidenceScore": 0.9999487426325072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 876,
+      "bottomRightX": 715,
+      "bottomRightY": 903,
+      "content": "1. 'Vīriṇyālakṣitaḥ' is construed as 'Vīriṇyā alakṣitaḥ' also.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9839157310768143,
+        "minimumContentConfidenceScore": 0.921164522334036,
+        "blockTypeConfidenceScore": 0.9849692701070639
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 900,
+      "bottomRightX": 493,
+      "bottomRightY": 922,
+      "content": "2. विष्णुनैव M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.927447817174957,
+        "minimumContentConfidenceScore": 0.7875802477892087,
+        "blockTypeConfidenceScore": 0.9999566097022262
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 926,
+      "bottomRightX": 537,
+      "bottomRightY": 949,
+      "content": "3. ब्रह्मविद्याऽकाशिका V.B.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9571648623639613,
+        "minimumContentConfidenceScore": 0.8755069280650574,
+        "blockTypeConfidenceScore": 0.9999094091471806
+      },
+      "type": "references"
+    }
+  ]
+}

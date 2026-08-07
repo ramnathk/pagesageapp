@@ -1,0 +1,548 @@
+{
+  "index": 47,
+  "dimensions": {
+    "dpi": 129,
+    "height": 1024,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9683589636463339,
+    "minimumPageConfidenceScore": 0.176816843886575
+  },
+  "blocks": [
+    {
+      "topLeftX": 42,
+      "topLeftY": 36,
+      "bottomRightX": 195,
+      "bottomRightY": 59,
+      "content": "Chapter Fifty Seven",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999835229423658,
+        "minimumContentConfidenceScore": 0.9999750858798929,
+        "blockTypeConfidenceScore": 0.9969032815768195
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 692,
+      "topLeftY": 47,
+      "bottomRightX": 721,
+      "bottomRightY": 65,
+      "content": "411",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994855191008564,
+        "minimumContentConfidenceScore": 0.9994855191008564,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 83,
+      "bottomRightX": 367,
+      "bottomRightY": 156,
+      "content": "There is the mass of water upon this, and upon this the\nBrahmāṇḍa (universe) is situated. There is the mass of water\ninside the Brahmāṇḍa, and the tortoise is on it. 121",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9794648311552807,
+        "minimumContentConfidenceScore": 0.4385534741701096,
+        "blockTypeConfidenceScore": 0.99990261549654
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 156,
+      "bottomRightX": 312,
+      "bottomRightY": 182,
+      "content": "कूर्मोपरि तथानन्तः पृथ्वी तस्योपरि स्थिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9027702457625822,
+        "minimumContentConfidenceScore": 0.7490313994363735,
+        "blockTypeConfidenceScore": 0.998942422003825
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 182,
+      "bottomRightX": 352,
+      "bottomRightY": 210,
+      "content": "अनन्तगात्रसंयुक्तं नालं पातालगोचरम् ॥१२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9883180440696747,
+        "minimumContentConfidenceScore": 0.9761329612286429,
+        "blockTypeConfidenceScore": 0.9999710329823779
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 208,
+      "bottomRightX": 367,
+      "bottomRightY": 276,
+      "content": "Ananta, (the mythical serpent) is on the tortoise, and\nthe earth lies on its back. A lotus stalk connecting the body\nof Ananta reaches the nether world. 122",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995735719513276,
+        "minimumContentConfidenceScore": 0.9923971422797421,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 277,
+      "bottomRightX": 312,
+      "bottomRightY": 304,
+      "content": "पृथ्वीमध्ये स्थितं पद्मं दिक्पत्रं गिरिकेशरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.922481081726092,
+        "minimumContentConfidenceScore": 0.57460359294715,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 304,
+      "bottomRightX": 365,
+      "bottomRightY": 332,
+      "content": "तस्याष्टदिक्षु दिक्पालाः स्वर्गो मध्ये व्यवस्थितः ॥१२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988037523123149,
+        "minimumContentConfidenceScore": 0.98154254057635,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 332,
+      "bottomRightX": 367,
+      "bottomRightY": 421,
+      "content": "A lotus flower exists in the middle of the earth, its petals\nare the quarters of the sky and its filaments are the mountains.\nEight guardians of the quarters are in the eight quarters, and\nheaven is situated in its middle. 123",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999548833680726,
+        "minimumContentConfidenceScore": 0.9992994237405964,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 423,
+      "bottomRightX": 312,
+      "bottomRightY": 450,
+      "content": "कर्णिकायां ब्रह्मलोको महर्लोकादयो ह्यधः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9387342447257329,
+        "minimumContentConfidenceScore": 0.8588744232524438,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 450,
+      "bottomRightX": 352,
+      "bottomRightY": 478,
+      "content": "स्वर्गं ज्योतिंपि देवाश्च चतुर्वेदास्तदन्तरे ॥१२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9091317775108646,
+        "minimumContentConfidenceScore": 0.733555985325147,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 478,
+      "bottomRightX": 367,
+      "bottomRightY": 565,
+      "content": "In the percarp (of the lotus) there is the brahmaloka (the\nabode of Brahmā) and below it lies the maharloka etc. In\nthe heaven there are stars and gods, and the Vedas are in\nbetween them. 124",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993100395750864,
+        "minimumContentConfidenceScore": 0.9900262320132885,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 568,
+      "bottomRightX": 312,
+      "bottomRightY": 597,
+      "content": "सत्त्वं रजस्तम इति गुणाः प्रकृतिसम्भवाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9748482957594861,
+        "minimumContentConfidenceScore": 0.8910198420142963,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 597,
+      "bottomRightX": 352,
+      "bottomRightY": 621,
+      "content": "सदा स्थिताः पद्ममध्ये परं तत्त्वं तथैव च ॥१२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9672813807783377,
+        "minimumContentConfidenceScore": 0.8223519850785554,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 622,
+      "bottomRightX": 301,
+      "bottomRightY": 649,
+      "content": "आत्मतत्त्वं तत्र संस्थमूर्ध्वच्छदनमूर्ध्वतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912138732699697,
+        "minimumContentConfidenceScore": 0.9671760713278501,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 649,
+      "bottomRightX": 353,
+      "bottomRightY": 674,
+      "content": "अधोघ्वच्छदनं तत्र केशरात्रं स्थितं पुनः ॥१२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9221089187589474,
+        "minimumContentConfidenceScore": 0.7435458199402457,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 674,
+      "bottomRightX": 314,
+      "bottomRightY": 701,
+      "content": "सूर्यग्निचन्द्रमश्वता मण्डलानि क्रमात् ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8987695076334848,
+        "minimumContentConfidenceScore": 0.726041527873348,
+        "blockTypeConfidenceScore": 0.9999849798550975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 701,
+      "bottomRightX": 377,
+      "bottomRightY": 907,
+      "content": "Sattva, Rajas, and Tamas these three guṇas (quality) are\nproduced from Prakṛti (Primordial force), and these are\nalways in the middle of the lotus; the paramtattva (the realisa-\ntion of the Supreme Being) so also the ātma-tattva (the self-\nrealisation) are also there. The upper petals of the lotus are\non the top of the Brahmāṇḍa and the lower ones at its bottom.\nAgain at the tip of the filaments are the maṇḍalas of the sun,\nthe fire, the moon, the maruṣ (winds) and these four exist in\nthis serial order. 125-127a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972606676973395,
+        "minimumContentConfidenceScore": 0.9267242679133953,
+        "blockTypeConfidenceScore": 0.9999048800367747
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 938,
+      "bottomRightX": 178,
+      "bottomRightY": 960,
+      "content": "1. याम्बग्निचन्द्रमश्वता M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9074952777633473,
+        "minimumContentConfidenceScore": 0.769235054003003,
+        "blockTypeConfidenceScore": 0.8840856753853168
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 92,
+      "bottomRightX": 702,
+      "bottomRightY": 119,
+      "content": "शावासनं योगपीठे सुखासनमतः परे ॥१२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9880202457086197,
+        "minimumContentConfidenceScore": 0.9576157963960711,
+        "blockTypeConfidenceScore": 0.9996299921070684
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 119,
+      "bottomRightX": 661,
+      "bottomRightY": 142,
+      "content": "आराध्यात्मसम्स्माच्च ततश्च विमलासनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8749511672661772,
+        "minimumContentConfidenceScore": 0.5222495667718404,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 142,
+      "bottomRightX": 704,
+      "bottomRightY": 168,
+      "content": "मध्ये विचिन्तयेत् सर्वं जगद्वं सचराचरम् ॥१२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8849163696840036,
+        "minimumContentConfidenceScore": 0.5143757783365694,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 168,
+      "bottomRightX": 662,
+      "bottomRightY": 194,
+      "content": "ब्रह्मविष्णुशिवांश्चैव भागत्रयविनिश्चितान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9564284125837145,
+        "minimumContentConfidenceScore": 0.9147753107389408,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 194,
+      "bottomRightX": 705,
+      "bottomRightY": 218,
+      "content": "आत्मानं चिन्तयेत् तत्र पूजने समुपस्थितम् ॥१२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970769361972671,
+        "minimumContentConfidenceScore": 0.9918056447276806,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 218,
+      "bottomRightX": 723,
+      "bottomRightY": 351,
+      "content": "Moreover one should meditate upon śavāsana and\nsukhāsana, and then upon vimalāsana. Thereafter one should\nmeditate upon, in the middle of Yogapīṭha, the entire world\nwith its animate and inanimate beings. One should mediate\nupon Brahmā, Viṣṇu and Śiva, divided into three parts, an on\none's ownself when one is engaged in worshipping gods.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942046551779828,
+        "minimumContentConfidenceScore": 0.8936742677427753,
+        "blockTypeConfidenceScore": 0.9998122806128164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 676,
+      "topLeftY": 349,
+      "bottomRightX": 722,
+      "bottomRightY": 366,
+      "content": "127b-129",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999020645893705,
+        "minimumContentConfidenceScore": 0.9999020645893705,
+        "blockTypeConfidenceScore": 0.6118887109697635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 369,
+      "bottomRightX": 661,
+      "bottomRightY": 397,
+      "content": "मण्डलं योगपीठं तु पद्मं पद्मं तु चिन्तयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9938195042789537,
+        "minimumContentConfidenceScore": 0.968352047123838,
+        "blockTypeConfidenceScore": 0.9999580400908106
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 397,
+      "bottomRightX": 706,
+      "bottomRightY": 421,
+      "content": "शावादीन्यासनानीहं चत्वार्यपि विचिन्तयेत् ॥१३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9502515351161942,
+        "minimumContentConfidenceScore": 0.8425141714280641,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 422,
+      "bottomRightX": 725,
+      "bottomRightY": 486,
+      "content": "One should meditate upon the maṇḍala as being the\nYogapīṭha, the lotus as being the lotus, also the four āsanas i.e.\nśavāsana and others as being existed there. 130",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994615070189647,
+        "minimumContentConfidenceScore": 0.9923196543587566,
+        "blockTypeConfidenceScore": 0.9999865295319578
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 487,
+      "bottomRightX": 658,
+      "bottomRightY": 514,
+      "content": "योगपीठं पृथध्यात्वा मण्डलेन सहेकताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9247662418333394,
+        "minimumContentConfidenceScore": 0.6935939064908888,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 514,
+      "bottomRightX": 711,
+      "bottomRightY": 540,
+      "content": "पुनर्ध्यात्वा ततः पश्चात् पूजयेदासनं ततः ॥१३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9546641218143002,
+        "minimumContentConfidenceScore": 0.808119521109636,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 540,
+      "bottomRightX": 727,
+      "bottomRightY": 607,
+      "content": "Having meditated upon the yogapīṭha separately one\nshould again meditate upon it as being identical with the\nmaṇḍala then one should again worship one's own seat. 131",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9876145164792774,
+        "minimumContentConfidenceScore": 0.751437173726587,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 607,
+      "bottomRightX": 651,
+      "bottomRightY": 631,
+      "content": "ध्यानेन योगपीठस्य यथा यद्दीयते जलम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9782338318099826,
+        "minimumContentConfidenceScore": 0.876150798529888,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 631,
+      "bottomRightX": 711,
+      "bottomRightY": 658,
+      "content": "नैवेद्यपुष्पधूपादि तत् स्वयं चोपतिष्ठते ॥१३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9882773013406505,
+        "minimumContentConfidenceScore": 0.9743539023583213,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 658,
+      "bottomRightX": 731,
+      "bottomRightY": 726,
+      "content": "While meditating upon the Yogapīṭha whatever, such as\neatables, flowers, incense etc. are offered all these items of\ntheir own worship the Yogapīṭha. 132",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957949895079253,
+        "minimumContentConfidenceScore": 0.9238729080771402,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 726,
+      "bottomRightX": 658,
+      "bottomRightY": 751,
+      "content": "सर्वं देवाः सगन्धर्वाः सचराचरगुह्यकाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9640708445895243,
+        "minimumContentConfidenceScore": 0.9101113818631713,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 751,
+      "bottomRightX": 716,
+      "bottomRightY": 777,
+      "content": "चिन्तताः पूजिताश्च स्युर्योगपीठस्य पूजने ॥१३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.972846218002341,
+        "minimumContentConfidenceScore": 0.8876098599748683,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 777,
+      "bottomRightX": 735,
+      "bottomRightY": 845,
+      "content": "In worshipping the Yogapīṭha all gods together with\ngandharvas, the animated and inanimated beings and guhyakas,\nin fact, are being meditated upon and worshipped. 133",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978457660290107,
+        "minimumContentConfidenceScore": 0.9769984617923692,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 845,
+      "bottomRightX": 676,
+      "bottomRightY": 871,
+      "content": "अभीष्टदेवतापूजां विना यस्य विचिन्तनात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950670572125805,
+        "minimumContentConfidenceScore": 0.978935859203776,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 871,
+      "bottomRightX": 718,
+      "bottomRightY": 899,
+      "content": "लभते वै चतुर्वर्गं तुष्टिः पुष्टिश्च जायते ॥१३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9841010993781881,
+        "minimumContentConfidenceScore": 0.9517460149118667,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 912,
+      "bottomRightX": 494,
+      "bottomRightY": 937,
+      "content": "1. पुनर्ध्यात्वा M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979069428054207,
+        "minimumContentConfidenceScore": 0.994091365917827,
+        "blockTypeConfidenceScore": 0.9984716919829486
+      },
+      "type": "references"
+    }
+  ]
+}

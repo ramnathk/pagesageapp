@@ -1,0 +1,470 @@
+{
+  "index": 45,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9554226032507036,
+    "minimumPageConfidenceScore": 0.2461303872138189
+  },
+  "blocks": [
+    {
+      "topLeftX": 58,
+      "topLeftY": 39,
+      "bottomRightX": 92,
+      "bottomRightY": 59,
+      "content": "500",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974258811867223,
+        "minimumContentConfidenceScore": 0.9974258811867223,
+        "blockTypeConfidenceScore": 0.999999724901756
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 645,
+      "topLeftY": 41,
+      "bottomRightX": 741,
+      "bottomRightY": 69,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961192851455409,
+        "minimumContentConfidenceScore": 0.9961192851455409,
+        "blockTypeConfidenceScore": 0.9999434998518247
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 88,
+      "bottomRightX": 393,
+      "bottomRightY": 137,
+      "content": "exhibiting *mudrās* in *iṣṭa* (performance of sacred rites) and *pūrta* (pious work such as digging a well etc.) 1:0b-112",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9836605340273262,
+        "minimumContentConfidenceScore": 0.8476679839769539,
+        "blockTypeConfidenceScore": 0.9980163660639425
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 138,
+      "bottomRightX": 320,
+      "bottomRightY": 164,
+      "content": "यज्ञकृत्येषु चेच्छन्तो हस्तो मुद्रासु च क्षमः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8439850155289248,
+        "minimumContentConfidenceScore": 0.5886195113044168,
+        "blockTypeConfidenceScore": 0.996757919734475
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 165,
+      "bottomRightX": 358,
+      "bottomRightY": 192,
+      "content": "तदा मुद्रा विधायैव तत्तत् कृत्यं समाचरेत् ॥११३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9106087286273364,
+        "minimumContentConfidenceScore": 0.7726610450696751,
+        "blockTypeConfidenceScore": 0.9998093015118814
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 192,
+      "bottomRightX": 396,
+      "bottomRightY": 279,
+      "content": "Should an adept is capable of exhibiting *mudrās* by keeping two hands free while engaged in performance sacrifice, in such cases he should begin with the sacrifice by exhibiting *mudrās* first. 113",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981086070761576,
+        "minimumContentConfidenceScore": 0.958485874935682,
+        "blockTypeConfidenceScore": 0.9998722239692784
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 279,
+      "bottomRightX": 323,
+      "bottomRightY": 305,
+      "content": "मुद्राविमुक्तहस्तं तु क्रियते कर्म दैविकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9302382148654412,
+        "minimumContentConfidenceScore": 0.8341176127716502,
+        "blockTypeConfidenceScore": 0.9999249037905161
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 305,
+      "bottomRightX": 384,
+      "bottomRightY": 332,
+      "content": "कृत्वा तन्निष्फलं यस्मात् तन्मान्मुद्रान्वितो भवेत् ॥११४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9261492744140033,
+        "minimumContentConfidenceScore": 0.7601350231910416,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 332,
+      "bottomRightX": 396,
+      "bottomRightY": 396,
+      "content": "If an adept performs rituals for the gods without showing *mudrās*, all his performances are bound to be barren, hence he should do it by exhibiting *mudrās*. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969512143689565,
+        "minimumContentConfidenceScore": 0.9239558165643385,
+        "blockTypeConfidenceScore": 0.9999896288992495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 396,
+      "bottomRightX": 323,
+      "bottomRightY": 423,
+      "content": "विसर्जने तु देवानां यस्य या परिकीर्तिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9716970039390992,
+        "minimumContentConfidenceScore": 0.8526350586273115,
+        "blockTypeConfidenceScore": 0.9998765144262002
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 423,
+      "bottomRightX": 361,
+      "bottomRightY": 449,
+      "content": "मुद्रा तां पूजनादौ तु तस्य नैव प्रयोजयेत् ॥११५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.953104216858613,
+        "minimumContentConfidenceScore": 0.8775575443204329,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 448,
+      "bottomRightX": 397,
+      "bottomRightY": 517,
+      "content": "Which ever *mudrā* is commended to be used in dismissing ceremony of a deity that *mudrā* must not be used in worshipping that deity. 115",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909018597981156,
+        "minimumContentConfidenceScore": 0.8897793748181487,
+        "blockTypeConfidenceScore": 0.9999861719135179
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 517,
+      "bottomRightX": 323,
+      "bottomRightY": 543,
+      "content": "विसृज्योक्तामृते मुद्रा भृद्गायुक्तः समाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8952271905491894,
+        "minimumContentConfidenceScore": 0.6549150561178433,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 543,
+      "bottomRightX": 352,
+      "bottomRightY": 570,
+      "content": "पूजनादि समस्तं तु कर्मवृद्धौ विचक्षणः ॥११६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9730318154189598,
+        "minimumContentConfidenceScore": 0.8458506521353464,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 569,
+      "bottomRightX": 397,
+      "bottomRightY": 637,
+      "content": "An expert adept should perform all the rituals for their excellence such as worshipping a deity by exhibiting *mudrās* except those which are stated for use in dismissing ceremony. 116",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988268381993435,
+        "minimumContentConfidenceScore": 0.9691013734889986,
+        "blockTypeConfidenceScore": 0.9999819997211749
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 637,
+      "bottomRightX": 323,
+      "bottomRightY": 680,
+      "content": "अतो मुद्रा परं नाम मुद्रा पुण्यप्रदायिनी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9897848284924509,
+        "minimumContentConfidenceScore": 0.9567216146289127,
+        "blockTypeConfidenceScore": 0.9999867679437158
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 680,
+      "bottomRightX": 369,
+      "bottomRightY": 707,
+      "content": "देवानां मोददा मुद्रा तस्मात् तां यत्नतश्चरेत् ॥११७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9704545268254444,
+        "minimumContentConfidenceScore": 0.8190346185553381,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 707,
+      "bottomRightX": 397,
+      "bottomRightY": 771,
+      "content": "Because of this *mudrās* are stated to be supreme, *mudrās* bring virtues, they delight the gods, therefore one should exhibit *mudrās* with great efforts. 117",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995967697081385,
+        "minimumContentConfidenceScore": 0.9971097675853023,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 771,
+      "bottomRightX": 323,
+      "bottomRightY": 797,
+      "content": "अर्थयोनिर्महायोनियोनिर्बाह्यी च वैष्णवः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.892900321010345,
+        "minimumContentConfidenceScore": 0.6482566047438844,
+        "blockTypeConfidenceScore": 0.9999687681413515
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 797,
+      "bottomRightX": 361,
+      "bottomRightY": 824,
+      "content": "मुद्रा विसर्जने प्रोक्ता शिवात्रिपुरयोः सदा ॥११८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9848603789817401,
+        "minimumContentConfidenceScore": 0.9146297475131823,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 824,
+      "bottomRightX": 326,
+      "bottomRightY": 851,
+      "content": "दुर्गायाः सर्वरूपेषु मुद्रा एताः प्रकीर्तिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9874464466754352,
+        "minimumContentConfidenceScore": 0.9445752251160441,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 865,
+      "bottomRightX": 364,
+      "bottomRightY": 889,
+      "content": "* सर्वाहु मातृकासु 'नैव' पाठो लभ्यते । 'नैव' पाठः समीचीनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9058196281568281,
+        "minimumContentConfidenceScore": 0.5451458472451909,
+        "blockTypeConfidenceScore": 0.39180779301507973
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 889,
+      "bottomRightX": 401,
+      "bottomRightY": 950,
+      "content": "1. All the texts read चैत From the contents the reading should be नैत The Beng. ed. reads चैत and gives meaning as \"should not be used.\"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9636701322010057,
+        "minimumContentConfidenceScore": 0.34885537909016495,
+        "blockTypeConfidenceScore": 0.5102877412862694
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 83,
+      "bottomRightX": 733,
+      "bottomRightY": 173,
+      "content": "Ardhayāni, Mahāyoni, Brāhmiyoni and Vaiṣṇaviyoni—these are the *mudrās* prescribed for dismissing of Śivā, and Tripurā, so also for (dismissal) of Durgā in her all manifestations. 118-119a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838736128843896,
+        "minimumContentConfidenceScore": 0.8501711505717982,
+        "blockTypeConfidenceScore": 0.9977518906042243
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 180,
+      "bottomRightX": 704,
+      "bottomRightY": 206,
+      "content": "योनि च सम्पुटं चैव महायोनि तथैव च ॥१११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9609011339495572,
+        "minimumContentConfidenceScore": 0.9054234348102991,
+        "blockTypeConfidenceScore": 0.9996623940988085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 206,
+      "bottomRightX": 668,
+      "bottomRightY": 233,
+      "content": "वर्जयित्वा व्यस्तभावादुक्तादन्यत्र योजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9680566667292911,
+        "minimumContentConfidenceScore": 0.8927348644081627,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 233,
+      "bottomRightX": 709,
+      "bottomRightY": 259,
+      "content": "भवेद् यास्तु त्रिपञ्चाशदन्या मुद्राः समन्ततः ॥१२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.98887970645526,
+        "minimumContentConfidenceScore": 0.9817024058914214,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 259,
+      "bottomRightX": 738,
+      "bottomRightY": 414,
+      "content": "Yoni, Sampuṣa, and Mahāyoni—except these three all other *mudrās* can be used separately in other ritual performances also over and above, for which they are prescribed. The fifty three other *mudrās* if they are used for other rituals except for which they are commend, yield contrary result. The *mudrās* are so named because they delight gods and goddesses. 119b-120",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951657452108568,
+        "minimumContentConfidenceScore": 0.8155160485167712,
+        "blockTypeConfidenceScore": 0.9999340816111022
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 414,
+      "bottomRightX": 702,
+      "bottomRightY": 440,
+      "content": "ता व्यस्तभावाद् वामाः स्मुर्मुद्रा मोदकराः पराः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9359050705949205,
+        "minimumContentConfidenceScore": 0.8043994462329094,
+        "blockTypeConfidenceScore": 0.9999450475372202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 440,
+      "bottomRightX": 673,
+      "bottomRightY": 467,
+      "content": "एवं वां कथिता मुद्राः पूजने पूज्यतुष्टिदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9830697922159791,
+        "minimumContentConfidenceScore": 0.9581709706181927,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 467,
+      "bottomRightX": 707,
+      "bottomRightY": 493,
+      "content": "क्रमस्तु बलिदानस्य शृणु वेतालभैरव ॥१२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8976710561523593,
+        "minimumContentConfidenceScore": 0.5735360314569582,
+        "blockTypeConfidenceScore": 0.9999890328655274
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 493,
+      "bottomRightX": 741,
+      "bottomRightY": 557,
+      "content": "O Vetāla and Bhairava I thus the *mudrās* which delight the deities when exhibited have been explained you. Now listen to the serial order of offering sacrifice (*balidāna*).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9882550571565064,
+        "minimumContentConfidenceScore": 0.7745970288251555,
+        "blockTypeConfidenceScore": 0.9970802926333417
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 557,
+      "bottomRightX": 718,
+      "bottomRightY": 584,
+      "content": "इति श्रीकालिकापुराणे मुद्राक्रमने पट्यष्टितयोऽध्यायः ॥१६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8524282926911368,
+        "minimumContentConfidenceScore": 0.7662739862431683,
+        "blockTypeConfidenceScore": 0.9994536048871849
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 584,
+      "bottomRightX": 742,
+      "bottomRightY": 634,
+      "content": "Here ends the sixty sixth chapter of the holy *Kālikāpurāṇa*, called the description of *mudrās*.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998106861779329,
+        "minimumContentConfidenceScore": 0.9984770387557222,
+        "blockTypeConfidenceScore": 0.9998572076678064
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 903,
+      "bottomRightX": 654,
+      "bottomRightY": 928,
+      "content": "1. भाव्यस्तु...M. 2. सप्ततितयोऽध्यायः V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9497693200769497,
+        "minimumContentConfidenceScore": 0.8747197127004976,
+        "blockTypeConfidenceScore": 0.774633466841123
+      },
+      "type": "footer"
+    }
+  ]
+}

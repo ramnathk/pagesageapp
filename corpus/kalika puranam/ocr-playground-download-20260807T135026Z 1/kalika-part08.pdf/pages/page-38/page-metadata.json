@@ -1,0 +1,496 @@
+{
+  "index": 37,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1024,
+    "width": 755
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9556334450710264,
+    "minimumPageConfidenceScore": 0.14691660133196993
+  },
+  "blocks": [
+    {
+      "topLeftX": 76,
+      "topLeftY": 49,
+      "bottomRightX": 106,
+      "bottomRightY": 68,
+      "content": "582",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996577480879734,
+        "minimumContentConfidenceScore": 0.9996577480879734,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 657,
+      "topLeftY": 49,
+      "bottomRightX": 754,
+      "bottomRightY": 76,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9860731683921656,
+        "minimumContentConfidenceScore": 0.9860731683921656,
+        "blockTypeConfidenceScore": 0.9998605559301046
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 92,
+      "bottomRightX": 406,
+      "bottomRightY": 139,
+      "content": "should not be written. Among the vowels the long a (ā) and the long i (ī) are to be avoided. 27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9720943499286676,
+        "minimumContentConfidenceScore": 0.6785408549526949,
+        "blockTypeConfidenceScore": 0.9999239502537504
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 141,
+      "bottomRightX": 348,
+      "bottomRightY": 169,
+      "content": "अकरादिक्षकारान्तं स टं अ ण वजितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5827686823428649,
+        "minimumContentConfidenceScore": 0.30288051820193,
+        "blockTypeConfidenceScore": 0.9950148483579474
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 169,
+      "bottomRightX": 375,
+      "bottomRightY": 193,
+      "content": "प्रदक्षिणक्रमादेव लिखित्वा वर्णसञ्चयम् ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9371215314360533,
+        "minimumContentConfidenceScore": 0.8430909456476972,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 194,
+      "bottomRightX": 348,
+      "bottomRightY": 219,
+      "content": "स्वनामाद्यक्षरं गृह्ण कुर्यात् तु गणनक्रमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9138174925025714,
+        "minimumContentConfidenceScore": 0.7630012621173863,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 219,
+      "bottomRightX": 375,
+      "bottomRightY": 244,
+      "content": "मन्त्रस्याद्यक्षरं यावत् सिद्धार्थं तत्र योजयेत् ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9429434890411804,
+        "minimumContentConfidenceScore": 0.7089422772091909,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 249,
+      "bottomRightX": 406,
+      "bottomRightY": 381,
+      "content": "An adept should write the alphabet beginning with a and ending with kṣa, excluding jha ña ṭa and na, from the south. An adept should continue the process of calculation taking the first letter of his own name and should go on counting till he reaches the first letter of the mantra. The first letter of the siddha-mantra is also to be added. 28-29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961510471948455,
+        "minimumContentConfidenceScore": 0.8910864656600659,
+        "blockTypeConfidenceScore": 0.9999886752461923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 391,
+      "bottomRightX": 345,
+      "bottomRightY": 418,
+      "content": "नवैकपञ्चके सिद्धः साध्यः षड्युग्मपङ्करिषु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9360663444328099,
+        "minimumContentConfidenceScore": 0.8833802554392252,
+        "blockTypeConfidenceScore": 0.9996521491339148
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 418,
+      "bottomRightX": 374,
+      "bottomRightY": 444,
+      "content": "त्रिसप्तंकादशेष्वेव सुसिद्धः परिकीर्तितः ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9623466021744911,
+        "minimumContentConfidenceScore": 0.9115718114391305,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 444,
+      "bottomRightX": 345,
+      "bottomRightY": 470,
+      "content": "द्वादशाष्टजतुर्थेषु भात्रवः परिकीर्तितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9146116289640959,
+        "minimumContentConfidenceScore": 0.7465315298369434,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 473,
+      "bottomRightX": 382,
+      "bottomRightY": 501,
+      "content": "सिद्धेनैवाचिरात् सिद्धिः साध्यः काशेन सिष्यति ॥३१॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9073182610435482,
+        "minimumContentConfidenceScore": 0.7601730285269288,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 502,
+      "bottomRightX": 345,
+      "bottomRightY": 529,
+      "content": "क्रमान्नाशयते शत्रुः सुसिद्धः सिद्धिदोऽचिरात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9625371087516321,
+        "minimumContentConfidenceScore": 0.8427456462488057,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 529,
+      "bottomRightX": 374,
+      "bottomRightY": 554,
+      "content": "यो यो वर्णक्रमः प्रोक्तो मन्त्रे दक्षिणगोचरे ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967430604601647,
+        "minimumContentConfidenceScore": 0.9922142044990573,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 561,
+      "bottomRightX": 407,
+      "bottomRightY": 871,
+      "content": "In the event of reckoning from the first letter of the adept's own name, if the first letter of the mantra falls at the first, or, fifth, or, ninth position the mantra is regarded as siddha, if the first letter falls at second, or, sixth, or, tenth position that mantra is regarded as sādhya; if the first letter falls at third, or, seventh, or, eleventh position that mantra is regarded as su-siddha; and if the first letter falls at fourth, or, eight, or, twelfth position that mantra is regarded as śātrava. The siddha-mantra brings siddhi without delay; the sadhya-mantra causes siddhi in course of time; the śātrava-mantra destroys enemies, and the su-siddha-mantra causes siddhi immediately. The serial order of the letters in the mantras, which are stated above, is applicable only in the right-hand-method of worship. 30-32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984831982012405,
+        "minimumContentConfidenceScore": 0.9197553850137576,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 898,
+      "bottomRightX": 326,
+      "bottomRightY": 921,
+      "content": "1. ऋ तृ उ ञ च M. 2. सकवर्णास्तु मन्त्रवित् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7066022026291537,
+        "minimumContentConfidenceScore": 0.24959218922399645,
+        "blockTypeConfidenceScore": 0.9637902848525434
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 923,
+      "bottomRightX": 214,
+      "bottomRightY": 947,
+      "content": "* अधिको मुद्रित पुस्तके B.V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8962215631455477,
+        "minimumContentConfidenceScore": 0.6869369209985073,
+        "blockTypeConfidenceScore": 0.9497968882492049
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 88,
+      "bottomRightX": 704,
+      "bottomRightY": 118,
+      "content": "वाम्याराधनमन्त्रेषु क्रमं भृग्विह् भैरव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8990089334302092,
+        "minimumContentConfidenceScore": 0.5738495518550053,
+        "blockTypeConfidenceScore": 0.995676693190291
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 118,
+      "bottomRightX": 729,
+      "bottomRightY": 145,
+      "content": "ऋतुः द्वयं ञ ञ ण न वजयत्वं वर्णगोचरे ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7050719481516131,
+        "minimumContentConfidenceScore": 0.33290519352885184,
+        "blockTypeConfidenceScore": 0.99998354938796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 144,
+      "bottomRightX": 716,
+      "bottomRightY": 171,
+      "content": "लिखेद् वामक्रमेणैव तत्र वर्णास्तु मन्त्रवित् ।*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9662487893685433,
+        "minimumContentConfidenceScore": 0.9112375946551885,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 170,
+      "bottomRightX": 734,
+      "bottomRightY": 197,
+      "content": "नृसिंहाकंवराह्वाणां प्रसादप्रणवस्य च ॥३४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9390222701280566,
+        "minimumContentConfidenceScore": 0.7695352450486392,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 196,
+      "bottomRightX": 688,
+      "bottomRightY": 221,
+      "content": "एकाक्षरद्वधक्षराणां न सिद्धादिदिचिन्तनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9453028302911175,
+        "minimumContentConfidenceScore": 0.8719519684920753,
+        "blockTypeConfidenceScore": 0.9999653112986742
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 220,
+      "bottomRightX": 714,
+      "bottomRightY": 247,
+      "content": "बीजेषु चापि सर्वेषु दीक्षार्थेषु च भैरव ॥३५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9554918235517109,
+        "minimumContentConfidenceScore": 0.7103106834615602,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 246,
+      "bottomRightX": 714,
+      "bottomRightY": 273,
+      "content": "सिद्धादिचिन्ता नो कार्या ग्राह्यास्तु दश वश्यकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9043258166649191,
+        "minimumContentConfidenceScore": 0.7066751738974253,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 272,
+      "bottomRightX": 733,
+      "bottomRightY": 298,
+      "content": "सुसिद्धं कामदं ग्राह्यं साध्यसिद्धविचारणात् ॥३६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9905689609532505,
+        "minimumContentConfidenceScore": 0.9770274033031087,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 297,
+      "bottomRightX": 752,
+      "bottomRightY": 385,
+      "content": "O Bhairava I listen to the serial order of the letters applicable in left-method worship. An expert in mantras should write left word, in the circle, all the letters of the alphabet except rī, li, ha, ña, na, and na.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9730601481430344,
+        "minimumContentConfidenceScore": 0.6131851777571476,
+        "blockTypeConfidenceScore": 0.9985122199060195
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 387,
+      "bottomRightX": 752,
+      "bottomRightY": 569,
+      "content": "The classification of mantras such as siddha etc. should not be considered in one-letter bīja and two letter bīja of Varaha, Arka (the sun), Nṛsimha, prasāda and praṇava. O Bhairava I in all bījas used in initiation the consideration of siddha etc. should not be entertained; ten (daśa) bījas having super natural power to subdue others should be adopted. Su-siddha mantra in consideration of siddha and sādhya should preferably be adopted; this grants the desires. 33-36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9922892042219258,
+        "minimumContentConfidenceScore": 0.8383171314902865,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 570,
+      "bottomRightX": 710,
+      "bottomRightY": 598,
+      "content": "न ग्राह्यः शास्त्रवोऽ धीरैर्गृहीत्वाप्नोति चापदम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8905906911521272,
+        "minimumContentConfidenceScore": 0.49689116946736406,
+        "blockTypeConfidenceScore": 0.9997233917736013
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 471,
+      "topLeftY": 597,
+      "bottomRightX": 735,
+      "bottomRightY": 620,
+      "content": "यो यस्यैकाक्षरो मन्त्रस्तन्नाम्ना स निगद्यते ॥३७॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9685773232431311,
+        "minimumContentConfidenceScore": 0.8733735203387668,
+        "blockTypeConfidenceScore": 0.9999392069583942
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 621,
+      "bottomRightX": 750,
+      "bottomRightY": 685,
+      "content": "A sober adept should not adopt śātrava (mantra), if he adopts, he is bound to be in danger. The one letter-mantra to whom it belongs, is known by the name of that deity. 37",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999778604149707,
+        "minimumContentConfidenceScore": 0.9976998558933776,
+        "blockTypeConfidenceScore": 0.9999666225125773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 686,
+      "bottomRightX": 696,
+      "bottomRightY": 712,
+      "content": "सहितश्चन्द्रविन्दुभ्यां तद्वोजमिति गद्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9426254990316592,
+        "minimumContentConfidenceScore": 0.854766150349193,
+        "blockTypeConfidenceScore": 0.9999585168898854
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 713,
+      "bottomRightX": 717,
+      "bottomRightY": 739,
+      "content": "तथा शक्रो सकारः स्यात् सार्धंचन्द्रः सविन्दुकः ॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9310027689441573,
+        "minimumContentConfidenceScore": 0.7567891135271663,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 739,
+      "bottomRightX": 696,
+      "bottomRightY": 766,
+      "content": "स एव शक्रवीजं स्यात् तयान्यत्रापि योजयेत् ।*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9695973506267717,
+        "minimumContentConfidenceScore": 0.8496300307673341,
+        "blockTypeConfidenceScore": 0.9999885560391694
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 767,
+      "bottomRightX": 749,
+      "bottomRightY": 849,
+      "content": "Those mantras when provided with candra and bindu are called bījas. For instance, the first letter of śakra-mantra is sa, if it is provided with candra and bindu, is called śakra-bīja. This process is applicable in other cases also. 38-39a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9878259930053727,
+        "minimumContentConfidenceScore": 0.8060013728968757,
+        "blockTypeConfidenceScore": 0.9999234734893462
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 851,
+      "bottomRightX": 722,
+      "bottomRightY": 877,
+      "content": "मन्त्रोद्धारेषु सर्वत्र परतः परतः पुरः ॥३९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9814212878358927,
+        "minimumContentConfidenceScore": 0.9058672679116335,
+        "blockTypeConfidenceScore": 0.9999650728993075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 469,
+      "topLeftY": 877,
+      "bottomRightX": 695,
+      "bottomRightY": 904,
+      "content": "पूर्वतोऽपि परे कार्यमनुक्तः पूर्वपक्षकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9682757085075316,
+        "minimumContentConfidenceScore": 0.8980918425713336,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 913,
+      "bottomRightX": 678,
+      "bottomRightY": 942,
+      "content": "* अधिको मुद्रितपुस्तके B.V. 1. गृह्णोत्वापदमानुप्यात् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9669460470051721,
+        "minimumContentConfidenceScore": 0.7874406369774318,
+        "blockTypeConfidenceScore": 0.9957223130346539
+      },
+      "type": "references"
+    }
+  ]
+}

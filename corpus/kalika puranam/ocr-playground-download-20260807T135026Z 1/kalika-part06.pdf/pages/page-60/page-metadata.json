@@ -1,0 +1,574 @@
+{
+  "index": 59,
+  "dimensions": {
+    "dpi": 129,
+    "height": 1024,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9518560756832467,
+    "minimumPageConfidenceScore": 0.22200617922880503
+  },
+  "blocks": [
+    {
+      "topLeftX": 39,
+      "topLeftY": 25,
+      "bottomRightX": 185,
+      "bottomRightY": 49,
+      "content": "Chapter Fifty Nine",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999722120282347,
+        "minimumContentConfidenceScore": 0.9999507689867486,
+        "blockTypeConfidenceScore": 0.999994443062139
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 689,
+      "topLeftY": 16,
+      "bottomRightX": 717,
+      "bottomRightY": 34,
+      "content": "423",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999902249342363,
+        "minimumContentConfidenceScore": 0.9999902249342363,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 76,
+      "bottomRightX": 265,
+      "bottomRightY": 100,
+      "content": "एकोनषष्टितमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.905600118818486,
+        "minimumContentConfidenceScore": 0.905600118818486,
+        "blockTypeConfidenceScore": 0.5309131786753071
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 104,
+      "bottomRightX": 280,
+      "bottomRightY": 123,
+      "content": "CHAPTER FIFTY NINE",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996773523361856,
+        "minimumContentConfidenceScore": 0.9993169412206199,
+        "blockTypeConfidenceScore": 0.530929729211486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 127,
+      "bottomRightX": 287,
+      "bottomRightY": 149,
+      "content": "(Ceremony of Pavitrāropaṇa)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818116915289145,
+        "minimumContentConfidenceScore": 0.9470276386024259,
+        "blockTypeConfidenceScore": 0.9999512457787185
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 179,
+      "topLeftY": 150,
+      "bottomRightX": 252,
+      "bottomRightY": 177,
+      "content": "थोभगवानुवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6204712290477724,
+        "minimumContentConfidenceScore": 0.6204712290477724,
+        "blockTypeConfidenceScore": 0.9972449359979126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 177,
+      "bottomRightX": 297,
+      "bottomRightY": 202,
+      "content": "अङ्गमन्त्राभ्यहं वश्ये चण्डिकाया विशेषतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7966536017228486,
+        "minimumContentConfidenceScore": 0.535578269825375,
+        "blockTypeConfidenceScore": 0.9996787150086466
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 203,
+      "bottomRightX": 319,
+      "bottomRightY": 231,
+      "content": "यैः समाराधिता देवी चतुर्वर्गप्रदा भवेत् ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.938701959756134,
+        "minimumContentConfidenceScore": 0.7253478180919122,
+        "blockTypeConfidenceScore": 0.9999448091463223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 234,
+      "bottomRightX": 137,
+      "bottomRightY": 255,
+      "content": "The Lord said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.882459522717602,
+        "minimumContentConfidenceScore": 0.5298767139375873,
+        "blockTypeConfidenceScore": 0.9787919283157167
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 256,
+      "bottomRightX": 373,
+      "bottomRightY": 329,
+      "content": "I shall now speak about the *aṅgamanuras*, particularly those belong to Caṇḍikā ; when propitiated through these the Goddess grants the four-fold aim of life. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9686261855685644,
+        "minimumContentConfidenceScore": 0.5597528905236354,
+        "blockTypeConfidenceScore": 0.999847554566631
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 330,
+      "bottomRightX": 310,
+      "bottomRightY": 358,
+      "content": "तालव्यान्तो युतः पच्छस्वरविन्द्विन्दुवल्लभिः¹।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8845890611724547,
+        "minimumContentConfidenceScore": 0.740469571763224,
+        "blockTypeConfidenceScore": 0.9889781962905332
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 359,
+      "bottomRightX": 327,
+      "bottomRightY": 383,
+      "content": "तथोपान्तः स्वरस्त्वते वाह्य² वाग्भवमेव च ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8975089893921275,
+        "minimumContentConfidenceScore": 0.7549101655136945,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 385,
+      "bottomRightX": 307,
+      "bottomRightY": 411,
+      "content": "नेत्रवोजं चण्डिकायास्त्रयमेतत् प्रकीर्तितम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9690100747066327,
+        "minimumContentConfidenceScore": 0.9341325576736539,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 413,
+      "bottomRightX": 326,
+      "bottomRightY": 440,
+      "content": "वामललाटदाक्षिण्यनेत्रेषु³ त्रितयं क्रमात् ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9626568837963023,
+        "minimumContentConfidenceScore": 0.942870911687019,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 438,
+      "bottomRightX": 382,
+      "bottomRightY": 554,
+      "content": "The last of palatals provided with the sixth vowel and combined with *bindu* and *candra* and also with the *Vahni's* syllable, and then the penultimate syllable, followed by the same ones, and the first *vāgbhavabīja* these three together are called Caṇḍikā's *netrabīja*. 2-3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939848272908273,
+        "minimumContentConfidenceScore": 0.8334819527190165,
+        "blockTypeConfidenceScore": 0.9999390877636344
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 556,
+      "bottomRightX": 313,
+      "bottomRightY": 581,
+      "content": "धर्मार्थकाममोक्षाणां सर्वदा कारणं परम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9576669276715826,
+        "minimumContentConfidenceScore": 0.8900588834783104,
+        "blockTypeConfidenceScore": 0.9999815229018083
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 583,
+      "bottomRightX": 336,
+      "bottomRightY": 611,
+      "content": "मन्त्रमेतन्महागृह्य दुर्गावीजमिति स्मृतम् ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9474709167639628,
+        "minimumContentConfidenceScore": 0.8806627893266163,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 611,
+      "bottomRightX": 390,
+      "bottomRightY": 708,
+      "content": "This triad put respectively on the left eye, the eye on the forehead and right eye is stated to be the most excellent means towards *dharma*, *artha*, *kāma* and *mokṣa*. This *mantra* known as *Durgābīja* is the most secret one. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986515904458173,
+        "minimumContentConfidenceScore": 0.9739743285023877,
+        "blockTypeConfidenceScore": 0.9999862911193472
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 709,
+      "bottomRightX": 319,
+      "bottomRightY": 737,
+      "content": "यदा कात्यायनमुनेराश्रमेषु दिवोकसाम्⁴।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9448256976689713,
+        "minimumContentConfidenceScore": 0.8743864961205186,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 738,
+      "bottomRightX": 341,
+      "bottomRightY": 766,
+      "content": "तेजोभिर्धूतकायाभूव देवो देवौषसंस्तुता ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8879243990544355,
+        "minimumContentConfidenceScore": 0.794571497552215,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 766,
+      "bottomRightX": 323,
+      "bottomRightY": 792,
+      "content": "तदा नेत्रत्रयाद् देव्या मूलमूर्तिर्विनिःसुता।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.963257230847206,
+        "minimumContentConfidenceScore": 0.8976753491097075,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 792,
+      "bottomRightX": 346,
+      "bottomRightY": 819,
+      "content": "तेजोमयी जगद्गात्री महिषासुरघातिनी ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9050625387646642,
+        "minimumContentConfidenceScore": 0.7344221126758507,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 819,
+      "bottomRightX": 398,
+      "bottomRightY": 867,
+      "content": "When in the past at the hermitage of the sage Kātyāyana, the Goddess, who as the incarnation of the combined energy",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989335242993204,
+        "minimumContentConfidenceScore": 0.9792244769048334,
+        "blockTypeConfidenceScore": 0.9999886752461923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 882,
+      "bottomRightX": 351,
+      "bottomRightY": 909,
+      "content": "1. स्वरविन्दुसवाल्लभिः M. 2. तथोपान्तयुतस्तेतैराध्यं V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9507410868765945,
+        "minimumContentConfidenceScore": 0.8295025798141608,
+        "blockTypeConfidenceScore": 0.9321322856190173
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 909,
+      "bottomRightX": 382,
+      "bottomRightY": 936,
+      "content": "3. वामनासिकादिदक्षिण...M. वामभलाट...V. 4. दिवोकसः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744573079544661,
+        "minimumContentConfidenceScore": 0.929292088448632,
+        "blockTypeConfidenceScore": 0.9996550081765572
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 66,
+      "bottomRightX": 727,
+      "bottomRightY": 161,
+      "content": "of all gods, was prayed by gods, at the time the fundamental form of the Goddess came forth from the three eyes in the form energy (light), the protectress of the world and the slayer of the demon Mahiṣa. 5-6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999322094301706,
+        "minimumContentConfidenceScore": 0.988286010161463,
+        "blockTypeConfidenceScore": 0.9706071286284164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 162,
+      "bottomRightX": 654,
+      "bottomRightY": 188,
+      "content": "तेजोभिः सर्वदेवानां सा धृत्वा वपुरुत्तमम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9775000191787286,
+        "minimumContentConfidenceScore": 0.9141203742105787,
+        "blockTypeConfidenceScore": 0.9996465502112153
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 188,
+      "bottomRightX": 676,
+      "bottomRightY": 213,
+      "content": "अस्त्राभ्यनेकान्यादाय देवैर्दत्तानि भागशः ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9512537281828011,
+        "minimumContentConfidenceScore": 0.8929998527209002,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 214,
+      "bottomRightX": 655,
+      "bottomRightY": 241,
+      "content": "सगणं सानुवन्धं च सामात्यबलवाहनम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8878972929353222,
+        "minimumContentConfidenceScore": 0.776168523275885,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 241,
+      "bottomRightX": 677,
+      "bottomRightY": 265,
+      "content": "ब्रह्मार्थः संस्तुता देवी जघान महिषासुरम् ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9831678716366569,
+        "minimumContentConfidenceScore": 0.9241301798153859,
+        "blockTypeConfidenceScore": 0.9999879600069962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 256,
+      "bottomRightX": 733,
+      "bottomRightY": 394,
+      "content": "With the (accumulated) energy of all the gods the Goddess assumed an excellent form (body), wore various weapons in her hands offered by the gods, one each, was praised Brahmā and others, and riding on her mount and being followed by the retinue, the army, the host and the councillors she killed the demon Mahiṣa. 7-8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995735620421148,
+        "minimumContentConfidenceScore": 0.9858348988265409,
+        "blockTypeConfidenceScore": 0.9999796156266157
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 394,
+      "bottomRightX": 660,
+      "bottomRightY": 420,
+      "content": "हृते तु महिषे देवी पूजिता त्रिदशैस्ततः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9811395922928517,
+        "minimumContentConfidenceScore": 0.9265520659657549,
+        "blockTypeConfidenceScore": 0.999963523288439
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 420,
+      "bottomRightX": 683,
+      "bottomRightY": 444,
+      "content": "अनेनैव तु मन्त्रेण लोके स्याति च सा गता ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9662585079086514,
+        "minimumContentConfidenceScore": 0.7940204567704416,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 444,
+      "bottomRightX": 662,
+      "bottomRightY": 469,
+      "content": "ततः प्रभृति सा मूर्तिः सर्वैः सर्वत्र पूज्यते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9748970954456524,
+        "minimumContentConfidenceScore": 0.899307792266537,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 469,
+      "bottomRightX": 701,
+      "bottomRightY": 496,
+      "content": "मूलमूर्तिः सुगुप्ताभूत् स्वमूर्त्या स्यातिमागता ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9630744097341134,
+        "minimumContentConfidenceScore": 0.9045669107731615,
+        "blockTypeConfidenceScore": 0.999984264621273
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 490,
+      "bottomRightX": 742,
+      "bottomRightY": 625,
+      "content": "The demon Mahiṣa having been killed the Goddess was worshipped by the gods and become renowned through this *mantra* in this world ; since then this form of hers is being worshipped by one and all everywhere. While she became famous in this form, her original form remained well hidden. 9-10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9880676930279091,
+        "minimumContentConfidenceScore": 0.6219561406626908,
+        "blockTypeConfidenceScore": 0.9999716289935482
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 623,
+      "bottomRightX": 670,
+      "bottomRightY": 651,
+      "content": "देवानां वरदानेन ब्रह्मार्थरूपयोजनात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9748986113599107,
+        "minimumContentConfidenceScore": 0.9286971675967266,
+        "blockTypeConfidenceScore": 0.9996156977988396
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 651,
+      "bottomRightX": 704,
+      "bottomRightY": 681,
+      "content": "यन्मूर्तिः पूज्यते सर्वैस्तां मूर्तिः शृणु भैरव ॥११॥*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9401557867681045,
+        "minimumContentConfidenceScore": 0.8315868495206242,
+        "blockTypeConfidenceScore": 0.999977350747961
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 670,
+      "bottomRightX": 749,
+      "bottomRightY": 766,
+      "content": "O Bhairava ! listen to the description of that image (form) of the Goddess, which came into being due to granting of boons by gods, application by Brahmā and others, which form is being worshipped by all. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952185635209257,
+        "minimumContentConfidenceScore": 0.8932492269771326,
+        "blockTypeConfidenceScore": 0.9997986960451274
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 766,
+      "bottomRightX": 677,
+      "bottomRightY": 792,
+      "content": "जटाजूटसमायुक्तामद्भन्दुकृतशेखराम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8273212518979101,
+        "minimumContentConfidenceScore": 0.8273212518979101,
+        "blockTypeConfidenceScore": 0.9995834179348707
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 792,
+      "bottomRightX": 708,
+      "bottomRightY": 816,
+      "content": "लोचनत्रयसंयुक्तां पूर्णन्दुसदृशाननाम् ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9116365449176502,
+        "minimumContentConfidenceScore": 0.7492327829320453,
+        "blockTypeConfidenceScore": 0.9999176331638507
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 810,
+      "bottomRightX": 757,
+      "bottomRightY": 892,
+      "content": "The Goddess (in this form) is provided with a cluster of matted hair, with the crescent moon on the fore-head and with three eyes ; her face resembles the lotus and the moon (or the full moon). 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998121489821298,
+        "minimumContentConfidenceScore": 0.9957636815446317,
+        "blockTypeConfidenceScore": 0.9991145827908785
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 896,
+      "bottomRightX": 651,
+      "bottomRightY": 928,
+      "content": "* मुद्रितपुस्तकेऽधिकं। 3. पद्मेन्दु...M. V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9653677845276812,
+        "minimumContentConfidenceScore": 0.8833629033451611,
+        "blockTypeConfidenceScore": 0.921404551386465
+      },
+      "type": "references"
+    }
+  ]
+}

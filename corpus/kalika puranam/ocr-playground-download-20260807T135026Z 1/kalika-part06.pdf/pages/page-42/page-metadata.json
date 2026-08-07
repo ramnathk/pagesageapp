@@ -1,0 +1,600 @@
+{
+  "index": 41,
+  "dimensions": {
+    "dpi": 129,
+    "height": 1024,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9578541404392757,
+    "minimumPageConfidenceScore": 0.20039207567626674
+  },
+  "blocks": [
+    {
+      "topLeftX": 37,
+      "topLeftY": 35,
+      "bottomRightX": 188,
+      "bottomRightY": 58,
+      "content": "Chapter Fifty Seven",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999791918834782,
+        "minimumContentConfidenceScore": 0.9999665033109116,
+        "blockTypeConfidenceScore": 0.9995775116220711
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 687,
+      "topLeftY": 27,
+      "bottomRightX": 717,
+      "bottomRightY": 44,
+      "content": "405",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999996423722521,
+        "minimumContentConfidenceScore": 0.9999996423722521,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 85,
+      "bottomRightX": 359,
+      "bottomRightY": 129,
+      "content": "mantras and also in the rituals, all such incompletions are done away by the mātṛkā herself. 41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744589747443809,
+        "minimumContentConfidenceScore": 0.7967862627796006,
+        "blockTypeConfidenceScore": 0.9997640213064081
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 130,
+      "bottomRightX": 302,
+      "bottomRightY": 155,
+      "content": "एकमात्रो भवेद्भस्वो द्विमात्रो दीर्घ उच्यते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9173901857334841,
+        "minimumContentConfidenceScore": 0.6954844287001382,
+        "blockTypeConfidenceScore": 0.9996800254830662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 157,
+      "bottomRightX": 343,
+      "bottomRightY": 183,
+      "content": "प्लुतस्त्रिमात्रो विज्ञेयो वर्णा एते व्यवस्थिताः ॥४२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.966598348815452,
+        "minimumContentConfidenceScore": 0.8895218962927198,
+        "blockTypeConfidenceScore": 0.9999537489348336
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 185,
+      "bottomRightX": 361,
+      "bottomRightY": 248,
+      "content": "A vowel of one mātrā is short, (hrasva) with two mātrās is long (dīrgha), and that one with three mātrās is prolonged (pluta); the vowels should be known in this order. 42",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9896959004288999,
+        "minimumContentConfidenceScore": 0.8568047452380279,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 250,
+      "bottomRightX": 293,
+      "bottomRightY": 277,
+      "content": "सर्वयामेव वर्णानां मात्रादेव्यस्तु मातृकाः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742061281784085,
+        "minimumContentConfidenceScore": 0.941783997558264,
+        "blockTypeConfidenceScore": 0.9999861719135179
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 279,
+      "bottomRightX": 348,
+      "bottomRightY": 303,
+      "content": "शिवदूतीप्रभृतयस्तन्न्यासास्तत्तनुस्थिताः ॥४३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9615552896125805,
+        "minimumContentConfidenceScore": 0.923435628149101,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 304,
+      "bottomRightX": 366,
+      "bottomRightY": 390,
+      "content": "Śivadūti and others are the mātrā goddess, they are the mothers (mātṛkās) of all the sounds; placing them on the body (nyāsa) means the mothers are made to reside on the body. 43",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9963118143640949,
+        "minimumContentConfidenceScore": 0.9227353985029687,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 392,
+      "bottomRightX": 311,
+      "bottomRightY": 418,
+      "content": "पूरयन्ति च तान् न्यूनांश्चतुर्वर्गं तथाचिरात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9843080567278581,
+        "minimumContentConfidenceScore": 0.9645517680484473,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 419,
+      "bottomRightX": 352,
+      "bottomRightY": 445,
+      "content": "ददत्येव सदा रक्षां कुर्वन्ति सुरपूजने ॥४४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936108291353595,
+        "minimumContentConfidenceScore": 0.9868629446619737,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 446,
+      "bottomRightX": 372,
+      "bottomRightY": 538,
+      "content": "Should there be any shortcoming in the syllables they (mātṛkās) complete it; within a short time they fulfil the four aims of life, and also protect the adept when he worships a deity. 44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998657645542504,
+        "minimumContentConfidenceScore": 0.998890936401197,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 539,
+      "bottomRightX": 303,
+      "bottomRightY": 566,
+      "content": "चतुर्वर्गप्रदश्चायं सर्वकामफलप्रदः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9487670223790241,
+        "minimumContentConfidenceScore": 0.900219993821509,
+        "blockTypeConfidenceScore": 0.9999818805158571
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 566,
+      "bottomRightX": 359,
+      "bottomRightY": 590,
+      "content": "सर्वदामातृकान्यासस्तुष्टिपुष्टिप्रदायकः ॥४५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9674377937528307,
+        "minimumContentConfidenceScore": 0.9399346200689287,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 588,
+      "bottomRightX": 377,
+      "bottomRightY": 656,
+      "content": "By fulfilling the four aims of life and also every wish of the adept the mātṛkānyāsa always makes him content and prosperous. 45",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993921769670896,
+        "minimumContentConfidenceScore": 0.9867352770209673,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 650,
+      "bottomRightX": 325,
+      "bottomRightY": 677,
+      "content": "यः कुर्याद् मातृकान्यासं विनापि सुरपूजनात्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9743446703886841,
+        "minimumContentConfidenceScore": 0.8956880101636533,
+        "blockTypeConfidenceScore": 0.9999810460826691
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 673,
+      "bottomRightX": 364,
+      "bottomRightY": 703,
+      "content": "तस्माद् विभेति सततं भूतग्रामश्चतुविधः ॥४६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9637103199975543,
+        "minimumContentConfidenceScore": 0.8354286688053958,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 702,
+      "bottomRightX": 382,
+      "bottomRightY": 777,
+      "content": "The four classes of demons are always afraid of the adept who performs the mātṛkānyāsa, even if has not worshipped the gods. 46",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996827130154741,
+        "minimumContentConfidenceScore": 0.9946318905647369,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 769,
+      "bottomRightX": 326,
+      "bottomRightY": 797,
+      "content": "तं द्रष्टुमपि देवाद्च स्पृहयन्ति महौजसम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8931999010272278,
+        "minimumContentConfidenceScore": 0.5587902146138986,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 793,
+      "bottomRightX": 369,
+      "bottomRightY": 825,
+      "content": "स सर्वे च वशं कुर्याद् न च याति पराभवम् ॥४७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.953968179610345,
+        "minimumContentConfidenceScore": 0.5923301476145333,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 820,
+      "bottomRightX": 388,
+      "bottomRightY": 894,
+      "content": "Even gods will be eager to see such a person of great power; he can bring all others under his power, he himself shall not be in anybody's grip. 47",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999650476075674,
+        "minimumContentConfidenceScore": 0.999663419424646,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 123,
+      "topLeftY": 895,
+      "bottomRightX": 320,
+      "bottomRightY": 928,
+      "content": "कुसुमं विष्णुमन्त्रेण अङ्गुल्यग्रेण साधकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.951118718516099,
+        "minimumContentConfidenceScore": 0.8174897156047592,
+        "blockTypeConfidenceScore": 0.9999616160839557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 916,
+      "bottomRightX": 375,
+      "bottomRightY": 952,
+      "content": "विमर्दनार्थं गृह्णीयात् करशोधनकर्मणि ॥४८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9638703684194205,
+        "minimumContentConfidenceScore": 0.919742731211063,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 77,
+      "bottomRightX": 730,
+      "bottomRightY": 141,
+      "content": "An adept should, in order to clean his hands, take a flower in his finger tips by pronouncing the Viṣṇumantra and crush it (with his both hands). 48",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992714761025693,
+        "minimumContentConfidenceScore": 0.9820548169955765,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 142,
+      "bottomRightX": 673,
+      "bottomRightY": 166,
+      "content": "उपान्तः सामि चन्द्रेण रञ्जितः शून्यसंयुतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9704361040025029,
+        "minimumContentConfidenceScore": 0.9418974063459671,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 166,
+      "bottomRightX": 717,
+      "bottomRightY": 193,
+      "content": "रुद्रान्तोपरिसंसृष्टो मन्त्रोऽयं वैष्णवो मतः ॥४९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9050327393283754,
+        "minimumContentConfidenceScore": 0.6613496029506554,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 414,
+      "topLeftY": 189,
+      "bottomRightX": 735,
+      "bottomRightY": 257,
+      "content": "The penultimate syllable provided with the ardha-candra and the bindu besides being connected with the syllable that belongs to Rudra, is regarded to be the Viṣṇu-mantra. 49",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992529008151015,
+        "minimumContentConfidenceScore": 0.8448368099024729,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 257,
+      "bottomRightX": 675,
+      "bottomRightY": 284,
+      "content": "प्रासादेन तु मन्त्रेण अङ्गुल्यग्रेण साधकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976038959691106,
+        "minimumContentConfidenceScore": 0.9936716829755986,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 283,
+      "bottomRightX": 719,
+      "bottomRightY": 310,
+      "content": "गृहीत्वा च ततः कुर्यात् कराभ्यां पुष्पमर्दनम् ॥५०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960105505650665,
+        "minimumContentConfidenceScore": 0.9834659483015379,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 308,
+      "bottomRightX": 737,
+      "bottomRightY": 376,
+      "content": "Then the adept should take the flower by the tips of his fingers and crush it with both his hands uttering the prasādamantra. 50",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987005883593212,
+        "minimumContentConfidenceScore": 0.969085744180356,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 372,
+      "bottomRightX": 690,
+      "bottomRightY": 399,
+      "content": "निर्मयेत् कामवीजेन जिभेद् ब्राह्मणं तत् पुनः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.90149140797541,
+        "minimumContentConfidenceScore": 0.7947921701052342,
+        "blockTypeConfidenceScore": 0.9999685297375228
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 398,
+      "bottomRightX": 720,
+      "bottomRightY": 423,
+      "content": "प्रासादेन परित्यागो दिश्यैशान्यां विशेषतः ॥५१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.93782494448727,
+        "minimumContentConfidenceScore": 0.7259043720386869,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 422,
+      "bottomRightX": 739,
+      "bottomRightY": 494,
+      "content": "He should grind the flower by muttering the Kāmabija, smell it (by muttering) Brahmabija and throw it away particularly to the isāna (north-east) direction. 51",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9798242207898862,
+        "minimumContentConfidenceScore": 0.5553984370920964,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 495,
+      "bottomRightX": 668,
+      "bottomRightY": 523,
+      "content": "एवं कृते तु करयोविगुद्भिरतुला भवेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9695092697260309,
+        "minimumContentConfidenceScore": 0.8606236770967814,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 523,
+      "bottomRightX": 726,
+      "bottomRightY": 550,
+      "content": "जलौकागूढपादादिस्पर्शाच्छुद्धिविशोधनात् ॥५२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9529067430331014,
+        "minimumContentConfidenceScore": 0.9062694675454672,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 549,
+      "bottomRightX": 743,
+      "bottomRightY": 642,
+      "content": "When this procedure is followed, there shall be complete purity of both hands, if any impurity takes place due to touch of leeches, snakes etc. the adept shall be pure after performance of this rite of purification. 52",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999728591520965,
+        "minimumContentConfidenceScore": 0.9998614270083356,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 470,
+      "topLeftY": 642,
+      "bottomRightX": 684,
+      "bottomRightY": 671,
+      "content": "दुर्गन्ध्युच्छिष्टसंस्पर्शाद् दूषणं करयोस्तु यत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9568063421929445,
+        "minimumContentConfidenceScore": 0.8438604259959459,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 668,
+      "bottomRightX": 728,
+      "bottomRightY": 696,
+      "content": "अज्ञातरूपं तत्सर्वं नाशयेत् सुविधानतः ॥५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9603894260386072,
+        "minimumContentConfidenceScore": 0.861580760161666,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 694,
+      "bottomRightX": 749,
+      "bottomRightY": 773,
+      "content": "This rite of purification if it is performed as per prescribed rules destroys all the defects that may occur in the both hands on account of contact of evil smelling things, or ramnants of foods, without knowledge. 53",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955801383676124,
+        "minimumContentConfidenceScore": 0.8356970949588355,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 476,
+      "topLeftY": 768,
+      "bottomRightX": 705,
+      "bottomRightY": 796,
+      "content": "अङ्गुल्यग्राणि शुद्धानि पुष्पाणां ग्रहणाद् भवेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9793387973838967,
+        "minimumContentConfidenceScore": 0.9156313639097204,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 477,
+      "topLeftY": 794,
+      "bottomRightX": 735,
+      "bottomRightY": 823,
+      "content": "तत्प्रयं मर्दनात् तु विशुद्धमभिजायते ॥५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9110060880239139,
+        "minimumContentConfidenceScore": 0.6220070624768569,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 478,
+      "topLeftY": 823,
+      "bottomRightX": 708,
+      "bottomRightY": 851,
+      "content": "निर्मच्छनात् पाणिपृष्ठं प्राणान्नासाग्रमुत्तमम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8527114756394677,
+        "minimumContentConfidenceScore": 0.681141110660854,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 480,
+      "topLeftY": 850,
+      "bottomRightX": 737,
+      "bottomRightY": 876,
+      "content": "तीर्थानि च समायान्ति नासिकायां करं प्रति ॥५५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9880556066710807,
+        "minimumContentConfidenceScore": 0.9362404123019813,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 887,
+      "bottomRightX": 647,
+      "bottomRightY": 914,
+      "content": "1. निर्मुञ्चेत् M. 2. नागयेत् इमानि वै M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8995463073657566,
+        "minimumContentConfidenceScore": 0.5086256302175014,
+        "blockTypeConfidenceScore": 0.8194696131845053
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 914,
+      "bottomRightX": 640,
+      "bottomRightY": 942,
+      "content": "3. निर्मन्यनात् V. 4. \" यशमायान्ति M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7816206948775121,
+        "minimumContentConfidenceScore": 0.20039207567626674,
+        "blockTypeConfidenceScore": 0.9999380150114352
+      },
+      "type": "references"
+    }
+  ]
+}

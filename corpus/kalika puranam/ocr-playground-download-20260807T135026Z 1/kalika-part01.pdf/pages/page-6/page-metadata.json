@@ -1,0 +1,158 @@
+{
+  "index": 5,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1022,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9636296777890417,
+    "minimumPageConfidenceScore": 0.1214860963867898
+  },
+  "blocks": [
+    {
+      "topLeftX": 61,
+      "topLeftY": 79,
+      "bottomRightX": 311,
+      "bottomRightY": 107,
+      "content": "© NAG PUBLISHERS.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986328769408989,
+        "minimumContentConfidenceScore": 0.9967515242104268,
+        "blockTypeConfidenceScore": 0.8337345761024987
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 131,
+      "bottomRightX": 615,
+      "bottomRightY": 215,
+      "content": "(1) 11-A (U.A.) JAWAHAR NAGAR, DELHI - 110007.\n(2) JALALPUR MA FI, CHUNAR, MIRZAPUR (U.P.)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9620188872228964,
+        "minimumContentConfidenceScore": 0.637135151245432,
+        "blockTypeConfidenceScore": 0.995615360928033
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 231,
+      "bottomRightX": 545,
+      "bottomRightY": 262,
+      "content": "Telephone Nos. - 011 - 23857975, 23855883",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9557092033167429,
+        "minimumContentConfidenceScore": 0.6970595751356587,
+        "blockTypeConfidenceScore": 0.9998526790266445
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 409,
+      "bottomRightX": 250,
+      "bottomRightY": 435,
+      "content": "ISBN : 81-708-649-1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9859299311689718,
+        "minimumContentConfidenceScore": 0.9578012283325663,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 458,
+      "bottomRightX": 309,
+      "bottomRightY": 481,
+      "content": "FIRST EDITION 1992",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979029077935802,
+        "minimumContentConfidenceScore": 0.9937201524953252,
+        "blockTypeConfidenceScore": 0.9997675959037475
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 485,
+      "bottomRightX": 309,
+      "bottomRightY": 506,
+      "content": "SECOND EDITION 2008",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999974846925445,
+        "minimumContentConfidenceScore": 0.9999957084841071,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 533,
+      "bottomRightX": 242,
+      "bottomRightY": 557,
+      "content": "PRICE Rs. 1500.00",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998910184250063,
+        "minimumContentConfidenceScore": 0.9996984761080606,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 299,
+      "topLeftY": 832,
+      "bottomRightX": 494,
+      "bottomRightY": 855,
+      "content": "PRINTED IN INDIA",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999836044575722,
+        "minimumContentConfidenceScore": 0.9999748078818397,
+        "blockTypeConfidenceScore": 0.7782113918213845
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 857,
+      "bottomRightX": 739,
+      "bottomRightY": 886,
+      "content": "Published by Shri Surendra Pratap for Nag Publishers 11-A (U.A.)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999732775311511,
+        "minimumContentConfidenceScore": 0.9998171663860824,
+        "blockTypeConfidenceScore": 0.9996225706355396
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 886,
+      "bottomRightX": 739,
+      "bottomRightY": 915,
+      "content": "Jawahar Nagar, Delhi -110007 and printed at G. Offset",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974926593818609,
+        "minimumContentConfidenceScore": 0.9785391526348294,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "footer"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 915,
+      "bottomRightX": 733,
+      "bottomRightY": 944,
+      "content": "Printers 308/2, Shahzada Bagh, Dayabasti, Delhi -110035.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985386447599695,
+        "minimumContentConfidenceScore": 0.9918981554479543,
+        "blockTypeConfidenceScore": 0.9999996056925364
+      },
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "index": 6,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1024,
+    "width": 757
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9556409578284648,
+    "minimumPageConfidenceScore": 0.16301917013164346
+  },
+  "blocks": [
+    {
+      "topLeftX": 52,
+      "topLeftY": 65,
+      "bottomRightX": 84,
+      "bottomRightY": 84,
+      "content": "276",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998202646983083,
+        "minimumContentConfidenceScore": 0.9998202646983083,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 632,
+      "topLeftY": 62,
+      "bottomRightX": 734,
+      "bottomRightY": 86,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965827847607108,
+        "minimumContentConfidenceScore": 0.9965827847607108,
+        "blockTypeConfidenceScore": 0.9999750220574845
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 116,
+      "bottomRightX": 265,
+      "bottomRightY": 138,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9122760252992378,
+        "minimumContentConfidenceScore": 0.8175744308728488,
+        "blockTypeConfidenceScore": 0.9463473049130096
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 140,
+      "bottomRightX": 321,
+      "bottomRightY": 167,
+      "content": "इत्युक्त्वा गिरिराजोऽथ स्ववेऽस्म पुनरागमत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8668683048438357,
+        "minimumContentConfidenceScore": 0.6420912747617828,
+        "blockTypeConfidenceScore": 0.999828606428617
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 167,
+      "bottomRightX": 352,
+      "bottomRightY": 195,
+      "content": "नियमाय परिवारान्¹ गणानप्यवदत् स्वकान् ॥२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9681926181548682,
+        "minimumContentConfidenceScore": 0.8833526519872696,
+        "blockTypeConfidenceScore": 0.9997700981527674
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 192,
+      "bottomRightX": 171,
+      "bottomRightY": 212,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9578982849632774,
+        "minimumContentConfidenceScore": 0.918442435552829,
+        "blockTypeConfidenceScore": 0.9757461829332587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 214,
+      "bottomRightX": 377,
+      "bottomRightY": 281,
+      "content": "The king of the mountains having said thus returned to his residence for enforcing discipline to be observed by the members of his family and the group of retinue. 21",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923293663416519,
+        "minimumContentConfidenceScore": 0.7739762103507577,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 282,
+      "bottomRightX": 321,
+      "bottomRightY": 308,
+      "content": "अद्य प्रभृति नो गन्ता कोऽपि गङ्गावतारणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9635605056845197,
+        "minimumContentConfidenceScore": 0.8933592398189231,
+        "blockTypeConfidenceScore": 0.9996547699275403
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 308,
+      "bottomRightX": 357,
+      "bottomRightY": 334,
+      "content": "मच्छासनं न हि विना यो गन्ता दण्डये ह्यहम् ॥२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916001962197772,
+        "minimumContentConfidenceScore": 0.9693704259715983,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 332,
+      "bottomRightX": 377,
+      "bottomRightY": 395,
+      "content": "\"Since today nobody should ever visit Gaṅgāvatāra, whoever goes there without my permission, shall be punished by me.\" 22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985382815101858,
+        "minimumContentConfidenceScore": 0.9898004327161756,
+        "blockTypeConfidenceScore": 0.9999847414437658
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 396,
+      "bottomRightX": 338,
+      "bottomRightY": 423,
+      "content": "इति स्वान् स नियम्याशु तिलपुष्पकुशान् फलम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936522627284365,
+        "minimumContentConfidenceScore": 0.9779658364872511,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 423,
+      "bottomRightX": 348,
+      "bottomRightY": 449,
+      "content": "समादायाशु तनयासहितोऽथाद् हरान्तिकम् ॥२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9490833767180415,
+        "minimumContentConfidenceScore": 0.8714686706511473,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 447,
+      "bottomRightX": 377,
+      "bottomRightY": 511,
+      "content": "Having thus enforcing the discipline to his retinue he, with his daughter, quickly returned to Hara with some sesamums, flowers and kula-grass. 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935297773082646,
+        "minimumContentConfidenceScore": 0.8534846477032261,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 515,
+      "bottomRightX": 307,
+      "bottomRightY": 538,
+      "content": "अथ गत्वा जगन्नाथं हरं ध्यानपरं नदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9430276882846701,
+        "minimumContentConfidenceScore": 0.7164360002285527,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 539,
+      "bottomRightX": 337,
+      "bottomRightY": 567,
+      "content": "नमयामास तनयां कालीं सर्वभुवनमिताम् ॥२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.850336185499072,
+        "minimumContentConfidenceScore": 0.46289959389253427,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 567,
+      "bottomRightX": 375,
+      "bottomRightY": 628,
+      "content": "Himālaya having reached Hara, the Lord of the world, who was engrossed in meditation caused his daughter to bow down to him. 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996681704928486,
+        "minimumContentConfidenceScore": 0.9948482610174655,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 630,
+      "bottomRightX": 304,
+      "bottomRightY": 657,
+      "content": "तिलपुष्पादिकं यद् यत्ततदग्रे निश्चय सः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.84769241016531,
+        "minimumContentConfidenceScore": 0.3835048185929423,
+        "blockTypeConfidenceScore": 0.999957920890168
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 657,
+      "bottomRightX": 337,
+      "bottomRightY": 685,
+      "content": "अग्रे कृत्वा सुतां शम्भुमिदमाह स शैलराट् ॥२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9598404540886285,
+        "minimumContentConfidenceScore": 0.8853581359556273,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 685,
+      "bottomRightX": 377,
+      "bottomRightY": 770,
+      "content": "The king of the mountains (Himālaya) putting his daughter in front of him said thus (to Śaṅkara) after he had offered the sesamums, the flowers and whatever other things he had brought. 25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980210780206943,
+        "minimumContentConfidenceScore": 0.9357776099802425,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 771,
+      "bottomRightX": 252,
+      "bottomRightY": 796,
+      "content": "# हिमवानुवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9771404135029087,
+        "minimumContentConfidenceScore": 0.9595009082534294,
+        "blockTypeConfidenceScore": 0.9875396321970337
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 796,
+      "bottomRightX": 289,
+      "bottomRightY": 823,
+      "content": "भगवंतनयेयं मे त्वमाराधयितुं प्रति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9429399481927925,
+        "minimumContentConfidenceScore": 0.8232930213925475,
+        "blockTypeConfidenceScore": 0.9998357565780523
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 823,
+      "bottomRightX": 335,
+      "bottomRightY": 850,
+      "content": "समादिष्टा समानीता त्वदाराधनकांक्षिणी ॥२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9630910976700584,
+        "minimumContentConfidenceScore": 0.8859022783421219,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 845,
+      "bottomRightX": 147,
+      "bottomRightY": 864,
+      "content": "Himarvat said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9166739380182892,
+        "minimumContentConfidenceScore": 0.7543856497690237,
+        "blockTypeConfidenceScore": 0.9996850290835055
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 868,
+      "bottomRightX": 372,
+      "bottomRightY": 936,
+      "content": "O Lord ! this daughter of mine has been advised to propitate you, and she desires to worship you, hence she has been brought here. 26",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9905105621235545,
+        "minimumContentConfidenceScore": 0.8294181221953095,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 941,
+      "bottomRightX": 180,
+      "bottomRightY": 966,
+      "content": "1. गणानपि तदा सुरान् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9573577898972466,
+        "minimumContentConfidenceScore": 0.8194177086036613,
+        "blockTypeConfidenceScore": 0.6231794403554749
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 107,
+      "bottomRightX": 670,
+      "bottomRightY": 131,
+      "content": "सखिभ्यां सह नित्यं त्वां सेवतामीश शंकर ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9843514820095661,
+        "minimumContentConfidenceScore": 0.9536810426922222,
+        "blockTypeConfidenceScore": 0.9994740869545118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 132,
+      "bottomRightX": 692,
+      "bottomRightY": 158,
+      "content": "अनुजानीहि सेवायै मयि ते यद्यनुग्रहः ॥२७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9604017150016252,
+        "minimumContentConfidenceScore": 0.9075430868284027,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 158,
+      "bottomRightX": 734,
+      "bottomRightY": 199,
+      "content": "O Śaṅkara ! should you be favourably disposed of towards me allow her to serve you. 27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989247483783489,
+        "minimumContentConfidenceScore": 0.9888930877721034,
+        "blockTypeConfidenceScore": 0.9987820932744726
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 534,
+      "topLeftY": 200,
+      "bottomRightX": 615,
+      "bottomRightY": 220,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998283723443046,
+        "minimumContentConfidenceScore": 0.9997387615048174,
+        "blockTypeConfidenceScore": 0.9999396837375756
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 224,
+      "bottomRightX": 667,
+      "bottomRightY": 250,
+      "content": "अय तां शंकरोऽस्यत् प्रथमारूढयौवनाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8671287379879494,
+        "minimumContentConfidenceScore": 0.5893426950078796,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 251,
+      "bottomRightX": 705,
+      "bottomRightY": 277,
+      "content": "फूल्लेन्दीवरपत्राभ्यां पूर्णचन्द्रनिभाननाम् ॥२८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8871346041256043,
+        "minimumContentConfidenceScore": 0.7532575529955882,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 277,
+      "bottomRightX": 655,
+      "bottomRightY": 300,
+      "content": "समग्रनीचकेशीषप्राप्तवेशविजृम्भिकाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9567907961441549,
+        "minimumContentConfidenceScore": 0.9136992380168591,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 300,
+      "bottomRightX": 714,
+      "bottomRightY": 327,
+      "content": "कम्बुग्रीवां विशालाक्षीं चारूकर्णयुगोज्ज्वलाम् ॥२९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9351264286060906,
+        "minimumContentConfidenceScore": 0.8368918395537984,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 327,
+      "bottomRightX": 521,
+      "bottomRightY": 346,
+      "content": "Mārkaṇḍeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996284983740699,
+        "minimumContentConfidenceScore": 0.9990237652610566,
+        "blockTypeConfidenceScore": 0.9996976574692449
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 346,
+      "bottomRightX": 735,
+      "bottomRightY": 438,
+      "content": "Śaṅkara beheld her to be at the first flush of her youth, her complexion was like the hue of the petals of blue lotus. She had been shining in splendour with the waist-long tuft of hair, with a conch like throat, a pair of big eyes, and a pair of good looking ears looked charming. 28-29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964344396460988,
+        "minimumContentConfidenceScore": 0.8154146938484478,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 439,
+      "bottomRightX": 646,
+      "bottomRightY": 464,
+      "content": "मृणालायतपर्यन्तवाहुयुग्ममनोरमाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9650359042815193,
+        "minimumContentConfidenceScore": 0.9308410699610018,
+        "blockTypeConfidenceScore": 0.9980093606341613
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 464,
+      "bottomRightX": 674,
+      "bottomRightY": 488,
+      "content": "राजीवकुण्डलप्रस्थधनपीनोन्नतस्तनौ ॥३०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9480376155977717,
+        "minimumContentConfidenceScore": 0.8979846995346373,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 488,
+      "bottomRightX": 679,
+      "bottomRightY": 513,
+      "content": "विभ्रती क्षीणसन्मध्यां रक्तपाणितलद्वयाम्¹ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8043350604594734,
+        "minimumContentConfidenceScore": 0.7899079139173465,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 513,
+      "bottomRightX": 677,
+      "bottomRightY": 537,
+      "content": "स्थलपद्मप्रतीकाश-पादयुग्ममनोरमाम् ॥३१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9695184732019584,
+        "minimumContentConfidenceScore": 0.93943090788339,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 537,
+      "bottomRightX": 734,
+      "bottomRightY": 621,
+      "content": "Her two charming long arms were like the stems of lotus, the pair of her thickly placed and well developed high breasts resembled the buds of lotus, her two palms were red, and she looked beautiful with the two land-lotus like feet.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998466241745754,
+        "minimumContentConfidenceScore": 0.9975554747075044,
+        "blockTypeConfidenceScore": 0.9999169180254854
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 624,
+      "bottomRightX": 683,
+      "bottomRightY": 650,
+      "content": "मध्यक्षीणां महासत्त्वां वृत्तस्थूलधनोज्ज्वलाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.983863362528687,
+        "minimumContentConfidenceScore": 0.9698563073364826,
+        "blockTypeConfidenceScore": 0.9999378958168175
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 650,
+      "bottomRightX": 713,
+      "bottomRightY": 674,
+      "content": "सुजङ् घां नागनासोरुं निम्ननाभिविभूषिताम् ॥३२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8094396380905591,
+        "minimumContentConfidenceScore": 0.643621438074539,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 674,
+      "bottomRightX": 679,
+      "bottomRightY": 699,
+      "content": "सुवृत्तचारूजङ् घाग्रां त्रिगम्भीरां षडुन्तताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8728290150307055,
+        "minimumContentConfidenceScore": 0.5897292429929434,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 699,
+      "bottomRightX": 690,
+      "bottomRightY": 724,
+      "content": "सर्वलक्षणसम्पूर्णां त्रिषु लोकेषु दुर्लभाम् ॥३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9492190648179631,
+        "minimumContentConfidenceScore": 0.8632392030739048,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 726,
+      "bottomRightX": 733,
+      "bottomRightY": 834,
+      "content": "She with a waspish middle was of high spirit, her buttocks were round and thick, the thighs were like the trunk of the elephant. she was adorned with a deep navel, the lower portions of her thighs were round and well-shaped, she with three deep and six high⁶ was endowed with all the auspicious signs, the type of whom was rare in the three worlds. 32-33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958945592725648,
+        "minimumContentConfidenceScore": 0.7977330349226773,
+        "blockTypeConfidenceScore": 0.9999487426325072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 847,
+      "bottomRightX": 654,
+      "bottomRightY": 871,
+      "content": "1. मृदाल...V. 2. -- मध्यां तु M. 3. ...द्रयम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8768076932694531,
+        "minimumContentConfidenceScore": 0.4943878584565645,
+        "blockTypeConfidenceScore": 0.9840505730744558
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 872,
+      "bottomRightX": 637,
+      "bottomRightY": 894,
+      "content": "4. जघनान्नागनासारू M. 5. -- जंघायां V.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8656475938815985,
+        "minimumContentConfidenceScore": 0.4868101936249938,
+        "blockTypeConfidenceScore": 0.9996726392850753
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 896,
+      "bottomRightX": 692,
+      "bottomRightY": 917,
+      "content": "6. (a) Three deep : the naval, the voice, the intellect.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99899514007007,
+        "minimumContentConfidenceScore": 0.9923000586560573,
+        "blockTypeConfidenceScore": 0.9883509578673235
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 918,
+      "bottomRightX": 721,
+      "bottomRightY": 962,
+      "content": "(b) Six high : the nose, the eyes, the teeth, the forehead the head and the chest.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982303911889683,
+        "minimumContentConfidenceScore": 0.9714526196546612,
+        "blockTypeConfidenceScore": 0.9805937624997353
+      },
+      "type": "references"
+    }
+  ]
+}

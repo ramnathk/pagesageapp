@@ -1,0 +1,574 @@
+{
+  "index": 21,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1023,
+    "width": 777
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9552686354121561,
+    "minimumPageConfidenceScore": 0.21916249619609973
+  },
+  "blocks": [
+    {
+      "topLeftX": 68,
+      "topLeftY": 14,
+      "bottomRightX": 99,
+      "bottomRightY": 33,
+      "content": "104",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999439747713518,
+        "minimumContentConfidenceScore": 0.9999439747713518,
+        "blockTypeConfidenceScore": 0.9999997799213883
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 652,
+      "topLeftY": 23,
+      "bottomRightX": 754,
+      "bottomRightY": 45,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967933254393683,
+        "minimumContentConfidenceScore": 0.9967933254393683,
+        "blockTypeConfidenceScore": 0.9999969189133933
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 205,
+      "topLeftY": 62,
+      "bottomRightX": 285,
+      "bottomRightY": 88,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9086127697068574,
+        "minimumContentConfidenceScore": 0.7310579684139177,
+        "blockTypeConfidenceScore": 0.9791009540852945
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 92,
+      "bottomRightX": 313,
+      "bottomRightY": 124,
+      "content": "एवमस्त्विति लोकेश प्रोक्त्वा वृषभवाहनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9354986219905825,
+        "minimumContentConfidenceScore": 0.7674869144017663,
+        "blockTypeConfidenceScore": 0.9994524141444627
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 119,
+      "bottomRightX": 346,
+      "bottomRightY": 148,
+      "content": "हरेण सार्धं कैलासं गन्तुं चक्रे मनस्ततः ॥ १०६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.970583014440295,
+        "minimumContentConfidenceScore": 0.9238657430700049,
+        "blockTypeConfidenceScore": 0.9985918589317638
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 157,
+      "bottomRightX": 187,
+      "bottomRightY": 179,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9028481935453475,
+        "minimumContentConfidenceScore": 0.8429220092524778,
+        "blockTypeConfidenceScore": 0.9836801604101468
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 189,
+      "bottomRightX": 397,
+      "bottomRightY": 254,
+      "content": "\"O yes, I shall do this\" Brahmā having said thus to Mahādeva made up his mind to accompany Hara to Kailāsa. 109",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948344101617088,
+        "minimumContentConfidenceScore": 0.9496965589244926,
+        "blockTypeConfidenceScore": 0.9996091463601251
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 260,
+      "bottomRightX": 303,
+      "bottomRightY": 289,
+      "content": "ब्रह्मणा सहितं शम्भुं कैलासगमनोत्सुकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9685321796318591,
+        "minimumContentConfidenceScore": 0.9010554627986435,
+        "blockTypeConfidenceScore": 0.9998991591117187
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 288,
+      "bottomRightX": 348,
+      "bottomRightY": 313,
+      "content": "समासेदुर्गणा दृष्ट्वा नन्दिभूज्झिमुखारुच ये ॥ ११० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9522669773505671,
+        "minimumContentConfidenceScore": 0.7077020201512604,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 317,
+      "bottomRightX": 394,
+      "bottomRightY": 380,
+      "content": "Observing Mahādeva about to proceed to Kailāsa with Brahmā His retinue Nandī, Bhṛāgī and all others arrived there. 110",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9832189430985913,
+        "minimumContentConfidenceScore": 0.718554865955034,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 384,
+      "bottomRightX": 278,
+      "bottomRightY": 411,
+      "content": "ततः पर्वतसंकाशो वृषभः पुरतो विधेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847308365928562,
+        "minimumContentConfidenceScore": 0.9202920553882219,
+        "blockTypeConfidenceScore": 0.9999783043793048
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 412,
+      "bottomRightX": 332,
+      "bottomRightY": 438,
+      "content": "उपतस्ये सिताभ्रस्य सदृशो गैरिको यथा ॥ १११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9415565440220679,
+        "minimumContentConfidenceScore": 0.7391333415531649,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 443,
+      "bottomRightX": 391,
+      "bottomRightY": 531,
+      "content": "Then the mountain like white bull (of Hara) appeared in front of Brahma (of redish colour) it looked as if the white cloud was in contrast with the saffron mountain heap. 111",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923371160974723,
+        "minimumContentConfidenceScore": 0.7600327784999603,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 534,
+      "bottomRightX": 311,
+      "bottomRightY": 560,
+      "content": "वासुक्याचारुच ये सर्पा यथास्थानञ्च ते हरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9786219660692418,
+        "minimumContentConfidenceScore": 0.8730714062274408,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 560,
+      "bottomRightX": 338,
+      "bottomRightY": 588,
+      "content": "भूपयाचक्रू रुद्गम्य शिरोवाल्लादिषु द्रुतम् ॥ ११२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.88802068982511,
+        "minimumContentConfidenceScore": 0.6940167632700646,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 591,
+      "bottomRightX": 385,
+      "bottomRightY": 658,
+      "content": "Vāsukt and other serpents immediately by climbing up to the head, arms and other parts of the body of Hara adorned Him. 112",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9925185340328101,
+        "minimumContentConfidenceScore": 0.8922401643855573,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 670,
+      "bottomRightX": 294,
+      "bottomRightY": 697,
+      "content": "ततो ब्रह्मा च विष्णुरुच महादेवः सतीपतिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916336939782641,
+        "minimumContentConfidenceScore": 0.9462661040849687,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 697,
+      "bottomRightX": 321,
+      "bottomRightY": 726,
+      "content": "सर्वैः सुरगणैः सार्धं जग्भुः प्रालेयपर्वतम् ॥ ११३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9529615800841469,
+        "minimumContentConfidenceScore": 0.7490557341574143,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 730,
+      "bottomRightX": 381,
+      "bottomRightY": 798,
+      "content": "There after Mahādeva, husband of Satī, Brahmā and Viṣṇu accompanied by all the gods proceeded to the Himālayas (mountain). 113",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917877957392166,
+        "minimumContentConfidenceScore": 0.9165898435771445,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 807,
+      "bottomRightX": 303,
+      "bottomRightY": 835,
+      "content": "ततस्तानौषधिप्रस्थानं निःसृत्य नगराद्गिरिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.927407249968142,
+        "minimumContentConfidenceScore": 0.8455973103379237,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 835,
+      "bottomRightX": 321,
+      "bottomRightY": 862,
+      "content": "सर्वैरमाये सहित उपतस्ये सुरोत्तमान् ॥ ११४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9171154774644893,
+        "minimumContentConfidenceScore": 0.6924620310005803,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 869,
+      "bottomRightX": 378,
+      "bottomRightY": 935,
+      "content": "Then Himālaya along with the ministers came out from the city of Oṣadhiprastha and received the Supreme gods with due regards. 114",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967262301769977,
+        "minimumContentConfidenceScore": 0.9293021841574135,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 75,
+      "bottomRightX": 658,
+      "bottomRightY": 100,
+      "content": "ततः सम्पूजितास्तेन सुरौषा गिरिणा सह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987598455550523,
+        "minimumContentConfidenceScore": 0.9736304613231285,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 459,
+      "topLeftY": 100,
+      "bottomRightX": 697,
+      "bottomRightY": 125,
+      "content": "सचिवैः पौरवगैश्च मुमुदुस्ते सुरर्षभाः ॥ ११५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9344865261384092,
+        "minimumContentConfidenceScore": 0.7692879252641625,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 125,
+      "bottomRightX": 751,
+      "bottomRightY": 167,
+      "content": "Being worshipped by Himālaya and his ministers and the nobles these superior gods were delighted. 115",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998537263459154,
+        "minimumContentConfidenceScore": 0.9993253732228927,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 166,
+      "bottomRightX": 639,
+      "bottomRightY": 191,
+      "content": "ततो ददर्श तत्रैव गिरीन्द्रस्य पुरे हरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.938340057264881,
+        "minimumContentConfidenceScore": 0.5934686388835266,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 190,
+      "bottomRightX": 709,
+      "bottomRightY": 217,
+      "content": "विजयामौषधिप्रस्ये सखौभिर्गौ तमात्मजाम् ॥ ११६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9478398101653975,
+        "minimumContentConfidenceScore": 0.832400850697214,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 219,
+      "bottomRightX": 751,
+      "bottomRightY": 284,
+      "content": "Hara then saw Vijayā, the daughter of Gautama being surrounded by her friends in that very city of Himālaya, namely, Oṣdhiprastha. 116",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993731745834254,
+        "minimumContentConfidenceScore": 0.9884964406052138,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 286,
+      "bottomRightX": 667,
+      "bottomRightY": 312,
+      "content": "सापि सर्वान् सुरवरान् प्रणम्य हरमुक्तवान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.986143213454778,
+        "minimumContentConfidenceScore": 0.9658987028356458,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 311,
+      "bottomRightX": 711,
+      "bottomRightY": 339,
+      "content": "चुक्रेश मातृभगिनीं पृच्छन्ती गिरीशं सतीम् ॥ ११७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.974893220751566,
+        "minimumContentConfidenceScore": 0.835870491863542,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 341,
+      "bottomRightX": 748,
+      "bottomRightY": 407,
+      "content": "Vijayā after paying her obeisance to Mahesvara and to all other gods asked Hara about Satī, her aunt, and started crying. 117",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9876852095616193,
+        "minimumContentConfidenceScore": 0.7429503690424405,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 408,
+      "bottomRightX": 656,
+      "bottomRightY": 433,
+      "content": "क्व सती ते महादेव शोभसे न तया विना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943909394537945,
+        "minimumContentConfidenceScore": 0.9717500482007273,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 433,
+      "bottomRightX": 699,
+      "bottomRightY": 462,
+      "content": "विस्मृतापि त्वया तात मद्भू दो नापसर्पति ॥ ११८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8807604683380663,
+        "minimumContentConfidenceScore": 0.2996387238168977,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 464,
+      "bottomRightX": 748,
+      "bottomRightY": 545,
+      "content": "She kept on asking : \"O Mahādeva ! where is Satī? Without her you have lost your splendour. O father ! you might have forgotten her but she is ever alive in my heart. 118",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9702336034827566,
+        "minimumContentConfidenceScore": 0.5925504603895534,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 449,
+      "topLeftY": 549,
+      "bottomRightX": 667,
+      "bottomRightY": 577,
+      "content": "ममात्रे सा पुरा प्राणान् यदा त्यजति कोपतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9492967077704375,
+        "minimumContentConfidenceScore": 0.663643402447976,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 576,
+      "bottomRightX": 701,
+      "bottomRightY": 604,
+      "content": "तदैवाहं शोकशल्यविद्वा नाप्नोमि वै सुखम् ॥ ११९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9689794877911997,
+        "minimumContentConfidenceScore": 0.8525552291980154,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 603,
+      "bottomRightX": 743,
+      "bottomRightY": 670,
+      "content": "In the past when in great rage she had given up her life in front of me since then being afflicted by grief I have never felt happy.\" 119",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997687705643286,
+        "minimumContentConfidenceScore": 0.9955217841911594,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 673,
+      "bottomRightX": 664,
+      "bottomRightY": 701,
+      "content": "इत्युक्त्वा वदनं वस्त्रप्रान्तेनाच्छाद्य सा भूशम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.946705344929542,
+        "minimumContentConfidenceScore": 0.8281427559369836,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 699,
+      "bottomRightX": 699,
+      "bottomRightY": 727,
+      "content": "रुदन्ती प्रापतद्भूमौ¹ कस्मलञ्चाविशत्तदा ॥ १२० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9365723010327599,
+        "minimumContentConfidenceScore": 0.793503004679229,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 728,
+      "bottomRightX": 741,
+      "bottomRightY": 793,
+      "content": "She saying thus covered her face with the end of her shawl, cried very bitterly and fell on the ground and then fainted. 120",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999933101556802,
+        "minimumContentConfidenceScore": 0.9990569587340519,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 837,
+      "bottomRightX": 699,
+      "bottomRightY": 862,
+      "content": "इति श्रीकासिकापुराणे विजयाशोके शब्दादशोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9389187973658969,
+        "minimumContentConfidenceScore": 0.813773833951858,
+        "blockTypeConfidenceScore": 0.9555942865275068
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 861,
+      "bottomRightX": 734,
+      "bottomRightY": 907,
+      "content": "Here ends the eighteenth chapter of the holy Kālikāpurāṇa, namely the arrest of tears of Sambhu by Śanaiśvara.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9757276043947631,
+        "minimumContentConfidenceScore": 0.7564145314308158,
+        "blockTypeConfidenceScore": 0.9999134615475722
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 917,
+      "bottomRightX": 511,
+      "bottomRightY": 941,
+      "content": "1. साप्ततद्भूमौ M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8886586061335038,
+        "minimumContentConfidenceScore": 0.6953228541830345,
+        "blockTypeConfidenceScore": 0.5088213302252297
+      },
+      "type": "text"
+    }
+  ]
+}

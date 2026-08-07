@@ -1,0 +1,561 @@
+{
+  "index": 77,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 743
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9560798235535324,
+    "minimumPageConfidenceScore": 0.2019895572018641
+  },
+  "blocks": [
+    {
+      "topLeftX": 36,
+      "topLeftY": 51,
+      "bottomRightX": 68,
+      "bottomRightY": 70,
+      "content": "532",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999763971175267,
+        "minimumContentConfidenceScore": 0.9999763971175267,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 623,
+      "topLeftY": 49,
+      "bottomRightX": 721,
+      "bottomRightY": 72,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973798151751063,
+        "minimumContentConfidenceScore": 0.9973798151751063,
+        "blockTypeConfidenceScore": 0.9999964237415606
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 97,
+      "bottomRightX": 306,
+      "bottomRightY": 124,
+      "content": "वंतिका¹ दीपकृत्येषु सदा पञ्चविधाः स्मृताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9333728062905988,
+        "minimumContentConfidenceScore": 0.7501385421490816,
+        "blockTypeConfidenceScore": 0.9959853586393895
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 124,
+      "bottomRightX": 374,
+      "bottomRightY": 213,
+      "content": "The weaks are of five kinds; weaks made of fibres of lotus stem, thread made of kuśagrass, thread made of śāṇa (a kind of wild fibre) and thread made of bādari (?) or the thread made of the cells of fruits, 112-113a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9856737904955889,
+        "minimumContentConfidenceScore": 0.7737309772995544,
+        "blockTypeConfidenceScore": 0.9999781851762466
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 215,
+      "bottomRightX": 341,
+      "bottomRightY": 240,
+      "content": "तैजसं दारवं लोहं मातिक्यं नारिकेलजम् ॥११३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8706175130077387,
+        "minimumContentConfidenceScore": 0.7372690029824478,
+        "blockTypeConfidenceScore": 0.9934237227598565
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 240,
+      "bottomRightX": 305,
+      "bottomRightY": 265,
+      "content": "तृणस्वजोद्भवं वापि दीपपात्रं प्रशस्यते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8879716650181726,
+        "minimumContentConfidenceScore": 0.6138290479146401,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 265,
+      "bottomRightX": 342,
+      "bottomRightY": 291,
+      "content": "दीपवृक्षाश्च कर्तव्यास्तैजसार्थैस्तु भैरव ॥११४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.93360067480558,
+        "minimumContentConfidenceScore": 0.8642614045925062,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 292,
+      "bottomRightX": 379,
+      "bottomRightY": 401,
+      "content": "The container of oil of lamp is to be made of metals, wood, iron, earth, cells of coconut and made of grass are stated to be the best ones. O Bhairava I for putting the lamp dīpavṛkṣa (a tree like structure of metal) is to be made of metals. 113b-114",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9879450259468965,
+        "minimumContentConfidenceScore": 0.6010865917311126,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 403,
+      "bottomRightX": 308,
+      "bottomRightY": 429,
+      "content": "वृक्षेषु दीपो दातव्यो न तु भूमौ कदाचन।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9871326636565788,
+        "minimumContentConfidenceScore": 0.920812140106024,
+        "blockTypeConfidenceScore": 0.9999371806494093
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 429,
+      "bottomRightX": 350,
+      "bottomRightY": 454,
+      "content": "सर्वसहा वसुमती सहते न त्विदं द्रयम् ॥११५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9232185257697358,
+        "minimumContentConfidenceScore": 0.7006056709239878,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 455,
+      "bottomRightX": 312,
+      "bottomRightY": 478,
+      "content": "अकार्यपादधातं च दीपतापं तथैव च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9547067007160935,
+        "minimumContentConfidenceScore": 0.9033428275496054,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 479,
+      "bottomRightX": 351,
+      "bottomRightY": 505,
+      "content": "तस्माद् यथा तु पृथ्वी तापं नाप्नोति वै तथा ॥११६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923000186642865,
+        "minimumContentConfidenceScore": 0.9832507845944471,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 505,
+      "bottomRightX": 315,
+      "bottomRightY": 528,
+      "content": "दीपं दद्यान्महादेव्यै अय्येभ्योऽपि च भैरव।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9067635455876502,
+        "minimumContentConfidenceScore": 0.7324380475395563,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 529,
+      "bottomRightX": 383,
+      "bottomRightY": 653,
+      "content": "Lamps are to be put on dīpavṛkṣas, and never on the ground. Although the earth is praised as all tolerant, she cannot tolerate these two the kicking of the earth without purpose, so also the heat of lamp. O Bhairaval therefore a lamp is to be offered to the great goddess and other gods in such way so that the earth does not have to bear the burnt.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993677577595295,
+        "minimumContentConfidenceScore": 0.9814682260702667,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 332,
+      "topLeftY": 654,
+      "bottomRightX": 381,
+      "bottomRightY": 672,
+      "content": "115-117a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998177330539094,
+        "minimumContentConfidenceScore": 0.9998177330539094,
+        "blockTypeConfidenceScore": 0.9735525774642637
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 672,
+      "bottomRightX": 352,
+      "bottomRightY": 698,
+      "content": "कुर्वन्तं पृथिवीतापं यो दीपयुत्सृजेन्नरः ॥११७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.970815740299187,
+        "minimumContentConfidenceScore": 0.9044987175641993,
+        "blockTypeConfidenceScore": 0.999991059383269
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 698,
+      "bottomRightX": 312,
+      "bottomRightY": 722,
+      "content": "स ताभ्रतापं नरकं प्राप्तोत्येव शतं समाः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8476849105752597,
+        "minimumContentConfidenceScore": 0.5490965840799857,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 723,
+      "bottomRightX": 383,
+      "bottomRightY": 789,
+      "content": "If a person, who, by offering a lamp causes the earth to suffer from heat he goes to the hell called tāmratāpa and remains there for one hundred years. 117b-118a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989003695746007,
+        "minimumContentConfidenceScore": 0.9687450785787993,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 790,
+      "bottomRightX": 353,
+      "bottomRightY": 816,
+      "content": "सुवृत्तवतिः सुस्नेहः पात्रमग्नः सुदर्शनः³ ॥११८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9592915847821596,
+        "minimumContentConfidenceScore": 0.8899882955915527,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 816,
+      "bottomRightX": 317,
+      "bottomRightY": 842,
+      "content": "सूच्छ्रये वृक्षकोटी तु दीपं दद्यात् प्रयत्नतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9291700560497828,
+        "minimumContentConfidenceScore": 0.8088172685820186,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 843,
+      "bottomRightX": 385,
+      "bottomRightY": 910,
+      "content": "One should put, with care, a lamp with round wicks, with good oil covering a good looking container, fully on high place on the curve of a dīpavṛkṣa. 118b-119a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999484469004575,
+        "minimumContentConfidenceScore": 0.9997248982067153,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 919,
+      "bottomRightX": 351,
+      "bottomRightY": 945,
+      "content": "1. कातिका M. 2. पात्रतापनरकं M. 3. पात्रेऽप्यन्ते सुदर्शने M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9430213834102311,
+        "minimumContentConfidenceScore": 0.7579097456646369,
+        "blockTypeConfidenceScore": 0.8948456564819423
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 91,
+      "bottomRightX": 701,
+      "bottomRightY": 118,
+      "content": "अभ्यते यस्य तापस्तु दीपस्य चतुरङ्गुलात् ॥११९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9409140189588183,
+        "minimumContentConfidenceScore": 0.6916317302622671,
+        "blockTypeConfidenceScore": 0.9997898781764606
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 118,
+      "bottomRightX": 658,
+      "bottomRightY": 144,
+      "content": "न स दीप इति ख्यातो ह्योपवह्निस्तु स श्रुतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.920195854360606,
+        "minimumContentConfidenceScore": 0.6739336696117119,
+        "blockTypeConfidenceScore": 0.9999840262101118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 146,
+      "bottomRightX": 724,
+      "bottomRightY": 211,
+      "content": "If the heat of the lamp is felt from a distance of four digits that is not a desired lamp, it is called ogha-vahni (stream of fire) (agha vahni=sinful fire) 119b-120a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987808072790944,
+        "minimumContentConfidenceScore": 0.9775614977496785,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 211,
+      "bottomRightX": 692,
+      "bottomRightY": 237,
+      "content": "नेत्राद्धादकरः स्वचिर्वृतापविवर्जितः ॥१२०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.863432268743949,
+        "minimumContentConfidenceScore": 0.7865635623609385,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 237,
+      "bottomRightX": 655,
+      "bottomRightY": 263,
+      "content": "सुशिखः शब्दरहितो निर्धूमो नातिह्रस्वकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8661392120289642,
+        "minimumContentConfidenceScore": 0.7042770933049793,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 263,
+      "bottomRightX": 695,
+      "bottomRightY": 289,
+      "content": "दक्षिणावर्तवतिस्तु प्रदीपः श्रीविवृद्धये ॥१२१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9470631930911564,
+        "minimumContentConfidenceScore": 0.8810128068123427,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 290,
+      "bottomRightX": 727,
+      "bottomRightY": 379,
+      "content": "A good lamp is pleasing to the eyes, with good light it does not cause heat in far places, it is with good flames, without sound, smokeless, not very short, with wick plied south way round; offering of such lamp brings prosperity. 120b-121",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996413362213876,
+        "minimumContentConfidenceScore": 0.994045548821921,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 381,
+      "bottomRightX": 662,
+      "bottomRightY": 407,
+      "content": "दोपवृक्षस्थिते पात्रं शुद्धस्नेहप्रपूरिते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9462234195399587,
+        "minimumContentConfidenceScore": 0.927472302653126,
+        "blockTypeConfidenceScore": 0.9999693641511719
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 407,
+      "bottomRightX": 701,
+      "bottomRightY": 433,
+      "content": "दक्षिणावर्तवर्त्या तु चारुदीपः प्रदीपकः ॥१२२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8795959916361674,
+        "minimumContentConfidenceScore": 0.6573774280750764,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 433,
+      "bottomRightX": 666,
+      "bottomRightY": 458,
+      "content": "उत्तमः प्रोच्यते पुत्रं सर्वतुष्टिप्रदायकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776418482470892,
+        "minimumContentConfidenceScore": 0.9654901808616021,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 458,
+      "bottomRightX": 704,
+      "bottomRightY": 487,
+      "content": "वृक्षेण वचितो दीपो मध्यमः परिक्रीतितः ॥१२३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9181352553481387,
+        "minimumContentConfidenceScore": 0.701974674961038,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 490,
+      "bottomRightX": 734,
+      "bottomRightY": 602,
+      "content": "O my sons I if a container of oil of lamp full with pure oil is put on a dīpavṛkṣa, with wick plied south way round, burns brightly that is called the best lamp; it causes satisfaction to all. The lamp without the dīpavṛkṣa is said to be medium one. 122-123",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942691206768611,
+        "minimumContentConfidenceScore": 0.7641058676336423,
+        "blockTypeConfidenceScore": 0.9999629272857378
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 451,
+      "topLeftY": 612,
+      "bottomRightX": 670,
+      "bottomRightY": 639,
+      "content": "विहीनः पात्रतैलांध्यामधमः परिक्रीतितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9237122169501153,
+        "minimumContentConfidenceScore": 0.7925747766643624,
+        "blockTypeConfidenceScore": 0.9999469546810004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 639,
+      "bottomRightX": 705,
+      "bottomRightY": 666,
+      "content": "शाणं वा दारवं वस्त्रं जीर्णं मलिनमेव वा ॥१२४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9832748728281966,
+        "minimumContentConfidenceScore": 0.9091172153624628,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 667,
+      "bottomRightX": 672,
+      "bottomRightY": 694,
+      "content": "उपयुक्तं च नादद्याद् वतिकार्थं तु साधकः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9336787856944113,
+        "minimumContentConfidenceScore": 0.7170655964802888,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 694,
+      "bottomRightX": 707,
+      "bottomRightY": 721,
+      "content": "उपादद्यान्नूलमेव³ सततं श्रीविवृद्धये ॥१२५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9569037764606366,
+        "minimumContentConfidenceScore": 0.8302604442885801,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 719,
+      "bottomRightX": 740,
+      "bottomRightY": 854,
+      "content": "A lamp without the oil and the container of oil is called the worse one. The cloth made of fibre of śāṇa, or wood, and made of worn out and dirty cloth, must not be used by an adept for wick, similarly used wicks should not be used again. The new one should always be used for the growth of lusture. 124-125",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996134304801133,
+        "minimumContentConfidenceScore": 0.9782650704345578,
+        "blockTypeConfidenceScore": 0.9999649536978265
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 854,
+      "bottomRightX": 681,
+      "bottomRightY": 880,
+      "content": "कोषजं रोमजं वस्त्रं वतिकार्थं न चादयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9437793726825564,
+        "minimumContentConfidenceScore": 0.764915008555485,
+        "blockTypeConfidenceScore": 0.9999455243228242
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 880,
+      "bottomRightX": 718,
+      "bottomRightY": 909,
+      "content": "न मिश्रीकृत्य दद्यात् तु दीपे स्नेहभूतादिकान् ॥१२६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.954450515318117,
+        "minimumContentConfidenceScore": 0.8082504566921401,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 914,
+      "bottomRightX": 692,
+      "bottomRightY": 943,
+      "content": "1. ...वर्तवर्तया V. 2. दीपः M. 3. दद्यात् तृणमेव M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9809689587940461,
+        "minimumContentConfidenceScore": 0.8359729151977311,
+        "blockTypeConfidenceScore": 0.9977877313727433
+      },
+      "type": "references"
+    }
+  ]
+}

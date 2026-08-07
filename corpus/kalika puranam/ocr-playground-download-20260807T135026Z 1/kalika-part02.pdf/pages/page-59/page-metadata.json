@@ -1,0 +1,561 @@
+{
+  "index": 58,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9537762657482257,
+    "minimumPageConfidenceScore": 0.18363914513817128
+  },
+  "blocks": [
+    {
+      "topLeftX": 57,
+      "topLeftY": 54,
+      "bottomRightX": 79,
+      "bottomRightY": 72,
+      "content": "44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999634040871428,
+        "minimumContentConfidenceScore": 0.9999634040871428,
+        "blockTypeConfidenceScore": 0.999999724901756
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 636,
+      "topLeftY": 36,
+      "bottomRightX": 738,
+      "bottomRightY": 58,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948623658059885,
+        "minimumContentConfidenceScore": 0.9948623658059885,
+        "blockTypeConfidenceScore": 0.9999626438515625
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 200,
+      "topLeftY": 111,
+      "bottomRightX": 260,
+      "bottomRightY": 135,
+      "content": "# नवमोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8850362581585886,
+        "minimumContentConfidenceScore": 0.8175742724963551,
+        "blockTypeConfidenceScore": 0.7545690239387604
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 152,
+      "bottomRightX": 276,
+      "bottomRightY": 171,
+      "content": "# CHAPTER NINE",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.960239498197506,
+        "minimumContentConfidenceScore": 0.8807970468833343,
+        "blockTypeConfidenceScore": 0.9984020535610041
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 186,
+      "bottomRightX": 331,
+      "bottomRightY": 209,
+      "content": "(Persuasion of Hara for Marrying a Wife)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999526329395499,
+        "minimumContentConfidenceScore": 0.9984523462483319,
+        "blockTypeConfidenceScore": 0.9355163914209658
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 234,
+      "bottomRightX": 266,
+      "bottomRightY": 257,
+      "content": "# मार्जण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8467985784725037,
+        "minimumContentConfidenceScore": 0.5447804485141927,
+        "blockTypeConfidenceScore": 0.7978681675843294
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 267,
+      "bottomRightX": 313,
+      "bottomRightY": 292,
+      "content": "वाल्यं व्यतीत्य सा प्राप यौवनं शोभनं ततः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9373529225250616,
+        "minimumContentConfidenceScore": 0.7943558693579885,
+        "blockTypeConfidenceScore": 0.9944967580001992
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 294,
+      "bottomRightX": 315,
+      "bottomRightY": 322,
+      "content": "अतीव रूपेणाङ्गेन सर्वाङ्गसुमनोहरा ॥ १ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9489154642661123,
+        "minimumContentConfidenceScore": 0.8310969534230608,
+        "blockTypeConfidenceScore": 0.9998781829478556
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 326,
+      "bottomRightX": 175,
+      "bottomRightY": 347,
+      "content": "Mārkapdeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8008589402997367,
+        "minimumContentConfidenceScore": 0.6736987041032584,
+        "blockTypeConfidenceScore": 0.9036187296278727
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 351,
+      "bottomRightX": 373,
+      "bottomRightY": 417,
+      "content": "Satl, thereafter, crossing her childhood attained the charming youth, her body looked handsome with every limb ladden with beauty. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9877605799924665,
+        "minimumContentConfidenceScore": 0.9159505134077432,
+        "blockTypeConfidenceScore": 0.9992854935942628
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 420,
+      "bottomRightX": 327,
+      "bottomRightY": 449,
+      "content": "तां वीक्ष्य दक्षो लोकेशः प्रौढिन्तान्तर्वयःस्थिताम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7525304249254308,
+        "minimumContentConfidenceScore": 0.3850337997005465,
+        "blockTypeConfidenceScore": 0.9997291106819199
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 449,
+      "bottomRightX": 332,
+      "bottomRightY": 476,
+      "content": "चिन्तयामास भर्गाय कथं दास्य इमां सुताम् ॥ २ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9693071490580051,
+        "minimumContentConfidenceScore": 0.7654239772488766,
+        "blockTypeConfidenceScore": 0.9999877215940446
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 477,
+      "bottomRightX": 373,
+      "bottomRightY": 544,
+      "content": "Dakṣa having observed Satl reaching her blossoming youth pondered over the matter how he would get his daughter to Bharga. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996515531635728,
+        "minimumContentConfidenceScore": 0.9952223853424783,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 546,
+      "bottomRightX": 305,
+      "bottomRightY": 576,
+      "content": "अथ सापि स्वयं भर्गं प्राप्तुमेच्छतदान्वहम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9238373779988314,
+        "minimumContentConfidenceScore": 0.8009471532339849,
+        "blockTypeConfidenceScore": 0.999984503032491
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 576,
+      "bottomRightX": 323,
+      "bottomRightY": 603,
+      "content": "आराध्यामास च तं गृहे मातुरनुज्ञया ॥ ३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9581037960634888,
+        "minimumContentConfidenceScore": 0.7493952286625908,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 604,
+      "bottomRightX": 373,
+      "bottomRightY": 664,
+      "content": "Satl, on her part, with a view to having Mahādeva for her husband, under the instruction of her mother started worshipping Him (Mahādeva) every day at home. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997372779902379,
+        "minimumContentConfidenceScore": 0.9948593065248995,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 665,
+      "bottomRightX": 305,
+      "bottomRightY": 694,
+      "content": "आश्विनं नन्दकाख्यायां लवणैः समुद्रोदनैः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7224802681070428,
+        "minimumContentConfidenceScore": 0.6465112130077745,
+        "blockTypeConfidenceScore": 0.9999806884689187
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 694,
+      "bottomRightX": 335,
+      "bottomRightY": 723,
+      "content": "पूजयित्वा हरं पदचाहवन्दे सा निनाय तत् ॥ ४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9686732303453837,
+        "minimumContentConfidenceScore": 0.7652983123977115,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 723,
+      "bottomRightX": 373,
+      "bottomRightY": 802,
+      "content": "On the eighth day of the black fortnight of the moon, called Nandakā, in the month of Āśvina (September-October) she worshipped Maheśvara with the offerings of rice cooked with molasses and salt, thus she passed the day. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976436173953843,
+        "minimumContentConfidenceScore": 0.9354556831531942,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 802,
+      "bottomRightX": 296,
+      "bottomRightY": 831,
+      "content": "कात्तिकस्य चतुर्दश्यां सापूषैः पायसंहरेम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8247624180863116,
+        "minimumContentConfidenceScore": 0.6569154226396825,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 831,
+      "bottomRightX": 332,
+      "bottomRightY": 861,
+      "content": "समाकीर्णैः समाराध्य सस्मार परमेश्वरम् ॥ ५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9603251628243941,
+        "minimumContentConfidenceScore": 0.8853019911612657,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 860,
+      "bottomRightX": 373,
+      "bottomRightY": 934,
+      "content": "On the fourteenth day of the black fortnight of the moon in the month of Kārttika (October-November) she worshipped Hara with the rice-cake and the rice cooked in milk, thus she remembered Hara. 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974531661917245,
+        "minimumContentConfidenceScore": 0.9568933846523836,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 945,
+      "bottomRightX": 175,
+      "bottomRightY": 968,
+      "content": "1. शंकरं परमेश्वरीं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9428655089512267,
+        "minimumContentConfidenceScore": 0.8826868480078991,
+        "blockTypeConfidenceScore": 0.7987003075648657
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 81,
+      "bottomRightX": 650,
+      "bottomRightY": 111,
+      "content": "कृष्णाष्टम्यां मार्गशीर्षे सतिलैः सयवोदनैः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9250408425602843,
+        "minimumContentConfidenceScore": 0.865619047328642,
+        "blockTypeConfidenceScore": 0.9983685451009486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 111,
+      "bottomRightX": 678,
+      "bottomRightY": 139,
+      "content": "पूजयित्वा हरं नीलैर्निनाय दिवसं पुनः ॥ ६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9614567781629281,
+        "minimumContentConfidenceScore": 0.7456333768460539,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 139,
+      "bottomRightX": 723,
+      "bottomRightY": 235,
+      "content": "On the eighth day of the black fortnight of the moon in the month of Agrahāyaṇa (November-December) she worshipped Hara with boiled rice mixed with sesames, barley corns and porridge, and figs (nila); thus she passed the day. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977030858626523,
+        "minimumContentConfidenceScore": 0.9723367783331791,
+        "blockTypeConfidenceScore": 0.9999450475372202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 238,
+      "bottomRightX": 660,
+      "bottomRightY": 268,
+      "content": "पौषे तु कृष्णसप्तम्यां कृत्वा जागरणं निशि।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9597313373587443,
+        "minimumContentConfidenceScore": 0.8007552267685258,
+        "blockTypeConfidenceScore": 0.9999246654044206
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 268,
+      "bottomRightX": 683,
+      "bottomRightY": 295,
+      "content": "अपूजयच्छ्रवं प्रातः क्रसरान्नेन सा सती ॥ ७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9181689043736045,
+        "minimumContentConfidenceScore": 0.6604725275439977,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 300,
+      "bottomRightX": 725,
+      "bottomRightY": 399,
+      "content": "In the night of the seventh day of the black fortnight of the moon in the month of Pauṣa (December-January) Satl worshipped Śiva with the offerings of phaseolus mangos (mudga). 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9890344052181094,
+        "minimumContentConfidenceScore": 0.8215841001532906,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 461,
+      "topLeftY": 403,
+      "bottomRightX": 658,
+      "bottomRightY": 432,
+      "content": "माघस्य पौर्णमास्यान्तु कृत्वा जागरणं निशि।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9657292696134517,
+        "minimumContentConfidenceScore": 0.8608072349881168,
+        "blockTypeConfidenceScore": 0.9999581592914675
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 462,
+      "topLeftY": 432,
+      "bottomRightX": 671,
+      "bottomRightY": 459,
+      "content": "आर्द्रवस्त्रा नदीतीरे ह्यकरोढरपूजनम् ॥ ८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9449734051830391,
+        "minimumContentConfidenceScore": 0.8030187068182455,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 466,
+      "bottomRightX": 727,
+      "bottomRightY": 540,
+      "content": "On the bright full-moon-night in the month of Māgha (January-February) Satl passed sleepless night and worshipped Hara, in wet clothes, on the bank of a river. 8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952150752969563,
+        "minimumContentConfidenceScore": 0.8919833093663694,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 463,
+      "topLeftY": 541,
+      "bottomRightX": 668,
+      "bottomRightY": 571,
+      "content": "नानाविश्वैः फलैः पुष्पैः सम्यक् तत्कालसम्भवैः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9609823652289207,
+        "minimumContentConfidenceScore": 0.8715878464575866,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 464,
+      "topLeftY": 571,
+      "bottomRightX": 687,
+      "bottomRightY": 599,
+      "content": "चकार नियताहारं तं मासं हरमानसा ॥ ९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9640422625894929,
+        "minimumContentConfidenceScore": 0.7337684511341229,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 606,
+      "bottomRightX": 731,
+      "bottomRightY": 677,
+      "content": "She having paid all her attention to Hara lived on a restricted diet, for the entire month, which consisted of different flowers and fruits that were grown in that season. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999691485332854,
+        "minimumContentConfidenceScore": 0.9997656747520695,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 465,
+      "topLeftY": 678,
+      "bottomRightX": 663,
+      "bottomRightY": 709,
+      "content": "चतुर्दश्यां कृष्णपक्षे तपस्यस्य विशेषतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9410770107299216,
+        "minimumContentConfidenceScore": 0.7801002766992853,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 465,
+      "topLeftY": 709,
+      "bottomRightX": 695,
+      "bottomRightY": 736,
+      "content": "कृत्वा जागरणं देवं बिल्वपत्रं रपूजयत् ॥ १० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9642910893520591,
+        "minimumContentConfidenceScore": 0.8051448637302087,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 737,
+      "bottomRightX": 734,
+      "bottomRightY": 833,
+      "content": "On the fourteenth day of the black fortnight of the moon in the month of Phālguna (February-March) she passed the night without sleep and worshipped Hara with the leaves of the wood-apple tree (bilva). 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969118882120853,
+        "minimumContentConfidenceScore": 0.9449436384762677,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 831,
+      "bottomRightX": 671,
+      "bottomRightY": 861,
+      "content": "चैत्रे शुक्लचतुर्दश्यां पालाशैः कुसुमैः शिवम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9784411325268538,
+        "minimumContentConfidenceScore": 0.9331186818293575,
+        "blockTypeConfidenceScore": 0.9999691257472011
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 468,
+      "topLeftY": 860,
+      "bottomRightX": 706,
+      "bottomRightY": 887,
+      "content": "अपूजयद्विवारात्रौ तं स्मरन्ती निनाय तम् ॥ ११ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9722121997435003,
+        "minimumContentConfidenceScore": 0.7998878410659779,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 911,
+      "bottomRightX": 490,
+      "bottomRightY": 933,
+      "content": "1. दीपैः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9486287673212918,
+        "minimumContentConfidenceScore": 0.8492772367079424,
+        "blockTypeConfidenceScore": 0.999395497680276
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 938,
+      "bottomRightX": 492,
+      "bottomRightY": 958,
+      "content": "2. दमनैः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9775527866066142,
+        "minimumContentConfidenceScore": 0.9364758463131797,
+        "blockTypeConfidenceScore": 0.999943378794853
+      },
+      "type": "references"
+    }
+  ]
+}

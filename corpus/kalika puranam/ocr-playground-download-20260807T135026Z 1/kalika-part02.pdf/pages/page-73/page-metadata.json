@@ -1,0 +1,600 @@
+{
+  "index": 72,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 771
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9591159169630908,
+    "minimumPageConfidenceScore": 0.25805918124926247
+  },
+  "blocks": [
+    {
+      "topLeftX": 56,
+      "topLeftY": 46,
+      "bottomRightX": 77,
+      "bottomRightY": 65,
+      "content": "58",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998619747005729,
+        "minimumContentConfidenceScore": 0.9998619747005729,
+        "blockTypeConfidenceScore": 0.9999996148625269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 632,
+      "topLeftY": 24,
+      "bottomRightX": 735,
+      "bottomRightY": 45,
+      "content": "Kālikāpurāṇa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995975848809772,
+        "minimumContentConfidenceScore": 0.995975848809772,
+        "blockTypeConfidenceScore": 0.9999975241245367
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 87,
+      "bottomRightX": 304,
+      "bottomRightY": 112,
+      "content": "ब्रह्माय नारदाद्याश्च मुनयः सामगीतिभिः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9234084959088193,
+        "minimumContentConfidenceScore": 0.7882701659138593,
+        "blockTypeConfidenceScore": 0.9967278375964772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 114,
+      "bottomRightX": 347,
+      "bottomRightY": 140,
+      "content": "ऋचा यजुभिः सुश्राव्यैस्तोपयामासुरीश्वरम् ॥ १६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9489151220968207,
+        "minimumContentConfidenceScore": 0.8435635620069971,
+        "blockTypeConfidenceScore": 0.9999436171854098
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 145,
+      "bottomRightX": 383,
+      "bottomRightY": 191,
+      "content": "Then Brahmā, Nārada and other sages made Śambhu pleased by reciting melodious Sāmon, Rk and Yajus. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9530512452266987,
+        "minimumContentConfidenceScore": 0.7129642026541939,
+        "blockTypeConfidenceScore": 0.9998597103448076
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 197,
+      "bottomRightX": 300,
+      "bottomRightY": 223,
+      "content": "वाद्यं चक्षुर्गुणाः सर्वे ननतुश्चाप्सरोगणाः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.719888272173833,
+        "minimumContentConfidenceScore": 0.5659641384043202,
+        "blockTypeConfidenceScore": 0.9998911737632742
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 224,
+      "bottomRightX": 336,
+      "bottomRightY": 250,
+      "content": "पुष्पवृष्टिञ्च मृग्जुर्मथा गगनसंगताः ॥ २० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9569233529112097,
+        "minimumContentConfidenceScore": 0.7797248431694251,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 258,
+      "bottomRightX": 378,
+      "bottomRightY": 327,
+      "content": "The gaṇas played their musical instruments, the groups of celestial nymphs danced and the clouds gathering in the sky started raining flowers. 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985529802618274,
+        "minimumContentConfidenceScore": 0.9691757322192087,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 332,
+      "bottomRightX": 296,
+      "bottomRightY": 360,
+      "content": "अथ शम्भुमुपागत्य गरुडेनातिवेगिना।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9834559602440726,
+        "minimumContentConfidenceScore": 0.9751829753917424,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 364,
+      "bottomRightX": 328,
+      "bottomRightY": 391,
+      "content": "सार्धं कमलया वेदमुवाच गरुडध्वजः ॥ २१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9578294047584262,
+        "minimumContentConfidenceScore": 0.8356594710329903,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 395,
+      "bottomRightX": 380,
+      "bottomRightY": 437,
+      "content": "Then Viṣṇu accompanied by Kamalā arrived there in his superfast mount Garuḍa and then thus spoke to Hara. 21",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964065639772038,
+        "minimumContentConfidenceScore": 0.944930455725321,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 442,
+      "bottomRightX": 267,
+      "bottomRightY": 466,
+      "content": "# श्री भगवानुवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8884319392406157,
+        "minimumContentConfidenceScore": 0.7549147422790544,
+        "blockTypeConfidenceScore": 0.5923427871642247
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 468,
+      "bottomRightX": 305,
+      "bottomRightY": 494,
+      "content": "स्निग्धनीलाञ्जनस्यामशोभया शोभसे हर।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.944450101548723,
+        "minimumContentConfidenceScore": 0.9080206626529619,
+        "blockTypeConfidenceScore": 0.9998522023325969
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 496,
+      "bottomRightX": 347,
+      "bottomRightY": 521,
+      "content": "दाक्षायथ्या यथा चाहं प्रातिलोम्येन पद्मया ॥ २२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9280728805224461,
+        "minimumContentConfidenceScore": 0.5979790504249312,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 525,
+      "bottomRightX": 176,
+      "bottomRightY": 547,
+      "content": "Śrī Bhagavān said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9231863219483694,
+        "minimumContentConfidenceScore": 0.7048620274919918,
+        "blockTypeConfidenceScore": 0.7961221718243234
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 549,
+      "bottomRightX": 380,
+      "bottomRightY": 618,
+      "content": "O Hara ! you are shining in the company of Dākṣāyaṇī of blue complexion, as smooth as collyrium; the position is the just reverse of mine, who am shining with Padmā. 22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.986665123029451,
+        "minimumContentConfidenceScore": 0.8132139676926831,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 623,
+      "bottomRightX": 345,
+      "bottomRightY": 652,
+      "content": "कुरु त्वमनया सार्धं रक्षा देवस्य वा नृणाम् ॥ २३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969494716506249,
+        "minimumContentConfidenceScore": 0.9919786575752407,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 653,
+      "bottomRightX": 306,
+      "bottomRightY": 678,
+      "content": "अनया सह संसारसारिणां मङ्गलं सदा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9659914647718425,
+        "minimumContentConfidenceScore": 0.882720877046511,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 683,
+      "bottomRightX": 334,
+      "bottomRightY": 711,
+      "content": "कुरु दस्यून् यथायोग्यं हनिष्यसि च शंकर ॥ २४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.981511988572103,
+        "minimumContentConfidenceScore": 0.9257731505525102,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 715,
+      "bottomRightX": 374,
+      "bottomRightY": 786,
+      "content": "O Śaṅkara ! being assisted by her do protect gods and human beings, and keep always yourself engaged in the welfare of all the people of this world, and kill the dacoits.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981715910032696,
+        "minimumContentConfidenceScore": 0.9645424575552333,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 350,
+      "topLeftY": 792,
+      "bottomRightX": 378,
+      "bottomRightY": 812,
+      "content": "23-24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999285050104202,
+        "minimumContentConfidenceScore": 0.9999285050104202,
+        "blockTypeConfidenceScore": 0.5615939941685971
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 842,
+      "bottomRightX": 157,
+      "bottomRightY": 863,
+      "content": "1. प्रतिलोमेन M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9615062466659986,
+        "minimumContentConfidenceScore": 0.9199157381748574,
+        "blockTypeConfidenceScore": 0.9620252366476798
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 868,
+      "bottomRightX": 374,
+      "bottomRightY": 933,
+      "content": "2. While Lakṣmī is of golden complexion Viṣṇu is blue, Dākṣāyaṇī is of dark complexion and Śiva is as white as ice.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994719935263824,
+        "minimumContentConfidenceScore": 0.9929142235782275,
+        "blockTypeConfidenceScore": 0.9994076424796892
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 68,
+      "bottomRightX": 673,
+      "bottomRightY": 95,
+      "content": "य एवेनां साभिलापो दृष्ट्वा श्रुत्वायवा भवेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9243743403259055,
+        "minimumContentConfidenceScore": 0.8135715752434871,
+        "blockTypeConfidenceScore": 0.9993670419143387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 95,
+      "bottomRightX": 699,
+      "bottomRightY": 124,
+      "content": "तं हनिष्यसि भूतेश नात्र कार्या विचारणा ॥ २५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9835663265905921,
+        "minimumContentConfidenceScore": 0.9422097650012343,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 127,
+      "bottomRightX": 729,
+      "bottomRightY": 195,
+      "content": "After seeing her or hearing about her beauty, if anybody desires her amorously, O Lord of the creatures ! you must kill him without any consideration. 25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930564591216942,
+        "minimumContentConfidenceScore": 0.8233792900711596,
+        "blockTypeConfidenceScore": 0.9998927231492597
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 543,
+      "topLeftY": 201,
+      "bottomRightX": 621,
+      "bottomRightY": 223,
+      "content": "# मार्कण्डेय उवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9412517447055494,
+        "minimumContentConfidenceScore": 0.834769115749689,
+        "blockTypeConfidenceScore": 0.9912789608357382
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 228,
+      "bottomRightX": 661,
+      "bottomRightY": 255,
+      "content": "एवमस्त्विति सर्वज्ञः प्रोवाच परमेश्वरम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9315058321895214,
+        "minimumContentConfidenceScore": 0.8296022013956091,
+        "blockTypeConfidenceScore": 0.99996864893943
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 258,
+      "bottomRightX": 694,
+      "bottomRightY": 286,
+      "content": "प्रहृष्टमानसं प्रीत्या प्रसन्नवदनो द्विजाः ॥ २६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993565758086009,
+        "minimumContentConfidenceScore": 0.9760333969202655,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 295,
+      "bottomRightX": 522,
+      "bottomRightY": 316,
+      "content": "Mārkandeya said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9713294250207797,
+        "minimumContentConfidenceScore": 0.9238244164188337,
+        "blockTypeConfidenceScore": 0.9952716158013846
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 318,
+      "bottomRightX": 733,
+      "bottomRightY": 390,
+      "content": "O twice-born ones ! then the omniscient Śambhu with the expression of satisfaction visible on his face, said in great pleasure to Parameśvara (Viṣṇu) \"Yes, it will be so done.\" 26",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996725492253185,
+        "minimumContentConfidenceScore": 0.9166233987865976,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 394,
+      "bottomRightX": 668,
+      "bottomRightY": 420,
+      "content": "अथ ब्रह्मा तदा दृष्ट्वा दक्षवां चारुहासिनीम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9627304519624932,
+        "minimumContentConfidenceScore": 0.810059113998786,
+        "blockTypeConfidenceScore": 0.9999902249342363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 421,
+      "bottomRightX": 702,
+      "bottomRightY": 448,
+      "content": "स्मराविष्टमना ववत्र वीक्षांचक्रे तदीयकम् ॥ २७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9033815426506403,
+        "minimumContentConfidenceScore": 0.554328477717421,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 450,
+      "bottomRightX": 732,
+      "bottomRightY": 517,
+      "content": "At that moment Brahmā having observed the daughter of Dakṣa, who was wearing a sweet smile, started casting lustful glances at her face. 27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979218387488799,
+        "minimumContentConfidenceScore": 0.9554673245425775,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 518,
+      "bottomRightX": 675,
+      "bottomRightY": 547,
+      "content": "मुहुर्मुहस्तदा ब्रह्मा पश्यति स्म सतीमुखम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9817739173528265,
+        "minimumContentConfidenceScore": 0.9387887966357308,
+        "blockTypeConfidenceScore": 0.999991059383269
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 547,
+      "bottomRightX": 702,
+      "bottomRightY": 575,
+      "content": "तदेन्द्रियविकारञ्च प्राप्तवानवशः पुनः ॥ २८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901711047374482,
+        "minimumContentConfidenceScore": 0.9686123703037802,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 577,
+      "bottomRightX": 733,
+      "bottomRightY": 646,
+      "content": "Brahmā looked at the face of Satī with amorous desire again and again, and he lost his control over himself; visible signs of excitement appeared on his limbs. 28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.990179176357424,
+        "minimumContentConfidenceScore": 0.7503809160405789,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 650,
+      "bottomRightX": 671,
+      "bottomRightY": 679,
+      "content": "अथ तस्य पपाताशु तेजो भूमौ द्विजोत्तमाः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942520686832287,
+        "minimumContentConfidenceScore": 0.9819839044031912,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 684,
+      "bottomRightX": 680,
+      "bottomRightY": 712,
+      "content": "तज्ज्वलहृद्गाभासं मुनीनां पुरतस्तदा ॥ २९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9364137062670773,
+        "minimumContentConfidenceScore": 0.6720612866619834,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 716,
+      "bottomRightX": 733,
+      "bottomRightY": 786,
+      "content": "O superior most of the twice-born ones ! then he discharged his semen on the earth in full view of the sages which (semen) looked like burning fire. 29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999100681135478,
+        "minimumContentConfidenceScore": 0.9993842600435087,
+        "blockTypeConfidenceScore": 0.9999794964234012
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 794,
+      "bottomRightX": 668,
+      "bottomRightY": 824,
+      "content": "ततस्तस्मात् समभवन्त्रोयदाः शब्दसंयुताः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8725327811920893,
+        "minimumContentConfidenceScore": 0.6246814074902005,
+        "blockTypeConfidenceScore": 0.9999516033710262
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 824,
+      "bottomRightX": 666,
+      "bottomRightY": 851,
+      "content": "सम्बर्तश्च तथावर्तः पुष्करो द्रोण एव च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9785254114336265,
+        "minimumContentConfidenceScore": 0.9151805363870524,
+        "blockTypeConfidenceScore": 0.9999901057270286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 460,
+      "topLeftY": 851,
+      "bottomRightX": 699,
+      "bottomRightY": 879,
+      "content": "गर्जन्तश्चाथ मुञ्चन्तस्तोयानि द्विजसत्तमाः ॥ ३० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9732187214607327,
+        "minimumContentConfidenceScore": 0.9116449047269961,
+        "blockTypeConfidenceScore": 0.9999811652878874
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 884,
+      "bottomRightX": 495,
+      "bottomRightY": 906,
+      "content": "1. तं श्वेः M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8867617373040766,
+        "minimumContentConfidenceScore": 0.5506012761821267,
+        "blockTypeConfidenceScore": 0.9995551896616988
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 913,
+      "bottomRightX": 536,
+      "bottomRightY": 939,
+      "content": "2. \"\"\"हृद्गमुञ्चन्तम् M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8634614625430737,
+        "minimumContentConfidenceScore": 0.6074581839430994,
+        "blockTypeConfidenceScore": 0.9996547699275403
+      },
+      "type": "references"
+    }
+  ]
+}

@@ -1,0 +1,600 @@
+{
+  "index": 53,
+  "dimensions": {
+    "dpi": 129,
+    "height": 1024,
+    "width": 784
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9620376095905102,
+    "minimumPageConfidenceScore": 0.1954852527020435
+  },
+  "blocks": [
+    {
+      "topLeftX": 42,
+      "topLeftY": 35,
+      "bottomRightX": 191,
+      "bottomRightY": 58,
+      "content": "Chapter Fifty Eight",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999339244395534,
+        "minimumContentConfidenceScore": 0.9998840228101262,
+        "blockTypeConfidenceScore": 0.9999723813321091
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 694,
+      "topLeftY": 37,
+      "bottomRightX": 724,
+      "bottomRightY": 54,
+      "content": "417",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999713905890374,
+        "minimumContentConfidenceScore": 0.9999713905890374,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 166,
+      "topLeftY": 106,
+      "bottomRightX": 267,
+      "bottomRightY": 129,
+      "content": "# अष्टपञ्चाशोऽध्यायः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9473222178423932,
+        "minimumContentConfidenceScore": 0.9241418055144026,
+        "blockTypeConfidenceScore": 0.5309079889384792
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 143,
+      "topLeftY": 137,
+      "bottomRightX": 286,
+      "bottomRightY": 157,
+      "content": "# CHAPTER FIFTY-EIGHT",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9798791698943999,
+        "minimumContentConfidenceScore": 0.9399133253553882,
+        "blockTypeConfidenceScore": 0.990107199487355
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 160,
+      "bottomRightX": 280,
+      "bottomRightY": 182,
+      "content": "(Worship of Kāmākhyā)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812427333833439,
+        "minimumContentConfidenceScore": 0.9446101363149929,
+        "blockTypeConfidenceScore": 0.8764881773417832
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 185,
+      "bottomRightX": 254,
+      "bottomRightY": 210,
+      "content": "श्री भगवानुवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9889621570751495,
+        "minimumContentConfidenceScore": 0.9797266039033127,
+        "blockTypeConfidenceScore": 0.9826379243268829
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 211,
+      "bottomRightX": 310,
+      "bottomRightY": 241,
+      "content": "देव्यास्तन्त्रं विशेषेण शृणुतं साम्प्रतं युवाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.897284259749385,
+        "minimumContentConfidenceScore": 0.625144387687714,
+        "blockTypeConfidenceScore": 0.9999029730532689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 243,
+      "bottomRightX": 328,
+      "bottomRightY": 270,
+      "content": "येन चाराधिता देवी नचिराद्धरदा भवेत् ॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9594596718305471,
+        "minimumContentConfidenceScore": 0.8595056473132769,
+        "blockTypeConfidenceScore": 0.9999929667012066
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 276,
+      "bottomRightX": 173,
+      "bottomRightY": 298,
+      "content": "The Lord (Śiva) said :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9855817806276217,
+        "minimumContentConfidenceScore": 0.9322818774529592,
+        "blockTypeConfidenceScore": 0.9571177731840497
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 304,
+      "bottomRightX": 375,
+      "bottomRightY": 374,
+      "content": "Now listen to the special rites (tantra) of the Goddess (Kāmākhyā). When the Goddess is propitiated by this tantra she grants boons within no time. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934910750027963,
+        "minimumContentConfidenceScore": 0.9082793103993018,
+        "blockTypeConfidenceScore": 0.9999501729989247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 376,
+      "bottomRightX": 317,
+      "bottomRightY": 404,
+      "content": "पूर्वतन्त्राद्विशेषेण तथा वै तन्त्रमुत्तरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9819450312414517,
+        "minimumContentConfidenceScore": 0.9331884676292572,
+        "blockTypeConfidenceScore": 0.9974633591473784
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 404,
+      "bottomRightX": 331,
+      "bottomRightY": 429,
+      "content": "विशेषेण च सामान्यात् कथितं भवतोः पुरा ॥२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744449247086228,
+        "minimumContentConfidenceScore": 0.9033302293775937,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 431,
+      "bottomRightX": 377,
+      "bottomRightY": 499,
+      "content": "The rite (tantra) of the Goddess is the most excellent one. This is special and different from the common one, which has already been stated to you. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999305986241547,
+        "minimumContentConfidenceScore": 0.9993728435224438,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 501,
+      "bottomRightX": 320,
+      "bottomRightY": 528,
+      "content": "पुनर्देव्या विशेषेण पूजायां भक्तिकर्मणि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9886220938435212,
+        "minimumContentConfidenceScore": 0.9521130363303913,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 528,
+      "bottomRightX": 338,
+      "bottomRightY": 554,
+      "content": "यानि तन्त्राणि शेषाणि तानि वस्याम्यहं पुनः ॥३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9654032113874902,
+        "minimumContentConfidenceScore": 0.7910076837825535,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 556,
+      "bottomRightX": 380,
+      "bottomRightY": 619,
+      "content": "Once more I shall now speak to you specially the rest of rites which are used in devotion to, and the worship of the Goddess (Kāmākhyā). 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999414236318378,
+        "minimumContentConfidenceScore": 0.9990799309322719,
+        "blockTypeConfidenceScore": 0.9999874831811497
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 619,
+      "bottomRightX": 314,
+      "bottomRightY": 646,
+      "content": "यः कुर्यात् तु महामायाभक्तिमेकाग्रमानसः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923839582924903,
+        "minimumContentConfidenceScore": 0.9719152507902834,
+        "blockTypeConfidenceScore": 0.9997120732882576
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 646,
+      "bottomRightX": 335,
+      "bottomRightY": 671,
+      "content": "अङ्गिना चाङ्गिमन्त्रेण तेन कार्यमिदं शुभम् ॥४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9044008805758795,
+        "minimumContentConfidenceScore": 0.6702412521853148,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 671,
+      "bottomRightX": 381,
+      "bottomRightY": 740,
+      "content": "Whoever is ardently devoted to Mahāmāyā he should perform this auspicious act with the main mantra or a constituent of it (with the body or the body-mantra). 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990482427402336,
+        "minimumContentConfidenceScore": 0.9800175272333487,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 742,
+      "bottomRightX": 319,
+      "bottomRightY": 770,
+      "content": "फलं पुष्पं च ताम्बूलमन्नपानादिकं च यत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932851907896582,
+        "minimumContentConfidenceScore": 0.9572938012054055,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 770,
+      "bottomRightX": 337,
+      "bottomRightY": 796,
+      "content": "अदत्त्वा तु महादेव्यै न भोक्तव्यं कदाचन ॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9873833415624659,
+        "minimumContentConfidenceScore": 0.9570065400651052,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 796,
+      "bottomRightX": 319,
+      "bottomRightY": 820,
+      "content": "पथि वा पर्वताग्रे वा सभायामपि साधकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9808961498697663,
+        "minimumContentConfidenceScore": 0.9303411420277732,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 821,
+      "bottomRightX": 337,
+      "bottomRightY": 849,
+      "content": "यथा तथा निवेद्यैव स्वमर्थमुपकल्पयेत् ॥६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9448471715840265,
+        "minimumContentConfidenceScore": 0.7682362634582693,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 849,
+      "bottomRightX": 385,
+      "bottomRightY": 896,
+      "content": "Fruits, flowers, betel-nut or drink etc. whatsoever, should never be taken without offering them to the great Goddess.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981810247001184,
+        "minimumContentConfidenceScore": 0.9682867439272497,
+        "blockTypeConfidenceScore": 0.9999862911193472
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 916,
+      "bottomRightX": 388,
+      "bottomRightY": 941,
+      "content": "1. प्रपद्यामि M. 2. सर्व...M. 3. तन्त्रविशेषाणि M. 4. वज्र...M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9229699109491222,
+        "minimumContentConfidenceScore": 0.3973281368869628,
+        "blockTypeConfidenceScore": 0.911598819078633
+      },
+      "type": "references"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 77,
+      "bottomRightX": 725,
+      "bottomRightY": 174,
+      "content": "The adept, be he either on the road, or on the top of mountain, or in an assembly, irrespective of the circumstances, he should present something (to the Goddess) and then prepare items for his own enjoyment. 5-6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999151662910116,
+        "minimumContentConfidenceScore": 0.9985577433345906,
+        "blockTypeConfidenceScore": 0.9994728960710335
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 170,
+      "bottomRightX": 660,
+      "bottomRightY": 198,
+      "content": "दृष्ट्वैव मदिराभाण्डं रक्तवर्णास्तथा स्त्रियः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9206779797174576,
+        "minimumContentConfidenceScore": 0.7790892077496752,
+        "blockTypeConfidenceScore": 0.9998302747830303
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 198,
+      "bottomRightX": 678,
+      "bottomRightY": 226,
+      "content": "सिंहं श्वं रक्तपद्यं व्याघ्रवारणसङ्गमम् ॥७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8864598959732163,
+        "minimumContentConfidenceScore": 0.6726594250332429,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 226,
+      "bottomRightX": 663,
+      "bottomRightY": 254,
+      "content": "गुरुं राजानमथवा महामायां ततो नमेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9487984336367582,
+        "minimumContentConfidenceScore": 0.7313623284815648,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 246,
+      "bottomRightX": 728,
+      "bottomRightY": 341,
+      "content": "Whenever an adept beholds a pot full with intoxicating liquor, a woman in red colour (in her menstruation period), a lion, a corpse, a red lotus, a tiger, an elephant, his preceptor, or a king he should bow his head to Mahāmāyā. 7-8a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999371317451505,
+        "minimumContentConfidenceScore": 0.9992836073648749,
+        "blockTypeConfidenceScore": 0.9999896288992495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 340,
+      "bottomRightX": 684,
+      "bottomRightY": 367,
+      "content": "पतिव्रतायां भार्यीयां सदैव ऋतुसङ् गमः ॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9407050492805661,
+        "minimumContentConfidenceScore": 0.7743158889683482,
+        "blockTypeConfidenceScore": 0.999985933501902
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 443,
+      "topLeftY": 366,
+      "bottomRightX": 665,
+      "bottomRightY": 393,
+      "content": "क्रियते चण्डिकां ध्यात्वा तदा कार्या विभूतये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9081316520442504,
+        "minimumContentConfidenceScore": 0.6282571617644053,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 391,
+      "bottomRightX": 731,
+      "bottomRightY": 453,
+      "content": "Whenever an adept is having sexual intercourse with his devoted wife during her period, he should in order to acquire prosperity, have that after meditating upon Caṇḍikā 8b-9a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973002940256629,
+        "minimumContentConfidenceScore": 0.9289474233932933,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 449,
+      "bottomRightX": 687,
+      "bottomRightY": 476,
+      "content": "शान्तिकं पौष्टिकं वापि तथेष्टापूर्त कर्मणी ॥९॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8875821595915431,
+        "minimumContentConfidenceScore": 0.4839658467222585,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 475,
+      "bottomRightX": 669,
+      "bottomRightY": 502,
+      "content": "यदा कुर्यात् तदा नत्वा देवीयात्रां प्रमाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9372144103034797,
+        "minimumContentConfidenceScore": 0.7208920412508031,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 497,
+      "bottomRightX": 735,
+      "bottomRightY": 590,
+      "content": "Whenever an adept performs religious rites for welfare, or, a rite meant for prosperity, or a work of pity (stāpārtta), he should bow to the Goddess and start a restival in her honour. 9b-10a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9895352639652801,
+        "minimumContentConfidenceScore": 0.7796469905527109,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 590,
+      "bottomRightX": 691,
+      "bottomRightY": 617,
+      "content": "तौम्यैत्रिकं यदा पश्येत् केवलं गौतमेव वा ॥१०॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9519207790723094,
+        "minimumContentConfidenceScore": 0.7128619344164376,
+        "blockTypeConfidenceScore": 0.9999892712787918
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 450,
+      "topLeftY": 616,
+      "bottomRightX": 663,
+      "bottomRightY": 643,
+      "content": "तच्च देव्यै निवेद्यैव कर्तव्यं स्वोपयोजनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.981442789827858,
+        "minimumContentConfidenceScore": 0.925637090467066,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 641,
+      "bottomRightX": 739,
+      "bottomRightY": 721,
+      "content": "Whenever an adept witnesses playing on musical instruments accompanied by singing songs, or, listens to only singing he should present them to the Goddess and then he may enjoy these. 10a-11a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997949972977111,
+        "minimumContentConfidenceScore": 0.9374259884504402,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 715,
+      "bottomRightX": 696,
+      "bottomRightY": 743,
+      "content": "यदेव भूषणं वासो मलयोद्भवमेव वा ॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.970654486202129,
+        "minimumContentConfidenceScore": 0.8711554568358617,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 741,
+      "bottomRightX": 669,
+      "bottomRightY": 769,
+      "content": "स्वकाये परिगुञ्जीत तत्र मन्त्रं धिया न्यसेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9184956224484839,
+        "minimumContentConfidenceScore": 0.7282000252929732,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 766,
+      "bottomRightX": 746,
+      "bottomRightY": 841,
+      "content": "Whatever ornaments, clothes or sandal paste a devotee may apply to his body, while doing so he should put them on with a mantra (muttering) in his mind. 11b-12a",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999893506513989,
+        "minimumContentConfidenceScore": 0.9984394170716795,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 839,
+      "bottomRightX": 705,
+      "bottomRightY": 867,
+      "content": "व्यावामे च विधाने च सभायां वा जले स्त्रले ॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9515645795615486,
+        "minimumContentConfidenceScore": 0.7835834952738153,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 867,
+      "bottomRightX": 674,
+      "bottomRightY": 896,
+      "content": "यत्र यत्र स्वयं गच्छेत् तत्र देवीं सदा स्मरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9490595430584141,
+        "minimumContentConfidenceScore": 0.7296198882134997,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 920,
+      "bottomRightX": 499,
+      "bottomRightY": 942,
+      "content": "1. रक्तवस्त्रं M.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977918455779694,
+        "minimumContentConfidenceScore": 0.9936320697670333,
+        "blockTypeConfidenceScore": 0.9581052348167414
+      },
+      "type": "references"
+    }
+  ]
+}
