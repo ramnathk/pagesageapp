@@ -1,6 +1,9 @@
 # OCR Editor + Public Reading Site (Phase 2) — Design
 
-**Status:** approved design, not yet implemented
+**Status:** ✅ implemented (2026-08-07). Plan:
+[`../plans/2026-08-06-ocr-editor-phase2.md`](../plans/2026-08-06-ocr-editor-phase2.md).
+Sections corrected against real data during implementation are marked inline —
+see §6 (hyphen rejoining) and §10.
 **Supersedes for Phase 2:** §7 of `2026-08-06-ocr-annotation-webapp-design.md`
 (that section assumed corpus export as the Phase 2 goal; this narrows it)
 **Builds on:** Phase 1, shipped — `docs/superpowers/plans/2026-08-06-ocr-viewer-phase1.md`
@@ -155,12 +158,34 @@ site/
 
 - Blocks in Phase 1's `reading_order` (already handles the two-column pages),
   with `skip`ped blocks dropped.
-- **Hyphen rejoining across page boundaries.** Verified real: page 1 ends
-  `"…produced the purāṇa-"` and page 2 opens `"saṃhitā out of the materials…"`.
-  A trailing hyphen on the last block of a page joins to the first block of the
-  next with the hyphen removed.
+- **Hyphen rejoining across page boundaries.** Verified real: page 1 has
+  `"…produced the purāṇa-"` and page 2 has `"saṃhitā out of the materials…"`.
+  A trailing hyphen joins to the continuation with the hyphen removed.
+
+  **Corrected during implementation (2026-08-07).** This rule originally read
+  "the last block of a page joins to the first block of the next". That is wrong
+  on the real data and produces *no join at all*:
+
+  - Page 1's last **three** blocks are `references` — footnotes print below the
+    body, so the hyphenated block is not last.
+  - Page 2's first **two** blocks are `header`s (`Kālikāpurāṇa`, `ii`), so the
+    continuation is not first. `reading_order` also places headers *first*
+    within a page, not last.
+
+  The correct rule is: **the last non-skipped `text` unit joins to the next
+  non-skipped `text` unit**, evaluated after skip-dropping and reading-order
+  sorting. Both sides must be prose — never join across `references`, `table`,
+  `title`, or `image` — and the halves must sit on different pages, since within
+  a page a line break is already inside one block.
+
+  Header auto-skip (§4) is therefore a **prerequisite** of reflow, not an
+  independent convenience: without it a running head sits between the two halves
+  of the word.
 - `unit_type` → CSS class. `mula` preserves line breaks and gets verse styling;
   `reference` renders small and indented; `translation` gets its own treatment.
+- **`table` blocks render as HTML tables**, not raw Markdown pipes. The Śloka
+  Index pages are almost entirely tables, so leaving the pipe source in place
+  makes roughly a quarter of the fixture unreadable.
 - `language` + `script` → `lang="…"` attribute and font selection, so Devanagari
   renders correctly and assistive tech behaves.
 - Page-number anchors (`#p684`) permit linking to a printed page.
@@ -267,6 +292,15 @@ its response so the editor renders current state in one request.
 - **Header auto-skip:** all `header` blocks in the sample default to skipped.
 - **Hyphen rejoining:** the real page 1→2 `purāṇa-` + `saṃhitā` case joins
   correctly; a non-hyphenated boundary does not.
+
+  **Run this against the real registry, not a hand-built two-block stub.** A
+  stub places the two halves adjacent and passes even when the rule is wrong —
+  which is exactly how the original "last block → first block" wording survived
+  review. On the real page the halves are separated by three `references` blocks
+  and two `header`s. Also assert the negative cases: a `references` block ending
+  in a hyphen is never joined (citations are full of internal hyphens, e.g.
+  `Brahmāṇḍa-P.`), and a skipped block between the halves does not prevent the
+  join.
 - **Publish allowlist:** built HTML contains no confidence scores, no bounding
   boxes, no `notes`, and no scan references.
 - **`status: fixture` exclusion:** a fixture book produces no public page.
@@ -274,10 +308,26 @@ its response so the editor renders current state in one request.
 
 ## 10. Open questions
 
-None blocking. Two decisions to make at build time:
+Both resolved during implementation; kept here with their reasoning rather than
+deleted, since each was a real fork.
 
-1. **One long page per book vs. one page per printed page.** Leaning one
-   scrolling page per book with page anchors, revisited when a full-length book
-   (hundreds of pages) exists rather than a 13-page extract.
-2. **Typography.** A serif with proper Devanagari coverage; no CDN fonts, since
-   the offline-capable, no-external-assets constraint from Phase 1 still holds.
+1. **One long page per book vs. one page per printed page.** **Built as one
+   scrolling page per book** with `#p<n>` anchors, as leaned toward here. Still
+   open for a full-length book (hundreds of pages) rather than a 13-page
+   extract; tracked in `docs/ROADMAP.md`.
+2. ~~**Typography.** A serif with proper Devanagari coverage; no CDN fonts, since
+   the offline-capable, no-external-assets constraint from Phase 1 still holds.~~
+   **Resolved (2026-08-07): Noto Serif Devanagari, self-hosted.** A system font
+   stack was considered first and rejected — it is a guess about the reader's
+   machine, and the installed Devanagari families vary. The font is bundled as
+   woff2 under `ocrapp/static/fonts/` and copied into `site/fonts/` by the
+   builder; it is *not* linked from the Google Fonts CDN, which would break the
+   offline rule and route every reader's IP to a third party.
+
+   Coverage was verified against the corpus rather than assumed: **all 65
+   Devanagari and all 58 IAST Latin characters** used in the sample are present,
+   zero missing — so one family covers both scripts. Its GSUB carries the full
+   shaping set (`akhn`, `half`, `cjct`, `rkrf`, `rphf`, `nukt`, `blwf`), and a
+   browser probe confirmed conjuncts (क्ष्म्र्य, ऋद्धिः), reph/rakar, nukta and
+   halant all form correctly with no tofu. 202 KB for two weights; SIL OFL, with
+   `OFL.txt` shipped alongside as the licence requires.
