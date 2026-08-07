@@ -4,6 +4,14 @@ Nothing here touches the OCR input or the annotation layer; the whole
 `site/` tree is disposable and regenerated from those two.
 """
 from __future__ import annotations
+import html
+import json
+import re
+import shutil
+from pathlib import Path
+
+from .annotations import defaults_for, load as load_annotations
+from .config import load_books
 
 # Only these unit fields ever reach the public site. This is an allowlist, not
 # a denylist: adding a field to the annotation record must not be able to leak
@@ -69,3 +77,194 @@ def _join_into(units, unit) -> bool:
         return False
     prev["text"] = prev["text"].rstrip()[:-1] + unit["text"].lstrip()
     return True
+
+
+def _lang_attr(unit) -> str:
+    """lang= so screen readers and font fallback behave.
+
+    script is detected; language is a human annotation and is often absent, so
+    fall back to the script's usual language only for the tag, never for data.
+    """
+    lang = unit.get("language")
+    if not lang:
+        lang = "sa" if unit.get("script") == "devanagari" else "en"
+    return f' lang="{html.escape(lang, quote=True)}"'
+
+
+def _parse_table(md: str) -> list[list[str]]:
+    """Markdown pipe table -> rows of cells, dropping the |---|---| separator.
+
+    Mirrors renderTable() in the editor frontend. The Śloka Index pages are
+    almost entirely tables, so leaving them as raw pipe text would make a
+    quarter of the fixture unreadable.
+    """
+    rows = []
+    for line in md.strip().split("\n"):
+        line = line.strip()
+        if not line.startswith("|"):
+            continue
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        if all(ch in "-: " for ch in "".join(cells)):
+            continue
+        rows.append(cells)
+    return rows
+
+
+def _render_unit(unit, page_anchors: set) -> str:
+    text = unit["text"]
+    classes = ["u"]
+    if unit.get("unit_type"):
+        classes.append("t-" + re.sub(r"[^a-z]", "", unit["unit_type"].lower()))
+    classes.append("k-" + re.sub(r"[^a-z]", "", unit["type"].lower()))
+    cls = " ".join(classes)
+
+    anchor = ""
+    if unit["page"] not in page_anchors:
+        page_anchors.add(unit["page"])
+        anchor = f'<a class="pn" id="p{unit["page"]}" href="#p{unit["page"]}">{unit["page"]}</a>'
+
+    if unit["type"] == "image":
+        m = re.search(r"\(([^)]+)\)", text)
+        if not m:
+            return ""
+        src = html.escape(m.group(1), quote=True)
+        return f'{anchor}<figure class="{cls}"><img src="{src}" alt=""></figure>'
+
+    if unit["type"] == "title":
+        body = html.escape(text.lstrip("#").strip())
+        return f'{anchor}<h2 class="{cls}"{_lang_attr(unit)}>{body}</h2>'
+
+    if unit["type"] == "table":
+        rows = _parse_table(text)
+        if rows:
+            cells = "".join(
+                "<tr>" + "".join(f"<td>{html.escape(c)}</td>" for c in r) + "</tr>"
+                for r in rows
+            )
+            return (f'{anchor}<table class="{cls}"{_lang_attr(unit)}>'
+                    f"{cells}</table>")
+
+    return (f'{anchor}<p class="{cls}"{_lang_attr(unit)}>'
+            f'{html.escape(text)}</p>')
+
+
+def render_book(book, units) -> str:
+    anchors: set = set()
+    body = "\n".join(filter(None, (_render_unit(u, anchors) for u in units)))
+    src = ""
+    if book.source_note or book.source_url:
+        note = html.escape(book.source_note or "")
+        if book.source_url:
+            u = html.escape(book.source_url, quote=True)
+            note = f'{note} · <a href="{u}" rel="noopener">source scan</a>'
+        src = f'<p class="src">{note}</p>'
+    title = html.escape(book.title)
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="home" href="../">← all texts</a><h1>{title}</h1>{src}</header>
+<main>
+{body}
+</main>
+</body>
+</html>
+"""
+
+
+def render_index(books) -> str:
+    items = "\n".join(
+        f'<li><a href="{html.escape(b.slug, quote=True)}/">'
+        f'{html.escape(b.title)}</a>'
+        + (f'<span class="n">{html.escape(b.source_note)}</span>'
+           if b.source_note else "")
+        + "</li>"
+        for b in books
+    )
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PageSage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>PageSage</h1>
+<p class="src">Ancient texts, transcribed from printed editions.</p></header>
+<main><ul class="books">
+{items}
+</ul></main>
+</body>
+</html>
+"""
+
+
+def _copy_figures(ocr_dir: Path, units, dest: Path) -> None:
+    """Copy only the figures actually referenced by a published unit.
+
+    Figures are content and small (~4.5 KB). Full-page scans are not copied:
+    they are 270 KB/page reproductions of the printed page and the
+    copyright-sensitive part. The source PDF is never copied either.
+    """
+    for u in units:
+        if u["type"] != "image":
+            continue
+        m = re.search(r"\(([^)]+)\)", u["text"])
+        if not m:
+            continue
+        name = Path(m.group(1)).name  # strip any path component
+        src = ocr_dir / "pages" / f"page-{u['page']}" / name
+        if src.exists():
+            shutil.copy2(src, dest / name)
+
+
+def build(data_root, manifest, out_dir) -> list[str]:
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    books = [b for b in load_books(manifest, data_root) if b.published]
+
+    static = Path(__file__).parent / "static"
+    css = static / "site.css"
+    if css.exists():
+        shutil.copy2(css, out / "style.css")
+    # Self-hosted font + its licence. site.css references fonts/ relative to
+    # itself, so this must land beside style.css or every page 404s the font.
+    fonts = static / "fonts"
+    if fonts.is_dir():
+        shutil.copytree(fonts, out / "fonts", dirs_exist_ok=True)
+
+    built: list[str] = []
+    for b in books:
+        reg_path = b.ocr_dir / "blocks.json"
+        if not reg_path.exists():
+            continue
+        registry = json.loads(reg_path.read_text(encoding="utf-8"))
+        stored = load_annotations(b.ocr_dir)
+        ann = {}
+        for page in registry["pages"].values():
+            for blk in page["blocks"]:
+                ann[blk["id"]] = {**defaults_for(blk),
+                                  **stored.get(blk["id"], {})}
+        units = reflow(registry, ann)
+        dest = out / b.slug
+        dest.mkdir(parents=True, exist_ok=True)
+        (dest / "index.html").write_text(render_book(b, units), encoding="utf-8")
+        _copy_figures(b.ocr_dir, units, dest)
+        built.append(b.slug)
+
+    (out / "index.html").write_text(render_index(books), encoding="utf-8")
+    return built
+
+
+if __name__ == "__main__":  # pragma: no cover
+    import os
+    root = Path(os.environ.get("PAGESAGE_DATA_ROOT", "."))
+    man = Path(os.environ.get("PAGESAGE_BOOKS", "ocrapp/books.yaml"))
+    slugs = build(root, man, root / "site")
+    print(f"built {len(slugs)} book(s): {', '.join(slugs) or '(none published)'}")

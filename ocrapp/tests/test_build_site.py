@@ -3,8 +3,8 @@ import json
 
 import pytest
 
-from ocrapp.blocks import build_registry
-from ocrapp.build_site import reflow
+from ocrapp.blocks import build_registry, write_registry
+from ocrapp.build_site import build, reflow
 
 BOOK_DIR = "kalika few pgs.pdf.misrtalocr.withannotations"
 
@@ -85,6 +85,135 @@ def test_non_hyphenated_boundary_is_not_joined():
     units = reflow(reg, ann)
     assert len(units) == 2
     assert units[0]["text"] == "first page ends"
+
+
+SENTINEL = "PRIVATE-NOTE-SHOULD-NEVER-PUBLISH"
+
+
+def _publishable(tmp_path, repo_root, status="published"):
+    """Copy the fixture OCR dir into a tmp data root under the given status."""
+    import shutil
+    src = repo_root / BOOK_DIR
+    dst = tmp_path / "book.ocr"
+    shutil.copytree(src, dst)
+    (tmp_path / "sample.pdf").write_bytes(b"%PDF-1.4\n")
+    write_registry(dst, build_registry(dst, "kalikapurana"))
+    manifest = tmp_path / "books.yaml"
+    manifest.write_text(
+        "books:\n"
+        "  - slug: kalikapurana\n"
+        '    ocr_dir: "book.ocr"\n'
+        '    pdf: "sample.pdf"\n'
+        '    title: "Kālikāpurāṇa"\n'
+        '    source_url: "https://archive.org/details/example"\n'
+        '    source_note: "Tr. B.N. Śāstrī"\n'
+        f"    status: {status}\n",
+        encoding="utf-8",
+    )
+    return manifest, dst
+
+
+def test_fixture_book_produces_no_public_page(tmp_path, repo_root):
+    manifest, _ = _publishable(tmp_path, repo_root, status="fixture")
+    out = tmp_path / "site"
+    built = build(tmp_path, manifest, out)
+    assert built == []
+    assert not (out / "kalikapurana").exists()
+    assert (out / "index.html").exists()  # the (empty) book list still builds
+
+
+def test_published_book_renders(tmp_path, repo_root):
+    manifest, _ = _publishable(tmp_path, repo_root)
+    out = tmp_path / "site"
+    assert build(tmp_path, manifest, out) == ["kalikapurana"]
+    html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
+    assert "Kālikāpurāṇa" in html            # diacritics survive
+    assert "purāṇasaṃhitā" in html           # reflow joined the split word
+    assert 'lang="sa"' in html or 'lang="en"' in html
+    assert "archive.org/details/example" in html   # attribution published
+
+
+def test_publish_allowlist_leaks_nothing(tmp_path, repo_root):
+    manifest, ocr = _publishable(tmp_path, repo_root)
+    # Seed a private note and a low confidence score on a real block.
+    from ocrapp import annotations as ann
+    ann.update(ocr, "kalikapurana-p1-002", {"notes": SENTINEL})
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+    html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
+
+    assert SENTINEL not in html, "private notes must never be published"
+    assert "confidence" not in html.lower()
+    assert "_scan" not in html
+    assert "topLeftX" not in html and '"box"' not in html
+    # No scan images anywhere in the built tree.
+    assert not list(out.rglob("*.jpg"))
+
+
+def test_figure_is_copied_and_linked(tmp_path, repo_root):
+    manifest, _ = _publishable(tmp_path, repo_root)
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+    assert (out / "kalikapurana" / "img-0.jpeg").exists(), \
+        "the fixture's one figure (page-13/img-0.jpeg) must be copied"
+    html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
+    assert 'src="img-0.jpeg"' in html, "figures must be relative, not /api/ URLs"
+    assert "/api/books/" not in html, "editor-only routes 404 on a static host"
+
+
+def test_font_is_self_hosted_not_cdn(tmp_path, repo_root):
+    manifest, _ = _publishable(tmp_path, repo_root)
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+    css = (out / "style.css").read_text(encoding="utf-8")
+    assert "fonts.googleapis.com" not in css and "fonts.gstatic.com" not in css, \
+        "no CDN fonts: the site must work offline and not leak reader IPs"
+    assert (out / "fonts" / "NotoSerifDevanagari-Regular.woff2").exists()
+    assert (out / "fonts" / "OFL.txt").exists(), "OFL requires the licence ship"
+    html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
+    assert "http://" not in html.replace("http://www.w3.org", ""), \
+        "no external assets in the published page"
+
+
+def test_devanagari_font_covers_the_corpus(repo_root):
+    """The font must cover every Devanagari codepoint the corpus actually uses.
+
+    A missing glyph renders as tofu, which for a reading site is silent data
+    loss -- the text looks present but is unreadable.
+    """
+    fonttools = pytest.importorskip("fontTools.ttLib")
+    import glob
+    ttf = repo_root / "ocrapp" / "static" / "fonts" / "NotoSerifDevanagari-Regular.woff2"
+    font = fonttools.TTFont(str(ttf))
+    cmap = set()
+    for t in font["cmap"].tables:
+        cmap |= set(t.cmap)
+    chars = set()
+    for p in glob.glob(str(repo_root / BOOK_DIR / "pages" / "page-*" / "page-metadata.json")):
+        for b in json.load(open(p, encoding="utf-8"))["blocks"]:
+            chars |= set(b["content"])
+    used = {c for c in chars if "ऀ" <= c <= "ॿ" or (c.isalpha() and ord(c) < 0x900)}
+    missing = {c for c in used if ord(c) not in cmap}
+    assert not missing, f"font lacks glyphs for: {sorted(missing)}"
+
+
+def test_tables_render_as_html_not_raw_pipes(tmp_path, repo_root):
+    """The Śloka Index pages are almost entirely tables."""
+    manifest, _ = _publishable(tmp_path, repo_root)
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+    html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
+    assert "<table" in html and "<td>" in html
+    assert "| ७५.५१ |" not in html, "raw markdown pipes leaked into the page"
+
+
+def test_index_lists_only_published_books(tmp_path, repo_root):
+    manifest, _ = _publishable(tmp_path, repo_root)
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+    idx = (out / "index.html").read_text(encoding="utf-8")
+    assert "Kālikāpurāṇa" in idx
+    assert 'href="kalikapurana/' in idx
 
 
 def test_skipped_block_between_halves_does_not_block_join():

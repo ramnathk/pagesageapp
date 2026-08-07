@@ -1,0 +1,92 @@
+/* Public reading site.
+
+   Font is self-hosted, not loaded from the Google Fonts CDN: Phase 1's
+   no-external-assets rule still holds, and a CDN link would also send every
+   reader's IP to a third party. Noto Serif Devanagari (SIL OFL, see
+   fonts/OFL.txt) is verified against the corpus -- all 65 Devanagari chars AND
+   all 58 IAST Latin chars present, zero missing, so one family covers both
+   scripts. Its GSUB carries the full shaping set (akhn, half, cjct, rkrf,
+   rphf, nukt, blwf), which is what conjuncts like क्ष्म्र्य and ऋद्धिः need. */
+@font-face {
+  font-family: 'Noto Serif Devanagari';
+  src: url('fonts/NotoSerifDevanagari-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Serif Devanagari';
+  src: url('fonts/NotoSerifDevanagari-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+:root {
+  --ink: #1a1714;
+  --paper: #faf8f4;
+  --muted: #8a8175;
+  --rule: #e2ddd3;
+  --accent: #7a4b2a;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.05rem/1.75 'Noto Serif Devanagari', Georgia, 'Times New Roman', serif;
+}
+header {
+  max-width: 42rem; margin: 0 auto; padding: 3rem 1.5rem 1.25rem;
+  border-bottom: 1px solid var(--rule);
+}
+header h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .4rem; font-weight: 600; }
+.home { color: var(--muted); font-size: .8rem; text-decoration: none;
+  letter-spacing: .04em; text-transform: uppercase; }
+.home:hover { color: var(--accent); }
+.src { color: var(--muted); font-size: .85rem; margin: .3rem 0 0; }
+.src a { color: var(--accent); }
+main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.5rem 6rem; }
+
+.u { margin: 0 0 1.1rem; }
+/* Verse keeps its printed line breaks; prose reflows. */
+.t-mula { white-space: pre-wrap; font-size: 1.1rem; margin: 1.6rem 0;
+  padding-left: 1rem; border-left: 2px solid var(--rule); }
+.t-translation { color: #2f2a24; }
+.t-commentary { font-size: .97rem; }
+.t-reference, .k-references {
+  font-size: .82rem; color: #6c6459; margin: .35rem 0 .35rem 1.5rem;
+  text-indent: -1.5rem; line-height: 1.55;
+}
+h2.u { font-size: 1.25rem; font-weight: 600; margin: 2.4rem 0 1rem;
+  letter-spacing: .01em; }
+table.u { border-collapse: collapse; width: 100%; margin: 1.4rem 0;
+  font-size: .88rem; }
+table.u td { border-bottom: 1px solid var(--rule); padding: .3rem .5rem;
+  vertical-align: top; }
+table.u tr:last-child td { border-bottom: none; }
+figure.u { margin: 1.8rem 0; text-align: center; }
+figure.u img { max-width: 100%; height: auto; border: 1px solid var(--rule); }
+
+/* Printed-page marker, kept out of the reading column. */
+.pn {
+  float: left; margin-left: -3.2rem; width: 2.4rem; text-align: right;
+  color: var(--muted); font-size: .72rem; text-decoration: none;
+  padding-top: .45rem; font-family: ui-monospace, monospace;
+}
+.pn:hover { color: var(--accent); }
+@media (max-width: 46rem) {
+  .pn { float: none; margin: 0 0 0 .4rem; display: inline-block;
+        width: auto; text-align: left; padding-top: 0; }
+}
+
+.books { list-style: none; padding: 0; margin: 0; }
+.books li { padding: .9rem 0; border-bottom: 1px solid var(--rule); }
+.books a { color: var(--ink); font-size: 1.15rem; text-decoration: none; }
+.books a:hover { color: var(--accent); }
+.books .n { display: block; color: var(--muted); font-size: .82rem; }
+
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #e8e3da; --paper: #16140f; --muted: #918876;
+          --rule: #322d25; --accent: #c9915f; }
+  .t-translation { color: #d8d2c7; }
+  .t-reference, .k-references { color: #a49a89; }
+}
