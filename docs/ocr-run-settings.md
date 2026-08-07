@@ -31,6 +31,38 @@ pgs.pdf.misrtalocr.withannotations` = right settings).
 > that yields per-block scores; verify with the checklist in §4 before
 > committing a large run.
 
+### 1a. Upgrading to OCR 4 — check these before a large run
+
+OCR 4 (June 2026) adds pixel-space bounding boxes, typed block labels, and
+selectable confidence granularity. Two things to confirm rather than assume:
+
+1. **Per-block confidence may not survive the upgrade.** The public API
+   documents granularity as **word or page**; our per-block scores may be an
+   aggregate that OCR 4 exposes differently. Run the §4 checklist on a single
+   page first — if `with confidence` comes back 0, the low-confidence review
+   mechanism is dead and the run is not worth continuing.
+2. **No web UI is documented for OCR 4** (Studio API, SageMaker, Foundry,
+   self-host container). Since this whole workflow is manual-run-by-hand,
+   confirm the UI actually offers it before planning around it.
+
+Also spot-check **avagraha (ऽ)** on a page you know contains it. No published
+benchmark isolates it, so we have no prior either way.
+
+### 1b. Errors to expect in Sanskrit output, regardless of settings
+
+These are engine-independent — documented across three independent 2025–2026
+papers (see [`docs/sanskrit-ocr-model-choice.md`](sanskrit-ocr-model-choice.md)).
+Budget human review for them; no vendor setting fixes them.
+
+- **Vedic accents (udātta/anudātta)** — roughly 1 in 3 accent marks wrong even
+  from Sanskrit-fine-tuned models. If a book carries them, expect hand correction.
+- **Footnote markers over Devanāgarī** — dropped, or misread as an ascending
+  mātrā. This is why footnote linking is reconstructed from geometry (spec §6a)
+  rather than trusted from OCR.
+- **Anusvāra / visarga omission** — endemic across engines.
+- **Character confusions to grep for during review:** ba↔va, gha↔dha, ma↔bha,
+  da↔dha, ta↔Ta (भ/म, य/प, स/म, व/ब, घ/ध).
+
 ## 2. Where to put the output
 
 Unpack the export so it looks like this, at the repo root:

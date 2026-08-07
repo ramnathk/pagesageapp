@@ -313,6 +313,24 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       otherwise the index is just "every block". Should be a persistent
       affordance in the toolbar, not a separate page.
 
+### Accuracy
+
+- [ ] **B16. VLM second pass on low-confidence blocks.** Mistral scores 77.6
+      chrF++ on real printed Sanskrit scans; Claude Opus 4.7 hits 82.2 and
+      Gemini 2.5 Flash 86.3. For blocks below the 0.85 threshold, crop to
+      Mistral's bounding box and have a VLM re-read *that crop only* — geometry
+      stays fixed, the VLM contributes characters into an already-minted block.
+      **Never let a VLM mint blocks**: they emit coordinates as generated
+      tokens, the same failure that got `document_annotation` rejected in spec
+      §6a. Claude needs no new vendor or key; Gemini scores higher but its
+      4.1-point edge is inside the noise of a single-author benchmark — decide
+      on the 13-page fixture, not the paper. Test first whether it can rescue
+      page 1's `vedodharma-nūlam` (0.83): that block is genuine print
+      degradation, and if a better reader can't fix it, the pass may not pay for
+      itself. Full evidence: [`docs/sanskrit-ocr-model-choice.md`](sanskrit-ocr-model-choice.md).
+      Overlaps B14's eval harness — reuse its confusion-matrix scoring rather
+      than building a second one.
+
 ### Operations
 
 - [ ] **B9. Error logging.** No log file today; uvicorn's console output is all
