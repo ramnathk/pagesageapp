@@ -121,13 +121,50 @@ non-deterministic and need the same provenance marking as any guess (B3); and
 auto-detected. Those may still be good enough reasons — but they should be
 argued on their merits, not on price.
 
+**Would an LLM actually be better? Per task, measured 2026-08-07 — not one
+answer:**
+
+| Task | Better with an LLM? | Why |
+|---|---|---|
+| `mula` detection (B5) | **Yes, materially** | Geometry tops out at 80% precision and the errors are categorical, not tunable — see below |
+| Sanskrit vs. Hindi (B6) | **Yes, strongest case** | Language identity is a judgment about meaning; no character rule reaches it |
+| `header` auto-skip | **No** | Already 100% on all 26 blocks, deterministic, free |
+| Script detection | **No** | Unicode ranges are exact |
+
+**The B5 measurement.** `width < 35%` predicts verse at **80% precision / 100%
+recall** on the fixture. The 20 false positives are a *category* the geometry
+cannot fix — narrow because of layout, not because they're verse:
+
+```
+p6 w=20.7%  '—Kṛtya-kalpataru, Part I, p. 30'      ← citation fragment
+p6 w=21.5%  '(I) Kūrma-P. 1.1.17-20 (12th)'         ← citation fragment
+p6 w=33.3%  '"aṣṭādaśabhyastu pṛthak purāṇam ...'   ← IAST śloka in English prose
+```
+
+The third is the point: that **is** Sanskrit verse, transliterated, quoted
+inside English prose. Geometry sees "narrow box"; a reader sees a śloka with a
+pāda break at the `/`. **The distinguishing evidence lives in the text, which
+geometry structurally cannot reach.** Patching it means adding daṇḍa detection,
+`॥४८॥` marker matching, and citation-shape rules — i.e. reimplementing a
+language model, badly.
+
+So the honest tradeoff is **not** accuracy-vs-cost. It's: better labels, against
+a network dependency in an offline-capable repo, non-determinism, and (for
+`language`) overriding the spec's own rule that it is never auto-detected.
+
 - [ ] **B12. Test Haiku on the classification task.** Cheap enough to just try:
       run the 237 fixture blocks through `claude-haiku-4-5` via the Batch API,
       ask for `unit_type` + `language`, and measure accuracy against
-      hand-labelled ground truth. That comparison — LLM vs. the geometry
-      heuristic in B5 — is the thing worth knowing, and it costs ~$0.04 to find
-      out. Needs the hand-labelled set either way, so **B5 and B6 depend on the
-      same ground truth this would produce.**
+      hand-labelled ground truth. That comparison — LLM vs. the 80%-precision
+      geometry baseline above — is the thing worth knowing, and it costs ~$0.04.
+      **B5, B6, and B12 all need the same hand-labelled set**, so build it once.
+
+      ⚠️ **Report accuracy split by confidence band.** The classifier would run
+      on raw OCR text, including garbled low-confidence blocks
+      (`vedodharma-nūlam/tadvidēm smṛtiśile`). A model will confidently label
+      mangled text, and that confidence is unearned. A single aggregate accuracy
+      number will flatter the LLM on exactly the blocks where its guess is least
+      trustworthy — and those are the blocks a human most needs to review.
 
 ### Heuristics (geometry and Unicode only — the no-dependency option)
 
