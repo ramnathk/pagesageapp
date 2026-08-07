@@ -195,6 +195,50 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       already the proofreading worklist, and a guess there is worth less than the
       human pass those blocks are getting anyway.
 
+      **Depends on B13 (ground truth) and B14 (harness)** — do not ship a
+      classifier whose accuracy has never been measured.
+
+- [ ] **B14. Evaluation harness — standalone, re-runnable, corpus-wide.**
+      A real harness, not a one-off script: the model question recurs on every
+      prompt tweak, model release, and re-OCR, and each time it must be
+      answerable by one command against the same fixed set.
+
+      **Requirements:**
+      - **Independently runnable at any time**, decoupled from the classifier
+        and the editor: `python3 -m ocrapp.eval [--model ...] [--book ...]`.
+        Never a step inside the B12 batch runner — the point is to grade that
+        runner from outside.
+      - **Runs over every book with ground truth, not one fixture.** Iterate
+        `books.yaml`, pick up each book with a labelled set, and report
+        **per-book *and* aggregate** — an aggregate alone hides a model that
+        collapses on one edition's typography or script mix.
+      - **Accuracy split by confidence band** (≥0.85 vs below), per the B12
+        warning. A single number flatters the model on garbled OCR.
+      - **Per-field scoring** — `unit_type` and `language` scored separately;
+        they have different difficulty and different failure modes. Include a
+        confusion matrix, since *which* labels get swapped is the actionable
+        part (`mula` vs `translation` is a different problem from `reference`
+        vs `commentary`).
+      - **Compare models on the identical set** so Haiku vs Sonnet is one
+        command and a table, not two ad-hoc runs. Record model id, prompt
+        version, and date with each result so a regression is attributable.
+      - **Baseline row included**: score the 80%-precision width heuristic
+        alongside the models. If an LLM cannot beat it, that is the finding.
+      - **Offline replay** — cache raw model responses so re-scoring after a
+        metric change costs nothing and needs no network.
+      - **Committed results** (`docs/eval-results.md` or similar) so accuracy
+        over time is visible in git history rather than living in a terminal
+        someone closed.
+
+      ⚠️ **"Entire test set of books" is one book today.** Only the Kālikāpurāṇa
+      is OCR'd. The three Mahānirvāṇa PDFs in `sample files/` have no OCR output
+      — and `san with hindi-ch4 mahanirvana.pdf` is the **only** source of the
+      Sanskrit-vs-Hindi pairing, which is the single hardest thing the eval is
+      meant to measure. Build the harness multi-book from the start, but expect
+      it to report on one book until those are OCR'd. **The Sanskrit-vs-Hindi
+      accuracy number is unobtainable until then** — do not let a strong
+      Kālikāpurāṇa score imply the language task is solved.
+
 - [ ] **B13. Hand-labelled ground truth set — do this first.** Nothing else in
       this section can be evaluated without it, including the model choice.
       Label the 237 fixture blocks by hand with `unit_type` + `language`. One-time
@@ -203,7 +247,15 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       Once it exists, the model question answers itself for pocket change: score
       Haiku (~$0.04) against it, and if it disappoints, re-score Sonnet on the
       same set (~$0.30). Two real numbers beats any amount of speculation about
-      whether a small model is "good enough" at Sanskrit.
+      whether a small model is "good enough" at Sanskrit. **B14 is the harness
+      that runs that comparison**; this item is the labelled data it grades
+      against.
+
+      Label in the editor rather than a side format — it already writes
+      `unit_type` and `language`, and `annotations.json` is already committed.
+      A labelled book is then just a book whose annotations are marked `manual`
+      (B3), which keeps ground truth in the same shape as production data and
+      avoids a parallel schema that drifts.
 
 ### Heuristics (geometry and Unicode only — the no-dependency option)
 
