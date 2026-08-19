@@ -8,7 +8,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
 from . import annotations as ann
-from .config import load_books
+from .config import load_books, save_thresholds
 from .blocks import build_registry, write_registry
 from .ingest import render_scans, scan_path
 
@@ -68,8 +68,26 @@ def get_page(slug: str, n: int):
         "width": page["width"],
         "height": page["height"],
         "scan_url": f"/api/books/{slug}/scan/{n}",
+        # Thresholds travel with the page so the frontend has no cutoff of its
+        # own to drift out of sync with the manifest.
+        "lowconf_avg": b.lowconf_avg,
+        "lowconf_min": b.lowconf_min,
         "blocks": blocks,
     }
+
+
+@app.put("/api/books/{slug}/thresholds")
+def put_thresholds(slug: str, patch: dict = Body(...)):
+    b = _book_or_404(slug)
+    try:
+        save_thresholds(MANIFEST, slug,
+                        float(patch.get("lowconf_avg", b.lowconf_avg)),
+                        float(patch.get("lowconf_min", b.lowconf_min)))
+    except (ValueError, TypeError) as e:
+        raise HTTPException(status_code=422, detail=str(e))
+    updated = _book_or_404(slug)
+    return {"lowconf_avg": updated.lowconf_avg,
+            "lowconf_min": updated.lowconf_min}
 
 
 @app.get("/api/books/{slug}/annotations")

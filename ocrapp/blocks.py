@@ -20,6 +20,17 @@ def _confidence(block) -> float | None:
     return scores.get("averageContentConfidenceScore")
 
 
+def _confidence_min(block) -> float | None:
+    """Worst per-token score in the block.
+
+    Kept alongside the average because the average hides localized damage: a
+    long block with one destroyed word still averages high. Flagging on both
+    catches the single garbled verse the mean smooths over.
+    """
+    scores = block.get("confidenceScores") or {}
+    return scores.get("minimumContentConfidenceScore")
+
+
 def build_page_records(book: str, page_num: int, meta) -> list[dict]:
     blocks = meta["blocks"]
     width = meta["dimensions"]["width"]
@@ -39,6 +50,7 @@ def build_page_records(book: str, page_num: int, meta) -> list[dict]:
             "reading_order": order_pos[i],
             "script": detect_script(b["content"]),
             "confidence": _confidence(b),
+            "confidence_min": _confidence_min(b),
         })
     return records
 

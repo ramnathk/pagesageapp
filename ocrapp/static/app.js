@@ -2,7 +2,11 @@ const TYPE_COLORS = {
   header: "#9aa0a6", title: "#7c3aed", text: "#2563eb",
   references: "#d97706", table: "#0d9488", image: "#db2777",
 };
-const LOWCONF = 0.85;
+// Cutoffs come from books.yaml via the page payload; these are only the
+// fallback for a payload that predates the fields.
+let LOWCONF = 0.85;      // on the block's average score
+let LOWCONF_MIN = 0.60;  // on its worst single token — catches localized damage
+
 const q = (s, r = document) => r.querySelectorAll(s);
 let TOAST_TIMER;
 
@@ -47,7 +51,16 @@ function blockContent(b, book) {
   return `<div class='bd' data-ocr='${esc(b.content)}'>${esc(b.content)}</div>`;
 }
 
-function isLow(b) { return b.confidence != null && b.confidence < LOWCONF; }
+// Either score can condemn a block: a low average means the whole block is
+// shaky, a low minimum means one word is wrong however clean the rest reads.
+function isLow(b) {
+  return (b.confidence != null && b.confidence < LOWCONF)
+    || (b.confidence_min != null && b.confidence_min < LOWCONF_MIN);
+}
+
+// Scores by block id, so changing a threshold can re-flag what is already
+// rendered without refetching or duplicating the isLow() rule.
+const SCORES = {};
 
 function inView(el) {
   const r = el.getBoundingClientRect();
@@ -69,10 +82,16 @@ function pageSection(data) {
 
   const ordered = [...blocks].sort((a, b) => a.reading_order - b.reading_order);
   const rblocks = ordered.map(b => {
+    SCORES[b.id] = { confidence: b.confidence, confidence_min: b.confidence_min };
     const c = TYPE_COLORS[b.type] || "#333";
     const low = isLow(b) ? " lowconf" : "";
+    // Show the minimum alongside the average only when it is what tripped the
+    // flag, so an otherwise-clean block explains why it is marked.
+    const minBad = b.confidence_min != null && b.confidence_min < LOWCONF_MIN;
     const conf = b.confidence == null ? "" :
-      `<span class='conf${isLow(b) ? " bad" : ""}'>${b.confidence.toFixed(2)}</span>`;
+      `<span class='conf${isLow(b) ? " bad" : ""}'>${b.confidence.toFixed(2)}${
+        minBad ? ` <span class='cmin' title='worst token in this block'>↓${
+          b.confidence_min.toFixed(2)}</span>` : ""}</span>`;
     return `<div class='blk b-${esc(b.type)}${low}' data-id='${esc(b.id)}' data-low='${isLow(b)}'
       style='--c:${c}'><span class='tag'>${esc(b.type)}</span>
       <span class='bid' title='click to copy id'>${esc(b.id)}</span>${conf}
@@ -213,6 +232,61 @@ function wireEditor() {
   });
 }
 
+// Re-apply the low-confidence flag to everything already rendered. Cheaper and
+// less disruptive than refetching, and it keeps the badge honest after a save.
+function repaintConfidence() {
+  q(".blk").forEach(el => {
+    const s = SCORES[el.dataset.id];
+    if (!s) return;
+    const low = isLow(s);
+    el.classList.toggle("lowconf", low);
+    el.dataset.low = String(low);
+    const conf = el.querySelector(".conf");
+    if (!conf) return;
+    conf.classList.toggle("bad", low);
+    const minBad = s.confidence_min != null && s.confidence_min < LOWCONF_MIN;
+    let badge = conf.querySelector(".cmin");
+    if (minBad && !badge) {
+      badge = document.createElement("span");
+      badge.className = "cmin";
+      badge.title = "worst token in this block";
+      badge.textContent = " ↓" + s.confidence_min.toFixed(2);
+      conf.appendChild(badge);
+    } else if (!minBad && badge) badge.remove();
+  });
+  q(".bx").forEach(el => {
+    const s = SCORES[el.dataset.id];
+    if (s) el.classList.toggle("lowconf", isLow(s));
+  });
+  // The filter dims by the flag, so a live filter must be re-evaluated too.
+  const on = document.getElementById("tgLowconf").checked;
+  q(".blk").forEach(b => b.classList.toggle("dim", on && b.dataset.low !== "true"));
+  q(".bx").forEach(b => b.classList.toggle("dim", on && !b.classList.contains("lowconf")));
+}
+
+function wireThresholds() {
+  const avg = document.getElementById("thrAvg");
+  const min = document.getElementById("thrMin");
+  avg.value = LOWCONF;
+  min.value = LOWCONF_MIN;
+  document.getElementById("thrSave").onclick = async () => {
+    const body = { lowconf_avg: +avg.value, lowconf_min: +min.value };
+    const r = await fetch(`/api/books/${SLUG}/thresholds`, {
+      method: "PUT",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(body),
+    });
+    if (!r.ok) { toast("save failed — must be 0–1"); return; }
+    const saved = await r.json();
+    LOWCONF = saved.lowconf_avg;
+    LOWCONF_MIN = saved.lowconf_min;
+    avg.value = LOWCONF;
+    min.value = LOWCONF_MIN;
+    repaintConfidence();
+    toast(`cutoffs saved · ${q(".blk.lowconf").length} flagged`);
+  };
+}
+
 function wire() {
   q("[data-id]").forEach(el => {
     const id = el.dataset.id;
@@ -236,6 +310,7 @@ function wire() {
     navigator.clipboard?.writeText(el.textContent.trim())
       .then(() => toast("copied " + el.textContent.trim()));
   }));
+  wireThresholds();
   document.getElementById("tgBoxes").onchange = e =>
     q(".overlay").forEach(o => o.classList.toggle("hide", !e.target.checked));
   document.getElementById("tgLabels").onchange = e =>
@@ -245,6 +320,57 @@ function wire() {
     q(".blk").forEach(b => b.classList.toggle("dim", on && b.dataset.low !== "true"));
     q(".bx").forEach(b => b.classList.toggle("dim", on && !b.classList.contains("lowconf")));
   };
+}
+
+// Pages all live in one scroll, so nav is a jump control: it scrolls to an
+// anchor, and an observer feeds the current page back into the input.
+function wireNav(n) {
+  const box = document.getElementById("navPage");
+  const prev = document.getElementById("navPrev");
+  const next = document.getElementById("navNext");
+  document.getElementById("navMax").textContent = n;
+  box.max = n;
+
+  const sync = p => {
+    box.value = p;
+    prev.disabled = p <= 1;
+    next.disabled = p >= n;
+  };
+  const go = p => {
+    p = Math.min(n, Math.max(1, p | 0));
+    document.getElementById("pg" + p)?.scrollIntoView({ behavior: "smooth" });
+    sync(p);
+  };
+  prev.onclick = () => go(+box.value - 1);
+  next.onclick = () => go(+box.value + 1);
+  // `change` not `input`: typing "12" fires input at "1" and would jump twice.
+  box.onchange = () => go(+box.value);
+  box.onkeydown = e => { if (e.key === "Enter") go(+box.value); };
+
+  // Current page = the last one whose top has passed under the bar, i.e. the
+  // page you are actually reading. "Topmost visible" fails at the end of the
+  // document: the final page is shorter than the viewport and can never reach
+  // the top, so it would never be reported. Bottomed-out scroll pins to n.
+  const current = () => {
+    const secs = [...q(".pg")];
+    let p = 1;
+    for (let i = 0; i < secs.length; i++) {
+      const r = secs[i].getBoundingClientRect();
+      // Normal case: this page's top has passed under the bar. Trailing case:
+      // pages near the document end can never reach the bar (the scroll bottoms
+      // out first), so a page also counts once it occupies most of the viewport.
+      if (r.top <= 47 || r.top < innerHeight * 0.5) p = i + 1;
+    }
+    return p;
+  };
+  // ponytail: scroll listener, not IntersectionObserver — reads N rects per
+  // frame. Fine at book scale; revisit if a page count makes it drop frames.
+  let raf = 0;
+  addEventListener("scroll", () => {
+    if (raf) return;
+    raf = requestAnimationFrame(() => { raf = 0; sync(current()); });
+  }, { passive: true });
+  sync(1);
 }
 
 async function main() {
@@ -257,18 +383,20 @@ async function main() {
 
   document.getElementById("legend").innerHTML = Object.entries(TYPE_COLORS)
     .map(([t, c]) => `<span class='lg'><i style='background:${c}'></i>${t}</span>`).join("");
-  document.getElementById("nav").innerHTML =
-    Array.from({ length: n }, (_, i) =>
-      `<a href='#pg${i + 1}'>${i + 1}</a>`).join(" ");
 
   const sections = [];
   for (let p = 1; p <= n; p++) {
     const data = await (await fetch(`/api/books/${slug}/pages/${p}`)).json();
+    // Adopt the manifest's cutoffs before rendering, since pageSection() flags
+    // blocks as it builds them.
+    if (data.lowconf_avg != null) LOWCONF = data.lowconf_avg;
+    if (data.lowconf_min != null) LOWCONF_MIN = data.lowconf_min;
     data.blocks.forEach(b => { if (b.annotation) ANN[b.id] = b.annotation; });
     sections.push(pageSection(data));
   }
   app.innerHTML = sections.join("");
   wire();
+  wireNav(n);
   wireEditor();
   orderedIds().forEach(paintBlock);
 }

@@ -34,6 +34,26 @@ def test_confidence_captured_for_garbled_footnote(repo_root):
     assert 0.0 < blk["confidence"] < 1.0
 
 
+def test_min_confidence_captured(repo_root):
+    # The average score dilutes one mangled word across a long block. Page 13
+    # has a table at avg ~0.863 whose worst cell scores 0.195 — the average
+    # alone reads as acceptable, so the minimum is carried separately.
+    ocr = repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
+    reg = build_registry(ocr, "kalikapurana")
+    everything = [b for p in reg["pages"].values() for b in p["blocks"]]
+    assert all("confidence_min" in b for b in everything)
+    scored = [b for b in everything if b["confidence_min"] is not None]
+    assert scored, "fixture should carry minimum scores"
+    # The worst minimum is far below the worst average — the whole point.
+    assert min(b["confidence_min"] for b in scored) < 0.30
+    assert min(b["confidence"] for b in everything
+               if b["confidence"] is not None) > 0.60
+    # A block whose average looks fine but whose minimum is dire must exist,
+    # else flagging on the minimum would add nothing.
+    assert any(b["confidence"] > 0.85 and b["confidence_min"] < 0.60
+               for b in scored if b["confidence"] is not None)
+
+
 def test_write_and_reload_registry(tmp_path, repo_root):
     ocr = repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
     reg = build_registry(ocr, "kalikapurana")

@@ -80,6 +80,36 @@ def _block(i, type_="text", content="hello"):
             "bottomRightX": 700, "bottomRightY": 40 + i * 50}
 
 
+def test_thresholds_put_persists_and_reaches_page_payload(tmp_path, monkeypatch):
+    # Isolated book: this endpoint writes books.yaml, which is committed.
+    _isolated_book(tmp_path, monkeypatch, [_block(0)])
+    r = client.put("/api/books/tmpbook/thresholds",
+                   json={"lowconf_avg": 0.9, "lowconf_min": 0.5})
+    assert r.status_code == 200
+    assert r.json() == {"lowconf_avg": 0.9, "lowconf_min": 0.5}
+    # Survives a reload and is what the editor will actually flag against.
+    # Registry built directly: /import also rasterizes the PDF, and the stub
+    # here is not a real one.
+    ocr = tmp_path / "book.mistralOCR"
+    write_registry(ocr, build_registry(ocr, "tmpbook"))
+    page = client.get("/api/books/tmpbook/pages/1").json()
+    assert page["lowconf_avg"] == 0.9 and page["lowconf_min"] == 0.5
+
+
+def test_thresholds_put_rejects_out_of_range(tmp_path, monkeypatch):
+    _isolated_book(tmp_path, monkeypatch, [_block(0)])
+    before = (tmp_path / "books.yaml").read_text(encoding="utf-8")
+    r = client.put("/api/books/tmpbook/thresholds", json={"lowconf_avg": 1.5})
+    assert r.status_code == 422
+    assert (tmp_path / "books.yaml").read_text(encoding="utf-8") == before
+
+
+def test_thresholds_put_unknown_book_404(tmp_path, monkeypatch):
+    _isolated_book(tmp_path, monkeypatch, [_block(0)])
+    assert client.put("/api/books/nope/thresholds",
+                      json={"lowconf_avg": 0.9}).status_code == 404
+
+
 def test_annotation_put_then_get(tmp_path, monkeypatch):
     _isolated_book(tmp_path, monkeypatch, [_block(0)])
     r = client.put("/api/books/tmpbook/blocks/tmpbook-p1-000",

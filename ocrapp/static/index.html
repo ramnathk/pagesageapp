@@ -8,12 +8,33 @@
 </head>
 <body>
   <div class="bar">
-    <h1>PageSage — OCR Viewer</h1>
-    <span id="legend" class="legend"></span>
-    <label class="tg"><input type="checkbox" id="tgBoxes" checked> boxes</label>
-    <label class="tg"><input type="checkbox" id="tgLabels"> labels</label>
-    <label class="tg"><input type="checkbox" id="tgLowconf"> low-confidence only</label>
-    <span id="nav" class="nav"></span>
+    <h1>PageSage</h1>
+    <div class="tgs">
+      <label class="tg"><input type="checkbox" id="tgBoxes" checked> boxes</label>
+      <label class="tg"><input type="checkbox" id="tgLabels"> labels</label>
+      <label class="tg"><input type="checkbox" id="tgLowconf"> low-conf</label>
+    </div>
+    <details class="key">
+      <summary title="colour key &amp; confidence cutoffs">?</summary>
+      <div class="keypop">
+        <div id="legend" class="legend"></div>
+        <div class="thr">
+          <div class="thrhd">low-confidence cutoffs</div>
+          <label>avg <input type="number" id="thrAvg" step="0.01" min="0" max="1"></label>
+          <label>min <input type="number" id="thrMin" step="0.01" min="0" max="1"></label>
+          <button id="thrSave">save</button>
+          <div class="thrnote">Flags a block when its average score, or its
+            worst single token, falls below these. Saved to books.yaml.</div>
+        </div>
+      </div>
+    </details>
+    <nav class="nav">
+      <button id="navPrev" title="previous page">&#9664;</button>
+      <!-- Number input, not a link per page: constant width at any book size. -->
+      <input type="number" id="navPage" min="1" value="1" aria-label="page">
+      <span class="navof">/ <span id="navMax">1</span></span>
+      <button id="navNext" title="next page">&#9654;</button>
+    </nav>
   </div>
   <div id="app">loading…</div>
 

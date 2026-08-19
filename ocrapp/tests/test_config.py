@@ -1,5 +1,6 @@
 from __future__ import annotations
-from ocrapp.config import load_books
+import pytest
+from ocrapp.config import load_books, save_thresholds
 
 
 def test_load_books_resolves_paths(repo_root):
@@ -20,6 +21,28 @@ def test_book_carries_publication_metadata(repo_root):
     assert b.status == "fixture"
 
 
+def test_confidence_thresholds_default(tmp_path):
+    # Calibrated on the Kālikāpurāṇa fixture: median avg score 0.986, p5 0.863,
+    # so avg < 0.85 flags ~4% of blocks. The min score runs much lower (median
+    # 0.903, p25 0.712) and needs its own, lower threshold.
+    m = tmp_path / "b.yaml"
+    m.write_text('books:\n  - slug: x\n    ocr_dir: "o"\n    pdf: "p.pdf"\n',
+                 encoding="utf-8")
+    b = load_books(m, tmp_path)[0]
+    assert b.lowconf_avg == 0.85
+    assert b.lowconf_min == 0.60
+
+
+def test_confidence_thresholds_overridable_per_book(tmp_path):
+    # Print quality varies per edition, so the cutoff is per-book config.
+    m = tmp_path / "b.yaml"
+    m.write_text('books:\n  - slug: x\n    ocr_dir: "o"\n    pdf: "p.pdf"\n'
+                 '    lowconf_avg: 0.9\n    lowconf_min: 0.5\n', encoding="utf-8")
+    b = load_books(m, tmp_path)[0]
+    assert b.lowconf_avg == 0.9
+    assert b.lowconf_min == 0.5
+
+
 def test_status_defaults_to_fixture(tmp_path):
     # A book must be opted *in* to publication. Defaulting the other way
     # would publish by omission the moment someone adds a manifest entry.
@@ -30,3 +53,108 @@ def test_status_defaults_to_fixture(tmp_path):
     assert b.status == "fixture"
     assert b.title == "x"  # falls back to slug
     assert b.source_url is None
+
+
+# ── save_thresholds ─────────────────────────────────────────────────────────
+# books.yaml is documentation as much as config: a field reference, calibration
+# notes, and a "Not yet OCR'd" section. A yaml.safe_dump round-trip would erase
+# all of it, so saving edits the two lines in place instead.
+
+MANIFEST = """\
+# Book manifest. Keep this comment.
+books:
+  - slug: alpha
+    ocr_dir: "a"
+    pdf: "a.pdf"
+    lowconf_avg: 0.85
+    lowconf_min: 0.60
+    status: fixture
+  - slug: beta
+    ocr_dir: "b"
+    pdf: "b.pdf"
+
+# Trailing note that must survive.
+"""
+
+
+def test_save_thresholds_updates_existing_values(tmp_path):
+    m = tmp_path / "b.yaml"
+    m.write_text(MANIFEST, encoding="utf-8")
+    save_thresholds(m, "alpha", 0.91, 0.42)
+    assert load_books(m, tmp_path)[0].lowconf_avg == 0.91
+    assert load_books(m, tmp_path)[0].lowconf_min == 0.42
+
+
+def test_save_thresholds_preserves_comments_and_other_books(tmp_path):
+    m = tmp_path / "b.yaml"
+    m.write_text(MANIFEST, encoding="utf-8")
+    save_thresholds(m, "alpha", 0.91, 0.42)
+    out = m.read_text(encoding="utf-8")
+    assert "# Book manifest. Keep this comment." in out
+    assert "# Trailing note that must survive." in out
+    # Untouched fields and the sibling book stay exactly as written.
+    assert "status: fixture" in out
+    books = load_books(m, tmp_path)
+    assert [b.slug for b in books] == ["alpha", "beta"]
+    assert books[1].lowconf_avg == 0.85  # beta still on defaults
+
+
+def test_save_thresholds_inserts_when_fields_absent(tmp_path):
+    # beta declares neither field; saving must add them, not silently no-op.
+    m = tmp_path / "b.yaml"
+    m.write_text(MANIFEST, encoding="utf-8")
+    save_thresholds(m, "beta", 0.7, 0.3)
+    books = {b.slug: b for b in load_books(m, tmp_path)}
+    assert (books["beta"].lowconf_avg, books["beta"].lowconf_min) == (0.7, 0.3)
+    assert (books["alpha"].lowconf_avg, books["alpha"].lowconf_min) == (0.85, 0.60)
+    assert "# Trailing note that must survive." in m.read_text(encoding="utf-8")
+
+
+def test_save_thresholds_inserts_inside_last_entry_before_trailing_comments(tmp_path):
+    """Regression: the real books.yaml ends with a commented-out section.
+
+    Scanning for the end of an entry by looking for the next `- slug:` runs to
+    EOF on the *last* book, so an inserted key landed after those comments —
+    still YAML-parseable, but outside the entry and plainly wrong in the file.
+    """
+    m = tmp_path / "b.yaml"
+    m.write_text(
+        'books:\n'
+        '  - slug: only\n'
+        '    ocr_dir: "o"\n'
+        '    pdf: "p.pdf"\n'
+        '    status: fixture\n'
+        '\n'
+        '# ── Not yet OCR\'d ────────────────\n'
+        '# notes about future books\n'
+        '#   some-file.pdf   18pp\n',
+        encoding="utf-8")
+    save_thresholds(m, "only", 0.9, 0.5)
+    out = m.read_text(encoding="utf-8")
+    lines = out.splitlines()
+    i_status = lines.index("    status: fixture")
+    i_avg = next(i for i, l in enumerate(lines) if "lowconf_avg" in l)
+    i_comment = next(i for i, l in enumerate(lines) if l.startswith("# ──"))
+    assert i_status < i_avg < i_comment, f"key landed outside the entry:\n{out}"
+    assert out.rstrip().endswith("#   some-file.pdf   18pp")
+    b = load_books(m, tmp_path)[0]
+    assert (b.lowconf_avg, b.lowconf_min) == (0.9, 0.5)
+
+
+def test_save_thresholds_rejects_unknown_book(tmp_path):
+    m = tmp_path / "b.yaml"
+    m.write_text(MANIFEST, encoding="utf-8")
+    with pytest.raises(KeyError):
+        save_thresholds(m, "nope", 0.5, 0.5)
+
+
+@pytest.mark.parametrize("avg,mn", [(-0.1, 0.5), (1.1, 0.5), (0.5, -0.1),
+                                    (0.5, 1.1)])
+def test_save_thresholds_rejects_out_of_range(tmp_path, avg, mn):
+    # Confidence scores are probabilities; a cutoff outside 0..1 flags either
+    # everything or nothing, which silently breaks review.
+    m = tmp_path / "b.yaml"
+    m.write_text(MANIFEST, encoding="utf-8")
+    with pytest.raises(ValueError):
+        save_thresholds(m, "alpha", avg, mn)
+    assert m.read_text(encoding="utf-8") == MANIFEST  # unchanged on rejection

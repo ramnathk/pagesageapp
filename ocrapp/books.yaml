@@ -9,6 +9,12 @@
 #   source_url   link to the hosted scan (published as attribution)
 #   source_note  citation line (published)
 #   status       fixture | published   — `fixture` books are excluded from the public build
+#   lowconf_avg  flag a block when its average confidence is below this (default 0.85)
+#   lowconf_min  flag a block when its worst single token is below this (default 0.60)
+#                Both are per-book: print quality varies by edition. Raise them
+#                for a clean scan, lower them for a degraded one. To recalibrate,
+#                look at the score distribution rather than guessing — on this
+#                fixture avg p5 is 0.863, so 0.85 flags ~4% of blocks.
 #
 # See ocrapp/README.md for the full intake guide and docs/ocr-run-settings.md
 # for the required Mistral OCR settings.
@@ -26,6 +32,8 @@ books:
     # 13-page extract only: Introduction (i–vi), Chapter 88 (684–686),
     # Śloka Index (735–760). Development fixture — not for public publication.
     status: fixture
+    lowconf_avg: 0.85
+    lowconf_min: 0.6
 
 # ── Not yet OCR'd ─────────────────────────────────────────────────────────────
 # The Mahānirvāṇa Tantra extracts in `sample files/` have no Mistral OCR output
