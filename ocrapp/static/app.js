@@ -104,6 +104,7 @@ function pageSection(data) {
     <div class='cols'>
       <div class='scan'><div class='imgwrap'><img src='${scan_url}' loading='lazy'>
         <div class='overlay'>${boxes}</div></div></div>
+      <div class='grip' data-grip='scan' title='drag to resize'></div>
       <div class='ocr'>${rblocks}</div>
     </div></section>`;
 }
@@ -138,6 +139,10 @@ function select(id) {
   const a = ANN[id] || {};
   document.body.classList.add("editing");
   document.getElementById("editor").hidden = false;
+  // Reset (or a full drag-collapse) leaves the rail at 0px; showing a
+  // zero-width editor would strand the selection with nothing to edit.
+  if (parseFloat(getComputedStyle(document.documentElement)
+    .getPropertyValue("--edw")) < 120) setEd(320);
   F.id.textContent = id;
   // Assign via .value only — annotation text is user-controlled and must
   // never be interpolated into markup. Guarded by test_editor_static.py.
@@ -287,6 +292,65 @@ function wireThresholds() {
   };
 }
 
+// ── pane sizing ─────────────────────────────────────────────────────────────
+// One pair of CSS vars on :root drives every page's columns and the editor
+// rail, so a drag or a reset applies to the whole document at once.
+const R = document.documentElement.style;
+
+function setScan(frac) {
+  frac = Math.min(0.85, Math.max(0, frac));
+  R.setProperty("--scanw", (frac * 100).toFixed(2) + "%");
+  localStorage.scanw = frac;
+}
+
+function setEd(px) {
+  px = Math.min(innerWidth - 240, Math.max(0, Math.round(px)));
+  R.setProperty("--edw", px + "px");
+  localStorage.edw = px;
+}
+
+// Pointer events, not mouse: one code path covers trackpad and touch, and
+// setPointerCapture keeps the drag alive over the iframe-free overlay boxes.
+function drag(el, onMove) {
+  el.addEventListener("pointerdown", e => {
+    e.preventDefault();
+    el.setPointerCapture(e.pointerId);
+    el.classList.add("on");
+    const move = ev => onMove(ev);
+    const up = () => {
+      el.classList.remove("on");
+      el.removeEventListener("pointermove", move);
+      el.removeEventListener("pointerup", up);
+    };
+    el.addEventListener("pointermove", move);
+    el.addEventListener("pointerup", up);
+  });
+}
+
+function wirePanes() {
+  if (localStorage.scanw) setScan(+localStorage.scanw);
+  if (localStorage.edw) setEd(+localStorage.edw);
+
+  // Every page renders its own grip; each one resizes the shared column split,
+  // measured against its own .cols row so the maths is local to the drag.
+  q(".grip[data-grip='scan']").forEach(g => drag(g, ev => {
+    const row = g.parentElement.getBoundingClientRect();
+    setScan((ev.clientX - row.left) / row.width);
+  }));
+
+  const eg = document.createElement("div");
+  eg.className = "grip edgrip";
+  eg.title = "drag to resize the editor";
+  document.body.appendChild(eg);
+  drag(eg, ev => setEd(innerWidth - ev.clientX));
+
+  document.getElementById("paneReset").onclick = () => {
+    setScan(1 / 3);
+    setEd(0);
+    closeEditor();
+  };
+}
+
 function wire() {
   q("[data-id]").forEach(el => {
     const id = el.dataset.id;
@@ -396,6 +460,7 @@ async function main() {
   }
   app.innerHTML = sections.join("");
   wire();
+  wirePanes();
   wireNav(n);
   wireEditor();
   orderedIds().forEach(paintBlock);
