@@ -69,3 +69,18 @@ def test_editor_pane_markup_present(repo_root):
     # unit_type options must match the corpus vocabulary exactly.
     for v in ("mula", "commentary", "translation", "transcription", "reference"):
         assert f'value="{v}"' in html
+
+
+def test_only_the_counterpart_pane_scrolls(repo_root):
+    """Clicking scrolls the other pane, never the element clicked.
+
+    Regression: select() centered the clicked .blk *and* the handler centered
+    its counterpart .bx. Both panes share one scroller, so the second scroll
+    won and displaced the block under the cursor. select() must stay
+    scroll-free; only the counterpart moves, and only when off-screen.
+    """
+    src = _js(repo_root)
+    assert "scrollIntoView" not in _block_at(src, "function select(id)"), \
+        "select() must not scroll -- it runs for the clicked element too"
+    fn = _block_at(src, "function wire()")
+    assert "inView(other)" in fn, "counterpart scrolls only when off-screen"

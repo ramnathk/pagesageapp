@@ -49,6 +49,11 @@ function blockContent(b, book) {
 
 function isLow(b) { return b.confidence != null && b.confidence < LOWCONF; }
 
+function inView(el) {
+  const r = el.getBoundingClientRect();
+  return r.top >= 0 && r.bottom <= innerHeight;
+}
+
 function pageSection(data) {
   const { book, page, width, height, scan_url, blocks } = data;
   const boxes = blocks.map(b => {
@@ -124,8 +129,6 @@ function select(id) {
   F.script.value = a.script ?? "";
   F.skip.checked = !!a.skip;
   F.notes.value = a.notes ?? "";
-  const blk = document.querySelector(`.blk[data-id="${CSS.escape(id)}"]`);
-  if (blk) blk.scrollIntoView({ behavior: "smooth", block: "center" });
 }
 
 function closeEditor() {
@@ -217,10 +220,15 @@ function wire() {
       () => q(`[data-id="${id}"]`).forEach(e => e.classList.add("hl")));
     el.addEventListener("mouseleave",
       () => q(`[data-id="${id}"]`).forEach(e => e.classList.remove("hl")));
+    // Scroll the counterpart pane only, never the element clicked — moving
+    // what is under the cursor is the jump this used to have. Off-screen only,
+    // so a counterpart already in view stays where it is.
     el.addEventListener("click", () => {
       select(id);
       const other = [...q(`[data-id="${id}"]`)].find(e => e !== el);
-      if (other) other.scrollIntoView({ behavior: "smooth", block: "center" });
+      if (other && !inView(other)) {
+        other.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
     });
   });
   q(".bid").forEach(el => el.addEventListener("click", e => {
