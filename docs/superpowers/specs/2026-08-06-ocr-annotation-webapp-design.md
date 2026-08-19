@@ -89,7 +89,8 @@ source_pdf: "sample files/kalika few pgs.pdf"
 columns: auto                      # auto | 1 | 2  (per-page auto-detect default)
 footnotes:
   markers: superscript             # body markers are ¹²³⁴⁵ …
-  resets_per_page: true            # numbering restarts each page
+  resets_per: column               # numbering restarts per COLUMN, not per page
+                                   # (§6 — physical page 1 has two 1..5 runs)
 suppress_running_head: true        # 'header' blocks are chrome, not content
 ```
 

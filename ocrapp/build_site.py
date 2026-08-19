@@ -12,6 +12,7 @@ from pathlib import Path
 
 from .annotations import defaults_for, load as load_annotations
 from .config import load_books
+from .footnotes import marker_digits
 
 # Only these unit fields ever reach the public site. This is an allowlist, not
 # a denylist: adding a field to the annotation record must not be able to leak
@@ -49,6 +50,8 @@ def reflow(registry, annotations) -> list[dict]:
                 "unit_type": a.get("unit_type"),
                 "language": a.get("language"),
                 "script": a.get("script") or b.get("script"),
+                "footnote_refs": b.get("footnote_refs"),
+                "footnote_n": b.get("footnote_n"),
             }
             if _join_into(units, unit):
                 continue
@@ -76,6 +79,10 @@ def _join_into(units, unit) -> bool:
     if not prev["text"].rstrip().endswith("-"):
         return False
     prev["text"] = prev["text"].rstrip()[:-1] + unit["text"].lstrip()
+    # Concatenation shifts every offset in the folded-in half, so its markers
+    # are dropped rather than pointed at the wrong character. Joins only fire on
+    # prose ending in "-", where a marker never sits.
+    unit["footnote_refs"] = None
     return True
 
 
@@ -108,6 +115,35 @@ def _parse_table(md: str) -> list[list[str]]:
             continue
         rows.append(cells)
     return rows
+
+
+def _with_markers(escaped: str, refs) -> str:
+    """Wrap each superscript marker in the already-escaped text.
+
+    Re-scans the escaped string rather than trusting the raw offsets: escaping
+    leaves superscripts alone but shifts positions ("&" -> "&amp;"). The regex
+    finds markers in the same order in both strings, so `refs` -- already sorted
+    by position -- is consumed in step.
+    """
+    found = marker_digits(escaped)
+    if not found or len(found) != len(refs):
+        return escaped
+    out = []
+    last = 0
+    for (pos, n), ref in zip(found, refs):
+        out.append(escaped[last:pos])
+        glyph = escaped[pos:pos + len(str(n))]
+        target = ref.get("target")
+        if target:
+            out.append(f'<sup class="fnm"><a href="#{html.escape(target, quote=True)}">'
+                       f"{glyph}</a></sup>")
+        else:
+            # Unlinked on purpose: OCR dropped the note. Guessing here is the
+            # failure mode spec section 6a rejected.
+            out.append(f'<sup class="fnm">{glyph}</sup>')
+        last = pos + len(str(n))
+    out.append(escaped[last:])
+    return "".join(out)
 
 
 def _render_unit(unit, page_anchors: set) -> str:
@@ -144,8 +180,14 @@ def _render_unit(unit, page_anchors: set) -> str:
             return (f'{anchor}<table class="{cls}"{_lang_attr(unit)}>'
                     f"{cells}</table>")
 
-    return (f'{anchor}<p class="{cls}"{_lang_attr(unit)}>'
-            f'{html.escape(text)}</p>')
+    body = html.escape(text)
+    if unit.get("footnote_refs"):
+        body = _with_markers(body, unit["footnote_refs"])
+    # Notes need an id for their markers' href to land on.
+    fid = (f' id="{html.escape(unit["id"], quote=True)}"'
+           if unit.get("footnote_n") else "")
+    return (f'{anchor}<p class="{cls}"{fid}{_lang_attr(unit)}>'
+            f'{body}</p>')
 
 
 def render_book(book, units) -> str:

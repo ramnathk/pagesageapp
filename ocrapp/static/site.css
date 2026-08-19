@@ -90,3 +90,9 @@ figure.u img { max-width: 100%; height: auto; border: 1px solid var(--rule); }
   .t-translation { color: #d8d2c7; }
   .t-reference, .k-references { color: #a49a89; }
 }
+
+/* Footnote markers. Unlinked ones (OCR dropped the note) keep the superscript
+   but get no anchor, so they read as printed without offering a dead link. */
+sup.fnm { vertical-align: super; font-size: .7em; line-height: 0; }
+sup.fnm a { text-decoration: none; }
+.k-references:target { background: #fdf3d7; }

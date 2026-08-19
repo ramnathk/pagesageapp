@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 
+from .footnotes import link_page
 from .layout import reading_order
 from .script_detect import detect_script
 
@@ -36,10 +37,12 @@ def build_page_records(book: str, page_num: int, meta) -> list[dict]:
     width = meta["dimensions"]["width"]
     order = reading_order(blocks, width)
     order_pos = {idx: pos for pos, idx in enumerate(order)}
+    ids = [mint_id(book, page_num, i) for i in range(len(blocks))]
+    refs, notes, backlinks = link_page(blocks, ids, width)
     records: list[dict] = []
     for i, b in enumerate(blocks):
         records.append({
-            "id": mint_id(book, page_num, i),
+            "id": ids[i],
             "page": page_num,
             "source_index": i,
             "type": b["type"],
@@ -52,6 +55,12 @@ def build_page_records(book: str, page_num: int, meta) -> list[dict]:
             "confidence": _confidence(b),
             "confidence_min": _confidence_min(b),
         })
+        # Omitted when absent, so a footnote-free page is unchanged on disk.
+        if i in refs:
+            records[-1]["footnote_refs"] = refs[i]
+        if i in notes:
+            records[-1]["footnote_n"] = notes[i]
+            records[-1]["footnote_markers"] = backlinks[i]
     return records
 
 

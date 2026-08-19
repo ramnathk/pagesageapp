@@ -233,3 +233,32 @@ def test_skipped_block_between_halves_does_not_block_join():
     units = reflow(reg, ann)
     assert units[0]["text"] == "a purāṇasaṃhitā rest"
     assert len(units) == 1
+
+
+def test_footnote_markers_are_anchored_in_the_built_page(tmp_path, repo_root):
+    """A marker links to its note, and the note carries the matching id.
+
+    Also asserts the per-column result survives rendering: page 1's two "note 1"
+    markers must resolve to different targets.
+    """
+    manifest, _ = _publishable(tmp_path, repo_root)
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+    html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
+
+    assert '<sup class="fnm"><a href="#kalikapurana-p1-006">¹</a></sup>' in html
+    assert 'id="kalikapurana-p1-006"' in html, "the note needs the anchor id"
+    # Right column's note 1 is a different block than the left column's.
+    assert '<sup class="fnm"><a href="#kalikapurana-p1-017">¹</a></sup>' in html
+
+
+def test_unmatched_marker_renders_without_a_link(tmp_path, repo_root):
+    """OCR dropped these notes; the marker stays visible but offers no dead link."""
+    manifest, _ = _publishable(tmp_path, repo_root)
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+    html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
+
+    import re
+    unlinked = re.findall(r'<sup class="fnm">([^<])</sup>', html)
+    assert len(unlinked) == 4, f"expected the 4 known orphan markers, got {unlinked}"

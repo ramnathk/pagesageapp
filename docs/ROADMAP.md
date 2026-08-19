@@ -412,8 +412,26 @@ Phase 2 design; the short version:
       needs human confirmation.
 - [ ] **`comments_on`** for commentary units (always a list).
 - [ ] **Corpus export** — `POST /export` writing README-format `corpus/**/*.md`.
-- [ ] **Footnote marker ↔ text linking** — per-column matching; numbering resets
-      per column, not per page (§6a of the overall design).
+- [x] **Footnote marker ↔ text linking** ✅ Done 2026-08-19, ahead of the rest of
+      Phase 3 — it needed none of the semantic layer, only geometry + content.
+      `ocrapp/footnotes.py` matches a body marker's digit to a `references`
+      block's leading number **within the detected column**, reusing
+      `layout.assign_columns()`. Links are computed at registry-build time into
+      `blocks.json` (derived, so no migration) and consumed by the reading view;
+      unreconciled cases get an editor badge.
+
+      **Measured on the fixture: 20 markers linked, 4 markers with no note, 7
+      notes with no marker.** The gaps are OCR losses, not algorithm failures —
+      markers over a Devanagari mātrā get eaten (`ocr-run-settings.md`) — so they
+      render unlinked and are flagged rather than guessed. A sequence-order
+      fallback was considered and rejected: it is the confidently-wrong failure
+      mode §6a rejected the LLM for. `test_footnotes.py` locks in those three
+      numbers plus the per-column scoping.
+
+      ⚠️ Known ceilings, both single-occurrence in this fixture: one block can
+      hold two notes inline (p8 blk42 `1. … 2. …`), registered as note 1 only;
+      and `_join_into`'s hyphen rejoin shifts marker offsets, so the folded-in
+      half's markers are dropped rather than mispointed.
 - [ ] **Re-import id reconciliation** — match ids by IoU on re-OCR so annotations
       survive. Becomes relevant the first time a book is re-OCR'd after Phase 2.
 
