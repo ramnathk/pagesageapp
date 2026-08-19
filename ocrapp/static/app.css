@@ -15,8 +15,8 @@ body { font-family: 'Noto Serif', Georgia, serif; margin: 0; color: #111;
 .tg { display: inline-flex; gap: 5px; align-items: center; cursor: pointer;
   user-select: none; padding: 4px 9px; border-right: 1px solid #0001; }
 .tg:last-child { border-right: 0; }
-button.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
-  border-bottom: 0; border-left: 0; color: #444; }
+button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
+  border-bottom: 0; border-left: 0; color: #444; text-decoration: none; }
 .tg:hover { background: #0000000a; }
 .tg:has(:checked) { background: #ede9fe; color: #5b21b6; }
 .key { position: relative; }

@@ -4,10 +4,12 @@ import os
 from pathlib import Path
 
 from fastapi import Body, FastAPI, HTTPException
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 
 from . import annotations as ann
+from .annotations import defaults_for
+from .build_site import reflow, render_book
 from .config import load_books, save_thresholds
 from .blocks import build_registry, write_registry
 from .ingest import render_scans, scan_path
@@ -116,6 +118,33 @@ def get_image(slug: str, n: int, name: str):
     if ".." in name or not p.exists():
         raise HTTPException(status_code=404, detail="image not found")
     return FileResponse(p)
+
+
+@app.get("/preview/{slug}/")
+def preview_book(slug: str):
+    """The reading view for one book, rendered fresh on each request.
+
+    Deliberately *not* build_site.build(): that filters to `published` books,
+    and this is a local editor affordance that must work on a fixture without
+    anyone flipping the publication flag. The allowlist in build_site still
+    decides what reaches the real site.
+    """
+    b = _book_or_404(slug)
+    reg_path = b.ocr_dir / "blocks.json"
+    if not reg_path.exists():
+        raise HTTPException(status_code=409, detail="import the book first")
+    registry = json.loads(reg_path.read_text(encoding="utf-8"))
+    stored = ann.load(b.ocr_dir)
+    merged = {}
+    for page in registry["pages"].values():
+        for blk in page["blocks"]:
+            merged[blk["id"]] = {**defaults_for(blk), **stored.get(blk["id"], {})}
+    html = render_book(b, reflow(registry, merged))
+    # Rewrite the two links that assume a built site/ tree: the stylesheet
+    # sibling and the "all texts" index, neither of which exists under /preview.
+    html = html.replace('href="../style.css"', 'href="/site.css"')
+    html = html.replace('href="../"', 'href="/"')
+    return HTMLResponse(html)
 
 
 # Serve the frontend at "/" (mounted last so /api/* wins).

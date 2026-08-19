@@ -442,6 +442,7 @@ async function main() {
   const books = await (await fetch("/api/books")).json();
   if (!books.length) { app.textContent = "No books in manifest."; return; }
   const slug = SLUG = books[0].slug;
+  document.getElementById("bookView").href = `/preview/${slug}/`;
   const imp = await (await fetch(`/api/books/${slug}/import`, { method: "POST" })).json();
   const n = imp.pages;
 

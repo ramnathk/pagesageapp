@@ -165,3 +165,58 @@ def test_frontend_index_served():
     r = client.get("/")
     assert r.status_code == 200
     assert "PageSage" in r.text
+
+
+def test_preview_builds_book_view_on_demand(tmp_path, monkeypatch):
+    """The header link renders the reading view without a manual build step."""
+    ocr = _isolated_book(tmp_path, monkeypatch, [_block(0, content="preview me")])
+    write_registry(ocr, build_registry(ocr, "tmpbook"))
+
+    r = client.get("/preview/tmpbook/")
+    assert r.status_code == 200
+    assert "preview me" in r.text
+
+
+def test_preview_reflects_saved_annotations(tmp_path, monkeypatch):
+    """Built on demand, so an edit made in the editor shows up immediately."""
+    ocr = _isolated_book(tmp_path, monkeypatch, [_block(0, content="raw ocr")])
+    write_registry(ocr, build_registry(ocr, "tmpbook"))
+    client.put("/api/books/tmpbook/blocks/tmpbook-p1-000",
+               json={"text": "corrected text"})
+
+    r = client.get("/preview/tmpbook/")
+    assert "corrected text" in r.text
+    assert "raw ocr" not in r.text
+
+
+def test_preview_works_for_unpublished_book(tmp_path, monkeypatch):
+    """A fixture book previews locally; publication still gates the real build.
+
+    The preview is a local editor affordance, so it must not require flipping
+    `status: published` -- that flag guards what reaches the public site.
+    """
+    ocr = _isolated_book(tmp_path, monkeypatch, [_block(0)])
+    write_registry(ocr, build_registry(ocr, "tmpbook"))
+    assert server._books()[0].published is False
+    assert client.get("/preview/tmpbook/").status_code == 200
+
+
+def test_preview_rewrites_built_site_links(tmp_path, monkeypatch):
+    """render_book() emits paths relative to a built site/; neither exists here."""
+    ocr = _isolated_book(tmp_path, monkeypatch, [_block(0)])
+    write_registry(ocr, build_registry(ocr, "tmpbook"))
+
+    html = client.get("/preview/tmpbook/").text
+    assert '"../style.css"' not in html and '"/site.css"' in html
+    # "all texts" would resolve to /preview/, which is not served.
+    assert '"../"' not in html
+
+
+def test_preview_unknown_book_404():
+    assert client.get("/preview/nope/").status_code == 404
+
+
+def test_preview_before_import_is_409(tmp_path, monkeypatch):
+    """No registry yet -- same contract as the pages route."""
+    _isolated_book(tmp_path, monkeypatch, [_block(0)])
+    assert client.get("/preview/tmpbook/").status_code == 409
