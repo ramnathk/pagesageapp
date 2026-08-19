@@ -84,3 +84,53 @@ def test_only_the_counterpart_pane_scrolls(repo_root):
         "select() must not scroll -- it runs for the clicked element too"
     fn = _block_at(src, "function wire()")
     assert "inView(other)" in fn, "counterpart scrolls only when off-screen"
+
+
+def test_footnote_badge_only_fires_on_unreconciled_blocks(repo_root):
+    """A cited note and a linked marker must stay silent, or every block warns."""
+    js = _js(repo_root)
+    assert "function fnBadge(b)" in js
+    assert "${conf}${fnBadge(b)}" in js, "badge must render beside the confidence chip"
+    # Both arms are gated: orphan count non-zero, or a note with no backlinks.
+    assert "filter(r => !r.target)" in js
+    assert "footnote_markers || []).length === 0" in js
+
+
+def test_footnote_map_is_rendered_and_wired(repo_root):
+    """Both directions of the link list, and a jump that does not self-select."""
+    js = _js(repo_root)
+    assert "function fnLinks(b)" in js
+    assert "${fnLinks(b)}" in js, "the map must be emitted into the block"
+    # Body blocks list notes; note blocks list citing blocks.
+    assert "footnote_refs" in js and "cited by" in js
+    # The chip must not reuse data-id: wire() binds every [data-id], and these
+    # sit inside a .blk that already has one.
+    assert "data-fn=" in js
+    click = _block_at(js, "function wireFnLinks(root)")
+    assert "stopPropagation" in click, "parent .blk would otherwise select itself"
+    assert "CSS.escape" in click, "ids reach a selector, so they must be escaped"
+
+
+def test_footnote_panel_in_editor_rail_is_read_only(repo_root):
+    """The rail shows derived footnote data; it must never save it back."""
+    js = _js(repo_root)
+    html = (repo_root / "ocrapp" / "static" / "index.html").read_text(encoding="utf-8")
+    assert 'id="edFn"' in html and 'id="edFnWrap"' in html
+    assert "paintFnPanel(id)" in js, "the panel must repaint on selection"
+    panel = _block_at(js, "function paintFnPanel(id)")
+    assert "saveField" not in panel, "derived data must not be written to annotations"
+    # Rail links reuse the pane's wiring rather than duplicating it.
+    assert "wireFnLinks(F.fn)" in panel
+
+
+def test_footnote_numbers_are_escaped_into_markup(repo_root):
+    """Every value interpolated into footnote markup goes through esc().
+
+    footnote_n is app-minted from a regex today, so this is defence in depth --
+    but the rule in this file is that nothing reaches markup unescaped.
+    """
+    js = _js(repo_root)
+    for fn in ("function fnLinks(b)", "function paintFnPanel(id)"):
+        block = _block_at(js, fn)
+        assert "${b.footnote_n}" not in block, f"{fn}: unescaped footnote_n"
+        assert "${r.n}" not in block, f"{fn}: unescaped marker number"

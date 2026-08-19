@@ -58,9 +58,99 @@ function isLow(b) {
     || (b.confidence_min != null && b.confidence_min < LOWCONF_MIN);
 }
 
-// Scores by block id, so changing a threshold can re-flag what is already
-// rendered without refetching or duplicating the isLow() rule.
+// The served record by block id, so changing a threshold can re-flag what is
+// already rendered without refetching or duplicating the isLow() rule -- and so
+// the editor rail can show derived fields (footnotes) without a second store.
 const SCORES = {};
+
+// Footnote reconciliation, surfaced because it is otherwise invisible: OCR drops
+// markers (a marker over a Devanagari matra is eaten), so a note can end up with
+// nothing citing it and vice versa. Neither side is guessed -- both are flagged.
+function fnBadge(b) {
+  const orphan = (b.footnote_refs || []).filter(r => !r.target).length;
+  if (orphan) {
+    return `<span class='fnwarn' title='marker with no footnote on this page'>` +
+      `\u26a0 ${orphan} unlinked</span>`;
+  }
+  if (b.footnote_n != null && (b.footnote_markers || []).length === 0) {
+    return `<span class='fnwarn' title='footnote with no marker citing it'>\u26a0 no marker</span>`;
+  }
+  return "";
+}
+
+// A jump target carrying the *other* block's id. Deliberately `data-fn` and not
+// `data-id`: wire() binds hover+click to every [data-id], and these chips sit
+// inside a .blk that already has one, so reusing it would double-fire.
+function fnChip(label, target, title) {
+  if (!target) return `<span class='fnx' title='${esc(title)}'>${esc(label)}</span>`;
+  return `<a class='fnl' data-fn='${esc(target)}' title='${esc(title)}'>${esc(label)}</a>`;
+}
+
+// The footnote map, under the block text. Both directions of the same relation:
+// a body block lists the notes it cites, a note lists the blocks citing it.
+function fnLinks(b) {
+  if (b.footnote_refs) {
+    const seen = new Set();
+    const items = b.footnote_refs.filter(r => {
+      const k = r.n + ":" + (r.target || "");   // one chip per note, not per marker
+      return !seen.has(k) && seen.add(k);
+    }).map(r => fnChip(
+      "\u00b7 " + r.n + (r.target ? " \u2192 " + r.target : " \u2192 (no footnote)"),
+      r.target,
+      r.target ? "jump to footnote " + r.n : "OCR found no footnote " + r.n + " in this column"));
+    // fnChip() escapes label and title; r.target/r.n never reach markup raw.
+    if (items.length) return `<div class='fnmap'>footnotes: ${items.join(" ")}</div>`;
+  }
+  if (b.footnote_n != null) {
+    const n = esc(b.footnote_n);
+    const cites = (b.footnote_markers || []).map(
+      id => fnChip(id, id, "jump to the block citing footnote " + n));
+    const body = cites.length ? cites.join(" ")
+      : `<span class='fnx' title='no marker for this footnote survived OCR'>(no referencing block)</span>`;
+    return `<div class='fnmap'>footnote ${n} cited by: ${body}</div>`;
+  }
+  return "";
+}
+
+// The footnote panel in the editor rail. Read-only: this is derived from OCR
+// geometry, not a human annotation, so it is never saved back.
+function paintFnPanel(id) {
+  if (!F.fnWrap) return;
+  const b = SCORES[id] || {};
+  const rows = [];
+  if (b.footnote_refs) {
+    const seen = new Set();
+    for (const r of b.footnote_refs) {
+      const k = r.n + ":" + (r.target || "");
+      if (seen.has(k)) continue;          // one row per note, not per marker
+      seen.add(k);
+      rows.push(r.target
+        ? `<div class='edfnr'>marker ${esc(r.n)} \u2192 ${fnChip(r.target, r.target, "jump to footnote " + r.n)}</div>`
+        : `<div class='edfnr'>marker ${esc(r.n)} \u2192 <span class='fnx'>no footnote found</span></div>`);
+    }
+  }
+  if (b.footnote_n != null) {
+    const cites = (b.footnote_markers || []);
+    rows.push(`<div class='edfnr'>footnote ${esc(b.footnote_n)} cited by:</div>`);
+    rows.push(cites.length
+      ? cites.map(c => `<div class='edfnr'>${fnChip(c, c, "jump to the citing block")}</div>`).join("")
+      : `<div class='edfnr'><span class='fnx'>no referencing block</span></div>`);
+  }
+  F.fnWrap.hidden = rows.length === 0;
+  F.fn.innerHTML = rows.join("");
+  wireFnLinks(F.fn);
+}
+
+// Jump links, in the text pane and in the editor rail alike.
+function wireFnLinks(root) {
+  root.querySelectorAll(".fnl").forEach(el => el.addEventListener("click", e => {
+    e.stopPropagation();   // the enclosing .blk would otherwise select itself
+    const t = document.querySelector(`.blk[data-id="${CSS.escape(el.dataset.fn)}"]`);
+    if (!t) return toast("not on this page");
+    select(el.dataset.fn);
+    t.scrollIntoView({ behavior: "smooth", block: "center" });
+  }));
+}
 
 function inView(el) {
   const r = el.getBoundingClientRect();
@@ -82,7 +172,7 @@ function pageSection(data) {
 
   const ordered = [...blocks].sort((a, b) => a.reading_order - b.reading_order);
   const rblocks = ordered.map(b => {
-    SCORES[b.id] = { confidence: b.confidence, confidence_min: b.confidence_min };
+    SCORES[b.id] = b;
     const c = TYPE_COLORS[b.type] || "#333";
     const low = isLow(b) ? " lowconf" : "";
     // Show the minimum alongside the average only when it is what tripped the
@@ -94,8 +184,8 @@ function pageSection(data) {
           b.confidence_min.toFixed(2)}</span>` : ""}</span>`;
     return `<div class='blk b-${esc(b.type)}${low}' data-id='${esc(b.id)}' data-low='${isLow(b)}'
       style='--c:${c}'><span class='tag'>${esc(b.type)}</span>
-      <span class='bid' title='click to copy id'>${esc(b.id)}</span>${conf}
-      ${blockContent(b, book)}</div>`;
+      <span class='bid' title='click to copy id'>${esc(b.id)}</span>${conf}${fnBadge(b)}
+      ${blockContent(b, book)}${fnLinks(b)}</div>`;
   }).join("");
 
   return `<section class='pg' id='pg${page}'>
@@ -144,6 +234,7 @@ function select(id) {
   if (parseFloat(getComputedStyle(document.documentElement)
     .getPropertyValue("--edw")) < 120) setEd(320);
   F.id.textContent = id;
+  paintFnPanel(id);
   // Assign via .value only — annotation text is user-controlled and must
   // never be interpolated into markup. Guarded by test_editor_static.py.
   F.text.value = a.text ?? "";
@@ -199,7 +290,7 @@ function typing(e) {
 }
 
 function wireEditor() {
-  ["id", "text", "type", "lang", "script", "skip", "notes"].forEach(k => {
+  ["id", "text", "type", "lang", "script", "skip", "notes", "fn", "fnWrap"].forEach(k => {
     F[k] = document.getElementById("ed" + k[0].toUpperCase() + k.slice(1));
   });
   document.getElementById("edClose").onclick = closeEditor;
@@ -369,6 +460,7 @@ function wire() {
       }
     });
   });
+  wireFnLinks(document);
   q(".bid").forEach(el => el.addEventListener("click", e => {
     e.stopPropagation();
     navigator.clipboard?.writeText(el.textContent.trim())

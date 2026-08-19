@@ -150,3 +150,15 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
   border-radius: 6px; opacity: 0; pointer-events: none; transition: opacity .15s;
   z-index: 50; }
 #toast.show { opacity: 1; }
+.fnwarn { color: #b45309; font-size: .78em; margin-left: .4em; }
+/* Footnote map under a block: the notes it cites, or the blocks citing it. */
+.fnmap { margin-top: .45em; font-size: .74em; color: #6b7280;
+         border-top: 1px dashed #d1d5db; padding-top: .35em; }
+.fnl { color: #1d4ed8; cursor: pointer; text-decoration: none;
+       font-family: ui-monospace, monospace; }
+.fnl:hover { text-decoration: underline; }
+.fnx { color: #b45309; font-family: ui-monospace, monospace; }
+/* Read-only footnote panel in the editor rail. */
+.edfn { margin-top: .3em; font-size: .78rem; line-height: 1.5; }
+.edfnr { font-family: ui-monospace, monospace; white-space: nowrap;
+         overflow: hidden; text-overflow: ellipsis; }
