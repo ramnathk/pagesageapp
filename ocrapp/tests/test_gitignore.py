@@ -23,6 +23,23 @@ def test_annotations_json_is_not_ignored(repo_root):
     )
 
 
+def test_annotations_json_is_actually_tracked(repo_root):
+    """Not ignored is not the same as saved.
+
+    The check above passed for weeks while this file sat untracked -- being
+    absent from .gitignore does nothing if nobody ever ran `git add`. One
+    `git clean -fdx` would have taken it.
+    """
+    book = "kalika few pgs.pdf.misrtalocr.withannotations"
+    r = subprocess.run(["git", "ls-files", "--error-unmatch",
+                        f"{book}/annotations.json"],
+                       cwd=repo_root, capture_output=True)
+    assert r.returncode == 0, (
+        "annotations.json exists but is not tracked -- commit it; it is "
+        "hand-made and cannot be rebuilt from the OCR input"
+    )
+
+
 def test_derived_artifacts_are_ignored(repo_root):
     book = "kalika few pgs.pdf.misrtalocr.withannotations"
     assert _ignored(repo_root, f"{book}/blocks.json")
