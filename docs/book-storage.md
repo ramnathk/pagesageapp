@@ -1,7 +1,13 @@
 # Where books live
 
-**Decision (2026-08-07).** Everything stays in this repo. Real books and test
-samples live in separate directories with separate manifests.
+**Decision (2026-08-08, supersedes 2026-08-07).** Everything stays in this repo,
+and **all books live in one directory under one manifest.** Test samples are
+marked with a `test: true` flag, not separated by path.
+
+The earlier draft of this file specified `fixtures/` + `books/` with two
+manifests. That layout was never built — no `fixtures/`, no `books/`, no
+`fixtures.yaml` ever existed — so this replaces a paper decision, not working
+structure. See "Why not two directories" below for what changed and why.
 
 ## Layout
 
@@ -11,14 +17,13 @@ pagesageapp/
 ├── corpus/                      hand-authored corpus files
 ├── docs/
 │
-├── fixtures/                    TEST SAMPLES — small, always committed
-│   └── kalika-13pp/
-│       ├── source.pdf
-│       ├── pages/               OCR input
-│       └── annotations.json     hand-labelled ground truth (B13)
-│
-├── books/                       REAL BOOKS
-│   ├── kalikapurana/
+├── books/                       ALL books — test samples and real alike
+│   ├── kalika-13pp/             a test sample (test: true in the manifest)
+│   │   ├── source.pdf
+│   │   ├── pages/               OCR input
+│   │   └── annotations.json     hand-labelled ground truth (B13)
+│   │
+│   ├── kalikapurana/            a real book
 │   │   ├── source.pdf           ← git-lfs
 │   │   ├── pages/               OCR input
 │   │   ├── annotations.json     the labelling work
@@ -26,24 +31,86 @@ pagesageapp/
 │   │   └── blocks.json          ← gitignored, regenerable
 │   └── <next-book>/             same shape
 │
-├── fixtures.yaml                manifest — test samples only
-└── ocrapp/books.yaml            manifest — real books only
+└── ocrapp/books.yaml            the one manifest
 ```
 
-## Two manifests, not one
+Every book has the same directory shape. Nothing about a book's path tells you
+whether it's a test sample — the manifest does.
 
-This is the separation. Tests read `fixtures.yaml`; the editor and the batch
-classifier read `books.yaml`. A test run therefore *cannot* touch a real book's
-`annotations.json`, and a stray classifier run cannot corrupt ground truth.
+## Two independent flags
 
-Verified: both manifests load and resolve, with no slug overlap between them.
-No code change is needed — `load_books(manifest, data_root)` already takes the
-manifest path as an argument, and `PAGESAGE_BOOKS` selects it at runtime.
+| Field | Values | Controls |
+|---|---|---|
+| `test` | `true` \| absent | Is this a test sample? Test runs use these and only these. |
+| `status` | `fixture` \| `published` | Does this reach the public static site? Defaults to `fixture` — publication is opt-in. |
+
+They are **orthogonal on purpose**. Collapsing them into one field would mean a
+test sample could never be published, and B13's hand-labelled ground truth is
+exactly the kind of book you might want publicly visible as a worked example.
+
+```yaml
+books:
+  - slug: kalika-13pp
+    test: true            # test suite reads this
+    status: fixture       # not published
+
+  - slug: kalikapurana
+    status: published     # real book, public
+
+  - slug: netra-tantra
+    status: fixture       # real book, not ready to publish
+```
+
+A real book that isn't ready to publish is a real book with `status: fixture` —
+it is *not* a test sample, and no test will touch it.
+
+## Keeping test runs off real books
+
+The old layout enforced this with a directory boundary and a second manifest.
+With one manifest, the filter moves into the test fixtures — tests select
+`test: true` books and never see the others:
+
+```python
+# ocrapp/conftest.py
+books = [b for b in load_books(MANIFEST, root) if b.test]
+```
+
+This is a real code change, small but load-bearing: `Book` needs a `test: bool =
+False` field in `ocrapp/config.py`, `load_books` needs to read it, and
+`conftest.py` needs the filter above. Until that lands, tests resolve the fixture
+book by slug.
+
+**The safety property is weaker than the old design, and worth being honest
+about.** A directory split made it *impossible* for a test to write a real
+book's `annotations.json`; a flag makes it merely *unlikely*. The trade is
+deliberate: one manifest and one layout, in exchange for a guarantee that rested
+on a structure nobody had built. If a test ever does corrupt real annotations,
+that judgement was wrong — revisit it then, with the incident as evidence.
 
 ```bash
-uvicorn ocrapp.server:app --port 8137                      # real books (default)
-PAGESAGE_BOOKS=fixtures.yaml uvicorn ocrapp.server:app     # test samples
+uvicorn ocrapp.server:app --port 8137     # all books
+python3 -m pytest ocrapp -v               # test-tagged books only
 ```
+
+`PAGESAGE_BOOKS` still selects a manifest path, so a genuinely separate manifest
+remains possible for one-off runs. It is no longer how test isolation works.
+
+## Why not two directories
+
+The `fixtures/` + `books/` split solved a real problem — test isolation — at a
+cost that only became clear once there was a second book to place:
+
+- **Every book needs the same shape anyway.** Two directories meant two copies of
+  the same intake instructions, the same `.gitignore` rules, and the same LFS
+  patterns, kept in sync by hand.
+- **"Test sample" is a property of a book, not a place.** A 13-page extract of a
+  real volume is the same kind of artifact as the full volume. Encoding that
+  distinction in the path meant moving files to change your mind about it.
+- **Two manifests drift.** Any field added to one has to be added to the other,
+  and the loader has to keep both working.
+
+One directory, one manifest, one flag. Path stops carrying meaning that metadata
+already carries better.
 
 ## What is committed
 
@@ -101,7 +168,22 @@ git lfs track "books/**/*.pdf"
 git add .gitattributes
 ```
 
-Track PDFs under `books/` only — fixture PDFs are small and fine in normal git.
+With one directory the pattern covers every book, including test samples. Small
+fixture PDFs would be fine in normal git, but a single rule that always applies
+beats a rule with an exception to remember.
+
+⚠️ **LFS may be blocked on corporate networks.** Fetching a tracked PDF from the
+T-Mobile network returns an HTML policy page instead of the file
+(`DEV_UPLOAD_DENIED`), which breaks pulls mid-checkout. Work around it with:
+
+```bash
+git config lfs.fetchexclude "*"        # pull commits, leave PDFs as pointers
+git config --unset lfs.fetchexclude    # undo when off the corporate network
+```
+
+PDFs stay as pointer files until fetched from an unrestricted connection. This
+also means a `git push` from that network may store pointers without their
+objects — verify large pushes from elsewhere.
 
 ## `annotations.json` is the irreplaceable file
 
@@ -111,15 +193,13 @@ added to `.gitignore` — it sits in the same directory as `_scan/` and
 `blocks.json`, which *are* ignored, so the mistake is an easy one to make.
 `ocrapp/tests/test_gitignore.py` guards this.
 
-## Test samples vs. real books
-
-Directory *and* manifest, so the two never mix. `status: fixture | published` in
-`books.yaml` remains a separate axis — it controls **publication to the static
-site**, not test-vs-real. A real book that isn't ready to publish is a real book
-with `status: fixture`.
+This matters more under one directory than it did under two: with test and real
+books sharing a path, a careless `books/**` ignore rule reaches everything.
 
 ## When to revisit
 
+- **A test run corrupts a real book's `annotations.json`** — the flag-based
+  isolation above was too weak; restore a hard boundary.
 - **Repo approaches ~1 GB of non-LFS content** — move `pages/**` to LFS too.
 - **Two people annotate the same book** — `annotations.json` is last-write-wins
   today; fine for one editor, wrong for two.

@@ -20,15 +20,20 @@ no roadmap. §10 of the overall design doc points here.)
 - Phase 2 plan: [`superpowers/plans/2026-08-06-ocr-editor-phase2.md`](superpowers/plans/2026-08-06-ocr-editor-phase2.md)
 - Overall design: [`superpowers/specs/2026-08-06-ocr-annotation-webapp-design.md`](superpowers/specs/2026-08-06-ocr-annotation-webapp-design.md)
 - OCR run settings: [`ocr-run-settings.md`](ocr-run-settings.md)
-- Where books live: [`book-storage.md`](book-storage.md) — `fixtures/` vs `books/`, two manifests
+- Where books live: [`book-storage.md`](book-storage.md) — one `books/` dir, one manifest, `test:` flag
 
 ## Backlog — Phase 2.5 (editor usability)
 
-Raised 2026-08-07 after the first real session with the shipped editor.
-**Captured, not planned** — no design or sequencing decided yet. Ordered roughly
-by how much friction each one causes during actual annotation work.
+Raised 2026-08-07 after the first real session with the shipped editor. Mostly
+**captured, not planned** — no design or sequencing decided for the open items.
+Ordered roughly by how much friction each one causes during actual annotation
+work.
 
-### Bugs / clearly wrong today
+**Shipped so far:** B10 + B11 (header), B7 (resizable panes), B17 (book-view
+link) — all 2026-08-19, driven by real annotation sessions rather than the
+original ordering.
+
+### Bugs (`[x]` = fixed; the diagnosis is kept, it is the useful part)
 
 - [ ] **B1. Editing a block should pre-populate the text area.** Today the OCR
       text is only the `placeholder` (grey, vanishes on typing), so correcting a
@@ -43,7 +48,13 @@ by how much friction each one causes during actual annotation work.
       "load OCR text" button, so only deliberately-touched blocks are marked.
       Either way B3's provenance model is the real fix.
 
-- [ ] **B10. Header bar: pin it, and stop it eating vertical space.** Reported as
+- [x] **B10. Header bar: pin it, and stop it eating vertical space.** ✅ Done
+      2026-08-19. Bar compacted to a fixed 46px that no longer wraps, and the
+      editor rail's `top` moved to match it, so the overlap is gone. Original
+      report and diagnosis kept below, since the reported symptom was not the
+      bug.
+
+      Originally reported as
       "disappears on scroll" — measured in a browser, and the bar is already
       `position: sticky; top: 0` and stays pinned at 3000px scroll. The real bug
       is different and worse: at ≤1000px wide the controls wrap to a second line,
@@ -52,7 +63,11 @@ by how much friction each one causes during actual annotation work.
       almost certainly what read as "disappearing". Fix the height coupling (CSS
       variable or `position: sticky` on the rail too), not the pinning.
 
-- [ ] **B11. Break the header apart — legend, toggles, filter, page nav.** Four
+- [x] **B11. Break the header apart — legend, toggles, filter, page nav.** ✅ Done
+      2026-08-19. Legend + confidence cutoffs moved into a `?` popover, the three
+      toggles became a segmented control, and page nav is now
+      `◀ [7] / 868 ▶` — a number input, so it is constant-width at any book
+      length. Original framing below. Four
       unrelated control groups share one bar (6 legend swatches + 3 checkboxes +
       13 page links), which is what forces the wrap in B10. Tuck them away:
       legend → collapsed pill or a hover/click popover in a corner; the three
@@ -286,27 +301,68 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       cost argument for hand-rolling one is gone. The stronger argument for a
       heuristic here is determinism and no network dependency — not price.
 
-- [ ] **B15. Migrate to the `fixtures/` + `books/` layout.** Per
+- [ ] **B15. Migrate to the single `books/` layout.** Per
       [`book-storage.md`](book-storage.md). Today the 13-page sample sits at the
       repo root under an OCR-export name (`kalika few pgs.pdf.misrtalocr.…`) and
       the PDF is in `sample files/` — fine for one book, unworkable for twenty.
 
-      Move the sample to `fixtures/kalika-13pp/`, add `fixtures.yaml`, and point
-      the tests at it so a test run can never touch a real book. Set up
+      **Revised 2026-08-08: one directory, not two.** The earlier plan split
+      `fixtures/` from `books/` with a manifest each. Since neither directory nor
+      `fixtures.yaml` was ever created, nothing is being undone — every book now
+      goes in `books/<slug>/` under the single `books.yaml`, and test samples are
+      marked `test: true` there. Path stops encoding what metadata carries better.
+
+      Work: move the sample to `books/kalika-13pp/` with `test: true`; add
+      `test: bool = False` to `Book` in `config.py` and read it in `load_books`;
+      filter `conftest.py` to `test: true` books. Set up
       `git lfs track "books/**/*.pdf"` before the first full book lands — adding
       LFS after a >100 MB PDF is already committed means rewriting history.
+
+      ⚠️ Weaker isolation than the two-directory plan, accepted knowingly: a flag
+      makes a test writing a real book's `annotations.json` unlikely, where a
+      directory split made it impossible. Revisit if it ever actually happens.
 
       ⚠️ Already fixed as part of this decision: `.gitignore` carried a pre-pivot
       `/books/*` blanket ignore that would have silently untracked every real
       book. Verified the replacement rules keep `annotations.json`, `pages/**`,
-      and `source.pdf` tracked while ignoring `_scan/` and `blocks.json`.
+      and `source.pdf` tracked while ignoring `_scan/` and `blocks.json`. This
+      matters more now that test and real books share `books/`.
 
 ### Ergonomics
 
-- [ ] **B7. Resizable panes.** Three fixed columns don't fit a laptop; the
-      editor pane is a fixed 320px rail and the scan/OCR split is a hard 1fr 1fr.
-      Wants drag handles. Native option worth trying before any JS:
-      `resize: horizontal` on a pane, or a CSS grid with draggable gutters.
+- [x] **B7. Resizable panes.** ✅ Done 2026-08-19. Two drag handles (scan↔text,
+      text↔editor) plus a `reset panes` button giving the scan a third, the text
+      the rest, and closing the editor. Widths persist in `localStorage`.
+
+      Went with a CSS grid gutter over `resize: horizontal` — the native
+      property resizes only its own element, and the scan/text split has to move
+      *two* panes against each other. Widths live in two `:root` custom
+      properties (`--scanw`, `--edw`) because `.cols` is rendered per page, so
+      per-page state would drift between pages.
+
+      ⚠️ Both `--edw` consumers floor their width (`#app` padding at 16px, the
+      grip at 8px). Without that, collapsing the editor to 0 left the text column
+      running underneath the drag handle. Same reason `select()` reopens a
+      collapsed rail at 320px: clicking a block after a reset otherwise selected
+      it into a zero-width editor with no way back.
+- [x] **B17. "Book view" link from the editor to the reflowed reading view.**
+      ✅ Done 2026-08-19. `GET /preview/{slug}/` renders the reading view on
+      demand; a header link opens it in a new tab. Renders per request, so it
+      always reflects saved annotations with no separate
+      `python3 -m ocrapp.build_site` step.
+
+      Reuses `build_site`'s `reflow()` + `render_book()` rather than `build()`:
+      `build()` filters to `published` books, and this has to work on a fixture
+      without flipping that flag. **The publication allowlist still governs what
+      reaches the public site** — this route is local-editor-only and does not
+      weaken the Phase 2 gate (spec §6a).
+
+      ⚠️ Two links in the generated markup assume a built `site/` tree and are
+      rewritten in the response: `../style.css` → `/site.css`, and the "all texts"
+      `../` → `/` (which would otherwise 404 under `/preview/`). If
+      `render_book()`'s markup changes, `test_preview_rewrites_built_site_links`
+      is what catches it.
+
 - [ ] **B8. Index of all manual edits, reachable from anywhere.** A summary view
       listing every human-edited block with a jump link to its page/block.
       Depends on B3 to distinguish manual edits from pre-filled guesses —
