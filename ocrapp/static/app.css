@@ -86,13 +86,25 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
   color: #fff; background: var(--c); padding: 0 3px; border-radius: 2px;
   white-space: nowrap; opacity: 0; }
 .labels .bxt { opacity: 1; }
-.blk { position: relative; border-left: 3px solid var(--c);
+.blk { position: relative; border-left: 4px solid var(--c);
   padding: 3px 0 3px 12px; margin: 9px 0; scroll-margin-top: 60px;
   border-radius: 0 4px 4px 0; }
-.blk.lowconf { background: #fff7e6; box-shadow: inset 3px 0 0 #d97706; }
+/* Low confidence adds a second 3px bar right of the type bar -- red, so it
+   never reads as a type colour (`references` is orange, and an amber flag was
+   indistinguishable from it). Two stacked insets, since an element has only one
+   border-left: a 5px-wide red bar, with a 2px spacer in the page background
+   colour painted on top of its left edge -- so the visible red is 3px, separated
+   from the 4px type bar by a 2px gap. Order matters:
+   box-shadows paint first-on-top, so the spacer must be declared BEFORE the red
+   bar. Avoid a negative spread to trim the bar -- it shrinks the shadow on every
+   side at once, which silently halved it. The block's 12px left padding absorbs
+   both, so no text shifts. */
+.blk.lowconf { box-shadow: inset 2px 0 0 #f4f2ee, inset 5px 0 0 #dc2626; }
 /* .hl must come AFTER .lowconf: equal specificity (0,2,0), so source order
-   decides. It also highlights via `outline`, which no other rule sets, so a
-   low-confidence block stays amber while hovered instead of losing its flag. */
+   decides. .lowconf no longer sets `background`, so there is nothing to
+   overpaint the highlight today -- but keep the order (and the `outline`, which
+   no other .blk rule sets) so a future background flag cannot silently swallow
+   hover again. Guarded by test_css_cascade.py. */
 .blk.hl { background: color-mix(in srgb, var(--c) 22%, transparent);
   outline: 2px solid var(--c); outline-offset: 1px; }
 .blk.dim { opacity: 0.28; }

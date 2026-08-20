@@ -5,6 +5,13 @@ source order decides the winner. With `.lowconf` last, hovering a
 low-confidence box highlighted nothing in the text pane — the amber background
 overpainted the highlight. Hovering a normal block worked, which made the bug
 look like a broken event listener rather than a CSS conflict.
+
+The amber background is gone (it collided with the `references` type colour, and
+striped/dashed borders and grey fills were both rejected as visually noisy). Low
+confidence is now a second red bar to the right of the type bar. `.lowconf` sets
+no `background`, so the ordering guard is not load-bearing today — it is kept so
+a future background-based flag cannot silently swallow the hover highlight
+again.
 """
 from __future__ import annotations
 import re
@@ -38,8 +45,37 @@ def test_hl_highlights_via_outline_too(repo_root):
 
 
 def test_lowconf_flag_survives_hover(repo_root):
-    # The amber low-confidence background must NOT be reset inside .blk.hl —
-    # a hovered low-confidence block should still read as low-confidence.
+    # A hovered low-confidence block must still read as low-confidence, so .hl
+    # may not reset whatever carries the flag -- today the inset `box-shadow`.
     css = _css(repo_root)
     rule = re.search(r"\.blk\.hl\s*\{([^}]*)\}", css, re.S).group(1)
-    assert "#fff7e6" not in rule and "box-shadow" not in rule
+    assert "box-shadow" not in rule, ".blk.hl must not clear the red flag bar"
+
+
+def test_lowconf_is_a_second_red_bar_and_nothing_else(repo_root):
+    """A red bar beside the type bar -- no fill, no dimming, no restyled type bar.
+
+    Red specifically because it can never be mistaken for a type colour, the way
+    amber was against `references` (whose own type colour is orange).
+    """
+    css = _css(repo_root)
+    rule = re.search(r"\.blk\.lowconf\s*\{(.*?)\}", css, re.S).group(1)
+    assert "inset" in rule and "#dc2626" in rule, "flag is an inset red bar"
+    # The spacer must be declared BEFORE the red bar: box-shadows paint
+    # first-on-top, so the reverse order buries the gap and the bars merge.
+    assert rule.index("#f4f2ee") < rule.index("#dc2626"), (
+        "the background-coloured spacer must precede the red bar or the 2px gap "
+        "is painted over"
+    )
+    assert "-2px" not in rule, (
+        "no negative spread -- it shrinks the shadow on every side and halves "
+        "the visible bar width"
+    )
+    assert "background" not in rule, "no fill -- rejected"
+    assert "opacity" not in rule, "flagged text must stay full-contrast"
+    assert "border-left-color" not in rule, "the type bar keeps its own colour"
+    assert "dashed" not in rule and "repeating-linear-gradient" not in rule, (
+        "no dashed or striped border -- rejected as visually noisy"
+    )
+    assert not re.search(r"\.blk\.lowconf\s+\.bd\s*\{", css), \
+        "the body text of a flagged block must not be restyled"
