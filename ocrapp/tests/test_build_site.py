@@ -262,3 +262,20 @@ def test_unmatched_marker_renders_without_a_link(tmp_path, repo_root):
     import re
     unlinked = re.findall(r'<sup class="fnm">([^<])</sup>', html)
     assert len(unlinked) == 4, f"expected the 4 known orphan markers, got {unlinked}"
+
+
+def test_page_level_keys_never_reach_the_site(tmp_path, repo_root):
+    """`page:N` records are editor bookkeeping, not blocks.
+
+    build() indexes annotations by block id rather than iterating the file's
+    keys, so these are structurally invisible to it -- this pins that, since a
+    future rewrite to `for k, v in stored.items()` would silently publish them.
+    """
+    manifest, ocr = _publishable(tmp_path, repo_root)
+    from ocrapp import annotations as ann
+    ann.update(ocr, "page:1", {"reviewed": True, "notes": SENTINEL})
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+    html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
+    assert SENTINEL not in html
+    assert "reviewed" not in html.lower()

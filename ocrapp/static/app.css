@@ -19,12 +19,22 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
   border-bottom: 0; border-left: 0; color: #444; text-decoration: none; }
 .tg:hover { background: #0000000a; }
 .tg:has(:checked) { background: #ede9fe; color: #5b21b6; }
-.key { position: relative; }
-.key summary { list-style: none; cursor: pointer; width: 20px; height: 20px;
-  border: 1px solid #0002; border-radius: 50%; background: #fff;
-  display: grid; place-items: center; color: #666; }
+/* Each header group is <label> + controls, so the bar reads as three named
+   jobs (scan / text / view) rather than a row of loose checkboxes. */
+.grp { display: inline-flex; align-items: center; gap: 5px; }
+.grpl { font: 600 9px system-ui; text-transform: uppercase; letter-spacing: .6px;
+  color: #b0aca6; }
+.key { position: relative; display: inline-flex; }
+/* The gear is a .tg like its siblings, so the group reads as one control. */
+/* Standalone now, so it carries the border .tgs used to give it. */
+.key summary.tg { padding: 4px 7px; color: #666; border: 1px solid #0002;
+  border-radius: 5px; background: #fff; }
+.key[open] summary.tg { background: #ede9fe; color: #5b21b6; }
+.thrhd2 { margin-top: 9px; padding-top: 9px; border-top: 1px solid #eee; }
+
+.key summary { list-style: none; cursor: pointer; }
 .key summary::-webkit-details-marker { display: none; }
-.key[open] summary { background: #ede9fe; color: #5b21b6; }
+
 .keypop { position: absolute; top: 26px; left: 0; z-index: 20; background: #fff;
   border: 1px solid #ccc; border-radius: 6px; padding: 9px 11px;
   box-shadow: 0 4px 14px #0000001f; white-space: nowrap; }
@@ -51,15 +61,21 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
 .nav input { width: 52px; font: 600 12px system-ui; text-align: center;
   padding: 3px 4px; border: 1px solid #bbb; border-radius: 4px; }
 .navof { color: #888; font-weight: 500; }
+/* A navigation link, not a view control -- so it is styled as a link. */
+.blink { font: 600 12px system-ui; color: #5b21b6; text-decoration: none;
+  padding: 4px 2px; }
+.blink:hover { text-decoration: underline; }
 .pg { padding: 20px 18px; border-bottom: 8px solid #e5e3df; }
 .pghdr { font: 700 13px system-ui; margin-bottom: 10px; }
 /* Pane widths live on :root so one drag or reset drives every page's .cols at
    once (a page section is rendered per page). */
-:root { --scanw: 1fr; --edw: 320px; }
+:root { --scanw: 1fr; --edw: 320px; --railw: 164px; }
 .cols { display: grid; grid-template-columns: var(--scanw) 8px 1fr; gap: 12px;
   align-items: start; }
 @media (max-width: 900px) { .cols { grid-template-columns: 1fr; }
-  .grip { display: none; } }
+  .grip { display: none; }
+  /* The rail is an affordance, not content: drop it before the text column. */
+  .rail { display: none; } #app { padding-left: 0; } }
 /* Drag handles: the column grip stretches down its own grid cell, the editor
    grip is fixed to the rail's left edge. */
 .grip { cursor: col-resize; background: #0000; position: relative; }
@@ -132,7 +148,7 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
   box-shadow: -4px 0 14px #0000000f; }
 /* Gutter is always reserved, not added on .editing: toggling it reflows every
    block and the page jumps vertically on the first click. */
-#app { padding-right: max(var(--edw), 16px); }
+#app { padding-right: max(var(--edw), 16px); padding-left: var(--railw); }
 .edhdr { display: flex; align-items: center; justify-content: space-between;
   margin-bottom: 10px; }
 .edx { border: 1px solid #0002; background: #f6f5f3; border-radius: 4px;
@@ -174,3 +190,86 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
 .edfn { margin-top: .3em; font-size: .78rem; line-height: 1.5; }
 .edfnr { font-family: ui-monospace, monospace; white-space: nowrap;
          overflow: hidden; text-overflow: ellipsis; }
+
+/* ── page rail ──────────────────────────────────────────────────────────────
+   Fixed like .ed, on the opposite edge. Deliberately no page images: at this
+   width every Devanagari page is the same grey rectangle, while the counters
+   below are what actually tell you where the work is. */
+.rail { position: fixed; top: 46px; left: 0; bottom: 0; width: var(--railw);
+  z-index: 19; background: #fff; border-right: 1px solid #ccc;
+  overflow-y: auto; font: 11px system-ui;
+  box-shadow: 4px 0 14px #0000000a; }
+/* Filter chips stay put while the rows scroll under them. */
+.rfl { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap;
+  gap: 2px; padding: 5px; background: #fffffff2; backdrop-filter: blur(6px);
+  border-bottom: 1px solid #eee; }
+.rf { border: 1px solid #0002; background: #fff; border-radius: 3px;
+  font: 600 9.5px system-ui; color: #666; padding: 2px 5px; cursor: pointer; }
+.rf:hover { background: #0000000a; }
+.rf.on { background: #ede9fe; color: #5b21b6; border-color: #ddd6fe; }
+.rr { position: relative; display: grid; grid-template-columns: auto 1fr;
+  align-items: center; gap: 8px; padding: 8px 9px; cursor: pointer;
+  border-bottom: 1px solid #f2f0ec; }
+.rr:hover { background: #0000000a; }
+.rr.cur { background: #ede9fe; box-shadow: inset 3px 0 0 #7c3aed; }
+/* The page number is the tile: big enough to scan a long rail by, and the one
+   element carrying the page's state colour. Tabular figures so 8 and 88 share a
+   left edge instead of shuffling as you scroll. */
+.rn { padding-left: 5px; font: 300 34px/0.82 system-ui; letter-spacing: -1.5px; color: #c9c6c0;
+  font-variant-numeric: tabular-nums; }
+.rr.attn .rn { color: #18181b; }
+.rr.rev .rn { color: #16a34a; }
+.rr.prog .rn { color: #52525b; }
+.rr.cur .rn { color: #5b21b6; }
+/* Two stacked lines beside the number: progress above, problems below. */
+.rst { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.rline { display: flex; align-items: center; gap: 4px; min-height: 15px;
+  flex-wrap: nowrap; }
+.rc { white-space: nowrap; }
+/* Counters are buttons that jump to the first block of their kind. */
+.rc { display: inline-flex; align-items: center; gap: 3px; cursor: pointer;
+  border: 1px solid transparent; border-radius: 4px; padding: 1px 4px 1px 3px;
+  background: none; color: #3f3f46; font: 600 12px system-ui; line-height: 1; }
+.rc:hover { background: #ffffff; border-color: #0002; }
+.rcn { font-variant-numeric: tabular-nums; }
+.rof { font-weight: 500; font-size: 10px; color: #a1a1aa; }
+/* Stroke icons, sized to the digits beside them. */
+.ric { width: 13px; height: 13px; flex: none; fill: none; stroke: currentColor;
+  stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+/* Colour marks severity, and only on the problem row: the progress line stays
+   neutral so a well-annotated page does not compete with a broken one. */
+.rc.low { color: #b45309; }
+.rc.fn { color: #7c3aed; }
+.rc.ann .ric { color: #a1a1aa; }
+.rc.ann.zero { color: #b8b5af; }
+.rc.ann.zero .rof { color: #c9c6c0; }
+/* A state toggle, not a selection box. A column of checkboxes reads as "select
+   rows for a bulk action" -- there are none -- so this is a check the page
+   earns: ghosted until set, solid green once you have looked at the page. */
+/* Not a checkbox, and it must not read as one. A grey check on every
+   unreviewed row is the visual grammar of a checklist -- a column of ticks
+   waiting to be filled -- which implies bulk selection that does not exist.
+   So the resting state shows NOTHING; the affordance appears on row hover, and
+   only a page you have actually reviewed carries a persistent mark. */
+/* The verify stamp. Out of the grid flow entirely and pinned to the tile's top
+   right corner, so it can never push the counters onto a second line -- which is
+   exactly what an in-flow control did. Subtle by default: it appears on row
+   hover, and only a stamped page carries a persistent green mark. */
+/* Tight to the icon: a larger hit box here would swallow the top-left of the
+   page number, which is the tile's primary click target. */
+.rv { position: absolute; top: 1px; left: 0; display: flex;
+  align-items: center; justify-content: center; width: 17px; height: 17px;
+  padding: 0; cursor: pointer; border: 0; border-radius: 5px; background: none;
+  color: #c4c1bb; opacity: 0; transition: opacity .12s, color .12s; }
+.rr:hover .rv { opacity: 1; }
+.rv:hover { color: #16a34a; background: #16a34a14; }
+.rv.on { opacity: 1; color: #16a34a; }
+.rv.on:hover { color: #15803d; }
+.rv .ric { width: 15px; height: 15px; stroke-width: 1.7; }
+/* Sits over the page number's top-left corner, so it needs to win the stacking
+   order and carry a soft halo -- otherwise the numeral's strokes read through
+   the stamp and both become mush. */
+.rv { z-index: 1; }
+.rr:hover .rv, .rv.on {
+  filter: drop-shadow(0 0 2px #fff) drop-shadow(0 0 4px #fff); }
+.rempty { padding: 10px 6px; color: #999; font-size: 10px; text-align: center; }

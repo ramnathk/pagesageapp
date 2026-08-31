@@ -9,30 +9,47 @@
 <body>
   <div class="bar">
     <h1>PageSage</h1>
-    <div class="tgs">
-      <label class="tg"><input type="checkbox" id="tgBoxes" checked> boxes</label>
-      <label class="tg"><input type="checkbox" id="tgLabels"> labels</label>
-      <label class="tg"><input type="checkbox" id="tgLowconf"> low-conf</label>
-    </div>
-    <details class="key">
-      <summary title="colour key &amp; confidence cutoffs">?</summary>
-      <div class="keypop">
-        <div id="legend" class="legend"></div>
-        <div class="thr">
-          <div class="thrhd">low-confidence cutoffs</div>
-          <label>avg <input type="number" id="thrAvg" step="0.01" min="0" max="1"></label>
-          <label>min <input type="number" id="thrMin" step="0.01" min="0" max="1"></label>
-          <button id="thrSave">save</button>
-          <div class="thrnote">Flags a block when its average score, or its
-            worst single token, falls below these. Saved to books.yaml.</div>
-        </div>
+    <!-- Grouped by what each control acts on, not by widget type: these two
+         change how the SCAN draws its overlay. -->
+    <div class="grp">
+      <span class="grpl">scan</span>
+      <div class="tgs">
+        <label class="tg"><input type="checkbox" id="tgBoxes" checked> boxes</label>
+        <label class="tg"><input type="checkbox" id="tgLabels"> labels</label>
       </div>
-    </details>
-    <div class="tgs">
-      <button class="tg" id="paneReset" title="scan ⅓, text the rest, editor closed">reset panes</button>
-      <a class="tg" id="bookView" href="#" target="_blank"
-         title="the reflowed reading view, built fresh from current annotations">book view ↗</a>
     </div>
+    <!-- ...while this changes how the TEXT reads, and so travels with the
+         cutoffs that decide what it emphasises. -->
+    <div class="grp">
+      <span class="grpl">text</span>
+      <div class="tgs">
+        <label class="tg" title="fade blocks that scored above the cutoffs, leaving the shaky ones">
+          <input type="checkbox" id="tgLowconf"> dim clean</label>
+        <button class="tg" id="paneReset"
+          title="reset the column split: scan ⅓, text the rest, editor closed">panes</button>
+      </div>
+      <!-- Outside .tgs on purpose: that container is `overflow: hidden` to clip
+           the segmented control's corners, which would also clip this popover. -->
+      <details class="key">
+        <summary class="tg" title="confidence cutoffs &amp; colour key">⚙</summary>
+        <div class="keypop">
+          <div class="thr">
+            <div class="thrhd">low-confidence cutoffs</div>
+            <label>avg <input type="number" id="thrAvg" step="0.01" min="0" max="1"></label>
+            <label>min <input type="number" id="thrMin" step="0.01" min="0" max="1"></label>
+            <button id="thrSave">save</button>
+            <div class="thrnote">Flags a block when its average score, or its
+              worst single token, falls below these. Saved to books.yaml.</div>
+          </div>
+          <div class="thrhd thrhd2">block types</div>
+          <div id="legend" class="legend"></div>
+        </div>
+      </details>
+    </div>
+    <!-- `panes` joins the scan/text controls it actually resets; `book` is a
+         navigation link, not a view toggle, so it stands alone. -->
+    <a class="blink" id="bookView" href="#" target="_blank"
+       title="the reflowed reading view, built fresh from current annotations">book ↗</a>
     <nav class="nav">
       <button id="navPrev" title="previous page">&#9664;</button>
       <!-- Number input, not a link per page: constant width at any book size. -->
@@ -41,6 +58,18 @@
       <button id="navNext" title="next page">&#9654;</button>
     </nav>
   </div>
+  <!-- A worklist, not a thumbnail strip: page number + status counters, all
+       derived client-side from data main() already loaded. -->
+  <nav id="rail" class="rail" aria-label="pages">
+    <div class="rfl">
+      <button class="rf on" data-f="all" title="every page">all</button>
+      <button class="rf" data-f="attn" title="low confidence or footnote breaks, not yet reviewed">attn</button>
+      <button class="rf" data-f="lowconf" title="pages with low-confidence blocks">conf</button>
+      <button class="rf" data-f="fn" title="orphan markers or uncited footnotes">refs</button>
+      <button class="rf" data-f="unrev" title="not yet marked reviewed">unrev</button>
+    </div>
+    <div id="railRows"></div>
+  </nav>
   <div id="app">loading…</div>
 
   <aside id="editor" class="ed" hidden>

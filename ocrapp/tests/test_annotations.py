@@ -55,3 +55,18 @@ def test_defaults_prefill_script_and_reference_type():
 
 def test_defaults_leave_unit_type_null_for_plain_text():
     assert ann.defaults_for({"type": "text", "script": "devanagari"})["unit_type"] is None
+
+
+def test_page_reviewed_flag_roundtrips(tmp_path):
+    """"Reviewed" is a page-level human judgment with no block to attach to.
+
+    A page read carefully and found clean is indistinguishable from one never
+    opened -- both have zero block annotations -- so the flag has to be stored.
+    It rides the existing flat map under a reserved `page:N` key; block ids are
+    `<book>-p<n>-<seq>`, so the two can never collide.
+    """
+    ann.update(tmp_path, "page:7", {"reviewed": True})
+    assert ann.load(tmp_path)["page:7"]["reviewed"] is True
+    # Merge semantics hold for these keys too, as for any other record.
+    merged = ann.update(tmp_path, "page:7", {"reviewed": False})
+    assert merged == {"reviewed": False}

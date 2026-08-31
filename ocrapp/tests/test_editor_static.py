@@ -134,3 +134,85 @@ def test_footnote_numbers_are_escaped_into_markup(repo_root):
         block = _block_at(js, fn)
         assert "${b.footnote_n}" not in block, f"{fn}: unescaped footnote_n"
         assert "${r.n}" not in block, f"{fn}: unescaped marker number"
+
+
+def test_rail_reuses_the_existing_flag_rules(repo_root):
+    """The rail must derive from isLow/annotated/fnCounts, not restate them.
+
+    A second copy of the low-confidence rule drifts the moment a threshold
+    changes: the block goes red and its rail row does not.
+    """
+    fn = _block_at(_js(repo_root), "function pageStats()")
+    for helper in ("isLow(b)", "annotated(ANN[b.id])", "fnCounts(b)"):
+        assert helper in fn, f"pageStats must reuse {helper}"
+    assert "LOWCONF" not in fn, "thresholds belong to isLow(), not the rail"
+    assert "footnote_refs" not in fn, "orphan/uncited belong to fnCounts()"
+
+
+def test_fnbadge_and_rail_share_one_footnote_rule(repo_root):
+    """fnBadge must delegate to fnCounts, not keep its own copy -- otherwise the
+    badge and the rail counter can disagree about the same block."""
+    fn = _block_at(_js(repo_root), "function fnBadge(b)")
+    assert "fnCounts(b)" in fn, "fnBadge must derive from fnCounts"
+
+
+def test_rail_is_not_rebuilt_on_scroll(repo_root):
+    """sync() runs per animation frame; a full innerHTML rebuild there drops
+    frames on an 868-page book. It may only move the .cur class."""
+    fn = _block_at(_js(repo_root), "function wireNav(n)")
+    assert "paintRail()" not in fn, "rail rebuild must not sit on the scroll path"
+    assert ".rr.cur" in fn, "sync must move the .cur marker"
+
+
+def test_rail_repaints_where_its_counts_can_change(repo_root):
+    """The three events that invalidate a count: an edit, a threshold change,
+    and a filter click. Miss one and the rail silently goes stale."""
+    js = _js(repo_root)
+    assert "paintRail()" in _block_at(js, "async function saveField(patch)")
+    assert "paintRail()" in _block_at(js, "function repaintConfidence()")
+    assert "paintRail()" in _block_at(js, "function buildRail(n, go)")
+
+
+def test_counter_click_is_handled_before_the_row(repo_root):
+    """A counter sits inside .rr, so the row handler must not shadow it.
+
+    If the .rr branch ran first, clicking `low=7` would scroll to the top of the
+    page instead of the block you aimed at -- the counters would look clickable
+    and silently do the wrong thing.
+    """
+    fn = _block_at(_js(repo_root), "function buildRail(n, go)")
+    assert fn.index('closest(".rc")') < fn.index('closest(".rr")'), (
+        "the .rc branch must precede the .rr branch"
+    )
+
+
+def test_rail_jump_uses_reading_order(repo_root):
+    """"First matching block" means first as read, not first in the OCR array.
+
+    Mistral emits blocks in detection order; reading_order is the reconstructed
+    one. Sorting by the wrong key lands you mid-page on a two-column spread.
+    """
+    fn = _block_at(_js(repo_root), "function railJump(p, kind)")
+    assert "reading_order" in fn, "jump must resolve by reading order"
+    for helper in ("isLow(b)", "annotated(ANN[b.id])", "fnCounts(b)"):
+        assert helper in fn, f"railJump must reuse {helper}"
+
+
+def test_reviewed_control_is_a_toggle_not_a_checkbox(repo_root):
+    """A column of checkboxes reads as row-selection for a bulk action.
+
+    There are no bulk operations, so the reviewed flag renders as a per-page
+    state toggle instead. Guarded because a checkbox is the obvious thing to
+    reach for and would silently reintroduce the wrong affordance.
+    """
+    fn = _block_at(_js(repo_root), "function railRow(p, s, cur)")
+    assert "type='checkbox'" not in fn, "reviewed must not render as a checkbox"
+    assert "aria-pressed" in fn, "the toggle must expose its pressed state"
+    # Markup alone was not enough: a tick rendered on every unreviewed row still
+    # read as a checklist awaiting ticks, which is the affordance being avoided.
+    # The resting state must therefore carry no mark at all.
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    rest = re.search(r"\n\.rv \{[^}]*\}", css).group(0)
+    assert "opacity: 0" in rest, (
+        "the unreviewed control must be invisible at rest, not a grey tick"
+    )

@@ -79,3 +79,22 @@ def test_lowconf_is_a_second_red_bar_and_nothing_else(repo_root):
     )
     assert not re.search(r"\.blk\.lowconf\s+\.bd\s*\{", css), \
         "the body text of a flagged block must not be restyled"
+
+
+def test_popover_is_not_nested_in_an_overflow_hidden_container(repo_root):
+    """`.tgs` is `overflow: hidden` to clip the segmented control's corners.
+
+    A popover nested inside it is clipped to the ~26px control and becomes
+    invisible -- which silently took the legend and the confidence cutoffs with
+    it. Both the settings popover and its trigger must sit outside `.tgs`.
+    """
+    import re
+    html = (repo_root / "ocrapp" / "static" / "index.html").read_text(encoding="utf-8")
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    # Guard only holds while .tgs actually clips; if that changes, so can this.
+    tgs = re.search(r"\.tgs \{[^}]*\}", css).group(0)
+    assert "overflow: hidden" in tgs, "premise changed: .tgs no longer clips"
+    for group in re.findall(r'<div class="tgs">(.*?)</div>', html, re.S):
+        assert "keypop" not in group, "popover clipped inside .tgs"
+        assert "<details" not in group, "<details> clipped inside .tgs"
+    assert 'id="legend"' in html, "legend target must exist for main() to fill"

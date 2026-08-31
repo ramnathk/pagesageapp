@@ -66,13 +66,25 @@ const SCORES = {};
 // Footnote reconciliation, surfaced because it is otherwise invisible: OCR drops
 // markers (a marker over a Devanagari matra is eaten), so a note can end up with
 // nothing citing it and vice versa. Neither side is guessed -- both are flagged.
+//
+// The two failure modes live here, in one place. The badge renders them and the
+// page rail counts them, so they must not be restated: a second copy drifts the
+// moment one side's rule is edited, and a block would then disagree with its own
+// rail row.
+function fnCounts(b) {
+  return {
+    orphan: (b.footnote_refs || []).filter(r => !r.target).length,
+    uncited: b.footnote_n != null && (b.footnote_markers || []).length === 0 ? 1 : 0,
+  };
+}
+
 function fnBadge(b) {
-  const orphan = (b.footnote_refs || []).filter(r => !r.target).length;
+  const { orphan, uncited } = fnCounts(b);
   if (orphan) {
     return `<span class='fnwarn' title='marker with no footnote on this page'>` +
       `\u26a0 ${orphan} unlinked</span>`;
   }
-  if (b.footnote_n != null && (b.footnote_markers || []).length === 0) {
+  if (uncited) {
     return `<span class='fnwarn' title='footnote with no marker citing it'>\u26a0 no marker</span>`;
   }
   return "";
@@ -263,12 +275,13 @@ async function saveField(patch) {
   const id = SEL;
   ANN[id] = { ...(ANN[id] || {}), ...patch };
   paintBlock(id);
+  paintRail();   // an edit changes the page's `ann` count
   const r = await fetch(`/api/books/${SLUG}/blocks/${encodeURIComponent(id)}`, {
     method: "PUT",
     headers: { "content-type": "application/json" },
     body: JSON.stringify(patch),
   });
-  if (r.ok) { ANN[id] = await r.json(); toast("saved"); paintBlock(id); }
+  if (r.ok) { ANN[id] = await r.json(); toast("saved"); paintBlock(id); paintRail(); }
   else toast("save failed");
 }
 
@@ -358,6 +371,7 @@ function repaintConfidence() {
   const on = document.getElementById("tgLowconf").checked;
   q(".blk").forEach(b => b.classList.toggle("dim", on && b.dataset.low !== "true"));
   q(".bx").forEach(b => b.classList.toggle("dim", on && !b.classList.contains("lowconf")));
+  paintRail();
 }
 
 function wireThresholds() {
@@ -478,6 +492,193 @@ function wire() {
   };
 }
 
+// ── page rail ───────────────────────────────────────────────────────────────
+// A worklist, not a thumbnail strip: at 90px every Devanagari page is the same
+// grey rectangle, and what you navigate by (confidence, footnote breaks, how far
+// you got) is not in the pixels. Everything here is derived from SCORES/ANN,
+// which main() already loaded -- so no endpoint, no thumbnail pass, no cache.
+let RAIL_N = 0;
+let RAIL_GO = null;      // wireNav's jump, borrowed rather than reimplemented
+let RAIL_FILTER = "all";
+
+// Page-level "I looked at this and it is fine". Not derivable: a page read
+// carefully and found clean is indistinguishable from one never opened -- both
+// have zero annotations. So it is a stored human judgment, keyed `page:N` in the
+// same flat annotations.json (block ids are `<book>-p<n>-<seq>`, never `page:`).
+function reviewKey(p) { return "page:" + p; }
+function isReviewed(p) { return !!(ANN[reviewKey(p)] || {}).reviewed; }
+
+function pageStats() {
+  const m = new Map();
+  for (const b of Object.values(SCORES)) {
+    const s = m.get(b.page)
+      || { total: 0, low: 0, ann: 0, fn: 0, fnOrphan: 0, fnUncited: 0 };
+    const f = fnCounts(b);
+    s.total++;
+    if (isLow(b)) s.low++;
+    if (annotated(ANN[b.id])) s.ann++;
+    if (f.orphan || f.uncited) s.fn++;
+    s.fnOrphan += f.orphan;
+    s.fnUncited += f.uncited;
+    m.set(b.page, s);
+  }
+  return m;
+}
+
+// Attention is machine-found problems only; `ann` is the opposite signal and
+// must never feed it, or fixing a page would make it look worse.
+function needsAttn(s) { return s.low > 0 || s.fn > 0; }
+
+function pageState(p, s) {
+  if (needsAttn(s) && !isReviewed(p)) return "attn";
+  if (isReviewed(p)) return "rev";
+  return s.ann > 0 ? "prog" : "none";
+}
+
+function railKeep(p, s) {
+  switch (RAIL_FILTER) {
+    case "attn": return needsAttn(s) && !isReviewed(p);
+    case "lowconf": return s.low > 0;
+    case "fn": return s.fn > 0;
+    case "unrev": return !isReviewed(p);
+    default: return true;
+  }
+}
+
+// A counter is a jump target, not just a number: `kind` names which block set it
+// stands for, and railJump() resolves it to the first matching block on click.
+// The glyph carries the meaning so the number needs no legend -- ◉ confidence,
+// ※ footnote break, ✎ edited.
+// Inline SVG rather than glyphs: emoji render differently per platform and sit
+// off the baseline, and these have to line up in a 3-across row at 13px.
+// currentColor throughout, so one CSS rule colours icon and number together.
+const RAIL_ICONS = {
+  // pencil — blocks you have edited
+  ann: `<path d="M2 12l1-3 7-7 2 2-7 7-3 1z"/><path d="M9 3l2 2"/>`,
+  // thumbs-down — blocks the OCR is unsure of
+  low: `<path d="M5 2v7l3 4 1-1-1-3h4a1 1 0 001-1L14 3a1 1 0 00-1-1H5z"/><path d="M2 2h3v7H2z"/>`,
+  // rubber stamp — you verified this page, whatever its counters say. Drawn on
+  // a 24-box (the others are 16), so it carries its own viewBox at the call.
+  stamp: `<path d="M9 3.5a3 3 0 016 0c0 2-1.6 2.6-1.6 4.2 0 .8.4 1.3.4 1.8h-3.6c0-.5.4-1 .4-1.8C10.6 6.1 9 5.5 9 3.5z"/><rect x="4.5" y="11.5" width="15" height="4.5" rx="1.6"/><path d="M4.5 19.5h15"/>`,
+  // broken link — a footnote marker and its note that never met
+  fn: `<path d="M6 4L4.5 2.5a2.5 2.5 0 00-3.5 3.5L2.5 7.5"/><path d="M10 12l1.5 1.5a2.5 2.5 0 003.5-3.5L13.5 8.5"/><path d="M3 13L13 3"/>`,
+};
+
+const RAIL_KINDS = [
+  ["low", "low-confidence block"],
+  ["fn", "footnote break"],
+];
+
+function railRow(p, s, cur) {
+  // The orphan/uncited split lives in the tooltip: one chip covers both, since
+  // they are two halves of one broken link and get fixed in the same visit.
+  const plural = (n, word) => n + " " + word + (n === 1 ? "" : "s");
+  const fnTip = [s.fnOrphan ? plural(s.fnOrphan, "orphan marker") : "",
+    s.fnUncited ? plural(s.fnUncited, "uncited note") : ""].filter(Boolean).join(" · ");
+  const icon = k =>
+    `<svg class='ric' viewBox='0 0 16 16' aria-hidden='true'>${RAIL_ICONS[k]}</svg>`;
+  // Problems only. Zero is rendered as nothing, not as "0": an empty second row
+  // is the fastest possible read of "this page is fine".
+  const probs = RAIL_KINDS.map(([k, label]) => {
+    if (!s[k]) return "";
+    const tip = (k === "fn" ? fnTip : plural(s[k], label)) + " — click to jump";
+    return `<button class='rc ${k}' data-pg='${p}' data-kind='${k}'
+      title='${esc(tip)}'>${icon(k)}<span class='rcn'>${s[k]}</span></button>`;
+  }).join("");
+  // Progress carries its denominator: "7 / 24 blocks" answers how much is left,
+  // which a bare 7 cannot.
+  const prog = `<button class='rc ann${s.ann ? "" : " zero"}' data-pg='${p}' data-kind='ann'
+    title='${esc(s.ann + " of " + s.total + " blocks edited — click to jump")}'>${icon("ann")}<span
+    class='rcn'>${s.ann}</span><span class='rof'>/ ${s.total}</span></button>`;
+  const rev = isReviewed(p);
+  return `<div class='rr ${pageState(p, s)}${cur ? " cur" : ""}' data-pg='${p}'>
+    <span class='rn'>${p}</span>
+    <div class='rst'>
+      <div class='rline'>${prog}</div>
+      <div class='rline rprob'>${probs}</div>
+    </div>
+    <button class='rv${rev ? " on" : ""}' data-pg='${p}' aria-pressed='${rev}'
+      title='${rev ? "you verified this page — click to undo"
+        : "stamp this page verified, whatever its counters say"}'>
+      <svg class='ric' viewBox='0 0 24 24' aria-hidden='true'>${RAIL_ICONS.stamp}</svg></button>
+  </div>`;
+}
+
+// Jump to the first block on page `p` matching `kind`. Deliberately always the
+// first and never a cycling cursor: j/k already walks blocks, and a click that
+// lands somewhere different each time is worse than one that is predictable.
+function railJump(p, kind) {
+  const hit = Object.values(SCORES)
+    .filter(b => b.page === p)
+    .sort((a, b) => a.reading_order - b.reading_order)
+    .find(b => kind === "low" ? isLow(b)
+      : kind === "ann" ? annotated(ANN[b.id])
+        : (f => f.orphan || f.uncited)(fnCounts(b)));
+  if (!hit) return toast("nothing to jump to");
+  const el = document.querySelector(`.blk[data-id="${CSS.escape(hit.id)}"]`);
+  if (!el) return toast("not rendered");
+  select(hit.id);
+  el.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
+function paintRail() {
+  const stats = pageStats();
+  const cur = +document.getElementById("navPage").value;
+  let out = "", shown = 0;
+  for (let p = 1; p <= RAIL_N; p++) {
+    const s = stats.get(p)
+      || { total: 0, low: 0, ann: 0, fn: 0, fnOrphan: 0, fnUncited: 0 };
+    if (!railKeep(p, s)) continue;
+    out += railRow(p, s, p === cur);
+    shown++;
+  }
+  if (!shown) out = `<div class='rempty'>no pages match</div>`;
+  // ponytail: full rebuild, ~868 trivial rows and only on edit/filter/threshold
+  // -- never on the scroll path. Patch counters in place if it ever stutters.
+  document.getElementById("railRows").innerHTML = out;
+}
+
+async function saveReviewed(p, on) {
+  const key = reviewKey(p);
+  ANN[key] = { ...(ANN[key] || {}), reviewed: on };
+  paintRail();
+  const r = await fetch(`/api/books/${SLUG}/blocks/${encodeURIComponent(key)}`, {
+    method: "PUT",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ reviewed: on }),
+  });
+  if (r.ok) { ANN[key] = await r.json(); paintRail(); }
+  else toast("save failed");
+}
+
+function buildRail(n, go) {
+  RAIL_N = n;
+  RAIL_GO = go;
+  // Delegated, so a full rebuild can never drop a handler.
+  document.getElementById("rail").onclick = e => {
+    const box = e.target.closest(".rv");
+    if (box) {
+      const pg = +box.dataset.pg;
+      saveReviewed(pg, !isReviewed(pg));
+      return;
+    }
+    const chip = e.target.closest(".rf");
+    if (chip) {
+      RAIL_FILTER = chip.dataset.f;
+      q(".rf").forEach(x => x.classList.toggle("on", x === chip));
+      paintRail();
+      return;
+    }
+    // Before the row handler: a counter sits inside .rr, and falling through
+    // would scroll to the page top instead of the block you aimed at.
+    const cnt = e.target.closest(".rc");
+    if (cnt) { railJump(+cnt.dataset.pg, cnt.dataset.kind); return; }
+    const row = e.target.closest(".rr");
+    if (row) RAIL_GO(+row.dataset.pg);
+  };
+  paintRail();
+}
+
 // Pages all live in one scroll, so nav is a jump control: it scrolls to an
 // anchor, and an observer feeds the current page back into the input.
 function wireNav(n) {
@@ -491,6 +692,12 @@ function wireNav(n) {
     box.value = p;
     prev.disabled = p <= 1;
     next.disabled = p >= n;
+    // Class move only -- this runs per animation frame, so a rail rebuild here
+    // would drop frames on a real book. `nearest` is a no-op when the row is
+    // already visible, so it never fights your own scrolling of the rail.
+    q(".rr.cur").forEach(e => e.classList.remove("cur"));
+    const r = document.querySelector(`.rr[data-pg="${p}"]`);
+    if (r) { r.classList.add("cur"); r.scrollIntoView({ block: "nearest" }); }
   };
   const go = p => {
     p = Math.min(n, Math.max(1, p | 0));
@@ -527,6 +734,7 @@ function wireNav(n) {
     raf = requestAnimationFrame(() => { raf = 0; sync(current()); });
   }, { passive: true });
   sync(1);
+  return { go, sync };
 }
 
 async function main() {
@@ -554,9 +762,10 @@ async function main() {
   app.innerHTML = sections.join("");
   wire();
   wirePanes();
-  wireNav(n);
+  const nav = wireNav(n);
   wireEditor();
   orderedIds().forEach(paintBlock);
+  buildRail(n, nav.go);
 }
 
 main();
