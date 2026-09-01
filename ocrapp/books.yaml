@@ -16,6 +16,10 @@
 #   source_url   link to the hosted scan (published as attribution)
 #   source_note  citation line (published)
 #   status       fixture | published   — `fixture` books are excluded from the public build
+#   test         true if this is a test sample. The test suite reads these and
+#                only these, so a test run cannot touch a real book's
+#                annotations.json. Orthogonal to `status`: a test sample may
+#                still be published, and a real book may stay unpublished.
 #   lowconf_avg  flag a block when its average confidence is below this (default 0.85)
 #   lowconf_min  flag a block when its worst single token is below this (default 0.60)
 #                Both are per-book: print quality varies by edition. Raise them
@@ -37,6 +41,7 @@ books:
     # 13-page extract only: Introduction (i–vi), Chapter 88 (684–686),
     # Śloka Index (735–760). Development fixture — not for public publication.
     status: fixture
+    test: true
     lowconf_avg: 0.85
     lowconf_min: 0.6
 

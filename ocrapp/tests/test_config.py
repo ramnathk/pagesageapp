@@ -23,6 +23,45 @@ def test_paths_default_from_slug(tmp_path):
     assert b.pdf == tmp_path / "books" / "netra" / "source.pdf"
 
 
+def test_test_flag_defaults_false(tmp_path):
+    # A real book must never be picked up by a test run by omission.
+    m = tmp_path / "b.yaml"
+    m.write_text("books:\n  - slug: netra\n", encoding="utf-8")
+    assert load_books(m, tmp_path)[0].test is False
+
+
+def test_test_flag_is_read_and_independent_of_status(tmp_path):
+    # The two flags are orthogonal: a test sample can be published, and a real
+    # book can stay unpublished. Collapsing them into one field would make
+    # hand-labelled ground truth impossible to show as a worked example.
+    m = tmp_path / "b.yaml"
+    m.write_text('books:\n'
+                 '  - slug: sample\n    test: true\n    status: published\n'
+                 '  - slug: real\n    status: fixture\n', encoding="utf-8")
+    books = {b.slug: b for b in load_books(m, tmp_path)}
+    assert (books["sample"].test, books["sample"].published) == (True, True)
+    assert (books["real"].test, books["real"].published) == (False, False)
+
+
+def test_test_flag_selects_only_test_books(tmp_path):
+    # The filter conftest.py applies. This is the whole safety property: a
+    # test run must not be able to reach a real book's annotations.json.
+    m = tmp_path / "b.yaml"
+    m.write_text('books:\n'
+                 '  - slug: sample\n    test: true\n'
+                 '  - slug: real-one\n'
+                 '  - slug: real-two\n    status: published\n', encoding="utf-8")
+    selected = [b.slug for b in load_books(m, tmp_path) if b.test]
+    assert selected == ["sample"]
+
+
+def test_fixture_book_is_flagged_as_a_test_sample(repo_root):
+    # Guards the real manifest: if this flag goes missing, the suite would
+    # silently start skipping (see the test_books fixture) rather than fail.
+    books = load_books(repo_root / "ocrapp" / "books.yaml", repo_root)
+    assert [b.slug for b in books if b.test] == ["kalikapurana"]
+
+
 def test_paths_are_overridable(tmp_path):
     # For a book that legitimately sits outside the convention.
     m = tmp_path / "b.yaml"

@@ -10,9 +10,9 @@ manifests. That layout was never built — no `fixtures/`, no `books/`, no
 structure. See "Why not two directories" below for what changed and why.
 
 **Built 2026-09-01.** `books/<slug>/` is the real layout: the Kālikāpurāṇa
-fixture lives in `books/kalikapurana/`, and `config.py` derives `ocr_dir` and
-`pdf` from the slug (both still overridable). The `test: true` flag below is
-**still not implemented** — see "Keeping test runs off real books".
+fixture lives in `books/kalikapurana/`, `config.py` derives `ocr_dir` and `pdf`
+from the slug (both still overridable), and the `test: true` flag below is
+implemented and applied.
 
 ## Layout
 
@@ -54,15 +54,15 @@ exactly the kind of book you might want publicly visible as a worked example.
 
 ```yaml
 books:
-  - slug: kalika-13pp
+  - slug: kalikapurana
     test: true            # test suite reads this
     status: fixture       # not published
 
-  - slug: kalikapurana
-    status: published     # real book, public
-
   - slug: netra-tantra
     status: fixture       # real book, not ready to publish
+
+  - slug: tantraloka
+    status: published     # real book, public
 ```
 
 A real book that isn't ready to publish is a real book with `status: fixture` —
@@ -79,11 +79,11 @@ With one manifest, the filter moves into the test fixtures — tests select
 books = [b for b in load_books(MANIFEST, root) if b.test]
 ```
 
-⚠️ **Not implemented.** `Book` still has no `test` field, `load_books` doesn't
-read one, and `conftest.py` has no such filter — tests resolve the fixture book
-through `FIXTURE_DIR` in `ocrapp/tests/conftest.py`. With one book in the
-manifest this costs nothing; it becomes real the first time a second book is
-added. Either build it then, or drop this section.
+✅ **Implemented 2026-09-01.** `Book` carries `test: bool = False`,
+`load_books` reads it, and `ocrapp/tests/conftest.py` exposes a `test_books`
+fixture applying exactly the filter above — it skips rather than falls back if
+no book is flagged, so the safety property can't quietly evaporate. The
+fixture book's path is also available directly as `FIXTURE_DIR`.
 
 **The safety property is weaker than the old design, and worth being honest
 about.** A directory split made it *impossible* for a test to write a real

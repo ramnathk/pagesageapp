@@ -15,6 +15,11 @@ class Book:
     source_note: str | None = None
     # Opt *in* to publication: an entry that forgets `status` stays private.
     status: str = "fixture"
+    # Is this a test sample? Orthogonal to `status` on purpose: collapsing the
+    # two would mean a test sample could never be published, and hand-labelled
+    # ground truth is exactly what you might want visible as a worked example.
+    # Tests select `test: true` books and never touch the others.
+    test: bool = False
     # Low-confidence cutoffs, per book because print quality varies by edition.
     # Defaults calibrated on the Kālikāpurāṇa fixture (see docs/ocr-run-settings.md):
     # avg < 0.85 flags ~4% of blocks; the minimum score runs much lower for the
@@ -96,6 +101,7 @@ def load_books(manifest_path, data_root) -> list[Book]:
             source_url=b.get("source_url"),
             source_note=b.get("source_note"),
             status=b.get("status", "fixture"),
+            test=bool(b.get("test", False)),
             lowconf_avg=float(b.get("lowconf_avg", 0.85)),
             lowconf_min=float(b.get("lowconf_min", 0.60)),
         )

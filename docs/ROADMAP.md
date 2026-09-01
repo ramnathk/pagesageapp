@@ -329,21 +329,30 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       silently become tracked — beside `annotations.json`, which must stay
       tracked. Now `**/_scan/` and `**/blocks.json`, verified at both depths.
 
-- [ ] **B16. Decide the fate of the `test: true` flag.** Deferred out of B15.
-      [`book-storage.md`](book-storage.md) specifies a `test` field on `Book`
-      plus a `conftest.py` filter so test runs never touch a real book; none of
-      it exists. Harmless with one book in the manifest, load-bearing the moment
-      a second lands — the whole point is that a test can't overwrite a real
-      book's `annotations.json`.
-
-      Either implement it (three small changes: `test: bool = False` on `Book`,
-      read it in `load_books`, filter `conftest.py`) or cut the section from the
-      doc. What's not acceptable is leaving a documented safety property that
-      isn't real.
+- [x] **B16. Decide the fate of the `test: true` flag.** ✅ **Done 2026-09-01** —
+      implemented rather than cut. `Book` carries `test: bool = False`,
+      `load_books` reads it, and `conftest.py` exposes a `test_books` fixture
+      applying the filter. It *skips* when no book is flagged rather than
+      falling back to every book, so the safety property fails loudly instead of
+      quietly widening. The real manifest is guarded by a test asserting
+      `kalikapurana` is the only flagged book.
 
       ⚠️ Weaker isolation than the two-directory plan, accepted knowingly: a flag
       makes a test writing a real book's `annotations.json` unlikely, where a
       directory split made it impossible. Revisit if it ever actually happens.
+
+- [x] **B17. Fix the scan filename padding bug.** ✅ **Done 2026-09-01.**
+      `scan_path()` hardcoded `page-{n:02d}.jpg`, but `pdftoppm` pads to the
+      width of the *total* page count — `page-3.jpg` in a 9-page book,
+      `page-03.jpg` at 13, `page-003.jpg` at 105. Two digits matched the 13-page
+      fixture and nothing else, so **every book of 100+ pages served 404s for
+      every scan**, and books of ≤9 pages broke too. Verified against real
+      `pdftoppm` output at 9/13/99/105/1200 pages.
+
+      Now globs the rendered directory and compares the stripped digits, so it
+      reads whatever width was actually written rather than predicting one. The
+      glob is on the digits (`page-*3.jpg` + exact compare) rather than a prefix,
+      which would otherwise match `page-13` and `page-103` for page 3.
 
 ### Ergonomics
 
