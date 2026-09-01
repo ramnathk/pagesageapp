@@ -46,6 +46,14 @@
         </div>
       </details>
     </div>
+    <!-- The book-level work counter: how many blocks still need a human, and
+         the jump into them. Sits next to the text controls because `n` moves the
+         text pane, and before `book ↗` because it is about work, not output. -->
+    <button class="attn" id="attnCount" hidden
+            title="blocks needing attention — click to jump, or press n">
+      <span class="ico i-triangle-alert"></span><span class="attnn">0</span>
+      <span class="attnl">need attention</span>
+    </button>
     <!-- `panes` joins the scan/text controls it actually resets; `book` is a
          navigation link, not a view toggle, so it stands alone. -->
     <a class="blink" id="bookView" href="#" target="_blank"
@@ -116,7 +124,8 @@
     <label class="edf">notes <span class="edmuted">private, never published</span>
       <textarea id="edNotes" rows="2"></textarea>
     </label>
-    <div class="edkeys">j/k move · 1–5 type · s skip · Enter edit · Esc back</div>
+    <div class="edkeys">j/k move · n/N needs attention · 1–5 type · s skip ·
+      Enter edit · Esc back</div>
   </aside>
 
   <div id="toast"></div>

@@ -12,7 +12,11 @@
      violet  app chrome, links, active state
      green   a human edited this
      teal    the machine inferred this
-     amber   low OCR confidence
+     red     low OCR confidence -- the machine doubts its own reading
+     amber   a footnote link that never resolved
+   Red and amber are the two "needs attention" signals and are always paired:
+   wherever one appears (text bar, scan tick, rail edge), so does the other, and
+   a block with both shows a split of the two rather than one winning.
    ------------------------------------------------------------------------- */
 :root {
   --c-human: #16a34a;
@@ -25,6 +29,7 @@
   --icon-triangle-alert: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m21.73%2018-8-14a2%202%200%200%200-3.48%200l-8%2014A2%202%200%200%200%204%2021h16a2%202%200%200%200%201.73-3%22%2F%3E%3Cpath%20d%3D%22M12%209v4%22%2F%3E%3Cpath%20d%3D%22M12%2017h.01%22%2F%3E%3C%2Fsvg%3E");
   --icon-arrow-down: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%205v14%22%2F%3E%3Cpath%20d%3D%22m19%2012-7%207-7-7%22%2F%3E%3C%2Fsvg%3E");
   --icon-diamond: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M2.7%2010.3a2.41%202.41%200%200%200%200%203.41l7.59%207.59a2.41%202.41%200%200%200%203.41%200l7.59-7.59a2.41%202.41%200%200%200%200-3.41l-7.59-7.59a2.41%202.41%200%200%200-3.41%200Z%22%2F%3E%3C%2Fsvg%3E");
+  --icon-check: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%206%209%2017l-5-5%22%2F%3E%3C%2Fsvg%3E");
 }
 
 /* Every icon renders through this: a mask tinted by the inherited `color`. */
@@ -70,6 +75,22 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
   border-radius: 5px; background: #fff; }
 .key[open] summary.tg { background: #ede9fe; color: #5b21b6; }
 .thrhd2 { margin-top: 9px; padding-top: 9px; border-top: 1px solid #eee; }
+
+/* The book-level work counter. Deliberately not a .tg: it is a jump control and
+   a status readout, not a view toggle, and it must be findable at a glance --
+   so it carries the amber problem hue rather than the toolbar's neutral grey. */
+.attn { display: inline-flex; align-items: center; gap: 5px; cursor: pointer;
+  font: 600 12px system-ui; padding: 4px 9px; border-radius: 5px;
+  border: 1px solid #f5d9a8; background: #fffbf2; color: #8a4b09; }
+.attn:hover { background: #fdf3e2; border-color: #eaba6d; }
+.attnn { font-variant-numeric: tabular-nums; font-size: 13px; }
+.attnl { font-weight: 500; color: #a8763a; }
+/* Zero is the goal state, so it stops shouting: green, and the label carries the
+   win. Still clickable (it toasts "nothing needs attention"), since a control
+   that vanishes at zero makes the toolbar reflow as you work. */
+.attn.clear { border-color: #bbf7d0; background: #f3fdf6; color: #166534; }
+.attn.clear .attnl { color: #4a9a68; }
+.attn.clear .ico { -webkit-mask-image: var(--icon-check); mask-image: var(--icon-check); }
 
 .key summary { list-style: none; cursor: pointer; }
 .key summary::-webkit-details-marker { display: none; }
@@ -137,6 +158,19 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
 .bx:hover, .bx.hl { background: color-mix(in srgb, var(--c) 26%, transparent);
   box-shadow: 0 0 0 2px var(--c); }
 .bx.lowconf { border-style: dashed; border-width: 2px; }
+/* The scan pane used to show confidence only, so a dangling footnote was
+   invisible on the page image. Same dashed treatment, and a hue-matched corner
+   tick so the kind reads without hovering -- the box border stays the type
+   colour, which is what the legend explains. */
+.bx.work { border-style: dashed; border-width: 2px; }
+.bx.work::after { content: ''; position: absolute; top: -3px; right: -3px;
+  width: 6px; height: 6px; border-radius: 50%; background: var(--wc); }
+.bx.w-low { --wc: #dc2626; }
+.bx.w-fn { --wc: #b45309; }
+/* Both: split the tick itself, not the box -- a background-image on .bx would
+   tint the whole region and fight the .hl hover fill. */
+.bx.w-both::after {
+  background: linear-gradient(135deg, #dc2626 0 50%, #b45309 50% 100%); }
 .bxt { position: absolute; top: -13px; left: -1px; font: 600 8px system-ui;
   color: #fff; background: var(--c); padding: 0 3px; border-radius: 2px;
   white-space: nowrap; opacity: 0; }
@@ -154,6 +188,21 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
    side at once, which silently halved it. The block's 12px left padding absorbs
    both, so no text shifts. */
 .blk.lowconf { box-shadow: inset 2px 0 0 #f4f2ee, inset 5px 0 0 #dc2626; }
+/* A dangling footnote is as actionable as a low score, so it gets the same
+   channel in a different hue: amber, matching .fnx and the rail's fn counter.
+   `.w-fn` only -- `.w-both` keeps the red bar from .lowconf above and adds the
+   amber as a third segment below it, so a block with both problems shows both
+   rather than one silently winning. */
+.blk.w-fn { box-shadow: inset 2px 0 0 #f4f2ee, inset 5px 0 0 #b45309; }
+/* Both problems: split the 3px bar down its height -- red top, amber bottom --
+   since two insets on the same edge cannot both be visible.
+   Drawn as a real child element, NOT a background-image: `.blk.hl` below sets
+   the `background` shorthand, which resets background-image, so a hover would
+   have erased the amber half. Both pseudo-elements are already taken (.blk.inf
+   uses ::before, .blk.ann uses ::after), so it is a span. */
+.blk.w-both { box-shadow: inset 2px 0 0 #f4f2ee; }
+.blk.w-both > .wbar { position: absolute; left: 2px; top: 0; bottom: 0;
+  width: 3px; background: linear-gradient(#dc2626 0 50%, #b45309 50% 100%); }
 /* .hl must come AFTER .lowconf: equal specificity (0,2,0), so source order
    decides. .lowconf no longer sets `background`, so there is nothing to
    overpaint the highlight today -- but keep the order (and the `outline`, which
@@ -276,7 +325,18 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
   align-items: center; gap: 8px; padding: 8px 9px; cursor: pointer;
   border-bottom: 1px solid #f2f0ec; }
 .rr:hover { background: #0000000a; }
+/* Problem kind on the row's left edge, so scrolling 868 rows shows *what* needs
+   attention, not merely that something does. Same hues as the text pane: red is
+   a score, amber a broken link, split when both.
+   Declared BEFORE .rr.cur -- the current-page marker is navigation state and
+   must win the edge while you are standing on the row. */
+.rr.k-low { box-shadow: inset 3px 0 0 #dc2626; }
+.rr.k-fn { box-shadow: inset 3px 0 0 #b45309; }
+.rr.k-both::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+  width: 3px; background: linear-gradient(#dc2626 0 50%, #b45309 50% 100%); }
 .rr.cur { background: #ede9fe; box-shadow: inset 3px 0 0 #7c3aed; }
+/* .cur must also cover the split-bar case, which is an element, not a shadow. */
+.rr.cur.k-both::before { background: #7c3aed; }
 /* The page number is the tile: big enough to scan a long rail by, and the one
    element carrying the page's state colour. Tabular figures so 8 and 88 share a
    left edge instead of shuffling as you scroll. */

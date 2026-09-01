@@ -78,6 +78,46 @@ function fnCounts(b) {
   };
 }
 
+// The one definition of "a human must look at this block". Both machine-found
+// problems, never the human's own progress: a shaky score and a footnote link
+// that never resolved are equally actionable, and a block with either one is not
+// "clean". needsAttn() below is exactly this rule aggregated per page, and the
+// two must not diverge -- a block the text pane calls clean while its rail row
+// counts it as a problem is the bug this replaces.
+function needsWork(b) {
+  const f = fnCounts(b);
+  return isLow(b) || f.orphan > 0 || f.uncited > 0;
+}
+
+// Which kind, for the colour channel: red is a score, amber is a broken link,
+// and a block can legitimately be both.
+function workKind(b) {
+  const f = fnCounts(b);
+  const low = isLow(b), fn = f.orphan > 0 || f.uncited > 0;
+  return low && fn ? "both" : low ? "low" : fn ? "fn" : "";
+}
+
+// Re-stamp the work classes on an element already rendered, so a threshold
+// change moves the marker without a refetch. Kept beside workKind() rather than
+// inlined at the two call sites, which would drift the class names apart.
+function setWorkClass(el, b) {
+  const kind = workKind(b);
+  el.classList.toggle("work", !!kind);
+  for (const k of ["low", "fn", "both"]) el.classList.toggle("w-" + k, kind === k);
+  el.dataset.work = String(!!kind);
+  // The split bar is a real element, so a threshold change that flips a block
+  // into or out of `both` has to add or remove it -- a class toggle alone would
+  // leave a stale bar behind. Text pane only: the scan overlay draws its own
+  // border and has no bar to keep in sync.
+  if (!el.classList.contains("blk")) return;
+  const bar = el.querySelector(":scope > .wbar");
+  if (kind === "both" && !bar) {
+    const s = document.createElement("span");
+    s.className = "wbar";
+    el.prepend(s);
+  } else if (kind !== "both" && bar) bar.remove();
+}
+
 function fnBadge(b) {
   const { orphan, uncited } = fnCounts(b);
   if (orphan) {
@@ -178,7 +218,10 @@ function pageSection(data) {
     const W = (x1 - x0) / width * 100, H = (y1 - y0) / height * 100;
     const c = TYPE_COLORS[b.type] || "#333";
     const low = isLow(b) ? " lowconf" : "";
-    return `<div class='bx${low}' data-id='${esc(b.id)}' title='${esc(b.id)} · ${esc(b.type)}'
+    // The scan pane knew only about confidence, so a dangling footnote was
+    // invisible here while the text pane flagged it. Same work kind, both panes.
+    const work = needsWork(b) ? ` work w-${workKind(b)}` : "";
+    return `<div class='bx${low}${work}' data-id='${esc(b.id)}' title='${esc(b.id)} · ${esc(b.type)}'
       style='left:${L.toFixed(2)}%;top:${T.toFixed(2)}%;width:${W.toFixed(2)}%;
       height:${H.toFixed(2)}%;--c:${c}'><span class='bxt'>${esc(b.id)} · ${esc(b.type)}</span></div>`;
   }).join("");
@@ -195,8 +238,14 @@ function pageSection(data) {
       `<span class='conf${isLow(b) ? " bad" : ""}'>${b.confidence.toFixed(2)}${
         minBad ? ` <span class='cmin' title='worst token in this block'><span
           class='ico i-arrow-down'></span>${b.confidence_min.toFixed(2)}</span>` : ""}</span>`;
-    return `<div class='blk b-${esc(b.type)}${low}' data-id='${esc(b.id)}' data-low='${isLow(b)}'
-      style='--c:${c}'><span class='tag'>${esc(b.type)}</span>
+    const kind = workKind(b);
+    const work = kind ? ` work w-${kind}` : "";
+    // Only the both-problems case needs a real element for its split bar; the
+    // single-problem cases are one inset box-shadow in CSS.
+    const wbar = kind === "both" ? `<span class='wbar'></span>` : "";
+    return `<div class='blk b-${esc(b.type)}${low}${work}' data-id='${esc(b.id)}'
+      data-low='${isLow(b)}' data-work='${!!kind}'
+      style='--c:${c}'>${wbar}<span class='tag'>${esc(b.type)}</span>
       <span class='bid' title='click to copy id'>${esc(b.id)}</span>${conf}${fnBadge(b)}
       ${blockContent(b, book)}${fnLinks(b)}</div>`;
   }).join("");
@@ -386,6 +435,59 @@ function move(delta) {
   select(ids[Math.min(ids.length - 1, Math.max(0, i + delta))] ?? ids[0]);
 }
 
+// The work queue: every block needing attention, in reading order, across the
+// whole book. Every page is already in the one scroll, so this is a filter over
+// what is rendered -- no fetch, no page load.
+//
+// Rubber-stamped pages are excluded: a stamp means "I looked, it is fine
+// whatever the counters say", so honouring it here is what lets the queue
+// actually drain to zero instead of parking forever on blocks you have judged.
+function workIds() {
+  return orderedIds().filter(id => {
+    const b = SCORES[id];
+    return b && needsWork(b) && !isReviewed(b.page);
+  });
+}
+
+// Step the work queue. Distinct from move(): j/k walks all 261 blocks, n/N walks
+// only the ~43 that need you. Wraps rather than stopping at the end -- the queue
+// shrinks as you work, so a hard stop at the last item would strand you one
+// block short of the ones you skipped past earlier.
+function moveWork(delta) {
+  const ids = workIds();
+  if (!ids.length) return toast("nothing needs attention");
+  const at = SEL ? ids.indexOf(SEL) : -1;
+  // Not in the queue (or nothing selected): go to the next one after the
+  // current scroll position, so `n` means "next problem from here", not
+  // "problem #1" every time you have been reading normally.
+  let next;
+  if (at === -1) {
+    const all = orderedIds();
+    const from = SEL ? all.indexOf(SEL) : -1;
+    next = ids.find(id => all.indexOf(id) > from) ?? ids[0];
+  } else {
+    next = ids[(at + delta + ids.length) % ids.length];
+  }
+  select(next);
+  const el = document.querySelector(`.blk[data-id="${CSS.escape(next)}"]`);
+  el?.scrollIntoView({ behavior: "smooth", block: "center" });
+  const i = ids.indexOf(next);
+  toast(`${i + 1} / ${ids.length} needing attention`);
+}
+
+// The book-level "how much is left", and the only place that answers "am I done".
+function paintAttn() {
+  const el = document.getElementById("attnCount");
+  if (!el) return;
+  const n = workIds().length;
+  el.hidden = false;
+  el.classList.toggle("clear", n === 0);
+  el.querySelector(".attnn").textContent = n;
+  el.title = n
+    ? `${n} block${n === 1 ? "" : "s"} need attention — click to jump, or press n`
+    : "nothing needs attention in this book";
+}
+
 function typing(e) {
   const t = e.target;
   return t && (t.tagName === "TEXTAREA" || t.tagName === "INPUT"
@@ -430,6 +532,11 @@ function wireEditor() {
     if (typing(e) || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.key === "j") { e.preventDefault(); move(1); }
     else if (e.key === "k") { e.preventDefault(); move(-1); }
+    // n/N step only the blocks needing attention. Capital N for back, matching
+    // less/vim, and deliberately not shift-j: j/k and n/N are two different
+    // cursors, not two speeds of one.
+    else if (e.key === "n") { e.preventDefault(); moveWork(1); }
+    else if (e.key === "N") { e.preventDefault(); moveWork(-1); }
     else if (e.key === "s" && SEL) {
       e.preventDefault();
       F.skip.checked = !F.skip.checked;
@@ -453,6 +560,7 @@ function repaintConfidence() {
     const low = isLow(s);
     el.classList.toggle("lowconf", low);
     el.dataset.low = String(low);
+    setWorkClass(el, s);
     const conf = el.querySelector(".conf");
     if (!conf) return;
     conf.classList.toggle("bad", low);
@@ -472,13 +580,25 @@ function repaintConfidence() {
   });
   q(".bx").forEach(el => {
     const s = SCORES[el.dataset.id];
-    if (s) el.classList.toggle("lowconf", isLow(s));
+    if (!s) return;
+    el.classList.toggle("lowconf", isLow(s));
+    setWorkClass(el, s);
   });
-  // The filter dims by the flag, so a live filter must be re-evaluated too.
+  applyDim();
+  paintRail();   // repaints the book counter too
+}
+
+// "dim clean" in one place, for both panes. It dims by needsWork(), not by the
+// confidence flag alone: dimming a block that has a dangling footnote is exactly
+// the bug this fixes -- the control promises "clean" and must mean it.
+function applyDim() {
   const on = document.getElementById("tgLowconf").checked;
-  q(".blk").forEach(b => b.classList.toggle("dim", on && b.dataset.low !== "true"));
-  q(".bx").forEach(b => b.classList.toggle("dim", on && !b.classList.contains("lowconf")));
-  paintRail();
+  const stale = el => {
+    const s = SCORES[el.dataset.id];
+    return on && !(s && needsWork(s));
+  };
+  q(".blk").forEach(el => el.classList.toggle("dim", stale(el)));
+  q(".bx").forEach(el => el.classList.toggle("dim", stale(el)));
 }
 
 function wireThresholds() {
@@ -588,15 +708,12 @@ function wire() {
       .then(() => toast("copied " + el.textContent.trim()));
   }));
   wireThresholds();
+  document.getElementById("attnCount").onclick = () => moveWork(1);
   document.getElementById("tgBoxes").onchange = e =>
     q(".overlay").forEach(o => o.classList.toggle("hide", !e.target.checked));
   document.getElementById("tgLabels").onchange = e =>
     q(".overlay").forEach(o => o.classList.toggle("labels", e.target.checked));
-  document.getElementById("tgLowconf").onchange = e => {
-    const on = e.target.checked;
-    q(".blk").forEach(b => b.classList.toggle("dim", on && b.dataset.low !== "true"));
-    q(".bx").forEach(b => b.classList.toggle("dim", on && !b.classList.contains("lowconf")));
-  };
+  document.getElementById("tgLowconf").onchange = () => applyDim();
 }
 
 // ── page rail ───────────────────────────────────────────────────────────────
@@ -634,7 +751,17 @@ function pageStats() {
 
 // Attention is machine-found problems only; `ann` is the opposite signal and
 // must never feed it, or fixing a page would make it look worse.
+//
+// This is needsWork() aggregated: pageStats counts `low` from isLow() and `fn`
+// from fnCounts(), the same two signals, so a page needs attention exactly when
+// it holds a block that does. Change one, change the other.
 function needsAttn(s) { return s.low > 0 || s.fn > 0; }
+
+// Which kind dominates a page's rail row, so the row's edge can carry problem
+// kind while you scroll 868 of them. Mirrors workKind()'s vocabulary.
+function pageKind(s) {
+  return s.low && s.fn ? "both" : s.low ? "low" : s.fn ? "fn" : "";
+}
 
 function pageState(p, s) {
   if (needsAttn(s) && !isReviewed(p)) return "attn";
@@ -698,7 +825,10 @@ function railRow(p, s, cur) {
     title='${esc(s.ann + " of " + s.total + " blocks edited — click to jump")}'>${icon("ann")}<span
     class='rcn'>${s.ann}</span><span class='rof'>/ ${s.total}</span></button>`;
   const rev = isReviewed(p);
-  return `<div class='rr ${pageState(p, s)}${cur ? " cur" : ""}' data-pg='${p}'>
+  // Problem kind on the row itself, so scrolling a long rail shows *what* is
+  // wrong, not just that something is. Suppressed once stamped reviewed.
+  const kind = rev ? "" : pageKind(s);
+  return `<div class='rr ${pageState(p, s)}${kind ? " k-" + kind : ""}${cur ? " cur" : ""}' data-pg='${p}'>
     <span class='rn'>${p}</span>
     <div class='rst'>
       <div class='rline'>${prog}</div>
@@ -743,6 +873,10 @@ function paintRail() {
   // ponytail: full rebuild, ~868 trivial rows and only on edit/filter/threshold
   // -- never on the scroll path. Patch counters in place if it ever stutters.
   document.getElementById("railRows").innerHTML = out;
+  // Same inputs as the rows, so anything that invalidates a rail count
+  // invalidates the book counter too. Piggy-backing here means a new repaint
+  // trigger cannot update one and forget the other.
+  paintAttn();
 }
 
 async function saveReviewed(p, on) {
