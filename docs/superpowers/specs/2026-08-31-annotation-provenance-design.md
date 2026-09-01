@@ -87,6 +87,12 @@ an edit fully undoes it.
 human keystroke, not a prefill. It is out of scope for the automated fix and
 will be reset separately by hand.
 
+> **⚠ SUPERSEDED (2026-09-01)** — R7 is reversed by R1 of
+> [`2026-09-01-persisted-prefills-design.md`](2026-09-01-persisted-prefills-design.md).
+> Prefills are now persisted into `blocks.json`, taking exactly the escape hatch
+> this requirement names below. The driver is a serverless deployment target,
+> where the cost is the per-invocation *fetch* of the registry, not the parse.
+
 **R7.** Prefills are never persisted. `defaults_for()` is a pure function of the
 block's `type` and `script`, recomputed per request from `blocks.json` and held
 only in the browser for the session. `annotations.json` records human decisions
@@ -97,6 +103,19 @@ unannotated block. That is intended — the guess improves everywhere at once �
 but it means the prefill is not a stable historical record. If "what did the
 machine suggest at review time?" ever matters, it belongs in `blocks.json`
 (derived, regenerable, versioned per import), not here.
+
+> **⚠ SUPERSEDED (2026-09-01)** — R8 is reversed by R5 of
+> [`2026-09-01-persisted-prefills-design.md`](2026-09-01-persisted-prefills-design.md).
+> Confirmations are now recorded per field, in a `confirmed` list on the block's
+> annotation record. R8's premise — that the counter should measure *divergence
+> from the machine*, not attention paid — no longer holds: the heuristic is good
+> enough that overrides are rare and confirmations are the bulk of the work, so
+> under R8 the main activity of a review pass left no trace at all.
+>
+> R8's *conclusion* survives in narrowed form as R6 of the new spec: a
+> confirmation is still not an **edit**, and still must not move the rail's `ann`
+> counter or light the pencil badge. What changes is only that it is now
+> recorded somewhere, as a second and separate signal.
 
 **R8.** Accepting a prefill unchanged is not an edit and is not recorded
 (follows from R5). Confirming that a `references` block really is `reference`

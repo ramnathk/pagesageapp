@@ -128,3 +128,61 @@ def test_update_without_prefill_still_stores_everything(tmp_path):
     """Page-level `page:N` records have no block and so no prefill."""
     ann.update(tmp_path, "page:7", {"reviewed": False})
     assert ann.load(tmp_path)["page:7"] == {"reviewed": False}
+
+
+# --- persisted prefills (2026-09-01-persisted-prefills-design.md R1, R4) ---
+
+def test_prefill_of_reads_persisted_field():
+    """A record carrying `prefill` is used verbatim -- no recompute."""
+    blk = {"type": "text", "script": "devanagari",
+           "prefill": {"unit_type": "mula", "script": "devanagari", "skip": False}}
+    assert ann.prefill_of(blk) == {"unit_type": "mula", "script": "devanagari",
+                                   "skip": False}
+
+
+def test_prefill_of_falls_back_for_stale_registry():
+    """R4: a blocks.json written before this change has no `prefill` key and
+    must still work, so no re-ingest is required to upgrade."""
+    blk = {"type": "references", "script": "iast-latin"}
+    assert ann.prefill_of(blk)["unit_type"] == "reference"
+    assert ann.prefill_of({"type": "header", "script": "iast-latin"})["skip"] is True
+
+
+# --- confirmations (2026-09-01-persisted-prefills-design.md R5, R6) ---
+# Supersedes R8 of the 2026-08-31 spec: accepting a prefill is still not an
+# *edit*, but it is now recorded, so a review pass leaves a trace.
+
+def test_confirming_a_prefill_is_stored(tmp_path):
+    """R5: the confirmation survives, even though the value it confirms does not."""
+    out = ann.update(tmp_path, "b-p1-004", {"confirmed": ["unit_type"]},
+                     prefill=ann.defaults_for(REFS))
+    assert out == {"confirmed": ["unit_type"]}
+    assert ann.load(tmp_path) == {"b-p1-004": {"confirmed": ["unit_type"]}}
+
+
+def test_confirming_does_not_store_the_confirmed_value(tmp_path):
+    """R2: the guess itself stays out of the committed artifact -- only the
+    fact that a human signed off on it is recorded."""
+    out = ann.update(tmp_path, "b-p1-004",
+                     {"unit_type": "reference", "confirmed": ["unit_type"]},
+                     prefill=ann.defaults_for(REFS))
+    assert out == {"confirmed": ["unit_type"]}
+    assert "unit_type" not in out
+
+
+def test_empty_confirmed_list_drops_the_record(tmp_path):
+    """Un-confirming everything fully undoes, leaving no husk (mirrors R5)."""
+    ann.update(tmp_path, "b-p1-004", {"confirmed": ["unit_type"]},
+               prefill=ann.defaults_for(REFS))
+    ann.update(tmp_path, "b-p1-004", {"confirmed": []},
+               prefill=ann.defaults_for(REFS))
+    assert ann.load(tmp_path) == {}
+
+
+def test_confirmation_coexists_with_a_real_edit(tmp_path):
+    """A block can carry both an override and a confirmation of another field."""
+    ann.update(tmp_path, "b-p1-004",
+               {"unit_type": "mula", "confirmed": ["script"]},
+               prefill=ann.defaults_for(REFS))
+    assert ann.load(tmp_path)["b-p1-004"] == {"unit_type": "mula",
+                                              "confirmed": ["script"]}

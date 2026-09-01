@@ -8,7 +8,6 @@ from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 
 from . import annotations as ann
-from .annotations import defaults_for
 from .build_site import reflow, render_book
 from .config import load_books, save_thresholds
 from .blocks import build_registry, write_registry
@@ -60,7 +59,7 @@ def get_page(slug: str, n: int):
     # from one request instead of a second round-trip per page.
     stored = ann.load(b.ocr_dir)
     blocks = [
-        {**blk, "annotation": {**ann.defaults_for(blk),
+        {**blk, "annotation": {**ann.prefill_of(blk),
                                **stored.get(blk["id"], {})}}
         for blk in page["blocks"]
     ]
@@ -100,10 +99,9 @@ def get_annotations(slug: str):
 def _prefill_for(book, block_id: str) -> dict | None:
     """The machine's guess for one block, or None if it has no block.
 
-    Recomputed from blocks.json rather than stored: `defaults_for()` is a pure
-    function of the block's type and script, so persisting it would put derived
-    data in the one hand-made artifact. Page-level `page:N` keys have no block
-    and get None, which makes update() keep every key.
+    Read from the block's persisted `prefill`, with a recompute fallback for a
+    registry written before prefills were frozen at ingest. Page-level `page:N`
+    keys have no block and get None, which makes update() keep every key.
     """
     reg_path = book.ocr_dir / "blocks.json"
     if block_id.startswith("page:") or not reg_path.exists():
@@ -112,7 +110,7 @@ def _prefill_for(book, block_id: str) -> dict | None:
     for page in registry["pages"].values():
         for blk in page["blocks"]:
             if blk["id"] == block_id:
-                return ann.defaults_for(blk)
+                return ann.prefill_of(blk)
     return None
 
 
@@ -158,7 +156,7 @@ def preview_book(slug: str):
     merged = {}
     for page in registry["pages"].values():
         for blk in page["blocks"]:
-            merged[blk["id"]] = {**defaults_for(blk), **stored.get(blk["id"], {})}
+            merged[blk["id"]] = {**ann.prefill_of(blk), **stored.get(blk["id"], {})}
     html = render_book(b, reflow(registry, merged))
     # Rewrite the two links that assume a built site/ tree: the stylesheet
     # sibling and the "all texts" index, neither of which exists under /preview.

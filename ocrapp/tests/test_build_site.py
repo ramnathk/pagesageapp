@@ -279,3 +279,32 @@ def test_page_level_keys_never_reach_the_site(tmp_path, repo_root):
     html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
     assert SENTINEL not in html
     assert "reviewed" not in html.lower()
+
+
+# --- confirmations never reach the public site (2026-09-01 spec R7) ---
+# These prove a containment guarantee that already holds by construction:
+# PUBLIC_FIELDS is a closed allowlist and reflow() copies only named keys.
+# They exist so a future field cannot silently start leaking.
+
+def test_confirmed_is_not_a_public_field():
+    from ocrapp.build_site import PUBLIC_FIELDS
+    assert "confirmed" not in PUBLIC_FIELDS
+
+
+def test_reflow_never_emits_confirmed(registry):
+    """Review bookkeeping is not corpus data."""
+    first = registry["pages"]["1"]["blocks"][0]["id"]
+    units = reflow(registry, {first: {"unit_type": "mula",
+                                      "confirmed": ["script", "unit_type"]}})
+    assert units, "fixture should produce units"
+    for u in units:
+        assert "confirmed" not in u
+    target = next(u for u in units if u["id"] == first)
+    assert target["unit_type"] == "mula", "the real edit still lands"
+
+
+def test_prefill_never_leaks_into_public_units(registry):
+    """blocks.json now carries `prefill`; reflow() must not copy it through."""
+    units = reflow(registry, {})
+    for u in units:
+        assert "prefill" not in u

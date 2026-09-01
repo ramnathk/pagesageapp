@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 
+from .annotations import defaults_for
 from .footnotes import link_page
 from .layout import reading_order
 from .script_detect import detect_script
@@ -55,6 +56,13 @@ def build_page_records(book: str, page_num: int, meta) -> list[dict]:
             "confidence": _confidence(b),
             "confidence_min": _confidence_min(b),
         })
+        # The machine's guess, frozen at ingest so the server never recomputes
+        # it -- one object-store fetch instead of two on serverless.
+        # `v is not None and v != ""` and NOT truthiness: `skip: False` is falsy
+        # but is a real guess, and update() strips against `k not in prefill`,
+        # so dropping the key would change what a save stores.
+        records[-1]["prefill"] = {k: v for k, v in defaults_for(records[-1]).items()
+                                  if v is not None and v != ""}
         # Omitted when absent, so a footnote-free page is unchanged on disk.
         if i in refs:
             records[-1]["footnote_refs"] = refs[i]

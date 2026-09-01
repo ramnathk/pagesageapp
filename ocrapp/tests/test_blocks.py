@@ -60,3 +60,59 @@ def test_write_and_reload_registry(tmp_path, repo_root):
     write_registry(tmp_path, reg)
     reloaded = json.loads((tmp_path / "blocks.json").read_text(encoding="utf-8"))
     assert reloaded["pages"]["1"]["blocks"][0]["id"] == "kalikapurana-p1-000"
+
+
+# --- persisted prefills (2026-09-01-persisted-prefills-design.md R1) ---
+
+def _by_type(reg, t):
+    for page in reg["pages"].values():
+        for b in page["blocks"]:
+            if b["type"] == t:
+                return b
+    return None
+
+
+def test_prefill_persisted_for_references_block(repo_root):
+    ocr = repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
+    reg = build_registry(ocr, "kalikapurana")
+    b = _by_type(reg, "references")
+    assert b is not None, "fixture should contain a references block"
+    assert b["prefill"]["unit_type"] == "reference"
+    assert b["prefill"]["script"] == b["script"]
+
+
+def test_prefill_persisted_for_header_block(repo_root):
+    ocr = repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
+    reg = build_registry(ocr, "kalikapurana")
+    b = _by_type(reg, "header")
+    assert b is not None, "fixture should contain a header block"
+    assert b["prefill"]["skip"] is True
+
+
+def test_prefill_keeps_false_skip_and_drops_empty_fields(repo_root):
+    """The design risk: `skip: False` is falsy but MEANINGFUL and must survive,
+    while text/language/notes are empty and must be dropped entirely.
+
+    A truthiness filter would silently eat `skip: False`, making every non-header
+    block look like it has no skip guess -- and `update()`'s strip pass tests
+    `k not in prefill`, so a missing key changes what a save stores.
+    """
+    ocr = repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
+    reg = build_registry(ocr, "kalikapurana")
+    body = _by_type(reg, "text")
+    assert body is not None
+    assert "skip" in body["prefill"], "falsy skip must not be filtered out"
+    assert body["prefill"]["skip"] is False
+    for empty in ("text", "language", "notes"):
+        assert empty not in body["prefill"], f"{empty} is always empty; omit it"
+
+
+def test_prefill_matches_defaults_for(repo_root):
+    from ocrapp.annotations import defaults_for
+    ocr = repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
+    reg = build_registry(ocr, "kalikapurana")
+    for page in reg["pages"].values():
+        for b in page["blocks"]:
+            want = {k: v for k, v in defaults_for(b).items()
+                    if v is not None and v != ""}
+            assert b["prefill"] == want

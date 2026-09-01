@@ -10,7 +10,7 @@ import re
 import shutil
 from pathlib import Path
 
-from .annotations import defaults_for, load as load_annotations
+from .annotations import prefill_of, load as load_annotations
 from .config import load_books
 from .footnotes import marker_digits
 
@@ -291,7 +291,7 @@ def build(data_root, manifest, out_dir) -> list[str]:
         ann = {}
         for page in registry["pages"].values():
             for blk in page["blocks"]:
-                ann[blk["id"]] = {**defaults_for(blk),
+                ann[blk["id"]] = {**prefill_of(blk),
                                   **stored.get(blk["id"], {})}
         units = reflow(registry, ann)
         dest = out / b.slug

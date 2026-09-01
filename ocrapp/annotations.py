@@ -56,12 +56,28 @@ def update(ocr_dir, block_id: str, patch: dict, prefill: dict | None = None) -> 
         # `text: None` and `notes: ""` are what an untouched field sends back;
         # they are absent from a record that means anything.
         merged = {k: v for k, v in merged.items() if v is not None and v != ""}
+        # Un-confirming everything undoes fully, same as clearing a field.
+        if merged.get("confirmed") == []:
+            merged.pop("confirmed")
     if merged:
         data[block_id] = merged
     else:
         data.pop(block_id, None)
     save(ocr_dir, data)
     return merged
+
+
+def prefill_of(block) -> dict:
+    """The machine's guess for a block, read from the registry where possible.
+
+    `build_page_records()` freezes the guess into blocks.json at ingest, so the
+    common path is a dict lookup. The fallback keeps a registry written before
+    that change working, so upgrading needs no re-ingest.
+
+    An empty stored prefill recomputes to an empty dict anyway, so `or` treating
+    it as missing is harmless here -- unlike the usual bug that idiom causes.
+    """
+    return block.get("prefill") or defaults_for(block)
 
 
 def defaults_for(block) -> dict:
