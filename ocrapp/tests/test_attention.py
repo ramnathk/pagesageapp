@@ -19,7 +19,7 @@ from __future__ import annotations
 import json
 import re
 
-OCR_DIR = "kalika few pgs.pdf.misrtalocr.withannotations"
+OCR_DIR = "books/kalikapurana"
 
 # The cutoffs in books.yaml, mirrored: isLow() reads them from the served page.
 LOWCONF_AVG = 0.85

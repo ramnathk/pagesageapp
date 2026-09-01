@@ -9,7 +9,7 @@ def test_mint_id_format():
 
 
 def test_build_registry_shape(repo_root):
-    ocr = repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
+    ocr = repo_root / "books/kalikapurana"
     reg = build_registry(ocr, "kalikapurana")
     assert reg["book"] == "kalikapurana"
     p1 = reg["pages"]["1"]
@@ -26,7 +26,7 @@ def test_build_registry_shape(repo_root):
 
 
 def test_confidence_captured_for_garbled_footnote(repo_root):
-    ocr = repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
+    ocr = repo_root / "books/kalikapurana"
     reg = build_registry(ocr, "kalikapurana")
     # source_index 8 on page 1 is the low-confidence 'vedodharma-nūlam' footnote
     blk = next(b for b in reg["pages"]["1"]["blocks"] if b["source_index"] == 8)
@@ -38,7 +38,7 @@ def test_min_confidence_captured(repo_root):
     # The average score dilutes one mangled word across a long block. Page 13
     # has a table at avg ~0.863 whose worst cell scores 0.195 — the average
     # alone reads as acceptable, so the minimum is carried separately.
-    ocr = repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
+    ocr = repo_root / "books/kalikapurana"
     reg = build_registry(ocr, "kalikapurana")
     everything = [b for p in reg["pages"].values() for b in p["blocks"]]
     assert all("confidence_min" in b for b in everything)
@@ -55,7 +55,7 @@ def test_min_confidence_captured(repo_root):
 
 
 def test_write_and_reload_registry(tmp_path, repo_root):
-    ocr = repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
+    ocr = repo_root / "books/kalikapurana"
     reg = build_registry(ocr, "kalikapurana")
     write_registry(tmp_path, reg)
     reloaded = json.loads((tmp_path / "blocks.json").read_text(encoding="utf-8"))
@@ -73,7 +73,7 @@ def _by_type(reg, t):
 
 
 def test_prefill_persisted_for_references_block(repo_root):
-    ocr = repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
+    ocr = repo_root / "books/kalikapurana"
     reg = build_registry(ocr, "kalikapurana")
     b = _by_type(reg, "references")
     assert b is not None, "fixture should contain a references block"
@@ -82,7 +82,7 @@ def test_prefill_persisted_for_references_block(repo_root):
 
 
 def test_prefill_persisted_for_header_block(repo_root):
-    ocr = repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
+    ocr = repo_root / "books/kalikapurana"
     reg = build_registry(ocr, "kalikapurana")
     b = _by_type(reg, "header")
     assert b is not None, "fixture should contain a header block"
@@ -97,7 +97,7 @@ def test_prefill_keeps_false_skip_and_drops_empty_fields(repo_root):
     block look like it has no skip guess -- and `update()`'s strip pass tests
     `k not in prefill`, so a missing key changes what a save stores.
     """
-    ocr = repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
+    ocr = repo_root / "books/kalikapurana"
     reg = build_registry(ocr, "kalikapurana")
     body = _by_type(reg, "text")
     assert body is not None
@@ -109,7 +109,7 @@ def test_prefill_keeps_false_skip_and_drops_empty_fields(repo_root):
 
 def test_prefill_matches_defaults_for(repo_root):
     from ocrapp.annotations import defaults_for
-    ocr = repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
+    ocr = repo_root / "books/kalikapurana"
     reg = build_registry(ocr, "kalikapurana")
     for page in reg["pages"].values():
         for b in page["blocks"]:

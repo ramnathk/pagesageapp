@@ -87,8 +87,11 @@ def load_books(manifest_path, data_root) -> list[Book]:
     return [
         Book(
             slug=b["slug"],
-            ocr_dir=root / b["ocr_dir"],
-            pdf=root / b["pdf"],
+            # Paths follow from the slug: books/<slug>/{pages,source.pdf}.
+            # Both stay overridable for a book that lives elsewhere, but the
+            # convention means a new entry needs metadata, not plumbing.
+            ocr_dir=root / b.get("ocr_dir", f"books/{b['slug']}"),
+            pdf=root / b.get("pdf", f"books/{b['slug']}/source.pdf"),
             title=b.get("title") or b["slug"],
             source_url=b.get("source_url"),
             source_note=b.get("source_note"),

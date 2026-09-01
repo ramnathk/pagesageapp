@@ -11,7 +11,7 @@ Prereqs:
     export MISTRAL_API_KEY=...        # from https://console.mistral.ai/
 
 Usage:
-    python3 scripts/try_document_annotation.py "sample files/kalika few pgs.pdf"
+    python3 scripts/try_document_annotation.py books/kalikapurana/source.pdf
     python3 scripts/try_document_annotation.py "<pdf>" --pages 0,1,2,3,4
 """
 import os, sys, json, argparse

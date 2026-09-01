@@ -55,7 +55,7 @@ def test_reading_order_headers_first_then_column_major():
 
 def test_reading_order_on_real_page_1(repo_root):
     meta = json.loads(
-        (repo_root / "kalika few pgs.pdf.misrtalocr.withannotations"
+        (repo_root / "books/kalikapurana"
          / "pages" / "page-1" / "page-metadata.json").read_text(encoding="utf-8")
     )
     blocks = meta["blocks"]

@@ -9,6 +9,11 @@ manifests. That layout was never built — no `fixtures/`, no `books/`, no
 `fixtures.yaml` ever existed — so this replaces a paper decision, not working
 structure. See "Why not two directories" below for what changed and why.
 
+**Built 2026-09-01.** `books/<slug>/` is the real layout: the Kālikāpurāṇa
+fixture lives in `books/kalikapurana/`, and `config.py` derives `ocr_dir` and
+`pdf` from the slug (both still overridable). The `test: true` flag below is
+**still not implemented** — see "Keeping test runs off real books".
+
 ## Layout
 
 ```
@@ -18,17 +23,16 @@ pagesageapp/
 ├── docs/
 │
 ├── books/                       ALL books — test samples and real alike
-│   ├── kalika-13pp/             a test sample (test: true in the manifest)
-│   │   ├── source.pdf
-│   │   ├── pages/               OCR input
-│   │   └── annotations.json     hand-labelled ground truth (B13)
-│   │
-│   ├── kalikapurana/            a real book
+│   ├── kalikapurana/            the 13-page fixture extract
 │   │   ├── source.pdf           ← git-lfs
 │   │   ├── pages/               OCR input
 │   │   ├── annotations.json     the labelling work
 │   │   ├── _scan/               ← gitignored, regenerable from the PDF
 │   │   └── blocks.json          ← gitignored, regenerable
+│   │
+│   ├── kalikapurana-noconf/     same scan OCR'd with confidence OFF;
+│   │   └── pages/               kept as a null-confidence test case
+│   │
 │   └── <next-book>/             same shape
 │
 └── ocrapp/books.yaml            the one manifest
@@ -75,10 +79,11 @@ With one manifest, the filter moves into the test fixtures — tests select
 books = [b for b in load_books(MANIFEST, root) if b.test]
 ```
 
-This is a real code change, small but load-bearing: `Book` needs a `test: bool =
-False` field in `ocrapp/config.py`, `load_books` needs to read it, and
-`conftest.py` needs the filter above. Until that lands, tests resolve the fixture
-book by slug.
+⚠️ **Not implemented.** `Book` still has no `test` field, `load_books` doesn't
+read one, and `conftest.py` has no such filter — tests resolve the fixture book
+through `FIXTURE_DIR` in `ocrapp/tests/conftest.py`. With one book in the
+manifest this costs nothing; it becomes real the first time a second book is
+added. Either build it then, or drop this section.
 
 **The safety property is weaker than the old design, and worth being honest
 about.** A directory split made it *impossible* for a test to write a real
@@ -162,15 +167,13 @@ GitHub **rejects any single file over 100 MB** and warns above 1 GB per repo. A
 large scanned volume can exceed 100 MB on its own. LFS keeps the bytes out of
 git history, so cloning the code doesn't pull down every book's PDF.
 
-```bash
-git lfs install
-git lfs track "books/**/*.pdf"
-git add .gitattributes
-```
+`.gitattributes` already ends with a catch-all `*.pdf filter=lfs`, so every
+book's PDF is covered wherever it sits — no per-book rule to add, and the
+layout can change without touching LFS config. (The path-specific `corpus/…pdf`
+lines above it predate that catch-all and are redundant.)
 
-With one directory the pattern covers every book, including test samples. Small
-fixture PDFs would be fine in normal git, but a single rule that always applies
-beats a rule with an exception to remember.
+Small fixture PDFs would be fine in normal git, but a single rule that always
+applies beats a rule with an exception to remember.
 
 ⚠️ **LFS may be blocked on corporate networks.** Fetching a tracked PDF from the
 T-Mobile network returns an HTML policy page instead of the file

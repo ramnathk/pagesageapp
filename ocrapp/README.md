@@ -37,11 +37,11 @@ large run; a run with confidence off has to be redone.
 
 ### 2. Drop the output in
 
-Unpack the export anywhere in the repo (the folder name is arbitrary — the app
-locates pages by structure, not by name):
+Unpack the export into `books/<slug>/`, beside the source PDF:
 
 ```
-<any-folder-name>/
+books/<slug>/
+  source.pdf                  # the scan pane is rendered from this
   pages/
     page-1/
       page-metadata.json      # REQUIRED — blocks, geometry, confidence
@@ -72,21 +72,23 @@ drift out of register — OCR the whole file, don't page-limit it.
 
 ### 4. Register it in `books.yaml`
 
-Paths are relative to the data root (the repo root by default):
+The slug names the directory, so the manifest carries metadata, not paths:
 
 ```yaml
 books:
-  - slug: kalikapurana                                        # url-safe; used in block ids
-    ocr_dir: "kalika few pgs.pdf.misrtalocr.withannotations"
-    pdf: "sample files/kalika few pgs.pdf"
+  - slug: kalikapurana                     # url-safe; names books/<slug>/
     title: "Kālikāpurāṇa"                  # published
     source_url: "https://archive.org/…"    # published as attribution
     source_note: "Tr. B.N. Śāstrī · Nag Publishers"   # published
     status: fixture                        # fixture | published
 ```
 
+`ocr_dir` and `pdf` default to `books/<slug>/` and `books/<slug>/source.pdf`.
+Both remain settable for a book that has to live somewhere else; paths are
+relative to the data root (the repo root by default).
+
 The `slug` is baked into every block id (`kalikapurana-p1-000`), so changing it
-later renames every id. Pick it once.
+later renames every id *and* means moving the directory. Pick it once.
 
 `status` defaults to **`fixture`**, which excludes the book from the public
 build — publication is opt-in, so a half-corrected book can't leak by
@@ -195,7 +197,7 @@ conjuncts need. No CDN: the site works offline and doesn't leak reader IPs.
 python3 -m pytest ocrapp -v
 ```
 
-Tests run against the real `kalika few pgs` sample, so that book and its PDF
+Tests run against the real `books/kalikapurana/` sample, so that book and its PDF
 must be present.
 
 ## Troubleshooting

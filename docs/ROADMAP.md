@@ -301,10 +301,20 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       cost argument for hand-rolling one is gone. The stronger argument for a
       heuristic here is determinism and no network dependency — not price.
 
-- [ ] **B15. Migrate to the single `books/` layout.** Per
-      [`book-storage.md`](book-storage.md). Today the 13-page sample sits at the
-      repo root under an OCR-export name (`kalika few pgs.pdf.misrtalocr.…`) and
-      the PDF is in `sample files/` — fine for one book, unworkable for twenty.
+- [x] **B15. Migrate to the single `books/` layout.** ✅ **Done 2026-09-01**, per
+      [`book-storage.md`](book-storage.md). The sample moved from an OCR-export
+      folder name at the repo root to `books/kalikapurana/`, with its PDF
+      alongside as `source.pdf` and the confidence-off counter-example run in
+      `books/kalikapurana-noconf/`. `config.py` now derives `ocr_dir` and `pdf`
+      from the slug (both still overridable), so `books.yaml` carries metadata
+      rather than paths, and the fixture path is hoisted into
+      `ocrapp/tests/conftest.py` instead of being hardcoded ~30 times.
+
+      **Two parts deliberately not done**, still open:
+      - `test: true` was **not** implemented — with one book in the manifest it
+        buys nothing. See B16.
+      - LFS needed no change: `.gitattributes` already ends with a catch-all
+        `*.pdf filter=lfs`, so `books/**/*.pdf` was redundant.
 
       **Revised 2026-08-08: one directory, not two.** The earlier plan split
       `fixtures/` from `books/` with a manifest each. Since neither directory nor
@@ -312,21 +322,28 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       goes in `books/<slug>/` under the single `books.yaml`, and test samples are
       marked `test: true` there. Path stops encoding what metadata carries better.
 
-      Work: move the sample to `books/kalika-13pp/` with `test: true`; add
-      `test: bool = False` to `Book` in `config.py` and read it in `load_books`;
-      filter `conftest.py` to `test: true` books. Set up
-      `git lfs track "books/**/*.pdf"` before the first full book lands — adding
-      LFS after a >100 MB PDF is already committed means rewriting history.
+      ⚠️ `.gitignore` needed fixing *before* the move, not after: the working
+      rules were `*/_scan/` and `*/blocks.json`, which match only one level deep
+      and worked by accident while the OCR dirs sat at the repo root. Under
+      `books/<slug>/` they'd have stopped matching and `blocks.json` would have
+      silently become tracked — beside `annotations.json`, which must stay
+      tracked. Now `**/_scan/` and `**/blocks.json`, verified at both depths.
+
+- [ ] **B16. Decide the fate of the `test: true` flag.** Deferred out of B15.
+      [`book-storage.md`](book-storage.md) specifies a `test` field on `Book`
+      plus a `conftest.py` filter so test runs never touch a real book; none of
+      it exists. Harmless with one book in the manifest, load-bearing the moment
+      a second lands — the whole point is that a test can't overwrite a real
+      book's `annotations.json`.
+
+      Either implement it (three small changes: `test: bool = False` on `Book`,
+      read it in `load_books`, filter `conftest.py`) or cut the section from the
+      doc. What's not acceptable is leaving a documented safety property that
+      isn't real.
 
       ⚠️ Weaker isolation than the two-directory plan, accepted knowingly: a flag
       makes a test writing a real book's `annotations.json` unlikely, where a
       directory split made it impossible. Revisit if it ever actually happens.
-
-      ⚠️ Already fixed as part of this decision: `.gitignore` carried a pre-pivot
-      `/books/*` blanket ignore that would have silently untracked every real
-      book. Verified the replacement rules keep `annotations.json`, `pages/**`,
-      and `source.pdf` tracked while ignoring `_scan/` and `blocks.json`. This
-      matters more now that test and real books share `books/`.
 
 ### Ergonomics
 

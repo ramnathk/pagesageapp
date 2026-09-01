@@ -118,7 +118,8 @@ at a glance.
 
 ## Source material
 
-Printed editions to capture from live in `sample files/`.
+Printed editions live in `books/<slug>/source.pdf` once set up for the OCR app;
+`sample files/` stages editions that haven't been OCR'd yet.
 
 ## History
 

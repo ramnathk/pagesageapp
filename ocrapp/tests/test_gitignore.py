@@ -16,7 +16,7 @@ def _ignored(repo_root, relpath: str) -> bool:
 
 
 def test_annotations_json_is_not_ignored(repo_root):
-    book = "kalika few pgs.pdf.misrtalocr.withannotations"
+    book = "books/kalikapurana"
     assert not _ignored(repo_root, f"{book}/annotations.json"), (
         "annotations.json must never be gitignored -- it is hand-made and "
         "cannot be rebuilt from the OCR input"
@@ -30,7 +30,7 @@ def test_annotations_json_is_actually_tracked(repo_root):
     absent from .gitignore does nothing if nobody ever ran `git add`. One
     `git clean -fdx` would have taken it.
     """
-    book = "kalika few pgs.pdf.misrtalocr.withannotations"
+    book = "books/kalikapurana"
     r = subprocess.run(["git", "ls-files", "--error-unmatch",
                         f"{book}/annotations.json"],
                        cwd=repo_root, capture_output=True)
@@ -41,6 +41,6 @@ def test_annotations_json_is_actually_tracked(repo_root):
 
 
 def test_derived_artifacts_are_ignored(repo_root):
-    book = "kalika few pgs.pdf.misrtalocr.withannotations"
+    book = "books/kalikapurana"
     assert _ignored(repo_root, f"{book}/blocks.json")
     assert _ignored(repo_root, "site/index.html")

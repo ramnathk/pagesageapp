@@ -10,7 +10,7 @@ import json
 from ocrapp.blocks import build_registry
 from ocrapp.footnotes import footnote_number, link_page, marker_digits
 
-OCR_DIR = "kalika few pgs.pdf.misrtalocr.withannotations"
+OCR_DIR = "books/kalikapurana"
 
 
 def _page(repo_root, n):

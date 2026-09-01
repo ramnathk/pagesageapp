@@ -6,7 +6,7 @@ import pytest
 from ocrapp.blocks import build_registry, write_registry
 from ocrapp.build_site import build, reflow
 
-BOOK_DIR = "kalika few pgs.pdf.misrtalocr.withannotations"
+BOOK_DIR = "books/kalikapurana"
 
 
 @pytest.fixture(scope="module")

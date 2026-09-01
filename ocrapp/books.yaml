@@ -1,10 +1,17 @@
 # Book manifest. Paths are relative to the data root (repo root by default).
 #
+# A book lives in books/<slug>/ — source.pdf beside pages/page-N/ — so the
+# paths follow from the slug and this file carries metadata, not plumbing.
+#
 # Field reference:
 #   slug         url-safe id; baked into every block id (kalikapurana-p1-000).
-#                Changing it renames every id — pick once.
-#   ocr_dir      folder holding pages/page-N/page-metadata.json (name is arbitrary)
-#   pdf          source PDF; used ONLY locally to render editing scans. Never published.
+#                Changing it renames every id — pick once. Also names the
+#                directory: books/<slug>/.
+#   ocr_dir      OPTIONAL override. Defaults to books/<slug>/, which must hold
+#                pages/page-N/page-metadata.json. Only set it for a book that
+#                lives outside the convention.
+#   pdf          OPTIONAL override. Defaults to books/<slug>/source.pdf. Used
+#                ONLY locally to render editing scans. Never published.
 #   title        display name on the public site
 #   source_url   link to the hosted scan (published as attribution)
 #   source_note  citation line (published)
@@ -21,8 +28,6 @@
 
 books:
   - slug: kalikapurana
-    ocr_dir: "kalika few pgs.pdf.misrtalocr.withannotations"
-    pdf: "sample files/kalika few pgs.pdf"
     title: "Kālikāpurāṇa"
     # Tr. B.N. Śāstrī, ed. Surendra Pratap. Nag Publishers, Delhi.
     # From the PDF's own metadata; URL verified to resolve (the trailing "-" is
@@ -38,8 +43,9 @@ books:
 # ── Not yet OCR'd ─────────────────────────────────────────────────────────────
 # The Mahānirvāṇa Tantra extracts in `sample files/` have no Mistral OCR output
 # yet, so they are intentionally absent rather than listed-and-broken. When a run
-# lands, add an entry above and supply source_url (Internet Archive ids appear in
-# each PDF's title metadata: 2015.99731 for the English, 2015.326303 for the
+# lands, move the PDF to books/<slug>/source.pdf, drop the OCR export's pages/
+# beside it, then add an entry above with source_url (Internet Archive ids appear
+# in each PDF's title metadata: 2015.99731 for the English, 2015.326303 for the
 # Sanskrit/Hindi — the full URLs are still to be confirmed).
 #
 #   eng with eng-ch1 mahanirvana.pdf   18pp  The Great Liberation (Mahānirvāṇa Tantra), 3rd ed.

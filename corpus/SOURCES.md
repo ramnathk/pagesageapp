@@ -56,7 +56,7 @@ The three texts targeted first for capture.
 | shastri-nag-3vol    | B.N. Shastri, Nag Publishers, 1994, 3 vols — text + translation + notes, versewise, śloka index | `sa-mula` `en-trans` `en-comm` | 🔵 | [Bibliaimpex](https://bibliaimpex.com/index.php?Field=bookcode&String=9788170812302&format=fullpage&p=sr) · [Nag Prakashan](https://www.nagprakashan.com/en/product-page/the-kalikapurana-1) |
 | shastri-nag-2008    | B.N. Shastri, Nag Publishers, 2008, ~854 pp — text (Sanskrit+English) + intro + śloka index | `sa-mula` `en-trans` | 🔵 | [Amazon](https://www.amazon.com/Kalika-Purana-Introduction-English-Trans/dp/8170816491) · [Vedic Books](https://www.vedicbooks.net/kalika-purana-sanskrit-text-introduction-translation-english-p-15096.html) |
 | shastri-archive     | B.N. Shastri, ed. Surendra Pratap (free full text) — English translation | `en-trans` | 🟡 | [Archive (full text)](https://archive.org/details/QCML_the-kalika-puran-translated-in-english-by-b-n-shastri-edited-by-surendra-pratap-nag-publishers-) |
-| samplefiles-local   | Local sample PDF (kalika few pgs)                | `sa-mula`                       | 🟡     | `sample files/` |
+| samplefiles-local   | Local sample PDF (kalika few pgs)                | `sa-mula`                       | 🟢     | `books/kalikapurana/` |
 
 > Caveat: essentially **one translator (B.N. Shastri)** across editions — less
 > cross-*translator* variety than the Kashmir Śaiva texts, but the free Archive

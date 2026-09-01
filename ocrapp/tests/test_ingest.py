@@ -9,7 +9,7 @@ def test_scan_path_zero_padded(tmp_path):
 
 
 def test_render_scans_produces_13_pages(tmp_path, repo_root):
-    pdf = repo_root / "sample files" / "kalika few pgs.pdf"
+    pdf = repo_root / "books/kalikapurana" / "source.pdf"
     out = tmp_path / "_scan"
     result = render_scans(pdf, out, dpi=100)
     assert len(result) == 13
@@ -18,7 +18,7 @@ def test_render_scans_produces_13_pages(tmp_path, repo_root):
 
 
 def test_render_scans_is_idempotent(tmp_path, repo_root):
-    pdf = repo_root / "sample files" / "kalika few pgs.pdf"
+    pdf = repo_root / "books/kalikapurana" / "source.pdf"
     out = tmp_path / "_scan"
     render_scans(pdf, out, dpi=100)
     mtime = (out / "page-01.jpg").stat().st_mtime

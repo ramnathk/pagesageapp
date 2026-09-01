@@ -5,9 +5,9 @@ API call) and drop the output in so `ocrapp` can read it. The app **never calls
 the Mistral API** — it only reads files you provide. OCR happens once, by hand;
 the app treats the result as immutable input.
 
-Verified against the two runs already in this repo (`kalika few
-pgs.pdf.mistralOCR` = wrong settings, `kalika few
-pgs.pdf.misrtalocr.withannotations` = right settings).
+Verified against the two runs already in this repo
+(`books/kalikapurana-noconf/` = wrong settings, `books/kalikapurana/` = right
+settings).
 
 ---
 
@@ -65,10 +65,11 @@ Budget human review for them; no vendor setting fixes them.
 
 ## 2. Where to put the output
 
-Unpack the export so it looks like this, at the repo root:
+Unpack the export into `books/<slug>/`, beside the source PDF:
 
 ```
-<book-name>.mistralOCR/
+books/<slug>/
+  source.pdf                         # REQUIRED — the scan pane renders from this
   markdown.md                        # whole-document markdown (informational)
   pages/
     page-1/
@@ -80,17 +81,17 @@ Unpack the export so it looks like this, at the repo root:
 ```
 
 Page directories are `page-N`, **1-based, not zero-padded** (`page-1`, …,
-`page-13`). Then register the book in `ocrapp/books.yaml`:
+`page-13`). Then register the book in `ocrapp/books.yaml` — the slug names the
+directory, so no paths are needed:
 
 ```yaml
 books:
   - slug: <your-slug>
-    ocr_dir: "<book-name>.mistralOCR"
-    pdf: "sample files/<source>.pdf"
+    title: "…"
 ```
 
 The source PDF must be present too — the app renders its own page scans from it
-with `pdftoppm` (into `<ocr_dir>/_scan/`). Mistral's own page images are not
+with `pdftoppm` (into `books/<slug>/_scan/`). Mistral's own page images are not
 used for the scan pane.
 
 ## 3. What `page-metadata.json` must contain
@@ -137,7 +138,7 @@ just in a default colour.
 ```bash
 python3 -c "
 import json,statistics,sys
-p='<book-name>.mistralOCR/pages/page-1/page-metadata.json'
+p='books/<slug>/pages/page-1/page-metadata.json'
 d=json.load(open(p))
 b=d['blocks']
 scored=[x for x in b if (x.get('confidenceScores') or {}).get('averageContentConfidenceScore') is not None]
@@ -160,12 +161,12 @@ a figure actually got an `img-*.jpeg`.
 
 ## 5. Known-good reference
 
-`kalika few pgs.pdf.misrtalocr.withannotations` is the reference output: 13
+`books/kalikapurana/` is the reference output: 13
 pages, per-block confidence populated throughout, `header.md` per page, page-13
 figure extracted. Page 1's garbled `vedodharma-nūlam` footnote scores `0.83` —
 a deliberate low-confidence test case. Note that run also contains
 `document-annotation.json`, which per §1 is **not** needed going forward.
 
-`kalika few pgs.pdf.mistralOCR` is the counter-example: same blocks and
+`books/kalikapurana-noconf/` is the counter-example: same blocks and
 geometry, but `confidenceScores: null` everywhere because block confidence was
 off. Useful for testing the null-confidence path; not usable for review.

@@ -23,7 +23,8 @@ Every verse/passage is **one small Markdown file with YAML frontmatter**, groupe
 
 `corpus/SOURCES.md` tracks candidate/in-progress editions per work with a layer-coverage table (`sa-mula`, `sa-comm`, `en-trans`, etc.) and a capture-status flag (🔵 candidate → 🟡 sourced → 🟢 capturing → ✅ captured). Check it before starting a new capture pass to see what's already sourced.
 
-Source scans to capture from live in `sample files/`.
+Source scans live in `books/<slug>/source.pdf` once a book is set up; `sample
+files/` is the staging area for PDFs that haven't been OCR'd yet.
 
 **Full books live outside this repo** — only the 13-page Kālikāpurāṇa fixture is committed, so `pytest` works on a fresh clone. Point the app at a books directory with `PAGESAGE_DATA_ROOT` and `PAGESAGE_BOOKS`; see [`docs/book-storage.md`](docs/book-storage.md) for the layout and why `annotations.json` still needs its own git repo.
 

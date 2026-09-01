@@ -8,9 +8,29 @@ def test_load_books_resolves_paths(repo_root):
     assert len(books) == 1
     b = books[0]
     assert b.slug == "kalikapurana"
-    assert b.ocr_dir.name == "kalika few pgs.pdf.misrtalocr.withannotations"
+    assert b.ocr_dir == repo_root / "books" / "kalikapurana"
     assert b.ocr_dir.is_dir()
     assert b.pdf.is_file()
+
+
+def test_paths_default_from_slug(tmp_path):
+    # A book lives in books/<slug>/, so a manifest entry needs metadata, not
+    # paths. Both fields stay overridable below.
+    m = tmp_path / "b.yaml"
+    m.write_text("books:\n  - slug: netra\n", encoding="utf-8")
+    b = load_books(m, tmp_path)[0]
+    assert b.ocr_dir == tmp_path / "books" / "netra"
+    assert b.pdf == tmp_path / "books" / "netra" / "source.pdf"
+
+
+def test_paths_are_overridable(tmp_path):
+    # For a book that legitimately sits outside the convention.
+    m = tmp_path / "b.yaml"
+    m.write_text('books:\n  - slug: netra\n    ocr_dir: "elsewhere/ocr"\n'
+                 '    pdf: "elsewhere/scan.pdf"\n', encoding="utf-8")
+    b = load_books(m, tmp_path)[0]
+    assert b.ocr_dir == tmp_path / "elsewhere" / "ocr"
+    assert b.pdf == tmp_path / "elsewhere" / "scan.pdf"
 
 
 def test_book_carries_publication_metadata(repo_root):
