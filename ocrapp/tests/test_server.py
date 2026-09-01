@@ -220,3 +220,35 @@ def test_preview_before_import_is_409(tmp_path, monkeypatch):
     """No registry yet -- same contract as the pages route."""
     _isolated_book(tmp_path, monkeypatch, [_block(0)])
     assert client.get("/preview/tmpbook/").status_code == 409
+
+
+def test_prefilled_blocks_are_absent_from_the_stored_layer(tmp_path, monkeypatch):
+    """R1: prefills must not reach annotations.json.
+
+    The bug this pins: page 1 of the fixture showed "12 / 22 blocks edited" on
+    a book nobody had annotated, because every `references` block carries a
+    prefilled unit_type and the frontend counted the server's merged record.
+    The endpoint the rail reads must return only human work.
+    """
+    ocr = _isolated_book(tmp_path, monkeypatch,
+                         [_block(0, "references"), _block(1, "header")])
+    write_registry(ocr, build_registry(ocr, "tmpbook"))
+    blocks = client.get("/api/books/tmpbook/pages/1").json()["blocks"]
+    # The prefill path is still live: the form gets its suggestions...
+    assert blocks[0]["annotation"]["unit_type"] == "reference"
+    assert blocks[1]["annotation"]["skip"] is True
+    # ...but nothing was stored, so nothing counts as an edit.
+    assert client.get("/api/books/tmpbook/annotations").json() == {}
+
+
+def test_accepting_a_prefill_leaves_the_file_untouched(tmp_path, monkeypatch):
+    """R4/R8: agreeing with the machine writes nothing."""
+    ocr = _isolated_book(tmp_path, monkeypatch, [_block(0, "header")])
+    write_registry(ocr, build_registry(ocr, "tmpbook"))
+    bid = client.get("/api/books/tmpbook/pages/1").json()["blocks"][0]["id"]
+    assert client.put(f"/api/books/tmpbook/blocks/{bid}",
+                      json={"skip": True}).json() == {}
+    assert client.get("/api/books/tmpbook/annotations").json() == {}
+    # Diverging from it is a real edit and is kept.
+    assert client.put(f"/api/books/tmpbook/blocks/{bid}",
+                      json={"skip": False}).json() == {"skip": False}

@@ -97,9 +97,29 @@ def get_annotations(slug: str):
     return ann.load(_book_or_404(slug).ocr_dir)
 
 
+def _prefill_for(book, block_id: str) -> dict | None:
+    """The machine's guess for one block, or None if it has no block.
+
+    Recomputed from blocks.json rather than stored: `defaults_for()` is a pure
+    function of the block's type and script, so persisting it would put derived
+    data in the one hand-made artifact. Page-level `page:N` keys have no block
+    and get None, which makes update() keep every key.
+    """
+    reg_path = book.ocr_dir / "blocks.json"
+    if block_id.startswith("page:") or not reg_path.exists():
+        return None
+    registry = json.loads(reg_path.read_text(encoding="utf-8"))
+    for page in registry["pages"].values():
+        for blk in page["blocks"]:
+            if blk["id"] == block_id:
+                return ann.defaults_for(blk)
+    return None
+
+
 @app.put("/api/books/{slug}/blocks/{block_id}")
 def put_annotation(slug: str, block_id: str, patch: dict = Body(...)):
-    return ann.update(_book_or_404(slug).ocr_dir, block_id, patch)
+    b = _book_or_404(slug)
+    return ann.update(b.ocr_dir, block_id, patch, prefill=_prefill_for(b, block_id))
 
 
 @app.get("/api/books/{slug}/scan/{n}")

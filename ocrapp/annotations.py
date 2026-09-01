@@ -35,10 +35,31 @@ def save(ocr_dir, data) -> None:
     )
 
 
-def update(ocr_dir, block_id: str, patch: dict) -> dict:
+def update(ocr_dir, block_id: str, patch: dict, prefill: dict | None = None) -> dict:
+    """Merge `patch` into one record, keeping only what diverges from `prefill`.
+
+    A value equal to its prefill is the machine's guess, not a human judgment,
+    so it is dropped -- and a record left with nothing is removed entirely.
+    Without this, `defaults_for()` output round-trips into annotations.json and
+    the page rail counts machine guesses as edits.
+
+    The test is equality with the prefill, never falsiness: un-skipping a header
+    stores `{"skip": False}`, which is falsy but is a real human decision.
+    `prefill=None` (page-level `page:N` records, which have no block) keeps
+    every key.
+    """
     data = load(ocr_dir)
     merged = {**data.get(block_id, {}), **patch}
-    data[block_id] = merged
+    if prefill is not None:
+        merged = {k: v for k, v in merged.items()
+                  if k not in prefill or v != prefill[k]}
+        # `text: None` and `notes: ""` are what an untouched field sends back;
+        # they are absent from a record that means anything.
+        merged = {k: v for k, v in merged.items() if v is not None and v != ""}
+    if merged:
+        data[block_id] = merged
+    else:
+        data.pop(block_id, None)
     save(ocr_dir, data)
     return merged
 

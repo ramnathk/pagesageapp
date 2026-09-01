@@ -70,3 +70,61 @@ def test_page_reviewed_flag_roundtrips(tmp_path):
     # Merge semantics hold for these keys too, as for any other record.
     merged = ann.update(tmp_path, "page:7", {"reviewed": False})
     assert merged == {"reviewed": False}
+
+
+# ── provenance: prefills are suggestions, not human work ────────────────────
+# See docs/superpowers/specs/2026-08-31-annotation-provenance-design.md.
+# `defaults_for()` guesses `unit_type` for `references` blocks and `skip` for
+# headers. Those guesses must never reach annotations.json, or the rail counts
+# machine output as human edits (the 12/22-on-an-unedited-page bug).
+
+REFS = {"type": "references", "script": "iast-latin"}
+HEADER = {"type": "header", "script": "iast-latin"}
+
+
+def test_accepting_a_prefill_writes_nothing(tmp_path):
+    """R4/R8: agreeing with the machine is a no-op, not an edit."""
+    ann.update(tmp_path, "b-p1-004", {"unit_type": "reference"},
+               prefill=ann.defaults_for(REFS))
+    assert ann.load(tmp_path) == {}
+
+
+def test_empty_patch_creates_no_record(tmp_path):
+    """R4: focus-then-blur on the text field must not leave `{"text": null}`."""
+    ann.update(tmp_path, "b-p1-012", {"text": None},
+               prefill=ann.defaults_for({"type": "text", "script": "devanagari"}))
+    assert ann.load(tmp_path) == {}
+
+
+def test_clearing_back_to_prefill_removes_the_record(tmp_path):
+    """R5: undoing an edit fully undoes it, leaving no empty husk behind."""
+    pre = ann.defaults_for(REFS)
+    ann.update(tmp_path, "b-p1-004", {"unit_type": "mula"}, prefill=pre)
+    assert ann.load(tmp_path)["b-p1-004"] == {"unit_type": "mula"}
+    ann.update(tmp_path, "b-p1-004", {"unit_type": "reference"}, prefill=pre)
+    assert "b-p1-004" not in ann.load(tmp_path)
+
+
+def test_diverging_from_a_prefill_is_stored(tmp_path):
+    """R1: only disagreement with the machine counts."""
+    merged = ann.update(tmp_path, "b-p1-004", {"unit_type": "commentary"},
+                        prefill=ann.defaults_for(REFS))
+    assert merged == {"unit_type": "commentary"}
+
+
+def test_explicit_false_against_a_true_prefill_survives(tmp_path):
+    """R3: un-skipping a header is a real edit, even though `false` is falsy.
+
+    The trap: stripping "empty" values by falsiness would silently discard
+    this, and the header would spring back to skipped on reload. The rule is
+    equality with the prefill, not falsiness.
+    """
+    ann.update(tmp_path, "b-p1-000", {"skip": False},
+               prefill=ann.defaults_for(HEADER))
+    assert ann.load(tmp_path)["b-p1-000"] == {"skip": False}
+
+
+def test_update_without_prefill_still_stores_everything(tmp_path):
+    """Page-level `page:N` records have no block and so no prefill."""
+    ann.update(tmp_path, "page:7", {"reviewed": False})
+    assert ann.load(tmp_path)["page:7"] == {"reviewed": False}

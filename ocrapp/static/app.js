@@ -212,7 +212,8 @@ function pageSection(data) {
 }
 
 // ── editor ──────────────────────────────────────────────────────────────────
-const ANN = {};          // block id -> annotation record
+const ANN = {};          // block id -> stored human annotation. Counted.
+const PRE = {};          // block id -> defaults_for() guess. Displayed, never counted.
 let SLUG = null;
 let SEL = null;          // selected block id
 
@@ -222,14 +223,23 @@ const F = {};            // cached field elements, filled in wire()
 
 function annotated(a) {
   // "Touched by a human" — a pre-filled default alone must not mark a block.
+  // Holds because ANN carries only stored records; prefills live in PRE, and
+  // update() drops any value that merely echoes the machine's guess.
   return !!(a && (a.text || a.unit_type || a.language || a.notes || a.skip));
 }
 
+// What the editor form shows: the human's value where there is one, the
+// machine's suggestion otherwise. Only the ANN half ever counts as an edit.
+function view(id) { return { ...PRE[id], ...ANN[id] }; }
+
 function paintBlock(id) {
   const a = ANN[id] || {};
+  const v = view(id);
   q(`.blk[data-id="${CSS.escape(id)}"]`).forEach(el => {
+    // The pencil marks human work, so it reads ANN. `skip` greys a block out
+    // and must honour the header prefill too, so it reads the merged view.
     el.classList.toggle("ann", annotated(a));
-    el.classList.toggle("skip", !!a.skip);
+    el.classList.toggle("skip", !!v.skip);
     if (a.text) el.querySelector(".bd") && (el.querySelector(".bd").textContent = a.text);
   });
 }
@@ -238,7 +248,7 @@ function select(id) {
   SEL = id;
   q(".sel").forEach(e => e.classList.remove("sel"));
   q(`[data-id="${CSS.escape(id)}"]`).forEach(e => e.classList.add("sel"));
-  const a = ANN[id] || {};
+  const a = view(id);   // prefills fill the form; ANN alone decides the badge
   document.body.classList.add("editing");
   document.getElementById("editor").hidden = false;
   // Reset (or a full drag-collapse) leaves the rail at 0px; showing a
@@ -281,8 +291,14 @@ async function saveField(patch) {
     headers: { "content-type": "application/json" },
     body: JSON.stringify(patch),
   });
-  if (r.ok) { ANN[id] = await r.json(); toast("saved"); paintBlock(id); paintRail(); }
-  else toast("save failed");
+  if (r.ok) {
+    // The server strips values that merely echo the prefill, so its response
+    // -- not the optimistic merge above -- is the truth about what was stored.
+    // An emptied record comes back {} and must clear the entry, not keep a husk.
+    const saved = await r.json();
+    if (Object.keys(saved).length) ANN[id] = saved; else delete ANN[id];
+    toast("saved"); paintBlock(id); paintRail();
+  } else toast("save failed");
 }
 
 function orderedIds() {
@@ -745,6 +761,8 @@ async function main() {
   document.getElementById("bookView").href = `/preview/${slug}/`;
   const imp = await (await fetch(`/api/books/${slug}/import`, { method: "POST" })).json();
   const n = imp.pages;
+  Object.assign(ANN,
+    await (await fetch(`/api/books/${slug}/annotations`)).json());
 
   document.getElementById("legend").innerHTML = Object.entries(TYPE_COLORS)
     .map(([t, c]) => `<span class='lg'><i style='background:${c}'></i>${t}</span>`).join("");
@@ -756,7 +774,10 @@ async function main() {
     // blocks as it builds them.
     if (data.lowconf_avg != null) LOWCONF = data.lowconf_avg;
     if (data.lowconf_min != null) LOWCONF_MIN = data.lowconf_min;
-    data.blocks.forEach(b => { if (b.annotation) ANN[b.id] = b.annotation; });
+    // The page payload's `annotation` is prefill-merged, so it feeds PRE only.
+    // ANN is loaded separately from stored records, or the rail would count
+    // every `references` block and running head as an edit nobody made.
+    data.blocks.forEach(b => { if (b.annotation) PRE[b.id] = b.annotation; });
     sections.push(pageSection(data));
   }
   app.innerHTML = sections.join("");
