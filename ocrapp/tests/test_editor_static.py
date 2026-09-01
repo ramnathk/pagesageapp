@@ -216,3 +216,161 @@ def test_reviewed_control_is_a_toggle_not_a_checkbox(repo_root):
     assert "opacity: 0" in rest, (
         "the unreviewed control must be invisible at rest, not a grey tick"
     )
+
+
+# --- inferred-value provenance (2026-09-01-persisted-prefills-design.md) ---
+# These EXECUTE the real functions under node rather than grepping for them,
+# so the vetting rules are actually exercised, not just asserted to exist.
+
+def _run_js(repo_root, snippet: str) -> str:
+    """Evaluate a snippet against the real app.js helper definitions."""
+    import subprocess
+    src = _js(repo_root)
+    # Pull the provenance helpers plus annotated(); they are pure and need no DOM.
+    parts = [_block_at(src, "const GUESSABLE"), _block_at(src, "function confirmedOf"),
+             _block_at(src, "function vetted"), _block_at(src, "function prefilledFields"),
+             _block_at(src, "function assertedFields"),
+             _block_at(src, "function unvettedCount"), _block_at(src, "function annotated")]
+    prog = ("const ANN = {}, PRE = {};\n" + "\n".join(parts) + "\n" + snippet)
+    r = subprocess.run(["node", "-e", prog], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    return r.stdout.strip()
+
+
+def test_confirmation_alone_is_not_an_edit(repo_root):
+    """R6: a record holding only `confirmed` must not light the pencil, or the
+    rail counter regresses to counting machine output as human work (ad8ead5)."""
+    out = _run_js(repo_root, """
+      ANN['b1'] = { confirmed: ['unit_type', 'script'] };
+      console.log(annotated(ANN['b1']));
+    """)
+    assert out == "false"
+
+
+def test_confirming_vets_a_field_and_overriding_does_too(repo_root):
+    out = _run_js(repo_root, """
+      PRE['b1'] = { unit_type: 'reference', script: 'iast-latin', skip: false };
+      ANN['b1'] = { confirmed: ['unit_type'], script: 'devanagari' };
+      console.log([vetted('b1','unit_type'), vetted('b1','script'),
+                   vetted('b1','skip')].join(','));
+    """)
+    # unit_type confirmed, script overridden -> both vetted; skip untouched.
+    assert out == "true,true,false"
+
+
+def test_unvetted_count_clears_when_every_guess_is_signed_off(repo_root):
+    out = _run_js(repo_root, """
+      PRE['b1'] = { unit_type: 'reference', script: 'iast-latin', skip: false };
+      ANN['b1'] = { confirmed: ['unit_type'] };
+      console.log(unvettedCount('b1'));
+    """)
+    assert out == "0"
+
+
+def test_block_with_no_prefill_shows_no_marker(repo_root):
+    out = _run_js(repo_root, """
+      PRE['b1'] = {}; ANN['b1'] = { unit_type: 'mula' };
+      console.log(prefilledFields('b1').length);
+    """)
+    assert out == "0"
+
+
+def test_field_icons_are_wired_for_all_three_guessable_fields(repo_root):
+    html = (repo_root / "ocrapp" / "static" / "index.html").read_text(encoding="utf-8")
+    for el in ("infType", "infScript", "infSkip"):
+        assert el in html, f"{el} icon slot missing from the editor pane"
+    # The skip icon must sit outside its <label>, or clicking it toggles skip.
+    assert '<button type="button" class="infb" id="infSkip"' in html
+    assert 'id="edSkip"> skip (exclude from site)</label>' in html
+
+
+def test_confirming_sends_one_put_for_the_whole_list(repo_root):
+    """Confirming three fields must not cost three round trips."""
+    blk = _block_at(_js(repo_root), "  INF_BTN.forEach")
+    assert "confirmed: next" in blk
+    assert blk.count("saveField") == 1
+
+
+def test_inferred_marker_does_not_reuse_the_low_confidence_colour(repo_root):
+    """#b45309 means "low OCR confidence" in .conf.bad / .cmin. The inference
+    marker must stay neutral, or two unrelated signals look identical."""
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    for rule in (".blk.inf::before", ".infb"):
+        i = css.index(rule)
+        block = css[i:css.index("}", i)]
+        assert "#b45309" not in block, f"{rule} reuses the low-confidence amber"
+
+
+def test_inferred_icon_carries_a_text_label(repo_root):
+    """The glyph is an emoji; state must not rest on appearance alone."""
+    js = _js(repo_root)
+    blk = _block_at(js, "function paintInfIcons")
+    assert "aria-label" in blk and "el.title" in blk
+
+
+# --- icon system (2026-09-01-icon-and-colour-system-design.md) ---
+
+def test_no_ad_hoc_glyphs_at_use_sites(repo_root):
+    """R5: icons come from --icon-* tokens, never a literal glyph inline.
+
+    Guards the erosion this system exists to stop -- one stray ✎ or emoji in a
+    template literal and the vocabulary is back to being ad hoc.
+    """
+    banned = "✎⚠↓◆◇🧠✨⚙"
+    for name in ("app.js", "app.css"):
+        src = (repo_root / "ocrapp" / "static" / name).read_text(encoding="utf-8")
+        for line in src.splitlines():
+            code = line.split("//")[0] if name == "app.js" else line
+            if "/*" in code or "*" == code.strip()[:1]:
+                continue          # comments may name a glyph in prose
+            hit = [g for g in banned if g in code]
+            assert not hit, f"{name}: ad-hoc glyph {hit} in: {line.strip()[:70]}"
+
+
+def test_icon_tokens_are_defined_for_every_use(repo_root):
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    import re
+    # [a-z-]+ not [a-z]+: token names mirror Lucide filenames, which are
+    # hyphenated (triangle-alert, arrow-down). A too-narrow class silently
+    # skips exactly the tokens most likely to be mistyped.
+    used = set(re.findall(r"var\((--icon-[a-z-]+)\)", css))
+    defined = set(re.findall(r"^\s*(--icon-[a-z-]+):", css, re.M))
+    assert used <= defined, f"undefined icon tokens: {used - defined}"
+    assert used, "no icon tokens in use"
+    assert any("-" in t.removeprefix("--icon-") for t in defined), \
+        "expected at least one hyphenated Lucide name; regex may be too narrow"
+
+
+def test_icons_inherit_colour_via_mask(repo_root):
+    """R3: mask + currentColor, never background-image -- otherwise an icon
+    cannot serve the teal, green and amber states from one definition."""
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    i = css.index(".ico {")
+    block = css[i:css.index("}", i)]
+    assert "background-color: currentColor" in block
+    assert "mask-repeat" in block
+
+
+def test_ordinary_block_carries_no_middle_pane_marker(repo_root):
+    """Every block gets a `script` and a `skip:false` prefill, so keying the
+    marker on "has any prefill" flags 100% of blocks and signals nothing.
+    Only asserted guesses -- skip:true and unit_type -- earn a marker."""
+    out = _run_js(repo_root, """
+      PRE['plain'] = { script: 'devanagari', skip: false };
+      PRE['header'] = { script: 'iast-latin', skip: true };
+      PRE['refs'] = { unit_type: 'reference', script: 'iast-latin', skip: false };
+      console.log([assertedFields('plain').length,
+                   assertedFields('header').length,
+                   assertedFields('refs').length].join(','));
+    """)
+    assert out == "0,1,1"
+
+
+def test_marker_clears_once_the_asserted_guess_is_vetted(repo_root):
+    out = _run_js(repo_root, """
+      PRE['h'] = { script: 'iast-latin', skip: true };
+      console.log(unvettedCount('h'));
+      ANN['h'] = { confirmed: ['skip'] };
+      console.log(unvettedCount('h'));
+    """)
+    assert out.split() == ["1", "0"]

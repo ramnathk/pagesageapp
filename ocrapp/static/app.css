@@ -1,3 +1,42 @@
+/* ── design tokens ──────────────────────────────────────────────────────────
+   Icons are Lucide (https://lucide.dev, ISC licence -- no attribution needed in
+   the UI). Inlined as data-URI masks rather than an icon font or sprite sheet,
+   so the no-build vanilla-JS setup stays intact: no extra request, no loading
+   flash, works offline. A mask (not background-image) means every icon inherits
+   `color`, so one glyph serves teal, green and amber states alike.
+
+   To add an icon: copy the <path> data from the Lucide source, URL-encode the
+   whole <svg>, and add a --icon-* line here. Never hard-code a glyph inline.
+
+   Colour vocabulary -- each hue means exactly one thing:
+     violet  app chrome, links, active state
+     green   a human edited this
+     teal    the machine inferred this
+     amber   low OCR confidence
+   ------------------------------------------------------------------------- */
+:root {
+  --c-human: #16a34a;
+  --c-inferred: #0f766e;        /* teal-700: 5.47:1 on white, 16deg off the
+                                   #0891b2 cyan that tags `references` blocks */
+  --c-inferred-soft: #99c6c1;   /* the same hue, receded: a vetted guess */
+  --c-lowconf: #b45309;
+  --icon-pencil: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21.174%206.812a1%201%200%200%200-3.986-3.987L3.842%2016.174a2%202%200%200%200-.5.83l-1.321%204.352a.5.5%200%200%200%20.623.622l4.353-1.32a2%202%200%200%200%20.83-.497z%22%2F%3E%3Cpath%20d%3D%22m15%205%204%204%22%2F%3E%3C%2Fsvg%3E");
+  --icon-sparkles: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M11.017%202.814a1%201%200%200%201%201.966%200l1.051%205.558a2%202%200%200%200%201.594%201.594l5.558%201.051a1%201%200%200%201%200%201.966l-5.558%201.051a2%202%200%200%200-1.594%201.594l-1.051%205.558a1%201%200%200%201-1.966%200l-1.051-5.558a2%202%200%200%200-1.594-1.594l-5.558-1.051a1%201%200%200%201%200-1.966l5.558-1.051a2%202%200%200%200%201.594-1.594z%22%2F%3E%3Cpath%20d%3D%22M20%202v4%22%2F%3E%3Cpath%20d%3D%22M22%204h-4%22%2F%3E%3Ccircle%20cx%3D%224%22%20cy%3D%2220%22%20r%3D%222%22%2F%3E%3C%2Fsvg%3E");
+  --icon-triangle-alert: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m21.73%2018-8-14a2%202%200%200%200-3.48%200l-8%2014A2%202%200%200%200%204%2021h16a2%202%200%200%200%201.73-3%22%2F%3E%3Cpath%20d%3D%22M12%209v4%22%2F%3E%3Cpath%20d%3D%22M12%2017h.01%22%2F%3E%3C%2Fsvg%3E");
+  --icon-arrow-down: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%205v14%22%2F%3E%3Cpath%20d%3D%22m19%2012-7%207-7-7%22%2F%3E%3C%2Fsvg%3E");
+  --icon-diamond: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M2.7%2010.3a2.41%202.41%200%200%200%200%203.41l7.59%207.59a2.41%202.41%200%200%200%203.41%200l7.59-7.59a2.41%202.41%200%200%200%200-3.41l-7.59-7.59a2.41%202.41%200%200%200-3.41%200Z%22%2F%3E%3C%2Fsvg%3E");
+}
+
+/* Every icon renders through this: a mask tinted by the inherited `color`. */
+.ico { display: inline-block; width: 1em; height: 1em; vertical-align: -.125em;
+  background-color: currentColor; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  -webkit-mask-position: center; mask-position: center;
+  -webkit-mask-size: contain; mask-size: contain; }
+.i-triangle-alert { -webkit-mask-image: var(--icon-triangle-alert); mask-image: var(--icon-triangle-alert); }
+.i-arrow-down { -webkit-mask-image: var(--icon-arrow-down); mask-image: var(--icon-arrow-down); }
+.i-pencil { -webkit-mask-image: var(--icon-pencil); mask-image: var(--icon-pencil); }
+.i-sparkles { -webkit-mask-image: var(--icon-sparkles); mask-image: var(--icon-sparkles); }
+
 * { box-sizing: border-box; }
 body { font-family: 'Noto Serif', Georgia, serif; margin: 0; color: #111;
   background: #f4f2ee; }
@@ -106,8 +145,7 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
   padding: 3px 0 3px 12px; margin: 9px 0; scroll-margin-top: 60px;
   border-radius: 0 4px 4px 0; }
 /* Low confidence adds a second 3px bar right of the type bar -- red, so it
-   never reads as a type colour (`references` is orange, and an amber flag was
-   indistinguishable from it). Two stacked insets, since an element has only one
+   never reads as a type colour. Two stacked insets, since an element has only one
    border-left: a 5px-wide red bar, with a 2px spacer in the page background
    colour painted on top of its left edge -- so the visible red is 3px, separated
    from the 4px type bar by a 2px gap. Order matters:
@@ -135,7 +173,7 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
 .cmin { color: #b45309; font-weight: 700; }
 .ttl { font-weight: 700; font-size: 1.12em; color: #6d28d9; margin-top: 3px; }
 .bd { white-space: pre-wrap; margin-top: 3px; line-height: 1.5; }
-.b-references .bd { font-size: .85em; color: #92500a; }
+.b-references .bd { font-size: .85em; color: #0e7490; }
 .b-header .bd { font-size: .8em; color: #9aa0a6; }
 .ocrtable { border-collapse: collapse; font-size: .78em; margin-top: 4px;
   width: 100%; }
@@ -162,6 +200,17 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
 .edrow { display: flex; align-items: center; gap: 6px; }
 .edrow input { margin: 0; }
 .edmuted { font-weight: 400; color: #999; }
+/* Per-field provenance toggle. Sparkles = the machine guessed this field; the
+   vetted state swaps to a plain diamond and recedes, so shape carries the state
+   as well as colour. The aria-label states it in words either way. */
+.infb { border: 0; background: none; padding: 0 2px; cursor: pointer;
+  font-size: 12px; line-height: 1; color: var(--c-inferred); }
+.infb .ico { -webkit-mask-image: var(--icon-sparkles); mask-image: var(--icon-sparkles); }
+.infb.ok { color: var(--c-inferred-soft); }
+.infb.ok .ico { -webkit-mask-image: var(--icon-diamond); mask-image: var(--icon-diamond); }
+.infb:hover:not(:disabled) { color: #115e59; }
+.infb:disabled { cursor: default; }
+.infb:focus-visible { outline: 2px solid #111; outline-offset: 1px; }
 .edkeys { margin-top: 14px; padding-top: 10px; border-top: 1px solid #eee;
   color: #888; font-size: 11px; line-height: 1.7; }
 /* Selection ring, distinct from hover highlight. */
@@ -169,8 +218,24 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
 .bx.sel { box-shadow: 0 0 0 2px #111; }
 /* Annotated blocks are marked so corrected text is distinguishable from raw
    OCR at a glance; skipped ones fade out. */
-.blk.ann::after { content: '✎'; position: absolute; top: 3px; right: 4px;
-  font-size: 11px; color: #16a34a; }
+.blk.ann::after { content: ''; position: absolute; top: 4px; right: 4px;
+  width: 11px; height: 11px; background-color: var(--c-human);
+  -webkit-mask: var(--icon-pencil) center/contain no-repeat;
+  mask: var(--icon-pencil) center/contain no-repeat; }
+/* Inferred-value marker. Teal is provenance and nothing else: amber already
+   means low OCR confidence and green means human-annotated, so a third signal
+   needed a hue of its own. teal-700 rather than teal-600 -- it clears 4.5:1 on
+   white and puts 16deg between itself and the #0891b2 cyan that tags
+   `references` blocks, which are the very blocks carrying a guess.
+   Sparkles = a guess still open, plain diamond = every guess vetted, so the
+   shape survives greyscale. Offset left of the pencil slot so the two never
+   collide on a block that is both annotated and machine-guessed. */
+.blk.inf::before { content: ''; position: absolute; top: 4px; right: 19px;
+  width: 11px; height: 11px; background-color: var(--c-inferred-soft);
+  -webkit-mask: var(--icon-diamond) center/contain no-repeat;
+  mask: var(--icon-diamond) center/contain no-repeat; }
+.blk.inf-open::before { background-color: var(--c-inferred);
+  -webkit-mask-image: var(--icon-sparkles); mask-image: var(--icon-sparkles); }
 .blk.skip { opacity: .45; text-decoration-thickness: 1px; }
 .blk.skip .bd { text-decoration: line-through; text-decoration-color: #bbb; }
 #toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);

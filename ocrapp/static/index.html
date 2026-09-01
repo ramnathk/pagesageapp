@@ -84,7 +84,7 @@
     <div class="edf" id="edFnWrap" hidden>footnotes <span class="edmuted">derived</span>
       <div id="edFn" class="edfn"></div>
     </div>
-    <label class="edf">unit_type
+    <label class="edf">unit_type <button type="button" class="infb" id="infType" hidden></button>
       <select id="edType">
         <option value="">—</option>
         <option value="mula">1 mula</option>
@@ -102,14 +102,17 @@
         <option value="en">en · English</option>
       </select>
     </label>
-    <label class="edf">script
+    <label class="edf">script <button type="button" class="infb" id="infScript" hidden></button>
       <select id="edScript">
         <option value="">—</option>
         <option value="devanagari">devanagari</option>
         <option value="iast-latin">iast-latin</option>
       </select>
     </label>
-    <label class="edf edrow"><input type="checkbox" id="edSkip"> skip (exclude from site)</label>
+    <!-- The icon sits outside the label: nesting a button inside a label that
+         wraps a checkbox makes every icon click also toggle the checkbox. -->
+    <div class="edf edrow"><label class="edrow"><input type="checkbox" id="edSkip"> skip (exclude from site)</label>
+      <button type="button" class="infb" id="infSkip" hidden></button></div>
     <label class="edf">notes <span class="edmuted">private, never published</span>
       <textarea id="edNotes" rows="2"></textarea>
     </label>

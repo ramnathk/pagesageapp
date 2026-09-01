@@ -1,6 +1,6 @@
 const TYPE_COLORS = {
   header: "#9aa0a6", title: "#7c3aed", text: "#2563eb",
-  references: "#d97706", table: "#0d9488", image: "#db2777",
+  references: "#0891b2", table: "#64748b", image: "#db2777",
 };
 // Cutoffs come from books.yaml via the page payload; these are only the
 // fallback for a payload that predates the fields.
@@ -82,10 +82,11 @@ function fnBadge(b) {
   const { orphan, uncited } = fnCounts(b);
   if (orphan) {
     return `<span class='fnwarn' title='marker with no footnote on this page'>` +
-      `\u26a0 ${orphan} unlinked</span>`;
+      `<span class='ico i-triangle-alert'></span> ${orphan} unlinked</span>`;
   }
   if (uncited) {
-    return `<span class='fnwarn' title='footnote with no marker citing it'>\u26a0 no marker</span>`;
+    return `<span class='fnwarn' title='footnote with no marker citing it'>` +
+      `<span class='ico i-triangle-alert'></span> no marker</span>`;
   }
   return "";
 }
@@ -192,8 +193,8 @@ function pageSection(data) {
     const minBad = b.confidence_min != null && b.confidence_min < LOWCONF_MIN;
     const conf = b.confidence == null ? "" :
       `<span class='conf${isLow(b) ? " bad" : ""}'>${b.confidence.toFixed(2)}${
-        minBad ? ` <span class='cmin' title='worst token in this block'>↓${
-          b.confidence_min.toFixed(2)}</span>` : ""}</span>`;
+        minBad ? ` <span class='cmin' title='worst token in this block'><span
+          class='ico i-arrow-down'></span>${b.confidence_min.toFixed(2)}</span>` : ""}</span>`;
     return `<div class='blk b-${esc(b.type)}${low}' data-id='${esc(b.id)}' data-low='${isLow(b)}'
       style='--c:${c}'><span class='tag'>${esc(b.type)}</span>
       <span class='bid' title='click to copy id'>${esc(b.id)}</span>${conf}${fnBadge(b)}
@@ -232,6 +233,71 @@ function annotated(a) {
 // machine's suggestion otherwise. Only the ANN half ever counts as an edit.
 function view(id) { return { ...PRE[id], ...ANN[id] }; }
 
+// ── inferred-value provenance ───────────────────────────────────────────────
+// Which fields the machine guessed, and whether a human has signed off. A
+// confirmation is a human act but NOT an edit, so it lives outside annotated().
+const GUESSABLE = ["unit_type", "script", "skip"];
+
+function confirmedOf(id) { return (ANN[id] || {}).confirmed || []; }
+
+// Vetted two ways: explicitly confirmed, or overridden -- changing a value
+// scrutinises it as surely as agreeing with it does.
+function vetted(id, f) {
+  return confirmedOf(id).includes(f) || f in (ANN[id] || {});
+}
+
+function prefilledFields(id) {
+  return GUESSABLE.filter(f => f in (PRE[id] || {}));
+}
+
+// Which guesses actually ASSERT something, as opposed to filling a slot.
+// Every block gets a `script` (two possible values, read straight off the text)
+// and a `skip` (false unless it is a header), so treating those as claims would
+// mark 100% of blocks -- a signal that is always on carries no information.
+// What is left is the 20% a reviewer should actually look at:
+//   skip: true       "this is a running head, keep it out of the corpus"
+//   unit_type        "this block plays this semantic role"
+function assertedFields(id) {
+  const pre = PRE[id] || {};
+  return prefilledFields(id).filter(f => f === "unit_type" || (f === "skip" && pre.skip));
+}
+
+// A block needs attention while any asserted guess on it is still unvetted.
+function unvettedCount(id) {
+  return assertedFields(id).filter(f => !vetted(id, f)).length;
+}
+
+const INF_BTN = [["unit_type", "infType"], ["script", "infScript"],
+                 ["skip", "infSkip"]];
+
+// Per-field provenance icons. Sparkles marks a machine-guessed field, a plain
+// diamond one already vetted -- shape as well as colour, so the state survives
+// greyscale, with the aria-label carrying it in words. Teal is provenance;
+// amber means low confidence and green means human-edited.
+function paintInfIcons(id) {
+  for (const [field, btnId] of INF_BTN) {
+    const el = document.getElementById(btnId);
+    if (!el) continue;
+    const guessed = field in (PRE[id] || {});
+    el.hidden = !guessed;
+    if (!guessed) continue;
+    const ok = vetted(id, field);
+    const overridden = field in (ANN[id] || {});
+    el.classList.toggle("ok", ok);
+    // The icon is a CSS mask (see --icon-* in app.css) and carries no text, so
+    // aria-label is the only thing a screen reader has to go on.
+    if (!el.firstChild) el.appendChild(Object.assign(document.createElement("span"),
+                                                     { className: "ico" }));
+    el.setAttribute("aria-label", `${field}: ${ok ? "inferred, vetted" : "inferred, not yet confirmed"}`);
+    el.title = overridden
+      ? "inferred by the machine, then overridden by you"
+      : ok ? "inferred by the machine, confirmed by you — click to un-confirm"
+           : "inferred by the machine, not yet confirmed — click to confirm";
+    // An overridden field is already vetted; un-confirming it would be a no-op.
+    el.disabled = overridden;
+  }
+}
+
 function paintBlock(id) {
   const a = ANN[id] || {};
   const v = view(id);
@@ -240,6 +306,12 @@ function paintBlock(id) {
     // and must honour the header prefill too, so it reads the merged view.
     el.classList.toggle("ann", annotated(a));
     el.classList.toggle("skip", !!v.skip);
+    // Inferred-value marker. Keyed to asserted guesses only -- every block has
+    // a script and a skip prefill, so marking those would flag all 261 blocks
+    // in the fixture and mean nothing.
+    const guesses = assertedFields(id).length;
+    el.classList.toggle("inf", guesses > 0);
+    el.classList.toggle("inf-open", guesses > 0 && unvettedCount(id) > 0);
     if (a.text) el.querySelector(".bd") && (el.querySelector(".bd").textContent = a.text);
   });
 }
@@ -266,6 +338,7 @@ function select(id) {
   F.script.value = a.script ?? "";
   F.skip.checked = !!a.skip;
   F.notes.value = a.notes ?? "";
+  paintInfIcons(id);
 }
 
 function closeEditor() {
@@ -298,6 +371,7 @@ async function saveField(patch) {
     const saved = await r.json();
     if (Object.keys(saved).length) ANN[id] = saved; else delete ANN[id];
     toast("saved"); paintBlock(id); paintRail();
+    if (id === SEL) paintInfIcons(id);   // server response is the truth
   } else toast("save failed");
 }
 
@@ -323,6 +397,19 @@ function wireEditor() {
     F[k] = document.getElementById("ed" + k[0].toUpperCase() + k.slice(1));
   });
   document.getElementById("edClose").onclick = closeEditor;
+
+  // One PUT carries the whole `confirmed` list, so confirming three fields on
+  // a block costs one round trip rather than three.
+  INF_BTN.forEach(([field, id]) => {
+    document.getElementById(id).addEventListener("click", () => {
+      if (!SEL) return;
+      const has = confirmedOf(SEL).includes(field);
+      const next = has ? confirmedOf(SEL).filter(f => f !== field)
+                       : [...confirmedOf(SEL), field];
+      saveField({ confirmed: next });
+      paintInfIcons(SEL);
+    });
+  });
 
   // Autosave: text/notes on blur (not every keystroke), selects on change.
   F.text.addEventListener("blur", () => saveField({ text: F.text.value || null }));
@@ -375,7 +462,11 @@ function repaintConfidence() {
       badge = document.createElement("span");
       badge.className = "cmin";
       badge.title = "worst token in this block";
-      badge.textContent = " ↓" + s.confidence_min.toFixed(2);
+      // Built with DOM calls, not innerHTML: the score is user-facing data and
+      // this file's XSS guard (test_editor_static.py) forbids the shortcut.
+      badge.append(" ", Object.assign(document.createElement("span"),
+                                      { className: "ico i-arrow-down" }),
+                   s.confidence_min.toFixed(2));
       conf.appendChild(badge);
     } else if (!minBad && badge) badge.remove();
   });
