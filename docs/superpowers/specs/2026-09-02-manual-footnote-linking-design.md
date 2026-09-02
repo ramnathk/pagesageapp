@@ -31,17 +31,29 @@ custody; the fourth is the link.
 
 | name | stored as | layer | notation | mutability |
 |---|---|---|---|---|
-| **ocr-content** | `content` | OCR input | superscript `³` | immutable, never written |
+| **ocr-content** | `ocr_content` | OCR input | superscript `³` | immutable, never written |
 | **parsed-content** | `parsed_content` | registry (`blocks.json`) | `[^3]` | machine-derived, regenerated at ingest, committed |
-| **human-edited-content** | `text` | annotation (`annotations.json`) | `[^3]` | human, absent until edited |
-| **footnote_of** | `footnote_of` | annotation | — | human link record |
+| **human-edited-content** | `human_edited_content` | annotation (`annotations.json`) | `[^3]` | human, absent until edited |
+| **footnote_links** | `footnote_links` | annotation | — | human link record |
 
-`content` and `text` keep their existing key names — both have live readers in
-`blocks.py`, `build_site.py`, `app.js` and the tests, and `text` appears in the
-committed `annotations.json`. Renaming stored keys to match the vocabulary is a
-tractable but repo-wide change and deliberately **not** part of this work: it
-would rewrite the one irreplaceable artifact for cosmetic reasons. The mapping
-above is the contract; prose, comments and UI use the vocabulary names.
+The stored keys match the vocabulary exactly. This renames two existing fields —
+`content` → `ocr_content` in the registry and `text` → `human_edited_content` in
+the annotations — because a design that introduces a third text layer cannot
+afford two of the three to be called by names that do not say which layer they
+are. `content` next to `parsed_content` invites exactly the confusion this
+design exists to remove.
+
+**Blast radius, measured:** the rename touches `blocks.py`, `build_site.py`,
+`footnotes.py`, `app.js` and five test files. `blocks.json` is regenerated, so
+it carries no migration cost. The fixture's committed `annotations.json`
+currently holds **zero records**, so it needs no migration either. Book
+directories outside this repo may hold records with the old `text` key; a
+one-shot rename over those files' keys covers them, and it is a key rename with
+no value transformation.
+
+Done as its **own commit, first on the branch** — revertable on its own, and it
+means the feature is written in the final vocabulary rather than renamed
+afterwards.
 
 ### Why parsed-content exists
 
@@ -82,37 +94,86 @@ Blocks with no markers have parsed-content identical to ocr-content.
 
 ## 3. The link record
 
-`footnote_of` sits on the **note** block (the orphaned `references` block) and
-names its body target:
+`footnote_links` sits on the **body** block — the one whose text the human is
+editing — and lists the notes it cites:
 
 ```json
-"kalikapurana-p1-014": {
-  "footnote_of": { "target": "kalikapurana-p1-003", "n": 3 }
+"kalikapurana-p1-003": {
+  "text": "...dharma[^3] and...",
+  "footnote_links": [{ "target": "kalikapurana-p1-019", "n": 3 }]
 }
 ```
 
+A list, not a single value: a body block routinely cites several notes (page 1
+block 16 cites 3, 4 and 5 today). The record lives on the body block because
+that is where the human acts — the same block whose text they are editing —
+so the edge and the text it annotates are written together.
+
+Direction of storage is not a constraint on direction of use: the read-time
+overlay (§6) generates **both** sides, so a note still knows what cites it.
+
 That is the whole record: an edge, nothing more. Marker **position** is not
-stored here — it is the position of the `[^3]` token inside the target's
+stored here — it is the position of the `[^3]` token inside the block's
 human-edited-content, which is where a position naturally lives and where
 ordinary text editing can move it.
 
 ## 4. The link flow
 
-1. **Select** the orphaned note, choose "link to block", then click the body
-   block. The app writes `footnote_of`.
-2. **Seed.** If the target has no human-edited-content yet, it is seeded from
-   the target's parsed-content with `[^n]` appended at the end. Seeding from
-   parsed-content is why the notation is already uniform — nothing has to be
-   converted at this point.
-3. **Place.** The human drags or retypes the `[^3]` token to its correct
-   position in the textarea and saves. Ordinary text editing; no special
-   interaction and no glyph to lose.
-4. **Clear the flag** when the position is right (§5).
+The human works from the **body block**, pasting in the id of the note it cites.
+Block ids are already click-to-copy in both panes (`.bid`, "click to copy id"),
+so the note's id is one click away — including on another page, which is what
+makes cross-page linking fall out for free (§4.1).
+
+Below the text area in the editor rail sits a list of links, one row per cited
+note:
+
+1. **`+`** adds a row: an empty text field.
+2. **Paste** the note's block id into it. The app looks the id up in the
+   registry, reads that note's own number (`footnote_n`), shows it as a
+   **read-only label** beside the field, and appends `[^N]` to the end of the
+   text area above.
+3. **Place.** The human moves the `[^N]` token to its correct position in the
+   text area and saves. Ordinary text editing; no special interaction, no glyph
+   to hunt for on a keyboard.
+4. **`−`** on a row removes that link and its `[^N]` token from the text.
+5. **Clear the flag** when the position is right (§5).
+
+**`N` is never typed.** It is read from the pasted note and displayed read-only,
+so the human supplies only the identity of the note; its number is the machine's
+to know. A pasted id that is not a `references` block, or has no footnote
+number, is rejected with a message rather than guessed at.
 
 Step 2 appends at the end deliberately: the app knows the marker's number but
-not its place, and putting it somewhere provisional and visible is better than
-guessing a position — the same "degrade gracefully rather than guess" rule that
-governs the geometric linker.
+not its place, and putting it somewhere provisional and visible beats guessing a
+position — the same "degrade gracefully rather than guess" rule that governs the
+geometric linker.
+
+Step 4 strips the token as well as the row. An `[^N]` left behind with no link
+backing it would re-trigger the count-mismatch bailout in `_with_markers()` and
+silently drop every marker in the block (§6). If the human already deleted the
+token by hand, removal simply drops the row.
+
+### 4.1 Cross-page linking is the normal case
+
+Measured on the fixture, the orphans mostly do **not** pair up within a page:
+
+```
+orphan markers (marker, no note)     uncited notes (note, no marker)
+  p2 blk014  n=4                       p1 blk011 n=5      p2 blk015 n=1
+  p5 blk002  n=1                       p1 blk019 n=3      p2 blk016 n=2
+  p5 blk012  n=2                       p2 blk008 n=3      p5 blk015 n=1
+  p6 blk002  n=1                       p8 blk042 n=1
+```
+
+Page 6 has an orphan marker and no uncited note at all; page 1 has two uncited
+notes and no orphan marker. All four orphan markers sit at low block indices
+(`002`, `012`, `014`) — consistent with a marker near the top of a page citing a
+note printed at the foot of the previous one.
+
+An earlier draft of this design required clicking the target block on screen,
+which would have left most of these unfixable. Pasting an id has no such limit:
+an id is an id, so a note two pages back links exactly like one in view. No
+armed-link mode, no cross-page navigation state, no separate code path.
 
 ## 5. Two flag channels, kept separate
 
@@ -125,13 +186,13 @@ with OCR defects in the same cursor. So this work adds a second, independent
 block-level annotation field:
 
 ```json
-"kalikapurana-p1-003": { "text": "...", "flagged": true }
+"kalikapurana-p1-003": { "human_edited_content": "...", "flagged": true }
 ```
 
 - **attention** (existing, machine): the OCR output has a defect.
 - **flagged** (new, human): "I left myself a note here."
 
-`flagged` is block-level, not nested inside `footnote_of`, because a block with
+`flagged` is block-level, not nested inside `footnote_links`, because a block with
 no footnote at all must be able to carry one — the field is intended to serve
 arbitrary per-block todos later.
 
@@ -140,12 +201,13 @@ place". Linking sets it as a default the human can clear; **nothing else sets it
 automatically**, so it never becomes another machine flag to dismiss. It is a
 plain toggle — settable and clearable at will, so a mis-click does not stick.
 
-The "uncited" flag on the note clears as soon as `footnote_of` exists, since the
+The "uncited" flag on the note clears as soon as a `footnote_links` entry names
+it, since the
 note is then genuinely cited. `flagged` is independent of that.
 
 ## 6. Read-time overlay
 
-`footnote_of` is applied when a page is served (`server.get_page`) and when the
+`footnote_links` is applied when a page is served (`server.get_page`) and when the
 site is built (`build_site`) — **never baked into `blocks.json`**. The registry
 is regenerated at ingest, so a human link written into it would be destroyed by
 the next re-ingest.
@@ -198,21 +260,28 @@ reviewable diff.
 - **Conversion round-trip** over the whole fixture: every marker preserved in
   number and order, and non-marker text byte-identical. (Already verified
   manually while writing this spec; becomes a test.)
-- **Overlay**: a `footnote_of` record produces both directions of the link, and
+- **Overlay**: a `footnote_links` record produces both directions of the link, and
   survives a registry rebuild.
 - **Rendering**: a manually placed `[^3]` renders as a linked superscript, and
   the other markers in the same block still render — the count-mismatch bailout
   is the specific regression guarded against.
 - **Flags**: "uncited" clears on link; `flagged` is independent of the machine
   attention channel and does not enter the `n`/`N` cursor.
+- **Cross-page**: a link whose note is on another page resolves in both
+  directions — the p6/p1 case from §4.1, which has no same-page pairing.
+- **Paste validation**: a non-`references` id, an id with no footnote number,
+  and an unknown id are each rejected with a message and change nothing.
+- **Row removal**: `−` drops the row and its `[^N]`, and the block's remaining
+  markers still render.
 - **Gitignore**: registries tracked, `site/` still ignored, `annotations.json`
   still both un-ignored and tracked.
 
 ## 9. Deliberately out of scope
 
-- **Cross-page linking.** The click target must be on screen, so a note whose
-  body lives on another page cannot be linked by this flow. The fixture may not
-  contain the case; build it when it appears rather than on spec.
-- **Renaming `content` / `text`** to match the vocabulary (§2).
 - **Splitting a `references` block that holds two notes inline** — an existing
-  known limitation, noted in `footnotes.py`.
+  known limitation, noted in `footnotes.py`. Page 8 block 42 is the live case
+  (`1. "सम्भवम् M. 2. एकवर्तितयः V.`), and it is one of the seven uncited notes,
+  so linking it reaches only its first note.
+- **Automatic re-linking after an OCR re-run.** Links are keyed by block id; if
+  a re-ingest renumbers blocks, manual links need revisiting. Committing
+  `blocks.json` (§7) is what makes such a renumbering visible.
