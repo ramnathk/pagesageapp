@@ -375,6 +375,7 @@ body.railhid .rail { width: 0; overflow: hidden; border-right: 0; }
 body.railhid .railtog { left: 0; border-left: 0; border-radius: 0 3px 3px 0; }
 /* Colours above are the .rf filter chip's, so the toggle matches the rail it
    controls; all of them are declared in DESIGN.md. */
+
 /* Filter chips stay put while the rows scroll under them. */
 .rfl { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap;
   gap: 2px; padding: 5px; background: #fffffff2; backdrop-filter: blur(6px);

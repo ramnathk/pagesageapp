@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-09-01T17:50:00-07:00",
+  "generatedAt": "2026-09-02T11:05:00-07:00",
   "title": "Design System: PageSage",
   "extensions": {
     "colorMeta": {
@@ -8,129 +8,429 @@
         "role": "neutral",
         "displayName": "Aged Leaf",
         "canonical": "#faf8f4",
-        "tonalRamp": ["#26241f", "#3d3a33", "#57534a", "#736e63", "#98917f", "#bdb6a5", "#ddd8cd", "#faf8f4"]
+        "tonalRamp": [
+          "#26241f",
+          "#3d3a33",
+          "#57534a",
+          "#736e63",
+          "#98917f",
+          "#bdb6a5",
+          "#ddd8cd",
+          "#faf8f4"
+        ]
       },
       "iron-gall-ink": {
         "role": "neutral",
         "displayName": "Iron-Gall Ink",
         "canonical": "#1a1714",
-        "tonalRamp": ["#0d0b09", "#1a1714", "#332d27", "#4d453b", "#6b6155", "#8f8578", "#bab2a5", "#e3ded4"]
+        "tonalRamp": [
+          "#0d0b09",
+          "#1a1714",
+          "#332d27",
+          "#4d453b",
+          "#6b6155",
+          "#8f8578",
+          "#bab2a5",
+          "#e3ded4"
+        ]
       },
       "burnt-sienna": {
         "role": "primary",
         "displayName": "Burnt Sienna",
         "canonical": "#7a4b2a",
-        "tonalRamp": ["#2b1a0e", "#452a17", "#5f3a20", "#7a4b2a", "#9a6540", "#b98761", "#d4ae91", "#eddccb"]
+        "tonalRamp": [
+          "#2b1a0e",
+          "#452a17",
+          "#5f3a20",
+          "#7a4b2a",
+          "#9a6540",
+          "#b98761",
+          "#d4ae91",
+          "#eddccb"
+        ]
       },
       "fibre-line": {
         "role": "neutral",
         "displayName": "Fibre Line",
         "canonical": "#e2ddd3",
-        "tonalRamp": ["#2a2721", "#413d34", "#5a554a", "#767061", "#9c9585", "#c0b9a9", "#e2ddd3", "#f4f1eb"]
+        "tonalRamp": [
+          "#2a2721",
+          "#413d34",
+          "#5a554a",
+          "#767061",
+          "#9c9585",
+          "#c0b9a9",
+          "#e2ddd3",
+          "#f4f1eb"
+        ]
       },
       "faded-marginalia": {
         "role": "neutral",
         "displayName": "Faded Marginalia",
         "canonical": "#8a8175",
-        "tonalRamp": ["#1c1a17", "#302c27", "#464038", "#5f574c", "#8a8175", "#a9a196", "#c8c2b9", "#e6e2dc"]
+        "tonalRamp": [
+          "#1c1a17",
+          "#302c27",
+          "#464038",
+          "#5f574c",
+          "#8a8175",
+          "#a9a196",
+          "#c8c2b9",
+          "#e6e2dc"
+        ]
       },
       "chrome-violet": {
         "role": "primary",
         "displayName": "Chrome Violet",
         "canonical": "#5b21b6",
-        "tonalRamp": ["#1f0a42", "#2f0f63", "#421684", "#5b21b6", "#7c3aed", "#a78bfa", "#c4b5fd", "#ede9fe"]
+        "tonalRamp": [
+          "#1f0a42",
+          "#2f0f63",
+          "#421684",
+          "#5b21b6",
+          "#7c3aed",
+          "#a78bfa",
+          "#c4b5fd",
+          "#ede9fe"
+        ]
       },
       "human-green": {
         "role": "secondary",
         "displayName": "Human Green",
         "canonical": "#16a34a",
-        "tonalRamp": ["#052e16", "#0a4020", "#0f5c2c", "#15803d", "#16a34a", "#4ade80", "#86efac", "#dcfce7"]
+        "tonalRamp": [
+          "#052e16",
+          "#0a4020",
+          "#0f5c2c",
+          "#15803d",
+          "#16a34a",
+          "#4ade80",
+          "#86efac",
+          "#dcfce7"
+        ]
       },
       "inferred-teal": {
         "role": "secondary",
         "displayName": "Inferred Teal",
         "canonical": "#0f766e",
-        "tonalRamp": ["#042f2c", "#064e46", "#0b5f58", "#0f766e", "#14b8a6", "#5eead4", "#99c6c1", "#ccfbf1"]
+        "tonalRamp": [
+          "#042f2c",
+          "#064e46",
+          "#0b5f58",
+          "#0f766e",
+          "#14b8a6",
+          "#5eead4",
+          "#99c6c1",
+          "#ccfbf1"
+        ]
       },
       "lowconf-red": {
         "role": "tertiary",
         "displayName": "Low-Confidence Red",
         "canonical": "#dc2626",
-        "tonalRamp": ["#450a0a", "#7f1d1d", "#991b1b", "#b91c1c", "#dc2626", "#f87171", "#fca5a5", "#fee2e2"]
+        "tonalRamp": [
+          "#450a0a",
+          "#7f1d1d",
+          "#991b1b",
+          "#b91c1c",
+          "#dc2626",
+          "#f87171",
+          "#fca5a5",
+          "#fee2e2"
+        ]
       },
       "lowconf-amber": {
         "role": "tertiary",
         "displayName": "Footnote Amber",
         "canonical": "#b45309",
-        "tonalRamp": ["#3d1c02", "#5c2c04", "#8a3f06", "#b45309", "#d97706", "#f59e0b", "#fcd34d", "#fef3c7"]
+        "tonalRamp": [
+          "#3d1c02",
+          "#5c2c04",
+          "#8a3f06",
+          "#b45309",
+          "#d97706",
+          "#f59e0b",
+          "#fcd34d",
+          "#fef3c7"
+        ]
       },
       "type-text": {
         "role": "tertiary",
         "displayName": "Text Blue",
         "canonical": "#2563eb",
-        "tonalRamp": ["#0f213f", "#16326b", "#1d4ed8", "#2563eb", "#3b82f6", "#93c5fd", "#bfdbfe", "#dbeafe"]
+        "tonalRamp": [
+          "#0f213f",
+          "#16326b",
+          "#1d4ed8",
+          "#2563eb",
+          "#3b82f6",
+          "#93c5fd",
+          "#bfdbfe",
+          "#dbeafe"
+        ]
       },
       "type-references": {
         "role": "tertiary",
         "displayName": "References Cyan",
         "canonical": "#0891b2",
-        "tonalRamp": ["#083344", "#0c4a5e", "#075985", "#0891b2", "#22d3ee", "#67e8f9", "#a5f3fc", "#cffafe"]
+        "tonalRamp": [
+          "#083344",
+          "#0c4a5e",
+          "#075985",
+          "#0891b2",
+          "#22d3ee",
+          "#67e8f9",
+          "#a5f3fc",
+          "#cffafe"
+        ]
       },
       "type-table": {
         "role": "tertiary",
         "displayName": "Table Slate",
         "canonical": "#64748b",
-        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#e2e8f0"]
+        "tonalRamp": [
+          "#0f172a",
+          "#1e293b",
+          "#334155",
+          "#475569",
+          "#64748b",
+          "#94a3b8",
+          "#cbd5e1",
+          "#e2e8f0"
+        ]
       },
       "type-image": {
         "role": "tertiary",
         "displayName": "Image Magenta",
         "canonical": "#db2777",
-        "tonalRamp": ["#500724", "#831843", "#9d174d", "#be185d", "#db2777", "#f472b6", "#f9a8d4", "#fce7f3"]
+        "tonalRamp": [
+          "#500724",
+          "#831843",
+          "#9d174d",
+          "#be185d",
+          "#db2777",
+          "#f472b6",
+          "#f9a8d4",
+          "#fce7f3"
+        ]
       },
       "type-header": {
         "role": "neutral",
         "displayName": "Header Grey",
         "canonical": "#9aa0a6",
-        "tonalRamp": ["#1f2225", "#33373b", "#4b5054", "#6b7176", "#9aa0a6", "#bcc1c6", "#d8dbde", "#eff1f2"]
+        "tonalRamp": [
+          "#1f2225",
+          "#33373b",
+          "#4b5054",
+          "#6b7176",
+          "#9aa0a6",
+          "#bcc1c6",
+          "#d8dbde",
+          "#eff1f2"
+        ]
       },
       "bench-surface": {
         "role": "neutral",
         "displayName": "Bench Surface",
         "canonical": "#f4f2ee",
-        "tonalRamp": ["#252420", "#3b3934", "#54514a", "#706c63", "#958f83", "#bab4a8", "#dbd7cf", "#f4f2ee"]
+        "tonalRamp": [
+          "#252420",
+          "#3b3934",
+          "#54514a",
+          "#706c63",
+          "#958f83",
+          "#bab4a8",
+          "#dbd7cf",
+          "#f4f2ee"
+        ]
+      },
+      "bench-warm-ink": {
+        "role": "neutral",
+        "displayName": "Bench Warm Ink",
+        "canonical": "#6b6660",
+        "tonalRamp": [
+          "#1a1917",
+          "#2b2925",
+          "#3f3c37",
+          "#54504a",
+          "#6b6660",
+          "#928d84",
+          "#bab5ac",
+          "#e5e2db"
+        ]
+      },
+      "bench-warm-quiet": {
+        "role": "neutral",
+        "displayName": "Bench Warm Quiet",
+        "canonical": "#b0aca6",
+        "tonalRamp": [
+          "#1c1b19",
+          "#2f2d2a",
+          "#44413c",
+          "#5b574f",
+          "#746f66",
+          "#8f8a80",
+          "#b0aca6",
+          "#dedbd5"
+        ]
+      },
+      "bench-warm-line": {
+        "role": "neutral",
+        "displayName": "Bench Warm Line",
+        "canonical": "#e5e3df",
+        "tonalRamp": [
+          "#232220",
+          "#38362f",
+          "#4f4c44",
+          "#67635a",
+          "#847f74",
+          "#a8a29a",
+          "#c9c5bd",
+          "#e5e3df"
+        ]
+      },
+      "chrome-violet-bright": {
+        "role": "primary",
+        "displayName": "Chrome Violet Bright",
+        "canonical": "#7c3aed",
+        "tonalRamp": [
+          "#1c0a3e",
+          "#2d1163",
+          "#3f188a",
+          "#5321b0",
+          "#6a2bd4",
+          "#7c3aed",
+          "#a678f3",
+          "#d3bcf9"
+        ]
+      },
+      "human-green-soft": {
+        "role": "secondary",
+        "displayName": "Human Green Soft",
+        "canonical": "#4a9a68",
+        "tonalRamp": [
+          "#0f2018",
+          "#173425",
+          "#204a34",
+          "#2b6244",
+          "#377a55",
+          "#4a9a68",
+          "#84c39a",
+          "#c1e1cd"
+        ]
+      },
+      "link-blue": {
+        "role": "tertiary",
+        "displayName": "Link Blue",
+        "canonical": "#1d4ed8",
+        "tonalRamp": [
+          "#0a1433",
+          "#0f2050",
+          "#152f74",
+          "#1b3d9c",
+          "#1d4ed8",
+          "#5b7ee6",
+          "#9ab0f0",
+          "#ccd8f8"
+        ]
       }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "Book title on a reading page; the only large type on the public site." },
-      "body": { "displayName": "Body", "purpose": "Reading text at a 42rem measure. 1.75 leading gives Devanagari marks vertical room." },
-      "verse": { "displayName": "Verse", "purpose": "`mula` units — keeps printed line breaks via pre-wrap behind a 2px left rule." },
-      "title": { "displayName": "Title", "purpose": "The editor's product mark in the top bar." },
-      "control": { "displayName": "Control", "purpose": "Every toggle, counter, button and select on the bench. One size for nearly all interactive text." },
-      "label": { "displayName": "Label", "purpose": "Uppercase group labels naming what a cluster of controls acts on (book / scan / text)." },
-      "tile-numeral": { "displayName": "Tile Numeral", "purpose": "The page number in the rail. Light weight at large size reads as a tile, not a heading." },
-      "mono": { "displayName": "Mono", "purpose": "Block ids and confidence scores — anything copied or compared column-wise." }
+      "display": {
+        "displayName": "Display",
+        "purpose": "Book title on a reading page; the only large type on the public site."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text at a 42rem measure. 1.75 leading gives Devanagari marks vertical room."
+      },
+      "verse": {
+        "displayName": "Verse",
+        "purpose": "`mula` units — keeps printed line breaks via pre-wrap behind a 2px left rule."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "The editor's product mark in the top bar."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Every toggle, counter, button and select on the bench. One size for nearly all interactive text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase group labels naming what a cluster of controls acts on (book / scan / text)."
+      },
+      "tile-numeral": {
+        "displayName": "Tile Numeral",
+        "purpose": "The page number in the rail. Light weight at large size reads as a tile, not a heading."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Block ids and confidence scores — anything copied or compared column-wise."
+      }
     },
     "shadows": [
-      { "name": "fixed-left", "value": "4px 0 14px #0000000a", "purpose": "The page rail's anchored edge. Directional and nearly invisible — says 'anchored', not 'raised'." },
-      { "name": "fixed-right", "value": "-4px 0 14px #0000000f", "purpose": "The editor rail's anchored edge. Same role, mirrored." },
-      { "name": "transient-overlay", "value": "0 4px 14px #0000001f", "purpose": "The settings popover. Strongest shadow in the system, reserved for things that appear and disappear." },
-      { "name": "stamp-halo", "value": "drop-shadow(0 0 2px #fff) drop-shadow(0 0 4px #fff)", "purpose": "Doubled white halo on the verify stamp so the page numeral's strokes don't read through it." }
+      {
+        "name": "fixed-left",
+        "value": "4px 0 14px #0000000a",
+        "purpose": "The page rail's anchored edge. Directional and nearly invisible — says 'anchored', not 'raised'."
+      },
+      {
+        "name": "fixed-right",
+        "value": "-4px 0 14px #0000000f",
+        "purpose": "The editor rail's anchored edge. Same role, mirrored."
+      },
+      {
+        "name": "transient-overlay",
+        "value": "0 4px 14px #0000001f",
+        "purpose": "The settings popover. Strongest shadow in the system, reserved for things that appear and disappear."
+      },
+      {
+        "name": "stamp-halo",
+        "value": "drop-shadow(0 0 2px #fff) drop-shadow(0 0 4px #fff)",
+        "purpose": "Doubled white halo on the verify stamp so the page numeral's strokes don't read through it."
+      }
     ],
     "motion": [
-      { "name": "state-fade", "value": "150ms", "purpose": "Toast opacity. The only timed transition of any length in the app." },
-      { "name": "affordance-reveal", "value": "120ms", "purpose": "The verify stamp fading in on row hover (opacity + color)." },
-      { "name": "no-motion-default", "value": "none", "purpose": "The system is otherwise motionless. Nothing animates on load, scroll, or page change." }
+      {
+        "name": "state-fade",
+        "value": "150ms",
+        "purpose": "Toast opacity. The only timed transition of any length in the app."
+      },
+      {
+        "name": "affordance-reveal",
+        "value": "120ms",
+        "purpose": "The verify stamp fading in on row hover (opacity + color)."
+      },
+      {
+        "name": "no-motion-default",
+        "value": "none",
+        "purpose": "The system is otherwise motionless. Nothing animates on load, scroll, or page change."
+      }
     ],
     "breakpoints": [
-      { "name": "editor-collapse", "value": "900px" },
-      { "name": "reading-margin-collapse", "value": "46rem" }
+      {
+        "name": "editor-collapse",
+        "value": "900px"
+      },
+      {
+        "name": "reading-margin-collapse",
+        "value": "46rem"
+      }
     ],
     "reading": {
       "measure": "42rem",
       "fontStack": "'Noto Serif Devanagari', Georgia, 'Times New Roman', serif",
       "fontHosting": "self-hosted woff2 under ocrapp/static/fonts/ (SIL OFL). No CDN — it would leak reader IPs.",
-      "shapingFeatures": ["akhn", "half", "cjct", "rkrf", "rphf", "nukt", "blwf"],
+      "shapingFeatures": [
+        "akhn",
+        "half",
+        "cjct",
+        "rkrf",
+        "rphf",
+        "nukt",
+        "blwf"
+      ],
       "coverageVerified": "all 65 Devanagari chars and all 58 IAST Latin chars present, zero missing"
     },
     "darkMode": {

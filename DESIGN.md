@@ -8,6 +8,8 @@ colors:
   burnt-sienna: "#7a4b2a"
   fibre-line: "#e2ddd3"
   faded-marginalia: "#8a8175"
+  reference-grey: "#a49a89"           # footnote text on the reading wall
+  target-highlight: "#fdf3d7"         # the :target flash when a footnote is jumped to
   aged-leaf-night: "#16140f"
   iron-gall-ink-night: "#e8e3da"
   burnt-sienna-night: "#c9915f"
@@ -69,6 +71,31 @@ colors:
   bench-warm-hair: "#f2f0ec"          # hairline between rail rows
   bench-warm-hover: "#f1f0ed"         # page-nav button hover
   bench-warm-sunk: "#f6f5f3"          # a recessed well
+  bench-rule-mid: "#bbbbbb"           # a mid-weight rule
+  bench-warm-edge: "#c9c6c0"          # the scan pane's border
+  # ── Ink-on-white alphas ──
+  # Borders and hover washes are black at low alpha, not opaque greys, so they
+  # darken whatever they sit on instead of fighting it. One scale, four steps.
+  ink-a04: "#0000000a"                # 4%: hover wash on a control
+  ink-a05: "#0000000d"                # 5%: a sunken field
+  ink-a06: "#0000000f"                # 6%: the faintest rule
+  ink-a12: "#0000001f"                # 12%: grip hairline at rest
+  ink-a13: "#00000022"                # 13%: the standard control border
+  ink-a07: "#00000011"                # 7%: an inner divider
+  ink-a03: "#11111108"                # 3% of bench-ink: barely-there tint
+  panel-veil: "#fffffff2"             # 95% white: the blurred sticky bar
+  # ── Status pairs (ink + wash), used by the popover and stamp components ──
+  status-amber-ink: "#8a4b09"
+  status-amber-wash: "#fffbf2"
+  status-amber-edge: "#f5d9a8"
+  status-green-ink: "#166534"
+  status-green-wash: "#f3fdf6"
+  status-green-edge: "#bbf7d0"
+  # ── Zinc: the cool grey used only where a control must read as machine UI ──
+  zinc-ink: "#18181b"
+  zinc-mid: "#3f3f46"
+  zinc-soft: "#52525b"
+  zinc-quiet: "#555555"
 typography:
   display:
     fontFamily: "'Noto Serif Devanagari', Georgia, 'Times New Roman', serif"
@@ -94,6 +121,17 @@ typography:
     fontFamily: "system-ui"
     fontSize: "12px"
     fontWeight: 600
+  # Two steps between control (12px) and mono (10px). Both are real and reused:
+  # 11px is secondary control text, 13px is editor body copy.
+  caption:
+    fontFamily: "system-ui"
+    fontSize: "11px"
+    fontWeight: 400
+  field:
+    fontFamily: "'Noto Serif', Georgia, serif"
+    fontSize: "13px"
+    fontWeight: 400
+    lineHeight: 1.5
   label:
     fontFamily: "system-ui"
     fontSize: "9px"
@@ -110,6 +148,28 @@ typography:
     fontFamily: "ui-monospace, monospace"
     fontSize: "10px"
     fontWeight: 600
+  # ── Reading site (site.css). Sized in rem, not px: the editor's chrome is
+  # fixed UI, but the reading wall must scale with the reader's own setting. ──
+  site-heading:
+    fontFamily: "'Noto Serif Devanagari', Georgia, 'Times New Roman', serif"
+    fontSize: "1.25rem"
+    fontWeight: 600
+  site-book-link:
+    fontFamily: "'Noto Serif Devanagari', Georgia, 'Times New Roman', serif"
+    fontSize: "1.15rem"
+    fontWeight: 400
+  site-commentary:
+    fontFamily: "'Noto Serif Devanagari', Georgia, 'Times New Roman', serif"
+    fontSize: "0.97rem"
+    fontWeight: 400
+  site-annotation:
+    fontFamily: "'Noto Serif Devanagari', Georgia, 'Times New Roman', serif"
+    fontSize: "0.88rem"
+    fontWeight: 400
+  site-source:
+    fontFamily: "'Noto Serif Devanagari', Georgia, 'Times New Roman', serif"
+    fontSize: "0.85rem"
+    fontWeight: 400
 rounded:
   none: "0"
   xs: "2px"
