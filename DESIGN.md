@@ -128,7 +128,7 @@ typography:
     fontSize: "11px"
     fontWeight: 400
   field:
-    fontFamily: "'Noto Serif', Georgia, serif"
+    fontFamily: "'Noto Serif Devanagari', Georgia, serif"
     fontSize: "13px"
     fontWeight: 400
     lineHeight: 1.5

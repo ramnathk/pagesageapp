@@ -42,9 +42,27 @@
 .i-pencil { -webkit-mask-image: var(--icon-pencil); mask-image: var(--icon-pencil); }
 .i-sparkles { -webkit-mask-image: var(--icon-sparkles); mask-image: var(--icon-sparkles); }
 
+/* Same self-hosted family as the reading site, and for the same reason: it is
+   verified to cover both scripts in this corpus (65 Devanagari + 58 IAST Latin
+   chars, with the GSUB shaping tables conjuncts need). The editor previously
+   asked for 'Noto Serif' -- a family nothing here loads -- so it silently fell
+   back to Georgia, which has no Devanagari at all. That mattered most in the
+   correction textarea, the one place Devanagari is actually typed. */
+@font-face {
+  font-family: 'Noto Serif Devanagari';
+  src: url('fonts/NotoSerifDevanagari-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Serif Devanagari';
+  src: url('fonts/NotoSerifDevanagari-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
 * { box-sizing: border-box; }
-body { font-family: 'Noto Serif', Georgia, serif; margin: 0; color: #111;
-  background: #f4f2ee; }
+body { font-family: 'Noto Serif Devanagari', Georgia, serif; margin: 0;
+  color: #111; background: #f4f2ee; }
 .bar { position: sticky; top: 0; z-index: 10; background: #fffffff2;
   backdrop-filter: blur(6px); border-bottom: 1px solid #ddd; padding: 8px 18px;
   display: flex; gap: 14px; align-items: center;
@@ -268,7 +286,7 @@ body.railhid .railgrip { display: none; }
   font-size: 15px; line-height: 1; padding: 2px 7px; cursor: pointer; }
 .edf { display: block; margin-bottom: 10px; font-weight: 600; color: #444; }
 .edf textarea, .edf select { display: block; width: 100%; margin-top: 4px;
-  font: 13px/1.5 'Noto Serif', Georgia, serif; padding: 5px 6px;
+  font: 13px/1.5 'Noto Serif Devanagari',, Georgia, serif; padding: 5px 6px;
   border: 1px solid #bbb; border-radius: 4px; background: #fff; color: #111; }
 .edf select { font: 12px system-ui; }
 .edf textarea { resize: vertical; }

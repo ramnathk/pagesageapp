@@ -559,3 +559,29 @@ def test_narrow_screens_hide_the_rail_toggle(repo_root):
     assert "padding-left: 0 !important" in block, (
         "the narrow layout must force #app's padding to 0; an inline --railw "
         "from wirePanes() beats a plain rule here")
+
+
+def test_editor_self_hosts_the_devanagari_face(repo_root):
+    """app.css once asked for 'Noto Serif' -- a family nothing here loads -- so
+    Devanagari fell through to whatever face the OS happened to substitute
+    (ITF Devanagari on macOS, tofu elsewhere). The corpus font must be declared
+    in the stylesheet that uses it; site.css's @font-face does not reach the
+    editor, which loads app.css alone.
+    """
+    css = _css(repo_root)
+    assert "@font-face" in css, "the editor must self-host its own face"
+    assert "'Noto Serif'," not in css, (
+        "'Noto Serif' is not self-hosted anywhere; asking for it silently "
+        "falls back per-machine. Use 'Noto Serif Devanagari'.")
+    for weight in ("Regular", "SemiBold"):
+        assert f"NotoSerifDevanagari-{weight}.woff2" in css, (
+            f"app.css must declare the {weight} face it uses")
+
+
+def test_correction_textarea_uses_the_devanagari_face(repo_root):
+    """The textarea is the one place Devanagari is actually typed, so it is the
+    field that must not fall back."""
+    css = _css(repo_root)
+    ta = css[css.index(".edf textarea"):][:260]
+    assert "'Noto Serif Devanagari'" in ta, (
+        "the correction textarea must use the self-hosted corpus face")
