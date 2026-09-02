@@ -19,8 +19,25 @@ no roadmap. §10 of the overall design doc points here.)
 - Phase 2 design: [`superpowers/specs/2026-08-06-ocr-editor-public-site-design.md`](superpowers/specs/2026-08-06-ocr-editor-public-site-design.md)
 - Phase 2 plan: [`superpowers/plans/2026-08-06-ocr-editor-phase2.md`](superpowers/plans/2026-08-06-ocr-editor-phase2.md)
 - Overall design: [`superpowers/specs/2026-08-06-ocr-annotation-webapp-design.md`](superpowers/specs/2026-08-06-ocr-annotation-webapp-design.md)
+- Annotation provenance: [`superpowers/specs/2026-08-31-annotation-provenance-design.md`](superpowers/specs/2026-08-31-annotation-provenance-design.md) — the B3 model
+- Persisted prefills: [`superpowers/specs/2026-09-01-persisted-prefills-design.md`](superpowers/specs/2026-09-01-persisted-prefills-design.md) · [plan](superpowers/plans/2026-09-01-persisted-prefills.md)
+- Icon and colour system: [`superpowers/specs/2026-09-01-icon-and-colour-system-design.md`](superpowers/specs/2026-09-01-icon-and-colour-system-design.md) — Lucide set, provenance iconography
+- Hosting (proposed, not built): [`superpowers/specs/2026-09-01-cloudflare-hosting-design.md`](superpowers/specs/2026-09-01-cloudflare-hosting-design.md)
 - OCR run settings: [`ocr-run-settings.md`](ocr-run-settings.md)
 - Where books live: [`book-storage.md`](book-storage.md) — one `books/` dir, one manifest, `test:` flag
+- Acceptance criteria: [`acceptance-criteria.md`](acceptance-criteria.md)
+
+## Running the tests locally
+
+`python3 -m pytest ocrapp` should report **192 passed**. If you also see two
+failures in `test_ingest.py` (`test_render_scans_produces_13_pages`,
+`test_render_scans_is_idempotent`) with `Syntax Error: Couldn't find trailer
+dictionary`, that is **not a regression** — it means Git LFS has not fetched
+`books/kalikapurana/source.pdf`, so `pdftoppm` is being handed a ~130-byte
+pointer file. Check with `git lfs env | grep FetchExclude`: a `FetchExclude=*`
+(the CGNAT/proxy workaround) skips LFS objects. Fetch it with
+`git lfs pull --include='books/kalikapurana/source.pdf'` — or leave it, since
+these are the only two tests that need a real PDF.
 
 ## Backlog — Phase 2.5 (editor usability)
 
@@ -29,9 +46,35 @@ Raised 2026-08-07 after the first real session with the shipped editor. Mostly
 Ordered roughly by how much friction each one causes during actual annotation
 work.
 
-**Shipped so far:** B10 + B11 (header), B7 (resizable panes), B17 (book-view
-link) — all 2026-08-19, driven by real annotation sessions rather than the
-original ordering.
+**Shipped so far:**
+- 2026-08-19 — B10 + B11 (header), B7 (resizable panes), B17 (book-view link)
+- 2026-08-19 — footnote marker ↔ text linking (a Phase 3 item, pulled early)
+- 2026-09-01 — **B3** (per-field provenance, all three layers), B15 (single
+  `books/` layout), B16 (`test:` flag), B20 (scan filename padding), B19
+  (footnote counterpart highlight), multi-book picker
+
+Driven by real annotation sessions rather than the original ordering.
+
+### Open items, in current priority order
+
+Re-sorted 2026-09-02 after auditing the code (B3 done changes what's on top):
+
+| # | Item | Why here | Blocked by |
+|---|---|---|---|
+| 1 | **B1** pre-fill the textarea | Highest friction: correcting a block still means retyping it | nothing — see the ⚠️ below |
+| 2 | **B2** save feedback | A failed save silently loses an annotation | nothing |
+| 3 | **Block merge** (Phase 3) | Real fixture cases waiting (`-p1-006`+`-007`); design decided | nothing |
+| 4 | **B18** manual footnote link | 4 orphaned markers + 7 orphaned notes; design decided | nothing |
+| 5 | **B8** index of manual edits | Now cheap — B3 defines "human-edited" and the data is one fetch away | B3 ✅ |
+| 6 | **B9** error logging | Wanted mainly to support B2 | nothing |
+| 7 | **B13** → **B14** → **B12** | The classification cluster; B13 (hand labels) gates both others | sequential |
+| 8 | **B4** `unit_type` count, **B5**/**B6** geometry heuristics | Open questions, low friction; B5/B6 largely superseded by the LLM decision | — |
+
+⚠️ **B3 did not unblock B1 as much as this file implied.** The backend strips
+values matching their prefill (`annotations.py:53-58`), but `prefill["text"]` is
+`None` (`annotations.py:90`), so a pre-filled OCR string is *not* stripped and
+would still store as an edit. B1 needs its own "unedited" flag on top of B3, not
+just B3.
 
 ### Bugs (`[x]` = fixed; the diagnosis is kept, it is the useful part)
 
@@ -46,7 +89,14 @@ original ordering.
       from content — otherwise every visited block reads as edited, which is the
       noise this is meant to avoid. Fallback if that proves fiddly: an explicit
       "load OCR text" button, so only deliberately-touched blocks are marked.
-      Either way B3's provenance model is the real fix.
+
+      ⚠️ **Verified 2026-09-02: B3 shipping did not fix this.** B3 built the
+      provenance model, but `text` is not a prefilled field — `defaults_for()`
+      sets `text: None`, so `update()`'s strip-if-equal-to-prefill never fires
+      for a pre-filled OCR string, and it would store as a genuine edit. The
+      textarea today still sets `value` from the stored annotation only and
+      leaves OCR text in `placeholder`. B1 needs `text` brought into the prefill
+      model (or its own unedited flag) — B3 is the foundation, not the fix.
 
 - [x] **B10. Header bar: pin it, and stop it eating vertical space.** ✅ Done
       2026-08-19. Bar compacted to a fixed 46px that no longer wraps, and the
@@ -89,12 +139,29 @@ original ordering.
 
 ### Provenance and simplification
 
-- [ ] **B3. Per-field provenance indicator: manual vs. guessed.** A field should
-      show which of the two states it is in — human-edited, or programmatically
-      pre-filled — and never both. This is the enabling piece for B1 (pre-fill
-      without faking an edit) and for the heuristics below, which must be
-      visibly distinguishable from human judgment. Note the existing `script`
-      pre-fill and `header` auto-skip are *already* unmarked guesses today.
+- [x] **B3. Per-field provenance indicator: manual vs. guessed.** ✅ **Done
+      2026-09-01**, across three commits (`ad8ead5` count human edits only,
+      `3c19b1f` persist the guesses, `7214077` mark inferred fields). Design:
+      [`annotation-provenance`](superpowers/specs/2026-08-31-annotation-provenance-design.md),
+      [`persisted-prefills`](superpowers/specs/2026-09-01-persisted-prefills-design.md),
+      [`icon-and-colour-system`](superpowers/specs/2026-09-01-icon-and-colour-system-design.md).
+
+      **Data layer:** `annotations.update()` keeps only what *diverges from the
+      prefill*, testing equality-with-prefill rather than falsiness — so
+      `skip: false` on a header block survives as a real human decision instead
+      of being stripped as empty. `prefill_of()` reads the frozen prefill from
+      `blocks.json` with a `defaults_for()` recompute fallback.
+
+      **UI layer:** the frontend keeps stored annotations (`ANN`) and guesses
+      (`PRE`) as *separate maps* and merges them for display only, so a guess can
+      never inflate the edit count. Each guessable field carries an icon —
+      sparkles for machine-guessed-unvetted, diamond for vetted — greyed out when
+      the human has overridden it, and clickable to confirm the guess as-is.
+
+      The item's original note is now resolved: the `script` pre-fill and the
+      `header` auto-skip are no longer unmarked guesses. Indicators cover the
+      three guessable fields (`unit_type`, `script`, `skip`); `text`, `language`
+      and `notes` have none because nothing prefills them.
 - [ ] **B4. Are five `unit_type` values too many, especially crossed with
       `language`?** Question raised, not yet answered. Constraint to check
       first: the vocabulary is deliberately corpus-compatible (`README.md`
@@ -341,7 +408,9 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       makes a test writing a real book's `annotations.json` unlikely, where a
       directory split made it impossible. Revisit if it ever actually happens.
 
-- [x] **B17. Fix the scan filename padding bug.** ✅ **Done 2026-09-01.**
+- [x] **B20. Fix the scan filename padding bug.** ✅ **Done 2026-09-01.**
+      (Renumbered 2026-09-02 — was a second "B17", colliding with the book-view
+      link below.)
       `scan_path()` hardcoded `page-{n:02d}.jpg`, but `pdftoppm` pads to the
       width of the *total* page count — `page-3.jpg` in a 9-page book,
       `page-03.jpg` at 13, `page-003.jpg` at 105. Two digits matched the 13-page
@@ -357,8 +426,10 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
 ### Ergonomics
 
 - [x] **B7. Resizable panes.** ✅ Done 2026-08-19. Two drag handles (scan↔text,
-      text↔editor) plus a `reset panes` button giving the scan a third, the text
-      the rest, and closing the editor. Widths persist in `localStorage`.
+      text↔editor); widths persist in `localStorage`. The original `reset panes`
+      button was **removed 2026-09-01** (`434d143`) as redundant once
+      `closeEditor` existed — so the collapsed-rail edge case below is now
+      reachable only by dragging a pane shut, not by a reset.
 
       Went with a CSS grid gutter over `resize: horizontal` — the native
       property resizes only its own element, and the scan/text split has to move
@@ -369,8 +440,8 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       ⚠️ Both `--edw` consumers floor their width (`#app` padding at 16px, the
       grip at 8px). Without that, collapsing the editor to 0 left the text column
       running underneath the drag handle. Same reason `select()` reopens a
-      collapsed rail at 320px: clicking a block after a reset otherwise selected
-      it into a zero-width editor with no way back.
+      collapsed rail at 320px: clicking a block while the rail is collapsed
+      otherwise selected it into a zero-width editor with no way back.
 - [x] **B17. "Book view" link from the editor to the reflowed reading view.**
       ✅ Done 2026-08-19. `GET /preview/{slug}/` renders the reading view on
       demand; a header link opens it in a new tab. Renders per request, so it
@@ -389,6 +460,13 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       `render_book()`'s markup changes, `test_preview_rewrites_built_site_links`
       is what catches it.
 
+- [x] **B19. Highlight a block's footnote counterparts on select.** ✅ Done
+      2026-09-01 (`56d6d14`). Selecting a block rings every counterpart its
+      footnote links point to (dashed outline) and replays a one-shot flash, so a
+      marker and its note are visibly paired without reading ids. Honours
+      `prefers-reduced-motion`; scrolling is counterpart-only. Five tests in
+      `test_editor_static.py`.
+
 - [ ] **B18. Manually link an orphaned `references` block to its marker.**
       Footnote linking (Phase 3 entry below) already reconciles most markers
       automatically, but the fixture leaves **4 markers with no note and 7 notes
@@ -402,17 +480,32 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       persist in `annotations.json` instead (e.g. a `footnote_of` field naming
       the target block id + marker digit) and be overlaid on the computed links
       at read time, not baked into `blocks.json`. Same override-a-guess pattern
-      as B3's manual-vs-guessed provenance.
+      as B3's manual-vs-guessed provenance, which now exists to build on.
+
+      **Status: design only, no code** (verified 2026-09-02). `321e48d` added
+      this entry and nothing else — there is no `footnote_of` field, no route,
+      and the editor's footnotes field is explicitly read-only/derived.
 
 - [ ] **B8. Index of all manual edits, reachable from anywhere.** A summary view
       listing every human-edited block with a jump link to its page/block.
-      Depends on B3 to distinguish manual edits from pre-filled guesses —
-      otherwise the index is just "every block". Should be a persistent
-      affordance in the toolbar, not a separate page.
+      Should be a persistent affordance in the toolbar, not a separate page.
+
+      **Unblocked 2026-09-01: B3 shipped**, so manual edits are now
+      distinguishable from pre-filled guesses (otherwise the index would just be
+      "every block"). This is now cheap — `GET /api/books/{slug}/annotations`
+      already returns the stored records, and the frontend's `annotated()`
+      already defines "human-edited". Filter that payload; no new endpoint.
+
+      Note the toolbar already has a *different* affordance that should not be
+      confused with this one: the needs-attention counter with `n`/`N` jump,
+      which is a cursor over **machine-flagged** work (low confidence, footnote
+      breaks, unvetted guesses), not a listing of human edits.
 
 ### Accuracy
 
-- [ ] **B16. VLM second pass on low-confidence blocks.** Mistral scores 77.6
+- [ ] **B21. VLM second pass on low-confidence blocks.** (Renumbered 2026-09-02
+      — was a second "B16", colliding with the `test:` flag item above.)
+      Mistral scores 77.6
       chrF++ on real printed Sanskrit scans; Claude Opus 4.7 hits 82.2 and
       Gemini 2.5 Flash 86.3. For blocks below the 0.85 threshold, crop to
       Mistral's bounding box and have a VLM re-read *that crop only* — geometry
@@ -455,6 +548,11 @@ Phase 2 design; the short version:
       survive), with content concatenated and the bounding box unioned at read
       time. Merges that span members carrying footnote links have to carry those
       links through.
+
+      **Status: design only, no code** (verified 2026-09-02). Added by `321e48d`
+      alongside B18. Every `merge` in `ocrapp/` today is dict-merging of
+      annotation records, not block merging; selection is a single scalar id, so
+      multi-select is the first thing to build.
 - [ ] **Verse ↔ translation linking** (`translated_from`) — page 7 is a
       facing-translation edition, so the pairing is recoverable but unrecorded.
 - [ ] **`canonical_id` assignment** — the corpus join key; needs a UI, since it
@@ -498,5 +596,12 @@ Phase 2 design; the short version:
       page-count-sensitive decisions stay unresolved until a real volume exists.
       The site currently emits one scrolling page per book with `#p<n>` anchors;
       per-page HTML may be the better shape for hundreds of pages.
-- [ ] **Multi-book index/navigation** in the editor — currently the frontend just
-      loads the first book in the manifest.
+- [x] **Multi-book navigation in the editor** ✅ Done 2026-09-01 (`6414f26`).
+      `GET /api/books` returns every book with a `problem` field; the editor has a
+      book `<select>` that lists them all, greys out broken ones as `disabled`
+      *with the reason*, honours `?book=<slug>`, and falls back to the first
+      usable book. The reading side gets an index at `GET /preview/`.
+
+      Not done: a landing **index page** for the editor. The picker covers
+      switching books, which was the actual friction; revisit if the manifest
+      grows past what a dropdown handles.
