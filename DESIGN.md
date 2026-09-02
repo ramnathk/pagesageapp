@@ -17,11 +17,24 @@ colors:
   chrome-violet: "#5b21b6"
   chrome-violet-bright: "#7c3aed"
   chrome-violet-wash: "#ede9fe"
+  chrome-violet-deep: "#6d28d9"      # .ttl, a shade under chrome-violet
+  chrome-violet-edge: "#ddd6fe"      # border on an active violet chip
+  chrome-violet-tint: "#7c3aed0f"    # 6% wash: selected-block background
+  chrome-violet-flash: "#7c3aed45"   # 27%: the one-shot select flash, fades to tint
   human-green: "#16a34a"
+  human-green-deep: "#15803d"        # hover on an active verify stamp
+  human-green-tint: "#16a34a14"      # 8% wash behind a stamp hover
+  human-green-soft: "#4a9a68"        # a cleared attention counter
   inferred-teal: "#0f766e"
   inferred-teal-soft: "#99c6c1"
+  inferred-teal-deep: "#115e59"      # hover on a provenance button
   lowconf-red: "#dc2626"
   lowconf-amber: "#b45309"
+  lowconf-amber-ink: "#a8763a"       # the attention counter's own label
+  lowconf-amber-edge: "#eaba6d"      # its hover border
+  lowconf-amber-wash: "#fdf3e2"      # its hover fill
+  link-blue: "#1d4ed8"               # footnote links -- the one blue in the editor
+  refs-cyan-ink: "#0e7490"           # `references` body text, darker than type-references
   # ── Editor: block-type coding ──
   type-title: "#7c3aed"
   type-text: "#2563eb"
@@ -30,11 +43,32 @@ colors:
   type-image: "#db2777"
   type-header: "#9aa0a6"
   # ── Editor: chrome neutrals ──
+  # Two ramps on purpose. The cool greys are UI furniture (borders, disabled
+  # text); the warm ones share the reading surface's hue so panels sitting on
+  # bench-surface do not read as a different material.
   bench-surface: "#f4f2ee"
   bench-panel: "#ffffff"
   bench-ink: "#111111"
   bench-rule: "#cccccc"
   bench-quiet: "#999999"
+  bench-ink-soft: "#444444"          # secondary control text
+  bench-ink-muted: "#666666"          # tertiary: threshold labels, gear
+  bench-grey: "#888888"               # page-nav "of N", footnote body
+  bench-grey-cool: "#a1a1aa"          # zinc: an annotated row's icon
+  bench-grey-slate: "#6b7280"         # the footnote map's caption
+  bench-rule-soft: "#dddddd"          # the header's bottom rule
+  bench-rule-faint: "#eeeeee"         # rules inside a popover
+  bench-rule-cool: "#d1d5db"          # dashed rule above the footnote map
+  # Warm ramp -- these carry bench-surface's hue, not neutral grey.
+  bench-warm-ink: "#6b6660"           # the current book's name
+  bench-warm-quiet: "#b0aca6"         # uppercase group labels
+  bench-warm-faint: "#c4c1bb"         # an icon that only appears on hover
+  bench-warm-dim: "#b8b5af"           # a zeroed counter
+  bench-warm-rule: "#d8d5cf"          # table cell borders
+  bench-warm-line: "#e5e3df"          # the 8px band between pages
+  bench-warm-hair: "#f2f0ec"          # hairline between rail rows
+  bench-warm-hover: "#f1f0ed"         # page-nav button hover
+  bench-warm-sunk: "#f6f5f3"          # a recessed well
 typography:
   display:
     fontFamily: "'Noto Serif Devanagari', Georgia, 'Times New Roman', serif"

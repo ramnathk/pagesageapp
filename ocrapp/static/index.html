@@ -74,6 +74,10 @@
   </div>
   <!-- A worklist, not a thumbnail strip: page number + status counters, all
        derived client-side from data main() already loaded. -->
+  <!-- Outside nav#rail on purpose: it collapses to 0 and this is the only way
+       back, so it must not be inside the thing it hides. -->
+  <button id="railTog" class="railtog" type="button" aria-controls="rail"
+          aria-expanded="true" title="hide the page rail">«</button>
   <nav id="rail" class="rail" aria-label="pages">
     <div class="rfl">
       <button class="rf on" data-f="all" title="every page">all</button>

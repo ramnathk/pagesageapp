@@ -143,8 +143,17 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
   align-items: start; }
 @media (max-width: 900px) { .cols { grid-template-columns: 1fr; }
   .grip { display: none; }
-  /* The rail is an affordance, not content: drop it before the text column. */
-  .rail { display: none; } #app { padding-left: 0; } }
+  /* The rail is an affordance, not content: drop it before the text column.
+     The toggle goes with it -- a button that reopens an unreachable pane would
+     otherwise float over the content.
+     padding-left is zeroed here *and* re-declared, because the later #app rule
+     has equal specificity and would otherwise win. It cannot be fixed by
+     zeroing --railw in this block either: wirePanes() writes --railw as an
+     inline style on :root, which beats any stylesheet rule. Hence !important --
+     the one place in this file that needs it, to outrank an inline custom
+     property that has no media-query awareness of its own. */
+  .rail { display: none; } .railtog { display: none; }
+  #app { padding-left: 0 !important; } }
 /* Drag handles: the column grip stretches down its own grid cell, the editor
    grip is fixed to the rail's left edge. */
 .grip { cursor: col-resize; background: #0000; position: relative; }
@@ -157,6 +166,14 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
    room for the grip to be grabbed and dragged back open. */
 .edgrip { position: fixed; top: 46px; bottom: 0; width: 8px; z-index: 21;
   right: max(var(--edw), 8px); }
+/* Rail grip tracks the rail's right edge. Unlike --edw there is no floor here:
+   --railw clamps at 120px while dragging and only the toggle reaches 0, so the
+   grip is never left somewhere it cannot be grabbed. Hidden when collapsed --
+   with the rail at 0 the grip would sit against the viewport edge, competing
+   with the toggle for the same pixels. */
+.railgrip { position: fixed; top: 46px; bottom: 0; width: 8px; z-index: 21;
+  left: var(--railw); }
+body.railhid .railgrip { display: none; }
 .scan { position: sticky; top: 56px; }
 .imgwrap { position: relative; line-height: 0; border: 1px solid #ccc;
   background: #fff; }
@@ -343,6 +360,21 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
   z-index: 19; background: #fff; border-right: 1px solid #ccc;
   overflow-y: auto; font: 11px system-ui;
   box-shadow: 4px 0 14px #0000000a; }
+/* Collapsed rail is a true 0: width and #app's padding-left both come from
+   --railw, so zeroing the one variable moves both. overflow:hidden stops the
+   rows painting outside the zeroed box. */
+body.railhid .rail { width: 0; overflow: hidden; border-right: 0; }
+/* One button, two homes. Shown, it sits at the rail's top-right corner; hidden,
+   it detaches to the viewport edge -- it is the only way back, so it must not
+   collapse with the pane it controls. */
+.railtog { position: fixed; top: 52px; left: calc(var(--railw) - 18px);
+  z-index: 22; width: 16px; height: 22px; padding: 0;
+  border: 1px solid #0002; border-radius: 3px; background: #fff; color: #666;
+  font: 600 10px system-ui; cursor: pointer; }
+.railtog:hover { background: #ede9fe; color: #5b21b6; border-color: #ddd6fe; }
+body.railhid .railtog { left: 0; border-left: 0; border-radius: 0 3px 3px 0; }
+/* Colours above are the .rf filter chip's, so the toggle matches the rail it
+   controls; all of them are declared in DESIGN.md. */
 /* Filter chips stay put while the rows scroll under them. */
 .rfl { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap;
   gap: 2px; padding: 5px; background: #fffffff2; backdrop-filter: blur(6px);

@@ -667,6 +667,27 @@ function setEd(px) {
   localStorage.edw = px;
 }
 
+// Floors at 120px rather than 0: below that the page tiles and filter chips
+// stop being legible, and collapsing is the toggle's job, not the drag's. So a
+// drag can never strand the grip somewhere it cannot be grabbed back from.
+function setRail(px) {
+  px = Math.min(innerWidth * 0.4, Math.max(120, Math.round(px)));
+  R.setProperty("--railw", px + "px");
+  localStorage.railw = px;
+}
+
+// Collapsing writes the flag but leaves localStorage.railw alone, so showing
+// again returns the width you dragged to rather than resetting to the default.
+function setRailHidden(hide) {
+  document.body.classList.toggle("railhid", hide);
+  R.setProperty("--railw", hide ? "0px" : (localStorage.railw || 164) + "px");
+  const b = document.getElementById("railTog");
+  b.textContent = hide ? "»" : "«";
+  b.setAttribute("aria-expanded", String(!hide));
+  b.title = hide ? "show the page rail" : "hide the page rail";
+  if (hide) localStorage.railhid = "1"; else delete localStorage.railhid;
+}
+
 // Pointer events, not mouse: one code path covers trackpad and touch, and
 // setPointerCapture keeps the drag alive over the iframe-free overlay boxes.
 function drag(el, onMove) {
@@ -688,6 +709,19 @@ function drag(el, onMove) {
 function wirePanes() {
   if (localStorage.scanw) setScan(+localStorage.scanw);
   if (localStorage.edw) setEd(+localStorage.edw);
+
+  // Width before hidden-state: setRailHidden(false) reads localStorage.railw to
+  // decide what to reopen to, so restoring the flag first would reopen at the
+  // default and quietly drop the remembered drag.
+  if (localStorage.railw) setRail(+localStorage.railw);
+  const rg = document.createElement("div");
+  rg.className = "grip railgrip";
+  rg.title = "drag to resize the page rail";
+  document.body.appendChild(rg);
+  drag(rg, ev => setRail(ev.clientX));
+  const rt = document.getElementById("railTog");
+  rt.onclick = () => setRailHidden(!document.body.classList.contains("railhid"));
+  setRailHidden(localStorage.railhid === "1");
 
   // Every page renders its own grip; each one resizes the shared column split,
   // measured against its own .cols row so the maths is local to the drag.

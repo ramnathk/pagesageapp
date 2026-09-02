@@ -22,6 +22,7 @@ no roadmap. §10 of the overall design doc points here.)
 - Annotation provenance: [`superpowers/specs/2026-08-31-annotation-provenance-design.md`](superpowers/specs/2026-08-31-annotation-provenance-design.md) — the B3 model
 - Persisted prefills: [`superpowers/specs/2026-09-01-persisted-prefills-design.md`](superpowers/specs/2026-09-01-persisted-prefills-design.md) · [plan](superpowers/plans/2026-09-01-persisted-prefills.md)
 - Icon and colour system: [`superpowers/specs/2026-09-01-icon-and-colour-system-design.md`](superpowers/specs/2026-09-01-icon-and-colour-system-design.md) — Lucide set, provenance iconography
+- Rail resize + collapse: [`superpowers/specs/2026-09-02-rail-resize-and-collapse-design.md`](superpowers/specs/2026-09-02-rail-resize-and-collapse-design.md)
 - Hosting (proposed, not built): [`superpowers/specs/2026-09-01-cloudflare-hosting-design.md`](superpowers/specs/2026-09-01-cloudflare-hosting-design.md)
 - OCR run settings: [`ocr-run-settings.md`](ocr-run-settings.md)
 - Where books live: [`book-storage.md`](book-storage.md) — one `books/` dir, one manifest, `test:` flag
@@ -52,6 +53,7 @@ work.
 - 2026-09-01 — **B3** (per-field provenance, all three layers), B15 (single
   `books/` layout), B16 (`test:` flag), B20 (scan filename padding), B19
   (footnote counterpart highlight), multi-book picker
+- 2026-09-02 — B22 (rail drag-resize + collapse)
 
 Driven by real annotation sessions rather than the original ordering.
 
@@ -442,6 +444,39 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       running underneath the drag handle. Same reason `select()` reopens a
       collapsed rail at 320px: clicking a block while the rail is collapsed
       otherwise selected it into a zero-width editor with no way back.
+- [x] **B22. Page rail: drag-to-resize and collapse.** ✅ **Done 2026-09-02.**
+      Design:
+      [`rail-resize-and-collapse`](superpowers/specs/2026-09-02-rail-resize-and-collapse-design.md).
+      The rail was the last fixed-width pane; it now gets the same two
+      affordances as the others, reusing `drag()`, `.grip`, and the existing
+      `--railw` variable rather than adding a third pattern.
+
+      **`setRail()` floors at 120px, not 0** — below that the page tiles and the
+      five filter chips stop being legible, and the floor means a drag can never
+      strand the grip somewhere it cannot be grabbed back from. Drag and collapse
+      stay separate mechanisms: a drag never hides the rail.
+
+      **The toggle lives outside `nav#rail`.** It collapses the rail to a true
+      0px and is the only way back, so inside the rail it would collapse with it
+      and strand the user. Shown, it sits at the rail's top-right as `«`; hidden,
+      it detaches to a floating `»` at the viewport edge. Collapsing writes the
+      flag but leaves `localStorage.railw` alone, so reopening returns the
+      dragged width instead of resetting to 164px.
+
+      Verified in headless Chrome at 1400px and 800px: drag moves rail and
+      content together, floor clamps at 120px, collapse zeroes both consumers,
+      state survives reload, `aria-expanded` tracks. Six static guards added
+      (192 → 198 tests), each mutation-tested.
+
+      ⚠️ **Fixed a pre-existing bug while here:** at ≤900px the rail hides but
+      `#app` kept a 164px gutter — dead space where the rail had been. Two
+      failed fixes found the cause: the `@media` rule was losing to the later
+      `#app` rule, *and* zeroing `--railw` in CSS does not work either because
+      `wirePanes()` writes it as an **inline style on `:root`**, which outranks
+      any stylesheet rule. Hence `padding-left: 0 !important` — the only
+      `!important` in the file, commented in place. Anything else that needs to
+      override a pane variable responsively will hit the same wall.
+
 - [x] **B17. "Book view" link from the editor to the reflowed reading view.**
       ✅ Done 2026-08-19. `GET /preview/{slug}/` renders the reading view on
       demand; a header link opens it in a new tab. Renders per request, so it

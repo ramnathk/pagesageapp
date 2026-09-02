@@ -475,3 +475,87 @@ def test_flash_respects_reduced_motion(repo_root):
     i = css.index("prefers-reduced-motion")
     assert ".flash { animation: none" in css[i:i + 200], (
         "the link flash must be disabled under prefers-reduced-motion")
+
+
+def _css(repo_root) -> str:
+    return (repo_root / "ocrapp" / "static" / "app.css").read_text(
+        encoding="utf-8")
+
+
+def test_rail_toggle_is_a_real_button_outside_the_rail(repo_root):
+    """The toggle collapses the rail to 0 and is the only way back, so it must
+    not live inside nav#rail -- it would collapse with it and strand the user.
+    """
+    html = _html(repo_root)
+    i, j = html.index('id="railTog"'), html.index('<nav id="rail"')
+    assert i < j, "the toggle must be declared outside (before) nav#rail"
+    assert "<button" in html[html.rindex("<", 0, i):i + 20], (
+        "the toggle must be a <button>, so it is keyboard-focusable")
+    assert 'aria-expanded' in html[i:i + 220], (
+        "a disclosure control needs aria-expanded for screen readers")
+
+
+def test_rail_width_drives_both_its_consumers(repo_root):
+    """--railw sets the rail's width *and* #app's left padding. Zeroing only one
+    is the --edw bug B7 documents: the column stays reserved and the content
+    runs underneath a pane that looks gone.
+    """
+    css = _css(repo_root)
+    assert "--railw:" in css, "--railw must be declared on :root"
+    # Skip the @media block: it overrides both rules with display:none /
+    # padding-left:0, and matching there would test the override, not the rule.
+    body = css[css.index("/* ── page rail"):]
+    rail = body[body.index(".rail {"):][:220]
+    assert "width: var(--railw)" in rail, ".rail width must come from --railw"
+    app = css[css.rindex("#app {"):][:160]
+    assert "padding-left: var(--railw)" in app, (
+        "#app padding-left must come from --railw, or a collapsed rail leaves "
+        "a dead strip the content runs underneath")
+
+
+def test_collapsing_the_rail_does_not_reset_a_dragged_width(repo_root):
+    """Hiding writes the flag but must leave localStorage.railw alone, so
+    showing again returns the width you dragged to, not the 164px default.
+    """
+    fn = _block_at(_js(repo_root), "function setRailHidden(")
+    assert "localStorage.railw" in fn and "localStorage.railw =" not in fn, (
+        "setRailHidden must read the remembered width, never overwrite it")
+
+
+def test_rail_drag_cannot_collapse_the_rail(repo_root):
+    """Drag and collapse stay separate: a 120px floor means the grip can never
+    be dragged somewhere it cannot be grabbed back from.
+    """
+    fn = _block_at(_js(repo_root), "function setRail(")
+    assert "Math.max(120" in fn, "setRail must floor the rail at 120px"
+
+
+def test_rail_width_is_restored_before_the_hidden_flag(repo_root):
+    """setRailHidden(false) reads localStorage.railw to decide what to reopen
+    to, so restoring the flag first reopens at the default and drops the drag.
+    """
+    fn = _block_at(_js(repo_root), "function wirePanes(")
+    # rindex for the call: setRailHidden also appears in the onclick handler
+    # above it, which is a binding, not the restore.
+    assert fn.index("setRail(+localStorage.railw)") < fn.rindex("setRailHidden("), (
+        "wirePanes must apply the remembered width before the hidden flag")
+
+
+def test_narrow_screens_hide_the_rail_toggle(repo_root):
+    """Below 900px the rail is display:none, so a floating button that reopens
+    an unreachable pane would just cover the text.
+    """
+    css = _css(repo_root)
+    # Slice to the media query's own closing brace rather than a fixed window,
+    # which silently truncates as the block grows.
+    start = css.index("@media (max-width: 900px)")
+    block = css[start:css.index("\n/*", start)]
+    assert ".railtog { display: none" in block, (
+        "the rail toggle must be hidden alongside the rail under 900px")
+    # !important is load-bearing: wirePanes() writes --railw inline on :root,
+    # which outranks any stylesheet rule, so neither re-declaring padding-left
+    # nor zeroing --railw in this block is enough on its own. Without it a
+    # 164px gutter survives where the hidden rail used to be.
+    assert "padding-left: 0 !important" in block, (
+        "the narrow layout must force #app's padding to 0; an inline --railw "
+        "from wirePanes() beats a plain rule here")
