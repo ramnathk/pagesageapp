@@ -114,6 +114,25 @@ def test_prefill_keeps_false_skip_and_drops_empty_fields(repo_root):
         assert empty not in body["prefill"], f"{empty} is always empty; omit it"
 
 
+def test_parsed_content_uses_bracket_notation(book_dir):
+    from ocrapp.blocks import build_registry
+    reg = build_registry(book_dir, "kalikapurana")
+    blocks = [b for p in reg["pages"].values() for b in p["blocks"]]
+    marked = [b for b in blocks if "[^" in b["parsed_content"]]
+    assert marked, "the fixture has markers; some block must carry one"
+    for b in marked:
+        assert "³" not in b["parsed_content"] or "[^3]" in b["parsed_content"]
+
+
+def test_parsed_content_equals_ocr_content_when_unmarked(book_dir):
+    from ocrapp.blocks import build_registry
+    reg = build_registry(book_dir, "kalikapurana")
+    for p in reg["pages"].values():
+        for b in p["blocks"]:
+            if "[^" not in b["parsed_content"]:
+                assert b["parsed_content"] == b["ocr_content"]
+
+
 def test_prefill_matches_defaults_for(repo_root):
     from ocrapp.annotations import defaults_for
     ocr = repo_root / "books/kalikapurana"

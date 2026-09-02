@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 from .annotations import defaults_for
-from .footnotes import link_page
+from .footnotes import link_page, to_bracket_notation
 from .layout import reading_order
 from .script_detect import detect_script
 
@@ -50,6 +50,11 @@ def build_page_records(book: str, page_num: int, meta) -> list[dict]:
             "box": [b["topLeftX"], b["topLeftY"],
                     b["bottomRightX"], b["bottomRightY"]],
             "ocr_content": b["content"],
+            # The machine-normalized baseline a human edit forks from: same
+            # text, markers in a notation a keyboard can produce. Derived, so
+            # it is rebuilt at every ingest -- but committed, so a rebuild that
+            # changes it is a reviewable diff rather than a silent mutation.
+            "parsed_content": to_bracket_notation(b["content"]),
             "content_hash": _content_hash(b["content"]),
             "reading_order": order_pos[i],
             "script": detect_script(b["content"]),
