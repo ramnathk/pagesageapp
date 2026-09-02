@@ -307,3 +307,20 @@ def test_accepting_a_prefill_leaves_the_file_untouched(tmp_path, monkeypatch):
     # Diverging from it is a real edit and is kept.
     assert client.put(f"/api/books/tmpbook/blocks/{bid}",
                       json={"skip": False}).json() == {"skip": False}
+
+
+def test_get_page_applies_manual_links(book_dir, tmp_path):
+    """A hand-made link must reach the editor the same way a computed one does."""
+    from ocrapp import annotations as ann
+    body, note = "kalikapurana-p6-002", "kalikapurana-p1-011"
+    # Write to the real fixture dir, then restore -- the module-level `client`
+    # reads books.yaml, and annotations.json is the committed artifact.
+    before = ann.load(book_dir)
+    try:
+        ann.save(book_dir, {body: {"footnote_links": [{"target": note, "n": 5}]}})
+        r = client.get("/api/books/kalikapurana/pages/6")
+    finally:
+        ann.save(book_dir, before)
+    assert r.status_code == 200
+    blk = next(b for b in r.json()["blocks"] if b["id"] == body)
+    assert any(x.get("target") == note for x in blk["footnote_refs"])

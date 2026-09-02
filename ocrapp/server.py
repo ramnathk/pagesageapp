@@ -12,6 +12,7 @@ from .build_site import reflow, render_book, render_index
 from .config import load_books, save_thresholds
 from .blocks import build_registry, write_registry
 from .ingest import render_scans, scan_path
+from .manual_links import apply_links
 
 DATA_ROOT = Path(os.environ.get("PAGESAGE_DATA_ROOT", "."))
 MANIFEST = Path(os.environ.get("PAGESAGE_BOOKS", "ocrapp/books.yaml"))
@@ -62,10 +63,11 @@ def get_page(slug: str, n: int):
     # Merge the annotation layer in here so the editor renders current state
     # from one request instead of a second round-trip per page.
     stored = ann.load(b.ocr_dir)
+    linked = apply_links(page["blocks"], stored)
     blocks = [
         {**blk, "annotation": {**ann.prefill_of(blk),
                                **stored.get(blk["id"], {})}}
-        for blk in page["blocks"]
+        for blk in linked
     ]
     return {
         "book": slug,
@@ -169,6 +171,8 @@ def preview_book(slug: str):
         raise HTTPException(status_code=409, detail="import the book first")
     registry = json.loads(reg_path.read_text(encoding="utf-8"))
     stored = ann.load(b.ocr_dir)
+    for page in registry["pages"].values():
+        page["blocks"] = apply_links(page["blocks"], stored)
     merged = {}
     for page in registry["pages"].values():
         for blk in page["blocks"]:
