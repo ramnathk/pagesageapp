@@ -274,6 +274,27 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
 /* Selection ring, distinct from hover highlight. */
 .blk.sel { outline: 2px solid #111; outline-offset: 1px; background: #11111108; }
 .bx.sel { box-shadow: 0 0 0 2px #111; }
+/* Footnote counterparts of the selection: dashed, so the link reads as
+   subordinate to the solid ring on the block actually selected -- but in the
+   violet already used for navigation state (.rr.cur), not a faded black. A
+   40%-opacity near-black dash was invisible against the page at a glance. */
+.blk.lnk { outline: 2px dashed #7c3aed; outline-offset: 1px;
+  background: #7c3aed0f; }
+.bx.lnk { box-shadow: 0 0 0 2px #7c3aed; }
+/* A one-shot background flash on the counterparts, so the eye is pulled to
+   them even when the scroll lands them mid-pane among identical-looking
+   blocks. Applied via a class the JS removes and re-adds, since an animation
+   only replays when it is taken off the element and put back.
+   `background` (not background-color): .blk.hl/.sel set the shorthand, and a
+   half-set shorthand elsewhere would reset what this animates. */
+@keyframes lnkflash {
+  from { background: #7c3aed45; }
+  to   { background: #7c3aed0f; }
+}
+.blk.lnk.flash { animation: lnkflash 1.1s ease-out; }
+@media (prefers-reduced-motion: reduce) {
+  .blk.lnk.flash { animation: none; }
+}
 /* Annotated blocks are marked so corrected text is distinguishable from raw
    OCR at a glance; skipped ones fade out. */
 .blk.ann::after { content: ''; position: absolute; top: 4px; right: 4px;

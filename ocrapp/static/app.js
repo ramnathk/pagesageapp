@@ -365,10 +365,32 @@ function paintBlock(id) {
   });
 }
 
+// Both sides of a footnote link already render their counterparts as .fnl
+// chips (body block -> notes, note -> citing blocks), so the rendered text
+// pane is the link index; no second lookup table to keep in sync.
+function linkedIds(id) {
+  const blk = document.querySelector(`.blk[data-id="${CSS.escape(id)}"]`);
+  return blk ? [...blk.querySelectorAll(".fnl")].map(a => a.dataset.fn) : [];
+}
+
 function select(id) {
   SEL = id;
   q(".sel").forEach(e => e.classList.remove("sel"));
+  q(".lnk").forEach(e => e.classList.remove("lnk", "flash"));
   q(`[data-id="${CSS.escape(id)}"]`).forEach(e => e.classList.add("sel"));
+  const links = linkedIds(id);
+  for (const t of links) {
+    q(`[data-id="${CSS.escape(t)}"]`).forEach(e => {
+      e.classList.add("lnk");
+      // Replay the flash on every selection: an animation restarts only if the
+      // class is removed, the style recomputed, and the class re-added. Reading
+      // offsetWidth is what forces that recompute -- without it the browser
+      // coalesces both class changes into one frame and nothing animates.
+      e.classList.remove("flash");
+      void e.offsetWidth;
+      e.classList.add("flash");
+    });
+  }
   const a = view(id);   // prefills fill the form; ANN alone decides the badge
   document.body.classList.add("editing");
   document.getElementById("editor").hidden = false;
@@ -393,8 +415,12 @@ function select(id) {
 function closeEditor() {
   SEL = null;
   q(".sel").forEach(e => e.classList.remove("sel"));
+  q(".lnk").forEach(e => e.classList.remove("lnk", "flash"));
   document.body.classList.remove("editing");
   document.getElementById("editor").hidden = true;
+  // Hiding the panel is not enough: --edw still reserves its column and the
+  // grip, leaving a dead strip. Zero it so scan/text take the full width back.
+  setEd(0);
 }
 
 function ocrTextOf(id) {

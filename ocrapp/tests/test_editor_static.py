@@ -421,3 +421,57 @@ def test_marker_clears_once_the_asserted_guess_is_vetted(repo_root):
       console.log(unvettedCount('h'));
     """)
     assert out.split() == ["1", "0"]
+
+
+def test_linked_ids_reads_footnote_chips_off_the_selected_block(repo_root):
+    """Selecting a block must highlight its footnote counterparts. The link
+    index is the rendered .fnl chips, so this checks linkedIds() reads them
+    and ignores the unlinked .fnx spans (a marker with no note found)."""
+    import subprocess
+    src = _js(repo_root)
+    prog = """
+      const CSS = { escape: s => s };
+      const chips = { 'p1-003': [{ dataset: { fn: 'p1-018' } },
+                                 { dataset: { fn: 'p1-019' } }],
+                      'p1-018': [{ dataset: { fn: 'p1-003' } }],
+                      'p1-042': [] };
+      const document = { querySelector: s => {
+        const id = s.match(/"(.*)"/)[1];
+        return chips[id] ? { querySelectorAll: sel => {
+          if (sel !== '.fnl') throw new Error('linkedIds must read .fnl chips, got ' + sel);
+          return chips[id]; } } : null; } };
+    """ + _block_at(src, "function linkedIds") + """
+      console.log(linkedIds('p1-003').join(','));
+      console.log(linkedIds('p1-018').join(','));
+      console.log(linkedIds('p1-042').length, linkedIds('nosuch').length);
+    """
+    r = subprocess.run(["node", "-e", prog], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    assert r.stdout.split() == ["p1-018,p1-019", "p1-003", "0", "0"]
+
+
+def test_link_highlight_is_cleared_on_every_select_and_close(repo_root):
+    """A stale .lnk ring left over from the previous selection points at the
+    wrong footnote, which is worse than no highlight at all."""
+    src = _js(repo_root)
+    for fn in ("function select(", "function closeEditor("):
+        assert '.lnk").forEach(e => e.classList.remove("lnk", "flash")' in _block_at(src, fn), (
+            f"{fn} must clear the previous link highlight *and* its flash class; "
+            "a leftover .flash blocks the animation from replaying")
+
+
+def test_flash_is_retriggered_by_a_forced_reflow(repo_root):
+    """A CSS animation replays only if the class comes off, the style is
+    recomputed, and it goes back on. Without the offsetWidth read the browser
+    coalesces both class changes into one frame and nothing animates."""
+    sel = _block_at(_js(repo_root), "function select(")
+    i, j = sel.index('remove("flash")'), sel.index('add("flash")')
+    assert "offsetWidth" in sel[i:j], (
+        "select() must force a reflow between removing and re-adding .flash")
+
+
+def test_flash_respects_reduced_motion(repo_root):
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    i = css.index("prefers-reduced-motion")
+    assert ".flash { animation: none" in css[i:i + 200], (
+        "the link flash must be disabled under prefers-reduced-motion")
