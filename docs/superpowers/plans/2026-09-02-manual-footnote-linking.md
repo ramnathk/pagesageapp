@@ -534,6 +534,39 @@ def test_manual_links_extend_rather_than_replace_computed_ones():
     assert out[0]["footnote_refs"][0]["n"] == 1
 
 
+def test_a_moved_target_is_flagged_stale_not_dropped():
+    """A re-OCR can shift source_index, so an id can come to name a new block.
+
+    The link is the human's judgment; the app detects that it no longer lands
+    where it was made, and says so. Dropping it on a heuristic would discard
+    work nobody can reconstruct.
+    """
+    blocks = _blocks()
+    blocks[1]["content_hash"] = "sha1:ffffffffffff"
+    stored = {"b-p1-003": {"footnote_links": [
+        {"target": "b-p1-019", "n": 3, "target_hash": "sha1:000000000000"}]}}
+    out = apply_links(blocks, stored)
+    ref = out[0]["footnote_refs"][0]
+    assert ref["target"] == "b-p1-019", "still linked"
+    assert ref["stale"] is True
+
+
+def test_a_matching_hash_is_not_stale():
+    blocks = _blocks()
+    blocks[1]["content_hash"] = "sha1:abc123abc123"
+    stored = {"b-p1-003": {"footnote_links": [
+        {"target": "b-p1-019", "n": 3, "target_hash": "sha1:abc123abc123"}]}}
+    out = apply_links(blocks, stored)
+    assert "stale" not in out[0]["footnote_refs"][0]
+
+
+def test_a_link_without_a_hash_is_never_stale():
+    """Links written before target_hash existed must not all light up."""
+    stored = {"b-p1-003": {"footnote_links": [{"target": "b-p1-019", "n": 3}]}}
+    out = apply_links(_blocks(), stored)
+    assert "stale" not in out[0]["footnote_refs"][0]
+
+
 def test_a_target_on_another_page_is_left_for_the_caller():
     """Cross-page is the normal case, so a missing target is not an error.
 
@@ -590,9 +623,15 @@ def apply_links(blocks: list[dict], stored: dict) -> list[dict]:
                 continue
             # `manual: True` so the UI can distinguish a hand-made pairing from
             # a geometric one; downstream logic treats them identically.
-            src.setdefault("footnote_refs", []).append(
-                {"n": n, "target": target, "manual": True})
+            entry = {"n": n, "target": target, "manual": True}
             note = by_id.get(target)
+            # A hash mismatch means the id now names a different block than the
+            # one that was linked -- a re-OCR shifted source_index. Flag it for
+            # a human; never drop the link, which is a judgment we cannot redo.
+            want = link.get("target_hash")
+            if want and note is not None and note.get("content_hash") != want:
+                entry["stale"] = True
+            src.setdefault("footnote_refs", []).append(entry)
             if note is not None:
                 note.setdefault("footnote_markers", []).append(block_id)
     return out
@@ -901,6 +940,7 @@ function addLinkRow(link) {
   inp.className = "edlink-id";
   inp.placeholder = "paste footnote block id";
   inp.value = link ? link.target : "";
+  if (link && link.target_hash) row.dataset.hash = link.target_hash;
   const num = document.createElement("span");
   num.className = "edlink-n";
   num.textContent = link ? "[^" + link.n + "]" : "";
@@ -928,6 +968,9 @@ function resolveLink(row) {
   if (b.type !== "references" || b.footnote_n == null)
     return toast("that block is not a numbered footnote");
   num.textContent = "[^" + b.footnote_n + "]";
+  // Pin the target's content hash so a later re-OCR that moves block ids is
+  // detectable rather than silent (spec 3.2).
+  row.dataset.hash = b.content_hash || "";
   // Provisional position: the app knows the number, not the place. Appending
   // at the end and letting the human move it beats guessing a position.
   if (!F.text.value) F.text.value = SCORES[SEL].parsed_content;
@@ -945,10 +988,14 @@ function removeLink(row) {
 }
 
 function commitLinks() {
-  const links = [...document.querySelectorAll("#edLinks .edlink")].map(r => ({
-    target: r.querySelector(".edlink-id").value.trim(),
-    n: Number((r.querySelector(".edlink-n").textContent.match(/\d+/) || [0])[0]),
-  })).filter(l => l.target && l.n);
+  const links = [...document.querySelectorAll("#edLinks .edlink")].map(r => {
+    const l = {
+      target: r.querySelector(".edlink-id").value.trim(),
+      n: Number((r.querySelector(".edlink-n").textContent.match(/\d+/) || [0])[0]),
+    };
+    if (r.dataset.hash) l.target_hash = r.dataset.hash;
+    return l;
+  }).filter(l => l.target && l.n);
   saveField({
     footnote_links: links.length ? links : null,
     human_edited_content: F.text.value || null,
@@ -971,7 +1018,28 @@ and repaint the rows when a block is selected, inside `paintFnPanel(id)`:
   linksOf(id).forEach(addLinkRow);
 ```
 
-- [ ] **Step 5: Style the row**
+- [ ] **Step 5: Show a stale link**
+
+Detection is pointless if it is invisible. In `paintFnPanel()`, where the rows
+are repainted, mark any row whose served ref carries `stale`:
+
+```javascript
+  // A link the overlay flagged: the id now names a different block than the
+  // one that was linked. The human re-pairs it; the app does not guess.
+  const stale = new Set(((SCORES[id] || {}).footnote_refs || [])
+    .filter(r => r.stale).map(r => r.target));
+  linksOf(id).forEach(l => {
+    const row = addLinkRow(l);
+    if (stale.has(l.target)) {
+      row.classList.add("stale");
+      row.title = "this block changed since the link was made — re-check it";
+    }
+  });
+```
+
+replacing the plain `linksOf(id).forEach(addLinkRow)` from Step 4.
+
+- [ ] **Step 6: Style the row**
 
 In `ocrapp/static/app.css`:
 
@@ -980,14 +1048,18 @@ In `ocrapp/static/app.css`:
 .edlink-id { flex: 1; min-width: 0; font: inherit; }
 .edlink-n { color: var(--muted); font-variant-numeric: tabular-nums; }
 .edlink-del { flex: none; }
+/* A link whose target moved under it. #b45309 is the same amber the broken-
+   link channel already uses (.blk.w-fn, .fnwarn); this file spells that colour
+   literally rather than via a token. */
+.edlink.stale .edlink-id { border-color: #b45309; }
 ```
 
-- [ ] **Step 6: Run and watch pass**
+- [ ] **Step 7: Run and watch pass**
 
 Run: `python3 -m pytest ocrapp/tests/test_editor_static.py -v`
 Expected: PASS
 
-- [ ] **Step 7: Verify in a real browser**
+- [ ] **Step 8: Verify in a real browser**
 
 ```bash
 uvicorn ocrapp.server:app --reload --port 8000
@@ -999,7 +1071,7 @@ Open `http://localhost:8000/?book=kalikapurana`, go to page 6, select block
 to the text area, and the console is clean. Move the token, blur, reload the
 page, and confirm both the text and the row survive.
 
-- [ ] **Step 8: Commit**
+- [ ] **Step 9: Commit**
 
 ```bash
 git add ocrapp/static ocrapp/tests/test_editor_static.py
@@ -1091,8 +1163,9 @@ with a marker in `app.css` visually distinct from the amber/red work channel:
 
 ```css
 /* Human follow-up, deliberately not the machine's attention colours: a todo
-   you set is not a defect the OCR found. */
-.blk.flagged { box-shadow: inset 3px 0 0 var(--accent); }
+   you set is not a defect the OCR found. --c-human already means "a person
+   did this", which is exactly what this flag is. */
+.blk.flagged { box-shadow: inset 3px 0 0 var(--c-human); }
 ```
 
 - [ ] **Step 5: Set it by default when a link is made**

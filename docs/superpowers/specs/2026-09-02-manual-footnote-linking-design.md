@@ -99,8 +99,12 @@ editing — and lists the notes it cites:
 
 ```json
 "kalikapurana-p1-003": {
-  "text": "...dharma[^3] and...",
-  "footnote_links": [{ "target": "kalikapurana-p1-019", "n": 3 }]
+  "human_edited_content": "...dharma[^3] and...",
+  "footnote_links": [{
+    "target": "kalikapurana-p1-019",
+    "n": 3,
+    "target_hash": "sha1:9c1e5b0a2f77"
+  }]
 }
 ```
 
@@ -112,7 +116,43 @@ so the edge and the text it annotates are written together.
 Direction of storage is not a constraint on direction of use: the read-time
 overlay (§6) generates **both** sides, so a note still knows what cites it.
 
-That is the whole record: an edge, nothing more. Marker **position** is not
+### 3.1 `n` is read, never assigned
+
+`n` is the note's own printed number, copied from its `footnote_n`. The human
+supplies only the note's *identity*; the number is the machine's to know (§4).
+
+It is deliberately **not** drawn from a separate range reserved for manual
+links. A marker must render the same digit that is printed beside the note —
+`[^99]` in the body against `3.` under the rule would be wrong on the page.
+
+Nor is a reserved range needed to avoid collisions: **duplicate `n` within a
+page is already normal**. Numbering resets per column, so page 1 of the fixture
+holds two notes numbered 1, two numbered 2, and so on through 5. Notes have
+always been identified by **block id**, never by number, and two notes sharing a
+number in different columns are already distinguished today.
+
+### 3.2 `target_hash` detects a moved target
+
+Block ids are minted from `(book, page, source_index)`, so re-importing
+unchanged OCR input reproduces them exactly — verified: 261 ids, identical
+across two builds. Existing links keep resolving.
+
+A re-**OCR** is the case that can break them. If Mistral emits a different
+number or order of blocks, `source_index` shifts and an id can come to name a
+different block; a stored link would then point somewhere wrong, silently.
+
+So each link carries `target_hash`, a copy of the target's `content_hash` at
+the time it was made. On read, a mismatch means the block that id names is no
+longer the note that was linked. The link is **surfaced as stale, not dropped** —
+the human made a judgment and the app does not get to discard it on a heuristic;
+it flags it for review. A link written before this field existed has no hash and
+is never treated as stale.
+
+This complements rather than replaces committing `blocks.json` (§7): the commit
+makes such a renumbering visible in review, and the hash makes it detectable at
+runtime.
+
+The record is otherwise an edge and nothing more. In particular, position is not
 stored here — it is the position of the `[^3]` token inside the block's
 human-edited-content, which is where a position naturally lives and where
 ordinary text editing can move it.
@@ -271,6 +311,8 @@ reviewable diff.
   directions — the p6/p1 case from §4.1, which has no same-page pairing.
 - **Paste validation**: a non-`references` id, an id with no footnote number,
   and an unknown id are each rejected with a message and change nothing.
+- **Staleness**: a link whose `target_hash` no longer matches the target is
+  flagged, not dropped; a link with no hash at all is never called stale.
 - **Row removal**: `−` drops the row and its `[^N]`, and the block's remaining
   markers still render.
 - **Gitignore**: registries tracked, `site/` still ignored, `annotations.json`
@@ -282,6 +324,6 @@ reviewable diff.
   known limitation, noted in `footnotes.py`. Page 8 block 42 is the live case
   (`1. "सम्भवम् M. 2. एकवर्तितयः V.`), and it is one of the seven uncited notes,
   so linking it reaches only its first note.
-- **Automatic re-linking after an OCR re-run.** Links are keyed by block id; if
-  a re-ingest renumbers blocks, manual links need revisiting. Committing
-  `blocks.json` (§7) is what makes such a renumbering visible.
+- **Automatic re-linking after an OCR re-run.** A moved target is *detected*
+  (§3.2) and surfaced for review, but re-pairing it is left to the human —
+  guessing a new target is the failure mode spec §6a rejected.
