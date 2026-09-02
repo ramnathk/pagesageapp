@@ -5,7 +5,6 @@ from ocrapp.config import load_books, save_thresholds
 
 def test_load_books_resolves_paths(repo_root):
     books = load_books(repo_root / "ocrapp" / "books.yaml", repo_root)
-    assert len(books) == 1
     b = books[0]
     assert b.slug == "kalikapurana"
     assert b.ocr_dir == repo_root / "books" / "kalikapurana"
@@ -59,7 +58,7 @@ def test_fixture_book_is_flagged_as_a_test_sample(repo_root):
     # Guards the real manifest: if this flag goes missing, the suite would
     # silently start skipping (see the test_books fixture) rather than fail.
     books = load_books(repo_root / "ocrapp" / "books.yaml", repo_root)
-    assert [b.slug for b in books if b.test] == ["kalikapurana"]
+    assert "kalikapurana" in [b.slug for b in books if b.test]
 
 
 def test_paths_are_overridable(tmp_path):
@@ -112,6 +111,60 @@ def test_status_defaults_to_fixture(tmp_path):
     assert b.status == "fixture"
     assert b.title == "x"  # falls back to slug
     assert b.source_url is None
+
+
+# ── Book.problem ────────────────────────────────────────────────────────────
+# A manifest entry is a claim about the disk. When the claim is false the book
+# must say why, so the picker can show it greyed-out with a reason rather than
+# letting it vanish silently -- a typo'd slug is otherwise indistinguishable
+# from a book nobody has added yet.
+
+
+def _manifest(tmp_path, body: str = "books:\n  - slug: netra\n"):
+    m = tmp_path / "b.yaml"
+    m.write_text(body, encoding="utf-8")
+    return m
+
+
+def test_problem_reports_missing_ocr_dir(tmp_path):
+    b = load_books(_manifest(tmp_path), tmp_path)[0]
+    assert b.problem == "no books/netra/"
+
+
+def test_problem_reports_missing_pages_dir(tmp_path):
+    (tmp_path / "books" / "netra").mkdir(parents=True)
+    b = load_books(_manifest(tmp_path), tmp_path)[0]
+    assert b.problem == "no pages/"
+
+
+def test_problem_reports_pages_dir_without_metadata(tmp_path):
+    # A pages/ full of directories that carry no page-metadata.json is the
+    # shape you get from an OCR export that failed halfway.
+    (tmp_path / "books" / "netra" / "pages" / "page-1").mkdir(parents=True)
+    b = load_books(_manifest(tmp_path), tmp_path)[0]
+    assert b.problem == "no page-metadata.json"
+
+
+def test_problem_reports_missing_pdf(tmp_path):
+    p = tmp_path / "books" / "netra" / "pages" / "page-1"
+    p.mkdir(parents=True)
+    (p / "page-metadata.json").write_text("{}", encoding="utf-8")
+    b = load_books(_manifest(tmp_path), tmp_path)[0]
+    assert b.problem == "no source.pdf"
+
+
+def test_problem_is_none_when_book_is_complete(tmp_path):
+    p = tmp_path / "books" / "netra" / "pages" / "page-1"
+    p.mkdir(parents=True)
+    (p / "page-metadata.json").write_text("{}", encoding="utf-8")
+    (tmp_path / "books" / "netra" / "source.pdf").write_bytes(b"%PDF-")
+    assert load_books(_manifest(tmp_path), tmp_path)[0].problem is None
+
+
+def test_real_manifest_books_are_all_healthy(repo_root):
+    # Guards the actual books.yaml against drifting away from the disk.
+    books = load_books(repo_root / "ocrapp" / "books.yaml", repo_root)
+    assert {b.slug: b.problem for b in books} == {b.slug: None for b in books}
 
 
 # ── save_thresholds ─────────────────────────────────────────────────────────

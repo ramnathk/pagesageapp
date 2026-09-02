@@ -8,7 +8,7 @@ from fastapi.responses import FileResponse, HTMLResponse
 from fastapi.staticfiles import StaticFiles
 
 from . import annotations as ann
-from .build_site import reflow, render_book
+from .build_site import reflow, render_book, render_index
 from .config import load_books, save_thresholds
 from .blocks import build_registry, write_registry
 from .ingest import render_scans, scan_path
@@ -33,7 +33,11 @@ def _book_or_404(slug: str):
 
 @app.get("/api/books")
 def list_books():
-    return [{"slug": b.slug} for b in _books()]
+    # `problem` travels with every entry so the picker can list a broken book
+    # greyed-out with its reason. Dropping it from the list instead would make
+    # a mistyped slug look identical to a book nobody has added yet.
+    return [{"slug": b.slug, "title": b.title, "problem": b.problem}
+            for b in _books()]
 
 
 @app.post("/api/books/{slug}/import")
@@ -138,6 +142,18 @@ def get_image(slug: str, n: int, name: str):
     return FileResponse(p)
 
 
+@app.get("/preview/")
+def preview_index():
+    """The local mirror of site/index.html: every book, not just published ones.
+
+    Same reasoning as preview_book() below -- the built site is what
+    publication gates, and a local index that hid fixtures would leave the
+    "all texts" link on a fixture's own preview pointing at a page it isn't on.
+    """
+    return HTMLResponse(
+        render_index(_books()).replace('href="style.css"', 'href="/site.css"'))
+
+
 @app.get("/preview/{slug}/")
 def preview_book(slug: str):
     """The reading view for one book, rendered fresh on each request.
@@ -159,9 +175,9 @@ def preview_book(slug: str):
             merged[blk["id"]] = {**ann.prefill_of(blk), **stored.get(blk["id"], {})}
     html = render_book(b, reflow(registry, merged))
     # Rewrite the two links that assume a built site/ tree: the stylesheet
-    # sibling and the "all texts" index, neither of which exists under /preview.
+    # sibling, and the "all texts" index, which lives at /preview/ locally.
     html = html.replace('href="../style.css"', 'href="/site.css"')
-    html = html.replace('href="../"', 'href="/"')
+    html = html.replace('href="../"', 'href="/preview/"')
     return HTMLResponse(html)
 
 

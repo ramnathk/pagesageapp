@@ -216,6 +216,29 @@ def test_index_lists_only_published_books(tmp_path, repo_root):
     assert 'href="kalikapurana/' in idx
 
 
+def test_index_entry_shows_title_source_note_and_page_count(tmp_path, repo_root):
+    # One index line per book is too thin to choose from once there are
+    # several: the source note distinguishes editions of the same text, and
+    # the page count says how much of it is actually transcribed.
+    manifest, _ = _publishable(tmp_path, repo_root)
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+    idx = (out / "index.html").read_text(encoding="utf-8")
+    assert "Tr. B.N. Śāstrī" in idx
+    assert "13 pages" in idx
+
+
+def test_index_omits_a_published_book_that_failed_to_build(tmp_path, repo_root):
+    # build() skips a published book with no blocks.json. Listing it anyway
+    # would link the index to a directory that was never written.
+    manifest, dst = _publishable(tmp_path, repo_root)
+    (dst / "blocks.json").unlink()
+    out = tmp_path / "site"
+    assert build(tmp_path, manifest, out) == []
+    idx = (out / "index.html").read_text(encoding="utf-8")
+    assert 'href="kalikapurana/' not in idx
+
+
 def test_skipped_block_between_halves_does_not_block_join():
     """The header auto-skip dependency, asserted directly."""
     reg = {"book": "b", "pages": {

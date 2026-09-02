@@ -36,10 +36,57 @@ def _block_at(src: str, needle: str) -> str:
 
 def test_slug_is_assigned_before_use(repo_root):
     js = _js(repo_root)
-    assert re.search(r"\bSLUG\s*=\s*books\[0\]\.slug|slug\s*=\s*SLUG\s*=", js), (
+    assert re.search(r"\bSLUG\s*=\s*pickBook\(|slug\s*=\s*SLUG\s*=", js), (
         "SLUG must be assigned from the book list; otherwise every autosave "
         "PUTs to /api/books/null/blocks/..."
     )
+
+
+def _html(repo_root) -> str:
+    return (repo_root / "ocrapp" / "static" / "index.html").read_text(
+        encoding="utf-8")
+
+
+def test_picker_exists_in_the_toolbar(repo_root):
+    html = _html(repo_root)
+    assert 'id="bookPick"' in html, "the toolbar needs a book <select>"
+    assert 'id="bookTitle"' in html, (
+        "the editor must name the book it is editing; the picker's own value "
+        "is easy to miss while reading a page")
+
+
+def test_editor_links_out_to_the_book_index(repo_root):
+    assert '"/preview/"' in _html(repo_root), (
+        "the editor needs a way back to the list of books")
+
+
+def test_picker_selects_the_book_from_the_url(repo_root):
+    js = _js(repo_root)
+    assert "URLSearchParams" in js and '"book"' in js, (
+        "?book=<slug> must choose the book, or switching cannot be "
+        "bookmarked and the back button does nothing")
+
+
+def test_picker_falls_back_to_the_first_book(repo_root):
+    # An unknown or absent ?book= must not leave SLUG null and 404 every save.
+    fn = _block_at(_js(repo_root), "function pickBook(")
+    assert "books[0]" in fn
+
+
+def test_picker_change_reloads_rather_than_swapping_in_place(repo_root):
+    # Module-level state (ANN, PRE, LOWCONF, rail, panes) is built once at
+    # boot. A reload rebuilds all of it; an in-place swap would have to reset
+    # each by hand and leaks the previous book's annotations when it misses one.
+    js = _js(repo_root)
+    fn = _block_at(js, "function wirePicker(")
+    assert "location.search" in fn or "location.href" in fn
+
+
+def test_broken_books_are_listed_but_not_selectable(repo_root):
+    fn = _block_at(_js(repo_root), "function wirePicker(")
+    assert "disabled" in fn and "problem" in fn, (
+        "a book whose folder is missing must show greyed-out with its reason, "
+        "not vanish from the list")
 
 
 def test_keyboard_shortcuts_are_guarded_while_typing(repo_root):

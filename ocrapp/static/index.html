@@ -8,7 +8,16 @@
 </head>
 <body>
   <div class="bar">
-    <h1>PageSage</h1>
+    <h1><a href="/preview/" title="all texts">PageSage</a></h1>
+    <!-- Which book, and the way out to the rest of them. First in the bar
+         because it scopes everything to its right. The title is spelled out
+         beside the picker rather than left as the <select>'s own value, which
+         is easy to lose track of while reading a page. -->
+    <div class="grp">
+      <span class="grpl">book</span>
+      <select id="bookPick" title="switch book"></select>
+      <span id="bookTitle" class="bookt"></span>
+    </div>
     <!-- Grouped by what each control acts on, not by widget type: these two
          change how the SCAN draws its overlay. -->
     <div class="grp">

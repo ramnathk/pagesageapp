@@ -14,6 +14,30 @@ def test_list_books():
     assert any(b["slug"] == "kalikapurana" for b in r.json())
 
 
+def test_list_books_carries_title_and_health():
+    # The picker needs all three: the slug to route on, the title to show, and
+    # the problem to decide whether the option is selectable.
+    books = {b["slug"]: b for b in client.get("/api/books").json()}
+    assert books["kalikapurana"]["title"] == "Kālikāpurāṇa"
+    assert books["kalikapurana"]["problem"] is None
+
+
+def test_list_books_reports_every_manifest_entry():
+    # Including a broken one: hiding it makes a typo'd slug look like a book
+    # that was simply never added.
+    slugs = [b["slug"] for b in client.get("/api/books").json()]
+    assert "kalikapurana" in slugs and "kalikapurana-noconf" in slugs
+
+
+def test_list_books_reports_a_problem_for_a_broken_book(tmp_path, monkeypatch):
+    m = tmp_path / "b.yaml"
+    m.write_text("books:\n  - slug: ghost\n", encoding="utf-8")
+    monkeypatch.setattr(server, "MANIFEST", m)
+    monkeypatch.setattr(server, "DATA_ROOT", tmp_path)
+    assert client.get("/api/books").json() == [
+        {"slug": "ghost", "title": "ghost", "problem": "no books/ghost/"}]
+
+
 def test_pages_before_import_is_409(tmp_path, monkeypatch):
     # An isolated book whose OCR dir has no blocks.json, so "not imported" is a
     # real state rather than an assumption.
@@ -208,8 +232,39 @@ def test_preview_rewrites_built_site_links(tmp_path, monkeypatch):
 
     html = client.get("/preview/tmpbook/").text
     assert '"../style.css"' not in html and '"/site.css"' in html
-    # "all texts" would resolve to /preview/, which is not served.
+    # "../" is relative to a built site/ tree; locally the index lives at
+    # /preview/, so the "all texts" link has to point there instead.
     assert '"../"' not in html
+    assert '"/preview/"' in html
+
+
+def test_preview_index_lists_every_book(tmp_path, monkeypatch):
+    # The local mirror of site/index.html. Unlike the built site it ignores
+    # `published`, matching /preview/{slug}/ -- previewing a fixture must not
+    # require flipping the publication flag.
+    m = tmp_path / "b.yaml"
+    m.write_text('books:\n  - slug: alpha\n    title: "Alpha"\n'
+                 '  - slug: beta\n    title: "Beta"\n    status: published\n',
+                 encoding="utf-8")
+    monkeypatch.setattr(server, "MANIFEST", m)
+    monkeypatch.setattr(server, "DATA_ROOT", tmp_path)
+
+    r = client.get("/preview/")
+    assert r.status_code == 200
+    assert "Alpha" in r.text and "Beta" in r.text
+    assert 'href="alpha/"' in r.text and 'href="beta/"' in r.text
+
+
+def test_preview_index_uses_the_served_stylesheet(tmp_path, monkeypatch):
+    # render_index() links "style.css", a sibling that only exists in a built
+    # site/. Under /preview/ the served copy is /site.css.
+    m = tmp_path / "b.yaml"
+    m.write_text('books:\n  - slug: alpha\n', encoding="utf-8")
+    monkeypatch.setattr(server, "MANIFEST", m)
+    monkeypatch.setattr(server, "DATA_ROOT", tmp_path)
+
+    html = client.get("/preview/").text
+    assert '"style.css"' not in html and '"/site.css"' in html
 
 
 def test_preview_unknown_book_404():

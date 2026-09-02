@@ -31,6 +31,30 @@ class Book:
     def published(self) -> bool:
         return self.status == "published"
 
+    @property
+    def problem(self) -> str | None:
+        """Why this book can't be opened, or None if it can.
+
+        A manifest entry is a claim about the disk, and the two drift: a slug
+        typo, an OCR export that never landed, a PDF left outside the repo.
+        Reporting the reason lets the picker grey the book out with a cause
+        instead of dropping it from the list, where a typo looks exactly like
+        a book nobody has added yet.
+        """
+        if not self.ocr_dir.is_dir():
+            # Show the path, since the usual cause is a slug that doesn't
+            # match the directory it was supposed to name.
+            return f"no books/{self.ocr_dir.name}/"
+        if not (self.ocr_dir / "pages").is_dir():
+            return "no pages/"
+        if not any(self.ocr_dir.glob("pages/*/page-metadata.json")):
+            return "no page-metadata.json"
+        # Last, and separately: the PDF only feeds local scan rendering, so a
+        # book missing it is still readable -- just not side-by-side.
+        if not self.pdf.is_file():
+            return "no source.pdf"
+        return None
+
 
 def save_thresholds(manifest_path, slug: str, avg: float, minimum: float) -> None:
     """Rewrite one book's two confidence cutoffs in books.yaml.

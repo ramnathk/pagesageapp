@@ -978,11 +978,44 @@ function wireNav(n) {
   return { go, sync };
 }
 
+// Which book to open: ?book=<slug> if it names a usable one, else the first.
+// Falling back rather than erroring keeps a stale bookmark from leaving SLUG
+// null, which would send every autosave to /api/books/null/.
+function pickBook(books) {
+  const want = new URLSearchParams(location.search).get("book");
+  const usable = books.filter(b => !b.problem);
+  return usable.find(b => b.slug === want) || usable[0] || books[0];
+}
+
+// Rebuild by navigating, not by resetting state in place: ANN, PRE, LOWCONF,
+// the rail and the panes are all built once at boot, and a swap that forgot
+// one would show the previous book's annotations against this book's pages.
+function wirePicker(books, current) {
+  const sel = document.getElementById("bookPick");
+  sel.innerHTML = books.map(b => {
+    const label = b.problem ? `${b.title} — ${b.problem}` : b.title;
+    return `<option value="${esc(b.slug)}"${b.problem ? " disabled" : ""}` +
+           `${b.slug === current.slug ? " selected" : ""}>${esc(label)}</option>`;
+  }).join("");
+  sel.onchange = () => {
+    const u = new URL(location.href);
+    u.searchParams.set("book", sel.value);
+    location.href = u.toString();
+  };
+  document.getElementById("bookTitle").textContent = current.title;
+}
+
 async function main() {
   const app = document.getElementById("app");
   const books = await (await fetch("/api/books")).json();
   if (!books.length) { app.textContent = "No books in manifest."; return; }
-  const slug = SLUG = books[0].slug;
+  const book = pickBook(books);
+  wirePicker(books, book);
+  if (book.problem) {
+    app.textContent = `Cannot open ${book.title}: ${book.problem}`;
+    return;
+  }
+  const slug = SLUG = book.slug;
   document.getElementById("bookView").href = `/preview/${slug}/`;
   const imp = await (await fetch(`/api/books/${slug}/import`, { method: "POST" })).json();
   const n = imp.pages;

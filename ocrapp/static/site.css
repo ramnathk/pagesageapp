@@ -83,6 +83,9 @@ figure.u img { max-width: 100%; height: auto; border: 1px solid var(--rule); }
 .books a { color: var(--ink); font-size: 1.15rem; text-decoration: none; }
 .books a:hover { color: var(--accent); }
 .books .n { display: block; color: var(--muted); font-size: .82rem; }
+/* Extent, not attribution: smaller and lighter than the source note above it. */
+.books .np { display: block; color: var(--muted); font-size: .75rem;
+  margin-top: .15rem; opacity: .8; }
 
 @media (prefers-color-scheme: dark) {
   :root { --ink: #e8e3da; --paper: #16140f; --muted: #918876;

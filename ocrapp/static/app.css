@@ -50,6 +50,15 @@ body { font-family: 'Noto Serif', Georgia, serif; margin: 0; color: #111;
   display: flex; gap: 14px; align-items: center;
   font: 600 12px system-ui; }
 .bar h1 { font: 700 15px system-ui; margin: 0; letter-spacing: -.2px; }
+.bar h1 a { color: inherit; text-decoration: none; }
+.bar h1 a:hover { color: #5b21b6; }
+/* Matches the .tg control height so the book group sits level with the
+   toggles to its right. */
+#bookPick { font: 600 12px system-ui; padding: 3px 6px; border: 1px solid #0002;
+  border-radius: 5px; background: #fff; color: #444; max-width: 15rem; }
+/* Names the current book in full: the <select> truncates, and its value is
+   easy to lose track of while reading a page. */
+.bookt { font: 500 12px system-ui; color: #6b6660; }
 /* Nav is pushed right; the bar never wraps, so .scan/.ed top offsets hold. */
 .bar .nav { margin-left: auto; }
 /* Segmented control: the toggles are the only interactive items up here, so

@@ -219,15 +219,25 @@ def render_book(book, units) -> str:
 """
 
 
-def render_index(books) -> str:
-    items = "\n".join(
-        f'<li><a href="{html.escape(b.slug, quote=True)}/">'
-        f'{html.escape(b.title)}</a>'
-        + (f'<span class="n">{html.escape(b.source_note)}</span>'
-           if b.source_note else "")
-        + "</li>"
-        for b in books
-    )
+def render_index(books, pages: dict[str, int] | None = None) -> str:
+    """The book list. `pages` maps slug -> page count, shown when known.
+
+    Counts are optional because the local preview renders this index without
+    reflowing every book first; the built site passes them in.
+    """
+    pages = pages or {}
+
+    def entry(b) -> str:
+        meta = []
+        if b.source_note:
+            meta.append(f'<span class="n">{html.escape(b.source_note)}</span>')
+        if b.slug in pages:
+            n = pages[b.slug]
+            meta.append(f'<span class="np">{n} page{"" if n == 1 else "s"}</span>')
+        return (f'<li><a href="{html.escape(b.slug, quote=True)}/">'
+                f'{html.escape(b.title)}</a>' + "".join(meta) + "</li>")
+
+    items = "\n".join(entry(b) for b in books)
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -282,6 +292,11 @@ def build(data_root, manifest, out_dir) -> list[str]:
         shutil.copytree(fonts, out / "fonts", dirs_exist_ok=True)
 
     built: list[str] = []
+    # Only books that actually produced a directory reach the index, keyed by
+    # slug to their page count. Listing every *published* book would link to
+    # one that was skipped for having no blocks.json.
+    listed: list = []
+    counts: dict[str, int] = {}
     for b in books:
         reg_path = b.ocr_dir / "blocks.json"
         if not reg_path.exists():
@@ -299,8 +314,11 @@ def build(data_root, manifest, out_dir) -> list[str]:
         (dest / "index.html").write_text(render_book(b, units), encoding="utf-8")
         _copy_figures(b.ocr_dir, units, dest)
         built.append(b.slug)
+        listed.append(b)
+        counts[b.slug] = len(registry["pages"])
 
-    (out / "index.html").write_text(render_index(books), encoding="utf-8")
+    (out / "index.html").write_text(render_index(listed, counts),
+                                    encoding="utf-8")
     return built
 
 

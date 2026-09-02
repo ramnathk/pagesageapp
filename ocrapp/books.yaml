@@ -45,6 +45,19 @@ books:
     lowconf_avg: 0.85
     lowconf_min: 0.6
 
+  - slug: kalikapurana-noconf
+    title: "Kālikāpurāṇa (no confidence scores)"
+    source_url: "https://archive.org/details/QCML_the-kalika-puran-translated-in-english-by-b-n-shastri-edited-by-surendra-pratap-nag-publishers-"
+    source_note: "Tr. B.N. Śāstrī, ed. Surendra Pratap · Nag Publishers, Delhi"
+    # The same 13-page extract as above, run through Mistral OCR *without*
+    # confidence scores enabled — kept as the side-by-side that shows what
+    # those scores buy. Blocks here carry no confidence, so the low-confidence
+    # cutoffs below flag nothing; that absence is the point of the comparison.
+    status: fixture
+    test: true
+    lowconf_avg: 0.85
+    lowconf_min: 0.6
+
 # ── Not yet OCR'd ─────────────────────────────────────────────────────────────
 # The Mahānirvāṇa Tantra extracts in `sample files/` have no Mistral OCR output
 # yet, so they are intentionally absent rather than listed-and-broken. When a run
