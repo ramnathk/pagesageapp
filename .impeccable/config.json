@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "ocrapp/static/app.css"
+        ],
+        "createdAt": "2026-09-02T03:03:29.648Z",
+        "reason": "Left-edge bars in the OCR editor are the status system, not decoration: the 4px --c bar is the block-type legend matching the scan pane's box colours, and the 3-5px insets encode low-confidence (red) / dangling-footnote (amber) state used by n/N navigation. Removing them deletes navigational information."
+      }
+    ]
+  }
+}

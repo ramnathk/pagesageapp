@@ -99,3 +99,6 @@ __pycache__/
 # as blocks.json and _scan/ above, but it is hand-made and cannot be rebuilt
 # from anything. Ignoring it would silently untrack the one irreplaceable
 # artifact in this app. Guarded by ocrapp/tests/test_gitignore.py.
+
+# impeccable: per-session hook cache (session UUIDs + absolute paths), regenerated
+.impeccable/hook.cache.json

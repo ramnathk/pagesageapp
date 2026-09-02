@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-09-01T17:50:00-07:00",
+  "title": "Design System: PageSage",
+  "extensions": {
+    "colorMeta": {
+      "aged-leaf": {
+        "role": "neutral",
+        "displayName": "Aged Leaf",
+        "canonical": "#faf8f4",
+        "tonalRamp": ["#26241f", "#3d3a33", "#57534a", "#736e63", "#98917f", "#bdb6a5", "#ddd8cd", "#faf8f4"]
+      },
+      "iron-gall-ink": {
+        "role": "neutral",
+        "displayName": "Iron-Gall Ink",
+        "canonical": "#1a1714",
+        "tonalRamp": ["#0d0b09", "#1a1714", "#332d27", "#4d453b", "#6b6155", "#8f8578", "#bab2a5", "#e3ded4"]
+      },
+      "burnt-sienna": {
+        "role": "primary",
+        "displayName": "Burnt Sienna",
+        "canonical": "#7a4b2a",
+        "tonalRamp": ["#2b1a0e", "#452a17", "#5f3a20", "#7a4b2a", "#9a6540", "#b98761", "#d4ae91", "#eddccb"]
+      },
+      "fibre-line": {
+        "role": "neutral",
+        "displayName": "Fibre Line",
+        "canonical": "#e2ddd3",
+        "tonalRamp": ["#2a2721", "#413d34", "#5a554a", "#767061", "#9c9585", "#c0b9a9", "#e2ddd3", "#f4f1eb"]
+      },
+      "faded-marginalia": {
+        "role": "neutral",
+        "displayName": "Faded Marginalia",
+        "canonical": "#8a8175",
+        "tonalRamp": ["#1c1a17", "#302c27", "#464038", "#5f574c", "#8a8175", "#a9a196", "#c8c2b9", "#e6e2dc"]
+      },
+      "chrome-violet": {
+        "role": "primary",
+        "displayName": "Chrome Violet",
+        "canonical": "#5b21b6",
+        "tonalRamp": ["#1f0a42", "#2f0f63", "#421684", "#5b21b6", "#7c3aed", "#a78bfa", "#c4b5fd", "#ede9fe"]
+      },
+      "human-green": {
+        "role": "secondary",
+        "displayName": "Human Green",
+        "canonical": "#16a34a",
+        "tonalRamp": ["#052e16", "#0a4020", "#0f5c2c", "#15803d", "#16a34a", "#4ade80", "#86efac", "#dcfce7"]
+      },
+      "inferred-teal": {
+        "role": "secondary",
+        "displayName": "Inferred Teal",
+        "canonical": "#0f766e",
+        "tonalRamp": ["#042f2c", "#064e46", "#0b5f58", "#0f766e", "#14b8a6", "#5eead4", "#99c6c1", "#ccfbf1"]
+      },
+      "lowconf-red": {
+        "role": "tertiary",
+        "displayName": "Low-Confidence Red",
+        "canonical": "#dc2626",
+        "tonalRamp": ["#450a0a", "#7f1d1d", "#991b1b", "#b91c1c", "#dc2626", "#f87171", "#fca5a5", "#fee2e2"]
+      },
+      "lowconf-amber": {
+        "role": "tertiary",
+        "displayName": "Footnote Amber",
+        "canonical": "#b45309",
+        "tonalRamp": ["#3d1c02", "#5c2c04", "#8a3f06", "#b45309", "#d97706", "#f59e0b", "#fcd34d", "#fef3c7"]
+      },
+      "type-text": {
+        "role": "tertiary",
+        "displayName": "Text Blue",
+        "canonical": "#2563eb",
+        "tonalRamp": ["#0f213f", "#16326b", "#1d4ed8", "#2563eb", "#3b82f6", "#93c5fd", "#bfdbfe", "#dbeafe"]
+      },
+      "type-references": {
+        "role": "tertiary",
+        "displayName": "References Cyan",
+        "canonical": "#0891b2",
+        "tonalRamp": ["#083344", "#0c4a5e", "#075985", "#0891b2", "#22d3ee", "#67e8f9", "#a5f3fc", "#cffafe"]
+      },
+      "type-table": {
+        "role": "tertiary",
+        "displayName": "Table Slate",
+        "canonical": "#64748b",
+        "tonalRamp": ["#0f172a", "#1e293b", "#334155", "#475569", "#64748b", "#94a3b8", "#cbd5e1", "#e2e8f0"]
+      },
+      "type-image": {
+        "role": "tertiary",
+        "displayName": "Image Magenta",
+        "canonical": "#db2777",
+        "tonalRamp": ["#500724", "#831843", "#9d174d", "#be185d", "#db2777", "#f472b6", "#f9a8d4", "#fce7f3"]
+      },
+      "type-header": {
+        "role": "neutral",
+        "displayName": "Header Grey",
+        "canonical": "#9aa0a6",
+        "tonalRamp": ["#1f2225", "#33373b", "#4b5054", "#6b7176", "#9aa0a6", "#bcc1c6", "#d8dbde", "#eff1f2"]
+      },
+      "bench-surface": {
+        "role": "neutral",
+        "displayName": "Bench Surface",
+        "canonical": "#f4f2ee",
+        "tonalRamp": ["#252420", "#3b3934", "#54514a", "#706c63", "#958f83", "#bab4a8", "#dbd7cf", "#f4f2ee"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Book title on a reading page; the only large type on the public site." },
+      "body": { "displayName": "Body", "purpose": "Reading text at a 42rem measure. 1.75 leading gives Devanagari marks vertical room." },
+      "verse": { "displayName": "Verse", "purpose": "`mula` units — keeps printed line breaks via pre-wrap behind a 2px left rule." },
+      "title": { "displayName": "Title", "purpose": "The editor's product mark in the top bar." },
+      "control": { "displayName": "Control", "purpose": "Every toggle, counter, button and select on the bench. One size for nearly all interactive text." },
+      "label": { "displayName": "Label", "purpose": "Uppercase group labels naming what a cluster of controls acts on (book / scan / text)." },
+      "tile-numeral": { "displayName": "Tile Numeral", "purpose": "The page number in the rail. Light weight at large size reads as a tile, not a heading." },
+      "mono": { "displayName": "Mono", "purpose": "Block ids and confidence scores — anything copied or compared column-wise." }
+    },
+    "shadows": [
+      { "name": "fixed-left", "value": "4px 0 14px #0000000a", "purpose": "The page rail's anchored edge. Directional and nearly invisible — says 'anchored', not 'raised'." },
+      { "name": "fixed-right", "value": "-4px 0 14px #0000000f", "purpose": "The editor rail's anchored edge. Same role, mirrored." },
+      { "name": "transient-overlay", "value": "0 4px 14px #0000001f", "purpose": "The settings popover. Strongest shadow in the system, reserved for things that appear and disappear." },
+      { "name": "stamp-halo", "value": "drop-shadow(0 0 2px #fff) drop-shadow(0 0 4px #fff)", "purpose": "Doubled white halo on the verify stamp so the page numeral's strokes don't read through it." }
+    ],
+    "motion": [
+      { "name": "state-fade", "value": "150ms", "purpose": "Toast opacity. The only timed transition of any length in the app." },
+      { "name": "affordance-reveal", "value": "120ms", "purpose": "The verify stamp fading in on row hover (opacity + color)." },
+      { "name": "no-motion-default", "value": "none", "purpose": "The system is otherwise motionless. Nothing animates on load, scroll, or page change." }
+    ],
+    "breakpoints": [
+      { "name": "editor-collapse", "value": "900px" },
+      { "name": "reading-margin-collapse", "value": "46rem" }
+    ],
+    "reading": {
+      "measure": "42rem",
+      "fontStack": "'Noto Serif Devanagari', Georgia, 'Times New Roman', serif",
+      "fontHosting": "self-hosted woff2 under ocrapp/static/fonts/ (SIL OFL). No CDN — it would leak reader IPs.",
+      "shapingFeatures": ["akhn", "half", "cjct", "rkrf", "rphf", "nukt", "blwf"],
+      "coverageVerified": "all 65 Devanagari chars and all 58 IAST Latin chars present, zero missing"
+    },
+    "darkMode": {
+      "surface": "public reading site only",
+      "mechanism": "prefers-color-scheme full token swap, not an inversion",
+      "tokens": {
+        "iron-gall-ink": "#e8e3da",
+        "aged-leaf": "#16140f",
+        "faded-marginalia": "#918876",
+        "fibre-line": "#322d25",
+        "burnt-sienna": "#c9915f"
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Segmented Toggle",
+      "kind": "chip",
+      "refersTo": "toggle",
+      "description": "The bench's primary view control. Grouped in a bordered clipped container so the set reads as one instrument.",
+      "html": "<div class=\"ds-tgs\"><label class=\"ds-tg\"><input type=\"checkbox\" checked> boxes</label><label class=\"ds-tg\"><input type=\"checkbox\"> labels</label></div>",
+      "css": ".ds-tgs { display: inline-flex; border: 1px solid #0002; border-radius: 5px; overflow: hidden; background: #fff; } .ds-tg { display: inline-flex; gap: 5px; align-items: center; cursor: pointer; user-select: none; padding: 4px 9px; border-right: 1px solid #0001; font: 600 12px system-ui; color: #444; } .ds-tg:last-child { border-right: 0; } .ds-tg:hover { background: #0000000a; } .ds-tg:has(:checked) { background: #ede9fe; color: #5b21b6; } .ds-tg:focus-within { outline: 2px solid #111; outline-offset: -2px; }"
+    },
+    {
+      "name": "Attention Counter",
+      "kind": "button",
+      "refersTo": "attn-counter",
+      "description": "Book-level work counter that is also a jump target. Amber because it is a status readout, not a view toggle.",
+      "html": "<button class=\"ds-attn\"><span class=\"ds-ico\"></span><span class=\"ds-attnn\">43</span><span class=\"ds-attnl\">need attention</span></button>",
+      "css": ".ds-attn { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; font: 600 12px system-ui; padding: 4px 9px; border-radius: 5px; border: 1px solid #f5d9a8; background: #fffbf2; color: #8a4b09; } .ds-attn:hover { background: #fdf3e2; border-color: #eaba6d; } .ds-attn:focus-visible { outline: 2px solid #111; outline-offset: 1px; } .ds-attnn { font-variant-numeric: tabular-nums; font-size: 13px; } .ds-attnl { font-weight: 500; color: #a8763a; } .ds-ico { display: inline-block; width: 1em; height: 1em; vertical-align: -.125em; background-color: currentColor; mask-repeat: no-repeat; mask-position: center; mask-size: contain; mask-image: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m21.73%2018-8-14a2%202%200%200%200-3.48%200l-8%2014A2%202%200%200%200%204%2021h16a2%202%200%200%200%201.73-3%22%2F%3E%3Cpath%20d%3D%22M12%209v4%22%2F%3E%3Cpath%20d%3D%22M12%2017h.01%22%2F%3E%3C%2Fsvg%3E\"); }"
+    },
+    {
+      "name": "Attention Counter (clear)",
+      "kind": "button",
+      "refersTo": "attn-counter-clear",
+      "description": "The zero state. Flips green and swaps to a check — but stays present, because a control that vanishes at zero reflows the toolbar as you work.",
+      "html": "<button class=\"ds-attn-clear\"><span class=\"ds-ico-check\"></span><span class=\"ds-attnn\">0</span><span class=\"ds-attnl\">need attention</span></button>",
+      "css": ".ds-attn-clear { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; font: 600 12px system-ui; padding: 4px 9px; border-radius: 5px; border: 1px solid #bbf7d0; background: #f3fdf6; color: #166534; } .ds-attn-clear:hover { background: #eafaf0; } .ds-attn-clear .ds-attnn { font-variant-numeric: tabular-nums; font-size: 13px; } .ds-attn-clear .ds-attnl { font-weight: 500; color: #4a9a68; } .ds-ico-check { display: inline-block; width: 1em; height: 1em; vertical-align: -.125em; background-color: currentColor; mask-repeat: no-repeat; mask-position: center; mask-size: contain; mask-image: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%206%209%2017l-5-5%22%2F%3E%3C%2Fsvg%3E\"); }"
+    },
+    {
+      "name": "OCR Block",
+      "kind": "custom",
+      "refersTo": "block",
+      "description": "The text pane's primary unit. Left edge is a stack of meaning: 4px type bar, 2px ground spacer, 3px problem bar. The 12px padding absorbs all of it so no text shifts when state appears.",
+      "html": "<div class=\"ds-blk\"><span class=\"ds-tag\">text</span><span class=\"ds-bid\">kalikapurana-p7-002</span><span class=\"ds-conf\">0.83</span><div class=\"ds-bd\">aṣṭādaśabhyastu pṛthak purāṇam yattu dṛśyate /</div></div>",
+      "css": ".ds-blk { --c: #2563eb; position: relative; border-left: 4px solid var(--c); padding: 3px 0 3px 12px; margin: 9px 0; border-radius: 0 4px 4px 0; box-shadow: inset 2px 0 0 #f4f2ee, inset 5px 0 0 #dc2626; font: 1.05rem/1.5 'Noto Serif Devanagari', Georgia, serif; color: #111; cursor: pointer; } .ds-blk:hover { background: color-mix(in srgb, var(--c) 22%, transparent); outline: 2px solid var(--c); outline-offset: 1px; } .ds-tag { font: 600 9px system-ui; color: #fff; background: var(--c); padding: 1px 6px; border-radius: 3px; text-transform: uppercase; letter-spacing: .4px; } .ds-bid { font: 600 10px ui-monospace, monospace; color: #555; background: #0000000d; border: 1px solid #0002; padding: 0 5px; border-radius: 3px; margin-left: 6px; cursor: copy; user-select: all; } .ds-conf { font: 600 10px ui-monospace, monospace; margin-left: 6px; color: #b45309; } .ds-bd { white-space: pre-wrap; margin-top: 3px; line-height: 1.5; }"
+    },
+    {
+      "name": "Rail Row",
+      "kind": "nav",
+      "refersTo": "rail-row",
+      "description": "One page in the worklist. No thumbnail by design — at 164px every Devanagari page is the same grey rectangle. The numeral's colour is the row's state.",
+      "html": "<button class=\"ds-rr\"><span class=\"ds-rn\">7</span><span class=\"ds-rst\"><span class=\"ds-rline\"><span class=\"ds-rc\">12<span class=\"ds-rof\">/22</span></span></span><span class=\"ds-rline\"><span class=\"ds-rc ds-low\">3</span><span class=\"ds-rc ds-fn\">1</span></span></span></button>",
+      "css": ".ds-rr { position: relative; display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 8px; padding: 8px 9px; cursor: pointer; border: 0; border-bottom: 1px solid #f2f0ec; background: #fff; width: 164px; text-align: left; box-shadow: inset 3px 0 0 #dc2626; } .ds-rr:hover { background: #0000000a; } .ds-rr:focus-visible { outline: 2px solid #111; outline-offset: -2px; } .ds-rn { padding-left: 5px; font: 300 34px/0.82 system-ui; letter-spacing: -1.5px; color: #18181b; font-variant-numeric: tabular-nums; } .ds-rst { display: flex; flex-direction: column; gap: 2px; min-width: 0; } .ds-rline { display: flex; align-items: center; gap: 4px; min-height: 15px; flex-wrap: nowrap; } .ds-rc { display: inline-flex; align-items: center; gap: 3px; border: 1px solid transparent; border-radius: 4px; padding: 1px 4px 1px 3px; color: #3f3f46; font: 600 12px system-ui; line-height: 1; font-variant-numeric: tabular-nums; } .ds-rc:hover { background: #fff; border-color: #0002; } .ds-rof { font-weight: 500; font-size: 10px; color: #a1a1aa; } .ds-low { color: #b45309; } .ds-fn { color: #7c3aed; }"
+    },
+    {
+      "name": "Provenance Button",
+      "kind": "custom",
+      "refersTo": "provenance",
+      "description": "Per-field marker: sparkles = machine guessed and unvetted, plain diamond = vetted. Shape carries the state so it survives greyscale.",
+      "html": "<button class=\"ds-infb\" aria-label=\"machine-inferred, not yet vetted\"><span class=\"ds-ico-sparkles\"></span></button>",
+      "css": ".ds-infb { border: 0; background: none; padding: 0 2px; cursor: pointer; font-size: 12px; line-height: 1; color: #0f766e; } .ds-infb:hover { color: #115e59; } .ds-infb:focus-visible { outline: 2px solid #111; outline-offset: 1px; } .ds-infb.ok { color: #99c6c1; } .ds-ico-sparkles { display: inline-block; width: 1em; height: 1em; vertical-align: -.125em; background-color: currentColor; mask-repeat: no-repeat; mask-position: center; mask-size: contain; mask-image: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M11.017%202.814a1%201%200%200%201%201.966%200l1.051%205.558a2%202%200%200%200%201.594%201.594l5.558%201.051a1%201%200%200%201%200%201.966l-5.558%201.051a2%202%200%200%200-1.594%201.594l-1.051%205.558a1%201%200%200%201-1.966%200l-1.051-5.558a2%202%200%200%200-1.594-1.594l-5.558-1.051a1%201%200%200%201%200-1.966l5.558-1.051a2%202%200%200%200%201.594-1.594z%22%2F%3E%3Cpath%20d%3D%22M20%202v4%22%2F%3E%3Cpath%20d%3D%22M22%204h-4%22%2F%3E%3Ccircle%20cx%3D%224%22%20cy%3D%2220%22%20r%3D%222%22%2F%3E%3C%2Fsvg%3E\"); }"
+    },
+    {
+      "name": "Editor Field",
+      "kind": "input",
+      "refersTo": "field-input",
+      "description": "The annotation form's field. Text areas use the serif reading face because what you type there is the text itself.",
+      "html": "<label class=\"ds-edf\">text<textarea class=\"ds-edt\" rows=\"3\" spellcheck=\"false\">aṣṭādaśabhyastu pṛthak purāṇam</textarea></label>",
+      "css": ".ds-edf { display: block; margin-bottom: 10px; font: 600 12px system-ui; color: #444; } .ds-edt { display: block; width: 100%; margin-top: 4px; font: 13px/1.5 'Noto Serif Devanagari', Georgia, serif; padding: 5px 6px; border: 1px solid #bbb; border-radius: 4px; background: #fff; color: #111; resize: vertical; } .ds-edt:focus { outline: 2px solid #5b21b6; outline-offset: 0; border-color: #5b21b6; }"
+    },
+    {
+      "name": "Reading Verse",
+      "kind": "custom",
+      "refersTo": "verse",
+      "description": "The public site's mula unit. Keeps printed line breaks behind a hairline left rule; the only typographic distinction the reading site makes between unit types.",
+      "html": "<div class=\"ds-read\"><a class=\"ds-pn\" href=\"#p7\">684</a><p class=\"ds-mula\">अष्टादशभ्यस्तु पृथक् पुराणम् यत्तु दृश्यते ।\nतत्सर्वं कालिकायाश्च माहात्म्यं परिकीर्तितम् ॥४८॥</p><p class=\"ds-trans\">Whatever is seen apart from the eighteen Purāṇas — all that is declared the greatness of Kālikā.<sup class=\"ds-fnm\"><a href=\"#fn1\">1</a></sup></p></div>",
+      "css": ".ds-read { max-width: 42rem; padding: 1.5rem 1.5rem 1.5rem 3.6rem; background: #faf8f4; color: #1a1714; font: 1.05rem/1.75 'Noto Serif Devanagari', Georgia, 'Times New Roman', serif; } .ds-pn { float: left; margin-left: -3.2rem; width: 2.4rem; text-align: right; color: #8a8175; font: .72rem ui-monospace, monospace; text-decoration: none; padding-top: .45rem; } .ds-pn:hover { color: #7a4b2a; } .ds-mula { white-space: pre-wrap; font-size: 1.1rem; margin: 1.6rem 0; padding-left: 1rem; border-left: 2px solid #e2ddd3; } .ds-trans { color: #2f2a24; margin: 0 0 1.1rem; } .ds-fnm { vertical-align: super; font-size: .7em; line-height: 0; } .ds-fnm a { text-decoration: none; color: #7a4b2a; } .ds-fnm a:hover { text-decoration: underline; }"
+    },
+    {
+      "name": "Toast",
+      "kind": "custom",
+      "refersTo": "toast",
+      "description": "The only feedback surface in the app, and deliberately minimal.",
+      "html": "<div class=\"ds-toast\">saved</div>",
+      "css": ".ds-toast { display: inline-block; background: #111; color: #fff; font: 600 12px system-ui; padding: 8px 14px; border-radius: 6px; transition: opacity .15s; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Conservator's Workbench",
+    "overview": "PageSage is two rooms with one door between them. In the first, a conservator works on a damaged manuscript under strong light: every instrument is out, every seam is visible, the machine's uncertainty is measured and marked in the margin. In the second, the restored text hangs on a wall — warm, quiet, uninterrupted — and none of the apparatus is in the frame. The editor is the bench. The public reading site is the wall. That they look nothing alike is the philosophy, not an inconsistency to reconcile.\n\nThe bench is dense, but restraint-first. Controls are 12px system-ui and packed tight, because the operator is scanning a thousand-page book and every row of vertical space is a row of work not visible. Yet colour is rationed: the chrome is grey and violet, and the four signal hues appear only where the data earns them. A well-annotated page is visually silent. A page with a broken footnote link is not. The bench never decorates — a shadow means 'this floats above the scroll', a colour means 'this is a state', and nothing carries weight merely to look designed.\n\nThe wall is the opposite discipline. One serif family (Noto Serif Devanagari) sets both Devanagari and IAST Latin, one 42rem measure, hairline rules, and a warm paper ground that shifts to a dark manuscript tone by system preference. The reader is here to read a verse, so the interface's ambition is to disappear: no shadows, no chrome, no colour beyond a single earth-brown accent on links. Where the bench shows its machinery, the wall hides all of it — the confidence score, the bounding box, the block id, and the private note never cross the door.",
+    "keyCharacteristics": [
+      "Two deliberate visual worlds — instrument-dense bench, near-monochrome wall",
+      "Colour is state, never decoration; the resting UI is grey",
+      "Every signal survives greyscale (shape and border-style carry it too)",
+      "One serif family covers Devanagari and IAST; no CDN, no second face",
+      "Flat by default — depth only where something is genuinely fixed or transient",
+      "Reasoning lives in the CSS beside the rule that encodes it"
+    ],
+    "rules": [
+      {
+        "name": "The One Hue One Meaning Rule",
+        "body": "In the editor, each signal hue carries exactly one meaning: violet is chrome, green is human, teal is machine, red is low OCR confidence, amber is a broken footnote link. Before introducing a colour for a new signal, check whether an existing hue already means that thing. Adding a sixth is allowed when a genuinely new semantic category appears — but it must be documented with its reasoning, the way the four existing ones are.",
+        "section": "colors"
+      },
+      {
+        "name": "The Paired Attention Rule",
+        "body": "Red and amber are the two 'needs attention' signals and always appear together as a channel. Wherever one can show — the block's inset bar, the scan's corner tick, the rail row's edge — so can the other, and a block carrying both shows a split of the two rather than one silently winning.",
+        "section": "colors"
+      },
+      {
+        "name": "The Rationed Colour Rule",
+        "body": "The resting bench is grey. Chrome, labels, counters, and unproblematic blocks all sit in neutrals; colour is spent only where a state exists. A page with nothing wrong should look like nothing is wrong.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Accent Rule",
+        "body": "The reading site has exactly one accent colour. Type colour, confidence, provenance, and every other editor signal is stripped at the door — the wall shows the text, its structure, and its attribution, nothing more.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Serif is for the text being studied; system-ui is for the machinery studying it. A control never uses the reading face, and reading content never uses system-ui. The one intentional crossing is the editor's text textarea, which is serif — because what you are typing there is the text.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Figures Rule",
+        "body": "Any number that appears in a scrolling column or updates in place — page numbers, block counts, confidence scores — uses tabular figures. Digits that shuffle horizontally as you scroll are unreadable at rail speed.",
+        "section": "typography"
+      },
+      {
+        "name": "The Reserved Gutter Rule",
+        "body": "#app always reserves the editor rail's width, whether or not the editor is open. Adding the gutter on open reflows every block and the page jumps vertically on the first click.",
+        "section": "layout"
+      },
+      {
+        "name": "The Floor Every Collapsible Rule",
+        "body": "Both consumers of --edw floor their width (max(var(--edw), 16px) for padding, 8px for the grip). Without the floor, collapsing the editor to zero leaves the text column running under the drag handle with no way to grab it back.",
+        "section": "layout"
+      },
+      {
+        "name": "The Page-Count-Blind Rule",
+        "body": "No affordance may render one element per page. Page nav is a number input, not a row of links; the rail is a virtualisable list of tiles, not thumbnails. A real volume is 868+ pages, and the fixture's 13 will lie to you.",
+        "section": "layout"
+      },
+      {
+        "name": "The Anchored-or-Transient Rule",
+        "body": "A shadow is permitted only when the element is fixed while content scrolls beneath it, or when it is a transient overlay. Never for rest-state hierarchy, never for a card, never for a button.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Backdrop Blur Pairing Rule",
+        "body": "Wherever a translucent surface sits over scrolling content (#fffffff2), it carries backdrop-filter: blur(6px) — the top bar and the rail's filter chips both do. Translucency without the blur lets Devanagari strokes read through and turns both layers to mush.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Left-Edge Channel Rule",
+        "body": "A block's left edge is a stack of meaning read outward: a 4px type-colour bar, a 2px spacer in the page ground, then a 3px problem bar (red, amber, or split). The block's 12px left padding absorbs all of it, so no text ever shifts when a state appears or clears.",
+        "section": "shapes"
+      },
+      {
+        "name": "The Shadow-Order Rule",
+        "body": "box-shadow insets paint first-on-top, so the background-coloured spacer must be declared before the coloured bar it separates. Never trim an inset with a negative spread — it shrinks the shadow on every side at once.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do keep the top bar on one line at every width. .scan (top: 56px) and .ed/.rail (top: 46px) are pinned to its 46px height; a wrap overlaps them.",
+      "Do give every new state a non-colour carrier as well — a shape, a border style, or a word. The provenance sparkle/diamond pair is the model.",
+      "Do name control groups by what they act on (scan, text, book) rather than by widget type.",
+      "Do put the reasoning in a CSS comment beside any rule whose order or choice of mechanism matters. This codebase's comments explain why a box-shadow is declared before another, why a span exists instead of a pseudo-element, why teal-700 and not teal-600 — that practice is part of the system.",
+      "Do use tabular figures for any number in a scrolling column.",
+      "Do check contrast against WCAG AA before adding a signal hue, and record the measured ratio the way #0f766e (5.47:1 on white) is recorded.",
+      "Do self-host any font. No CDN, ever — it would leak every reader's IP."
+    ],
+    "donts": [
+      "Don't render one element per page anywhere in the editor. A real volume is 868+ pages.",
+      "Don't let a machine guess and a human edit share a visual treatment. Teal and green exist precisely to keep them apart, and a guess must never look settled.",
+      "Don't add a shadow for rest-state hierarchy. Fixed-in-space or transient overlay only.",
+      "Don't use background-image on a block to carry a state — .blk.hl sets the background shorthand and will silently erase it. Use a child element.",
+      "Don't put a radius above 6px on any control, or make anything pill-shaped.",
+      "Don't let an editor signal — confidence, type colour, block id, bounding box, private notes — reach the public site. The build's field allowlist is the enforcement; the visual rule is that the wall shows text, structure, and attribution only.",
+      "Don't hard-code an icon glyph inline. Add a --icon-* token named after its Lucide source.",
+      "Don't introduce a second reading face. One family covers Devanagari and IAST, and that verification is expensive to redo."
+    ]
+  }
+}
