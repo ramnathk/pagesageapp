@@ -5,6 +5,7 @@ import pytest
 
 from ocrapp.blocks import build_registry, write_registry
 from ocrapp.build_site import build, reflow
+from ocrapp.manual_links import apply_links
 
 BOOK_DIR = "books/kalikapurana"
 
@@ -43,6 +44,24 @@ def test_annotation_text_overrides_ocr(registry):
     ann[target] = {**ann[target], "human_edited_content": "CORRECTED"}
     unit = next(u for u in reflow(registry, ann) if u["id"] == target)
     assert unit["text"] == "CORRECTED"
+
+
+def test_reflow_carries_a_manual_link_when_overlaid_before_it(registry):
+    """Regression: build()'s reflow() call must see overlaid blocks.
+
+    build() parses its own registry dict per call, so mutating the fixture's
+    shared `registry` here (via apply_links, which deep-copies) does not leak
+    into other tests -- only the returned copy is inspected.
+    """
+    body, note = "kalikapurana-p6-002", "kalikapurana-p1-011"
+    stored = {body: {"footnote_links": [{"target": note, "n": 5}]}}
+    linked = {"pages": {
+        num: {**page, "blocks": apply_links(page["blocks"], stored)}
+        for num, page in registry["pages"].items()
+    }}
+    unit = next(u for u in reflow(linked, _defaults(registry)) if u["id"] == body)
+    assert any(r.get("target") == note and r.get("manual")
+               for r in unit["footnote_refs"] or [])
 
 
 def test_hyphen_rejoins_across_the_real_page_boundary(registry):

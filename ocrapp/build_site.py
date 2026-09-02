@@ -13,6 +13,7 @@ from pathlib import Path
 from .annotations import prefill_of, load as load_annotations
 from .config import load_books
 from .footnotes import marker_digits
+from .manual_links import apply_links
 
 # Only these unit fields ever reach the public site. This is an allowlist, not
 # a denylist: adding a field to the annotation record must not be able to leak
@@ -305,6 +306,8 @@ def build(data_root, manifest, out_dir) -> list[str]:
             continue
         registry = json.loads(reg_path.read_text(encoding="utf-8"))
         stored = load_annotations(b.ocr_dir)
+        for page in registry["pages"].values():
+            page["blocks"] = apply_links(page["blocks"], stored)
         ann = {}
         for page in registry["pages"].values():
             for blk in page["blocks"]:
