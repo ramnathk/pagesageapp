@@ -40,7 +40,7 @@ def test_reflow_follows_reading_order_on_two_column_page(registry):
 def test_annotation_text_overrides_ocr(registry):
     ann = _defaults(registry)
     target = "kalikapurana-p7-003"
-    ann[target] = {**ann[target], "text": "CORRECTED"}
+    ann[target] = {**ann[target], "human_edited_content": "CORRECTED"}
     unit = next(u for u in reflow(registry, ann) if u["id"] == target)
     assert unit["text"] == "CORRECTED"
 
@@ -75,10 +75,10 @@ def test_non_hyphenated_boundary_is_not_joined():
     """The negative case that catches an over-eager rule."""
     reg = {"book": "b", "pages": {
         "1": {"width": 100, "height": 100, "blocks": [
-            {"id": "b-p1-000", "page": 1, "type": "text", "content": "first page ends",
+            {"id": "b-p1-000", "page": 1, "type": "text", "ocr_content": "first page ends",
              "reading_order": 0}]},
         "2": {"width": 100, "height": 100, "blocks": [
-            {"id": "b-p2-000", "page": 2, "type": "text", "content": "second page starts",
+            {"id": "b-p2-000", "page": 2, "type": "text", "ocr_content": "second page starts",
              "reading_order": 0}]},
     }}
     ann = {i: {"skip": False} for i in ("b-p1-000", "b-p2-000")}
@@ -243,12 +243,12 @@ def test_skipped_block_between_halves_does_not_block_join():
     """The header auto-skip dependency, asserted directly."""
     reg = {"book": "b", "pages": {
         "1": {"width": 100, "height": 100, "blocks": [
-            {"id": "b-p1-000", "page": 1, "type": "text", "content": "a purāṇa-",
+            {"id": "b-p1-000", "page": 1, "type": "text", "ocr_content": "a purāṇa-",
              "reading_order": 0}]},
         "2": {"width": 100, "height": 100, "blocks": [
-            {"id": "b-p2-000", "page": 2, "type": "header", "content": "RunningHead",
+            {"id": "b-p2-000", "page": 2, "type": "header", "ocr_content": "RunningHead",
              "reading_order": 0},
-            {"id": "b-p2-001", "page": 2, "type": "text", "content": "saṃhitā rest",
+            {"id": "b-p2-001", "page": 2, "type": "text", "ocr_content": "saṃhitā rest",
              "reading_order": 1}]},
     }}
     ann = {"b-p1-000": {"skip": False}, "b-p2-000": {"skip": True},

@@ -59,7 +59,7 @@ def test_import_then_get_page_and_scan():
     assert data["scan_url"] == "/api/books/kalikapurana/scan/1"
     first = data["blocks"][0]
     assert first["id"] == "kalikapurana-p1-000"
-    assert {"type", "box", "content", "reading_order", "script",
+    assert {"type", "box", "ocr_content", "reading_order", "script",
             "confidence"} <= set(first)
 
     scan = client.get("/api/books/kalikapurana/scan/1")
@@ -157,7 +157,7 @@ def test_annotation_put_merges(tmp_path, monkeypatch):
 def test_annotation_survives_diacritics(tmp_path, monkeypatch):
     ocr = _isolated_book(tmp_path, monkeypatch, [_block(0)])
     client.put("/api/books/tmpbook/blocks/tmpbook-p1-000",
-               json={"text": "पठन्ति स्यात्"})
+               json={"human_edited_content": "पठन्ति स्यात्"})
     raw = (ocr / "annotations.json").read_text(encoding="utf-8")
     assert "पठन्ति" in raw
 
@@ -206,7 +206,7 @@ def test_preview_reflects_saved_annotations(tmp_path, monkeypatch):
     ocr = _isolated_book(tmp_path, monkeypatch, [_block(0, content="raw ocr")])
     write_registry(ocr, build_registry(ocr, "tmpbook"))
     client.put("/api/books/tmpbook/blocks/tmpbook-p1-000",
-               json={"text": "corrected text"})
+               json={"human_edited_content": "corrected text"})
 
     r = client.get("/preview/tmpbook/")
     assert "corrected text" in r.text

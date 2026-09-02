@@ -17,12 +17,19 @@ def test_build_registry_shape(repo_root):
     first = p1["blocks"][0]
     assert first["id"] == "kalikapurana-p1-000"
     assert first["type"] == "title"
-    assert first["content"].startswith("# INTRODUCTION")
+    assert first["ocr_content"].startswith("# INTRODUCTION")
     # reading_order is a permutation of 0..N-1
     orders = sorted(b["reading_order"] for b in p1["blocks"])
     assert orders == list(range(len(p1["blocks"])))
     # script is one of the two allowed values
     assert {b["script"] for b in p1["blocks"]} <= {"devanagari", "iast-latin"}
+
+
+def test_record_uses_ocr_content_key(book_dir):
+    reg = build_registry(book_dir, "kalikapurana")
+    blk = reg["pages"]["1"]["blocks"][0]
+    assert "ocr_content" in blk, "registry names the OCR layer explicitly"
+    assert "content" not in blk, "bare `content` is ambiguous once parsed_content exists"
 
 
 def test_confidence_captured_for_garbled_footnote(repo_root):
@@ -103,7 +110,7 @@ def test_prefill_keeps_false_skip_and_drops_empty_fields(repo_root):
     assert body is not None
     assert "skip" in body["prefill"], "falsy skip must not be filtered out"
     assert body["prefill"]["skip"] is False
-    for empty in ("text", "language", "notes"):
+    for empty in ("human_edited_content", "language", "notes"):
         assert empty not in body["prefill"], f"{empty} is always empty; omit it"
 
 

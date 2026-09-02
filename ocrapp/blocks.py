@@ -49,7 +49,7 @@ def build_page_records(book: str, page_num: int, meta) -> list[dict]:
             "type": b["type"],
             "box": [b["topLeftX"], b["topLeftY"],
                     b["bottomRightX"], b["bottomRightY"]],
-            "content": b["content"],
+            "ocr_content": b["content"],
             "content_hash": _content_hash(b["content"]),
             "reading_order": order_pos[i],
             "script": detect_script(b["content"]),

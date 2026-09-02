@@ -40,15 +40,15 @@ function renderTable(md) {
 
 function blockContent(b, book) {
   if (b.type === "image") {
-    const m = /\(([^)]+)\)/.exec(b.content);
+    const m = /\(([^)]+)\)/.exec(b.ocr_content);
     if (!m) return "";
     return `<img class='ocrimg' src='/api/books/${book}/img/${b.page}/${esc(encodeURIComponent(m[1]))}'>`;
   }
-  if (b.type === "table") return renderTable(b.content);
+  if (b.type === "table") return renderTable(b.ocr_content);
   if (b.type === "title") {
-    return `<div class='ttl'>${esc(b.content.replace(/^#+\s*/, "").trim())}</div>`;
+    return `<div class='ttl'>${esc(b.ocr_content.replace(/^#+\s*/, "").trim())}</div>`;
   }
-  return `<div class='bd' data-ocr='${esc(b.content)}'>${esc(b.content)}</div>`;
+  return `<div class='bd' data-ocr='${esc(b.ocr_content)}'>${esc(b.ocr_content)}</div>`;
 }
 
 // Either score can condemn a block: a low average means the whole block is
@@ -275,7 +275,7 @@ function annotated(a) {
   // "Touched by a human" — a pre-filled default alone must not mark a block.
   // Holds because ANN carries only stored records; prefills live in PRE, and
   // update() drops any value that merely echoes the machine's guess.
-  return !!(a && (a.text || a.unit_type || a.language || a.notes || a.skip));
+  return !!(a && (a.human_edited_content || a.unit_type || a.language || a.notes || a.skip));
 }
 
 // What the editor form shows: the human's value where there is one, the
@@ -361,7 +361,7 @@ function paintBlock(id) {
     const guesses = assertedFields(id).length;
     el.classList.toggle("inf", guesses > 0);
     el.classList.toggle("inf-open", guesses > 0 && unvettedCount(id) > 0);
-    if (a.text) el.querySelector(".bd") && (el.querySelector(".bd").textContent = a.text);
+    if (a.human_edited_content) el.querySelector(".bd") && (el.querySelector(".bd").textContent = a.human_edited_content);
   });
 }
 
@@ -402,7 +402,7 @@ function select(id) {
   paintFnPanel(id);
   // Assign via .value only — annotation text is user-controlled and must
   // never be interpolated into markup. Guarded by test_editor_static.py.
-  F.text.value = a.text ?? "";
+  F.text.value = a.human_edited_content ?? "";
   F.text.placeholder = ocrTextOf(id);
   F.type.value = a.unit_type ?? "";
   F.lang.value = a.language ?? "";
@@ -540,7 +540,7 @@ function wireEditor() {
   });
 
   // Autosave: text/notes on blur (not every keystroke), selects on change.
-  F.text.addEventListener("blur", () => saveField({ text: F.text.value || null }));
+  F.text.addEventListener("blur", () => saveField({ human_edited_content: F.text.value || null }));
   F.notes.addEventListener("blur", () => saveField({ notes: F.notes.value }));
   F.type.addEventListener("change", () => saveField({ unit_type: F.type.value || null }));
   F.lang.addEventListener("change", () => saveField({ language: F.lang.value || null }));

@@ -87,7 +87,7 @@ def defaults_for(block) -> dict:
     number, so they default to skipped -- 26 blocks nobody has to touch.
     """
     return {
-        "text": None,
+        "human_edited_content": None,
         "unit_type": _TYPE_PREFILL.get(block["type"]),
         "language": None,
         "script": block.get("script"),

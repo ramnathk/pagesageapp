@@ -17,10 +17,12 @@ from .footnotes import marker_digits
 # Only these unit fields ever reach the public site. This is an allowlist, not
 # a denylist: adding a field to the annotation record must not be able to leak
 # it (notes, confidence, and bounding boxes are private by construction).
-PUBLIC_FIELDS = ("text", "unit_type", "language", "script")
+PUBLIC_FIELDS = ("human_edited_content", "unit_type", "language", "script")
 
 # Joining is confined to running prose. Citations are full of internal hyphens
 # ("Brahmāṇḍa-P."), and titles/tables/images are not continuations.
+# NOTE: this is the OCR block *type* value ("text"/"title"/"table"/...),
+# unrelated to the human_edited_content/ocr_content field-name rename below.
 _JOINABLE = {"text"}
 
 
@@ -40,7 +42,7 @@ def reflow(registry, annotations) -> list[dict]:
             a = annotations.get(b["id"], {})
             if a.get("skip"):
                 continue
-            text = a.get("text") or b["content"]
+            text = a.get("human_edited_content") or b["ocr_content"]
             unit = {
                 "id": b["id"],
                 "page": b["page"],

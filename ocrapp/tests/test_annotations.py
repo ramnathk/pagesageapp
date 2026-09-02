@@ -9,8 +9,8 @@ def test_load_missing_file_is_empty(tmp_path):
 
 
 def test_save_load_roundtrip_keeps_diacritics(tmp_path):
-    ann.save(tmp_path, {"b-p1-000": {"text": "पठन्ति स्यात् स हीनायुः"}})
-    assert ann.load(tmp_path)["b-p1-000"]["text"] == "पठन्ति स्यात् स हीनायुः"
+    ann.save(tmp_path, {"b-p1-000": {"human_edited_content": "पठन्ति स्यात् स हीनायुः"}})
+    assert ann.load(tmp_path)["b-p1-000"]["human_edited_content"] == "पठन्ति स्यात् स हीनायुः"
     # Read the raw bytes: json.load() would happily decode \u-escapes, so only
     # inspecting the file itself proves ensure_ascii=False actually held.
     raw = (tmp_path / "annotations.json").read_text(encoding="utf-8")
@@ -90,8 +90,8 @@ def test_accepting_a_prefill_writes_nothing(tmp_path):
 
 
 def test_empty_patch_creates_no_record(tmp_path):
-    """R4: focus-then-blur on the text field must not leave `{"text": null}`."""
-    ann.update(tmp_path, "b-p1-012", {"text": None},
+    """R4: focus-then-blur on the text field must not leave `{"human_edited_content": null}`."""
+    ann.update(tmp_path, "b-p1-012", {"human_edited_content": None},
                prefill=ann.defaults_for({"type": "text", "script": "devanagari"}))
     assert ann.load(tmp_path) == {}
 
