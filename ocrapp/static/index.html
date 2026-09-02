@@ -34,8 +34,6 @@
       <div class="tgs">
         <label class="tg" title="fade blocks that scored above the cutoffs, leaving the shaky ones">
           <input type="checkbox" id="tgLowconf"> dim clean</label>
-        <button class="tg" id="paneReset"
-          title="reset the column split: scan ⅓, text the rest, editor closed">panes</button>
       </div>
       <!-- Outside .tgs on purpose: that container is `overflow: hidden` to clip
            the segmented control's corners, which would also clip this popover. -->
@@ -63,8 +61,7 @@
       <span class="ico i-triangle-alert"></span><span class="attnn">0</span>
       <span class="attnl">need attention</span>
     </button>
-    <!-- `panes` joins the scan/text controls it actually resets; `book` is a
-         navigation link, not a view toggle, so it stands alone. -->
+    <!-- `book` is a navigation link, not a view toggle, so it stands alone. -->
     <a class="blink" id="bookView" href="#" target="_blank"
        title="the reflowed reading view, built fresh from current annotations">book ↗</a>
     <nav class="nav">

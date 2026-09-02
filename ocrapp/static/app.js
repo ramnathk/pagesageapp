@@ -701,12 +701,6 @@ function wirePanes() {
   eg.title = "drag to resize the editor";
   document.body.appendChild(eg);
   drag(eg, ev => setEd(innerWidth - ev.clientX));
-
-  document.getElementById("paneReset").onclick = () => {
-    setScan(1 / 3);
-    setEd(0);
-    closeEditor();
-  };
 }
 
 function wire() {
