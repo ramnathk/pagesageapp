@@ -5,10 +5,13 @@ links 20 markers, leaves 4 markers without a note and 7 notes without a marker.
 Those gaps are OCR losses, not bugs -- see the module docstring.
 """
 from __future__ import annotations
+import glob
 import json
+import re
 
 from ocrapp.blocks import build_registry
-from ocrapp.footnotes import footnote_number, link_page, marker_digits
+from ocrapp.footnotes import (footnote_number, link_page, marker_digits,
+                               to_bracket_notation, bracket_markers, _SUP)
 
 OCR_DIR = "books/kalikapurana"
 
@@ -115,3 +118,53 @@ def test_whole_fixture_reconciliation(repo_root):
             if b.get("footnote_n") is not None and not b["footnote_markers"]:
                 orphan_notes += 1
     assert (linked, orphan_markers, orphan_notes) == (20, 4, 7)
+
+
+def test_converts_a_single_marker():
+    assert to_bracket_notation("dharma³ and") == "dharma[^3] and"
+
+
+def test_converts_multi_digit_runs():
+    # Adjacent superscripts are one marker: 1 then 2 reads as 12, not 1 and 2.
+    assert to_bracket_notation("x¹²y") == "x[^12]y"
+
+
+def test_leaves_unmarked_text_alone():
+    assert to_bracket_notation("1.1 In the religious tradition") == \
+        "1.1 In the religious tradition"
+
+
+def test_bracket_markers_round_trips_marker_digits():
+    src = "a³b⁵c"
+    nums = [n for _, n in marker_digits(src)]
+    got = [n for _, n in bracket_markers(to_bracket_notation(src))]
+    assert got == nums == [3, 5]
+
+
+def test_bracket_markers_ignores_ordinary_brackets():
+    assert bracket_markers("see [3] and [^4]") == [(12, 4)]
+
+
+def test_whole_fixture_converts_losslessly(repo_root):
+    """Every marker preserved, and no other character disturbed.
+
+    This is the guarantee the design rests on: conversion is a mechanical
+    rewrite of the same scan that already drives geometric linking, not an
+    inference. If this fails, parsed-content cannot be trusted as a baseline.
+    """
+    seen = 0
+    pattern = str(repo_root / OCR_DIR / "pages" / "page-*" / "page-metadata.json")
+    for p in sorted(glob.glob(pattern)):
+        for b in json.loads(open(p, encoding="utf-8").read())["blocks"]:
+            src = b["content"]
+            found = marker_digits(src)
+            if not found:
+                assert to_bracket_notation(src) == src
+                continue
+            seen += len(found)
+            out = to_bracket_notation(src)
+            assert [n for _, n in bracket_markers(out)] == [n for _, n in found]
+            # Strip markers from both sides: the remainder must be identical.
+            assert re.sub(r"\[\^\d{1,2}\]", "", out) == \
+                "".join(ch for ch in src if ch not in _SUP)
+    assert seen == 24, f"fixture is known to hold 24 markers, found {seen}"

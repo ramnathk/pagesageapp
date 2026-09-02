@@ -24,6 +24,11 @@ _SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹"
 # leading number is ever read.
 _NUMBERED = re.compile(r"^\s*(\d{1,2})\.\s")
 
+# The human-editable spelling of a marker. Superscripts cannot be typed on an
+# ordinary keyboard, and a human has to be able to place these by hand; `[^3]`
+# is also Pandoc/Obsidian footnote syntax, so the Markdown corpus renders it.
+_BRACKET = re.compile(r"\[\^(\d{1,2})\]")
+
 
 def marker_digits(content: str) -> list[tuple[int, int]]:
     """[(char_offset, n)] per superscript marker, in text order.
@@ -44,6 +49,34 @@ def marker_digits(content: str) -> list[tuple[int, int]]:
         else:
             i += 1
     return out
+
+
+def to_bracket_notation(content: str) -> str:
+    """OCR superscript markers rewritten as `[^N]`.
+
+    Deterministic: it reuses marker_digits(), the same scan that drives
+    geometric linking. Text without markers is returned unchanged.
+    """
+    out = []
+    last = 0
+    for pos, n in marker_digits(content):
+        run = 0
+        while pos + run < len(content) and content[pos + run] in _SUP:
+            run += 1
+        out.append(content[last:pos])
+        out.append(f"[^{n}]")
+        last = pos + run
+    out.append(content[last:])
+    return "".join(out)
+
+
+def bracket_markers(text: str) -> list[tuple[int, int]]:
+    """[(char_offset, n)] per `[^N]` token, in text order.
+
+    The bracket-notation counterpart of marker_digits(), and deliberately the
+    same shape so both can feed the same rendering path.
+    """
+    return [(m.start(), int(m.group(1))) for m in _BRACKET.finditer(text)]
 
 
 def footnote_number(block) -> int | None:
