@@ -389,6 +389,21 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       `render_book()`'s markup changes, `test_preview_rewrites_built_site_links`
       is what catches it.
 
+- [ ] **B18. Manually link an orphaned `references` block to its marker.**
+      Footnote linking (Phase 3 entry below) already reconciles most markers
+      automatically, but the fixture leaves **4 markers with no note and 7 notes
+      with no marker** — mostly OCR losses where the marker digit was eaten by a
+      Devanagari mātrā. Those are unfixable by geometry and need a human: select
+      an orphaned `references` block, then click the body block (ideally the
+      marker position within it) to attach it.
+
+      Design constraint: links are currently computed at registry-build time into
+      `blocks.json`, which is **derived and gitignored** — a manual link must
+      persist in `annotations.json` instead (e.g. a `footnote_of` field naming
+      the target block id + marker digit) and be overlaid on the computed links
+      at read time, not baked into `blocks.json`. Same override-a-guess pattern
+      as B3's manual-vs-guessed provenance.
+
 - [ ] **B8. Index of all manual edits, reachable from anywhere.** A summary view
       listing every human-edited block with a jump link to its page/block.
       Depends on B3 to distinguish manual edits from pre-filled guesses —
@@ -430,6 +445,16 @@ Phase 2 design; the short version:
       page 7's verse 48 spans blocks 2–3 (with block 3 also starting the next
       verse); page 5's block 4 holds ten lines of quoted verse. Verified on real
       data. Nothing else in Phase 3 works without this.
+
+      **Merge is wanted in the editor now, ahead of split** — e.g.
+      `kalikapurana-noconf-p1-006` + `-007` are one passage broken in two by
+      OCR. UI: multi-select adjacent blocks (shift-click) → `merge`. Same
+      persistence constraint as B18: `blocks.json` is derived and gitignored, so
+      a merge must live in `annotations.json` as a group of member ids (keep the
+      lowest member id as the merged block's id so its existing annotations
+      survive), with content concatenated and the bounding box unioned at read
+      time. Merges that span members carrying footnote links have to carry those
+      links through.
 - [ ] **Verse ↔ translation linking** (`translated_from`) — page 7 is a
       facing-translation edition, so the pairing is recoverable but unrecorded.
 - [ ] **`canonical_id` assignment** — the corpus join key; needs a UI, since it
