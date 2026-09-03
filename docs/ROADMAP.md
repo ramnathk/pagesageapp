@@ -632,17 +632,28 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       the whole book's `blocks.json` and renders all pages up front. The
       13-page fixture's `blocks.json` is 317 KB, which extrapolates to
       roughly **21 MB for an 868-page volume** (the working example used
-      throughout this file for "a real book"). `GET
-      /api/books/{slug}/issues?kind=` exists, is tested, and is the right
-      shape for a paginated page loop — but it is **deliberately unused** by
-      the editor today: with every block already resident in the frontend's
-      `SCORES` map (populated from the same eager `blocks.json` fetch), a
-      second fetch of `/issues` would just be a second source of truth for
-      data already in memory, which is exactly the drift the summary-endpoint
-      work (`ocrapp/summary.py`) was designed to prevent. Say this plainly:
-      the route is not load-bearing yet, it is a placeholder for when the
-      page loop itself is paginated — a Phase-3-scale piece of work, not part
-      of this plan.
+      throughout this file for "a real book").
+
+      **Both new routes — `GET /api/books/{slug}/summary` and
+      `GET /api/books/{slug}/issues?kind=` — exist, are tested, and are
+      deliberately unused by the editor.** With every block already resident
+      in the frontend's `SCORES` map (populated by that same eager
+      `blocks.json` fetch), fetching either one would be a second source of
+      truth for data already in memory. That is not hypothetical: the
+      scoreboard originally *did* read `/summary`, and because it fetched
+      once at load while the rail derived its rows live, the header count and
+      the rail rows it filtered to disagreed after the first edit. The fix
+      (`computeTotals()`, commit `d9c8c66`) was to delete the fetch, not to
+      add a refetch — a refetch can still disagree for the length of one
+      round trip, which is the same bug wearing a disguise.
+
+      Say this plainly rather than implying the routes are load-bearing:
+      **neither is used today.** They are the right shape for when the page
+      loop itself is paginated, at which point the frontend will no longer
+      hold every block and server-side counting becomes the only option.
+      `ocrapp/summary.py` is where that logic lives and it is worth keeping
+      warm — but paginating the page loop is Phase-3-scale work, not part of
+      this plan.
 
 ### Accuracy
 
