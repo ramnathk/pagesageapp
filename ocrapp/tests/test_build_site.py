@@ -93,10 +93,10 @@ def test_non_hyphenated_boundary_is_not_joined():
     reg = {"book": "b", "pages": {
         "1": {"width": 100, "height": 100, "blocks": [
             {"id": "b-p1-000", "page": 1, "type": "text", "ocr_content": "first page ends",
-             "reading_order": 0}]},
+             "parsed_content": "first page ends", "reading_order": 0}]},
         "2": {"width": 100, "height": 100, "blocks": [
             {"id": "b-p2-000", "page": 2, "type": "text", "ocr_content": "second page starts",
-             "reading_order": 0}]},
+             "parsed_content": "second page starts", "reading_order": 0}]},
     }}
     ann = {i: {"skip": False} for i in ("b-p1-000", "b-p2-000")}
     units = reflow(reg, ann)
@@ -300,12 +300,12 @@ def test_skipped_block_between_halves_does_not_block_join():
     reg = {"book": "b", "pages": {
         "1": {"width": 100, "height": 100, "blocks": [
             {"id": "b-p1-000", "page": 1, "type": "text", "ocr_content": "a purāṇa-",
-             "reading_order": 0}]},
+             "parsed_content": "a purāṇa-", "reading_order": 0}]},
         "2": {"width": 100, "height": 100, "blocks": [
             {"id": "b-p2-000", "page": 2, "type": "header", "ocr_content": "RunningHead",
-             "reading_order": 0},
+             "parsed_content": "RunningHead", "reading_order": 0},
             {"id": "b-p2-001", "page": 2, "type": "text", "ocr_content": "saṃhitā rest",
-             "reading_order": 1}]},
+             "parsed_content": "saṃhitā rest", "reading_order": 1}]},
     }}
     ann = {"b-p1-000": {"skip": False}, "b-p2-000": {"skip": True},
            "b-p2-001": {"skip": False}}
@@ -325,10 +325,10 @@ def test_footnote_markers_are_anchored_in_the_built_page(tmp_path, repo_root):
     build(tmp_path, manifest, out)
     html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
 
-    assert '<sup class="fnm"><a href="#kalikapurana-p1-006">¹</a></sup>' in html
+    assert '<sup class="fnm"><a href="#kalikapurana-p1-006">1</a></sup>' in html
     assert 'id="kalikapurana-p1-006"' in html, "the note needs the anchor id"
     # Right column's note 1 is a different block than the left column's.
-    assert '<sup class="fnm"><a href="#kalikapurana-p1-017">¹</a></sup>' in html
+    assert '<sup class="fnm"><a href="#kalikapurana-p1-017">1</a></sup>' in html
 
 
 def test_unmatched_marker_renders_without_a_link(tmp_path, repo_root):
@@ -387,3 +387,37 @@ def test_prefill_never_leaks_into_public_units(registry):
     units = reflow(registry, {})
     for u in units:
         assert "prefill" not in u
+
+
+def test_bracket_marker_renders_as_a_linked_superscript():
+    from ocrapp.build_site import _with_markers
+    out = _with_markers("dharma[^3] and", [{"n": 3, "target": "b-p1-019"}],
+                        bracket=True)
+    assert '<sup class="fnm"><a href="#b-p1-019">3</a></sup>' in out
+    assert "[^3]" not in out, "the notation is editing syntax, not output"
+
+
+def test_other_markers_survive_alongside_a_manual_one():
+    """The regression this whole task exists to prevent.
+
+    _with_markers() abandons the block when counts disagree, so a hand-added
+    marker the refs list did not know about used to blank every marker in the
+    block -- including the correct, computed ones.
+    """
+    from ocrapp.build_site import _with_markers
+    refs = [{"n": 2, "target": "b-1"}, {"n": 4, "target": "b-2"}]
+    out = _with_markers("a[^2]b[^4]c", refs, bracket=True)
+    assert 'href="#b-1"' in out and 'href="#b-2"' in out
+
+
+def test_unlinked_bracket_marker_renders_without_a_link():
+    from ocrapp.build_site import _with_markers
+    out = _with_markers("x[^9]", [{"n": 9}], bracket=True)
+    assert '<sup class="fnm">9</sup>' in out
+    assert "<a" not in out
+
+
+def test_superscript_path_is_untouched():
+    from ocrapp.build_site import _with_markers
+    out = _with_markers("dharma³", [{"n": 3, "target": "t"}])
+    assert '<sup class="fnm"><a href="#t">³</a></sup>' in out

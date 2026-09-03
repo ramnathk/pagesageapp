@@ -12,7 +12,7 @@ from pathlib import Path
 
 from .annotations import prefill_of, load as load_annotations
 from .config import load_books
-from .footnotes import marker_digits
+from .footnotes import bracket_markers, marker_digits
 from .manual_links import apply_links
 
 # Only these unit fields ever reach the public site. This is an allowlist, not
@@ -43,7 +43,7 @@ def reflow(registry, annotations) -> list[dict]:
             a = annotations.get(b["id"], {})
             if a.get("skip"):
                 continue
-            text = a.get("human_edited_content") or b["ocr_content"]
+            text = a.get("human_edited_content") or b["parsed_content"]
             unit = {
                 "id": b["id"],
                 "page": b["page"],
@@ -120,22 +120,27 @@ def _parse_table(md: str) -> list[list[str]]:
     return rows
 
 
-def _with_markers(escaped: str, refs) -> str:
-    """Wrap each superscript marker in the already-escaped text.
+def _with_markers(escaped: str, refs, bracket: bool = False) -> str:
+    """Wrap each footnote marker in the already-escaped text.
 
-    Re-scans the escaped string rather than trusting the raw offsets: escaping
-    leaves superscripts alone but shifts positions ("&" -> "&amp;"). The regex
-    finds markers in the same order in both strings, so `refs` -- already sorted
-    by position -- is consumed in step.
+    Two notations, chosen by the layer the string came from: `[^3]` for text a
+    human has edited (or the parsed baseline), a superscript glyph for raw OCR
+    content. Both scans return the same shape, so one loop serves both.
+
+    Re-scans the escaped string rather than trusting stored offsets: escaping
+    leaves both notations alone but shifts positions ("&" -> "&amp;").
     """
-    found = marker_digits(escaped)
+    found = bracket_markers(escaped) if bracket else marker_digits(escaped)
     if not found or len(found) != len(refs):
         return escaped
     out = []
     last = 0
     for (pos, n), ref in zip(found, refs):
+        # A bracket token is `[^` + digits + `]`; a superscript run is just the
+        # digits. The rendered glyph is the bare number either way.
+        width = len(f"[^{n}]") if bracket else len(str(n))
+        glyph = str(n) if bracket else escaped[pos:pos + width]
         out.append(escaped[last:pos])
-        glyph = escaped[pos:pos + len(str(n))]
         target = ref.get("target")
         if target:
             out.append(f'<sup class="fnm"><a href="#{html.escape(target, quote=True)}">'
@@ -144,7 +149,7 @@ def _with_markers(escaped: str, refs) -> str:
             # Unlinked on purpose: OCR dropped the note. Guessing here is the
             # failure mode spec section 6a rejected.
             out.append(f'<sup class="fnm">{glyph}</sup>')
-        last = pos + len(str(n))
+        last = pos + width
     out.append(escaped[last:])
     return "".join(out)
 
@@ -185,7 +190,7 @@ def _render_unit(unit, page_anchors: set) -> str:
 
     body = html.escape(text)
     if unit.get("footnote_refs"):
-        body = _with_markers(body, unit["footnote_refs"])
+        body = _with_markers(body, unit["footnote_refs"], bracket=True)
     # Notes need an id for their markers' href to land on.
     fid = (f' id="{html.escape(unit["id"], quote=True)}"'
            if unit.get("footnote_n") else "")
