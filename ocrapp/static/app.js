@@ -559,12 +559,18 @@ function paintBlock(id) {
     const guesses = assertedFields(id).length;
     el.classList.toggle("inf", guesses > 0);
     el.classList.toggle("inf-open", guesses > 0 && unvettedCount(id) > 0);
-    // The pair is rendered by blockContent() from ANN at paint time; here we
-    // only keep an already-rendered .bd-fix in sync without touching .bd-ocr,
-    // which must always stay the untouched original.
-    if (a.human_edited_content) {
-      const fix = el.querySelector(".bd-fix");
-      if (fix) fix.textContent = a.human_edited_content;
+    // blockContent() is the sole producer of the .bd/.bd-ocr/.bd-fix markup
+    // (also what makes ocrTextOf()'s selector safe). A first-time save has
+    // no .bd-fix to patch yet, and a cleared save must remove a stale one --
+    // both are shape changes, so re-render via the one producer rather than
+    // hand-patch a second copy of its branching.
+    const b = SCORES[id];
+    if (b) {
+      const old = [...el.querySelectorAll(".bd, .bd-ocr, .bd-fix")];
+      const tmp = document.createElement("template");
+      tmp.innerHTML = blockContent(b, SLUG);
+      old[0]?.before(...tmp.content.childNodes);
+      old.forEach(n => n.remove());
     }
   });
 }

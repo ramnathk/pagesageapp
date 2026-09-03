@@ -786,3 +786,122 @@ def test_ocr_text_of_is_pinned_to_the_ocr_half(repo_root):
     if it were the OCR original. ocrTextOf() must select `.bd-ocr` explicitly."""
     fn = _block_at(_js(repo_root), "function ocrTextOf(id)")
     assert ".bd-ocr" in fn
+
+
+def test_paint_block_renders_a_first_time_correction_live(repo_root):
+    """Round-1 review finding: blockContent() only builds the .bd-ocr/.bd-fix
+    pair from ANN at initial page load; paintBlock() ran on every save but
+    could only *patch* an already-existing .bd-fix. A block with no prior
+    correction therefore had no .bd-fix in the DOM, so saveField()'s first
+    edit was written to annotations.json but never appeared until a manual
+    reload -- exactly the bug the block-list-as-verification-surface design
+    exists to prevent.
+
+    This drives the real blockContent()/paintBlock() against a minimal fake
+    DOM (no jsdom in this repo) through three real transitions: no-fix ->
+    first fix, fix -> edited fix, fix -> cleared back to no-fix. A source
+    grep cannot see any of this; it has to actually run.
+    """
+    import subprocess
+    src = _js(repo_root)
+    parts = [_block_at(src, "function esc"), _block_at(src, "function renderTable"),
+             _block_at(src, "function blockContent"),
+             _block_at(src, "function annotated"),
+             _block_at(src, "const GUESSABLE"), _block_at(src, "function confirmedOf"),
+             _block_at(src, "function vetted"), _block_at(src, "function prefilledFields"),
+             _block_at(src, "function assertedFields"),
+             _block_at(src, "function unvettedCount"),
+             _block_at(src, "function view"),
+             _block_at(src, "function paintBlock")]
+    prog = """
+      // A minimal fake DOM: just enough of Element/Template for paintBlock()
+      // to run its real regeneration path (querySelectorAll, classList,
+      // <template> parsing, before(), remove()) against plain objects.
+      class Fake {
+        constructor(tag) { this.tag = tag; this.className = ''; this.children = []; }
+        get classList() {
+          const self = this;
+          return { toggle(name, on) {
+            const set = new Set(self.className.split(' ').filter(Boolean));
+            on ? set.add(name) : set.delete(name);
+            self.className = [...set].join(' ');
+          } };
+        }
+        matches(sel) {
+          return sel.split(',').map(s => s.trim()).some(s =>
+            s.startsWith('.') && this.className.split(' ').includes(s.slice(1)));
+        }
+        querySelectorAll(sel) {
+          const out = [];
+          const walk = n => n.children.forEach(c => { if (c.matches(sel)) out.push(c); walk(c); });
+          walk(this);
+          return out;
+        }
+        before(...nodes) {
+          const p = this.parent, i = p.children.indexOf(this);
+          p.children.splice(i, 0, ...nodes);
+          nodes.forEach(n => n.parent = p);
+        }
+        remove() {
+          const p = this.parent;
+          p.children.splice(p.children.indexOf(this), 1);
+        }
+        set innerHTML(html) {
+          // blockContent()'s text branch only ever emits <div class='...'>text</div>
+          // pairs; that is the only shape this fake template parser needs to cover.
+          this.children = [...html.matchAll(/<div class='([^']*)'[^>]*>([\\s\\S]*?)<\\/div>/g)]
+            .map(m => { const d = new Fake('div'); d.className = m[1]; d.text = m[2]; return d; });
+          this.children.forEach(c => c.parent = this);
+        }
+        get content() { return this; }
+        get childNodes() { return this.children; }
+      }
+      const document = { createElement: tag => new Fake(tag),
+        querySelectorAll: sel => ROOT.querySelectorAll(sel) };
+      const CSS = { escape: s => s };
+      const q = (s, r = document) => r.querySelectorAll(s);
+
+      const ANN = {}, PRE = {}, SCORES = {};
+      let SLUG = null;
+      const ROOT = new Fake('root');
+      function mkBlock(id) {
+        const blk = new Fake('div'); blk.className = 'blk'; blk.dataset = { id };
+        blk.matches = sel => sel.split(',').map(s => s.trim()).some(s =>
+          s === `.blk[data-id="${id}"]` || (s.startsWith('.') && blk.className.split(' ').includes(s.slice(1))));
+        blk.parent = ROOT; ROOT.children.push(blk);
+        return blk;
+      }
+      const serialize = blk => blk.querySelectorAll('.bd, .bd-ocr, .bd-fix')
+        .map(n => n.className + ':' + n.text).join('|');
+    """ + "\n".join(parts) + """
+      const b = { id: 'x1', type: 'text', ocr_content: 'raw ocr' };
+      SCORES['x1'] = b;
+      SLUG = 'book';
+      const blk = mkBlock('x1');
+      blk.innerHTML = blockContent(b, SLUG);   // page-load render, no correction yet
+
+      console.log('before:', serialize(blk));
+      ANN['x1'] = { human_edited_content: 'fixed text' };
+      paintBlock('x1');
+      console.log('first-edit:', serialize(blk));
+
+      ANN['x1'] = { human_edited_content: 'fixed text v2' };
+      paintBlock('x1');
+      console.log('re-edit:', serialize(blk));
+
+      ANN['x1'] = { human_edited_content: null };
+      paintBlock('x1');
+      console.log('cleared:', serialize(blk));
+    """
+    r = subprocess.run(["node", "-e", prog], capture_output=True, text=True,
+                       env=_node_env())
+    assert r.returncode == 0, r.stderr
+    lines = r.stdout.strip().splitlines()
+    assert lines[0] == "before: bd:raw ocr"
+    assert lines[1] == "first-edit: bd bd-ocr:raw ocr|bd bd-fix:fixed text", (
+        "a first-time correction must render .bd-fix immediately, not wait for reload"
+    )
+    assert lines[2] == "re-edit: bd bd-ocr:raw ocr|bd bd-fix:fixed text v2"
+    assert lines[3] == "cleared: bd:raw ocr", (
+        "clearing a correction back to nothing must remove the stale .bd-fix"
+    )
