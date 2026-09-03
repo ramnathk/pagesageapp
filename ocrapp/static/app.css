@@ -362,6 +362,10 @@ body.railhid .railgrip { display: none; }
   -webkit-mask-image: var(--icon-sparkles); mask-image: var(--icon-sparkles); }
 .blk.skip { opacity: .45; text-decoration-thickness: 1px; }
 .blk.skip .bd { text-decoration: line-through; text-decoration-color: #bbb; }
+/* Human follow-up, deliberately not the machine's attention colours: a todo
+   you set is not a defect the OCR found. --c-human already means "a person
+   did this", which is exactly what this flag is. */
+.blk.flagged { box-shadow: inset 3px 0 0 var(--c-human); }
 #toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
   background: #111; color: #fff; font: 600 12px system-ui; padding: 8px 14px;
   border-radius: 6px; opacity: 0; pointer-events: none; transition: opacity .15s;

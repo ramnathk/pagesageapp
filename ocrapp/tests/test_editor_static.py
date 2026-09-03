@@ -638,3 +638,31 @@ def test_removing_a_link_strips_only_that_rows_token(repo_root):
     lines = r.stdout.split("\n")
     lines = [l for l in lines if l.strip()]
     assert lines == ["ok"] * 4, lines
+
+
+def test_flagged_checkbox_exists(repo_root):
+    html = (repo_root / "ocrapp" / "static" / "index.html").read_text(encoding="utf-8")
+    assert 'id="edFlagged"' in html
+
+
+def test_flagged_stays_out_of_the_machine_attention_rule(repo_root):
+    """`needsWork()` is machine-found problems only, by design.
+
+    A human's own follow-up entering that rule would put personal todos in the
+    same n/N cursor as OCR defects, which is the distinction this flag exists
+    to preserve.
+    """
+    assert "flagged" not in _block_at(_js(repo_root), "function needsWork")
+
+
+def test_resolve_link_defaults_flagged_true(repo_root):
+    """A newly-linked marker lands at the end of the text, not yet in place.
+
+    resolveLink() must default `flagged` to true so the human sees a
+    follow-up reminder to drag the token into position -- but it must stay a
+    plain, clearable toggle, not a second machine flag.
+    """
+    body = _block_at(_js(repo_root), "function resolveLink(row)")
+    assert "flagged" in body
+    assert "F.flagged.checked = true" in body
+    assert "saveField({ flagged: true })" in body

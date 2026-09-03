@@ -261,6 +261,10 @@ function resolveLink(row) {
   if (!F.text.value) F.text.value = SCORES[SEL].parsed_content;
   F.text.value = F.text.value.trimEnd() + "[^" + b.footnote_n + "]";
   commitLinks();
+  // The marker is in the block but not yet in the right place -- flag it as
+  // a follow-up. A plain, clearable toggle: nothing else sets this.
+  F.flagged.checked = true;
+  saveField({ flagged: true });
 }
 
 // Removes the occurrence-th (0-based) "[^n]" token from text, left to right.
@@ -472,6 +476,7 @@ function paintBlock(id) {
     // and must honour the header prefill too, so it reads the merged view.
     el.classList.toggle("ann", annotated(a));
     el.classList.toggle("skip", !!v.skip);
+    el.classList.toggle("flagged", !!(ANN[id] && ANN[id].flagged));
     // Inferred-value marker. Keyed to asserted guesses only -- every block has
     // a script and a skip prefill, so marking those would flag all 261 blocks
     // in the fixture and mean nothing.
@@ -525,6 +530,7 @@ function select(id) {
   F.lang.value = a.language ?? "";
   F.script.value = a.script ?? "";
   F.skip.checked = !!a.skip;
+  F.flagged.checked = !!a.flagged;
   F.notes.value = a.notes ?? "";
   paintInfIcons(id);
 }
@@ -638,7 +644,7 @@ function typing(e) {
 }
 
 function wireEditor() {
-  ["id", "text", "type", "lang", "script", "skip", "notes", "fn", "fnWrap"].forEach(k => {
+  ["id", "text", "type", "lang", "script", "skip", "flagged", "notes", "fn", "fnWrap"].forEach(k => {
     F[k] = document.getElementById("ed" + k[0].toUpperCase() + k.slice(1));
   });
   document.getElementById("edClose").onclick = closeEditor;
@@ -665,6 +671,8 @@ function wireEditor() {
   F.lang.addEventListener("change", () => saveField({ language: F.lang.value || null }));
   F.script.addEventListener("change", () => saveField({ script: F.script.value || null }));
   F.skip.addEventListener("change", () => saveField({ skip: F.skip.checked }));
+  F.flagged.addEventListener("change", () =>
+    saveField({ flagged: F.flagged.checked || null }));
 
   document.addEventListener("keydown", e => {
     if (e.key === "Escape") {
