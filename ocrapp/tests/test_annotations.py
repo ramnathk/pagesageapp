@@ -186,3 +186,37 @@ def test_confirmation_coexists_with_a_real_edit(tmp_path):
                prefill=ann.defaults_for(REFS))
     assert ann.load(tmp_path)["b-p1-004"] == {"unit_type": "mula",
                                               "confirmed": ["script"]}
+
+
+def test_load_names_the_file_when_the_json_is_broken(tmp_path):
+    """A corrupt annotations.json must not surface as a bare decode error.
+
+    Every page read goes through load(), so an unhelpful traceback here took
+    down the whole app with nothing pointing at the cause. Observed for real:
+    two servers on one books directory left two JSON documents in one file.
+    """
+    import pytest
+    from ocrapp import annotations as ann
+    (tmp_path / "annotations.json").write_text('{"a": 1}\n}garbage\n', encoding="utf-8")
+    with pytest.raises(ValueError) as e:
+        ann.load(tmp_path)
+    assert "annotations.json" in str(e.value)
+    assert "cannot be regenerated" in str(e.value)
+
+
+def test_save_truncates_when_the_new_content_is_shorter(tmp_path):
+    """The actual corruption mechanism: shorter write over longer content.
+
+    A plain write left the old file's tail in place, so the result parsed as
+    one valid document followed by junk. Atomic replace makes truncation
+    structural rather than something the write has to remember.
+    """
+    import json
+    from ocrapp import annotations as ann
+    ann.save(tmp_path, {"b" + str(i): {"human_edited_content": "x" * 200}
+                        for i in range(20)})
+    ann.save(tmp_path, {"b0": {"flagged": True}})
+    raw = (tmp_path / "annotations.json").read_text(encoding="utf-8")
+    assert json.loads(raw) == {"b0": {"flagged": True}}, "no tail left behind"
+    # And no temp files survive a successful write.
+    assert list(tmp_path.glob("*.tmp*")) == []

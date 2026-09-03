@@ -7,6 +7,7 @@ merges rather than replaces so a partial patch can never truncate a record.
 """
 from __future__ import annotations
 import json
+import os
 from pathlib import Path
 
 FILENAME = "annotations.json"
@@ -24,15 +25,37 @@ def load(ocr_dir) -> dict:
     p = path_for(ocr_dir)
     if not p.exists():
         return {}
-    return json.loads(p.read_text(encoding="utf-8"))
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        # Every read path in the app goes through here, so a raw decode error
+        # surfaces as a 500 on every page with nothing naming the file. This is
+        # the one artifact that cannot be rebuilt: say where it is and what is
+        # wrong, and let the human repair it by hand.
+        raise ValueError(
+            f"{p} is not valid JSON ({e}). It is hand-made and cannot be "
+            f"regenerated -- repair it rather than deleting it; `git diff` on "
+            f"it shows what changed."
+        ) from e
 
 
 def save(ocr_dir, data) -> None:
+    """Write the whole file atomically.
+
+    Two editors on the same book -- or one interrupted write -- must not be
+    able to leave a half-file behind. A plain write of shorter content over
+    longer leaves the old tail in place, producing two JSON documents in one
+    file and taking down every page until someone edits it by hand. Observed
+    in practice with two uvicorn servers on the same books directory.
+    """
+    p = path_for(ocr_dir)
     # sort_keys keeps git diffs to the records that actually changed.
-    path_for(ocr_dir).write_text(
-        json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
-        encoding="utf-8",
-    )
+    body = json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+    # Same directory, so os.replace is a rename within one filesystem: atomic,
+    # and it truncates by construction rather than by remembering to.
+    tmp = p.with_name(p.name + f".tmp{os.getpid()}")
+    tmp.write_text(body, encoding="utf-8")
+    os.replace(tmp, p)
 
 
 def update(ocr_dir, block_id: str, patch: dict, prefill: dict | None = None) -> dict:

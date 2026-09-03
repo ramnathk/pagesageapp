@@ -316,6 +316,9 @@ body.railhid .railgrip { display: none; }
    link channel already uses (.blk.w-fn, .fnwarn); this file spells that colour
    literally rather than via a token. */
 .edlink.stale .edlink-id { border-color: #b45309; }
+/* A pasted id that resolved to nothing. The toast fades; this does not, so the
+   row does not sit there looking half-linked with no reason visible. */
+.edlink.bad .edlink-id { border-color: #dc2626; background: #fef2f2; }
 /* Selection ring, distinct from hover highlight. */
 .blk.sel { outline: 2px solid #111; outline-offset: 1px; background: #11111108; }
 .bx.sel { box-shadow: 0 0 0 2px #111; }

@@ -246,12 +246,21 @@ function addLinkRow(link) {
 function resolveLink(row) {
   const inp = row.querySelector(".edlink-id");
   const num = row.querySelector(".edlink-n");
-  const id = inp.value.trim();
+  // Block ids are lowercase by construction (mint_id), so a pasted id that
+  // only differs in case is the same id -- typing "Kalikapurana-..." should
+  // not read as a different block. Anything else stays a genuine miss.
+  const id = inp.value.trim().toLowerCase();
+  if (id !== inp.value.trim()) inp.value = id;
   const b = SCORES[id];
+  // A rejected row keeps no label, so mark it: the toast fades and would
+  // otherwise leave a row that looks half-linked with no reason showing.
+  row.classList.remove("bad");
   if (!id) return;
-  if (!b) return toast("no block with that id on a loaded page");
-  if (b.type !== "references" || b.footnote_n == null)
+  if (!b) { row.classList.add("bad"); return toast("no block with that id on a loaded page"); }
+  if (b.type !== "references" || b.footnote_n == null) {
+    row.classList.add("bad");
     return toast("that block is not a numbered footnote");
+  }
   num.textContent = "[^" + b.footnote_n + "]";
   // Pin the target's content hash so a later re-OCR that moves block ids is
   // detectable rather than silent (spec 3.2).
