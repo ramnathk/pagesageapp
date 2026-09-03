@@ -10,9 +10,10 @@ let LOWCONF_MIN = 0.60;  // on its worst single token — catches localized dama
 const q = (s, r = document) => r.querySelectorAll(s);
 let TOAST_TIMER;
 
-// Book-wide counts. Loaded once per book from /summary, because the editor
-// loads one page at a time and must keep doing so -- blocks.json extrapolates
-// to ~21 MB for an 868-page volume.
+// Book-wide counts, recomputed client-side (see computeTotals()) from
+// SCORES/ANN -- the same data already resident for the rail -- rather than
+// fetched from /summary. Every mutation repaints this alongside the rail, so
+// the header scoreboard can never go stale the way a once-per-load fetch did.
 let TOTALS = {};
 let SCORE_FILTER = null;
 
@@ -49,6 +50,25 @@ function wireScore() {
     paintScore(TOTALS);
     paintRail();
   });
+}
+
+// Recomputed client-side from SCORES/ANN -- the same predicates the rail's
+// issueRows() uses -- rather than refetched from /summary. Every block is
+// already resident in the frontend, so this is cheaper than a fetch and,
+// more importantly, removes the second source of truth: a refetch can still
+// disagree with the rail for the length of one round trip, which is this
+// bug in a subtler form.
+function computeTotals() {
+  const t = { total: 0, fn: 0, low: 0, edited: 0, unreviewed: 0 };
+  for (const b of Object.values(SCORES)) {
+    t.total++;
+    if (isLow(b)) t.low++;
+    const f = fnCounts(b);
+    if (f.orphan || f.uncited) t.fn++;
+    if (annotated(ANN[b.id])) t.edited++;
+  }
+  for (let p = 1; p <= RAIL_N; p++) if (!isReviewed(p)) t.unreviewed++;
+  return t;
 }
 
 function wireMenu() {
@@ -633,6 +653,7 @@ async function saveField(patch) {
   ANN[id] = { ...(ANN[id] || {}), ...patch };
   paintBlock(id);
   paintRail();   // an edit changes the page's `ann` count
+  TOTALS = computeTotals(); paintScore(TOTALS);   // and the book-wide `edited` count
   const r = await fetch(`/api/books/${SLUG}/blocks/${encodeURIComponent(id)}`, {
     method: "PUT",
     headers: { "content-type": "application/json" },
@@ -645,6 +666,7 @@ async function saveField(patch) {
     const saved = await r.json();
     if (Object.keys(saved).length) ANN[id] = saved; else delete ANN[id];
     toast("saved"); paintBlock(id); paintRail();
+    TOTALS = computeTotals(); paintScore(TOTALS);
     if (id === SEL) paintInfIcons(id);   // server response is the truth
   } else toast("save failed");
 }
@@ -1171,13 +1193,16 @@ async function saveReviewed(p, on) {
   const key = reviewKey(p);
   ANN[key] = { ...(ANN[key] || {}), reviewed: on };
   paintRail();
+  TOTALS = computeTotals(); paintScore(TOTALS);   // a stamp changes `unreviewed`
   const r = await fetch(`/api/books/${SLUG}/blocks/${encodeURIComponent(key)}`, {
     method: "PUT",
     headers: { "content-type": "application/json" },
     body: JSON.stringify({ reviewed: on }),
   });
-  if (r.ok) { ANN[key] = await r.json(); paintRail(); }
-  else toast("save failed");
+  if (r.ok) {
+    ANN[key] = await r.json(); paintRail();
+    TOTALS = computeTotals(); paintScore(TOTALS);
+  } else toast("save failed");
 }
 
 function buildRail(n, go) {
@@ -1308,10 +1333,6 @@ async function main() {
   Object.assign(ANN,
     await (await fetch(`/api/books/${slug}/annotations`)).json());
 
-  const summary = await (await fetch(`/api/books/${slug}/summary`)).json();
-  TOTALS = summary.totals || {};
-  paintScore(TOTALS);
-
   document.getElementById("legend").innerHTML = Object.entries(TYPE_COLORS)
     .map(([t, c]) => `<span class='lg'><i style='background:${c}'></i>${t}</span>`).join("");
 
@@ -1335,6 +1356,10 @@ async function main() {
   wireEditor();
   orderedIds().forEach(paintBlock);
   buildRail(n, nav.go);
+  // Same client-side computation as every later repaint, so load and post-edit
+  // states can never disagree -- there is only the one way to get these numbers.
+  TOTALS = computeTotals();
+  paintScore(TOTALS);
 }
 
 main();

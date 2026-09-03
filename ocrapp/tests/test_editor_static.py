@@ -9,6 +9,7 @@ until someone is actually typing into the editor:
    an `s` into the text area.
 """
 from __future__ import annotations
+import json
 import re
 
 
@@ -990,3 +991,45 @@ def test_score_filter_selects_matching_issue_rows(repo_root):
     rail = _block_at(js, "function paintRail(")
     assert "issueRows(SCORE_FILTER)" in rail or "issueRows(SCORE_FILTER" in rail
     assert "paintIssueRows(" in rail
+
+
+def test_compute_totals_reflects_an_edit_made_after_load(repo_root):
+    """Blocking finding from the whole-branch review: TOTALS was fetched once
+    from /summary in main() and never recomputed, so the header scoreboard
+    went stale the instant saveField()/saveReviewed() changed what `edited`
+    or `unreviewed` count -- while the rail, which derives its rows from
+    SCORES/ANN on every repaint, updated live. This drives the real
+    computeTotals() (pure over SCORES/ANN/RAIL_N, no DOM needed) through an
+    edit added after the initial load and asserts the `edited` total actually
+    moves, not just that the function exists."""
+    src = _js(repo_root)
+    parts = [_block_at(src, "function isLow"), _block_at(src, "function fnCounts"),
+              _block_at(src, "function annotated"),
+              _block_at(src, "function reviewKey"), _block_at(src, "function isReviewed"),
+              _block_at(src, "function computeTotals")]
+    prog = ("let RAIL_N = 2;\n"
+            "let LOWCONF = 0.85, LOWCONF_MIN = 0.60;\n"
+            "const SCORES = {\n"
+            "  b1: { id: 'b1', page: 1, confidence: 0.99 },\n"
+            "  b2: { id: 'b2', page: 1, confidence: 0.99 },\n"
+            "  b3: { id: 'b3', page: 2, confidence: 0.99 },\n"
+            "};\n"
+            "const ANN = { 'page:1': { reviewed: true } };\n"
+            + "\n".join(parts) + "\n"
+            "console.log('before', JSON.stringify(computeTotals()));\n"
+            "ANN['b1'] = { human_edited_content: 'a fix' };\n"
+            "console.log('after', JSON.stringify(computeTotals()));\n")
+    import subprocess
+    r = subprocess.run(["node", "-e", prog], capture_output=True, text=True,
+                       env=_node_env())
+    assert r.returncode == 0, r.stderr
+    lines = r.stdout.strip().splitlines()
+    before = json.loads(lines[0].split(" ", 1)[1])
+    after = json.loads(lines[1].split(" ", 1)[1])
+    assert before["edited"] == 0, before
+    assert after["edited"] == 1, after
+    assert before["total"] == 3 and after["total"] == 3
+    assert before["unreviewed"] == 1 and after["unreviewed"] == 1, (
+        "page 1 was already stamped reviewed; page 2 was not and neither edit "
+        "touched review state"
+    )
