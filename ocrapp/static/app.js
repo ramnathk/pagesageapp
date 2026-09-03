@@ -263,12 +263,36 @@ function resolveLink(row) {
   commitLinks();
 }
 
+// Removes the occurrence-th (0-based) "[^n]" token from text, left to right.
+// A pure string op so two rows sharing the same N can be tested without a
+// DOM: token stripping must hit the token belonging to THIS row, not just
+// the first one with a matching number. No-op if that occurrence isn't
+// there (e.g. the human already deleted it by hand) -- scanning blind would
+// otherwise strip a different row's token instead.
+function stripNthToken(text, n, occurrence) {
+  const token = "[^" + n + "]";
+  let from = 0;
+  for (let i = 0; i <= occurrence; i++) {
+    const at = text.indexOf(token, from);
+    if (at === -1) return text;
+    if (i === occurrence) return text.slice(0, at) + text.slice(at + token.length);
+    from = at + token.length;
+  }
+  return text;
+}
+
 function removeLink(row) {
   const n = (row.querySelector(".edlink-n").textContent.match(/\d+/) || [])[0];
+  // Which same-numbered row this is, read while the row is still in the DOM
+  // -- removing it first would make every row after it look one earlier.
+  const siblings = [...document.querySelectorAll("#edLinks .edlink")];
+  const sameN = siblings.filter(r =>
+    (r.querySelector(".edlink-n").textContent.match(/\d+/) || [])[0] === n);
+  const occurrence = sameN.indexOf(row);
   row.remove();
   // Strip the token too. Left behind, it would out-number the refs list and
   // _with_markers() would abandon every marker in the block.
-  if (n) F.text.value = F.text.value.replace("[^" + n + "]", "");
+  if (n) F.text.value = stripNthToken(F.text.value, n, occurrence);
   commitLinks();
 }
 

@@ -608,3 +608,33 @@ def test_number_is_rendered_not_typed(repo_root):
     body = _block_at(_js(repo_root), "function addLinkRow")
     assert "edlink-n" in body
     assert 'createElement("span")' in body, "the number is a label, not an input"
+
+
+def test_removing_a_link_strips_only_that_rows_token(repo_root):
+    """Two links can legitimately share the same N (apply_links appends one
+    ref per link with no dedup), so removal must target the token belonging
+    to THIS row -- the k-th "[^n]" for the k-th same-numbered row -- not just
+    the first match. Getting this wrong desyncs the marker count from the
+    refs list, and _with_markers() responds by blanking every marker in the
+    block, correct ones included.
+    """
+    import subprocess
+    src = _js(repo_root)
+    prog = _block_at(src, "function stripNthToken") + """
+      const cases = [
+        // two [^3]s, remove the second row (occurrence 1) -> second token gone
+        [stripNthToken("a[^3]b[^3]c", "3", 1), "a[^3]bc"],
+        // two [^3]s, remove the first row (occurrence 0) -> first token gone
+        [stripNthToken("a[^3]b[^3]c", "3", 0), "ab[^3]c"],
+        // token already hand-deleted: no match at that occurrence -> unchanged
+        [stripNthToken("ab[^3]c", "3", 1), "ab[^3]c"],
+        // mixed numbers: stripping [^3] must not touch [^12] (substring guard)
+        [stripNthToken("a[^3]b[^12]c", "3", 0), "ab[^12]c"],
+      ];
+      for (const [got, want] of cases) console.log(got === want ? "ok" : "FAIL:" + got);
+    """
+    r = subprocess.run(["node", "-e", prog], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+    lines = r.stdout.split("\n")
+    lines = [l for l in lines if l.strip()]
+    assert lines == ["ok"] * 4, lines
