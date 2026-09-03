@@ -10,6 +10,64 @@ let LOWCONF_MIN = 0.60;  // on its worst single token — catches localized dama
 const q = (s, r = document) => r.querySelectorAll(s);
 let TOAST_TIMER;
 
+// Book-wide counts. Loaded once per book from /summary, because the editor
+// loads one page at a time and must keep doing so -- blocks.json extrapolates
+// to ~21 MB for an 868-page volume.
+let TOTALS = {};
+let SCORE_FILTER = null;
+
+const SCORE_KINDS = [
+  ["fn", "refs", "orphaned markers and uncited notes"],
+  ["low", "low conf", "blocks the OCR is unsure of"],
+  ["edited", "edited", "blocks you have changed"],
+  ["unreviewed", "unreviewed", "pages not yet stamped"],
+];
+
+// A cleared category renders at zero in a done state rather than disappearing:
+// a count that vanishes when cleared destroys the evidence of progress and
+// reappears confusingly when a later edit reintroduces the issue.
+function paintScore(totals) {
+  const el = document.getElementById("score");
+  if (!el) return;
+  el.innerHTML = SCORE_KINDS.map(([k, label, tip]) => {
+    const n = totals[k] || 0;
+    const on = SCORE_FILTER === k ? " on" : "";
+    return `<button class="sc${n ? "" : " zero"}${on}" data-kind="${k}"
+      title="${esc(tip)} — click to filter" aria-pressed="${SCORE_FILTER === k}"
+      >${esc(label)} <span class="scn">${n}</span></button>`;
+  }).join("");
+}
+
+function wireScore() {
+  const el = document.getElementById("score");
+  if (!el) return;
+  el.addEventListener("click", e => {
+    const btn = e.target.closest(".sc");
+    if (!btn) return;
+    const kind = btn.dataset.kind;
+    SCORE_FILTER = SCORE_FILTER === kind ? null : kind;
+    paintScore(TOTALS);
+    RAIL_FILTER = SCORE_FILTER
+      ? { fn: "fn", low: "lowconf", edited: "attn", unreviewed: "unrev" }[SCORE_FILTER] || "all"
+      : "all";
+    paintRail();
+  });
+}
+
+function wireMenu() {
+  const btn = document.getElementById("menuBtn");
+  const menu = document.getElementById("menu");
+  if (!btn || !menu) return;
+  const setOpen = open => {
+    menu.hidden = !open;
+    btn.setAttribute("aria-expanded", String(open));
+  };
+  btn.addEventListener("click", () => setOpen(menu.hidden));
+  document.addEventListener("click", e => {
+    if (!menu.hidden && !menu.contains(e.target) && e.target !== btn) setOpen(false);
+  });
+}
+
 function toast(msg) {
   const t = document.getElementById("toast");
   t.textContent = msg; t.classList.add("show");
@@ -898,7 +956,10 @@ function wire() {
       .then(() => toast("copied " + el.textContent.trim()));
   }));
   wireThresholds();
-  document.getElementById("attnCount").onclick = () => moveWork(1);
+  wireScore();
+  wireMenu();
+  const attnBtn = document.getElementById("attnCount");
+  if (attnBtn) attnBtn.onclick = () => moveWork(1);
   document.getElementById("tgBoxes").onchange = e =>
     q(".overlay").forEach(o => o.classList.toggle("hide", !e.target.checked));
   document.getElementById("tgLabels").onchange = e =>
@@ -1211,6 +1272,10 @@ async function main() {
   const n = imp.pages;
   Object.assign(ANN,
     await (await fetch(`/api/books/${slug}/annotations`)).json());
+
+  const summary = await (await fetch(`/api/books/${slug}/summary`)).json();
+  TOTALS = summary.totals || {};
+  paintScore(TOTALS);
 
   document.getElementById("legend").innerHTML = Object.entries(TYPE_COLORS)
     .map(([t, c]) => `<span class='lg'><i style='background:${c}'></i>${t}</span>`).join("");

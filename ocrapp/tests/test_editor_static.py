@@ -683,3 +683,50 @@ def test_resolve_link_defaults_flagged_true(repo_root):
     assert "flagged" in body
     assert "F.flagged.checked = true" in body
     assert "saveField({ flagged: true })" in body
+
+
+# --- Task 4: two-row header with the scoreboard ------------------------------
+
+def test_header_is_two_rows(repo_root):
+    html = (repo_root / "ocrapp" / "static" / "index.html").read_text(encoding="utf-8")
+    assert 'id="score"' in html, "row 2 (the scoreboard) is missing"
+    assert 'id="menu"' in html, "the overflow menu is missing"
+
+
+def test_view_toggles_moved_into_the_menu(repo_root):
+    """Set-once-per-session preferences do not earn permanent header pixels."""
+    html = (repo_root / "ocrapp" / "static" / "index.html").read_text(encoding="utf-8")
+    menu = html[html.index('id="menu"'):]
+    menu = menu[:menu.index("</div>", menu.index("</div>") + 1) + 6]
+    for control in ("tgBoxes", "tgLabels", "tgLowconf"):
+        assert control in menu, f"{control} should live in the overflow menu"
+
+
+def test_scoreboard_counts_are_clickable_filters(repo_root):
+    """The count and the filter are one control, not two halves.
+
+    Before this, the rail filtered without counting and the header counted
+    without filtering.
+    """
+    js = _js(repo_root)
+    assert "SCORE_FILTER" in js
+    assert "paintScore" in js
+
+
+def test_cleared_categories_stay_visible(repo_root):
+    """A category that vanishes at zero destroys the evidence of progress."""
+    js = _js(repo_root)
+    block = _block_at(js, "function paintScore")
+    assert "zero" in block, "a cleared count needs a done-state class, not removal"
+
+
+def test_threshold_popover_ids_survive_the_move_into_the_menu(repo_root):
+    """The ⚙ popover's four ids are wired by wireThresholds() and the legend
+    painter; moving them into #menu must not drop or rename any of them, or
+    per-book confidence cutoffs (config.py, test_config.py) silently break."""
+    html = (repo_root / "ocrapp" / "static" / "index.html").read_text(encoding="utf-8")
+    # #menu is the last thing in .bar; id="railTog" is the next id in the
+    # document, so slicing up to it reliably bounds the whole menu element.
+    menu = html[html.index('id="menu"'):html.index('id="railTog"')]
+    for control in ("thrAvg", "thrMin", "thrSave", "legend"):
+        assert control in menu, f"{control} must survive the move into #menu"

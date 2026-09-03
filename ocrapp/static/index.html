@@ -8,69 +8,63 @@
 </head>
 <body>
   <div class="bar">
-    <h1><a href="/preview/" title="all texts">PageSage</a></h1>
-    <!-- Which book, and the way out to the rest of them. First in the bar
-         because it scopes everything to its right. The title is spelled out
-         beside the picker rather than left as the <select>'s own value, which
-         is easy to lose track of while reading a page. -->
-    <div class="grp">
-      <span class="grpl">book</span>
-      <select id="bookPick" title="switch book"></select>
-      <span id="bookTitle" class="bookt"></span>
-    </div>
-    <!-- Grouped by what each control acts on, not by widget type: these two
-         change how the SCAN draws its overlay. -->
-    <div class="grp">
-      <span class="grpl">scan</span>
-      <div class="tgs">
-        <label class="tg"><input type="checkbox" id="tgBoxes" checked> boxes</label>
-        <label class="tg"><input type="checkbox" id="tgLabels"> labels</label>
+    <div class="barrow">
+      <h1><a href="/preview/" title="all texts">PageSage</a></h1>
+      <!-- Which book, and the way out to the rest of them. First in the bar
+           because it scopes everything to its right. The title is spelled out
+           beside the picker rather than left as the <select>'s own value, which
+           is easy to lose track of while reading a page. -->
+      <div class="grp">
+        <select id="bookPick" title="switch book"></select>
+        <span id="bookTitle" class="bookt"></span>
       </div>
+      <nav class="nav">
+        <button id="navPrev" title="previous page">&#9664;</button>
+        <!-- Number input, not a link per page: constant width at any book size. -->
+        <input type="number" id="navPage" min="1" value="1" aria-label="page">
+        <span class="navof">/ <span id="navMax">1</span></span>
+        <button id="navNext" title="next page">&#9654;</button>
+      </nav>
+      <!-- The book-level work counter: how many blocks still need a human, and
+           the jump into them. -->
+      <button class="attn" id="attnCount" hidden
+              title="blocks needing attention — click to jump, or press n">
+        <span class="ico i-triangle-alert"></span><span class="attnn">0</span>
+        <span class="attnl">need attention</span>
+      </button>
+      <button id="menuBtn" class="menub" aria-expanded="false"
+              aria-controls="menu" title="view options">&#8943;</button>
     </div>
-    <!-- ...while this changes how the TEXT reads, and so travels with the
-         cutoffs that decide what it emphasises. -->
-    <div class="grp">
-      <span class="grpl">text</span>
-      <div class="tgs">
-        <label class="tg" title="fade blocks that scored above the cutoffs, leaving the shaky ones">
-          <input type="checkbox" id="tgLowconf"> dim clean</label>
-      </div>
-      <!-- Outside .tgs on purpose: that container is `overflow: hidden` to clip
-           the segmented control's corners, which would also clip this popover. -->
-      <details class="key">
-        <summary class="tg" title="confidence cutoffs &amp; colour key">⚙</summary>
-        <div class="keypop">
-          <div class="thr">
-            <div class="thrhd">low-confidence cutoffs</div>
-            <label>avg <input type="number" id="thrAvg" step="0.01" min="0" max="1"></label>
-            <label>min <input type="number" id="thrMin" step="0.01" min="0" max="1"></label>
-            <button id="thrSave">save</button>
-            <div class="thrnote">Flags a block when its average score, or its
-              worst single token, falls below these. Saved to books.yaml.</div>
-          </div>
-          <div class="thrhd thrhd2">block types</div>
-          <div id="legend" class="legend"></div>
+    <!-- Row 2: what is left to do, book-wide. Each count filters the rail to
+         exactly its set, so the number and the way into it are one control. -->
+    <div class="barrow barscore" id="score"></div>
+    <div id="menu" class="menu" hidden>
+      <!-- Set-once-per-session view preferences: how the SCAN overlay draws,
+           and whether the TEXT pane dims blocks that are already clean. One
+           segmented control, since all three are the same kind of toggle. -->
+      <div class="grp">
+        <span class="grpl">view</span>
+        <div class="tgs">
+          <label class="tg"><input type="checkbox" id="tgBoxes" checked> boxes</label>
+          <label class="tg"><input type="checkbox" id="tgLabels"> labels</label>
+          <label class="tg" title="fade blocks that scored above the cutoffs, leaving the shaky ones">
+            <input type="checkbox" id="tgLowconf"> dim clean</label>
         </div>
-      </details>
+      </div>
+      <div class="thr">
+        <div class="thrhd">low-confidence cutoffs</div>
+        <label>avg <input type="number" id="thrAvg" step="0.01" min="0" max="1"></label>
+        <label>min <input type="number" id="thrMin" step="0.01" min="0" max="1"></label>
+        <button id="thrSave">save</button>
+        <div class="thrnote">Flags a block when its average score, or its
+          worst single token, falls below these. Saved to books.yaml.</div>
+      </div>
+      <div class="thrhd thrhd2">block types</div>
+      <div id="legend" class="legend"></div>
+      <!-- `book` is a navigation link, not a view toggle, so it stands alone. -->
+      <a class="blink" id="bookView" href="#" target="_blank"
+         title="the reflowed reading view, built fresh from current annotations">book &#8599;</a>
     </div>
-    <!-- The book-level work counter: how many blocks still need a human, and
-         the jump into them. Sits next to the text controls because `n` moves the
-         text pane, and before `book ↗` because it is about work, not output. -->
-    <button class="attn" id="attnCount" hidden
-            title="blocks needing attention — click to jump, or press n">
-      <span class="ico i-triangle-alert"></span><span class="attnn">0</span>
-      <span class="attnl">need attention</span>
-    </button>
-    <!-- `book` is a navigation link, not a view toggle, so it stands alone. -->
-    <a class="blink" id="bookView" href="#" target="_blank"
-       title="the reflowed reading view, built fresh from current annotations">book ↗</a>
-    <nav class="nav">
-      <button id="navPrev" title="previous page">&#9664;</button>
-      <!-- Number input, not a link per page: constant width at any book size. -->
-      <input type="number" id="navPage" min="1" value="1" aria-label="page">
-      <span class="navof">/ <span id="navMax">1</span></span>
-      <button id="navNext" title="next page">&#9654;</button>
-    </nav>
   </div>
   <!-- A worklist, not a thumbnail strip: page number + status counters, all
        derived client-side from data main() already loaded. -->
