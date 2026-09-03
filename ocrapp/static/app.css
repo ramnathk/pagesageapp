@@ -402,7 +402,7 @@ body.railhid .rail { width: 0; overflow: hidden; border-right: 0; }
 /* One button, two homes. Shown, it sits at the rail's top-right corner; hidden,
    it detaches to the viewport edge -- it is the only way back, so it must not
    collapse with the pane it controls. */
-.railtog { position: fixed; top: 52px; left: calc(var(--railw) - 18px);
+.railtog { position: fixed; top: calc(var(--barh) + 6px); left: calc(var(--railw) - 18px);
   z-index: 22; width: 16px; height: 22px; padding: 0;
   border: 1px solid #0002; border-radius: 3px; background: #fff; color: #666;
   font: 600 10px system-ui; cursor: pointer; }

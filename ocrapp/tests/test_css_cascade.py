@@ -82,16 +82,21 @@ def test_lowconf_is_a_second_red_bar_and_nothing_else(repo_root):
 
 
 def test_no_pane_hardcodes_the_header_height(repo_root):
-    """Panes must track --barh, not a magic 46px.
+    """Panes must track --barh, not a magic 46px or 52px.
 
     Bug B10: the header wrapped to 71px while .ed stayed pinned at 44px, so
     the header overlapped the editor. Any pane that hardcodes the height
-    reintroduces it the moment the bar's height changes.
+    reintroduces it the moment the bar's height changes. Derived offsets
+    (.scan +10px, .railtog +6px) must also use calc() so they stay in sync.
     """
     css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
     assert "--barh:" in css, "--barh must be declared on :root"
-    offenders = re.findall(r"top:\s*46px", css)
-    assert offenders == [], f"{len(offenders)} selector(s) hardcode the bar height"
+    # Catch the base height and any derived offsets that should use calc()
+    offenders = re.findall(r"top:\s*(?:46|52)px", css)
+    assert offenders == [], f"{len(offenders)} selector(s) hardcode bar-coupled heights"
+    # Verify the derived offsets use calc()
+    assert "calc(var(--barh) + 10px)" in css, ".scan must use calc(var(--barh) + 10px)"
+    assert "calc(var(--barh) + 6px)" in css, ".railtog must use calc(var(--barh) + 6px)"
 
 
 def test_popover_is_not_nested_in_an_overflow_hidden_container(repo_root):
