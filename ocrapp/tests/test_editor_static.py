@@ -269,6 +269,20 @@ def test_reviewed_control_is_a_toggle_not_a_checkbox(repo_root):
 # These EXECUTE the real functions under node rather than grepping for them,
 # so the vetting rules are actually exercised, not just asserted to exist.
 
+
+def _node_env() -> dict:
+    """Environment for a node subprocess whose stdout gets string-compared.
+
+    node colourises non-string values -- `console.log(false)` prints
+    `\\x1b[33mfalse\\x1b[39m` -- whenever FORCE_COLOR is set in the
+    environment, which some terminals and CI runners do. Every assertion here
+    compares against plain text, so the colour has to be off at the source
+    rather than stripped from each result.
+    """
+    import os
+    return {**os.environ, "FORCE_COLOR": "0", "NO_COLOR": "1"}
+
+
 def _run_js(repo_root, snippet: str) -> str:
     """Evaluate a snippet against the real app.js helper definitions."""
     import subprocess
@@ -279,7 +293,8 @@ def _run_js(repo_root, snippet: str) -> str:
              _block_at(src, "function assertedFields"),
              _block_at(src, "function unvettedCount"), _block_at(src, "function annotated")]
     prog = ("const ANN = {}, PRE = {};\n" + "\n".join(parts) + "\n" + snippet)
-    r = subprocess.run(["node", "-e", prog], capture_output=True, text=True)
+    r = subprocess.run(["node", "-e", prog], capture_output=True, text=True,
+                       env=_node_env())
     assert r.returncode == 0, r.stderr
     return r.stdout.strip()
 
@@ -445,7 +460,8 @@ def test_linked_ids_reads_footnote_chips_off_the_selected_block(repo_root):
       console.log(linkedIds('p1-018').join(','));
       console.log(linkedIds('p1-042').length, linkedIds('nosuch').length);
     """
-    r = subprocess.run(["node", "-e", prog], capture_output=True, text=True)
+    r = subprocess.run(["node", "-e", prog], capture_output=True, text=True,
+                       env=_node_env())
     assert r.returncode == 0, r.stderr
     assert r.stdout.split() == ["p1-018,p1-019", "p1-003", "0", "0"]
 
@@ -633,7 +649,8 @@ def test_removing_a_link_strips_only_that_rows_token(repo_root):
       ];
       for (const [got, want] of cases) console.log(got === want ? "ok" : "FAIL:" + got);
     """
-    r = subprocess.run(["node", "-e", prog], capture_output=True, text=True)
+    r = subprocess.run(["node", "-e", prog], capture_output=True, text=True,
+                       env=_node_env())
     assert r.returncode == 0, r.stderr
     lines = r.stdout.split("\n")
     lines = [l for l in lines if l.strip()]
