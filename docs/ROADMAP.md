@@ -23,6 +23,7 @@ no roadmap. §10 of the overall design doc points here.)
 - Persisted prefills: [`superpowers/specs/2026-09-01-persisted-prefills-design.md`](superpowers/specs/2026-09-01-persisted-prefills-design.md) · [plan](superpowers/plans/2026-09-01-persisted-prefills.md)
 - Icon and colour system: [`superpowers/specs/2026-09-01-icon-and-colour-system-design.md`](superpowers/specs/2026-09-01-icon-and-colour-system-design.md) — Lucide set, provenance iconography
 - Rail resize + collapse: [`superpowers/specs/2026-09-02-rail-resize-and-collapse-design.md`](superpowers/specs/2026-09-02-rail-resize-and-collapse-design.md)
+- Editor shell UX: [`superpowers/specs/2026-09-03-editor-shell-ux-design.md`](superpowers/specs/2026-09-03-editor-shell-ux-design.md) — two panes, scoreboard header, issue rail; absorbs B8 and B11's remainder
 - Hosting (proposed, not built): [`superpowers/specs/2026-09-01-cloudflare-hosting-design.md`](superpowers/specs/2026-09-01-cloudflare-hosting-design.md)
 - OCR run settings: [`ocr-run-settings.md`](ocr-run-settings.md)
 - Where books live: [`book-storage.md`](book-storage.md) — one `books/` dir, one manifest, `test:` flag
