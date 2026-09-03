@@ -1,7 +1,10 @@
 # Manual footnote linking
 
 **Date:** 2026-09-02
-**Status:** design approved, not implemented
+**Status:** implemented on `feat/manual-footnote-linking`, not yet merged
+(2026-09-03, 232 tests passing). Section 7a, §6's "matched by number", and §4's
+paste rules were added *after* implementation — from review findings and first
+live use. They are requirements now, not history.
 **Backlog item:** B18 in [`docs/ROADMAP.md`](../../ROADMAP.md)
 **Supersedes:** the `footnote_of`-carries-position sketch in B18's roadmap entry —
 position lives in the text, not in the link record (see §3).
@@ -181,7 +184,18 @@ note:
 **`N` is never typed.** It is read from the pasted note and displayed read-only,
 so the human supplies only the identity of the note; its number is the machine's
 to know. A pasted id that is not a `references` block, or has no footnote
-number, is rejected with a message rather than guessed at.
+number, is rejected rather than guessed at.
+
+**A pasted id is matched case-insensitively.** Block ids are lowercase by
+construction (`mint_id`), so an id differing only in case names the same block,
+not a different one — `Kalikapurana-p1-010` must resolve. The field is rewritten
+to the normalized form so the human sees what was matched. Anything else remains
+a genuine miss.
+
+**A rejection has to persist visually.** A transient message is not enough: it
+fades and leaves a row that looks half-linked, with no label and no stated
+reason. A rejected row keeps a red border until its id resolves. Learned in
+first live use — a capital letter in a pasted id read as "nothing happened".
 
 Step 2 appends at the end deliberately: the app knows the marker's number but
 not its place, and putting it somewhere provisional and visible beats guessing a
@@ -267,12 +281,49 @@ when the marker count found in the text differs from the length of
 drop **every** marker in that block. The overlay supplies the ref, so the counts
 agree.
 
+**All three read paths must apply the overlay**, not just the two the editor
+uses: `server.get_page`, `server.preview_book`, **and `build_site.build`**. The
+first implementation wired only the two server routes, so manual links appeared
+in the local preview and vanished from the published site — and preview is
+precisely the thing that must rehearse publish faithfully. The overlay runs
+before annotations are merged and before `reflow()`, identically in all three.
+
 ### Rendering both notations
 
 `_with_markers()` gains a bracket-notation path. Which path runs is decided by
 the layer the string came from: bracket for parsed-content and
 human-edited-content, the existing superscript scan for raw ocr-content. One
 function, two notations, no ambiguity about which applies.
+
+### Refs are matched by number, never by position
+
+`_with_markers()` originally paired the *k*-th marker found in the text with the
+*k*-th entry of `footnote_refs`. That holds for OCR-derived refs only because
+`link_page()` builds them by scanning left to right, so they arrive in text
+order by construction.
+
+**The overlay cannot maintain that invariant.** It appends manual refs to the
+end of the list regardless of where their token sits — and §4 step 3 has the
+human *move* the token into position. The moment a manual marker moves ahead of
+a surviving geometric one, positional pairing crosses the wiring. Because the
+rendered digit comes from the ref rather than from the text, both the digit and
+the link are wrong:
+
+```
+refs: [{n:3, target:note-3}, {n:1, target:note-1, manual:true}]
+text: "[^1]word[^3]"
+   →  <sup><a href="#note-3">1</a></sup>word<sup><a href="#note-1">3</a></sup>
+```
+
+Marker 1 links to note 3 and vice versa — silently, on the published page, in
+the feature's primary workflow.
+
+So each token selects the ref whose `n` matches it, consuming refs in order
+among equal numbers (a block may legitimately cite one note twice). A token
+whose number has no ref left falls back to the same bail-out as a count
+mismatch: render nothing rather than guess a pairing.
+
+The count-mismatch bail-out itself stays, and stays first.
 
 ## 7. `blocks.json` becomes a committed artifact
 
@@ -286,7 +337,9 @@ inside an ignored file means the first re-ingest can alter every block's
 baseline invisibly, underneath the annotations that diverge from it.
 
 - un-ignore `**/blocks.json`;
-- commit both fixture registries (~228 KB each, indented JSON, diffs readably);
+- commit both fixture registries (**~315 KB each**, indented JSON, diffs
+  readably — parsed-content duplicates each block's text, so a registry is
+  roughly double its pre-feature size, and this scales per book);
 - invert the `blocks.json` assertion in
   [`ocrapp/tests/test_gitignore.py`](../../../ocrapp/tests/test_gitignore.py);
   the `site/` half of that test stays, and the `annotations.json` guards are
@@ -294,6 +347,52 @@ baseline invisibly, underneath the annotations that diverge from it.
 
 A re-ingest that changes any block's parsed-content then shows up as a
 reviewable diff.
+
+## 7a. `annotations.json` writes must be atomic
+
+Added 2026-09-03 after a real corruption during first live use.
+
+Two `uvicorn` servers were running against the same books directory. Both wrote
+`annotations.json`; the second write was **shorter** than the first, and a plain
+write does not truncate what it does not overwrite. The old file's tail survived
+past the end of the new document, so the file held one valid JSON document
+followed by the remains of another:
+
+```
+}                 <- end of the new, valid document
+tion to these two as the direct sources of dharma[^3] assigns the Vedas ...
+  }
+}                 <- tail of the previous, longer version
+```
+
+Two consequences, both worse than the write itself:
+
+1. **Every page in the app died.** `annotations.load()` is on every read path —
+   `get_page`, `preview_book`, `build`. A `JSONDecodeError` propagated straight
+   out of the request handler as a 500 naming nothing, so the app appeared
+   simply broken with no pointer to the file at fault.
+2. **A human edit was unrecoverable.** The surviving tail was truncated at the
+   front, so the block's stored text could not be reconstructed from it. This is
+   the one artifact in the project that cannot be regenerated (§2).
+
+Therefore:
+
+- **`save()` writes atomically** — serialize to a temp file in the same
+  directory, then `os.replace()` onto the target. Truncation becomes structural
+  rather than something a write has to remember, and an interrupted or
+  concurrent write cannot leave a half-file. `os.replace` within one directory
+  is a same-filesystem rename, so it is atomic.
+- **`load()` fails with the path and the reason**, and states that the file is
+  hand-made and must be repaired rather than deleted. A read path over an
+  irreplaceable file owes the human a diagnosis, not a traceback.
+
+This is a property of the annotation layer generally, not of footnote linking —
+it is recorded here because this feature's writes are what exposed it.
+
+**Not addressed:** nothing prevents two servers from sharing a books directory.
+Atomic writes make each write whole, so neither corrupts the file, but a
+last-writer-wins race can still discard the other's edit. A lock file or a
+single-writer check is the fix if this recurs; it was not built on speculation.
 
 ## 8. Testing
 
@@ -317,6 +416,19 @@ reviewable diff.
   markers still render.
 - **Gitignore**: registries tracked, `site/` still ignored, `annotations.json`
   still both un-ignored and tracked.
+- **Rendering by number, not position**: a manual marker moved *ahead* of a
+  geometric one in the text still renders each with its own digit and its own
+  href. This is the defect all nine per-task reviews missed, because no test fed
+  an overlay result through `_with_markers()` — the ref-level tests asserted
+  counts and numbers but never rendered.
+- **All three overlay call sites**: a link is visible in the built site, not
+  only in the preview route.
+- **Atomic writes**: a shorter `save()` over longer content leaves no tail
+  behind, and no temp file survives a successful write (§7a).
+- **Corrupt-file diagnosis**: `load()` on invalid JSON names the file and says
+  it cannot be regenerated.
+- **Paste normalization**: an id differing only in case resolves; an
+  unresolvable id leaves the row visibly marked.
 
 ## 9. Deliberately out of scope
 
@@ -327,3 +439,9 @@ reviewable diff.
 - **Automatic re-linking after an OCR re-run.** A moved target is *detected*
   (§3.2) and surfaced for review, but re-pairing it is left to the human —
   guessing a new target is the failure mode spec §6a rejected.
+- **Multi-writer coordination.** Atomic writes (§7a) make each write whole, but
+  two servers on one books directory can still last-writer-wins away each
+  other's edits. Build a lock only if it recurs.
+- **Duplicate-link dedup.** Two rows naming the same note produce two identical
+  refs and a doubled backlink. Cosmetic — the marker/ref counts still agree, so
+  rendering is unaffected.

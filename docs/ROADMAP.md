@@ -515,8 +515,9 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       human to position.
 
       Design constraint (corrected from the original entry above): links are
-      computed at registry-build time into `blocks.json`, which is **derived
-      and gitignored** — a manual link persists in `annotations.json` instead,
+      computed at registry-build time into `blocks.json`, which is **derived and
+      regenerated at every ingest** (and, as of this branch, committed) — a
+      manual link persists in `annotations.json` instead,
       as a `footnote_links` list on the **body** block (`[{target, n}, …]`), and
       is overlaid onto the computed links at read time (`ocrapp/manual_links.py`
       `apply_links()`), never baked into `blocks.json`. Marker **position** is
@@ -529,6 +530,33 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       `docs/superpowers/specs/2026-09-01-cloudflare-hosting-design.md`, so the
       registry is no longer purely derived-and-gitignored), and renaming the
       text-layer fields (`content`→`ocr_content`, `text`→`human_edited_content`).
+
+      **Four findings after the 9 tasks passed review** — recorded in the spec
+      (§4, §6, §7a) because each is a standing requirement, not a fixed bug:
+
+      1. *Refs must match markers by number, not list position.* The renderer
+         paired the k-th token with the k-th ref, which only held because the
+         geometric linker emits refs in text order. The overlay appends, and the
+         workflow has the human **move** the token — so a manual marker moved
+         ahead of a geometric one rendered each with the other's digit and href,
+         silently, on the published page. All nine per-task reviews missed it:
+         no test fed an overlay result through `_with_markers()`.
+      2. *All three read paths need the overlay*, not just the two server
+         routes. `build_site.build()` was missing it, so links showed in preview
+         and vanished from the published site.
+      3. *`annotations.json` writes must be atomic.* Two `uvicorn` servers on
+         one books directory wrote the file; the shorter write left the longer
+         file's tail behind, yielding two JSON documents in one file. Since
+         `load()` is on every read path, that took down every page with a bare
+         `JSONDecodeError` naming nothing — and cost one unrecoverable edit.
+         `save()` now writes a temp file and `os.replace()`s it; `load()` names
+         the file and says it cannot be regenerated.
+      4. *A rejected paste must stay visible.* Block ids are lowercase, so a
+         capital letter read as "nothing happened" once the toast faded. Ids now
+         resolve case-insensitively, and an unresolvable row keeps a red border.
+
+      Still unverified: the editor UI has never been click-tested end to end
+      beyond the manual session that surfaced findings 3 and 4.
 
 - [ ] **B8. Index of all manual edits, reachable from anywhere.** A summary view
       listing every human-edited block with a jump link to its page/block.
