@@ -46,12 +46,10 @@ def test_annotation_text_overrides_ocr(registry):
     assert unit["text"] == "CORRECTED"
 
 
-def test_reflow_carries_a_manual_link_when_overlaid_before_it(registry):
-    """Regression: build()'s reflow() call must see overlaid blocks.
-
-    build() parses its own registry dict per call, so mutating the fixture's
-    shared `registry` here (via apply_links, which deep-copies) does not leak
-    into other tests -- only the returned copy is inspected.
+def test_reflow_preserves_manual_refs_from_overlaid_blocks(registry):
+    """Documents that reflow() carries footnote_refs straight off the block --
+    it does not itself apply the overlay. See test_build_applies_manual_links
+    below for the regression guard on build()'s own overlay call.
     """
     body, note = "kalikapurana-p6-002", "kalikapurana-p1-011"
     stored = {body: {"footnote_links": [{"target": note, "n": 5}]}}
@@ -130,6 +128,45 @@ def _publishable(tmp_path, repo_root, status="published"):
         encoding="utf-8",
     )
     return manifest, dst
+
+
+def test_build_applies_manual_links(tmp_path, repo_root, monkeypatch):
+    """Regression: build() must overlay footnote_links before reflow(), not
+    just get_page()/preview_book(). Fails if the overlay call is removed from
+    build() -- reflow() alone never applies stored links.
+
+    Spies on build_site.render_book (still delegating to the real renderer,
+    so the rest of build() runs unmodified) to inspect the units it actually
+    fed reflow()'s output through -- render_unit() only draws a clickable
+    marker when the OCR text itself still has the digit, which is not this
+    fixture block's case (the marker digit is what got eaten, per the spec),
+    so the HTML alone can't pin this; the unit's footnote_refs can.
+
+    Writes to the tmp copy of annotations.json that _publishable() makes
+    (tmp_path/book.ocr), never to the committed fixture.
+    """
+    from ocrapp import annotations as ann
+    from ocrapp import build_site
+
+    manifest, ocr = _publishable(tmp_path, repo_root)
+    body, note = "kalikapurana-p6-002", "kalikapurana-p1-011"
+    ann.update(ocr, body, {"footnote_links": [{"target": note, "n": 5}]})
+
+    captured = {}
+    real_render_book = build_site.render_book
+
+    def spy(book, units):
+        captured["units"] = units
+        return real_render_book(book, units)
+
+    monkeypatch.setattr(build_site, "render_book", spy)
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+
+    unit = next(u for u in captured["units"] if u["id"] == body)
+    assert any(r.get("target") == note and r.get("manual")
+               for r in unit["footnote_refs"] or []), \
+        "manual link must reach the units build() renders from"
 
 
 def test_fixture_book_produces_no_public_page(tmp_path, repo_root):
