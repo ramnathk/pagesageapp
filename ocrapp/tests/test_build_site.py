@@ -421,3 +421,34 @@ def test_superscript_path_is_untouched():
     from ocrapp.build_site import _with_markers
     out = _with_markers("dharma³", [{"n": 3, "target": "t"}])
     assert '<sup class="fnm"><a href="#t">³</a></sup>' in out
+
+
+def test_reordered_manual_ref_does_not_cross_wire_with_a_geometric_one():
+    """A manual ref is appended to the refs list regardless of where its token
+    ends up in the text (apply_links() only ever appends). Once a human drags
+    the marker ahead of a surviving geometric one, a positional zip pairs each
+    token with the wrong ref -- the digit AND the href both come from the
+    ref, so the mismatch is silent. Matching by number keeps each token wired
+    to its own note no matter the order refs arrive in.
+    """
+    from ocrapp.build_site import _with_markers
+    # geometric ref for note 3 built first, manual ref for note 1 appended
+    # after -- but the [^1] token was dragged in front of [^3] in the text.
+    refs = [{"n": 3, "target": "geo-block"}, {"n": 1, "target": "manual-block", "manual": True}]
+    out = _with_markers("[^1]word[^3]", refs, bracket=True)
+    assert '<a href="#manual-block">1</a>' in out
+    assert '<a href="#geo-block">3</a>' in out
+    # and not cross-wired
+    assert '<a href="#geo-block">1</a>' not in out
+    assert '<a href="#manual-block">3</a>' not in out
+
+
+def test_same_number_cited_twice_consumes_refs_in_order():
+    """A block can cite the same note twice ([^1] ... [^1]); matching by
+    number alone must not collapse both tokens onto the same ref or drop one.
+    """
+    from ocrapp.build_site import _with_markers
+    refs = [{"n": 1, "target": "b-a"}, {"n": 1, "target": "b-b"}]
+    out = _with_markers("x[^1]y[^1]z", refs, bracket=True)
+    assert out.count('<a href="#b-a">1</a>') == 1
+    assert out.count('<a href="#b-b">1</a>') == 1

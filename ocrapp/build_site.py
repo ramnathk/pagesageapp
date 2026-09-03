@@ -133,9 +133,23 @@ def _with_markers(escaped: str, refs, bracket: bool = False) -> str:
     found = bracket_markers(escaped) if bracket else marker_digits(escaped)
     if not found or len(found) != len(refs):
         return escaped
+    # Match by marker number rather than position: refs are in text order only
+    # for geometric markers (link_page() builds them via a left-to-right scan).
+    # Manual overlays (apply_links()) append to the list regardless of where
+    # the token ends up after a human drags it, so a positional zip can pair a
+    # token with the wrong ref once counts still match but order doesn't. A
+    # queue per number keeps a block citing the same note twice correct too,
+    # consuming refs for that number in the order they were provided.
+    queues: dict[int, list[dict]] = {}
+    for ref in refs:
+        queues.setdefault(ref["n"], []).append(ref)
     out = []
     last = 0
-    for (pos, n), ref in zip(found, refs):
+    for pos, n in found:
+        queue = queues.get(n)
+        if not queue:
+            return escaped
+        ref = queue.pop(0)
         # A bracket token is `[^` + digits + `]`; a superscript run is just the
         # digits. The rendered glyph is the bare number either way.
         width = len(f"[^{n}]") if bracket else len(str(n))
