@@ -730,3 +730,22 @@ def test_threshold_popover_ids_survive_the_move_into_the_menu(repo_root):
     menu = html[html.index('id="menu"'):html.index('id="railTog"')]
     for control in ("thrAvg", "thrMin", "thrSave", "legend"):
         assert control in menu, f"{control} must survive the move into #menu"
+
+
+def test_editor_is_not_a_fourth_pane(repo_root):
+    """The editor is a state of the right pane, not a pane competing for width.
+
+    Removing --edw also removes the layout bugs it caused: the 8px floor, the
+    reopen-a-collapsed-rail special case, and the fixed-position overlay.
+    """
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    assert "--edw" not in css, "--edw should be gone with the editor pane"
+    assert ".edgrip" not in css, "the editor's drag handle has nothing left to drag"
+
+
+def test_moving_while_editing_keeps_the_editor_open(repo_root):
+    """j/k during an edit is the cheap half of batch editing: one keystroke
+    per block through a repetitive sweep."""
+    js = _js(repo_root)
+    block = _block_at(js, "function move(")
+    assert "closeEditor" not in block, "moving must not drop you out of the editor"

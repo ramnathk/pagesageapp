@@ -116,7 +116,7 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
    number and the way into it are one control instead of two disconnected
    halves.
    nowrap + horizontal scroll, never flex-wrap: --barh is a fixed 76px and
-   every pane below reads it (.scan/.ed/.rail/.railtog/.edgrip/.railgrip) --
+   every pane below reads it (.scan/.rail/.railtog/.railgrip) --
    a row that wraps to two lines grows the bar past --barh and those panes
    overlap it silently (B10, at a narrower breakpoint than before). Scrolling
    keeps the bar's height fixed no matter how many categories or how long
@@ -180,7 +180,7 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
 .pghdr { font: 700 13px system-ui; margin-bottom: 10px; }
 /* Pane widths live on :root so one drag or reset drives every page's .cols at
    once (a page section is rendered per page). */
-:root { --scanw: 1fr; --edw: 320px; --railw: 164px; --barh: 76px; }
+:root { --scanw: 1fr; --railw: 164px; --barh: 76px; }
 .cols { display: grid; grid-template-columns: var(--scanw) 8px 1fr; gap: 12px;
   align-items: start; }
 @media (max-width: 900px) { .cols { grid-template-columns: 1fr; }
@@ -203,12 +203,7 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
   border-left: 2px solid #0000001f; margin-left: 3px; }
 .grip:hover::before, .grip.on::before { border-color: #7c3aed; }
 .cols .grip { align-self: stretch; }
-/* Sits inside the reserved gutter, not past its edge, so it never overlaps the
-   text column -- and --edw floors at 8px so a collapsed editor still leaves
-   room for the grip to be grabbed and dragged back open. */
-.edgrip { position: fixed; top: var(--barh); bottom: 0; width: 8px; z-index: 21;
-  right: max(var(--edw), 8px); }
-/* Rail grip tracks the rail's right edge. Unlike --edw there is no floor here:
+/* Rail grip tracks the rail's right edge. There is no floor here:
    --railw clamps at 120px while dragging and only the toggle reaches 0, so the
    grip is never left somewhere it cannot be grabbed. Hidden when collapsed --
    with the rail at 0 the grip would sit against the viewport edge, competing
@@ -296,18 +291,18 @@ body.railhid .railgrip { display: none; }
   width: 100%; }
 .ocrtable td { border: 1px solid #d8d5cf; padding: 2px 5px; vertical-align: top; }
 .ocrimg { max-width: 200px; border: 1px solid #ccc; margin-top: 4px; }
-/* Editor pane: fixed rail so it stays put while the page list scrolls. */
-.ed { position: fixed; top: var(--barh); right: 0; bottom: 0; width: var(--edw); z-index: 20;
-  background: #fff; border-left: 1px solid #ccc; padding: 12px 14px;
-  overflow-y: auto; font: 12px system-ui;
-  box-shadow: -4px 0 14px #0000000f; }
-/* Gutter is always reserved, not added on .editing: toggling it reflows every
-   block and the page jumps vertically on the first click. */
-#app { padding-right: max(var(--edw), 16px); padding-left: var(--railw); }
+/* The editor is a state of the right pane, not a fourth column: hidden by
+   default, shown (and the page list hidden) only while body.editing. */
+.ed { display: none; padding: 12px 14px; font: 12px system-ui; }
+body.editing .ed { display: block; }
+body.editing .pg { display: none; }
+#app { padding-right: 16px; padding-left: var(--railw); }
 .edhdr { display: flex; align-items: center; justify-content: space-between;
   margin-bottom: 10px; }
 .edx { border: 1px solid #0002; background: #f6f5f3; border-radius: 4px;
   font-size: 15px; line-height: 1; padding: 2px 7px; cursor: pointer; }
+.edback { border: 1px solid #0002; background: #f6f5f3; border-radius: 4px;
+  font: 600 12px system-ui; padding: 3px 9px; cursor: pointer; }
 .edf { display: block; margin-bottom: 10px; font-weight: 600; color: #444; }
 .edf textarea, .edf select { display: block; width: 100%; margin-top: 4px;
   font: 13px/1.5 'Noto Serif Devanagari',, Georgia, serif; padding: 5px 6px;

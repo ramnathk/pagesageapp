@@ -582,11 +582,6 @@ function select(id) {
   }
   const a = view(id);   // prefills fill the form; ANN alone decides the badge
   document.body.classList.add("editing");
-  document.getElementById("editor").hidden = false;
-  // Reset (or a full drag-collapse) leaves the rail at 0px; showing a
-  // zero-width editor would strand the selection with nothing to edit.
-  if (parseFloat(getComputedStyle(document.documentElement)
-    .getPropertyValue("--edw")) < 120) setEd(320);
   F.id.textContent = id;
   paintFnPanel(id);
   // Assign via .value only — annotation text is user-controlled and must
@@ -607,10 +602,6 @@ function closeEditor() {
   q(".sel").forEach(e => e.classList.remove("sel"));
   q(".lnk").forEach(e => e.classList.remove("lnk", "flash"));
   document.body.classList.remove("editing");
-  document.getElementById("editor").hidden = true;
-  // Hiding the panel is not enough: --edw still reserves its column and the
-  // grip, leaving a dead strip. Zero it so scan/text take the full width back.
-  setEd(0);
 }
 
 function ocrTextOf(id) {
@@ -717,6 +708,7 @@ function wireEditor() {
     F[k] = document.getElementById("ed" + k[0].toUpperCase() + k.slice(1));
   });
   document.getElementById("edClose").onclick = closeEditor;
+  document.getElementById("edBack").onclick = closeEditor;
   document.getElementById("edLinkAdd")
     .addEventListener("click", () => addLinkRow(null));
 
@@ -857,12 +849,6 @@ function setScan(frac) {
   localStorage.scanw = frac;
 }
 
-function setEd(px) {
-  px = Math.min(innerWidth - 240, Math.max(0, Math.round(px)));
-  R.setProperty("--edw", px + "px");
-  localStorage.edw = px;
-}
-
 // Floors at 120px rather than 0: below that the page tiles and filter chips
 // stop being legible, and collapsing is the toggle's job, not the drag's. So a
 // drag can never strand the grip somewhere it cannot be grabbed back from.
@@ -904,7 +890,6 @@ function drag(el, onMove) {
 
 function wirePanes() {
   if (localStorage.scanw) setScan(+localStorage.scanw);
-  if (localStorage.edw) setEd(+localStorage.edw);
 
   // Width before hidden-state: setRailHidden(false) reads localStorage.railw to
   // decide what to reopen to, so restoring the flag first would reopen at the
@@ -925,12 +910,6 @@ function wirePanes() {
     const row = g.parentElement.getBoundingClientRect();
     setScan((ev.clientX - row.left) / row.width);
   }));
-
-  const eg = document.createElement("div");
-  eg.className = "grip edgrip";
-  eg.title = "drag to resize the editor";
-  document.body.appendChild(eg);
-  drag(eg, ev => setEd(innerWidth - ev.clientX));
 }
 
 function wire() {
