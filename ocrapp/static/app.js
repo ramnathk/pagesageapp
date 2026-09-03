@@ -47,9 +47,6 @@ function wireScore() {
     const kind = btn.dataset.kind;
     SCORE_FILTER = SCORE_FILTER === kind ? null : kind;
     paintScore(TOTALS);
-    RAIL_FILTER = SCORE_FILTER
-      ? { fn: "fn", low: "lowconf", edited: "attn", unreviewed: "unrev" }[SCORE_FILTER] || "all"
-      : "all";
     paintRail();
   });
 }
@@ -703,21 +700,6 @@ function moveWork(delta) {
   toast(`${i + 1} / ${ids.length} needing attention`);
 }
 
-// A cursor over machine-flagged work, not a book-wide tally: n/N jumps block
-// by block through workIds(). The scoreboard (#score, paintScore()) is what
-// answers "how much is left" in aggregate, by category, from /summary.
-function paintAttn() {
-  const el = document.getElementById("attnCount");
-  if (!el) return;
-  const n = workIds().length;
-  el.hidden = false;
-  el.classList.toggle("clear", n === 0);
-  el.querySelector(".attnn").textContent = n;
-  el.title = n
-    ? `${n} block${n === 1 ? "" : "s"} need attention — click to jump, or press n`
-    : "nothing needs attention in this book";
-}
-
 function typing(e) {
   const t = e.target;
   return t && (t.tagName === "TEXTAREA" || t.tagName === "INPUT"
@@ -883,7 +865,7 @@ function setRail(px) {
 // again returns the width you dragged to rather than resetting to the default.
 function setRailHidden(hide) {
   document.body.classList.toggle("railhid", hide);
-  R.setProperty("--railw", hide ? "0px" : (localStorage.railw || 164) + "px");
+  R.setProperty("--railw", hide ? "0px" : (localStorage.railw || 280) + "px");
   const b = document.getElementById("railTog");
   b.textContent = hide ? "»" : "«";
   b.setAttribute("aria-expanded", String(!hide));
@@ -960,8 +942,6 @@ function wire() {
   wireThresholds();
   wireScore();
   wireMenu();
-  const attnBtn = document.getElementById("attnCount");
-  if (attnBtn) attnBtn.onclick = () => moveWork(1);
   document.getElementById("tgBoxes").onchange = e =>
     q(".overlay").forEach(o => o.classList.toggle("hide", !e.target.checked));
   document.getElementById("tgLabels").onchange = e =>
@@ -976,7 +956,6 @@ function wire() {
 // which main() already loaded -- so no endpoint, no thumbnail pass, no cache.
 let RAIL_N = 0;
 let RAIL_GO = null;      // wireNav's jump, borrowed rather than reimplemented
-let RAIL_FILTER = "all";
 
 // Page-level "I looked at this and it is fine". Not derivable: a page read
 // carefully and found clean is indistinguishable from one never opened -- both
@@ -1020,16 +999,6 @@ function pageState(p, s) {
   if (needsAttn(s) && !isReviewed(p)) return "attn";
   if (isReviewed(p)) return "rev";
   return s.ann > 0 ? "prog" : "none";
-}
-
-function railKeep(p, s) {
-  switch (RAIL_FILTER) {
-    case "attn": return needsAttn(s) && !isReviewed(p);
-    case "lowconf": return s.low > 0;
-    case "fn": return s.fn > 0;
-    case "unrev": return !isReviewed(p);
-    default: return true;
-  }
 }
 
 // A counter is a jump target, not just a number: `kind` names which block set it
@@ -1097,6 +1066,16 @@ function railRow(p, s, cur) {
 // Jump to the first block on page `p` matching `kind`. Deliberately always the
 // first and never a cycling cursor: j/k already walks blocks, and a click that
 // lands somewhere different each time is worse than one that is predictable.
+// Shared by railJump() and goToIssue(): select the block and scroll it into
+// view, or report why not (not rendered yet -- every page is in one scroll,
+// so this should only fail if the id is stale).
+function jumpToBlock(id) {
+  const el = document.querySelector(`.blk[data-id="${CSS.escape(id)}"]`);
+  if (!el) return toast("not rendered");
+  select(id);
+  el.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
 function railJump(p, kind) {
   const hit = Object.values(SCORES)
     .filter(b => b.page === p)
@@ -1105,20 +1084,80 @@ function railJump(p, kind) {
       : kind === "ann" ? annotated(ANN[b.id])
         : (f => f.orphan || f.uncited)(fnCounts(b)));
   if (!hit) return toast("nothing to jump to");
-  const el = document.querySelector(`.blk[data-id="${CSS.escape(hit.id)}"]`);
-  if (!el) return toast("not rendered");
-  select(hit.id);
-  el.scrollIntoView({ behavior: "smooth", block: "center" });
+  jumpToBlock(hit.id);
 }
 
+// An issue row's own block, not the page's first match -- railJump() always
+// resolves to the first hit on a page, which is exactly the page-at-a-time
+// revisit issue rows exist to skip. `unreviewed` rows carry no block (the
+// problem is the page itself), so they fall back to a page jump.
+function goToIssue(id, page) {
+  if (!id) { RAIL_GO(page); return; }
+  RAIL_GO(page);
+  jumpToBlock(id);
+}
+
+// One row per issue, not per page: a page with four orphaned footnotes is
+// four rows here, each carrying its own block id, so a visit resolves it
+// instead of leaving the page to revisit. Built entirely from SCORES/ANN --
+// the same data main() already loaded -- reusing isLow/fnCounts/annotated so
+// this can never disagree with the badges or the unfiltered rail rows.
+//
+// `unreviewed` has no single block to blame -- the problem is the page, not
+// a block on it -- so its rows carry `id: null` and a click jumps to the page
+// instead of selecting a block.
+function issueRows(kind) {
+  const blocks = Object.values(SCORES)
+    .sort((a, b) => a.page - b.page || a.reading_order - b.reading_order);
+  const rows = [];
+  const push = (b, detail) => rows.push({
+    id: b.id, page: b.page, detail,
+    preview: (b.ocr_content || "").slice(0, 80),
+  });
+  if (kind === "low") {
+    for (const b of blocks) if (isLow(b)) push(b, "low confidence");
+  } else if (kind === "fn") {
+    for (const b of blocks) {
+      const f = fnCounts(b);
+      if (f.orphan) push(b, `${f.orphan} marker(s) with no note`);
+      if (f.uncited) push(b, "note nothing cites");
+    }
+  } else if (kind === "edited") {
+    for (const b of blocks) if (annotated(ANN[b.id])) push(b, "edited");
+  } else if (kind === "unreviewed") {
+    for (let p = 1; p <= RAIL_N; p++) {
+      if (!isReviewed(p)) rows.push({ id: null, page: p, detail: "not yet reviewed", preview: "" });
+    }
+  }
+  return rows;
+}
+
+// data-id lets a click resolve straight to its own block -- railJump() only
+// ever resolves to the *first* match on a page, which is exactly the
+// page-at-a-time revisit this replaces.
+function paintIssueRows(rows) {
+  document.getElementById("railRows").innerHTML = rows.length
+    ? rows.map(r =>
+      `<button class="ir" data-id="${esc(r.id ?? "")}" data-pg="${r.page}"
+         title="${esc(r.detail)}">
+         <span class="irp">p${r.page}</span>
+         <span class="ird">${esc(r.detail)}</span>
+         <span class="irt">${esc(r.preview)}</span>
+       </button>`).join("")
+    : `<div class='rempty'>nothing here</div>`;
+}
+
+// Two working modes sharing one surface: unfiltered is today's page-by-page
+// sweep (one row per page, all its counters); a scoreboard kind selected is
+// one row per issue of that kind. Both read the same SCORES/ANN.
 function paintRail() {
+  if (SCORE_FILTER) { paintIssueRows(issueRows(SCORE_FILTER)); return; }
   const stats = pageStats();
   const cur = +document.getElementById("navPage").value;
   let out = "", shown = 0;
   for (let p = 1; p <= RAIL_N; p++) {
     const s = stats.get(p)
       || { total: 0, low: 0, ann: 0, fn: 0, fnOrphan: 0, fnUncited: 0 };
-    if (!railKeep(p, s)) continue;
     out += railRow(p, s, p === cur);
     shown++;
   }
@@ -1126,10 +1165,6 @@ function paintRail() {
   // ponytail: full rebuild, ~868 trivial rows and only on edit/filter/threshold
   // -- never on the scroll path. Patch counters in place if it ever stutters.
   document.getElementById("railRows").innerHTML = out;
-  // Same inputs as the rows, so anything that invalidates a rail count
-  // invalidates the book counter too. Piggy-backing here means a new repaint
-  // trigger cannot update one and forget the other.
-  paintAttn();
 }
 
 async function saveReviewed(p, on) {
@@ -1156,13 +1191,11 @@ function buildRail(n, go) {
       saveReviewed(pg, !isReviewed(pg));
       return;
     }
-    const chip = e.target.closest(".rf");
-    if (chip) {
-      RAIL_FILTER = chip.dataset.f;
-      q(".rf").forEach(x => x.classList.toggle("on", x === chip));
-      paintRail();
-      return;
-    }
+    // Before the row handler (there is none for .ir, but the discipline is the
+    // same reason .rc precedes .rr below): resolve straight to the row's own
+    // block rather than falling through to a page-level jump.
+    const issue = e.target.closest(".ir");
+    if (issue) { goToIssue(issue.dataset.id || null, +issue.dataset.pg); return; }
     // Before the row handler: a counter sits inside .rr, and falling through
     // would scroll to the page top instead of the block you aimed at.
     const cnt = e.target.closest(".rc");

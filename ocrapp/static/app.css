@@ -133,22 +133,6 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
 .sc.zero { color: #a8a49e; background: #fafaf8; }
 .sc.zero .scn { color: #c9c6c0; }
 
-/* The book-level work counter. Deliberately not a .tg: it is a jump control and
-   a status readout, not a view toggle, and it must be findable at a glance --
-   so it carries the amber problem hue rather than the toolbar's neutral grey. */
-.attn { display: inline-flex; align-items: center; gap: 5px; cursor: pointer;
-  font: 600 12px system-ui; padding: 4px 9px; border-radius: 5px;
-  border: 1px solid #f5d9a8; background: #fffbf2; color: #8a4b09; }
-.attn:hover { background: #fdf3e2; border-color: #eaba6d; }
-.attnn { font-variant-numeric: tabular-nums; font-size: 13px; }
-.attnl { font-weight: 500; color: #a8763a; }
-/* Zero is the goal state, so it stops shouting: green, and the label carries the
-   win. Still clickable (it toasts "nothing needs attention"), since a control
-   that vanishes at zero makes the toolbar reflow as you work. */
-.attn.clear { border-color: #bbf7d0; background: #f3fdf6; color: #166534; }
-.attn.clear .attnl { color: #4a9a68; }
-.attn.clear .ico { -webkit-mask-image: var(--icon-check); mask-image: var(--icon-check); }
-
 .legend { display: grid; gap: 6px; grid-template-columns: auto auto; }
 .thr { margin-top: 9px; padding-top: 9px; border-top: 1px solid #eee;
   display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
@@ -180,7 +164,7 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
 .pghdr { font: 700 13px system-ui; margin-bottom: 10px; }
 /* Pane widths live on :root so one drag or reset drives every page's .cols at
    once (a page section is rendered per page). */
-:root { --scanw: 1fr; --railw: 164px; --barh: 76px; }
+:root { --scanw: 1fr; --railw: 280px; --barh: 76px; }
 .cols { display: grid; grid-template-columns: var(--scanw) 8px 1fr; gap: 12px;
   align-items: start; }
 @media (max-width: 900px) { .cols { grid-template-columns: 1fr; }
@@ -429,17 +413,17 @@ body.railhid .rail { width: 0; overflow: hidden; border-right: 0; }
   font: 600 10px system-ui; cursor: pointer; }
 .railtog:hover { background: #ede9fe; color: #5b21b6; border-color: #ddd6fe; }
 body.railhid .railtog { left: 0; border-left: 0; border-radius: 0 3px 3px 0; }
-/* Colours above are the .rf filter chip's, so the toggle matches the rail it
-   controls; all of them are declared in DESIGN.md. */
 
-/* Filter chips stay put while the rows scroll under them. */
-.rfl { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap;
-  gap: 2px; padding: 5px; background: #fffffff2; backdrop-filter: blur(6px);
-  border-bottom: 1px solid #eee; }
-.rf { border: 1px solid #0002; background: #fff; border-radius: 3px;
-  font: 600 9.5px system-ui; color: #666; padding: 2px 5px; cursor: pointer; }
-.rf:hover { background: #0000000a; }
-.rf.on { background: #ede9fe; color: #5b21b6; border-color: #ddd6fe; }
+/* Issue rows: one per problem, not per page (Task 7). Same list surface as
+   .rr below, but flat -- there is no per-row counter row, just what and where. */
+.ir { display: flex; align-items: baseline; gap: 6px; width: 100%;
+  text-align: left; border: 0; border-bottom: 1px solid #f2f0ec; background: #fff;
+  padding: 7px 9px; cursor: pointer; font: inherit; }
+.ir:hover { background: #0000000a; }
+.irp { flex: 0 0 auto; font: 700 11px system-ui; color: #7c3aed; }
+.ird { flex: 0 0 auto; font: 600 11px system-ui; color: #8a4b09; white-space: nowrap; }
+.irt { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis;
+  white-space: nowrap; color: #666; font-size: 11px; }
 .rr { position: relative; display: grid; grid-template-columns: auto 1fr;
   align-items: center; gap: 8px; padding: 8px 9px; cursor: pointer;
   border-bottom: 1px solid #f2f0ec; }

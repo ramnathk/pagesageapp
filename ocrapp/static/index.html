@@ -25,13 +25,6 @@
         <span class="navof">/ <span id="navMax">1</span></span>
         <button id="navNext" title="next page">&#9654;</button>
       </nav>
-      <!-- The book-level work counter: how many blocks still need a human, and
-           the jump into them. -->
-      <button class="attn" id="attnCount" hidden
-              title="blocks needing attention — click to jump, or press n">
-        <span class="ico i-triangle-alert"></span><span class="attnn">0</span>
-        <span class="attnl">need attention</span>
-      </button>
       <button id="menuBtn" class="menub" aria-expanded="false"
               aria-controls="menu" title="view options">&#8943;</button>
     </div>
@@ -73,13 +66,6 @@
   <button id="railTog" class="railtog" type="button" aria-controls="rail"
           aria-expanded="true" title="hide the page rail">«</button>
   <nav id="rail" class="rail" aria-label="pages">
-    <div class="rfl">
-      <button class="rf on" data-f="all" title="every page">all</button>
-      <button class="rf" data-f="attn" title="low confidence or footnote breaks, not yet reviewed">attn</button>
-      <button class="rf" data-f="lowconf" title="pages with low-confidence blocks">conf</button>
-      <button class="rf" data-f="fn" title="orphan markers or uncited footnotes">refs</button>
-      <button class="rf" data-f="unrev" title="not yet marked reviewed">unrev</button>
-    </div>
     <div id="railRows"></div>
   </nav>
   <div id="app">loading…</div>

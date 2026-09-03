@@ -905,3 +905,88 @@ def test_paint_block_renders_a_first_time_correction_live(repo_root):
     assert lines[3] == "cleared: bd:raw ocr", (
         "clearing a correction back to nothing must remove the stale .bd-fix"
     )
+
+
+# --- Task 7: the rail lists issues, not pages --------------------------------
+
+def test_rail_filter_chips_moved_to_the_scoreboard(repo_root):
+    """The chips filtered without counting; the header counted without
+    filtering. They were one control split in half."""
+    html = _html(repo_root)
+    rail = html[html.index('id="rail"'):html.index("</nav>", html.index('id="rail"'))]
+    assert 'class="rf' not in rail, "the rail's own filter chips should be gone"
+
+
+def test_an_issue_row_jumps_to_its_own_block(repo_root):
+    """Not to the page's first match -- a page with four orphans was four
+    visits under railJump()."""
+    js = _js(repo_root)
+    assert "paintIssueRows" in js
+    block = _block_at(js, "function paintIssueRows")
+    assert "data-id" in block, "a row must carry its own block id"
+
+
+def test_rail_is_wide_enough_for_a_preview(repo_root):
+    """A preview at 164px is about fifteen characters."""
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    m = re.search(r"--railw:\s*(\d+)px", css)
+    assert m and int(m.group(1)) >= 280
+
+
+def test_issue_rows_derive_client_side_from_scores(repo_root):
+    """The book already fetched every page into SCORES/ANN (main() ~line 1285);
+    fetching /api/books/{slug}/issues here would be a second source of truth
+    that can disagree with the frontend's own predicates -- the endpoint
+    applies the manual-link overlay server-side while the rail has fnCounts().
+    """
+    js = _js(repo_root)
+    assert "/issues" not in js, "issue rows must be derived client-side from SCORES, not fetched"
+    fn = _block_at(js, "function issueRows(")
+    for helper in ("isLow(b)", "fnCounts(b)", "annotated(ANN[b.id])"):
+        assert helper in fn, f"issueRows must reuse {helper}, not restate it"
+
+
+def test_issue_row_click_jumps_without_the_row_handler(repo_root):
+    """Clicking an issue row must resolve straight to its own block id -- it
+    must not fall through to the page-row handler (`.rr`), which would land on
+    the page top instead of the block."""
+    fn = _block_at(_js(repo_root), "function buildRail(n, go)")
+    assert 'closest(".ir")' in fn, "buildRail must handle issue-row clicks"
+    assert fn.index('closest(".ir")') < fn.index('closest(".rr")'), (
+        "issue-row clicks must be handled before the page-row (.rr) branch"
+    )
+
+
+def test_attn_button_removed_in_favour_of_the_scoreboard(repo_root):
+    """The book-wide attention counter is now redundant with the scoreboard's
+    `unreviewed`/per-kind counts (Task 4); only the n/N keyboard jump survives."""
+    html = _html(repo_root)
+    assert 'id="attnCount"' not in html, "the standalone attention button should be gone"
+    js = _js(repo_root)
+    assert "paintAttn" not in js, "paintAttn() painted the now-removed button"
+    assert "function workIds()" in js, "the n/N jump must still walk workIds()"
+    assert "function moveWork(" in js, "the n/N jump must still exist"
+
+
+def test_edited_scoreboard_filter_selects_edited_rows_not_needs_work(repo_root):
+    """Override: `edited` (a human touched this block) and `attn`/needsWork()
+    ("still outstanding") are different sets. The old bridge mapped
+    edited -> attn, which is wrong -- a block can be edited and still need
+    work, or edited and fine. wireScore() must not contain that mapping."""
+    js = _js(repo_root)
+    fn = _block_at(js, "function wireScore(")
+    assert "RAIL_FILTER" not in fn, "the old rail-filter-vocabulary bridge must be gone"
+    assert 'edited: "attn"' not in js and "edited: 'attn'" not in js
+
+
+def test_score_filter_selects_matching_issue_rows(repo_root):
+    """Each of the four scoreboard kinds selects its own issue rows directly,
+    replacing the SCORE_FILTER -> RAIL_FILTER vocabulary bridge: wireScore
+    sets SCORE_FILTER and repaints through paintRail(), which must itself
+    branch straight to issueRows()/paintIssueRows() -- not through a second
+    filter vocabulary."""
+    js = _js(repo_root)
+    assert "SCORE_FILTER" in _block_at(js, "function wireScore(")
+    rail = _block_at(js, "function paintRail(")
+    assert "issueRows(SCORE_FILTER)" in rail or "issueRows(SCORE_FILTER" in rail
+    assert "paintIssueRows(" in rail

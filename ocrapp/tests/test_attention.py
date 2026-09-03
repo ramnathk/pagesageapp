@@ -180,11 +180,14 @@ def test_work_cursor_walks_reading_order(repo_root):
     assert "orderedIds()" in fn
 
 
-def test_book_counter_repaints_with_the_rail(repo_root):
-    """Both derive from the same stats. If the counter has its own repaint
-    triggers, a new one can update the rail and leave the counter stale."""
-    fn = _block_at(_js(repo_root), "function paintRail()")
-    assert "paintAttn()" in fn
+def test_book_counter_folded_into_the_scoreboard(repo_root):
+    """The standalone book-wide attention counter (paintAttn/#attnCount) was
+    redundant with the scoreboard's per-kind counts and is gone; only the n/N
+    keyboard jump over workIds() survives it."""
+    js = _js(repo_root)
+    assert "paintAttn" not in js
+    assert "function workIds()" in js
+    assert "function moveWork(" in js
 
 
 def test_scan_pane_shows_footnote_problems_too(repo_root):
