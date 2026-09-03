@@ -285,6 +285,8 @@ body.railhid .railgrip { display: none; }
 .cmin { color: #b45309; font-weight: 700; }
 .ttl { font-weight: 700; font-size: 1.12em; color: #6d28d9; margin-top: 3px; }
 .bd { white-space: pre-wrap; margin-top: 3px; line-height: 1.5; }
+.bd-ocr { color: #9aa0a6; }
+.bd-fix { color: inherit; }
 .b-references .bd { font-size: .85em; color: #0e7490; }
 .b-header .bd { font-size: .8em; color: #9aa0a6; }
 .ocrtable { border-collapse: collapse; font-size: .78em; margin-top: 4px;

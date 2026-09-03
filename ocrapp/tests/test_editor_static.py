@@ -749,3 +749,40 @@ def test_moving_while_editing_keeps_the_editor_open(repo_root):
     js = _js(repo_root)
     block = _block_at(js, "function move(")
     assert "closeEditor" not in block, "moving must not drop you out of the editor"
+
+
+# --- Task 6: blocks show OCR and correction together ------------------------
+
+def test_an_edited_block_shows_both_versions(repo_root):
+    """The block list is the verification surface: the correction is visible
+    in place, against the scan, without changing views. This is why the design
+    has no reading tab."""
+    js = _js(repo_root)
+    assert "bd-ocr" in js and "bd-fix" in js
+
+
+def test_ocr_is_muted_not_struck_through(repo_root):
+    """Devanagari carries matras above and below the baseline; a line through
+    the middle is genuinely hard to read."""
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    ocr_rule = re.search(r"\.bd-ocr\s*\{[^}]*\}", css)
+    assert ocr_rule, ".bd-ocr needs a rule"
+    assert "line-through" not in ocr_rule.group(0)
+
+
+def test_paint_block_does_not_clobber_the_ocr_original(repo_root):
+    """paintBlock() used to overwrite the sole `.bd` with the correction,
+    destroying the original -- that destructive write is exactly what this
+    task removes. It must fill/update `.bd-fix` and leave `.bd-ocr` alone."""
+    fn = _block_at(_js(repo_root), "function paintBlock(id)")
+    assert ".bd-fix" in fn
+    assert 'querySelector(".bd").textContent = a.human_edited_content' not in fn
+
+
+def test_ocr_text_of_is_pinned_to_the_ocr_half(repo_root):
+    """With two `.bd` elements once a correction exists, a generic
+    `.blk .bd` lookup returns whichever is first in the DOM -- if that is
+    ever the correction, the editor's placeholder silently shows the fix as
+    if it were the OCR original. ocrTextOf() must select `.bd-ocr` explicitly."""
+    fn = _block_at(_js(repo_root), "function ocrTextOf(id)")
+    assert ".bd-ocr" in fn

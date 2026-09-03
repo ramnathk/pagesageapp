@@ -106,7 +106,16 @@ function blockContent(b, book) {
   if (b.type === "title") {
     return `<div class='ttl'>${esc(b.ocr_content.replace(/^#+\s*/, "").trim())}</div>`;
   }
-  return `<div class='bd' data-ocr='${esc(b.ocr_content)}'>${esc(b.ocr_content)}</div>`;
+  // Both versions, so the block list itself verifies the fix: you see the
+  // correction in place against the scan, without leaving the page. Only
+  // edited blocks pay this cost -- everything else renders exactly as before.
+  const fix = (ANN[b.id] || {}).human_edited_content;
+  const ocr = b.ocr_content || "";
+  if (fix && fix !== ocr) {
+    return `<div class='bd bd-ocr' data-ocr='${esc(ocr)}'>${esc(ocr)}</div>
+      <div class='bd bd-fix'>${esc(fix)}</div>`;
+  }
+  return `<div class='bd' data-ocr='${esc(ocr)}'>${esc(ocr)}</div>`;
 }
 
 // Either score can condemn a block: a low average means the whole block is
@@ -550,7 +559,13 @@ function paintBlock(id) {
     const guesses = assertedFields(id).length;
     el.classList.toggle("inf", guesses > 0);
     el.classList.toggle("inf-open", guesses > 0 && unvettedCount(id) > 0);
-    if (a.human_edited_content) el.querySelector(".bd") && (el.querySelector(".bd").textContent = a.human_edited_content);
+    // The pair is rendered by blockContent() from ANN at paint time; here we
+    // only keep an already-rendered .bd-fix in sync without touching .bd-ocr,
+    // which must always stay the untouched original.
+    if (a.human_edited_content) {
+      const fix = el.querySelector(".bd-fix");
+      if (fix) fix.textContent = a.human_edited_content;
+    }
   });
 }
 
@@ -605,7 +620,7 @@ function closeEditor() {
 }
 
 function ocrTextOf(id) {
-  const el = document.querySelector(`.blk[data-id="${CSS.escape(id)}"] .bd`);
+  const el = document.querySelector(`.blk[data-id="${CSS.escape(id)}"] .bd-ocr, .blk[data-id="${CSS.escape(id)}"] .bd`);
   return el ? el.dataset.ocr ?? el.textContent : "";
 }
 
