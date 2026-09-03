@@ -306,6 +306,16 @@ body.railhid .railgrip { display: none; }
 .infb:focus-visible { outline: 2px solid #111; outline-offset: 1px; }
 .edkeys { margin-top: 14px; padding-top: 10px; border-top: 1px solid #eee;
   color: #888; font-size: 11px; line-height: 1.7; }
+.edbtn { border: 1px solid #0002; background: #f6f5f3; border-radius: 4px;
+  font-size: 12px; line-height: 1; padding: 2px 6px; cursor: pointer; }
+.edlink { display: flex; gap: 6px; align-items: center; margin: 4px 0; }
+.edlink-id { flex: 1; min-width: 0; font: inherit; }
+.edlink-n { color: #888; font-variant-numeric: tabular-nums; }
+.edlink-del { flex: none; }
+/* A link whose target moved under it. #b45309 is the same amber the broken-
+   link channel already uses (.blk.w-fn, .fnwarn); this file spells that colour
+   literally rather than via a token. */
+.edlink.stale .edlink-id { border-color: #b45309; }
 /* Selection ring, distinct from hover highlight. */
 .blk.sel { outline: 2px solid #111; outline-offset: 1px; background: #11111108; }
 .bx.sel { box-shadow: 0 0 0 2px #111; }

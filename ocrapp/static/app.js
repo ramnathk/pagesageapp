@@ -192,6 +192,99 @@ function paintFnPanel(id) {
   F.fnWrap.hidden = rows.length === 0;
   F.fn.innerHTML = rows.join("");
   wireFnLinks(F.fn);
+
+  const host = document.getElementById("edLinks");
+  if (host) {
+    host.textContent = "";
+    // A link the overlay flagged: the id now names a different block than the
+    // one that was linked. The human re-pairs it; the app does not guess.
+    const stale = new Set((b.footnote_refs || [])
+      .filter(r => r.stale).map(r => r.target));
+    linksOf(id).forEach(l => {
+      const row = addLinkRow(l);
+      if (stale.has(l.target)) {
+        row.classList.add("stale");
+        row.title = "this block changed since the link was made — re-check it";
+      }
+    });
+  }
+}
+
+// Manual footnote links. The human works from the body block and pastes the
+// id of the note it cites -- ids are click-to-copy in both panes, so a note
+// two pages back is as reachable as one in view. N is never typed: it is read
+// from the pasted note and shown read-only.
+function linksOf(id) {
+  return (ANN[id] && ANN[id].footnote_links) || [];
+}
+
+function addLinkRow(link) {
+  const row = document.createElement("div");
+  row.className = "edlink";
+  const inp = document.createElement("input");
+  inp.className = "edlink-id";
+  inp.placeholder = "paste footnote block id";
+  inp.value = link ? link.target : "";
+  if (link && link.target_hash) row.dataset.hash = link.target_hash;
+  const num = document.createElement("span");
+  num.className = "edlink-n";
+  num.textContent = link ? "[^" + link.n + "]" : "";
+  const del = document.createElement("button");
+  del.className = "edlink-del";
+  del.textContent = "−";
+  del.title = "remove this link and its marker";
+  row.append(inp, num, del);
+  document.getElementById("edLinks").append(row);
+  inp.addEventListener("change", () => resolveLink(row));
+  del.addEventListener("click", () => removeLink(row));
+  return row;
+}
+
+// A pasted id is only a link if it names a footnote. Rejecting is better than
+// guessing: a wrong pairing is worse than no pairing, and silently accepting
+// a body block's id would put a marker on text that never had one.
+function resolveLink(row) {
+  const inp = row.querySelector(".edlink-id");
+  const num = row.querySelector(".edlink-n");
+  const id = inp.value.trim();
+  const b = SCORES[id];
+  if (!id) return;
+  if (!b) return toast("no block with that id on a loaded page");
+  if (b.type !== "references" || b.footnote_n == null)
+    return toast("that block is not a numbered footnote");
+  num.textContent = "[^" + b.footnote_n + "]";
+  // Pin the target's content hash so a later re-OCR that moves block ids is
+  // detectable rather than silent (spec 3.2).
+  row.dataset.hash = b.content_hash || "";
+  // Provisional position: the app knows the number, not the place. Appending
+  // at the end and letting the human move it beats guessing a position.
+  if (!F.text.value) F.text.value = SCORES[SEL].parsed_content;
+  F.text.value = F.text.value.trimEnd() + "[^" + b.footnote_n + "]";
+  commitLinks();
+}
+
+function removeLink(row) {
+  const n = (row.querySelector(".edlink-n").textContent.match(/\d+/) || [])[0];
+  row.remove();
+  // Strip the token too. Left behind, it would out-number the refs list and
+  // _with_markers() would abandon every marker in the block.
+  if (n) F.text.value = F.text.value.replace("[^" + n + "]", "");
+  commitLinks();
+}
+
+function commitLinks() {
+  const links = [...document.querySelectorAll("#edLinks .edlink")].map(r => {
+    const l = {
+      target: r.querySelector(".edlink-id").value.trim(),
+      n: Number((r.querySelector(".edlink-n").textContent.match(/\d+/) || [0])[0]),
+    };
+    if (r.dataset.hash) l.target_hash = r.dataset.hash;
+    return l;
+  }).filter(l => l.target && l.n);
+  saveField({
+    footnote_links: links.length ? links : null,
+    human_edited_content: F.text.value || null,
+  });
 }
 
 // Jump links, in the text pane and in the editor rail alike.
@@ -525,6 +618,8 @@ function wireEditor() {
     F[k] = document.getElementById("ed" + k[0].toUpperCase() + k.slice(1));
   });
   document.getElementById("edClose").onclick = closeEditor;
+  document.getElementById("edLinkAdd")
+    .addEventListener("click", () => addLinkRow(null));
 
   // One PUT carries the whole `confirmed` list, so confirming three fields on
   // a block costs one round trip rather than three.

@@ -585,3 +585,26 @@ def test_correction_textarea_uses_the_devanagari_face(repo_root):
     ta = css[css.index(".edf textarea"):][:260]
     assert "'Noto Serif Devanagari'" in ta, (
         "the correction textarea must use the self-hosted corpus face")
+
+
+def test_link_list_markup_exists(repo_root):
+    html = (repo_root / "ocrapp" / "static" / "index.html").read_text(encoding="utf-8")
+    assert 'id="edLinks"' in html
+    assert 'id="edLinkAdd"' in html
+
+
+def test_link_row_never_interpolates_the_pasted_id(repo_root):
+    """A block id is user-controlled: it arrives by paste.
+
+    Every other field in this editor assigns via .value/.textContent for the
+    same reason; a row built with innerHTML would be the one hole.
+    """
+    body = _block_at(_js(repo_root), "function addLinkRow")
+    assert "innerHTML" not in body, "build the row with createElement, not innerHTML"
+
+
+def test_number_is_rendered_not_typed(repo_root):
+    """N comes from the pasted note, never from the human."""
+    body = _block_at(_js(repo_root), "function addLinkRow")
+    assert "edlink-n" in body
+    assert 'createElement("span")' in body, "the number is a label, not an input"
