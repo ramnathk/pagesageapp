@@ -54,6 +54,7 @@ work.
   `books/` layout), B16 (`test:` flag), B20 (scan filename padding), B19
   (footnote counterpart highlight), multi-book picker
 - 2026-09-02 — B22 (rail drag-resize + collapse)
+- 2026-09-02 — B18 (manual footnote linking by pasted block id)
 
 Driven by real annotation sessions rather than the original ordering.
 
@@ -66,11 +67,12 @@ Re-sorted 2026-09-02 after auditing the code (B3 done changes what's on top):
 | 1 | **B1** pre-fill the textarea | Highest friction: correcting a block still means retyping it | nothing — see the ⚠️ below |
 | 2 | **B2** save feedback | A failed save silently loses an annotation | nothing |
 | 3 | **Block merge** (Phase 3) | Real fixture cases waiting (`-p1-006`+`-007`); design decided | nothing |
-| 4 | **B18** manual footnote link | 4 orphaned markers + 7 orphaned notes; design decided | nothing |
-| 5 | **B8** index of manual edits | Now cheap — B3 defines "human-edited" and the data is one fetch away | B3 ✅ |
-| 6 | **B9** error logging | Wanted mainly to support B2 | nothing |
-| 7 | **B13** → **B14** → **B12** | The classification cluster; B13 (hand labels) gates both others | sequential |
-| 8 | **B4** `unit_type` count, **B5**/**B6** geometry heuristics | Open questions, low friction; B5/B6 largely superseded by the LLM decision | — |
+| 4 | **B8** index of manual edits | Now cheap — B3 defines "human-edited" and the data is one fetch away | B3 ✅ |
+| 5 | **B9** error logging | Wanted mainly to support B2 | nothing |
+| 6 | **B13** → **B14** → **B12** | The classification cluster; B13 (hand labels) gates both others | sequential |
+| 7 | **B4** `unit_type` count, **B5**/**B6** geometry heuristics | Open questions, low friction; B5/B6 largely superseded by the LLM decision | — |
+
+**B18** (manual footnote link) shipped 2026-09-02 — see the Bugs list below.
 
 ⚠️ **B3 did not unblock B1 as much as this file implied.** The backend strips
 values matching their prefill (`annotations.py:53-58`), but `prefill["text"]` is
@@ -502,24 +504,31 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       `prefers-reduced-motion`; scrolling is counterpart-only. Five tests in
       `test_editor_static.py`.
 
-- [ ] **B18. Manually link an orphaned `references` block to its marker.**
-      Footnote linking (Phase 3 entry below) already reconciles most markers
+- [x] **B18. Manually link an orphaned `references` block to its marker.** ✅
+      Done 2026-09-02 (`feat/manual-footnote-linking`, 9-task plan). Footnote
+      linking (Phase 3 entry below) already reconciles most markers
       automatically, but the fixture leaves **4 markers with no note and 7 notes
       with no marker** — mostly OCR losses where the marker digit was eaten by a
       Devanagari mātrā. Those are unfixable by geometry and need a human: select
-      an orphaned `references` block, then click the body block (ideally the
-      marker position within it) to attach it.
+      the body block, paste the target note's block id into its "cites
+      footnotes" list, and the app appends a `[^N]` token to the text for the
+      human to position.
 
-      Design constraint: links are currently computed at registry-build time into
-      `blocks.json`, which is **derived and gitignored** — a manual link must
-      persist in `annotations.json` instead (e.g. a `footnote_of` field naming
-      the target block id + marker digit) and be overlaid on the computed links
-      at read time, not baked into `blocks.json`. Same override-a-guess pattern
-      as B3's manual-vs-guessed provenance, which now exists to build on.
+      Design constraint (corrected from the original entry above): links are
+      computed at registry-build time into `blocks.json`, which is **derived
+      and gitignored** — a manual link persists in `annotations.json` instead,
+      as a `footnote_links` list on the **body** block (`[{target, n}, …]`), and
+      is overlaid onto the computed links at read time (`ocrapp/manual_links.py`
+      `apply_links()`), never baked into `blocks.json`. Marker **position** is
+      not stored in the record at all — it lives in the text as a `[^N]` token,
+      resolved to on-page pixel position the same way OCR-detected markers are.
+      Same override-a-guess pattern as B3's manual-vs-guessed provenance.
 
-      **Status: design only, no code** (verified 2026-09-02). `321e48d` added
-      this entry and nothing else — there is no `footnote_of` field, no route,
-      and the editor's footnotes field is explicitly read-only/derived.
+      Two things beyond B18's original scope rode along on this branch:
+      committing `blocks.json` (implementing R1 of
+      `docs/superpowers/specs/2026-09-01-cloudflare-hosting-design.md`, so the
+      registry is no longer purely derived-and-gitignored), and renaming the
+      text-layer fields (`content`→`ocr_content`, `text`→`human_edited_content`).
 
 - [ ] **B8. Index of all manual edits, reachable from anywhere.** A summary view
       listing every human-edited block with a jump link to its page/block.

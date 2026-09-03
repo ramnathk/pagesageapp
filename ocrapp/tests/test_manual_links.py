@@ -85,3 +85,19 @@ def test_a_target_on_another_page_is_left_for_the_caller():
     stored = {"b-p1-003": {"footnote_links": [{"target": "b-p9-001", "n": 7}]}}
     out = apply_links(_blocks(), stored)
     assert out[0]["footnote_refs"] == [{"n": 7, "target": "b-p9-001", "manual": True}]
+
+
+def test_linking_makes_a_note_cited():
+    """The whole point: an uncited note stops being flagged once linked.
+
+    `footnote_markers` is what the frontend's uncited rule reads, so the
+    overlay writing it is what clears the flag -- no second rule to drift.
+    """
+    blocks = [
+        {"id": "b-p1-003", "type": "text", "parsed_content": "x"},
+        {"id": "b-p1-019", "type": "references", "parsed_content": "3. y",
+         "footnote_n": 3, "footnote_markers": []},
+    ]
+    stored = {"b-p1-003": {"footnote_links": [{"target": "b-p1-019", "n": 3}]}}
+    out = apply_links(blocks, stored)
+    assert out[1]["footnote_markers"] == ["b-p1-003"], "note is now cited"
