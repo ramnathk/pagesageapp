@@ -156,7 +156,7 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
 .pghdr { font: 700 13px system-ui; margin-bottom: 10px; }
 /* Pane widths live on :root so one drag or reset drives every page's .cols at
    once (a page section is rendered per page). */
-:root { --scanw: 1fr; --edw: 320px; --railw: 164px; }
+:root { --scanw: 1fr; --edw: 320px; --railw: 164px; --barh: 46px; }
 .cols { display: grid; grid-template-columns: var(--scanw) 8px 1fr; gap: 12px;
   align-items: start; }
 @media (max-width: 900px) { .cols { grid-template-columns: 1fr; }
@@ -182,17 +182,17 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
 /* Sits inside the reserved gutter, not past its edge, so it never overlaps the
    text column -- and --edw floors at 8px so a collapsed editor still leaves
    room for the grip to be grabbed and dragged back open. */
-.edgrip { position: fixed; top: 46px; bottom: 0; width: 8px; z-index: 21;
+.edgrip { position: fixed; top: var(--barh); bottom: 0; width: 8px; z-index: 21;
   right: max(var(--edw), 8px); }
 /* Rail grip tracks the rail's right edge. Unlike --edw there is no floor here:
    --railw clamps at 120px while dragging and only the toggle reaches 0, so the
    grip is never left somewhere it cannot be grabbed. Hidden when collapsed --
    with the rail at 0 the grip would sit against the viewport edge, competing
    with the toggle for the same pixels. */
-.railgrip { position: fixed; top: 46px; bottom: 0; width: 8px; z-index: 21;
+.railgrip { position: fixed; top: var(--barh); bottom: 0; width: 8px; z-index: 21;
   left: var(--railw); }
 body.railhid .railgrip { display: none; }
-.scan { position: sticky; top: 56px; }
+.scan { position: sticky; top: calc(var(--barh) + 10px); }
 .imgwrap { position: relative; line-height: 0; border: 1px solid #ccc;
   background: #fff; }
 .imgwrap img { width: 100%; display: block; }
@@ -273,7 +273,7 @@ body.railhid .railgrip { display: none; }
 .ocrtable td { border: 1px solid #d8d5cf; padding: 2px 5px; vertical-align: top; }
 .ocrimg { max-width: 200px; border: 1px solid #ccc; margin-top: 4px; }
 /* Editor pane: fixed rail so it stays put while the page list scrolls. */
-.ed { position: fixed; top: 46px; right: 0; bottom: 0; width: var(--edw); z-index: 20;
+.ed { position: fixed; top: var(--barh); right: 0; bottom: 0; width: var(--edw); z-index: 20;
   background: #fff; border-left: 1px solid #ccc; padding: 12px 14px;
   overflow-y: auto; font: 12px system-ui;
   box-shadow: -4px 0 14px #0000000f; }
@@ -391,7 +391,7 @@ body.railhid .railgrip { display: none; }
    Fixed like .ed, on the opposite edge. Deliberately no page images: at this
    width every Devanagari page is the same grey rectangle, while the counters
    below are what actually tell you where the work is. */
-.rail { position: fixed; top: 46px; left: 0; bottom: 0; width: var(--railw);
+.rail { position: fixed; top: var(--barh); left: 0; bottom: 0; width: var(--railw);
   z-index: 19; background: #fff; border-right: 1px solid #ccc;
   overflow-y: auto; font: 11px system-ui;
   box-shadow: 4px 0 14px #0000000a; }

@@ -81,6 +81,19 @@ def test_lowconf_is_a_second_red_bar_and_nothing_else(repo_root):
         "the body text of a flagged block must not be restyled"
 
 
+def test_no_pane_hardcodes_the_header_height(repo_root):
+    """Panes must track --barh, not a magic 46px.
+
+    Bug B10: the header wrapped to 71px while .ed stayed pinned at 44px, so
+    the header overlapped the editor. Any pane that hardcodes the height
+    reintroduces it the moment the bar's height changes.
+    """
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    assert "--barh:" in css, "--barh must be declared on :root"
+    offenders = re.findall(r"top:\s*46px", css)
+    assert offenders == [], f"{len(offenders)} selector(s) hardcode the bar height"
+
+
 def test_popover_is_not_nested_in_an_overflow_hidden_container(repo_root):
     """`.tgs` is `overflow: hidden` to clip the segmented control's corners.
 
