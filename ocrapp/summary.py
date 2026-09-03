@@ -38,14 +38,25 @@ def fn_counts(block: dict) -> tuple[int, int]:
 def edited(record: dict | None) -> bool:
     """Whether a human has actually touched this block.
 
-    Mirrors annotated() in app.js: a stored record can exist while holding
-    only machine guesses, and those must not count as human work.
+    Mirrors annotated() in app.js (line ~404) exactly: same five fields, same
+    order. Two fields are deliberately excluded, both for reasons that would
+    make "edited" lie if they counted:
+
+    - `script` is machine-guessed (one of GUESSABLE, prefilled by
+      defaults_for()) -- counting it would report a machine guess as human
+      work, the exact bug the provenance model shipped to prevent.
+    - `flagged` means "come back to this", not "I corrected this" -- it
+      inflates the count with blocks nobody has actually edited.
+
+    `footnote_links` is arguably human work too, but app.js's annotated()
+    does not count it either; the two sides must not disagree, so it stays
+    out here until it is added to both at once.
     """
     if not record:
         return False
     return any(record.get(f) not in (None, "", False, [])
                for f in ("human_edited_content", "unit_type", "language",
-                         "script", "skip", "flagged", "notes", "footnote_links"))
+                         "notes", "skip"))
 
 
 def page_counts(registry: dict, annotations: dict,

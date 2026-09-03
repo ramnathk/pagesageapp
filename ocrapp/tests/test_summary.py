@@ -8,8 +8,9 @@ below is what keeps the two copies honest.
 """
 from __future__ import annotations
 import json
+import re
 
-from ocrapp.summary import fn_counts, is_low, page_counts
+from ocrapp.summary import edited, fn_counts, is_low, page_counts
 
 
 def test_is_low_flags_a_bad_average():
@@ -59,6 +60,22 @@ def test_page_counts_reads_the_page_review_stamp():
     registry = {"pages": {"7": {"blocks": []}}}
     got = page_counts(registry, {"page:7": {"reviewed": True}}, 0.85, 0.60)
     assert got["7"]["reviewed"] is True
+
+
+def test_edited_matches_annotated_fields(repo_root):
+    """edited()'s field tuple must be exactly annotated()'s, in app.js:404.
+
+    Parsed straight from the source so a future edit to either side that
+    drops or adds a field fails loudly here, instead of the two silently
+    disagreeing on what counts as human work.
+    """
+    js = (repo_root / "ocrapp" / "static" / "app.js").read_text(encoding="utf-8")
+    body = re.search(r"function annotated\(a\)\s*\{(.*?)\n\}", js, re.S).group(1)
+    fields = re.findall(r"\ba\.(\w+)", body)
+    assert fields == ["human_edited_content", "unit_type", "language", "notes", "skip"]
+    assert edited({f: "x" for f in fields}) is True
+    for f in fields:
+        assert edited({f: "x"}) is True, f"edited() must count {f!r}, same as annotated()"
 
 
 def test_page_counts_on_the_real_fixture(book_dir):
