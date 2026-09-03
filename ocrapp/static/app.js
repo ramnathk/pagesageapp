@@ -691,7 +691,9 @@ function moveWork(delta) {
   toast(`${i + 1} / ${ids.length} needing attention`);
 }
 
-// The book-level "how much is left", and the only place that answers "am I done".
+// A cursor over machine-flagged work, not a book-wide tally: n/N jumps block
+// by block through workIds(). The scoreboard (#score, paintScore()) is what
+// answers "how much is left" in aggregate, by category, from /summary.
 function paintAttn() {
   const el = document.getElementById("attnCount");
   if (!el) return;

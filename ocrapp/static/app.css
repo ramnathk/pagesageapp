@@ -114,8 +114,14 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
 /* Book-wide issue scoreboard: row 2 of the bar. Each count is a filter, not
    just a readout -- clicking it narrows the rail to exactly that set, so the
    number and the way into it are one control instead of two disconnected
-   halves. */
-.barscore { flex-wrap: wrap; }
+   halves.
+   nowrap + horizontal scroll, never flex-wrap: --barh is a fixed 76px and
+   every pane below reads it (.scan/.ed/.rail/.railtog/.edgrip/.railgrip) --
+   a row that wraps to two lines grows the bar past --barh and those panes
+   overlap it silently (B10, at a narrower breakpoint than before). Scrolling
+   keeps the bar's height fixed no matter how many categories or how long
+   their labels get. */
+.barscore { flex-wrap: nowrap; overflow-x: auto; }
 .sc { display: inline-flex; align-items: center; gap: 5px; cursor: pointer;
   border: 1px solid #0002; background: #fff; border-radius: 5px;
   padding: 4px 9px; font: 600 12px system-ui; color: #444; }
