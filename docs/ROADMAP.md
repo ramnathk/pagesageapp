@@ -56,6 +56,10 @@ work.
   (footnote counterpart highlight), multi-book picker
 - 2026-09-02 — B22 (rail drag-resize + collapse)
 - 2026-09-02 — B18 (manual footnote linking by pasted block id)
+- 2026-09-03 — **B8** (index of manual edits) and **B11**'s remainder
+  (scoreboard header, editor-as-a-state, issue-level rail rows) — see
+  [`editor-shell-ux`](superpowers/specs/2026-09-03-editor-shell-ux-design.md)
+  and its [task-8 verification report](../.superpowers/sdd/2026-09-03-editor-shell-ux/task-8-report.md)
 
 Driven by real annotation sessions rather than the original ordering.
 
@@ -119,7 +123,8 @@ just B3.
       variable or `position: sticky` on the rail too), not the pinning.
 
 - [x] **B11. Break the header apart — legend, toggles, filter, page nav.** ✅ Done
-      2026-08-19. Legend + confidence cutoffs moved into a `?` popover, the three
+      2026-08-19 (first pass), **remainder done 2026-09-03**. Legend + confidence
+      cutoffs moved into a `?` popover, the three
       toggles became a segmented control, and page nav is now
       `◀ [7] / 868 ▶` — a number input, so it is constant-width at any book
       length. Original framing below. Four
@@ -128,6 +133,23 @@ just B3.
       legend → collapsed pill or a hover/click popover in a corner; the three
       toggles → a small settings menu; keep only the low-confidence filter inline,
       since it doubles as the proofreading worklist (B8).
+
+      **Remainder (2026-09-03):** the view toggles and threshold popover moved
+      into a single `⋯` menu; the header is now two rows — row 1 book/page-nav/
+      `⋯`, row 2 a scoreboard of four clickable counts (`fn`/`low`/`edited`/
+      `unreviewed`) that double as the B8 index and as rail filters. A single
+      `--barh` CSS variable now drives every offset that used to be a hardcoded
+      header-height number (rail top, rail toggle top, scan sticky offset),
+      closing the class of bug B10 originally reported. Design:
+      [`editor-shell-ux`](superpowers/specs/2026-09-03-editor-shell-ux-design.md).
+      Verified in headless Chrome at 1400px and 800px — see the task-8 report
+      linked above. One pre-existing (not new) behavior worth noting for future
+      verification passes: `app.css`'s `@media (max-width: 900px)` rule
+      `display: none`s the rail and its toggle entirely below that width, so
+      an 800px check that measures the rail's `getBoundingClientRect()` will
+      read all-zero coordinates that can look like a header/rail overlap but
+      aren't one — the element simply isn't in layout. Confirm `display` before
+      reading geometry at narrow widths.
 
       **Page nav does not scale — this is the load-bearing part.** It renders one
       link per page (13 today, 1000 for a real volume). Proposed replacement: a
@@ -559,7 +581,17 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       Still unverified: the editor UI has never been click-tested end to end
       beyond the manual session that surfaced findings 3 and 4.
 
-- [ ] **B8. Index of all manual edits, reachable from anywhere.** A summary view
+- [x] **B8. Index of all manual edits, reachable from anywhere.** ✅ Done
+      2026-09-03. The scoreboard's `edited` count is the persistent toolbar
+      affordance: it shows the book-wide human-edited total and, clicked,
+      filters the rail to one row per edited block (`issueRows("edited")`,
+      built from the same `annotated()` predicate the badges already used —
+      no new endpoint, no second source of truth). Each row jumps straight to
+      its own block. Design:
+      [`editor-shell-ux`](superpowers/specs/2026-09-03-editor-shell-ux-design.md).
+      Verified in headless Chrome — task-8 report linked above.
+
+      Original framing below, for the record. A summary view
       listing every human-edited block with a jump link to its page/block.
       Should be a persistent affordance in the toolbar, not a separate page.
 
@@ -572,7 +604,45 @@ is exactly why it must be marked as a guess (B3) and stay reviewable.
       Note the toolbar already has a *different* affordance that should not be
       confused with this one: the needs-attention counter with `n`/`N` jump,
       which is a cursor over **machine-flagged** work (low confidence, footnote
-      breaks, unvetted guesses), not a listing of human edits.
+      breaks, unvetted guesses), not a listing of human edits. That counter
+      button was itself removed in the 2026-09-03 rework (folded into the
+      scoreboard), but the `n`/`N` keyboard path it drove survives unchanged
+      (`workIds()`/`moveWork()`), confirmed still working in the task-8
+      verification pass.
+
+- [ ] **B23. Dual-content display covers text-shaped blocks only.**
+      Not a bug to fix — a deliberate, standing limitation surfaced while
+      implementing the editor-shell-ux dual OCR/correction display (B11's
+      remainder). `blockContent()` returns early for `image`, `table`, and
+      `title` block types, so a human correction to one of those 15 fixture
+      blocks (7 `title`, 7 `table`, 1 `image` of 261 total) renders as OCR
+      text alone — the `.bd-ocr`/`.bd-fix` pair never appears. `references`
+      and `header` blocks *do* fall through to the shared text branch and are
+      covered normally. Left alone deliberately: fixing it means either
+      duplicating the pair-rendering logic into three more branches or
+      restructuring `blockContent()` around it, and "what does a two-version
+      display of a rendered table even look like" is a design question the
+      spec never asked. Revisit only if a real annotation session needs to
+      correct one of those 15 blocks and the single-version view proves
+      actually confusing in practice.
+
+- [ ] **B24. The editor eagerly fetches and renders every page into one
+      scroll — this is the same scalability shape B8's summary endpoint was
+      built to avoid, just not yet applied here.** `app.js`'s `main()` loads
+      the whole book's `blocks.json` and renders all pages up front. The
+      13-page fixture's `blocks.json` is 317 KB, which extrapolates to
+      roughly **21 MB for an 868-page volume** (the working example used
+      throughout this file for "a real book"). `GET
+      /api/books/{slug}/issues?kind=` exists, is tested, and is the right
+      shape for a paginated page loop — but it is **deliberately unused** by
+      the editor today: with every block already resident in the frontend's
+      `SCORES` map (populated from the same eager `blocks.json` fetch), a
+      second fetch of `/issues` would just be a second source of truth for
+      data already in memory, which is exactly the drift the summary-endpoint
+      work (`ocrapp/summary.py`) was designed to prevent. Say this plainly:
+      the route is not load-bearing yet, it is a placeholder for when the
+      page loop itself is paginated — a Phase-3-scale piece of work, not part
+      of this plan.
 
 ### Accuracy
 
