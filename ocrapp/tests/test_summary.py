@@ -77,6 +77,35 @@ def test_edited_matches_annotated_fields(repo_root):
     for f in fields:
         assert edited({f: "x"}) is True, f"edited() must count {f!r}, same as annotated()"
 
+    # Inclusion alone would not catch a field ADDED to edited()'s tuple past
+    # these five (that is exactly how the original brief drifted, adding
+    # script/flagged/footnote_links, and a passing suite hid it). Read the
+    # tuple straight out of summary.py's source and assert set equality, not
+    # one-way "annotated()'s fields are a subset of edited()'s".
+    import ocrapp.summary
+    py_src = re.sub(r"\s+", " ", __import__("pathlib").Path(
+        ocrapp.summary.__file__).read_text(encoding="utf-8"))
+    tuple_src = re.search(r"return any\(.*?for f in \((.*?)\)\)", py_src).group(1)
+    py_fields = re.findall(r'"(\w+)"', tuple_src)
+    assert set(py_fields) == set(fields), (
+        f"edited() checks {py_fields} but annotated() checks {fields} -- "
+        "they must be the same set, not just annotated() subset-of edited()"
+    )
+
+
+def test_edited_excludes_the_three_fields_that_actually_drifted():
+    """A record whose ONLY truthy field is excluded must not count as edited.
+
+    Pins the three fields the original brief wrongly added: `script` is
+    machine-guessed (GUESSABLE, prefilled by defaults_for()) so counting it
+    reports a guess as human work; `flagged` means "come back to this", not
+    "I corrected this"; `footnote_links` is real human work but is absent
+    from annotated(), so it stays out until both sides add it together.
+    """
+    assert edited({"script": "devanagari"}) is False
+    assert edited({"flagged": True}) is False
+    assert edited({"footnote_links": ["x-p1-002"]}) is False
+
 
 def test_page_counts_on_the_real_fixture(book_dir):
     """Locks the fixture's real numbers, the same way test_footnotes.py does.
