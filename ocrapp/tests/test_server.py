@@ -309,6 +309,39 @@ def test_accepting_a_prefill_leaves_the_file_untouched(tmp_path, monkeypatch):
                       json={"skip": False}).json() == {"skip": False}
 
 
+def test_summary_returns_every_page_and_book_totals():
+    r = client.get("/api/books/kalikapurana/summary")
+    assert r.status_code == 200
+    body = r.json()
+    assert len(body["pages"]) == 13
+    assert body["totals"]["total"] == 261
+    assert body["totals"]["fn"] == 11
+
+
+def test_summary_404s_on_an_unknown_book():
+    assert client.get("/api/books/nope/summary").status_code == 404
+
+
+def test_issues_returns_one_row_per_issue_not_per_page():
+    """A page with three orphans is three rows -- that is the whole point.
+
+    The old rail could only jump to a page's *first* match, so a page with
+    several issues needed several visits.
+    """
+    rows = client.get("/api/books/kalikapurana/issues?kind=fn").json()["rows"]
+    assert len(rows) == 11
+    assert all(set(r) == {"id", "page", "kind", "detail", "preview"} for r in rows)
+
+
+def test_issues_rows_carry_a_preview_for_judging_without_navigating():
+    rows = client.get("/api/books/kalikapurana/issues?kind=fn").json()["rows"]
+    assert any(r["preview"].strip() for r in rows)
+
+
+def test_issues_rejects_an_unknown_kind():
+    assert client.get("/api/books/kalikapurana/issues?kind=bogus").status_code == 422
+
+
 def test_get_page_applies_manual_links(book_dir, tmp_path):
     """A hand-made link must reach the editor the same way a computed one does."""
     from ocrapp import annotations as ann

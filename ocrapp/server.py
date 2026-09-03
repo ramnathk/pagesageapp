@@ -13,6 +13,7 @@ from .config import load_books, save_thresholds
 from .blocks import build_registry, write_registry
 from .ingest import render_scans, scan_path
 from .manual_links import apply_links
+from .summary import edited, fn_counts, is_low, page_counts
 
 DATA_ROOT = Path(os.environ.get("PAGESAGE_DATA_ROOT", "."))
 MANIFEST = Path(os.environ.get("PAGESAGE_BOOKS", "ocrapp/books.yaml"))
@@ -142,6 +143,78 @@ def get_image(slug: str, n: int, name: str):
     if ".." in name or not p.exists():
         raise HTTPException(status_code=404, detail="image not found")
     return FileResponse(p)
+
+
+ISSUE_KINDS = ("low", "fn", "edited")
+
+
+def _registry_and_annotations(b):
+    """Both stores for a book, with the manual-link overlay already applied.
+
+    apply_links() must run here. Skipping it is exactly the bug recorded as
+    finding #2 in the manual-footnote-linking spec: a read path that omits the
+    overlay reports links that the editor shows as resolved.
+    """
+    reg_path = b.ocr_dir / "blocks.json"
+    if not reg_path.exists():
+        raise HTTPException(status_code=409, detail="not imported; POST /import first")
+    registry = json.loads(reg_path.read_text(encoding="utf-8"))
+    records = ann.load(b.ocr_dir)
+    for page in registry.get("pages", {}).values():
+        page["blocks"] = apply_links(page.get("blocks", []), records)
+    return registry, records
+
+
+@app.get("/api/books/{slug}/summary")
+def get_summary(slug: str):
+    b = _book_or_404(slug)
+    registry, records = _registry_and_annotations(b)
+    pages = page_counts(registry, records, b.lowconf_avg, b.lowconf_min)
+    totals = {k: sum(p[k] for p in pages.values())
+              for k in ("total", "low", "fn", "edited")}
+    totals["unreviewed"] = sum(1 for p in pages.values() if not p["reviewed"])
+    return {"pages": pages, "totals": totals}
+
+
+@app.get("/api/books/{slug}/issues")
+def get_issues(slug: str, kind: str):
+    if kind not in ISSUE_KINDS:
+        raise HTTPException(status_code=422, detail=f"kind must be one of {ISSUE_KINDS}")
+    b = _book_or_404(slug)
+    registry, records = _registry_and_annotations(b)
+    rows = []
+    for page_no, page in registry.get("pages", {}).items():
+        for blk in page.get("blocks", []):
+            for detail in _issue_details(blk, records, kind, b):
+                rows.append({
+                    "id": blk["id"], "page": int(page_no), "kind": kind,
+                    "detail": detail,
+                    # Enough to judge a row without navigating; the block's own
+                    # pane shows the rest.
+                    "preview": (blk.get("ocr_content") or "")[:80],
+                })
+    return {"rows": rows}
+
+
+def _issue_details(blk, records, kind, b):
+    """Zero or more human-readable issue descriptions for one block.
+
+    A list, not a scalar: one block can hold both an orphaned marker and an
+    uncited note, and each deserves its own row.
+    """
+    if kind == "low":
+        return (["low confidence"]
+                if is_low(blk, b.lowconf_avg, b.lowconf_min) else [])
+    if kind == "fn":
+        orphan, uncited = fn_counts(blk)
+        out = []
+        if orphan:
+            out.append(f"{orphan} marker(s) with no note")
+        if uncited:
+            out.append("note nothing cites")
+        return out
+    rec = records.get(blk["id"])
+    return ["edited"] if edited(rec) else []
 
 
 @app.get("/preview/")
