@@ -14,11 +14,16 @@
 
 - **The OCR input is immutable.** Never write to `books/*/pages/*/page-metadata.json`. Every derived value goes in `blocks.json`; every human value goes in `annotations.json`.
 - **`annotations.json` is the only irreplaceable artifact.** It is committed. Never add it to `.gitignore` — `ocrapp/tests/test_gitignore.py` guards this and must keep passing.
-- **Publication is an allowlist.** `PUBLIC_FIELDS` in `ocrapp/build_site.py:20` decides what reaches the public site. `footnote_links` and `flagged` are editor state and **must not** be added to it.
+- **Publication is an allowlist.** The real gate is the hardcoded key set of the
+  `unit` dict built in `build_site.reflow()` — a field not copied in there cannot
+  reach the site. `PUBLIC_FIELDS` (`build_site.py:20`) *documents* that intent but
+  has no consumer, so changing it protects nothing. `footnote_links` and `flagged`
+  are editor state: keep them out of the `unit` dict, and out of `PUBLIC_FIELDS`.
+  (Corrected 2026-09-02: an earlier draft claimed `PUBLIC_FIELDS` was enforcing.)
 - **No new dependencies.** No build step for the frontend; `ocrapp/static/app.js` is served as-is.
 - **Never interpolate user-controlled text into markup.** Assign via `.value` / `.textContent`; `ocrapp/tests/test_editor_static.py` guards this.
 - **Marker notation:** `[^N]`, N being 1–2 digits. Parsed by the regex `\[\^(\d{1,2})\]`.
-- Run all tests with `python3 -m pytest ocrapp -v`. Two LFS-related failures are pre-existing and environment-only; ignore them.
+- Run all tests with `python3 -m pytest ocrapp -v`. **Seven** failures are pre-existing and environment-only: 2 LFS/pdftoppm, and 5 in `test_editor_static.py` where Node emits ANSI colour codes the assertions do not strip. Ignore those seven; every other test must pass.
 
 ---
 
@@ -80,8 +85,13 @@ In `ocrapp/blocks.py`, inside `build_page_records()`:
 
 ```python
 PUBLIC_FIELDS = ("human_edited_content", "unit_type", "language", "script")
-_JOINABLE = {"human_edited_content"}
 ```
+
+**Do NOT rename `_JOINABLE`.** It reads `_JOINABLE = {"text"}` and stays that
+way: it is compared against `unit["type"]`, an OCR block *type* value
+("text"/"title"/"table"), not against an annotation field name. Renaming it
+silently breaks cross-page hyphen rejoining. (Corrected 2026-09-02 after an
+implementer caught the error in this plan's first draft.)
 
 In `reflow()`, the unit dict keeps its own internal key `text` (it is a
 rendering structure, not storage) but reads the renamed annotation:
