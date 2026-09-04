@@ -1033,3 +1033,47 @@ def test_compute_totals_reflects_an_edit_made_after_load(repo_root):
         "page 1 was already stamped reviewed; page 2 was not and neither edit "
         "touched review state"
     )
+
+
+def test_every_mutation_path_repaints_the_scoreboard(repo_root):
+    """The companion to the test above, and the half it cannot cover.
+
+    That one drives computeTotals() directly in node, so it proves the
+    function is right -- but it never touches saveField(), which means
+    deleting the recompute *call* leaves it passing. Verified: reverting the
+    saveField call site alone kept the whole suite green. Function correct,
+    never called is precisely the shape of the bug this pair exists to stop,
+    so the wiring needs its own guard.
+
+    Source-level rather than behavioural on purpose: reaching saveField()
+    means a fetch, a DOM and an await, which is a large fake-harness for a
+    fact a substring settles. The cost is that renaming computeTotals()
+    silently voids this -- hence asserting the name exists first, so a rename
+    fails loudly here instead of passing vacuously.
+
+    COUNTS the pairing rather than checking mere presence. Both savers repaint
+    twice -- once optimistically, once from the server's response, which is the
+    truth about what was stored -- so `computeTotals() in body` is satisfied by
+    either one alone and would miss a half-reverted wiring. The invariant that
+    actually holds is that every paintRail() in a save path has a scoreboard
+    recompute beside it: the rail and the scoreboard read the same data, and
+    the whole bug was one updating without the other.
+    """
+    src = _js(repo_root)
+    assert "function computeTotals(" in src, (
+        "computeTotals() was renamed or removed; the assertions below match on "
+        "its name and would silently pass against nothing")
+    for fn in ("function saveField", "async function saveReviewed",
+               "function saveReviewed"):
+        try:
+            body = _block_at(src, fn)
+        except ValueError:
+            continue
+        rails, totals = body.count("paintRail()"), body.count("computeTotals()")
+        assert rails and totals >= rails, (
+            f"{fn} repaints the rail {rails}x but recomputes the scoreboard "
+            f"{totals}x. Both read the same data, so a rail repaint without a "
+            "scoreboard recompute is the stale-header bug: the rail updates "
+            "live while the count sits at its load-time value.")
+        assert "paintScore" in body, (
+            f"{fn} recomputes TOTALS but never repaints the scoreboard with it")
