@@ -156,23 +156,27 @@ def test_editor_track_cannot_be_starved_by_the_scan_split(repo_root):
         "re-imposes three columns on narrow screens and leaves a ~28px editor")
 
 
-def test_hiding_the_ocr_pane_does_not_collapse_the_page(repo_root):
-    """Opening the editor must not slide the rest of the book upwards.
+def test_the_hidden_ocr_pane_does_not_drive_the_scroll(repo_root):
+    """The OCR pane must not set the page height while the editor is open.
 
-    The OCR column runs 2200-3500px taller than the scan on every page, so
-    `display: none` on it collapses that .pg by the difference. The scroll
-    offset stays put while the content under it moves, which lands you on the
-    *next* page's scan with the editor somewhere above -- reported as "clicking
-    edit jumps elsewhere and I don't see the edit pane". Reserving the row's
-    height keeps every page below where it was.
+    Two-stage history worth keeping straight. The pane first had to keep its
+    box: `display: none` collapsed the .pg by the 2200-3500px the OCR column
+    exceeds the scan, and with the rest of the book still in the document
+    everything below slid up under a fixed scroll offset -- "clicking edit
+    jumps elsewhere". Hiding every page *except* the edited one then made that
+    reservation both unnecessary and harmful: the invisible pane still set the
+    page height, so the document offered 2599px of scroll against 43px in the
+    scan's own scroller, and the wheel drove a pane nobody could see while the
+    PDF barely moved. Nothing is below this page to shift now, so the pane
+    leaves layout and the page is as tall as its tallest visible child.
     """
     css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
     i = css.index(".cols.editing > .ocr")
     rule = css[i:css.index("}", i) + 1]
-    assert "display: none" not in rule, (
-        "display:none removes the OCR pane from layout and collapses the page; "
-        "hide it without giving up its height")
-    assert "visibility: hidden" in rule, "keep the pane's box, just make it invisible"
+    assert "display: none" in rule, (
+        "the OCR pane must leave layout, or its height drives the page scroll")
+    assert "body.editing .pg:not(.editing)" in css, (
+        "hiding the other pages is what makes dropping the reserved height safe")
 
 
 def test_editing_confines_the_scroll_to_the_page_being_edited(repo_root):
@@ -199,6 +203,25 @@ def test_editing_confines_the_scroll_to_the_page_being_edited(repo_root):
     assert 'closest(".pg")' in fn, "mountEditor must mark the page being edited"
     close = _block_at(js, "function closeEditor(keepScroll)")
     assert ".pg.editing" in close, "closeEditor must unmark it, or the book stays hidden"
+
+
+def test_the_scan_pane_scrolls_itself_while_editing(repo_root):
+    """The bottom of the scan must be reachable at a real window height.
+
+    Both panes are sticky and pin below the toolbar, and while editing the
+    document is only as tall as one page, so once the scan is taller than the
+    viewport its bottom edge cannot be scrolled to at all -- measured in WebKit
+    at 1364x699 (an actual Orion window): the last 32px of the page image were
+    unreachable, 52px at 679. The pane needs its own scroll region, capped to
+    the space below the toolbar, so the document scroll is not the only way to
+    move the image.
+    """
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    i = css.index(".cols.editing > .scan")
+    rule = css[i:css.index("}", i) + 1]
+    assert "overflow-y: auto" in rule, "the scan pane must scroll itself"
+    assert "max-height" in rule, (
+        "an unbounded pane cannot scroll -- cap it to the viewport below the bar")
 
 
 def test_current_page_ignores_hidden_pages(repo_root):

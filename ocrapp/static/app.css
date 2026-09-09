@@ -320,9 +320,7 @@ body.railhid .railgrip { display: none; }
    to the page's full height, which would defeat the stickiness. */
 .cols.editing > .ed { display: block; align-self: start;
   position: sticky; top: calc(var(--barh) + 10px);
-  max-height: calc(100vh - var(--barh) - 20px); overflow-y: auto;
-  /* Same grid cell as .ocr rather than replacing it -- see below. */
-  grid-column: 3; grid-row: 1; }
+  max-height: calc(100vh - var(--barh) - 20px); overflow-y: auto; }
 /* Only the page being edited stays in the document, so there is nowhere to
    scroll to and the editor cannot be left behind. Both .scan and #editor are
    sticky against the *document* -- the only scroller on the page -- so they
@@ -332,13 +330,26 @@ body.railhid .railgrip { display: none; }
    Note this is NOT the rule that caused the full-screen takeover: that one
    hid every .pg including the one being edited. */
 body.editing .pg:not(.editing) { display: none; }
-/* The OCR pane keeps its box and only stops being drawn. display:none would
-   pull it out of layout, and it runs 2200-3500px taller than the scan on every
-   page, so the .pg would collapse by that much: the scroll offset stays where
-   it is while the whole book slides up under it, landing you on the *next*
-   page's scan with the editor above the viewport. Reserving the height keeps
-   every page below exactly where it was. */
-.cols.editing > .ocr { visibility: hidden; grid-column: 3; grid-row: 1; }
+/* The scan gets its own scroll region while editing. Both panes are sticky and
+   pin below the bar, and the document is only as tall as this one page, so a
+   scan taller than the viewport had its bottom edge simply unreachable --
+   measured in WebKit at 1364x699, an actual Orion window: the last 32px of the
+   page image could not be scrolled to at any offset (52px at 679). Same cap as
+   the editor, so the two panes agree on what "a screenful" is.
+   Not needed with the editor closed: the page section is then as tall as the
+   OCR column, which is far taller than the scan, so the document scroll
+   reaches all of it. */
+.cols.editing > .scan { overflow-y: auto;
+  max-height: calc(100vh - var(--barh) - 20px); }
+/* The OCR pane leaves layout entirely while editing. It runs 2200-3500px
+   taller than the scan, so keeping its box (the earlier fix, when the rest of
+   the book was still in the document and would have slid up under a fixed
+   scroll offset) meant the *hidden* pane set the page height: 2599px of
+   document scroll against 43px in the scan's own scroller, so the wheel drove
+   an invisible pane while the PDF barely moved. Hiding every other page made
+   that reservation unnecessary -- nothing is below this page to shift -- and
+   the page is now as tall as its tallest *visible* child. */
+.cols.editing > .ocr { display: none; }
 #app { padding-right: 16px; padding-left: var(--railw); }
 .edhdr { display: flex; align-items: center; justify-content: space-between;
   margin-bottom: 10px; }
