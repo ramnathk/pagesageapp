@@ -657,8 +657,7 @@ function openEditor(id) {
 
 const editing = () => document.body.classList.contains("editing");
 
-// Park the single #editor node in the grid column of the page holding `id`, so
-// it takes over that page's OCR track and leaves the scan beside it. One node
+// Park the single #editor node in the .cols of the page holding `id`. One node
 // moved rather than one editor per page: the form is reached by element id
 // everywhere, so its position in the DOM is free to change.
 function mountEditor(id) {
@@ -669,9 +668,19 @@ function mountEditor(id) {
   q(".cols.editing, .pg.editing").forEach(c => c.classList.remove("editing"));
   if (ed.parentElement !== cols) cols.appendChild(ed);
   cols.classList.add("editing");
-  // Marks the one page that stays visible; every other .pg is hidden while
-  // editing, so the document cannot scroll away from the editor.
-  cols.closest(".pg")?.classList.add("editing");
+  const pg = cols.closest(".pg");
+  pg?.classList.add("editing");
+  // Hiding the OCR columns collapses the document (34521px -> 11175px) and the
+  // scroll offset survives it, so everything under the viewport changes: opening
+  // p1-013 from scrollY 1815 -- deep in page 1's text column -- landed on page
+  // 4's scan, because that is what 1815px into a scans-only document is. The
+  // offset is meaningless after the collapse; put the right scan back under it.
+  //
+  // After a frame, not inline: the .editing class above has only been *set*, and
+  // scrolling in the same turn measures the pre-collapse layout and lands in the
+  // same wrong place. `instant`, since this is a layout correction, not a journey.
+  requestAnimationFrame(() =>
+    pg?.querySelector(".scan")?.scrollIntoView({ behavior: "instant", block: "start" }));
 }
 
 // Leaving the editor keeps the selection: "back to blocks" means back to the

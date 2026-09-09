@@ -167,6 +167,26 @@ def test_the_hidden_ocr_pane_does_not_drive_the_scroll(repo_root):
         "visibility:hidden keeps the column's height and it drives the scroll")
 
 
+def test_opening_the_editor_lands_on_the_right_scan(repo_root):
+    """Opening must show the scan of the block being edited.
+
+    Hiding the OCR columns collapses the document -- 34521px to 11175px -- and
+    the scroll offset survives that, so the content underneath it changes
+    completely. Measured: opening kalikapurana-p1-013 from scrollY 1815 (deep
+    in page 1's *text* column) landed on **page 4's scan**, because 1815px into
+    a scans-only document is page 4. It drifts further the lower the block:
+    p1-000 at scrollY 0 was fine, p3-004 was also a page off.
+
+    Same class as the earlier collapse bug, and the same lesson: a preserved
+    scroll offset means nothing once the layout under it changes. mountEditor()
+    has to put the right scan back under the viewport itself.
+    """
+    fn = _block_at(_js(repo_root), "function mountEditor(id)")
+    assert "scrollIntoView" in fn, (
+        "mountEditor must bring the edited block's scan into view; the "
+        "pre-collapse scroll offset points somewhere else entirely")
+
+
 def test_every_scan_stays_readable_while_editing(repo_root):
     """The PDF column is a continuous reader across the whole book.
 

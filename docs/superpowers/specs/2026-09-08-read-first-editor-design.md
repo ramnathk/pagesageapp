@@ -143,6 +143,18 @@ guards from §2d — every page is rendered, so nothing strands, and closing on
 navigation would throw away the form you are working in. `closeEditor`'s
 `keepScroll` parameter went too, having no callers left.
 
+**Opening has to re-anchor the scroll.** Hiding the OCR columns collapses the
+document (34521px → 11175px) and the scroll offset survives that, so the content
+under the viewport changes completely: opening `p1-013` from `scrollY` 1815 —
+deep in page 1's *text* column — landed on **page 4's scan**, since that is what
+1815px into a scans-only document is. It drifts further the lower the block.
+`mountEditor()` scrolls the edited page's scan into view, **inside a
+`requestAnimationFrame`**: the `.editing` class has only been set at that point,
+and scrolling in the same turn measures the pre-collapse layout and lands in the
+same wrong place. Verified across 16 blocks spanning all 13 pages in both
+engines. Closing needs no equivalent — `closeEditor()`'s scroll-back already
+runs after the class comes off, so it measures the restored layout.
+
 The rail and nav box follow the **scan** you are reading, not the block being
 edited. Scrolling to page 4's scan shows "4 / 13" while the editor still holds
 `p1-003` — that is the honest answer to "where am I reading".
