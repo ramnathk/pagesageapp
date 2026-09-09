@@ -424,6 +424,13 @@ function inView(el) {
   return r.top >= 0 && r.bottom <= innerHeight;
 }
 
+// inView() asks "does the whole element fit"; this asks "can I see any of it".
+// The right question when the element may be taller than the window.
+function onScreen(el) {
+  const r = el.getBoundingClientRect();
+  return r.bottom > 0 && r.top < innerHeight;
+}
+
 function pageSection(data) {
   const { book, page, width, height, scan_url, blocks } = data;
   const boxes = blocks.map(b => {
@@ -461,6 +468,8 @@ function pageSection(data) {
       data-low='${isLow(b)}' data-work='${!!kind}'
       style='--c:${c}'>${wbar}<span class='tag'>${esc(b.type)}</span>
       <span class='bid' title='click to copy id'>${esc(b.id)}</span>${conf}${fnBadge(b)}
+      <button class='edbtn' data-edit='${esc(b.id)}' title='edit this block'><span
+        class='ico i-pencil'></span>Edit</button>
       ${blockContent(b, book)}${fnLinks(b)}</div>`;
   }).join("");
 
@@ -600,6 +609,10 @@ function linkedIds(id) {
   return blk ? [...blk.querySelectorAll(".fnl")].map(a => a.dataset.fn) : [];
 }
 
+// Selection is reading, not editing: highlight the block and its footnote
+// links, and leave the editor alone. Clicking a block used to force the editor
+// open, which made the app unusable for actually reading the book. Opening is
+// now always explicit -- the hover Edit button, or Enter on a selection.
 function select(id) {
   SEL = id;
   q(".sel").forEach(e => e.classList.remove("sel"));
@@ -618,7 +631,14 @@ function select(id) {
       e.classList.add("flash");
     });
   }
+}
+
+// Open the editor on `id`, selecting it first so the highlight and the form
+// always agree about what is being edited.
+function openEditor(id) {
+  select(id);
   const a = view(id);   // prefills fill the form; ANN alone decides the badge
+  mountEditor(id);
   document.body.classList.add("editing");
   F.id.textContent = id;
   paintFnPanel(id);
@@ -635,11 +655,38 @@ function select(id) {
   paintInfIcons(id);
 }
 
+const editing = () => document.body.classList.contains("editing");
+
+// Park the single #editor node in the grid column of the page holding `id`, so
+// it takes over that page's OCR track and leaves the scan beside it. One node
+// moved rather than one editor per page: the form is reached by element id
+// everywhere, so its position in the DOM is free to change.
+function mountEditor(id) {
+  const cols = document.querySelector(`.blk[data-id="${CSS.escape(id)}"]`)
+    ?.closest(".cols");
+  if (!cols) return;
+  const ed = document.getElementById("editor");
+  q(".cols.editing").forEach(c => c.classList.remove("editing"));
+  if (ed.parentElement !== cols) cols.appendChild(ed);
+  cols.classList.add("editing");
+}
+
+// Leaving the editor keeps the selection: "back to blocks" means back to the
+// block you were editing, still highlighted, not into an unmarked pane. It is
+// also what lets Enter reopen on the same block. The page still scrolls while
+// editing (the editor is sticky and the document keeps its full height with the
+// OCR pane hidden), so the block may be off-screen by the time you come back --
+// scrolled into view only when it is, matching wire()'s counterpart rule.
 function closeEditor() {
-  SEL = null;
-  q(".sel").forEach(e => e.classList.remove("sel"));
   q(".lnk").forEach(e => e.classList.remove("lnk", "flash"));
+  q(".cols.editing").forEach(c => c.classList.remove("editing"));
   document.body.classList.remove("editing");
+  if (!SEL) return;
+  const el = document.querySelector(`.blk[data-id="${CSS.escape(SEL)}"]`);
+  // Overlap, not containment: inView() demands the whole element fit, and the
+  // tallest blocks here are ~912px against a 900px viewport, so it is false for
+  // them however well placed they are -- which would scroll on every close.
+  if (el && !onScreen(el)) el.scrollIntoView({ behavior: "smooth", block: "center" });
 }
 
 function ocrTextOf(id) {
@@ -776,12 +823,20 @@ function wireEditor() {
     // cursors, not two speeds of one.
     else if (e.key === "n") { e.preventDefault(); moveWork(1); }
     else if (e.key === "N") { e.preventDefault(); moveWork(-1); }
-    else if (e.key === "s" && SEL) {
+    // Enter opens the editor on the selection; once open it jumps to the text
+    // area, which is where it used to go directly.
+    else if (e.key === "Enter" && SEL) {
+      e.preventDefault();
+      if (editing()) F.text.focus(); else openEditor(SEL);
+    }
+    // s and 1-5 write through the form fields, so they need the editor open --
+    // otherwise they would save whatever the form last held, not the selection.
+    else if (e.key === "s" && SEL && editing()) {
       e.preventDefault();
       F.skip.checked = !F.skip.checked;
       saveField({ skip: F.skip.checked });
-    } else if (e.key === "Enter" && SEL) { e.preventDefault(); F.text.focus(); }
-    else if (/^[1-5]$/.test(e.key) && SEL) {
+    }
+    else if (/^[1-5]$/.test(e.key) && SEL && editing()) {
       e.preventDefault();
       const v = UNIT_TYPES[+e.key - 1];
       F.type.value = v;
@@ -955,6 +1010,12 @@ function wire() {
       }
     });
   });
+  // The only way into the editor from the page. stopPropagation so the
+  // enclosing .blk does not also run its select-and-scroll handler.
+  q("[data-edit]").forEach(el => el.addEventListener("click", e => {
+    e.stopPropagation();
+    openEditor(el.dataset.edit);
+  }));
   wireFnLinks(document);
   q(".bid").forEach(el => el.addEventListener("click", e => {
     e.stopPropagation();

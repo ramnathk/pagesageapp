@@ -164,10 +164,12 @@ button.tg, a.tg { font: 600 12px system-ui; background: #fff; border-top: 0;
 .pghdr { font: 700 13px system-ui; margin-bottom: 10px; }
 /* Pane widths live on :root so one drag or reset drives every page's .cols at
    once (a page section is rendered per page). */
-:root { --scanw: 1fr; --railw: 280px; --barh: 76px; }
+:root { --scanw: 1fr; --railw: 280px; --barh: 76px; --edminw: 420px; }
 .cols { display: grid; grid-template-columns: var(--scanw) 8px 1fr; gap: 12px;
   align-items: start; }
 @media (max-width: 900px) { .cols { grid-template-columns: 1fr; }
+  /* One column here, so an editor floor would only force a sideways scroll. */
+  :root { --edminw: 0px; }
   .grip { display: none; }
   /* The rail is an affordance, not content: drop it before the text column.
      The toggle goes with it -- a button that reopens an unreachable pane would
@@ -264,6 +266,21 @@ body.railhid .railgrip { display: none; }
 .bid { font: 600 10px ui-monospace, monospace; color: #555;
   background: #0000000d; border: 1px solid #0002; padding: 0 5px;
   border-radius: 3px; margin-left: 6px; cursor: copy; user-select: all; }
+/* Hover-only, inline in the header row next to the id and confidence chips.
+   Deliberately not absolutely positioned: .blk has 3px of bottom padding, so a
+   corner-parked button would cover the last line of the text being read, and
+   the top-right corner already belongs to the annotated/inferred badge.
+   Hidden with visibility rather than display:none so it keeps its box and the
+   header does not reflow when it appears. Keyboard focus reveals it too, or it
+   would be unreachable by tab. */
+.edbtn { margin-left: 6px; vertical-align: 1px;
+  display: inline-flex; align-items: center; gap: 3px;
+  font: 600 10px system-ui; color: #444; background: #fff;
+  border: 1px solid #0003; border-radius: 3px; padding: 2px 6px;
+  cursor: pointer; visibility: hidden; }
+.blk:hover .edbtn, .edbtn:focus-visible { visibility: visible; }
+.edbtn:hover { background: #f2f0ec; border-color: #0005; }
+.edbtn .ico { width: 11px; height: 11px; background-color: #444; }
 .conf { font: 600 10px ui-monospace, monospace; margin-left: 6px; color: #999; }
 .conf.bad { color: #b45309; }
 .cmin { color: #b45309; font-weight: 700; }
@@ -277,11 +294,42 @@ body.railhid .railgrip { display: none; }
   width: 100%; }
 .ocrtable td { border: 1px solid #d8d5cf; padding: 2px 5px; vertical-align: top; }
 .ocrimg { max-width: 200px; border: 1px solid #ccc; margin-top: 4px; }
-/* The editor is a state of the right pane, not a fourth column: hidden by
-   default, shown (and the page list hidden) only while body.editing. */
+/* The editor really is a state of the OCR pane: openEditor() moves this node
+   into the selected block's .cols, where it takes over the third grid track
+   from .ocr. The scan pane keeps its column, its width and its sticky offset,
+   so the page you are annotating stays on screen and every other page stays
+   scrollable. Editing used to set display:none on every .pg, which blanked
+   both panes and made the editor a full-screen takeover. */
 .ed { display: none; padding: 12px 14px; font: 12px system-ui; }
-body.editing .ed { display: block; }
-body.editing .pg { display: none; }
+/* While editing, the scan track yields instead of the editor starving.
+   --scanw is a remembered drag and clamps at 85%, which is fine for the OCR
+   pane -- text just reflows into a narrower column -- but the editor is
+   fixed-width form controls and collapses into an unusable sliver. minmax()
+   gives the editor a floor and lets the scan take whatever is left.
+   Inside the same min-width query as .cols' own multi-column rule: this is
+   declared later in the file, so unscoped it would re-impose three columns
+   below the breakpoint where .cols is deliberately a single column. */
+@media (min-width: 901px) {
+  .cols.editing { grid-template-columns:
+    minmax(0, var(--scanw)) 8px minmax(var(--edminw), 1fr); }
+}
+
+/* Sticky on the same offset as .scan: the editor is tall and the block it
+   edits may sit far down a long page, so without this it scrolls out of reach
+   of the scan it is paired with. align-self keeps the grid from stretching it
+   to the page's full height, which would defeat the stickiness. */
+.cols.editing > .ed { display: block; align-self: start;
+  position: sticky; top: calc(var(--barh) + 10px);
+  max-height: calc(100vh - var(--barh) - 20px); overflow-y: auto;
+  /* Same grid cell as .ocr rather than replacing it -- see below. */
+  grid-column: 3; grid-row: 1; }
+/* The OCR pane keeps its box and only stops being drawn. display:none would
+   pull it out of layout, and it runs 2200-3500px taller than the scan on every
+   page, so the .pg would collapse by that much: the scroll offset stays where
+   it is while the whole book slides up under it, landing you on the *next*
+   page's scan with the editor above the viewport. Reserving the height keeps
+   every page below exactly where it was. */
+.cols.editing > .ocr { visibility: hidden; grid-column: 3; grid-row: 1; }
 #app { padding-right: 16px; padding-left: var(--railw); }
 .edhdr { display: flex; align-items: center; justify-content: space-between;
   margin-bottom: 10px; }
@@ -393,7 +441,7 @@ body.editing .pg { display: none; }
          overflow: hidden; text-overflow: ellipsis; }
 
 /* ── page rail ──────────────────────────────────────────────────────────────
-   Fixed like .ed, on the opposite edge. Deliberately no page images: at this
+   Fixed to the left edge. Deliberately no page images: at this
    width every Devanagari page is the same grey rectangle, while the counters
    below are what actually tell you where the work is. */
 .rail { position: fixed; top: var(--barh); left: 0; bottom: 0; width: var(--railw);

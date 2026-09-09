@@ -105,9 +105,136 @@ def test_typing_guard_covers_all_editable_targets(repo_root):
 
 
 def test_annotation_text_uses_value_not_innerhtml(repo_root):
-    fn = _block_at(_js(repo_root), "function select(id)")
+    fn = _block_at(_js(repo_root), "function openEditor(id)")
     assert "F.text.value" in fn
     assert "innerHTML" not in fn, "annotation text is user-controlled"
+
+
+def test_editor_replaces_the_ocr_pane_not_the_whole_page(repo_root):
+    """The scan must stay on screen while you annotate against it.
+
+    Regression: `body.editing .pg { display: none }` hid every page section, so
+    opening the editor blanked both panes. The editor now takes over only the
+    OCR column of the page it belongs to.
+    """
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    assert "body.editing .pg" not in css, (
+        "editing must not hide the page sections -- that blanks the scan pane too")
+    assert ".cols.editing > .ocr" in css, "the editor replaces the OCR pane"
+    assert ".cols.editing > .ed" in css, "the editor shows in the OCR pane's track"
+
+    fn = _block_at(_js(repo_root), "function mountEditor(id)")
+    assert 'closest(".cols")' in fn, "the editor mounts into the block's own grid"
+    assert "appendChild(ed)" in fn, "one editor node, moved -- not one per page"
+
+
+def test_editor_track_cannot_be_starved_by_the_scan_split(repo_root):
+    """A saved --scanw must not squeeze the editor into an unusable sliver.
+
+    Regression: the editor used to be position:fixed outside the grid, so the
+    scan/OCR split never applied to it. Moving it into .cols subjected it to
+    --scanw, and a remembered wide drag (setScan clamps at 85%) left it ~143px
+    wide -- present in the DOM, and reported visible, but too narrow to use.
+    Reflowing text tolerates a narrow column; a form of fixed-width controls
+    does not, so the editing state needs its own floor.
+    """
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    i = css.index(".cols.editing {")
+    block = css[i:i + 260]
+    assert "grid-template-columns" in block, (
+        "the editing state must override the plain --scanw split")
+    assert "minmax(" in block, "the editor's track needs a minimum width"
+
+    # ...and that override must not leak past the single-column breakpoint,
+    # since it is declared after the media query that collapses .cols.
+    assert "@media (min-width: 901px)" in css[:i], (
+        ".cols.editing must be scoped to the multi-column layout, or it "
+        "re-imposes three columns on narrow screens and leaves a ~28px editor")
+
+
+def test_hiding_the_ocr_pane_does_not_collapse_the_page(repo_root):
+    """Opening the editor must not slide the rest of the book upwards.
+
+    The OCR column runs 2200-3500px taller than the scan on every page, so
+    `display: none` on it collapses that .pg by the difference. The scroll
+    offset stays put while the content under it moves, which lands you on the
+    *next* page's scan with the editor somewhere above -- reported as "clicking
+    edit jumps elsewhere and I don't see the edit pane". Reserving the row's
+    height keeps every page below where it was.
+    """
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    i = css.index(".cols.editing > .ocr")
+    rule = css[i:css.index("}", i) + 1]
+    assert "display: none" not in rule, (
+        "display:none removes the OCR pane from layout and collapses the page; "
+        "hide it without giving up its height")
+    assert "visibility: hidden" in rule, "keep the pane's box, just make it invisible"
+
+
+def test_closing_the_editor_unmounts_it(repo_root):
+    """A stale .cols.editing would keep an OCR pane hidden after Esc."""
+    fn = _block_at(_js(repo_root), "function closeEditor()")
+    assert '.cols.editing' in fn, "closeEditor must clear the per-page editing flag"
+
+
+def test_leaving_the_editor_keeps_the_block_selected(repo_root):
+    """Back must return you to the block you were editing, still marked.
+
+    Regression: closeEditor() set SEL = null and stripped every .sel, so
+    "back to blocks" dropped you into an unmarked pane with no sign of where
+    you had been -- and Enter-to-reopen, which reads SEL, silently could not
+    work. The editor is sticky and the document keeps its full height while
+    the OCR pane is hidden, so the page really can scroll during editing;
+    the block is scrolled back only when it is off-screen, matching the
+    counterpart-scroll rule in wire().
+    """
+    fn = _block_at(_js(repo_root), "function closeEditor()")
+    assert "SEL = null" not in fn, (
+        "closeEditor must keep the selection -- Back returns you to the block")
+    assert 'classList.remove("sel")' not in fn, (
+        "the .sel highlight must survive, or you cannot see where you were")
+    assert "onScreen(" in fn, "scroll the block back only when it is off-screen"
+    assert "scrollIntoView" in fn, "an off-screen block must be scrolled back"
+
+
+def test_returning_uses_overlap_not_containment(repo_root):
+    """inView() demands the whole element fit the viewport. The tallest blocks
+    in the fixture are ~912px against a 900px window, so it is false for them
+    however well placed they are -- closing would scroll every single time."""
+    fn = _block_at(_js(repo_root), "function onScreen(el)")
+    assert "r.bottom > 0 && r.top < innerHeight" in fn, (
+        "onScreen must test overlap, so a block taller than the window counts")
+
+
+def test_selecting_a_block_does_not_open_the_editor(repo_root):
+    """Reading the book must not be interrupted by the editor.
+
+    Regression: select() both highlighted a block and opened the editor, so
+    every click in either pane threw you into the form. Opening is explicit
+    now -- the hover Edit button, or Enter on a selection -- so select() must
+    stay free of the editing class and the form fields.
+    """
+    sel = _block_at(_js(repo_root), "function select(id)")
+    assert '"editing"' not in sel, "select() must not open the editor"
+    assert "F.text" not in sel, "select() must not touch the editor form"
+
+
+def test_edit_button_is_the_click_path_into_the_editor(repo_root):
+    src = _js(repo_root)
+    assert "data-edit=" in src, "each block needs an Edit button carrying its id"
+    fn = _block_at(src, "function wire()")
+    assert "openEditor(el.dataset.edit)" in fn, "the Edit button must open the editor"
+    assert "stopPropagation" in fn, (
+        "the Edit button must not also fire the block's select handler")
+
+
+def test_form_writing_shortcuts_require_an_open_editor(repo_root):
+    """s and 1-5 save through the form fields, so with the editor closed they
+    would persist whatever the form last held instead of the selection."""
+    src = _js(repo_root)
+    for key in ('e.key === "s"', '/^[1-5]$/.test(e.key)'):
+        i = src.index(key)
+        assert "editing()" in src[i:i + 120], f"{key} must be gated on editing()"
 
 
 def test_editor_pane_markup_present(repo_root):
