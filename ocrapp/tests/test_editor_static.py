@@ -118,8 +118,12 @@ def test_editor_replaces_the_ocr_pane_not_the_whole_page(repo_root):
     OCR column of the page it belongs to.
     """
     css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
-    assert "body.editing .pg" not in css, (
-        "editing must not hide the page sections -- that blanks the scan pane too")
+    # The page being edited must survive. Hiding the *others* is deliberate
+    # (see the scroll-confinement test); hiding all of them was the takeover.
+    assert "body.editing .pg {" not in css and "body.editing .pg{" not in css, (
+        "editing must not hide every page section -- that blanks the scan too")
+    assert "body.editing .pg:not(.editing)" in css, (
+        "the edited page stays; only the rest are hidden")
     assert ".cols.editing > .ocr" in css, "the editor replaces the OCR pane"
     assert ".cols.editing > .ed" in css, "the editor shows in the OCR pane's track"
 
@@ -171,9 +175,62 @@ def test_hiding_the_ocr_pane_does_not_collapse_the_page(repo_root):
     assert "visibility: hidden" in rule, "keep the pane's box, just make it invisible"
 
 
+def test_editing_confines_the_scroll_to_the_page_being_edited(repo_root):
+    """You must not be able to scroll away from the open editor.
+
+    There is only one scroller here -- the document. Both .scan and #editor
+    are position:sticky riding it, so they hold only while the .pg they sit in
+    is on screen; past its end (measured: scrollY ~7287 of a 33454px document)
+    both scroll away and the editor is gone. Reserving the OCR pane's height
+    to stop the page collapsing (§2a) is what leaves 2200-3500px of invisible
+    pane to scroll through.
+
+    While editing, the other pages are display:none, so the document is only
+    as tall as the page you are on and there is nowhere else to go. The scan
+    keeps scrolling within that page, which is the point of keeping it up.
+    """
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    assert "body.editing .pg:not(.editing)" in css, (
+        "while editing, pages other than the one being edited must be hidden "
+        "so the document cannot scroll past the editor")
+
+    js = _js(repo_root)
+    fn = _block_at(js, "function mountEditor(id)")
+    assert 'closest(".pg")' in fn, "mountEditor must mark the page being edited"
+    close = _block_at(js, "function closeEditor(keepScroll)")
+    assert ".pg.editing" in close, "closeEditor must unmark it, or the book stays hidden"
+
+
+def test_navigating_off_the_edited_page_leaves_the_editor(repo_root):
+    """Every other page is display:none while editing, so a jump to one would
+    scroll to an element with no box and silently strand you on the edited
+    page. select() is the choke point -- j/k, n/N, footnote chips and the rail
+    all route through it -- with go() and jumpToBlock() covering page-level
+    navigation that does not select a block first.
+    """
+    js = _js(repo_root)
+    for fn_name in ("function select(id)", "function jumpToBlock(id)"):
+        fn = _block_at(js, fn_name)
+        assert "closeEditor(true)" in fn, (
+            f"{fn_name} must leave the editor when crossing onto another page")
+    assert "closeEditor(true)" in _block_at(js, "function wireNav(n)"), (
+        "go() must leave the editor before scrolling to another page")
+
+
+def test_close_buttons_do_not_pass_the_click_event_as_keepscroll(repo_root):
+    """closeEditor(keepScroll) suppresses the scroll-back for callers that are
+    navigating elsewhere. Assigned by reference, the click event arrives as
+    keepScroll -- truthy -- and kills the scroll-back on the two buttons whose
+    entire job is returning you to your block."""
+    js = _js(repo_root)
+    for btn in ("edClose", "edBack"):
+        assert f'getElementById("{btn}").onclick = () => closeEditor()' in js, (
+            f"#{btn} must wrap closeEditor, not pass it by reference")
+
+
 def test_closing_the_editor_unmounts_it(repo_root):
     """A stale .cols.editing would keep an OCR pane hidden after Esc."""
-    fn = _block_at(_js(repo_root), "function closeEditor()")
+    fn = _block_at(_js(repo_root), "function closeEditor(keepScroll)")
     assert '.cols.editing' in fn, "closeEditor must clear the per-page editing flag"
 
 
@@ -188,7 +245,7 @@ def test_leaving_the_editor_keeps_the_block_selected(repo_root):
     the block is scrolled back only when it is off-screen, matching the
     counterpart-scroll rule in wire().
     """
-    fn = _block_at(_js(repo_root), "function closeEditor()")
+    fn = _block_at(_js(repo_root), "function closeEditor(keepScroll)")
     assert "SEL = null" not in fn, (
         "closeEditor must keep the selection -- Back returns you to the block")
     assert 'classList.remove("sel")' not in fn, (
@@ -212,10 +269,11 @@ def test_selecting_a_block_does_not_open_the_editor(repo_root):
     Regression: select() both highlighted a block and opened the editor, so
     every click in either pane threw you into the form. Opening is explicit
     now -- the hover Edit button, or Enter on a selection -- so select() must
-    stay free of the editing class and the form fields.
+    never *open* the editor or touch the form. It may still close one, which
+    is how crossing onto another page leaves the editor behind.
     """
     sel = _block_at(_js(repo_root), "function select(id)")
-    assert '"editing"' not in sel, "select() must not open the editor"
+    assert 'classList.add("editing")' not in sel, "select() must not open the editor"
     assert "F.text" not in sel, "select() must not touch the editor form"
 
 

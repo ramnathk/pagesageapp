@@ -323,6 +323,15 @@ body.railhid .railgrip { display: none; }
   max-height: calc(100vh - var(--barh) - 20px); overflow-y: auto;
   /* Same grid cell as .ocr rather than replacing it -- see below. */
   grid-column: 3; grid-row: 1; }
+/* Only the page being edited stays in the document, so there is nowhere to
+   scroll to and the editor cannot be left behind. Both .scan and #editor are
+   sticky against the *document* -- the only scroller on the page -- so they
+   hold only while their own .pg is on screen; past its end both scroll away
+   together and the editor is gone. The scan still scrolls within this page,
+   which is the whole reason it stays up while you annotate.
+   Note this is NOT the rule that caused the full-screen takeover: that one
+   hid every .pg including the one being edited. */
+body.editing .pg:not(.editing) { display: none; }
 /* The OCR pane keeps its box and only stops being drawn. display:none would
    pull it out of layout, and it runs 2200-3500px taller than the scan on every
    page, so the .pg would collapse by that much: the scroll offset stays where

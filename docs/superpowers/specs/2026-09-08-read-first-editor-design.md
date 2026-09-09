@@ -1,8 +1,7 @@
 # Read-first editing: explicit edit entry, in-column editor, selection survives close
 
 **Date:** 2026-09-08
-**Status:** §1, §2, §3 shipped and verified. **§2c (scroll containment) not yet
-implemented.**
+**Status:** shipped and verified in Chromium and WebKit.
 **Scope:** `ocrapp/static/` only — no backend, no new dependencies, no build step.
 
 The editor was reachable only by accident: clicking any block, in either pane,
@@ -117,29 +116,55 @@ element was visible, just unusably narrow.
   columns on narrow screens — a **28px** editor. It is wrapped in
   `@media (min-width: 901px)`.
 
-## 2c. While editing, only the PDF pane scrolls — NOT YET IMPLEMENTED
+## 2c. While editing, the scroll is confined to the page being edited
 
 **Requirement.** With the editor open, the page scroll must not carry you away
 from it. The scan pane remains scrollable — reading the original while
-annotating is the whole point of keeping it on screen — but the OCR pane
-must not scroll underneath the editor, and the editor must stay put.
+annotating is the whole point of keeping it on screen.
 
 This is a consequence of §2a. Reserving the OCR pane's height is what stopped
-the book from collapsing, but that height is still *there*: 2200–3500px of
-invisible pane sitting under the editor, fully scrollable. So editing a block
-near the top of a long page lets you scroll down through thousands of pixels of
-nothing and lose the editor off the top of the viewport. The editor's own
-`position: sticky` holds it only within its containing block; once the scroll
-passes that, it goes.
+the book collapsing, but that height is still *there*: 2200–3500px of invisible
+pane under the editor. Both `.scan` and `#editor` are `position: sticky`, which
+holds them only while their own `.pg` is on screen — measured, past `scrollY`
+~7287 of a 33454px document **both** scroll away together and the editor is
+gone. So this is not "the OCR pane scrolls under the editor"; the whole section
+leaves.
 
-Not fixed by the §3 scroll-back, which only acts on *close*. This is about
-staying oriented *during* editing.
+**There is only one scroller: the document.** Neither pane is independently
+scrollable (`overflow-y: visible`, `scrollHeight == clientHeight` on both), so
+"only the PDF pane scrolls" cannot mean routing wheel events to a second
+scroller — there isn't one. What it means is that the document must not extend
+past the page being edited.
 
-Open question for implementation: scroll containment can come from the editor's
-container (`overscroll-behavior`, a fixed-height scroll region) or from locking
-the document while `body.editing` is set. The second is simpler but has to not
-fight the scan pane's own scrolling, which must keep working. Decide against
-measurements, not from the two options as stated here.
+`body.editing .pg:not(.editing) { display: none }` — every page *except* the
+edited one leaves the document, which shrinks to that page (33454px → 2387px).
+There is nowhere else to scroll, so the editor cannot be left behind, and the
+scan still scrolls within the page.
+
+**This is not the rule that caused the full-screen takeover.** That one was
+`body.editing .pg`, hiding every page including the one being edited. The
+`:not(.editing)` is the whole difference; `mountEditor()` marks the page and
+`closeEditor()` unmarks it.
+
+### 2d. Navigation has to leave the editor
+
+Hiding the other pages means a jump to one scrolls to an element with **no
+box** — silently stranding you on the edited page with `scrollY: 0`. Found by
+probing the rail while the editor was open; `j`/`n` had the same fault, leaving
+`SEL` on a zero-size block.
+
+The guard goes in `select()`, which every block-level path routes through
+(`j`/`k`, `n`/`N`, footnote chips, rail jumps), plus `go()` and `jumpToBlock()`
+for page-level navigation that does not select first. Crossing onto another
+page calls `closeEditor(true)`; staying on the edited page keeps the editor
+open.
+
+`keepScroll` exists because `closeEditor()`'s §3 scroll-back and the caller's
+own scroll are two competing smooth scrolls in one frame. The caller's target
+is the one the user asked for. **`#edBack`/`#edClose` must wrap the call** —
+assigned by reference the click event arrives as `keepScroll`, truthy, killing
+the scroll-back on the two buttons whose entire job is returning you to your
+block.
 
 ## 3. Leaving the editor returns you to your block
 
@@ -192,6 +217,9 @@ one per claim above:
 | `closing_the_editor_unmounts_it` | no stale `.cols.editing` |
 | `leaving_the_editor_keeps_the_block_selected` | no `SEL = null`, no `.sel` strip, scroll-back present |
 | `returning_uses_overlap_not_containment` | `onScreen` tests overlap |
+| `editing_confines_the_scroll_to_the_page_being_edited` | `:not(.editing)` rule; page marked and unmarked |
+| `navigating_off_the_edited_page_leaves_the_editor` | `closeEditor(true)` in `select`, `jumpToBlock`, `go` |
+| `close_buttons_do_not_pass_the_click_event_as_keepscroll` | `#edBack`/`#edClose` wrap the call |
 
 One existing test moved rather than being duplicated:
 `annotation_text_uses_value_not_innerhtml` now inspects `openEditor` instead of

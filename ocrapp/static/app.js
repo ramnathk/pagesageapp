@@ -614,6 +614,15 @@ function linkedIds(id) {
 // open, which made the app unusable for actually reading the book. Opening is
 // now always explicit -- the hover Edit button, or Enter on a selection.
 function select(id) {
+  // Selecting onto another page while editing would leave SEL pointing at a
+  // block with no box, since every other .pg is hidden. Every caller that can
+  // cross a page boundary (j/k, n/N, footnote chips, rail jumps) routes through
+  // here, so one guard covers them all. The editor stays open when the target
+  // is on the page being edited.
+  const blk = document.querySelector(`.blk[data-id="${CSS.escape(id)}"]`);
+  if (editing() && blk && !blk.closest(".pg")?.classList.contains("editing")) {
+    closeEditor(true);
+  }
   SEL = id;
   q(".sel").forEach(e => e.classList.remove("sel"));
   q(".lnk").forEach(e => e.classList.remove("lnk", "flash"));
@@ -666,22 +675,30 @@ function mountEditor(id) {
     ?.closest(".cols");
   if (!cols) return;
   const ed = document.getElementById("editor");
-  q(".cols.editing").forEach(c => c.classList.remove("editing"));
+  q(".cols.editing, .pg.editing").forEach(c => c.classList.remove("editing"));
   if (ed.parentElement !== cols) cols.appendChild(ed);
   cols.classList.add("editing");
+  // Marks the one page that stays visible; every other .pg is hidden while
+  // editing, so the document cannot scroll away from the editor.
+  cols.closest(".pg")?.classList.add("editing");
 }
 
 // Leaving the editor keeps the selection: "back to blocks" means back to the
 // block you were editing, still highlighted, not into an unmarked pane. It is
-// also what lets Enter reopen on the same block. The page still scrolls while
-// editing (the editor is sticky and the document keeps its full height with the
-// OCR pane hidden), so the block may be off-screen by the time you come back --
-// scrolled into view only when it is, matching wire()'s counterpart rule.
-function closeEditor() {
+// also what lets Enter reopen on the same block.
+//
+// Only this page was in the document while editing, so the browser clamped the
+// scroll offset to that short document; restoring the other pages first is what
+// gives the block a real position to be measured and scrolled against. Order
+// matters -- measuring before the restore reads a collapsed layout.
+// `keepScroll` is for callers that are themselves navigating somewhere: two
+// competing smooth scrolls in one frame is a race, and the caller's target is
+// the one the user asked for.
+function closeEditor(keepScroll) {
   q(".lnk").forEach(e => e.classList.remove("lnk", "flash"));
-  q(".cols.editing").forEach(c => c.classList.remove("editing"));
+  q(".cols.editing, .pg.editing").forEach(c => c.classList.remove("editing"));
   document.body.classList.remove("editing");
-  if (!SEL) return;
+  if (!SEL || keepScroll) return;
   const el = document.querySelector(`.blk[data-id="${CSS.escape(SEL)}"]`);
   // Overlap, not containment: inView() demands the whole element fit, and the
   // tallest blocks here are ~912px against a 900px viewport, so it is false for
@@ -779,8 +796,10 @@ function wireEditor() {
   ["id", "text", "type", "lang", "script", "skip", "flagged", "notes", "fn", "fnWrap"].forEach(k => {
     F[k] = document.getElementById("ed" + k[0].toUpperCase() + k.slice(1));
   });
-  document.getElementById("edClose").onclick = closeEditor;
-  document.getElementById("edBack").onclick = closeEditor;
+  // Wrapped, not passed by reference: the click event would arrive as
+  // `keepScroll` and suppress the scroll-back on the two buttons that need it.
+  document.getElementById("edClose").onclick = () => closeEditor();
+  document.getElementById("edBack").onclick = () => closeEditor();
   document.getElementById("edLinkAdd")
     .addEventListener("click", () => addLinkRow(null));
 
@@ -1155,6 +1174,9 @@ function railRow(p, s, cur) {
 function jumpToBlock(id) {
   const el = document.querySelector(`.blk[data-id="${CSS.escape(id)}"]`);
   if (!el) return toast("not rendered");
+  // Same reason as go(): a block on any other page has no box while the editor
+  // is open, so scrolling to it would strand you on the edited page.
+  if (editing() && !el.closest(".pg")?.classList.contains("editing")) closeEditor(true);
   select(id);
   el.scrollIntoView({ behavior: "smooth", block: "center" });
 }
@@ -1314,7 +1336,14 @@ function wireNav(n) {
   };
   const go = p => {
     p = Math.min(n, Math.max(1, p | 0));
-    document.getElementById("pg" + p)?.scrollIntoView({ behavior: "smooth" });
+    // Every page but the edited one is display:none while the editor is open,
+    // so navigating to another page would scroll to something with no box and
+    // silently strand you. Leaving the editor first is what the navigation
+    // means anyway. Single choke point: the rail rows, prev/next and the page
+    // box all route through here.
+    const target = document.getElementById("pg" + p);
+    if (editing() && target && !target.classList.contains("editing")) closeEditor(true);
+    target?.scrollIntoView({ behavior: "smooth" });
     sync(p);
   };
   prev.onclick = () => go(+box.value - 1);
