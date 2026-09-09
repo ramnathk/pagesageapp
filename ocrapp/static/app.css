@@ -301,55 +301,39 @@ body.railhid .railgrip { display: none; }
    scrollable. Editing used to set display:none on every .pg, which blanked
    both panes and made the editor a full-screen takeover. */
 .ed { display: none; padding: 12px 14px; font: 12px system-ui; }
-/* While editing, the scan track yields instead of the editor starving.
-   --scanw is a remembered drag and clamps at 85%, which is fine for the OCR
-   pane -- text just reflows into a narrower column -- but the editor is
-   fixed-width form controls and collapses into an unusable sliver. minmax()
-   gives the editor a floor and lets the scan take whatever is left.
-   Inside the same min-width query as .cols' own multi-column rule: this is
-   declared later in the file, so unscoped it would re-impose three columns
-   below the breakpoint where .cols is deliberately a single column. */
-@media (min-width: 901px) {
-  .cols.editing { grid-template-columns:
-    minmax(0, var(--scanw)) 8px minmax(var(--edminw), 1fr); }
-}
+/* --edminw is the editor's width now that it is fixed rather than a grid
+   track. It kept the editor off a 143px sliver when --scanw (a remembered
+   drag, clamping at 85%) still applied to it; the same floor now sets the
+   panel width and the padding that keeps the scans clear of it. */
 
-/* Sticky on the same offset as .scan: the editor is tall and the block it
-   edits may sit far down a long page, so without this it scrolls out of reach
-   of the scan it is paired with. align-self keeps the grid from stretching it
-   to the page's full height, which would defeat the stickiness. */
-.cols.editing > .ed { display: block; align-self: start;
-  position: sticky; top: calc(var(--barh) + 10px);
-  max-height: calc(100vh - var(--barh) - 20px); overflow-y: auto; }
-/* Only the page being edited stays in the document, so there is nowhere to
-   scroll to and the editor cannot be left behind. Both .scan and #editor are
-   sticky against the *document* -- the only scroller on the page -- so they
-   hold only while their own .pg is on screen; past its end both scroll away
-   together and the editor is gone. The scan still scrolls within this page,
-   which is the whole reason it stays up while you annotate.
-   Note this is NOT the rule that caused the full-screen takeover: that one
-   hid every .pg including the one being edited. */
-body.editing .pg:not(.editing) { display: none; }
-/* The scan gets its own scroll region while editing. Both panes are sticky and
-   pin below the bar, and the document is only as tall as this one page, so a
-   scan taller than the viewport had its bottom edge simply unreachable --
-   measured in WebKit at 1364x699, an actual Orion window: the last 32px of the
-   page image could not be scrolled to at any offset (52px at 679). Same cap as
-   the editor, so the two panes agree on what "a screenful" is.
-   Not needed with the editor closed: the page section is then as tall as the
-   OCR column, which is far taller than the scan, so the document scroll
-   reaches all of it. */
-.cols.editing > .scan { overflow-y: auto;
-  max-height: calc(100vh - var(--barh) - 20px); }
-/* The OCR pane leaves layout entirely while editing. It runs 2200-3500px
-   taller than the scan, so keeping its box (the earlier fix, when the rest of
-   the book was still in the document and would have slid up under a fixed
-   scroll offset) meant the *hidden* pane set the page height: 2599px of
-   document scroll against 43px in the scan's own scroller, so the wheel drove
-   an invisible pane while the PDF barely moved. Hiding every other page made
-   that reservation unnecessary -- nothing is below this page to shift -- and
-   the page is now as tall as its tallest *visible* child. */
-.cols.editing > .ocr { display: none; }
+/* Pinned, not sticky. Sticky holds only within its containing block, so the
+   editor left with its own .pg as soon as the scans scrolled past it. Fixed
+   detaches it from the page flow entirely: the scans scroll the whole book
+   underneath while the form stays exactly where it is. */
+.cols.editing > .ed { display: block;
+  position: fixed; top: calc(var(--barh) + 10px); right: 16px;
+  width: var(--edminw);
+  max-height: calc(100vh - var(--barh) - 20px); overflow-y: auto;
+  background: #f4f2ee; border: 1px solid #0002; border-radius: 6px; z-index: 5; }
+/* While editing, the OCR columns come out of the whole book and the scans stay:
+   the left column becomes a continuous reader you can scroll from one page into
+   the next, so you can check the following page without closing the editor.
+   The grips go with them -- there is no text column left to drag against.
+   An earlier pass hid every .pg except the edited one, to stop the document
+   scrolling out from under a sticky editor. That worked, and made the book
+   unreadable while annotating. Pinning the editor (below) removes the reason
+   for it: it no longer depends on any .pg staying under the viewport. */
+body.editing .ocr, body.editing .grip { display: none; }
+/* One column left, so the scan takes the row and the 8px grip track goes.
+   The editor is fixed and so out of flow: the padding is what stops the scans
+   running underneath it. */
+body.editing .cols { grid-template-columns: 1fr; }
+body.editing #app { padding-right: calc(var(--edminw) + 32px); }
+/* The scans flow normally while editing -- no sticky, no private scroller.
+   Both were there to keep one page's scan beside its editor; now the column is
+   a continuous reader and the document scroll is what moves it, so trapping
+   the scroll inside a single page would stop it reaching the next one. */
+body.editing .scan { position: static; overflow-y: visible; max-height: none; }
 #app { padding-right: 16px; padding-left: var(--railw); }
 .edhdr { display: flex; align-items: center; justify-content: space-between;
   margin-bottom: 10px; }

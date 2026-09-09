@@ -118,110 +118,110 @@ def test_editor_replaces_the_ocr_pane_not_the_whole_page(repo_root):
     OCR column of the page it belongs to.
     """
     css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
-    # The page being edited must survive. Hiding the *others* is deliberate
-    # (see the scroll-confinement test); hiding all of them was the takeover.
+    # No rule may take the page sections out of the document: that blanks the
+    # scans, which are the whole point of keeping the left column up.
     assert "body.editing .pg {" not in css and "body.editing .pg{" not in css, (
-        "editing must not hide every page section -- that blanks the scan too")
-    assert "body.editing .pg:not(.editing)" in css, (
-        "the edited page stays; only the rest are hidden")
-    assert ".cols.editing > .ocr" in css, "the editor replaces the OCR pane"
-    assert ".cols.editing > .ed" in css, "the editor shows in the OCR pane's track"
+        "editing must not hide the page sections -- that blanks the scans too")
+    assert "body.editing .pg:not(.editing)" not in css, (
+        "hiding the other pages stops you reading the book while editing")
+    assert "body.editing .ocr" in css, "the editor replaces the OCR columns"
+    assert ".cols.editing > .ed" in css, "the editor shows while editing"
 
     fn = _block_at(_js(repo_root), "function mountEditor(id)")
     assert 'closest(".cols")' in fn, "the editor mounts into the block's own grid"
     assert "appendChild(ed)" in fn, "one editor node, moved -- not one per page"
 
 
-def test_editor_track_cannot_be_starved_by_the_scan_split(repo_root):
-    """A saved --scanw must not squeeze the editor into an unusable sliver.
+def test_the_editor_keeps_a_usable_width(repo_root):
+    """The editor is fixed-width form controls and cannot reflow.
 
-    Regression: the editor used to be position:fixed outside the grid, so the
-    scan/OCR split never applied to it. Moving it into .cols subjected it to
-    --scanw, and a remembered wide drag (setScan clamps at 85%) left it ~143px
-    wide -- present in the DOM, and reported visible, but too narrow to use.
-    Reflowing text tolerates a narrow column; a form of fixed-width controls
-    does not, so the editing state needs its own floor.
+    Regression from when it was a grid track: --scanw is a remembered drag
+    clamping at 85%, and a wide saved split squeezed the editor to 143px --
+    present, reported visible, unusable. It is out of the grid now, so --edminw
+    sets its width outright, and the same value pads #app so the scans do not
+    run underneath it.
     """
     css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
-    i = css.index(".cols.editing {")
-    block = css[i:i + 260]
-    assert "grid-template-columns" in block, (
-        "the editing state must override the plain --scanw split")
-    assert "minmax(" in block, "the editor's track needs a minimum width"
-
-    # ...and that override must not leak past the single-column breakpoint,
-    # since it is declared after the media query that collapses .cols.
-    assert "@media (min-width: 901px)" in css[:i], (
-        ".cols.editing must be scoped to the multi-column layout, or it "
-        "re-imposes three columns on narrow screens and leaves a ~28px editor")
+    i = css.index(".cols.editing > .ed")
+    rule = css[i:css.index("}", i) + 1]
+    assert "width: var(--edminw)" in rule, "the editor's width must not depend on --scanw"
+    assert "--edminw:" in css, "--edminw must be defined"
+    assert "body.editing #app" in css, (
+        "a fixed editor is out of flow; #app needs padding or the scans "
+        "scroll underneath it")
 
 
 def test_the_hidden_ocr_pane_does_not_drive_the_scroll(repo_root):
-    """The OCR pane must not set the page height while the editor is open.
+    """No OCR column may sit in layout while the editor is open.
 
-    Two-stage history worth keeping straight. The pane first had to keep its
-    box: `display: none` collapsed the .pg by the 2200-3500px the OCR column
-    exceeds the scan, and with the rest of the book still in the document
-    everything below slid up under a fixed scroll offset -- "clicking edit
-    jumps elsewhere". Hiding every page *except* the edited one then made that
-    reservation both unnecessary and harmful: the invisible pane still set the
-    page height, so the document offered 2599px of scroll against 43px in the
-    scan's own scroller, and the wheel drove a pane nobody could see while the
-    PDF barely moved. Nothing is below this page to shift now, so the pane
-    leaves layout and the page is as tall as its tallest visible child.
+    Kept from a superseded design, because the failure is easy to reintroduce:
+    the pane was once `visibility: hidden` to preserve the page height, which
+    left an invisible 3151px column setting the scroll. The document offered
+    2599px of travel against 43px of actual scan movement, so the wheel drove a
+    pane nobody could see while the PDF barely moved. Out of layout, always.
     """
     css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
-    i = css.index(".cols.editing > .ocr")
+    i = css.index("body.editing .ocr")
     rule = css[i:css.index("}", i) + 1]
     assert "display: none" in rule, (
-        "the OCR pane must leave layout, or its height drives the page scroll")
-    assert "body.editing .pg:not(.editing)" in css, (
-        "hiding the other pages is what makes dropping the reserved height safe")
+        "visibility:hidden keeps the column's height and it drives the scroll")
 
 
-def test_editing_confines_the_scroll_to_the_page_being_edited(repo_root):
-    """You must not be able to scroll away from the open editor.
+def test_every_scan_stays_readable_while_editing(repo_root):
+    """The PDF column is a continuous reader across the whole book.
 
-    There is only one scroller here -- the document. Both .scan and #editor
-    are position:sticky riding it, so they hold only while the .pg they sit in
-    is on screen; past its end (measured: scrollY ~7287 of a 33454px document)
-    both scroll away and the editor is gone. Reserving the OCR pane's height
-    to stop the page collapsing (§2a) is what leaves 2200-3500px of invisible
-    pane to scroll through.
+    With the editor open you must still be able to scroll from one page's
+    scan into the next, to read ahead or check a following page without
+    closing the editor. So the *scans* all stay; only the OCR columns (and
+    their drag grips) leave, which is what stops the hidden text pane from
+    driving the scroll.
 
-    While editing, the other pages are display:none, so the document is only
-    as tall as the page you are on and there is nowhere else to go. The scan
-    keeps scrolling within that page, which is the point of keeping it up.
+    Superseded: an earlier pass hid every .pg except the one being edited, to
+    stop the document scrolling past a sticky editor. That also made the book
+    unreadable while annotating. The editor is pinned instead -- position:fixed
+    -- so it no longer depends on its own .pg staying under the viewport.
     """
     css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
-    assert "body.editing .pg:not(.editing)" in css, (
-        "while editing, pages other than the one being edited must be hidden "
-        "so the document cannot scroll past the editor")
+    assert "body.editing .pg:not(.editing)" not in css, (
+        "hiding the other pages stops you reading the book while editing")
+    assert "body.editing .ocr" in css, "the OCR columns come out while editing"
+    assert "body.editing .grip" in css, (
+        "the scan/text drag grip is meaningless with no text column")
 
     js = _js(repo_root)
     fn = _block_at(js, "function mountEditor(id)")
     assert 'closest(".pg")' in fn, "mountEditor must mark the page being edited"
-    close = _block_at(js, "function closeEditor(keepScroll)")
-    assert ".pg.editing" in close, "closeEditor must unmark it, or the book stays hidden"
+    close = _block_at(js, "function closeEditor()")
+    assert ".pg.editing" in close, "closeEditor must unmark it"
 
 
-def test_the_scan_pane_scrolls_itself_while_editing(repo_root):
-    """The bottom of the scan must be reachable at a real window height.
+def test_the_editor_is_pinned_while_open(repo_root):
+    """Sticky was only ever as good as its containing block: once its own .pg
+    scrolled past, the editor went with it. Scrolling the scans across pages
+    means the editor must not be tied to any one .pg at all."""
+    css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
+    i = css.index(".cols.editing > .ed")
+    rule = css[i:css.index("}", i) + 1]
+    assert "position: fixed" in rule, (
+        "a sticky editor scrolls away with its page; fixed stays put")
 
-    Both panes are sticky and pin below the toolbar, and while editing the
-    document is only as tall as one page, so once the scan is taller than the
-    viewport its bottom edge cannot be scrolled to at all -- measured in WebKit
-    at 1364x699 (an actual Orion window): the last 32px of the page image were
-    unreachable, 52px at 679. The pane needs its own scroll region, capped to
-    the space below the toolbar, so the document scroll is not the only way to
-    move the image.
+
+def test_the_scans_flow_normally_while_editing(repo_root):
+    """The scan column must not trap the scroll inside one page.
+
+    An earlier pass gave .scan its own scroll region, to reach the bottom of a
+    scan taller than the viewport when the document was only one page tall.
+    With the whole book's scans in one column that is backwards: a private
+    scroller would stop the wheel ever reaching the next page. Normal flow, and
+    the document scroll carries you through the book.
     """
     css = (repo_root / "ocrapp" / "static" / "app.css").read_text(encoding="utf-8")
-    i = css.index(".cols.editing > .scan")
+    i = css.index("body.editing .scan")
     rule = css[i:css.index("}", i) + 1]
-    assert "overflow-y: auto" in rule, "the scan pane must scroll itself"
-    assert "max-height" in rule, (
-        "an unbounded pane cannot scroll -- cap it to the viewport below the bar")
+    assert "position: static" in rule, (
+        "a sticky scan pins to its own page and cannot scroll into the next")
+    assert "overflow-y: visible" in rule, (
+        "a private scroller traps the wheel inside one page")
 
 
 def test_current_page_ignores_hidden_pages(repo_root):
@@ -235,27 +235,27 @@ def test_current_page_ignores_hidden_pages(repo_root):
         "current() must skip pages that are not rendered")
 
 
-def test_navigating_off_the_edited_page_leaves_the_editor(repo_root):
-    """Every other page is display:none while editing, so a jump to one would
-    scroll to an element with no box and silently strand you on the edited
-    page. select() is the choke point -- j/k, n/N, footnote chips and the rail
-    all route through it -- with go() and jumpToBlock() covering page-level
-    navigation that does not select a block first.
+def test_navigating_does_not_close_the_editor(repo_root):
+    """Scrolling or jumping to another page is reading, not leaving.
+
+    Superseded guard: when every page but the edited one was display:none, a
+    jump elsewhere scrolled to an element with no box, so select(), go() and
+    jumpToBlock() each closed the editor first. Every page is rendered now --
+    the scans scroll under a pinned editor -- so closing on navigation would
+    just throw away the form you are working in.
     """
     js = _js(repo_root)
-    for fn_name in ("function select(id)", "function jumpToBlock(id)"):
+    for fn_name in ("function select(id)", "function jumpToBlock(id)",
+                    "function wireNav(n)"):
         fn = _block_at(js, fn_name)
-        assert "closeEditor(true)" in fn, (
-            f"{fn_name} must leave the editor when crossing onto another page")
-    assert "closeEditor(true)" in _block_at(js, "function wireNav(n)"), (
-        "go() must leave the editor before scrolling to another page")
+        assert "closeEditor" not in fn, (
+            f"{fn_name} must not close the editor -- navigation is reading now")
 
 
-def test_close_buttons_do_not_pass_the_click_event_as_keepscroll(repo_root):
-    """closeEditor(keepScroll) suppresses the scroll-back for callers that are
-    navigating elsewhere. Assigned by reference, the click event arrives as
-    keepScroll -- truthy -- and kills the scroll-back on the two buttons whose
-    entire job is returning you to your block."""
+def test_close_buttons_are_wrapped_not_passed_by_reference(repo_root):
+    """Assigned by reference these hand closeEditor a click event as its first
+    argument. Harmless while it takes none, and a live bug the moment one is
+    added -- which is exactly how `keepScroll` broke the scroll-back before."""
     js = _js(repo_root)
     for btn in ("edClose", "edBack"):
         assert f'getElementById("{btn}").onclick = () => closeEditor()' in js, (
@@ -264,7 +264,7 @@ def test_close_buttons_do_not_pass_the_click_event_as_keepscroll(repo_root):
 
 def test_closing_the_editor_unmounts_it(repo_root):
     """A stale .cols.editing would keep an OCR pane hidden after Esc."""
-    fn = _block_at(_js(repo_root), "function closeEditor(keepScroll)")
+    fn = _block_at(_js(repo_root), "function closeEditor()")
     assert '.cols.editing' in fn, "closeEditor must clear the per-page editing flag"
 
 
@@ -279,7 +279,7 @@ def test_leaving_the_editor_keeps_the_block_selected(repo_root):
     the block is scrolled back only when it is off-screen, matching the
     counterpart-scroll rule in wire().
     """
-    fn = _block_at(_js(repo_root), "function closeEditor(keepScroll)")
+    fn = _block_at(_js(repo_root), "function closeEditor()")
     assert "SEL = null" not in fn, (
         "closeEditor must keep the selection -- Back returns you to the block")
     assert 'classList.remove("sel")' not in fn, (

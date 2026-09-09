@@ -116,7 +116,40 @@ element was visible, just unusably narrow.
   columns on narrow screens — a **28px** editor. It is wrapped in
   `@media (min-width: 901px)`.
 
-## 2c. While editing, the scroll is confined to the page being edited
+## 2c-REVISED. The PDF column is a continuous reader; the editor is pinned
+
+**This supersedes §2c and §2d below, which are kept for the reasoning.**
+
+**Requirement.** With the editor open, the left column scrolls through the
+*whole book's* scans — page 1 into page 2 into page 3 — so you can read ahead or
+check a following page without closing the editor. The editor stays on the block
+being edited no matter where you scroll; scrolling never silently changes what
+you are annotating.
+
+- `body.editing .ocr, body.editing .grip { display: none }` — the OCR columns
+  and their drag grips leave the whole book, the scans all stay.
+- `body.editing .cols { grid-template-columns: 1fr }` — one column left.
+- The editor is **`position: fixed`**, not sticky. Sticky holds only within its
+  containing block, so the editor left with its own `.pg` the moment the scans
+  scrolled past. Fixed detaches it from page flow entirely.
+- `body.editing #app { padding-right: calc(var(--edminw) + 32px) }` — a fixed
+  editor is out of flow, so the padding is what keeps the scans clear of it.
+- `--edminw` now sets the editor's width outright rather than a grid track's
+  floor.
+
+**Dropped with it:** the `.scan` private scroller from §2c-i (a scroller inside
+one page stops the wheel ever reaching the next), and all three navigation
+guards from §2d — every page is rendered, so nothing strands, and closing on
+navigation would throw away the form you are working in. `closeEditor`'s
+`keepScroll` parameter went too, having no callers left.
+
+The rail and nav box follow the **scan** you are reading, not the block being
+edited. Scrolling to page 4's scan shows "4 / 13" while the editor still holds
+`p1-003` — that is the honest answer to "where am I reading".
+
+---
+
+## 2c. While editing, the scroll is confined to the page being edited — SUPERSEDED
 
 **Requirement.** With the editor open, the page scroll must not carry you away
 from it. The scan pane remains scrollable — reading the original while
@@ -146,7 +179,7 @@ scan still scrolls within the page.
 `:not(.editing)` is the whole difference; `mountEditor()` marks the page and
 `closeEditor()` unmarks it.
 
-### 2c-i. Why the scroll is not split between panes
+### 2c-i. Why the scroll is not split between panes — SUPERSEDED
 
 The follow-up ask was to route scrolling to the PDF pane while editing, rather
 than freezing the document. Measurement says there is nothing for it to do:
@@ -171,7 +204,7 @@ reported **page 13** in both the nav box and the rail. `current()` now skips
 `r.height === 0`. Found by screenshot while investigating the scroll split —
 not by any assertion, which is its own lesson about what these checks cover.
 
-### 2d. Navigation has to leave the editor
+### 2d. Navigation has to leave the editor — SUPERSEDED (see 2c-REVISED)
 
 Hiding the other pages means a jump to one scrolls to an element with **no
 box** — silently stranding you on the edited page with `scrollY: 0`. Found by
