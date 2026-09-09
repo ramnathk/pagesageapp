@@ -146,6 +146,31 @@ scan still scrolls within the page.
 `:not(.editing)` is the whole difference; `mountEditor()` marks the page and
 `closeEditor()` unmarks it.
 
+### 2c-i. Why the scroll is not split between panes
+
+The follow-up ask was to route scrolling to the PDF pane while editing, rather
+than freezing the document. Measurement says there is nothing for it to do:
+
+- The scan is **732–746px** and the editor **~604px**, both under a 900px
+  viewport. Nothing overflows, so neither pane has anything to scroll *to*.
+- Both are `position: sticky` and pin at `y=86`. Scrolling 0 → 1600 while
+  editing moves the editor, the scan and the scan image by **zero pixels** —
+  the travel is entirely through the reserved OCR height, showing blank space.
+
+A per-pane scroller would be machinery for a scroll with no destination. If a
+future book has scans taller than the viewport, revisit: the scan pane becomes
+its own scroller (`overflow-y: auto` + a height cap), which is a change to
+`.scan` alone and does not disturb this design.
+
+### 2c-ii. Hidden pages broke the current-page tracker
+
+`current()` picks the last page whose top has passed under the toolbar. A
+hidden page is a **zero-height box at the origin**, so `top <= 47` holds for all
+twelve of them and the last match wins: editing page 1 and scrolling 400px
+reported **page 13** in both the nav box and the rail. `current()` now skips
+`r.height === 0`. Found by screenshot while investigating the scroll split —
+not by any assertion, which is its own lesson about what these checks cover.
+
 ### 2d. Navigation has to leave the editor
 
 Hiding the other pages means a jump to one scrolls to an element with **no

@@ -1361,6 +1361,11 @@ function wireNav(n) {
     let p = 1;
     for (let i = 0; i < secs.length; i++) {
       const r = secs[i].getBoundingClientRect();
+      // A hidden page is a zero-height box at the origin, so `top <= 47` holds
+      // for every one of them and the loop's last match wins: while editing,
+      // where all pages but one are display:none, any scroll reported the last
+      // page in the book. Skip what is not rendered.
+      if (r.height === 0) continue;
       // Normal case: this page's top has passed under the bar. Trailing case:
       // pages near the document end can never reach the bar (the scroll bottoms
       // out first), so a page also counts once it occupies most of the viewport.

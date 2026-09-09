@@ -201,6 +201,17 @@ def test_editing_confines_the_scroll_to_the_page_being_edited(repo_root):
     assert ".pg.editing" in close, "closeEditor must unmark it, or the book stays hidden"
 
 
+def test_current_page_ignores_hidden_pages(repo_root):
+    """A hidden page is a zero-height box at the origin, so `top <= 47` is true
+    for every one of them and the loop's last match wins. While editing, where
+    all pages but one are display:none, any scroll reported the *last page in
+    the book*: editing page 1 and scrolling 400px showed "13 / 13" in the nav
+    box and highlighted page 13 in the rail."""
+    fn = _block_at(_js(repo_root), "const current = ()")
+    assert "r.height === 0" in fn, (
+        "current() must skip pages that are not rendered")
+
+
 def test_navigating_off_the_edited_page_leaves_the_editor(repo_root):
     """Every other page is display:none while editing, so a jump to one would
     scroll to an element with no box and silently strand you on the edited
