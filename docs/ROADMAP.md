@@ -762,3 +762,10 @@ Phase 2 design; the short version:
       Not done: a landing **index page** for the editor. The picker covers
       switching books, which was the actual friction; revisit if the manifest
       grows past what a dropdown handles.
+- [ ] **Merge/manage multi-batch OCR output for books > 500MB** — Mistral OCR
+      (and the source PDF itself, e.g. `corpus/Sarada Tilaka Tantram/`, 580MB /
+      1054 pages) needs the source PDF pre-split (`qpdf --split-pages=N`, kept
+      under 50MB/part) before OCR can run per-batch. The app currently assumes
+      one `page-metadata.json` per book; needs a way to merge multiple batches'
+      output (renumbering pages, reconciling per-batch block ids) into a single
+      book's data so `books.yaml`/`blocks.json` see one continuous book.
