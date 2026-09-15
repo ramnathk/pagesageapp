@@ -1,0 +1,158 @@
+{
+  "index": 10,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1022,
+    "width": 730
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.8900360313936664,
+    "minimumPageConfidenceScore": 0.10318417739163711
+  },
+  "blocks": [
+    {
+      "topLeftX": 245,
+      "topLeftY": 78,
+      "bottomRightX": 343,
+      "bottomRightY": 98,
+      "content": "प्रथमः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9297696097853203,
+        "minimumContentConfidenceScore": 0.8906039570803317,
+        "blockTypeConfidenceScore": 0.9867009420172665
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 525,
+      "topLeftY": 78,
+      "bottomRightX": 551,
+      "bottomRightY": 98,
+      "content": "५२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.663298153423226,
+        "minimumContentConfidenceScore": 0.663298153423226,
+        "blockTypeConfidenceScore": 0.9999863554158953
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 108,
+      "bottomRightX": 473,
+      "bottomRightY": 402,
+      "content": "अणिमादिगुणान् नागान् वक्त्रैर्मूर्तीर्यमादिकान् ।\nअष्टात्मकं जगत्यस्मिन् सर्वं वितनुते यदा ॥ ८६\nगुणिता नवधा नित्या सूते मन्त्रं नवात्मकम् ।\nनवकं शक्तितत्त्वानां तत्त्वरूपा महेश्वरी ॥ ८७\nनवकं पीठशक्तीनां शृङ्गारादीन् रसान् नव ।\nमाणिक्यादीनि रत्नानि नववर्गयुतानि सा ॥ ८८\nनवकं प्राणदूतीनां मण्डलं नवकं शुभम् ।\nयदृयन्नवात्मकं लोके सर्वमस्या उद्भवति ॥ ८९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9400253804804092,
+        "minimumContentConfidenceScore": 0.48328478670295816,
+        "blockTypeConfidenceScore": 0.9979632935133688
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 416,
+      "bottomRightX": 491,
+      "bottomRightY": 473,
+      "content": "त्रिस्रोतः कामकोट्ठोज्जयिनि समथुरं कोशलाकान्यकुलो-\nथानौङ्काराद्दहासाविरज इह ततः कुण्डिनं राजगैहम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7844790522739019,
+        "minimumContentConfidenceScore": 0.511964595214214,
+        "blockTypeConfidenceScore": 0.9860243410536728
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 475,
+      "bottomRightX": 517,
+      "bottomRightY": 530,
+      "content": "नेपालपुष्पवर्धनमालवपरसीर कामरूपकेदाराः\nविन्ध्यमहामठगोच्यति काभ्यलक्ष्मीपीठमरुदीशः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8540082357191772,
+        "minimumContentConfidenceScore": 0.5582599217965599,
+        "blockTypeConfidenceScore": 0.9979769471033025
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 533,
+      "bottomRightX": 464,
+      "bottomRightY": 616,
+      "content": "प्रकृतीराये । विद्वान् वक्त्रपुष्पांत्र त्रयोदशे । अणिमादीति ।\nअणिमा महिमा चैव गरिमा लघिमा तथा ।\nईशिलश्च वशिलश्च प्राकाम्यं प्रासिरेव च ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8859009426437433,
+        "minimumContentConfidenceScore": 0.35277136636304074,
+        "blockTypeConfidenceScore": 0.998691128488496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 630,
+      "bottomRightX": 555,
+      "bottomRightY": 691,
+      "content": "नागान् गजान् अष्टमे । वक्त्रैरिति पञ्चमे । यमादिकान् अन्धे । अन्धदिति\nश्रीवाणरतिप्रिय धूमावतीमन्त्रादि ॥ ८१-८६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9447588007654246,
+        "minimumContentConfidenceScore": 0.7712515493192781,
+        "blockTypeConfidenceScore": 0.9991287437908348
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 686,
+      "bottomRightX": 556,
+      "bottomRightY": 831,
+      "content": "नवधेति । जगति यावान् नवात्मको नवाचरो मन्त्रस्तं सूते । सर्गार्जुनवार्थ-\nगोपालमन्त्रादि । सेत्यन्तं पूर्वक्रियया उत्तरपयमुत्तरक्रियया सम्बन्धते ।\nशक्तितत्त्वानामिति प्रकृतिनोदो बिन्दुः बिन्दुनोदो बीजं रौद्रो जेष्ठा वामिति\nनव शक्तितत्त्वानि भाये । वञ्चमाणानि दश सदाशिवव्यतिरिक्तानि नवैत्यन्ये ।\nपीठशक्तीनामिति तत्तन्मन्त्रेऽपि तत्र तत्र । शृङ्गारादीन् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.84570013433259,
+        "minimumContentConfidenceScore": 0.4242369629320129,
+        "blockTypeConfidenceScore": 0.9999426636198856
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 851,
+      "bottomRightX": 383,
+      "bottomRightY": 878,
+      "content": "शृङ्गारवीरकरुणामुतहास्यमयानकाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8915853882063909,
+        "minimumContentConfidenceScore": 0.7832794834677345,
+        "blockTypeConfidenceScore": 0.9921398606941348
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 878,
+      "bottomRightX": 481,
+      "bottomRightY": 906,
+      "content": "बीमक्षरीद्रथान्ताञ्च नव काव्ये रसाः स्मृताः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9036421687325591,
+        "minimumContentConfidenceScore": 0.5673063013662417,
+        "blockTypeConfidenceScore": 0.9998757993463431
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 915,
+      "bottomRightX": 557,
+      "bottomRightY": 973,
+      "content": "रत्नानि नव वर्गाच षष्ठे । प्राणदूतीनामिति त्रयोविंशे । मण्डलं नवनामं\nठतौथे । यदृयदिति । नवकुष्ठनवग्रहकृशैचक्रनवकोष्ठादि ॥ ८७-८८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9052299186907532,
+        "minimumContentConfidenceScore": 0.41368778612899315,
+        "blockTypeConfidenceScore": 0.9996068831442336
+      },
+      "type": "text"
+    }
+  ]
+}

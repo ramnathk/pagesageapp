@@ -1,0 +1,340 @@
+{
+  "index": 5,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 720
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9352484904828392,
+    "minimumPageConfidenceScore": 0.1387067488031567
+  },
+  "blocks": [
+    {
+      "topLeftX": 147,
+      "topLeftY": 89,
+      "bottomRightX": 181,
+      "bottomRightY": 109,
+      "content": "६१४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5047081647252433,
+        "minimumContentConfidenceScore": 0.5047081647252433,
+        "blockTypeConfidenceScore": 0.9991922450708989
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 340,
+      "topLeftY": 82,
+      "bottomRightX": 453,
+      "bottomRightY": 108,
+      "content": "भारदातिलकम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8155295160429223,
+        "minimumContentConfidenceScore": 0.8155295160429223,
+        "blockTypeConfidenceScore": 0.8630949307685742
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 205,
+      "topLeftY": 121,
+      "bottomRightX": 499,
+      "bottomRightY": 150,
+      "content": "अथो लवणमन्त्रस्य विधानमभिधीयते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.943855751784605,
+        "minimumContentConfidenceScore": 0.9033644449820948,
+        "blockTypeConfidenceScore": 0.999426812820976
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 205,
+      "topLeftY": 151,
+      "bottomRightX": 569,
+      "bottomRightY": 185,
+      "content": "ऋगाद्या कथिता पूर्वे लवणाम्भसिपूर्विका ॥ ८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8846278595403291,
+        "minimumContentConfidenceScore": 0.740826356066437,
+        "blockTypeConfidenceScore": 0.9999145342443286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 208,
+      "topLeftY": 186,
+      "bottomRightX": 554,
+      "bottomRightY": 214,
+      "content": "लवणाम्भसि तीक्ष्णोऽसि उग्रोऽसि हृदयं तव।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8659664078827607,
+        "minimumContentConfidenceScore": 0.6793831561032904,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 208,
+      "topLeftY": 216,
+      "bottomRightX": 629,
+      "bottomRightY": 248,
+      "content": "लवणमन्त्रस्य पृथिवी माता लवणस्य वरुणः पिता ॥ ८०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903161600380244,
+        "minimumContentConfidenceScore": 0.9598436194089498,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 208,
+      "topLeftY": 249,
+      "bottomRightX": 544,
+      "bottomRightY": 279,
+      "content": "लवणे ह्रूयमानं तु कुतो निद्रा कुतो रतिः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9384875652157145,
+        "minimumContentConfidenceScore": 0.6919712161506166,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 208,
+      "topLeftY": 280,
+      "bottomRightX": 673,
+      "bottomRightY": 310,
+      "content": "लवणं दहति पचति पाचयति लवणं छिन्दति भिन्दति ॥ ८१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9724084026417048,
+        "minimumContentConfidenceScore": 0.9037423611474027,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 313,
+      "bottomRightX": 560,
+      "bottomRightY": 342,
+      "content": "अमुकस्य दह गात्राणि दह मांसं दह त्वचम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.893762596814775,
+        "minimumContentConfidenceScore": 0.5815501008278857,
+        "blockTypeConfidenceScore": 0.9999836685934766
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 343,
+      "bottomRightX": 600,
+      "bottomRightY": 373,
+      "content": "दह त्वगस्थिमज्जानि अस्थिभ्यो मज्जिकां दह ॥ ८२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9571167231970134,
+        "minimumContentConfidenceScore": 0.897016876915184,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 375,
+      "bottomRightX": 556,
+      "bottomRightY": 404,
+      "content": "यदि वसति योजनशते नदीनां वा शतान्तरे।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9579771483748486,
+        "minimumContentConfidenceScore": 0.8938048884052544,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 406,
+      "bottomRightX": 529,
+      "bottomRightY": 435,
+      "content": "नगरे लोहप्राकारे कृपासर्पशतागैले ॥ ८३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9219270182686966,
+        "minimumContentConfidenceScore": 0.6371578883240425,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 437,
+      "bottomRightX": 541,
+      "bottomRightY": 467,
+      "content": "तं दग्ध्वा नय मे शीघ्रमये लोणस्य तेजसा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9478949513484959,
+        "minimumContentConfidenceScore": 0.8479133421164812,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 470,
+      "bottomRightX": 541,
+      "bottomRightY": 500,
+      "content": "तत्रैवं वशमायात् लवणमन्त्रपराक्रमः ॥ ८४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9048224819927405,
+        "minimumContentConfidenceScore": 0.7083073780393427,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 502,
+      "bottomRightX": 571,
+      "bottomRightY": 529,
+      "content": "या ते रात्रिः शल्यविह्वस्य शूलायारोपितस्य च।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9209457442762328,
+        "minimumContentConfidenceScore": 0.6503249113563836,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 531,
+      "bottomRightX": 597,
+      "bottomRightY": 559,
+      "content": "या ते रात्रिर्महारात्रिः सा ते रात्रिर्महानिशा ॥ ८५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9839691947026867,
+        "minimumContentConfidenceScore": 0.9273339004379414,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 561,
+      "bottomRightX": 566,
+      "bottomRightY": 591,
+      "content": "लवणादि द्वितीयाऽन्या दहाद्या परिकीर्तिता।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.925613348037349,
+        "minimumContentConfidenceScore": 0.8261417140136359,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 593,
+      "bottomRightX": 609,
+      "bottomRightY": 625,
+      "content": "तं दग्ध्वाऽन्या चतुर्थी स्याद्यातेपूर्वाऽथ पञ्चमी ॥ ८६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9579027270406952,
+        "minimumContentConfidenceScore": 0.8335195231323369,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 627,
+      "bottomRightX": 549,
+      "bottomRightY": 657,
+      "content": "अङ्गिरा मुनिराख्यातऋन्दाऽनुष्टुवुदाहृतम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9313465045711979,
+        "minimumContentConfidenceScore": 0.907462413985618,
+        "blockTypeConfidenceScore": 0.999929313885331
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 658,
+      "bottomRightX": 588,
+      "bottomRightY": 691,
+      "content": "अग्नी रात्रिः पुनर्दुर्गा भद्रकाली च देवताः ॥ ८७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9589078081651624,
+        "minimumContentConfidenceScore": 0.8667346155995018,
+        "blockTypeConfidenceScore": 0.9998818775487047
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 152,
+      "topLeftY": 694,
+      "bottomRightX": 653,
+      "bottomRightY": 860,
+      "content": "लवणमन्त्रविधानमाह अथो इति। लवणादिद्वितीयत्वं आकारे परे\nएचीयवायाव इति अयिक्ते यकारलोपे च छान्दसत्वात् सन्धिः लतः। प्राति-\nपदिकमात्रस्य लवणशब्दस्य वा ग्रहणम्। तेन लवणे हत्याद्या द्वितीया।\nतदुक्तमाचार्यैः—“द्वितीया लवणे” इति। अन्या छतेया। एवमृक्‌पञ्चकं\nचिटिमन्त्रसहितमिका विद्या। प्रणवपाशादि त्राचरादिलम्। वायुन्द्रान्द्रत-\nबीजादिलं च सम्पदायात् ज्ञेयम्। पञ्चपादाचार्यौक्तो मन्त्रोहारो यथा—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8577413396535443,
+        "minimumContentConfidenceScore": 0.3805781953746501,
+        "blockTypeConfidenceScore": 0.9986509427761293
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 252,
+      "topLeftY": 864,
+      "bottomRightX": 564,
+      "bottomRightY": 891,
+      "content": "एथिवीसुदकं चोक्ता (लव)णाम्भसीति ततः परम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9120243709710876,
+        "minimumContentConfidenceScore": 0.8331506056717921,
+        "blockTypeConfidenceScore": 0.997052916620618
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 252,
+      "topLeftY": 893,
+      "bottomRightX": 545,
+      "bottomRightY": 919,
+      "content": "तीक्ष्णोऽस्युग्रोऽसि हृदयं तवेति लवणस्य गौः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9069605847366459,
+        "minimumContentConfidenceScore": 0.7733346108184967,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 252,
+      "topLeftY": 921,
+      "bottomRightX": 525,
+      "bottomRightY": 947,
+      "content": "एथिवीति च माता लवणस्य वरुणः पिता।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976773309035952,
+        "minimumContentConfidenceScore": 0.993894178385654,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 252,
+      "topLeftY": 949,
+      "bottomRightX": 494,
+      "bottomRightY": 978,
+      "content": "प्रथमेयं द्वितीयाया लवणे हत्युपक्रमः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9163995758497251,
+        "minimumContentConfidenceScore": 0.7790967401967671,
+        "blockTypeConfidenceScore": 0.9999047608461067
+      },
+      "type": "text"
+    }
+  ]
+}

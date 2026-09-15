@@ -1,0 +1,821 @@
+{
+  "index": 13,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1019,
+    "width": 711
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9673439868863198,
+    "minimumPageConfidenceScore": 0.06954811687361505
+  },
+  "blocks": [
+    {
+      "topLeftX": 139,
+      "topLeftY": 39,
+      "bottomRightX": 160,
+      "bottomRightY": 59,
+      "content": "१०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9787383676913034,
+        "minimumContentConfidenceScore": 0.9787383676913034,
+        "blockTypeConfidenceScore": 0.9948836493079455
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 337,
+      "topLeftY": 35,
+      "bottomRightX": 441,
+      "bottomRightY": 59,
+      "content": "भारदातिलकम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7342204864272495,
+        "minimumContentConfidenceScore": 0.7342204864272495,
+        "blockTypeConfidenceScore": 0.7853766437046491
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 73,
+      "bottomRightX": 191,
+      "bottomRightY": 97,
+      "content": "विषया:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9681021535194598,
+        "minimumContentConfidenceScore": 0.9681021535194598,
+        "blockTypeConfidenceScore": 0.7193699862253053
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 334,
+      "topLeftY": 73,
+      "bottomRightX": 383,
+      "bottomRightY": 97,
+      "content": "पृष्ठाङ्कः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.867634885730197,
+        "minimumContentConfidenceScore": 0.867634885730197,
+        "blockTypeConfidenceScore": 0.9934801961341846
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 73,
+      "bottomRightX": 448,
+      "bottomRightY": 97,
+      "content": "विषया:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997342533627819,
+        "minimumContentConfidenceScore": 0.9997342533627819,
+        "blockTypeConfidenceScore": 0.9999436171854098
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 594,
+      "topLeftY": 73,
+      "bottomRightX": 643,
+      "bottomRightY": 97,
+      "content": "पृष्ठाङ्कः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998629183410369,
+        "minimumContentConfidenceScore": 0.9998629183410369,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 102,
+      "bottomRightX": 383,
+      "bottomRightY": 125,
+      "content": "त्रिवीजात्मकमन्त्रः ४५५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.80687680092497,
+        "minimumContentConfidenceScore": 0.6260358122646461,
+        "blockTypeConfidenceScore": 0.8857589923170427
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 102,
+      "bottomRightX": 643,
+      "bottomRightY": 125,
+      "content": "श्रीमन्त्रः ४७८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9260683319720762,
+        "minimumContentConfidenceScore": 0.8712158758908399,
+        "blockTypeConfidenceScore": 0.9997336381960292
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 131,
+      "bottomRightX": 383,
+      "bottomRightY": 155,
+      "content": "ध्यानम् । पुरखरणादि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9699900147091922,
+        "minimumContentConfidenceScore": 0.9564744377219895,
+        "blockTypeConfidenceScore": 0.999490997129436
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 131,
+      "bottomRightX": 643,
+      "bottomRightY": 155,
+      "content": "चतुःषष्टिपदयन्त्रम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9212944238908432,
+        "minimumContentConfidenceScore": 0.9212944238908432,
+        "blockTypeConfidenceScore": 0.9999868871505255
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 159,
+      "bottomRightX": 383,
+      "bottomRightY": 184,
+      "content": "मन्त्रजसन्नाभ्यौष्ठतपानफलम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5370271207799723,
+        "minimumContentConfidenceScore": 0.5370271207799723,
+        "blockTypeConfidenceScore": 0.9999823573372132
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 159,
+      "bottomRightX": 643,
+      "bottomRightY": 184,
+      "content": "त्रिकण्ठकीमन्त्रः । ध्यानम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8289310151446535,
+        "minimumContentConfidenceScore": 0.5935137493743753,
+        "blockTypeConfidenceScore": 0.9999619736836097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 189,
+      "bottomRightX": 383,
+      "bottomRightY": 212,
+      "content": "मन्त्रान्तरम् ४५६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9933332520855364,
+        "minimumContentConfidenceScore": 0.9927520229943504,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 189,
+      "bottomRightX": 643,
+      "bottomRightY": 212,
+      "content": "पुरखरणादि । वक्ष्यत्रिकण्ठकी ४७८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8965491766623905,
+        "minimumContentConfidenceScore": 0.6698358468200025,
+        "blockTypeConfidenceScore": 0.9998800898331569
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 217,
+      "bottomRightX": 383,
+      "bottomRightY": 241,
+      "content": "ध्यानम् । पुरखरणादि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976088115211453,
+        "minimumContentConfidenceScore": 0.9929572452673283,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 217,
+      "bottomRightX": 643,
+      "bottomRightY": 241,
+      "content": "पञ्चदशाचरनिलामन्त्रः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8669645434225743,
+        "minimumContentConfidenceScore": 0.8669645434225743,
+        "blockTypeConfidenceScore": 0.9999836685934766
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 246,
+      "bottomRightX": 383,
+      "bottomRightY": 269,
+      "content": "अङ्गावरणदेवताः । पूजाफलम् ४५७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9038925734020906,
+        "minimumContentConfidenceScore": 0.6391484941634565,
+        "blockTypeConfidenceScore": 0.9999796156266157
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 246,
+      "bottomRightX": 643,
+      "bottomRightY": 269,
+      "content": "ध्यानम् । पुरखरणादि ४८०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9771269845932253,
+        "minimumContentConfidenceScore": 0.9088314377979336,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 274,
+      "bottomRightX": 383,
+      "bottomRightY": 298,
+      "content": "पाशादिव्राचरमन्त्रः ४५८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8832295224495346,
+        "minimumContentConfidenceScore": 0.7706538875742462,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 274,
+      "bottomRightX": 643,
+      "bottomRightY": 298,
+      "content": "मन्त्रान्तरम् । ऋष्यादि ४८२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.949384580605849,
+        "minimumContentConfidenceScore": 0.8457964325698315,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 303,
+      "bottomRightX": 383,
+      "bottomRightY": 326,
+      "content": "ध्यानम् । पुरखरणादि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999728348554081,
+        "minimumContentConfidenceScore": 0.9999336780152734,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 303,
+      "bottomRightX": 643,
+      "bottomRightY": 326,
+      "content": "ध्यानम् । पुरखरणादि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999311976289191,
+        "minimumContentConfidenceScore": 0.9998669178230697,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 332,
+      "bottomRightX": 383,
+      "bottomRightY": 355,
+      "content": "घटागोलयन्त्रम् ४६०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8528915983755865,
+        "minimumContentConfidenceScore": 0.7347281784514461,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 332,
+      "bottomRightX": 643,
+      "bottomRightY": 355,
+      "content": "वज्रप्रस्तारिणीमन्त्रः । ऋष्यादि ४८३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9737877413914017,
+        "minimumContentConfidenceScore": 0.916745133637547,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 360,
+      "bottomRightX": 383,
+      "bottomRightY": 384,
+      "content": "अष्टागोमन्त्रः ४६४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8240437705521894,
+        "minimumContentConfidenceScore": 0.6522109321339918,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 360,
+      "bottomRightX": 643,
+      "bottomRightY": 384,
+      "content": "ध्यानम् । पुरखरणादि ४८४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999662975428158,
+        "minimumContentConfidenceScore": 0.9988576007926769,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 389,
+      "bottomRightX": 383,
+      "bottomRightY": 412,
+      "content": "* ऋष्यादि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9470468507466836,
+        "minimumContentConfidenceScore": 0.8951981231575585,
+        "blockTypeConfidenceScore": 0.9919250525045541
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 389,
+      "bottomRightX": 643,
+      "bottomRightY": 412,
+      "content": "त्रैपुटमन्त्रः ४८५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9685703394327774,
+        "minimumContentConfidenceScore": 0.9403070501604566,
+        "blockTypeConfidenceScore": 0.9999877215940446
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 417,
+      "bottomRightX": 383,
+      "bottomRightY": 441,
+      "content": "षोडशाचरमन्त्रः ४६५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9848620896532431,
+        "minimumContentConfidenceScore": 0.9709608556822731,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 417,
+      "bottomRightX": 643,
+      "bottomRightY": 441,
+      "content": "ऋष्यादि । ध्यानम् ४८६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989587307238765,
+        "minimumContentConfidenceScore": 0.9970266821557198,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 446,
+      "bottomRightX": 383,
+      "bottomRightY": 469,
+      "content": "* ऋष्यादि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991035053911881,
+        "minimumContentConfidenceScore": 0.9983113955716708,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 446,
+      "bottomRightX": 643,
+      "bottomRightY": 469,
+      "content": "पुरखरणादि ४८७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999251697368421,
+        "minimumContentConfidenceScore": 0.9991263774154516,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 474,
+      "bottomRightX": 383,
+      "bottomRightY": 498,
+      "content": "यन्त्रधारणनियमः ४६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9942888215462206,
+        "minimumContentConfidenceScore": 0.9927998260454778,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 474,
+      "bottomRightX": 643,
+      "bottomRightY": 498,
+      "content": "अश्वाकृदामन्त्रः ४८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8397796130208859,
+        "minimumContentConfidenceScore": 0.6815273137817977,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 503,
+      "bottomRightX": 383,
+      "bottomRightY": 526,
+      "content": "यन्त्रान्तरद्वयम् ४६७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9062787279973517,
+        "minimumContentConfidenceScore": 0.8153864216813452,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 503,
+      "bottomRightX": 643,
+      "bottomRightY": 526,
+      "content": "ध्यानम् । पुरखरणादि ४८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980038015818283,
+        "minimumContentConfidenceScore": 0.9920904844048536,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 212,
+      "topLeftY": 549,
+      "bottomRightX": 320,
+      "bottomRightY": 573,
+      "content": "दृशमः पटलः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7536617113384521,
+        "minimumContentConfidenceScore": 0.7398309096529334,
+        "blockTypeConfidenceScore": 0.5531368422639689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 549,
+      "bottomRightX": 643,
+      "bottomRightY": 573,
+      "content": "यन्त्रम् ४८०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9785402394166489,
+        "minimumContentConfidenceScore": 0.9582531026201871,
+        "blockTypeConfidenceScore": 0.9999903441405488
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 589,
+      "bottomRightX": 383,
+      "bottomRightY": 612,
+      "content": "अथ त्वरिताप्रकरणम् ४६८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.952639185372386,
+        "minimumContentConfidenceScore": 0.9134114774661557,
+        "blockTypeConfidenceScore": 0.9999821189265068
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 589,
+      "bottomRightX": 643,
+      "bottomRightY": 612,
+      "content": "अत्रपूर्णामन्त्रः । ध्यानम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9185635298589432,
+        "minimumContentConfidenceScore": 0.7557584470860148,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 617,
+      "bottomRightX": 383,
+      "bottomRightY": 641,
+      "content": "द्वादशाचरमन्त्रः । ऋष्यादि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9723139131405416,
+        "minimumContentConfidenceScore": 0.9170254354489648,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 617,
+      "bottomRightX": 643,
+      "bottomRightY": 641,
+      "content": "पुरखरणादि ४८१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.913973484131571,
+        "minimumContentConfidenceScore": 0.8350162622118932,
+        "blockTypeConfidenceScore": 0.9999796156266157
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 646,
+      "bottomRightX": 383,
+      "bottomRightY": 669,
+      "content": "* आचार्यौक्तिरिताशब्दव्युत्पत्तिः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.826589900435869,
+        "minimumContentConfidenceScore": 0.6545378935312894,
+        "blockTypeConfidenceScore": 0.9999628080845125
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 646,
+      "bottomRightX": 643,
+      "bottomRightY": 669,
+      "content": "पञ्चावतीमन्त्रः । ध्यानम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9753647939784704,
+        "minimumContentConfidenceScore": 0.926117269810746,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 674,
+      "bottomRightX": 383,
+      "bottomRightY": 698,
+      "content": "ध्यानम् ४७०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9893021556774686,
+        "minimumContentConfidenceScore": 0.9786693271289193,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 674,
+      "bottomRightX": 643,
+      "bottomRightY": 698,
+      "content": "पुरखरणादि । यन्त्रम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990451488800697,
+        "minimumContentConfidenceScore": 0.9981291136386052,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 703,
+      "bottomRightX": 383,
+      "bottomRightY": 726,
+      "content": "* अनन्तकुलिकादिध्यानम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9238987861876709,
+        "minimumContentConfidenceScore": 0.8480925283486849,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 703,
+      "bottomRightX": 643,
+      "bottomRightY": 726,
+      "content": "अमठन्याः ४८२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7314528932691876,
+        "minimumContentConfidenceScore": 0.5352107961680661,
+        "blockTypeConfidenceScore": 0.9997392381011361
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 731,
+      "bottomRightX": 383,
+      "bottomRightY": 755,
+      "content": "पुरखरणादि ४७१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974720526549499,
+        "minimumContentConfidenceScore": 0.9957288095123968,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 731,
+      "bottomRightX": 643,
+      "bottomRightY": 755,
+      "content": "अत्रपूर्णामन्त्रः । ध्यानम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9634369643497172,
+        "minimumContentConfidenceScore": 0.8903300258803152,
+        "blockTypeConfidenceScore": 0.9388903700779261
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 760,
+      "bottomRightX": 383,
+      "bottomRightY": 783,
+      "content": "किङ्करमन्त्रः ४७२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9788575016049142,
+        "minimumContentConfidenceScore": 0.9583961945556706,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 760,
+      "bottomRightX": 643,
+      "bottomRightY": 783,
+      "content": "पुरखरणादि ४८१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9775353166213296,
+        "minimumContentConfidenceScore": 0.9644525035511528,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 788,
+      "bottomRightX": 383,
+      "bottomRightY": 812,
+      "content": "* त्वरितागायवी",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9349807051402292,
+        "minimumContentConfidenceScore": 0.8707105558425116,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 788,
+      "bottomRightX": 643,
+      "bottomRightY": 812,
+      "content": "पञ्चावतीमन्त्रः । ध्यानम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923916135220997,
+        "minimumContentConfidenceScore": 0.9771899204167471,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 817,
+      "bottomRightX": 383,
+      "bottomRightY": 840,
+      "content": "विजयप्रदयन्त्रम् ४७५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.964198434691456,
+        "minimumContentConfidenceScore": 0.9317972374134535,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 817,
+      "bottomRightX": 643,
+      "bottomRightY": 840,
+      "content": "पुरखरणादि । यन्त्रम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948407686020436,
+        "minimumContentConfidenceScore": 0.9910738893149266,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 846,
+      "bottomRightX": 383,
+      "bottomRightY": 869,
+      "content": "लक्ष्मीकौर्तिप्रदयन्त्रम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7174376192496812,
+        "minimumContentConfidenceScore": 0.7174376192496812,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 846,
+      "bottomRightX": 643,
+      "bottomRightY": 869,
+      "content": "अमठन्याः ४८२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778900695291517,
+        "minimumContentConfidenceScore": 0.9766470466652968,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 874,
+      "bottomRightX": 383,
+      "bottomRightY": 898,
+      "content": "वश्वावह्यौप्रदयन्त्रम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7544646262928142,
+        "minimumContentConfidenceScore": 0.7544646262928142,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 874,
+      "bottomRightX": 643,
+      "bottomRightY": 898,
+      "content": "* दुर्गासुद्रा । पीठशक्तिध्यानम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7736815322016308,
+        "minimumContentConfidenceScore": 0.5307331814074457,
+        "blockTypeConfidenceScore": 0.9998998742228323
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 903,
+      "bottomRightX": 383,
+      "bottomRightY": 926,
+      "content": "अनुग्रहाध्ययन्त्रम् ४७७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8153761851330132,
+        "minimumContentConfidenceScore": 0.6336270847388776,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 903,
+      "bottomRightX": 643,
+      "bottomRightY": 926,
+      "content": "पूजाप्रयोगः ४८५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9949042582029877,
+        "minimumContentConfidenceScore": 0.9901764689956226,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    }
+  ]
+}

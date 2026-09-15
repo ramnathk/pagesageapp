@@ -1,0 +1,67 @@
+{
+  "index": 35,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1020,
+    "width": 729
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.8968921448362369,
+    "minimumPageConfidenceScore": 0.1362752597133728
+  },
+  "blocks": [
+    {
+      "topLeftX": 161,
+      "topLeftY": 75,
+      "bottomRightX": 186,
+      "bottomRightY": 93,
+      "content": "७८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7999914257702444,
+        "minimumContentConfidenceScore": 0.7999914257702444,
+        "blockTypeConfidenceScore": 0.9997085303168864
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 357,
+      "topLeftY": 69,
+      "bottomRightX": 462,
+      "bottomRightY": 93,
+      "content": "शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9576699582733703,
+        "minimumContentConfidenceScore": 0.936869944084709,
+        "blockTypeConfidenceScore": 0.9425872403710936
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 216,
+      "topLeftY": 105,
+      "bottomRightX": 598,
+      "bottomRightY": 877,
+      "content": "आत्मशक्तिरभूतमाता तथा लम्बोदरी मता ।\nद्राविणी नागरी भूयः खेचरी चापि मञ्जरी ॥ ४०\nरूपिणी वीरिणी पश्चात् काकोदर्यपि पूतना ।\nस्याद्भद्रकालियोगिन्यौ शङ्खिनी गर्जिनी तथा ॥ ४१\nकालरात्रिश्च कुजिन्या कपर्दिन्यपि वज्रिणी ।\nजया च मुमुक्षेत्रव्यां रेवती माधवी तथा ॥ ४२\nवारुषी वायवी प्रोक्ता पश्चाद्रन्तोविदारिणी ।\nततश्च सहजा लम्बीव्यापिनी माययाऽन्विता ॥ ४३\nएता रुद्राङ्गपीठस्याः सिन्द्रारुणविग्रहाः ।\nरक्तोत्पलकपालाभ्यामलङ्कृतकराम्बुजाः ॥ ४४\nकेशवनारायणमाधवगोविन्दविष्णवः ।\nमधुसूदनसंज्ञोऽन्यः स्यात् विविक्रमवामनी ॥ ४५\nश्रीधरश्च हृषीकेशः पद्मनाभस्ततः परम् ।\nदामोदरो वामुदेवः सहर्षण हृतोरिताः ॥ ४६\nप्रयुम्मन्नानिरुद्धश्च स्वराणां भूर्तयः क्रमात् ।\nपश्चाचक्रौ गदी शाङ्क्रीं खड्गी शङ्खी हली पुनः ॥ ४७\nमुषली शूलिसंज्ञोऽन्यः पाशी स्यादङ्गुषी पुनः ।\nमुकुन्दो नन्दजो नन्दी नरो नरकजिह्वारिः ॥ ४८\nकृष्णः सत्यः सात्वतः स्यात् श्रीरो शूरो जनार्दनः ।\nभूधरो विश्वमूर्तिश्च वैकुण्ठः पुरुषोत्तमः ॥ ४९\nबलौ बलानुजो बालो हषघ्रश्च हषः पुनः ।\nसिंहो वराहो विमलो नृसिंहो मूर्तयो हलाम् ॥ ५०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9283535947449636,
+        "minimumContentConfidenceScore": 0.36240118955406236,
+        "blockTypeConfidenceScore": 0.9762201484997983
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 889,
+      "bottomRightX": 650,
+      "bottomRightY": 946,
+      "content": "भादिशब्दसंश्लीलान् केशवाद्यान् तच्छक्रीरप्युदिशति केशवैत्यादि । हलामिति\nव्यञ्जनानां वैयाकरणपरिभाषया । आयुधध्यानं वामदचिन्तयोः । एवमुतरत्नापि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8669639728362605,
+        "minimumContentConfidenceScore": 0.5909479007747653,
+        "blockTypeConfidenceScore": 0.46911208928507175
+      },
+      "type": "text"
+    }
+  ]
+}

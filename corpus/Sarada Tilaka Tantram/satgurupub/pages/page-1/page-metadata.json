@@ -1,0 +1,96 @@
+{
+  "index": 0,
+  "dimensions": {
+    "dpi": 110,
+    "height": 1022,
+    "width": 646
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9102955977379017,
+    "minimumPageConfidenceScore": 0.185264161687232,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 28,
+      "topLeftY": 20,
+      "bottomRightX": 646,
+      "bottomRightY": 221,
+      "content": "![img-0.jpeg](img-0.jpeg)",
+      "imageId": "img-0.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9994780167055259
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 247,
+      "bottomRightX": 620,
+      "bottomRightY": 379,
+      "content": "# ŚĀRADĀ-TILAKA\n# TANTRAM",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7296718986245626,
+        "minimumContentConfidenceScore": 0.38277124839749144,
+        "blockTypeConfidenceScore": 0.9999592320834669
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 395,
+      "bottomRightX": 599,
+      "bottomRightY": 428,
+      "content": "English Translation By A Board of Scholars",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999700803162821,
+        "minimumContentConfidenceScore": 0.9999080980810519,
+        "blockTypeConfidenceScore": 0.9982815759148005
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 32,
+      "topLeftY": 454,
+      "bottomRightX": 646,
+      "bottomRightY": 657,
+      "content": "![img-1.jpeg](img-1.jpeg)",
+      "imageId": "img-1.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9999647152949072
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 682,
+      "bottomRightX": 646,
+      "bottomRightY": 884,
+      "content": "![img-2.jpeg](img-2.jpeg)",
+      "imageId": "img-2.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9999359887121412
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 570,
+      "topLeftY": 903,
+      "bottomRightX": 646,
+      "bottomRightY": 1008,
+      "content": "SRI SĀTAURĀ\nPUBLICATION",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7744336296256705,
+        "minimumContentConfidenceScore": 0.6084693253644592,
+        "blockTypeConfidenceScore": 0.8910563213076079
+      },
+      "type": "footer"
+    }
+  ]
+}

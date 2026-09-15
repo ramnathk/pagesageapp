@@ -1,0 +1,418 @@
+{
+  "index": 28,
+  "dimensions": {
+    "dpi": 115,
+    "height": 1022,
+    "width": 760
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.920143143086411,
+    "minimumPageConfidenceScore": 0.10738672453440926
+  },
+  "blocks": [
+    {
+      "topLeftX": 271,
+      "topLeftY": 110,
+      "bottomRightX": 380,
+      "bottomRightY": 133,
+      "content": "पञ्चविंशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8742577118230165,
+        "minimumContentConfidenceScore": 0.7913358714070797,
+        "blockTypeConfidenceScore": 0.9844529347945568
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 531,
+      "topLeftY": 108,
+      "bottomRightX": 565,
+      "bottomRightY": 124,
+      "content": "८००",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5090734395132087,
+        "minimumContentConfidenceScore": 0.5090734395132087,
+        "blockTypeConfidenceScore": 0.9999943330246717
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 145,
+      "bottomRightX": 482,
+      "bottomRightY": 175,
+      "content": "आज्ञायवाचामतिदूरमाद्यं वेद्यं स्वसंवेद्यगुणेन सन्तः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.890499856745072,
+        "minimumContentConfidenceScore": 0.7073032755833248,
+        "blockTypeConfidenceScore": 0.9905554524451551
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 175,
+      "bottomRightX": 561,
+      "bottomRightY": 208,
+      "content": "आत्मानमानन्दरसैकसिन्धुं पञ्चन्ति तारात्मकमात्मनिष्ठाः ॥ ५५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8876046460782879,
+        "minimumContentConfidenceScore": 0.5359522566871393,
+        "blockTypeConfidenceScore": 0.9999008277075381
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 205,
+      "bottomRightX": 474,
+      "bottomRightY": 235,
+      "content": "सत्यं हेतुविवर्जितं श्रुतिगिरामाद्यं जगत्कारणं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9582984395320497,
+        "minimumContentConfidenceScore": 0.9194337716696493,
+        "blockTypeConfidenceScore": 0.9990277216158232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 231,
+      "bottomRightX": 472,
+      "bottomRightY": 264,
+      "content": "व्याप्तस्यावरजङ्गमं निरूपमं चैतन्यमन्तर्गतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8648700959533683,
+        "minimumContentConfidenceScore": 0.734476660430214,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 263,
+      "bottomRightX": 476,
+      "bottomRightY": 294,
+      "content": "आत्मानं रविवाङ्घ्रिचन्द्रवपुषं तारात्मकं सन्ततं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9383465666152815,
+        "minimumContentConfidenceScore": 0.7684063628969254,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 143,
+      "topLeftY": 292,
+      "bottomRightX": 556,
+      "bottomRightY": 323,
+      "content": "नित्यानन्दगुणालयं मुक्ततिनः पञ्चन्ति रुहेन्द्रियाः ॥ ५६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9122116979777911,
+        "minimumContentConfidenceScore": 0.6472562931756218,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 321,
+      "bottomRightX": 409,
+      "bottomRightY": 352,
+      "content": "तारस्य सप्तविभवैः परिचीयमानं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9122336501980062,
+        "minimumContentConfidenceScore": 0.7926483577831122,
+        "blockTypeConfidenceScore": 0.9958156929981955
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 350,
+      "bottomRightX": 443,
+      "bottomRightY": 382,
+      "content": "मानैरगम्यमनिशं श्रुतिमौलिस्थ्यम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8167681525762952,
+        "minimumContentConfidenceScore": 0.6129397429496284,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 171,
+      "topLeftY": 381,
+      "bottomRightX": 409,
+      "bottomRightY": 411,
+      "content": "संविद्यमस्तगमनश्चरमच्युतं तत्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9163512752150647,
+        "minimumContentConfidenceScore": 0.8349804460446885,
+        "blockTypeConfidenceScore": 0.9999901057270286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 171,
+      "topLeftY": 410,
+      "bottomRightX": 498,
+      "bottomRightY": 440,
+      "content": "तेजः परं भजत सान्द्रमुधाम्बुराशिम् ॥ ५७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9486963118910948,
+        "minimumContentConfidenceScore": 0.8403296577750238,
+        "blockTypeConfidenceScore": 0.9998332540192061
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 438,
+      "bottomRightX": 578,
+      "bottomRightY": 469,
+      "content": "नित्यं वञ्चमाणश्रुतेरेव । चैतन्यं ज्ञानं स चासाविको गुणश्च तदात्मकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9057831725397529,
+        "minimumContentConfidenceScore": 0.7227701424903501,
+        "blockTypeConfidenceScore": 0.9998753226267224
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 461,
+      "bottomRightX": 578,
+      "bottomRightY": 493,
+      "content": "“सत्यं ज्ञानमनन्तं ब्रह्म” इति श्रुतेः । यदा चैतन्यं ज्ञानरूपमेकम् । “एकमेवा-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9561751204876255,
+        "minimumContentConfidenceScore": 0.7540633335659807,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 489,
+      "bottomRightX": 578,
+      "bottomRightY": 521,
+      "content": "हितीयं ब्रह्म” इति श्रुतेः । संसारोत्पत्तिकर्त्तुलात् कल्पितसच्चरजस्तमोगुणरूपम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9148254322125502,
+        "minimumContentConfidenceScore": 0.7215099150092089,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 518,
+      "bottomRightX": 474,
+      "bottomRightY": 547,
+      "content": "आत्मामेदस्थितं सोऽङ्गशब्दोत्पतया तस्य च तदर्थकलात् ॥ ५४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8953102798098493,
+        "minimumContentConfidenceScore": 0.7281713840403611,
+        "blockTypeConfidenceScore": 0.999957920890168
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 541,
+      "bottomRightX": 580,
+      "bottomRightY": 573,
+      "content": "आज्ञायेति । “यतो वाचो निवर्त्तन्ते” इति श्रुतेः । आद्यम् । शास्त्रयोनिलात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9650284651464972,
+        "minimumContentConfidenceScore": 0.8010327172890346,
+        "blockTypeConfidenceScore": 0.9999800924450729
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 567,
+      "bottomRightX": 581,
+      "bottomRightY": 601,
+      "content": "स्वसंवेद्यगुणेन वेद्यं स्वप्रकाशमित्यर्थः । आनन्दमिति । “आनन्दं ब्रह्मणो",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935883537951679,
+        "minimumContentConfidenceScore": 0.9787941769132457,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 594,
+      "bottomRightX": 582,
+      "bottomRightY": 629,
+      "content": "रूपम्” इति श्रुतेः । तारात्मकमुक्तरीत्या । आत्मनिष्ठा आदरनेरन्तर्थ-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9468976168107841,
+        "minimumContentConfidenceScore": 0.7140358017892552,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 628,
+      "bottomRightX": 382,
+      "bottomRightY": 655,
+      "content": "दीर्घकालाभ्यासैस्तच्चिन्तनपरा योगिनः ॥ ५५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.958142414979457,
+        "minimumContentConfidenceScore": 0.7953773753313506,
+        "blockTypeConfidenceScore": 0.9999774699527387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 649,
+      "bottomRightX": 582,
+      "bottomRightY": 681,
+      "content": "सत्यम् । “सत्यं ज्ञानम्” इति श्रुतेः । हेतुविवर्जितम् । नित्यलात् अनुत्पाद्यम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778557367647275,
+        "minimumContentConfidenceScore": 0.8271638929114592,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 673,
+      "bottomRightX": 580,
+      "bottomRightY": 710,
+      "content": "यदा ये हेतवो दुरुत्कांस्तद्विवर्जितम् । श्रुतिगिरामाद्यम् । “शास्त्रयोनिलात्”",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9265387359222214,
+        "minimumContentConfidenceScore": 0.5811039209655167,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 699,
+      "bottomRightX": 585,
+      "bottomRightY": 737,
+      "content": "इति स्नेहं वेदकर्त्तुलोकैः । प्रणवात्मकलाद्या । जगत्कारणम् । “आनन्दाद्वेषव",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8372948674108915,
+        "minimumContentConfidenceScore": 0.4692022610285757,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 725,
+      "bottomRightX": 586,
+      "bottomRightY": 762,
+      "content": "खल्विमानि भूतानि जायन्ते” इति श्रुतेः । व्याप्तेति । तद्विवर्त्तरूपलात्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9652006711204797,
+        "minimumContentConfidenceScore": 0.8577863942526796,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 751,
+      "bottomRightX": 586,
+      "bottomRightY": 790,
+      "content": "जगतः । निरूपममिति । अद्वितीयत्वेन । चैतन्यमन्तर्गतम् । प्रत्यक्चैतन्यम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9616343721477527,
+        "minimumContentConfidenceScore": 0.8471266404759034,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 776,
+      "bottomRightX": 586,
+      "bottomRightY": 813,
+      "content": "आत्मरूपचैतन्यमित्यर्थः । रविचन्द्रवाङ्घ्रिवपुरिव वपुर्व्यस्य । प्रकाशरूपमित्यर्थः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9055665844961824,
+        "minimumContentConfidenceScore": 0.46200349019082004,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 806,
+      "bottomRightX": 587,
+      "bottomRightY": 844,
+      "content": "न तु तद्दाकारग्राहित्ये अयं दृष्टान्तः । तस्य निराकारलात् प्रणवरूपलात् वा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9218880628837542,
+        "minimumContentConfidenceScore": 0.5031369500492983,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 847,
+      "bottomRightX": 217,
+      "bottomRightY": 873,
+      "content": "तद्दुक्तिः ॥ ५६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9491081697070809,
+        "minimumContentConfidenceScore": 0.7980746050958925,
+        "blockTypeConfidenceScore": 0.999940756491565
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 860,
+      "bottomRightX": 588,
+      "bottomRightY": 896,
+      "content": "तारस्येति । अकारोकारमकारविन्दुनादशक्तिशान्तास्यैः परिचीयमानं तद्दुष्प-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8413515652924101,
+        "minimumContentConfidenceScore": 0.5625274338066429,
+        "blockTypeConfidenceScore": 0.9998890284646847
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 888,
+      "bottomRightX": 588,
+      "bottomRightY": 926,
+      "content": "मानम् । तदेवाह मानैरगम्यमिति । श्रुतिमौलिस्थपनिपत् तन्मृग्यम् । सत्तात्मक-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.923503657229714,
+        "minimumContentConfidenceScore": 0.8074676165813414,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 910,
+      "bottomRightX": 588,
+      "bottomRightY": 952,
+      "content": "मस्ति इति भानात् । संवित् प्रकाशम् । “सहीदं सर्वे सत् सत्” इति “चिद्दीदं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.921383058881234,
+        "minimumContentConfidenceScore": 0.6685323859979069,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    }
+  ]
+}

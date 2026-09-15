@@ -1,0 +1,418 @@
+{
+  "index": 30,
+  "dimensions": {
+    "dpi": 113,
+    "height": 1018,
+    "width": 743
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9311522823775269,
+    "minimumPageConfidenceScore": 0.08470957803913436
+  },
+  "blocks": [
+    {
+      "topLeftX": 281,
+      "topLeftY": 119,
+      "bottomRightX": 374,
+      "bottomRightY": 139,
+      "content": "पञ्चमः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9434411325733524,
+        "minimumContentConfidenceScore": 0.8868602021274904,
+        "blockTypeConfidenceScore": 0.9558347997121313
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 535,
+      "topLeftY": 122,
+      "bottomRightX": 567,
+      "bottomRightY": 141,
+      "content": "३५२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5376965333404025,
+        "minimumContentConfidenceScore": 0.5376965333404025,
+        "blockTypeConfidenceScore": 0.9999911419568174
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 144,
+      "topLeftY": 151,
+      "bottomRightX": 472,
+      "bottomRightY": 181,
+      "content": "वैश्वानरं स्थितं ध्यायेत् समिद्वोमेषु देशिकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9050657131301448,
+        "minimumContentConfidenceScore": 0.666329154475051,
+        "blockTypeConfidenceScore": 0.9963778801432253
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 147,
+      "topLeftY": 186,
+      "bottomRightX": 475,
+      "bottomRightY": 215,
+      "content": "शयानमाज्यहोमेषु निषश्च शेषवस्तुषु ॥ १५३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.859526067601171,
+        "minimumContentConfidenceScore": 0.6461590241022471,
+        "blockTypeConfidenceScore": 0.9997951212202002
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 147,
+      "topLeftY": 218,
+      "bottomRightX": 452,
+      "bottomRightY": 250,
+      "content": "आख्यान्तर्जुड़्यादग्निर्विपश्चित् सन्न्वेकस्मैसु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7320809339843711,
+        "minimumContentConfidenceScore": 0.44266617078148623,
+        "blockTypeConfidenceScore": 0.9999585168898854
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 147,
+      "topLeftY": 250,
+      "bottomRightX": 512,
+      "bottomRightY": 280,
+      "content": "सधूमोऽग्निः शिरो ज्ञेयं निर्धूमश्चचुरेव हि ॥ १५४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8761201621233615,
+        "minimumContentConfidenceScore": 0.48423168498741914,
+        "blockTypeConfidenceScore": 0.9999598280839657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 147,
+      "topLeftY": 281,
+      "bottomRightX": 473,
+      "bottomRightY": 311,
+      "content": "ज्वलत्कृष्णो भवेत् कर्णः काष्ठमग्नेनंसस्तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9237680710983742,
+        "minimumContentConfidenceScore": 0.8095506905813572,
+        "blockTypeConfidenceScore": 0.9999532721416701
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 147,
+      "topLeftY": 313,
+      "bottomRightX": 530,
+      "bottomRightY": 339,
+      "content": "प्रज्वलोऽग्निस्तथा जिह्वा एतदेवाऽग्निलक्षणम् ॥ १५५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9713095416637595,
+        "minimumContentConfidenceScore": 0.9020457809007417,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 147,
+      "topLeftY": 343,
+      "bottomRightX": 463,
+      "bottomRightY": 375,
+      "content": "कर्णहोमे भवेद् व्याधिर्नैतेऽन्धत्वमुदीरितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9500740324008489,
+        "minimumContentConfidenceScore": 0.822859619307621,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 147,
+      "topLeftY": 376,
+      "bottomRightX": 501,
+      "bottomRightY": 405,
+      "content": "नासिकायां मनःपीड़ा मस्तके धनसंचयः ॥ १५६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9324773068621771,
+        "minimumContentConfidenceScore": 0.7990871837210985,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 147,
+      "topLeftY": 406,
+      "bottomRightX": 446,
+      "bottomRightY": 437,
+      "content": "स्वर्णसिन्दूरवालार्ककुङ्कुमचौद्रसन्निभः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9416895103539638,
+        "minimumContentConfidenceScore": 0.8836596797861034,
+        "blockTypeConfidenceScore": 0.9999933243243502
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 147,
+      "topLeftY": 437,
+      "bottomRightX": 490,
+      "bottomRightY": 466,
+      "content": "सुवर्णरेतसो वर्णः शोभनः परिकीर्तितः ॥ १५७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9751372214121831,
+        "minimumContentConfidenceScore": 0.9177411732692212,
+        "blockTypeConfidenceScore": 0.999977350747961
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 471,
+      "bottomRightX": 524,
+      "bottomRightY": 494,
+      "content": "स्थितसुखितम् । आख्यान्तरिति । आख्यादीनां लब्धयस्क्रमब्धत—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8499257087849447,
+        "minimumContentConfidenceScore": 0.4160924200342931,
+        "blockTypeConfidenceScore": 0.9970299266899986
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 497,
+      "bottomRightX": 438,
+      "bottomRightY": 522,
+      "content": "सधूमोऽग्निः शिरो ज्ञेयो निर्धूमश्चचुरेव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957444268326555,
+        "minimumContentConfidenceScore": 0.9839761658275865,
+        "blockTypeConfidenceScore": 0.9993475167210242
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 523,
+      "bottomRightX": 466,
+      "bottomRightY": 545,
+      "content": "ज्वलत्कृष्णो भवेत् कर्णः काष्ठमग्नेनासिका ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9525074748624907,
+        "minimumContentConfidenceScore": 0.7815239996266745,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 548,
+      "bottomRightX": 423,
+      "bottomRightY": 571,
+      "content": "अग्निर्लालायते यत्र शृङ्खटिकसन्निभः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9281021769442397,
+        "minimumContentConfidenceScore": 0.8391558582397401,
+        "blockTypeConfidenceScore": 0.9999426636198856
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 575,
+      "bottomRightX": 454,
+      "bottomRightY": 599,
+      "content": "तन्मुखं तत्र विश्वेयं चतुरङ्गलमानतः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8897202309854718,
+        "minimumContentConfidenceScore": 0.5579228415212876,
+        "blockTypeConfidenceScore": 0.9999823573372132
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 601,
+      "bottomRightX": 254,
+      "bottomRightY": 627,
+      "content": "गुरुप्रोक्ते वनदुर्गाकल्पे तु—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8086412181939453,
+        "minimumContentConfidenceScore": 0.6417409988085214,
+        "blockTypeConfidenceScore": 0.9786430254014988
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 627,
+      "bottomRightX": 437,
+      "bottomRightY": 651,
+      "content": "सन्न्वेकायैप्रसिद्धार्थं जिह्वायां तत्र होमयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9566465620548439,
+        "minimumContentConfidenceScore": 0.8853545732967866,
+        "blockTypeConfidenceScore": 0.9998763952461884
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 653,
+      "bottomRightX": 459,
+      "bottomRightY": 679,
+      "content": "चचुःकर्णादिकं ज्ञात्वा होमयेद् देशिकोत्तमः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9611207289661244,
+        "minimumContentConfidenceScore": 0.8975893592769876,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 680,
+      "bottomRightX": 460,
+      "bottomRightY": 705,
+      "content": "अग्निकर्णं हृतं यत्तु कुर्य्यचेद् व्याधितो भयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8405320610722056,
+        "minimumContentConfidenceScore": 0.4750089540628737,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 706,
+      "bottomRightX": 437,
+      "bottomRightY": 731,
+      "content": "नासिकायां महदुःखं चचुपोर्नाशनं भवेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9224184672513042,
+        "minimumContentConfidenceScore": 0.7473030147514714,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 732,
+      "bottomRightX": 448,
+      "bottomRightY": 758,
+      "content": "केशै दारिद्र्यदं प्रोक्तं तस्माज्जिह्वासु होमयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.807432196313711,
+        "minimumContentConfidenceScore": 0.45765581136821043,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 759,
+      "bottomRightX": 429,
+      "bottomRightY": 784,
+      "content": "यत्र काष्ठं तत्र खोले यत्र धूमस्तु नासिके ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9127253452543822,
+        "minimumContentConfidenceScore": 0.5004361434906229,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 786,
+      "bottomRightX": 437,
+      "bottomRightY": 809,
+      "content": "यत्राऽल्पज्वलनं नेले यत्र भस्म तु तच्छिरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8475587101875453,
+        "minimumContentConfidenceScore": 0.5467960192042544,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 811,
+      "bottomRightX": 490,
+      "bottomRightY": 836,
+      "content": "यत्रैव ज्वलितो वङ्गिस्तत्र जिह्वा प्रकीर्तिता ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9366057738104874,
+        "minimumContentConfidenceScore": 0.571917866107238,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 839,
+      "bottomRightX": 564,
+      "bottomRightY": 863,
+      "content": "विपश्चिदित्यनेनेतदुक्तम् । शत्रुनाशकहोमे एतदङ्गेषु हवनात् तत्तदङ्गव्ययो भवति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8751662375053623,
+        "minimumContentConfidenceScore": 0.5898001945359281,
+        "blockTypeConfidenceScore": 0.9999585168898854
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 866,
+      "bottomRightX": 452,
+      "bottomRightY": 889,
+      "content": "यदाहुः—वक्त्रैः शिरसि नासायां खोले चचुपि वा तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9240993323146474,
+        "minimumContentConfidenceScore": 0.6594101934772028,
+        "blockTypeConfidenceScore": 0.9999680529300359
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 892,
+      "bottomRightX": 564,
+      "bottomRightY": 916,
+      "content": "जुह्यायचेत् तदा चिप्रं तदङ्गानि विनाशयेत् ॥ इति । १५३—१५६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9221351424898258,
+        "minimumContentConfidenceScore": 0.5302846009451664,
+        "blockTypeConfidenceScore": 0.9999687681413515
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 918,
+      "bottomRightX": 564,
+      "bottomRightY": 944,
+      "content": "चौद्रं मधु । स्वर्णकुङ्कुमचौद्रसन्निभो वर्णः शोभन इति । आकृष्टाविति ज्ञेयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9614066413818868,
+        "minimumContentConfidenceScore": 0.828813594671892,
+        "blockTypeConfidenceScore": 0.999861259645664
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 951,
+      "bottomRightX": 144,
+      "bottomRightY": 967,
+      "content": "४५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.4672800751303922,
+        "minimumContentConfidenceScore": 0.4672800751303922,
+        "blockTypeConfidenceScore": 0.9999256221604006
+      },
+      "type": "footer"
+    }
+  ]
+}

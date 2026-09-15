@@ -1,0 +1,80 @@
+{
+  "index": 6,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1021,
+    "width": 709
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9783624840921119,
+    "minimumPageConfidenceScore": 0.3317018603737246
+  },
+  "blocks": [
+    {
+      "topLeftX": 289,
+      "topLeftY": 12,
+      "bottomRightX": 402,
+      "bottomRightY": 29,
+      "content": "INTRODUCTION",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999858242954036,
+        "minimumContentConfidenceScore": 0.9999858242954036,
+        "blockTypeConfidenceScore": 0.9989919451838226
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 586,
+      "topLeftY": 13,
+      "bottomRightX": 599,
+      "bottomRightY": 32,
+      "content": "3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998395700449714,
+        "minimumContentConfidenceScore": 0.9998395700449714,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 47,
+      "bottomRightX": 602,
+      "bottomRightY": 446,
+      "content": "Love) and Artha-shāstra (Science of Polity and Political Government). He had a profound knowledge of the Vedas, and was proficient in vocal and instrumental music. The commentary bears ample testimony to the many-sidedness and the encyclopaedic nature of his learning. He is the author, among others, of a commentary on the Lilāvatī and on Kālidāsa's Shakuntalā. The commentary on the Shāradā gives an adequate idea of not merely the greatness of the spiritual culture of India but shows the great progress that had been made in every sphere of human activity. In expounding the text he has cited passages not from Mantrashāstra alone, but has drawn his materials from mathematical and astronomical works, the Ayurveda, the Vedas and the Upanishads, the Purānas and the Samhitās, the Shrauta Sūtras and the Grihya Sūtras, the Brāhmanas and the Shūlvashāstras, the Darshanas, the Chhandas, the Pancharātras, and a whole host of other authorities named and unnamed.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946312269036923,
+        "minimumContentConfidenceScore": 0.7325337391914264,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 448,
+      "bottomRightX": 603,
+      "bottomRightY": 822,
+      "content": "The Prapanchasāra is one of the books most frequently cited in support of his own interpretations, more so when he differs from that of other people; and not merely has the text of the Prapanchasāra been utilised for the purpose but in several places Padmapādāchārya's commentary thereon has also been cited as authority. In the majority of instances a text from the Prapanchasāra has been cited as that of the great Āchārya, the expression being always in the honorific plural. Padmapāda's name is also cited in the plural number. This is almost conclusive evidence that the Prapanchasāra is the work of the great monist Shamkarāchārya. There is a tendency among some scholars to cast a doubt about the authorship of the Prapanchasāra. But in the face of the testimony of Rāghavabhatta and other eminent commentators such as Bhāskararāya, Lakshmīdhara, Nilakantha and others, it is hard to agree with them.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975293515562321,
+        "minimumContentConfidenceScore": 0.8842678108797732,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 824,
+      "bottomRightX": 603,
+      "bottomRightY": 893,
+      "content": "Both the Prapanchasāra and the Shāradātilaka contain descriptive accounts of the various aspects of the Brahmanik faith prevalent in India, and in both works the different forms",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993298016858311,
+        "minimumContentConfidenceScore": 0.9848385868834073,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+dominates. In cognition there is the light of knowledge. In it Sattva, the revealing or enlightening potency of Prakriti, predominates. And in action Rajas, the active or exciting potency of Prakriti, predominates. They represent Rudra, Visnu and Brahma, the Destroyer, the Preserver and the Creator, of Hindu theology, the differentiated triple aspect of Parama Shiva or Mahāmāya or Shabda-Brahma who are one.
+
+8. Out of Para Bindu or Shabda-Brahma evolves the endless diversified creation, with which we are acquainted, from the subtlest conscious energy, Mahat or intelligence, to the grossest energy constituting the physical world which seems to be entirely devoid of consciousness, though we have no right to say that it is really so. The following table (Table II) gives the order :—
+
+![img-2.jpeg](img-2.jpeg)

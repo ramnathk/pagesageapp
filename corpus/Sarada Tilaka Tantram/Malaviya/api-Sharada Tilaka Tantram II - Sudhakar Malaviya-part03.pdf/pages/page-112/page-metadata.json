@@ -1,0 +1,938 @@
+{
+  "index": 111,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1018,
+    "width": 711
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9649347583898965,
+    "minimumPageConfidenceScore": 0.26775647721854107,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 159,
+      "topLeftY": 69,
+      "bottomRightX": 208,
+      "bottomRightY": 89,
+      "content": "१९६८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7610261982584581,
+        "minimumContentConfidenceScore": 0.7610261982584581,
+        "blockTypeConfidenceScore": 0.9215858168019773
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 367,
+      "topLeftY": 61,
+      "bottomRightX": 460,
+      "bottomRightY": 85,
+      "content": "शारदातिलकम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9730111462866173,
+        "minimumContentConfidenceScore": 0.9730111462866173,
+        "blockTypeConfidenceScore": 0.9547036960515053
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 158,
+      "topLeftY": 106,
+      "bottomRightX": 403,
+      "bottomRightY": 130,
+      "content": "वृषकेशरिभूतेभ २७४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9658903081560899,
+        "minimumContentConfidenceScore": 0.9468179895586296,
+        "blockTypeConfidenceScore": 0.61928629087666
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 132,
+      "bottomRightX": 401,
+      "bottomRightY": 155,
+      "content": "वृष्टिकामः प्रजुह्याद् ६३३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8947179072891097,
+        "minimumContentConfidenceScore": 0.6999925423648515,
+        "blockTypeConfidenceScore": 0.9999804500586101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 160,
+      "topLeftY": 156,
+      "bottomRightX": 401,
+      "bottomRightY": 178,
+      "content": "वृष्टिदं रोगशमनं २१६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901666630283067,
+        "minimumContentConfidenceScore": 0.9774283921423419,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 179,
+      "bottomRightX": 401,
+      "bottomRightY": 201,
+      "content": "वेदलक्षं जपेन्मन्त्रं ६२१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838223429179477,
+        "minimumContentConfidenceScore": 0.9698699786534529,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 203,
+      "bottomRightX": 402,
+      "bottomRightY": 225,
+      "content": "वेदागमादिभिः क्त्वप्नं ४०९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.834375200517139,
+        "minimumContentConfidenceScore": 0.5159112503117487,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 162,
+      "topLeftY": 227,
+      "bottomRightX": 403,
+      "bottomRightY": 251,
+      "content": "वेदादिस्थितसाध्यनाम युगशः ४६४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9750497703576686,
+        "minimumContentConfidenceScore": 0.9304519353541884,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 162,
+      "topLeftY": 253,
+      "bottomRightX": 403,
+      "bottomRightY": 273,
+      "content": "वेदादिः शक्तिरजपा ३९०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9850507598191266,
+        "minimumContentConfidenceScore": 0.9790539661247186,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 275,
+      "bottomRightX": 404,
+      "bottomRightY": 300,
+      "content": "वेदान्तगीतं पुरुषं भजेऽह- ६६०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9925455674730158,
+        "minimumContentConfidenceScore": 0.984222144045374,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 302,
+      "bottomRightX": 404,
+      "bottomRightY": 322,
+      "content": "वेदिमध्ये विधातव्या २२०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818180887649443,
+        "minimumContentConfidenceScore": 0.9541345323241989,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 324,
+      "bottomRightX": 404,
+      "bottomRightY": 347,
+      "content": "वेधयेत् परसेनायां ५६८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812675091257373,
+        "minimumContentConfidenceScore": 0.9508374135719712,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 350,
+      "bottomRightX": 405,
+      "bottomRightY": 373,
+      "content": "वैतसैर्मधुरासिक्ते ९६३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9701623779500144,
+        "minimumContentConfidenceScore": 0.9417395844707115,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 166,
+      "topLeftY": 374,
+      "bottomRightX": 406,
+      "bottomRightY": 397,
+      "content": "वैदूर्यं नव रत्नानि ४०५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9839242697550167,
+        "minimumContentConfidenceScore": 0.9517312707254687,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 399,
+      "bottomRightX": 406,
+      "bottomRightY": 421,
+      "content": "वैनायकीं च चामुण्डां ८९६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9893193664230142,
+        "minimumContentConfidenceScore": 0.9774899612126804,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 422,
+      "bottomRightX": 407,
+      "bottomRightY": 444,
+      "content": "वैरिणं दग्धसर्वाङ्गं ९७३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9833300923967935,
+        "minimumContentConfidenceScore": 0.9707877276420778,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 446,
+      "bottomRightX": 408,
+      "bottomRightY": 468,
+      "content": "वैश्यानामर्द्धचन्द्राभं २१६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.974917604477106,
+        "minimumContentConfidenceScore": 0.9502047468577112,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 470,
+      "bottomRightX": 409,
+      "bottomRightY": 493,
+      "content": "वैश्वानरं स्थितं ध्यायेत् ३६३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9907955220799228,
+        "minimumContentConfidenceScore": 0.967634293004498,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 169,
+      "topLeftY": 495,
+      "bottomRightX": 409,
+      "bottomRightY": 518,
+      "content": "वैष्णवी पुत्रकं सौम्ये ९१६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902055541496264,
+        "minimumContentConfidenceScore": 0.976548325818692,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 169,
+      "topLeftY": 519,
+      "bottomRightX": 410,
+      "bottomRightY": 542,
+      "content": "वैष्णवे पूजयेत् पीठे ८१६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969910170049161,
+        "minimumContentConfidenceScore": 0.9950466166037426,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 169,
+      "topLeftY": 544,
+      "bottomRightX": 411,
+      "bottomRightY": 567,
+      "content": "व्रीहिभिर्जुहुयात्रित्यं ५६७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9697404072515545,
+        "minimumContentConfidenceScore": 0.9397321766515514,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 568,
+      "bottomRightX": 411,
+      "bottomRightY": 589,
+      "content": "व्यपोह्य तं नेत्रबन्ध ३४७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.96707525332946,
+        "minimumContentConfidenceScore": 0.8737122065357531,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 171,
+      "topLeftY": 591,
+      "bottomRightX": 412,
+      "bottomRightY": 614,
+      "content": "व्याघातकुसुमैर्हुत्वा ४३५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991118665285655,
+        "minimumContentConfidenceScore": 0.9828667704615334,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 172,
+      "topLeftY": 615,
+      "bottomRightX": 413,
+      "bottomRightY": 637,
+      "content": "व्याघ्रचर्मपदस्याऽन्ते ८९४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9496799178796044,
+        "minimumContentConfidenceScore": 0.9056924094306398,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 172,
+      "topLeftY": 639,
+      "bottomRightX": 413,
+      "bottomRightY": 661,
+      "content": "व्याघ्राजिने समासीनो ९१९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988724722105435,
+        "minimumContentConfidenceScore": 0.9815628326269857,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 663,
+      "bottomRightX": 414,
+      "bottomRightY": 688,
+      "content": "व्याधिस्तु पञ्चमी प्रोक्ता ८५४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935354376903172,
+        "minimumContentConfidenceScore": 0.9841527909379763,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 689,
+      "bottomRightX": 414,
+      "bottomRightY": 711,
+      "content": "व्यापिनी पालिनी पश्चात् ३७५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998068674381622,
+        "minimumContentConfidenceScore": 0.9951612779590445,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 713,
+      "bottomRightX": 414,
+      "bottomRightY": 735,
+      "content": "व्यापिनी व्योमरूपा ८०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998003778313037,
+        "minimumContentConfidenceScore": 0.9944642039084417,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 175,
+      "topLeftY": 737,
+      "bottomRightX": 415,
+      "bottomRightY": 758,
+      "content": "व्यारवारं समारभ्य ९७३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9722330148247034,
+        "minimumContentConfidenceScore": 0.9255701216964717,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 760,
+      "bottomRightX": 416,
+      "bottomRightY": 784,
+      "content": "व्यालचौरमृगादिभ्यो ४०३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9906101566207248,
+        "minimumContentConfidenceScore": 0.9814958776852885,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 177,
+      "topLeftY": 786,
+      "bottomRightX": 416,
+      "bottomRightY": 807,
+      "content": "व्याहृतित्रयमग्निः स्या ६८९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9659077605087715,
+        "minimumContentConfidenceScore": 0.9050184100272032,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 177,
+      "topLeftY": 809,
+      "bottomRightX": 417,
+      "bottomRightY": 834,
+      "content": "व्याहृतित्रयसंयुक्तां ९४२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955391218095604,
+        "minimumContentConfidenceScore": 0.9916785644435653,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 835,
+      "bottomRightX": 418,
+      "bottomRightY": 856,
+      "content": "व्योमपद्मदलेष्वचें ९१५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9474983401370509,
+        "minimumContentConfidenceScore": 0.9008677477545549,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 179,
+      "topLeftY": 858,
+      "bottomRightX": 418,
+      "bottomRightY": 880,
+      "content": "व्योमार्णमालिख्य सबिन्दुमाख्या १०७०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9780164081952397,
+        "minimumContentConfidenceScore": 0.9564462836093621,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 179,
+      "topLeftY": 881,
+      "bottomRightX": 419,
+      "bottomRightY": 904,
+      "content": "व्योमेन्दौरसनार्णकर्णिकमचां ३७४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.963986017333645,
+        "minimumContentConfidenceScore": 0.9284549634905102,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 179,
+      "topLeftY": 905,
+      "bottomRightX": 420,
+      "bottomRightY": 927,
+      "content": "व्योमेराग्निजलक्षोणी ४०८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870876811391455,
+        "minimumContentConfidenceScore": 0.9743286052311505,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 416,
+      "topLeftY": 106,
+      "bottomRightX": 436,
+      "bottomRightY": 125,
+      "content": "# श",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9652886966445189,
+        "minimumContentConfidenceScore": 0.9626730730490257,
+        "blockTypeConfidenceScore": 0.5813341453391145
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 139,
+      "bottomRightX": 657,
+      "bottomRightY": 163,
+      "content": "शर्कराघृतसंयुक्तं ४०१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9438763616899188,
+        "minimumContentConfidenceScore": 0.9318745908405052,
+        "blockTypeConfidenceScore": 0.9991511166117822
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 418,
+      "topLeftY": 164,
+      "bottomRightX": 657,
+      "bottomRightY": 185,
+      "content": "शक्तिपीठे यजेद्देवी ५३१,५३३,५४१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9840214770571998,
+        "minimumContentConfidenceScore": 0.9713304826005177,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 419,
+      "topLeftY": 187,
+      "bottomRightX": 658,
+      "bottomRightY": 209,
+      "content": "शक्तिरुद्धं निजं बीजं ६४२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936624922787808,
+        "minimumContentConfidenceScore": 0.976068898415574,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 212,
+      "bottomRightX": 658,
+      "bottomRightY": 232,
+      "content": "शक्तिं डमरुकाभीति ८५८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9372933704832009,
+        "minimumContentConfidenceScore": 0.8307822059337441,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 234,
+      "bottomRightX": 660,
+      "bottomRightY": 259,
+      "content": "शक्तौ नाम लिखेत् चतुर्भिरभितो १०७४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991260840369687,
+        "minimumContentConfidenceScore": 0.9829697598047913,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 421,
+      "topLeftY": 261,
+      "bottomRightX": 660,
+      "bottomRightY": 284,
+      "content": "शक्त्यङ्कुशं ध्रुवान्ते स्यात् ६५२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891447196817151,
+        "minimumContentConfidenceScore": 0.9715033885008849,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 285,
+      "bottomRightX": 660,
+      "bottomRightY": 306,
+      "content": "शक्त्यन्तः स्थितसाध्यकर्म भवने ४८७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9606763305136848,
+        "minimumContentConfidenceScore": 0.8564803325128572,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 422,
+      "topLeftY": 308,
+      "bottomRightX": 661,
+      "bottomRightY": 330,
+      "content": "शक्त्या रुद्धं निजं बीजं ६४४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934621767483642,
+        "minimumContentConfidenceScore": 0.9689411635432807,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 332,
+      "bottomRightX": 662,
+      "bottomRightY": 356,
+      "content": "शङ्करि स्यात् सर्वलोक ६०४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903922963356838,
+        "minimumContentConfidenceScore": 0.9672272265978409,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 358,
+      "bottomRightX": 663,
+      "bottomRightY": 380,
+      "content": "शङ्खचक्रगदाभोज ७०७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.931149840220818,
+        "minimumContentConfidenceScore": 0.865516344182554,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 424,
+      "topLeftY": 382,
+      "bottomRightX": 663,
+      "bottomRightY": 406,
+      "content": "शङ्खमस्त्राम्बुना प्रोक्ष्य २६५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9448809376284645,
+        "minimumContentConfidenceScore": 0.8596805965479216,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 425,
+      "topLeftY": 407,
+      "bottomRightX": 664,
+      "bottomRightY": 430,
+      "content": "शङ्ख सुचक्रं सुगदां सरोजं ८३५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9896753170556384,
+        "minimumContentConfidenceScore": 0.9583675954314111,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 431,
+      "bottomRightX": 665,
+      "bottomRightY": 453,
+      "content": "शङ्खावर्तक्रमाद् देवी ४६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9735006916094623,
+        "minimumContentConfidenceScore": 0.9230407536175361,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 454,
+      "bottomRightX": 665,
+      "bottomRightY": 479,
+      "content": "शङ्खे क्वाथाग्बुसम्पूर्णं २७९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9606330114207919,
+        "minimumContentConfidenceScore": 0.9065765435829801,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 480,
+      "bottomRightX": 666,
+      "bottomRightY": 501,
+      "content": "शतत्रयं वा यत्संख्या १००",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9696749623979255,
+        "minimumContentConfidenceScore": 0.8949701268864916,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 503,
+      "bottomRightX": 667,
+      "bottomRightY": 526,
+      "content": "शत्रुक्षयकरं त्र्यस्त्रं २१६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8818083211860746,
+        "minimumContentConfidenceScore": 0.6682206151988543,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 528,
+      "bottomRightX": 668,
+      "bottomRightY": 551,
+      "content": "शत्रुनामसमायुक्तं ९८२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975299684092445,
+        "minimumContentConfidenceScore": 0.9967477283728795,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 552,
+      "bottomRightX": 668,
+      "bottomRightY": 575,
+      "content": "शत्रुपक्षस्य रुधिरं ९२६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9886001372445282,
+        "minimumContentConfidenceScore": 0.9700915180309087,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 429,
+      "topLeftY": 576,
+      "bottomRightX": 669,
+      "bottomRightY": 598,
+      "content": "शत्रोः प्रतिकृतिं मन्त्री ५७२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908542772036244,
+        "minimumContentConfidenceScore": 0.9741713417692988,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 430,
+      "topLeftY": 600,
+      "bottomRightX": 670,
+      "bottomRightY": 624,
+      "content": "शब्दब्रह्मेति तं प्राहुः २०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9840326350090152,
+        "minimumContentConfidenceScore": 0.9667515021497028,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 625,
+      "bottomRightX": 670,
+      "bottomRightY": 647,
+      "content": "शब्दार्थभावि भुवनं सृजतीन्दुरूपा ६०३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9758935854639345,
+        "minimumContentConfidenceScore": 0.9167510374567344,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 648,
+      "bottomRightX": 671,
+      "bottomRightY": 672,
+      "content": "शब्दार्थसृष्टिर्मुनिभि १३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812266509962918,
+        "minimumContentConfidenceScore": 0.971603593846508,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 431,
+      "topLeftY": 673,
+      "bottomRightX": 672,
+      "bottomRightY": 694,
+      "content": "शमीकदम्बनिम्बाप्न १००१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9135472873893782,
+        "minimumContentConfidenceScore": 0.8434707112981794,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 432,
+      "topLeftY": 696,
+      "bottomRightX": 673,
+      "bottomRightY": 719,
+      "content": "शम्भुपत्नी श्रिया ४६५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9823237308359846,
+        "minimumContentConfidenceScore": 0.9519904716618361,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 720,
+      "bottomRightX": 673,
+      "bottomRightY": 743,
+      "content": "शम्भुस्त्वमद्रितनयाकलितार्द्धभागो ६०१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9326231292299907,
+        "minimumContentConfidenceScore": 0.8979064898289427,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 745,
+      "bottomRightX": 674,
+      "bottomRightY": 767,
+      "content": "शम्भोजंटाजूटनिवासिगङ्गा- ६५५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.965011627313786,
+        "minimumContentConfidenceScore": 0.9309597724744765,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 433,
+      "topLeftY": 768,
+      "bottomRightX": 674,
+      "bottomRightY": 790,
+      "content": "शम्भोः समालोक्य जटाकलापे ६६०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961572999683103,
+        "minimumContentConfidenceScore": 0.9873614209909433,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 434,
+      "topLeftY": 792,
+      "bottomRightX": 675,
+      "bottomRightY": 814,
+      "content": "शरच्चन्द्रनिभां देवी ९६३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9369191944221407,
+        "minimumContentConfidenceScore": 0.8404913278770526,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 435,
+      "topLeftY": 816,
+      "bottomRightX": 675,
+      "bottomRightY": 840,
+      "content": "शरच्छशाङ्कप्रभमववक्त्रं ७२४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9826487191161213,
+        "minimumContentConfidenceScore": 0.9654159120688985,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 842,
+      "bottomRightX": 676,
+      "bottomRightY": 865,
+      "content": "शरान् कार्मुकनिर्मुक्तान् ९६२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9885620562362695,
+        "minimumContentConfidenceScore": 0.970320394037684,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 866,
+      "bottomRightX": 677,
+      "bottomRightY": 888,
+      "content": "शशिनी चन्द्रिका कान्ति ७५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9953341512151568,
+        "minimumContentConfidenceScore": 0.9922113740230369,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 436,
+      "topLeftY": 890,
+      "bottomRightX": 678,
+      "bottomRightY": 912,
+      "content": "शस्तास्ते त्रिविधा मन्त्रा ८६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948644238360616,
+        "minimumContentConfidenceScore": 0.9856093878713138,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 914,
+      "bottomRightX": 678,
+      "bottomRightY": 936,
+      "content": "शान्तिवश्यस्तम्भनानि १०३३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9575959069832917,
+        "minimumContentConfidenceScore": 0.9154438771860309,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 228,
+      "topLeftY": 962,
+      "bottomRightX": 271,
+      "bottomRightY": 976,
+      "content": "७४ शा.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956988101431896,
+        "minimumContentConfidenceScore": 0.9949328617939428,
+        "blockTypeConfidenceScore": 0.9998295400519762
+      },
+      "type": "footer"
+    }
+  ]
+}

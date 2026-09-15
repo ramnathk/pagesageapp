@@ -1,0 +1,405 @@
+{
+  "index": 8,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1021,
+    "width": 727
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9255489666164041,
+    "minimumPageConfidenceScore": 0.1466562616004106
+  },
+  "blocks": [
+    {
+      "topLeftX": 282,
+      "topLeftY": 81,
+      "bottomRightX": 384,
+      "bottomRightY": 103,
+      "content": "पञ्चमः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9642046726028006,
+        "minimumContentConfidenceScore": 0.949658372534002,
+        "blockTypeConfidenceScore": 0.9947448823249535
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 552,
+      "topLeftY": 83,
+      "bottomRightX": 584,
+      "bottomRightY": 103,
+      "content": "३११",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5252537338162858,
+        "minimumContentConfidenceScore": 0.5252537338162858,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 111,
+      "bottomRightX": 501,
+      "bottomRightY": 147,
+      "content": "सामान्यं सर्वतन्त्राणामेतदनिम्[मु]खं मतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9211860556447806,
+        "minimumContentConfidenceScore": 0.7079619533473958,
+        "blockTypeConfidenceScore": 0.99728168897175
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 149,
+      "bottomRightX": 492,
+      "bottomRightY": 183,
+      "content": "ततः पीठं समभ्यर्च्य देवताया हुताशने ॥ ६८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9049245709127322,
+        "minimumContentConfidenceScore": 0.6929478241890182,
+        "blockTypeConfidenceScore": 0.9999659073064342
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 184,
+      "bottomRightX": 462,
+      "bottomRightY": 218,
+      "content": "अर्चयेदङ्किरूपां तां देवतामिष्टदायिनीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8838571949031517,
+        "minimumContentConfidenceScore": 0.564440916522729,
+        "blockTypeConfidenceScore": 0.9999871255623688
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 220,
+      "bottomRightX": 496,
+      "bottomRightY": 253,
+      "content": "तन्मुखे जुडुयान्मन्त्रौ पञ्चविंशतिसंख्यया ॥ ६९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9165878823343322,
+        "minimumContentConfidenceScore": 0.8311229764579126,
+        "blockTypeConfidenceScore": 0.9999811652878874
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 256,
+      "bottomRightX": 461,
+      "bottomRightY": 288,
+      "content": "आञ्चेन मूलमन्त्रेण वक्त्रीकीकरणान्विदम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.788693827562265,
+        "minimumContentConfidenceScore": 0.4596243200233825,
+        "blockTypeConfidenceScore": 0.9999837877990074
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 290,
+      "bottomRightX": 483,
+      "bottomRightY": 323,
+      "content": "वक्त्रिदेवतयोरैक्यमात्मना सह भावयन् ॥ ७०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9673311328551506,
+        "minimumContentConfidenceScore": 0.9132567840737716,
+        "blockTypeConfidenceScore": 0.9999541065280364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 325,
+      "bottomRightX": 449,
+      "bottomRightY": 359,
+      "content": "मूलमन्त्रेण जुडुयादाञ्चेनैकादशाहुतोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9538720962912871,
+        "minimumContentConfidenceScore": 0.8620477800606956,
+        "blockTypeConfidenceScore": 0.9999830725678546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 361,
+      "bottomRightX": 474,
+      "bottomRightY": 395,
+      "content": "नाङ्गीसम्भानमुदिष्टमेतदागमवेदिभिः ॥ ७१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9291996797362524,
+        "minimumContentConfidenceScore": 0.7879343155352103,
+        "blockTypeConfidenceScore": 0.9997331616314762
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 185,
+      "topLeftY": 395,
+      "bottomRightX": 445,
+      "bottomRightY": 420,
+      "content": "नाभौ तन्मूलमाधाय शृङ्गाये व्ययलोचनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8723008035863684,
+        "minimumContentConfidenceScore": 0.6374856422758393,
+        "blockTypeConfidenceScore": 0.994615262277172
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 185,
+      "topLeftY": 420,
+      "bottomRightX": 496,
+      "bottomRightY": 448,
+      "content": "वामस्तनान्तमानोय तयोर्मूलमतन्द्रितः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9235631855062391,
+        "minimumContentConfidenceScore": 0.7146643941042005,
+        "blockTypeConfidenceScore": 0.9997605658734923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 448,
+      "bottomRightX": 589,
+      "bottomRightY": 475,
+      "content": "विघ्नेश्वरस्तेति । महागणपतेद्वैषध्या विभक्तेन पूर्वपूर्वानुविदेनेति श्रेयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6900153826879417,
+        "minimumContentConfidenceScore": 0.46878067376241656,
+        "blockTypeConfidenceScore": 0.9935203199711922
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 475,
+      "bottomRightX": 510,
+      "bottomRightY": 503,
+      "content": "समस्तेनाहुतिचतुष्टयं दयादित्यपि । तदुक्तं गणेश्वरविमर्शिन्याम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8573752888056575,
+        "minimumContentConfidenceScore": 0.6344569056574085,
+        "blockTypeConfidenceScore": 0.9998456478015768
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 504,
+      "bottomRightX": 421,
+      "bottomRightY": 530,
+      "content": "महागणैशमन्त्रेण पूर्वपूर्वयुतेन च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.959599129477643,
+        "minimumContentConfidenceScore": 0.8899367028479072,
+        "blockTypeConfidenceScore": 0.9965485661963959
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 531,
+      "bottomRightX": 442,
+      "bottomRightY": 557,
+      "content": "तारादिवीजपट्केषु करणेष्वद्विवर्णकैः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8982479833261937,
+        "minimumContentConfidenceScore": 0.8425319853402956,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 558,
+      "bottomRightX": 494,
+      "bottomRightY": 585,
+      "content": "भिषेणु दयथा हुत्वा समस्तेन सुरेश्वरि । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8632975806393359,
+        "minimumContentConfidenceScore": 0.4825335005836874,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 586,
+      "bottomRightX": 440,
+      "bottomRightY": 613,
+      "content": "तथा चाचाथीः—ताराद्यैर्दशभिभेदैः पूर्वपूर्वसमन्वितैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9163469510049754,
+        "minimumContentConfidenceScore": 0.7557960044480623,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 614,
+      "bottomRightX": 448,
+      "bottomRightY": 641,
+      "content": "मनुना गाणपत्येन जुडुयाच्च दयाहुतोः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8980303176719783,
+        "minimumContentConfidenceScore": 0.8243002121838304,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 642,
+      "bottomRightX": 486,
+      "bottomRightY": 668,
+      "content": "जुडुयाच्च चतुर्वीरं समस्तेनैव तेन तु ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9597762736678394,
+        "minimumContentConfidenceScore": 0.6978114956358188,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 669,
+      "bottomRightX": 415,
+      "bottomRightY": 697,
+      "content": "अन्यत्रापि—महागणैशमन्त्रेण पूर्वपूर्वयुतेन च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9718554190655159,
+        "minimumContentConfidenceScore": 0.8890202475291651,
+        "blockTypeConfidenceScore": 0.9997492465599263
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 698,
+      "bottomRightX": 587,
+      "bottomRightY": 725,
+      "content": "भिषेन दयथा हुत्वा सामान्येन सुरेश्वरि ॥ इति ॥ ६६ ॥ ६७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9719544341680609,
+        "minimumContentConfidenceScore": 0.8271148066777707,
+        "blockTypeConfidenceScore": 0.9999868871505255
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 726,
+      "bottomRightX": 592,
+      "bottomRightY": 753,
+      "content": "देवताया इति । प्रकृतदेयमन्त्रदेवताया इत्यर्थः । देवतामिति सावरणाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9392037783859004,
+        "minimumContentConfidenceScore": 0.6040694299904649,
+        "blockTypeConfidenceScore": 0.9997325658897344
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 754,
+      "bottomRightX": 341,
+      "bottomRightY": 781,
+      "content": "वक्त्रीकीकरणमिति । तदुक्तं श्रेयागमे—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9202127112583469,
+        "minimumContentConfidenceScore": 0.6877207475519439,
+        "blockTypeConfidenceScore": 0.9999537489348336
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 782,
+      "bottomRightX": 440,
+      "bottomRightY": 808,
+      "content": "इतीष्टवक्त्रे वक्राणामन्तर्भावसु चैकता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8708521579757837,
+        "minimumContentConfidenceScore": 0.7639945863936792,
+        "blockTypeConfidenceScore": 0.999883426905735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 809,
+      "bottomRightX": 445,
+      "bottomRightY": 836,
+      "content": "अथवा कुण्डमानत्वं यदीष्टवदने स्मरेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.956099546173198,
+        "minimumContentConfidenceScore": 0.8399528392680672,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 837,
+      "bottomRightX": 592,
+      "bottomRightY": 864,
+      "content": "अन्तर्भाव्यानि वक्राणि तदेकीकरणं मतम् ॥ इति ॥ ६८ ॥ ६९ ॥ ७० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9411732608981271,
+        "minimumContentConfidenceScore": 0.7022902174234754,
+        "blockTypeConfidenceScore": 0.9999823573372132
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 865,
+      "bottomRightX": 592,
+      "bottomRightY": 891,
+      "content": "नाङ्गीसम्भानमिति । अग्निदेवताम्नां त्रयायां नाथेकीकरणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8803780475720316,
+        "minimumContentConfidenceScore": 0.6727469802515713,
+        "blockTypeConfidenceScore": 0.9997692640690649
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 892,
+      "bottomRightX": 592,
+      "bottomRightY": 920,
+      "content": "अङ्गसुख्यानामाहुतीनामिति प्रकृतदेयमन्त्रदेवताया इत्यर्थः । अत्राप्यङ्गैत्यादि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8881362751485089,
+        "minimumContentConfidenceScore": 0.6478274262043092,
+        "blockTypeConfidenceScore": 0.9997239874807804
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 920,
+      "bottomRightX": 592,
+      "bottomRightY": 947,
+      "content": "सम्भवाभिप्रायम् । सम्यगित्यनेन यत्राङ्गाहुतेराद्यत्वं नास्ति तत्र यथाहुति-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8680548849246275,
+        "minimumContentConfidenceScore": 0.6240650454642004,
+        "blockTypeConfidenceScore": 0.9999568480995752
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "index": 28,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1018,
+    "width": 721
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9199971108112809,
+    "minimumPageConfidenceScore": 0.15406416251094993
+  },
+  "blocks": [
+    {
+      "topLeftX": 284,
+      "topLeftY": 66,
+      "bottomRightX": 385,
+      "bottomRightY": 87,
+      "content": "पञ्चमः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9421614377954852,
+        "minimumContentConfidenceScore": 0.9185396098817661,
+        "blockTypeConfidenceScore": 0.9824517919772946
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 546,
+      "topLeftY": 69,
+      "bottomRightX": 578,
+      "bottomRightY": 90,
+      "content": "३५१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.746756970149883,
+        "minimumContentConfidenceScore": 0.746756970149883,
+        "blockTypeConfidenceScore": 0.9999995048233361
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 101,
+      "bottomRightX": 448,
+      "bottomRightY": 131,
+      "content": "अथाऽव होमद्भवाणां प्रमाणमभिधीयते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.769266056260596,
+        "minimumContentConfidenceScore": 0.5402293276475628,
+        "blockTypeConfidenceScore": 0.9946079509577882
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 133,
+      "bottomRightX": 521,
+      "bottomRightY": 172,
+      "content": "कर्षमाचं छूतं होमे श्रुतिमातं पयः स्मृतम् ॥ १४१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8690545424247499,
+        "minimumContentConfidenceScore": 0.6534381368094923,
+        "blockTypeConfidenceScore": 0.9998165705506343
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 173,
+      "bottomRightX": 486,
+      "bottomRightY": 203,
+      "content": "उक्तानि पञ्च गव्यानि तत्समानि मनौषिभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.88923180163998,
+        "minimumContentConfidenceScore": 0.6372565793525852,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 210,
+      "bottomRightX": 488,
+      "bottomRightY": 240,
+      "content": "तत्समं मधु दुग्धाद्रमचमाचमुदाहृतम् ॥ १४२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9283942577487381,
+        "minimumContentConfidenceScore": 0.6974521763487866,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 243,
+      "bottomRightX": 484,
+      "bottomRightY": 279,
+      "content": "दधि प्रष्टतिमातं खाज्जाजाः खुर्मुष्टिसन्निताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8028465204217987,
+        "minimumContentConfidenceScore": 0.6598715080707418,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 282,
+      "bottomRightX": 548,
+      "bottomRightY": 314,
+      "content": "पृथुकास्तत्प्रमाणाः स्युः शक्नवोऽपि तथोदिताः ॥ १४३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9086935133848599,
+        "minimumContentConfidenceScore": 0.7054553865521056,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 316,
+      "bottomRightX": 471,
+      "bottomRightY": 347,
+      "content": "गुहं पलाह्यमानं खाच्छर्कराऽपि तथा मता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8610489375235408,
+        "minimumContentConfidenceScore": 0.6602292554496674,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 349,
+      "bottomRightX": 510,
+      "bottomRightY": 381,
+      "content": "यासाहं चक्रमानं खादिचुः पब्जविधिर्मतः ॥ १४४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8697744672886413,
+        "minimumContentConfidenceScore": 0.5522224011649087,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 383,
+      "bottomRightX": 458,
+      "bottomRightY": 415,
+      "content": "एकैकं पचपुष्पाणि तथाऽपूपानि कल्पयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9321045521581551,
+        "minimumContentConfidenceScore": 0.8619608172700214,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 416,
+      "bottomRightX": 483,
+      "bottomRightY": 447,
+      "content": "कदलीफलनारङ्गफलान्येकैकशो विदुः ॥ १४५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776891821810155,
+        "minimumContentConfidenceScore": 0.9127658704642634,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 452,
+      "bottomRightX": 462,
+      "bottomRightY": 483,
+      "content": "मातुलङ्गं चतुःखग्रहं पनसं दशधा कृतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8424162215096861,
+        "minimumContentConfidenceScore": 0.5110486717210888,
+        "blockTypeConfidenceScore": 0.9999501729989247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 484,
+      "bottomRightX": 530,
+      "bottomRightY": 515,
+      "content": "अष्टधा नारिकेलानि खगिहतानि विदुबुधाः ॥ १४६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8715591191393322,
+        "minimumContentConfidenceScore": 0.7846651336069032,
+        "blockTypeConfidenceScore": 0.9999489810279807
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 516,
+      "bottomRightX": 580,
+      "bottomRightY": 628,
+      "content": "कर्षमात्रमिति । कर्षलचणं प्रागुक्तम् । तैलस्वाप्येतदेव प्रमाणमिति चैयम् ।\nश्रुतिमात्रमिति । कर्षदयं श्रुतिः । अचमात्रं कर्षमात्रम् । प्रष्टतिमात्रं पलहय-\nमात्रम् । सृष्टिसन्निताः पलसन्निताः । पृथुकाखिपिटकाः । पलाह्यमानं कर्ष-\nहयम् । यासाहं अगीतिरक्तिकामानम् । तदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9252849180080263,
+        "minimumContentConfidenceScore": 0.46618555266003364,
+        "blockTypeConfidenceScore": 0.9957145122923339
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 630,
+      "bottomRightX": 445,
+      "bottomRightY": 654,
+      "content": "गुह्याभिर्दगमिमोषः शाणी मापचतुष्टयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7904662347192523,
+        "minimumContentConfidenceScore": 0.591304391511139,
+        "blockTypeConfidenceScore": 0.9700012873234933
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 657,
+      "bottomRightX": 441,
+      "bottomRightY": 682,
+      "content": "ही शाणी घटकः कालो वदरं द्रव्यश्च यः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8412743092920753,
+        "minimumContentConfidenceScore": 0.43491690609868694,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 685,
+      "bottomRightX": 435,
+      "bottomRightY": 709,
+      "content": "ती ही पाणितलं कर्षः सुवर्णं कवलश्रुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8810061849134432,
+        "minimumContentConfidenceScore": 0.4604245455978538,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 712,
+      "bottomRightX": 443,
+      "bottomRightY": 739,
+      "content": "पिचुर्विज्ञालपदकं तिन्दुकोऽच्च तदहयम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7905253170603487,
+        "minimumContentConfidenceScore": 0.6280798342463433,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 741,
+      "bottomRightX": 439,
+      "bottomRightY": 765,
+      "content": "शुक्तिरष्टमिका ते हे पलं बिल्यं चतुर्थिका ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8310460328288638,
+        "minimumContentConfidenceScore": 0.3077642431645514,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 768,
+      "bottomRightX": 484,
+      "bottomRightY": 794,
+      "content": "सृष्टिराम्यं प्रकुच्चीथ हे पले प्रष्टतिस्तथा । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8765580567225673,
+        "minimumContentConfidenceScore": 0.5264269059029337,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 796,
+      "bottomRightX": 576,
+      "bottomRightY": 823,
+      "content": "मातुलङ्गं बीजपूरम् । उव्वैशकं कर्कटी । समिध इति । तत्र विशेषः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9131598624782381,
+        "minimumContentConfidenceScore": 0.5349292897433434,
+        "blockTypeConfidenceScore": 0.9999480274500657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 826,
+      "bottomRightX": 476,
+      "bottomRightY": 850,
+      "content": "विशीर्णा दिदला ऋखा वक्रा स्थूला क्षणा दिधा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7309523348719057,
+        "minimumContentConfidenceScore": 0.4031705878189092,
+        "blockTypeConfidenceScore": 0.9998252697135925
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 853,
+      "bottomRightX": 447,
+      "bottomRightY": 877,
+      "content": "क्रमिदष्टाच दीर्घाच निश्चयः परिवर्जिताः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8684440681007362,
+        "minimumContentConfidenceScore": 0.7350398934821702,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 881,
+      "bottomRightX": 481,
+      "bottomRightY": 906,
+      "content": "विशीर्णाऽऽयुःचयं कुच्याद् दिदला व्याधिसन्धवम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.854854015057907,
+        "minimumContentConfidenceScore": 0.6278043393659256,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 908,
+      "bottomRightX": 458,
+      "bottomRightY": 936,
+      "content": "ऋखायां शल्युमाप्नोति वक्रा विघ्नकरी तथा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9019157127119343,
+        "minimumContentConfidenceScore": 0.6696843928565908,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    }
+  ]
+}

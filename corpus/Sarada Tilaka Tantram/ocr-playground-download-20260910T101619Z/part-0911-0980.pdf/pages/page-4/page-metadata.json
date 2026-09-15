@@ -1,0 +1,366 @@
+{
+  "index": 3,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1020,
+    "width": 724
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9311106869443876,
+    "minimumPageConfidenceScore": 0.12135319292224522
+  },
+  "blocks": [
+    {
+      "topLeftX": 132,
+      "topLeftY": 82,
+      "bottomRightX": 167,
+      "bottomRightY": 102,
+      "content": "८१२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8403463049347164,
+        "minimumContentConfidenceScore": 0.8403463049347164,
+        "blockTypeConfidenceScore": 0.9989850897104643
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 327,
+      "topLeftY": 77,
+      "bottomRightX": 438,
+      "bottomRightY": 101,
+      "content": "भारदातिलकम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7040242377914279,
+        "minimumContentConfidenceScore": 0.7040242377914279,
+        "blockTypeConfidenceScore": 0.9082432394650274
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 115,
+      "bottomRightX": 517,
+      "bottomRightY": 148,
+      "content": "शत्रुनामसमायुक्तं श्मशाने निखनेदिमाम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8233674107770605,
+        "minimumContentConfidenceScore": 0.7260705852934812,
+        "blockTypeConfidenceScore": 0.9962070159635797
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 148,
+      "bottomRightX": 568,
+      "bottomRightY": 179,
+      "content": "प्रणश्येत् स रिपुः शौघ्रं सकुटुम्बः सवान्धवः ॥ ७१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9011683486601091,
+        "minimumContentConfidenceScore": 0.7019897286576702,
+        "blockTypeConfidenceScore": 0.9999278835778529
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 179,
+      "bottomRightX": 533,
+      "bottomRightY": 209,
+      "content": "कपालशकलान्म चौ कृत्यास्त्राचरसंख्यकान्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6741393078035415,
+        "minimumContentConfidenceScore": 0.36807578694912746,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 209,
+      "bottomRightX": 565,
+      "bottomRightY": 243,
+      "content": "स्पृष्टा तान् प्रजपेद्वस्त्रं प्राणस्थापनपूर्वकम् ॥ ७२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9065006528551661,
+        "minimumContentConfidenceScore": 0.719076258293362,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 243,
+      "bottomRightX": 501,
+      "bottomRightY": 275,
+      "content": "कृष्णाङ्गारचतुर्दश्यां श्मशाने विधवृच्छजे।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7595259515056703,
+        "minimumContentConfidenceScore": 0.4203155732221451,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 275,
+      "bottomRightX": 570,
+      "bottomRightY": 306,
+      "content": "जुडुयादजरकाकान् कृत्यास्त्रज्वालया ततः ॥ ७३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8993939548026768,
+        "minimumContentConfidenceScore": 0.5124081465782856,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 306,
+      "bottomRightX": 488,
+      "bottomRightY": 337,
+      "content": "रिपुर्यमपुरं गच्छेन्महाज्वरविमोहितः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8556406550442661,
+        "minimumContentConfidenceScore": 0.8291659474744036,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 337,
+      "bottomRightX": 533,
+      "bottomRightY": 368,
+      "content": "अजरक्तेन संपूर्णं कलशं निच्छिपेदहिम् ॥ ७४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8936189018169731,
+        "minimumContentConfidenceScore": 0.7005634278590157,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 368,
+      "bottomRightX": 491,
+      "bottomRightY": 398,
+      "content": "कपालेन पिधायैनं छादयेद्वक्तवाससा।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8366932374511382,
+        "minimumContentConfidenceScore": 0.7027023429343593,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 398,
+      "bottomRightX": 545,
+      "bottomRightY": 431,
+      "content": "पूजयेद्वक्तपुष्पाद्यैः स्पृष्टा तमयुतं जपेत् ॥ ७५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812554318503337,
+        "minimumContentConfidenceScore": 0.9125043918423548,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 431,
+      "bottomRightX": 501,
+      "bottomRightY": 460,
+      "content": "भौमवारे निशामध्ये कारस्करसमेधिते।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9576282752245519,
+        "minimumContentConfidenceScore": 0.9264670272412652,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 460,
+      "bottomRightX": 557,
+      "bottomRightY": 496,
+      "content": "श्मशानवङ्गौ जुडुयाद् गच्छेद्यमपुरं रिपुः ॥ ७६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9472735307073874,
+        "minimumContentConfidenceScore": 0.7080361927733176,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 496,
+      "bottomRightX": 499,
+      "bottomRightY": 525,
+      "content": "साव्यनचतवृच्छेण क्त्वा कुम्भं प्रपूरयेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7715052476581445,
+        "minimumContentConfidenceScore": 0.6702247698452088,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 525,
+      "bottomRightX": 581,
+      "bottomRightY": 556,
+      "content": "माहिषैः पञ्चगव्यैस्तं विडालं तत्र निच्छिपेत् ॥ ७७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8956709952237535,
+        "minimumContentConfidenceScore": 0.6734307791838862,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 556,
+      "bottomRightX": 499,
+      "bottomRightY": 591,
+      "content": "जपपूजादिकं सर्वे यथापूर्वं समाचरेत्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8991385198758426,
+        "minimumContentConfidenceScore": 0.64962865867236,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 591,
+      "bottomRightX": 543,
+      "bottomRightY": 622,
+      "content": "कारस्करभवे वङ्गौ कृत्यास्त्रेण समेधिते ॥ ७८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919108945315513,
+        "minimumContentConfidenceScore": 0.9677106176415542,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 627,
+      "bottomRightX": 638,
+      "bottomRightY": 655,
+      "content": "तस्य पञ्चकुठ इति नामान्तरम्। तस्य पञ्च विन्दवः श्वेता भवन्ति। एकविन्दुः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9298180589843256,
+        "minimumContentConfidenceScore": 0.7684930965922363,
+        "blockTypeConfidenceScore": 0.997411294148119
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 655,
+      "bottomRightX": 445,
+      "bottomRightY": 683,
+      "content": "भिन्नवर्णः। तदुक्तं नीतिनिर्णीतादोपनिषदोः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9118594907985379,
+        "minimumContentConfidenceScore": 0.8662892987612983,
+        "blockTypeConfidenceScore": 0.9999115545331495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 239,
+      "topLeftY": 684,
+      "bottomRightX": 501,
+      "bottomRightY": 712,
+      "content": "पञ्चकुठस्य कीटस्य पञ्च स्वुः श्वेतविन्दवः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8580749451469265,
+        "minimumContentConfidenceScore": 0.5935972843004833,
+        "blockTypeConfidenceScore": 0.9994659892657236
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 239,
+      "topLeftY": 712,
+      "bottomRightX": 496,
+      "bottomRightY": 740,
+      "content": "भिन्नवर्णस्तथा चैकः सुस्निग्धचैव वर्णतः।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8975777031418108,
+        "minimumContentConfidenceScore": 0.6789538156703203,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 239,
+      "topLeftY": 740,
+      "bottomRightX": 575,
+      "bottomRightY": 770,
+      "content": "भवेत् स जलदारश्वे षड्विन्दुरिति कीर्त्तितः ॥ इति।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.938696928626159,
+        "minimumContentConfidenceScore": 0.7646317572979391,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 772,
+      "bottomRightX": 641,
+      "bottomRightY": 856,
+      "content": "पुत्तलामिति। तज्जन्मर्च्छवोद्धवायाम्। श्वेतोर्नामसंयुक्तम् अल्लमल्लमन्त्रं\nप्रजपेदित्यन्वयः। तत्र योगः पल्लवरीत्वा। क्वचित् समायुक्तामिति पाठः।\nतदा पुत्तलीविषेणम् ॥ ७०॥७१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.80123797867313,
+        "minimumContentConfidenceScore": 0.34970046577036357,
+        "blockTypeConfidenceScore": 0.9996278479507126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 859,
+      "bottomRightX": 638,
+      "bottomRightY": 913,
+      "content": "कपालशकलान् अजरकाकान् श्मशाने जुडुयादिति सम्बन्धः। संस्पृश्येति।\nतानेव। विषवृच्छज इति। विषकाष्ठेधिते अण्णाविति शेषः ॥ ७२॥७३॥७४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8761781146461564,
+        "minimumContentConfidenceScore": 0.4761408893262103,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 915,
+      "bottomRightX": 636,
+      "bottomRightY": 945,
+      "content": "अहिमिति। जीवन्तं कण्ठम्। एनं घटम्। तं घटं शत्रुरूपम् ॥७४॥७५॥७६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9095351782432302,
+        "minimumContentConfidenceScore": 0.5439432246911714,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 945,
+      "bottomRightX": 638,
+      "bottomRightY": 975,
+      "content": "विडालं कण्ठम्। जपपूजादिकमिति आदिशब्देन कपालेन पिधानं रक्त-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9246396911886074,
+        "minimumContentConfidenceScore": 0.7346126845305759,
+        "blockTypeConfidenceScore": 0.9999188250646881
+      },
+      "type": "text"
+    }
+  ]
+}

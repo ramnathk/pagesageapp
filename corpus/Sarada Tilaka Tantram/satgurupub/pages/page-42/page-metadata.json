@@ -1,0 +1,81 @@
+{
+  "index": 41,
+  "dimensions": {
+    "dpi": 114,
+    "height": 1018,
+    "width": 703
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9635149941402793,
+    "minimumPageConfidenceScore": 0.309697299985525,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 287,
+      "topLeftY": 117,
+      "bottomRightX": 458,
+      "bottomRightY": 141,
+      "content": "# ŚĀRADĀTILAKAM",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8756665675551207,
+        "minimumContentConfidenceScore": 0.7772983143992068,
+        "blockTypeConfidenceScore": 0.9575166442693248
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 148,
+      "bottomRightX": 445,
+      "bottomRightY": 168,
+      "content": "# III rd PATALA",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9470885488513248,
+        "minimumContentConfidenceScore": 0.8711393892055409,
+        "blockTypeConfidenceScore": 0.980621388674386
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 186,
+      "bottomRightX": 644,
+      "bottomRightY": 440,
+      "content": "1. Here after I speak of the rites which shall be performed before initiation by which an Upāsaka is able to achieve the goal of initiation. These are Vāstuyāga etc.\n2. Vāstuyāga is a worship of the Fifty three Devatās who keep the Rākṣasa (Demons) named as Vāstu down. Therefore their worship shall be first of all rites.\n3. Balimandala of these Devatās will be explained. A line shall be drawn (West-East) having the known measurement well-established in Tantric works. (i.e. C D line in the Diagram No. 1)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971566793856059,
+        "minimumContentConfidenceScore": 0.8882998990967395,
+        "blockTypeConfidenceScore": 0.974032783561858
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 457,
+      "bottomRightX": 641,
+      "bottomRightY": 887,
+      "content": "![img-5.jpeg](img-5.jpeg)",
+      "imageId": "img-5.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9315390652018426
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 904,
+      "bottomRightX": 636,
+      "bottomRightY": 948,
+      "content": "4. Basing the C D line A B points shall be found and AB line will be South-North.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9961944401888805,
+        "minimumContentConfidenceScore": 0.9692913087164081,
+        "blockTypeConfidenceScore": 0.9737498935260797
+      },
+      "type": "list"
+    }
+  ]
+}

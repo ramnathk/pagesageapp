@@ -1,0 +1,67 @@
+{
+  "index": 303,
+  "dimensions": {
+    "dpi": 116,
+    "height": 1023,
+    "width": 705
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9654483195375723,
+    "minimumPageConfidenceScore": 0.2711740686089084,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 97,
+      "topLeftY": 65,
+      "bottomRightX": 128,
+      "bottomRightY": 83,
+      "content": "284",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999681721318864,
+        "minimumContentConfidenceScore": 0.9999681721318864,
+        "blockTypeConfidenceScore": 0.999995873551576
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 519,
+      "topLeftY": 53,
+      "bottomRightX": 640,
+      "bottomRightY": 75,
+      "content": "Śāradātilakam",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9719416627101557,
+        "minimumContentConfidenceScore": 0.9719416627101557,
+        "blockTypeConfidenceScore": 0.9993643927114104
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 98,
+      "bottomRightX": 640,
+      "bottomRightY": 502,
+      "content": "85. His son was Shreekṛṣṇa Deśika by whose worship one can become highly rich.\n86. La'smana Deśika was his son man of letters. Who has seen the ends of all Śāstras, Vedas and Āgamas.\n87. He has written Shāradātilaka classifying in to twenty five Paṭalas (the number of Tatwas according to Sāṅkhyas). He has taken the gist of all Āgamic works to satisfy the Āgamic scholars.\n88. Let the consort of Lord Śaṅkara who has taken the half of the body of Śaṅkara to reside being the origin of the while world herself, and who can avoid the distresses of worldly matters, of her devotees, whose breasts are in the form of word (sound) and meanings (things) and who can solve the problems come out of world, become the prosperer for all\n89 Sarvamaṅgala Śakti is always pacified and happy with us due to my gift—garland made of Śāradātilaka-flower.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909422177394193,
+        "minimumContentConfidenceScore": 0.6558045063836732,
+        "blockTypeConfidenceScore": 0.9984946297219339
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 306,
+      "topLeftY": 594,
+      "bottomRightX": 412,
+      "bottomRightY": 613,
+      "content": "—The End—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998282264190252,
+        "minimumContentConfidenceScore": 0.9996704238545495,
+        "blockTypeConfidenceScore": 0.9810776152741026
+      },
+      "type": "text"
+    }
+  ]
+}

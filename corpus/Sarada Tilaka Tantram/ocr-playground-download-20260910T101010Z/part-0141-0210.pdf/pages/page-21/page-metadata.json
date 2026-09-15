@@ -1,0 +1,80 @@
+{
+  "index": 20,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1020,
+    "width": 733
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.8890925913871939,
+    "minimumPageConfidenceScore": 0.1524517421510446
+  },
+  "blocks": [
+    {
+      "topLeftX": 255,
+      "topLeftY": 56,
+      "bottomRightX": 352,
+      "bottomRightY": 78,
+      "content": "प्रथमः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9192639174021403,
+        "minimumContentConfidenceScore": 0.7808512712966281,
+        "blockTypeConfidenceScore": 0.9514784042151108
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 545,
+      "topLeftY": 59,
+      "bottomRightX": 571,
+      "bottomRightY": 81,
+      "content": "६३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6764970891077395,
+        "minimumContentConfidenceScore": 0.6764970891077395,
+        "blockTypeConfidenceScore": 0.9999738667377006
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 91,
+      "bottomRightX": 492,
+      "bottomRightY": 234,
+      "content": "माला च हंसिनी विश्वतोमुखी नन्दिनी तथा ।\nरमणी च तथा कान्तिः कलकण्डी हकोदरी ॥\nमेघश्यामा मदोन्मत्ता एताः पञ्चायदीरिताः ।\nशक्तयः कुहुमनिभाः सन्धीभरणभूषिताः ।\nनीलोत्पलकरा ध्येया सैलोक्याकर्यणचमाः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8753042666209119,
+        "minimumContentConfidenceScore": 0.5574496971626471,
+        "blockTypeConfidenceScore": 0.9702487865122943
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 235,
+      "bottomRightX": 285,
+      "bottomRightY": 260,
+      "content": "पञ्चायदुगणेया स्वच्छतायथ यथा—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8112585892789385,
+        "minimumContentConfidenceScore": 0.676987971560023,
+        "blockTypeConfidenceScore": 0.6659971739745187
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 263,
+      "bottomRightX": 468,
+      "bottomRightY": 945,
+      "content": "विघ्नेयो विघ्नराजश्च विनायकशिवोत्तमी ।\nविघ्नकृदु विघ्नहन्ती च गणैकहिसुदन्तकाः ॥\nगजवल्लनिरञ्जनी कपर्दी दीर्घजिञ्चकः ।\nशङ्कुकर्णश्च हृषभध्वजश्च गणनायकः ॥\nगजेंद्रः सूर्यकर्णश्च स्यात् त्रिलोचनसञ्चकः ।\nलम्बोदरमहानन्दी चतुर्मूर्तिः सदाशिवः ॥\nभामोददुर्मुखी चैव सुमुखश्च प्रमोदकः ।\nएकरदो द्विजिञ्चश्च शूरवीरसपणमुखाः ॥\nवरदो वामदेवश्च वक्रतुण्डो हिरणुकः ।\nसेनानीर्थामणीमन्तो विमन्तो मत्तवाहनः ॥\nजटी मुण्डी तथा खड्गी वरेण्डी हृषकेतनः ।\nभक्षप्रियो गणेशश्च मेघनादकसञ्चकः ॥\nव्यापी गणेशः प्रोक्ताः पञ्चायद् गणपा हमे ।\nतद्गारुणसङ्गाशा गजवल्लास्त्रिलोचनाः ॥\nपाशाङ्कुशवराभीतिहस्ताः शक्तिसमन्विताः ।\nश्रीक्रीश्च पुष्टिशान्ती च स्वस्तिचैव सरस्वती ॥\nस्वाहामेधाकान्तिकामिन्यो मोहिन्यपि वै नटी ।\nपाञ्चैती ज्वालिनी नन्दा सुपाशा कामरूपिणी ॥\nउमा तेजोवती सत्या विघ्नेया विघ्नरूपिणी ।\nकामदा मदजिञ्चा च भूति: स्वाङ्गीतिका सिता ॥\nरमा च महिषी प्रोक्ता भञ्जिनी च विकर्णपा ।\nभृकुटिः स्वात्तथा लज्जा दीर्घघोषा धनुर्धरा ॥\nयामिनी रात्रिसंज्ञा च कामान्धा च शशिप्रभा ।\nलीलाची चञ्चला दीप्तिः सुभगा दुर्मगा शिवा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9106129615967967,
+        "minimumContentConfidenceScore": 0.4489900705714865,
+        "blockTypeConfidenceScore": 0.9922832738973886
+      },
+      "type": "text"
+    }
+  ]
+}

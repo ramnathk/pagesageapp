@@ -1,0 +1,262 @@
+{
+  "index": 37,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1020,
+    "width": 736
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9338699098411398,
+    "minimumPageConfidenceScore": 0.11469233639960323
+  },
+  "blocks": [
+    {
+      "topLeftX": 190,
+      "topLeftY": 77,
+      "bottomRightX": 222,
+      "bottomRightY": 97,
+      "content": "५००",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7973252247603787,
+        "minimumContentConfidenceScore": 0.7973252247603787,
+        "blockTypeConfidenceScore": 0.9968596445640012
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 385,
+      "topLeftY": 72,
+      "bottomRightX": 494,
+      "bottomRightY": 97,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7161967618971365,
+        "minimumContentConfidenceScore": 0.6778060182731196,
+        "blockTypeConfidenceScore": 0.9302014136350151
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 246,
+      "topLeftY": 110,
+      "bottomRightX": 578,
+      "bottomRightY": 146,
+      "content": "ज्वलज्वलपदस्यान्ते शूलिनीति पदं वदेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9332427947034141,
+        "minimumContentConfidenceScore": 0.8295066186396105,
+        "blockTypeConfidenceScore": 0.9994045467404747
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 147,
+      "bottomRightX": 589,
+      "bottomRightY": 179,
+      "content": "दुष्टग्रहं हुमस्वान्ते वङ्गिजायावधिमेनुः ॥ ४१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.865483695607215,
+        "minimumContentConfidenceScore": 0.7318449945531077,
+        "blockTypeConfidenceScore": 0.9999375382330494
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 183,
+      "bottomRightX": 569,
+      "bottomRightY": 215,
+      "content": "भूतेन्द्रियाचरैः प्रोक्तो ग्रहचुद्रादिनाशकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9594221654661638,
+        "minimumContentConfidenceScore": 0.9260649573775318,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 215,
+      "bottomRightX": 643,
+      "bottomRightY": 246,
+      "content": "कृषिदीर्घतमाः प्रोक्तः ककुप् छन्द उदाहृतम् ॥ ४२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9166358530019324,
+        "minimumContentConfidenceScore": 0.7726414817770041,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 251,
+      "bottomRightX": 564,
+      "bottomRightY": 281,
+      "content": "शूलिनी देवता प्रोक्ता समस्तसुरवन्दिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909698233238678,
+        "minimumContentConfidenceScore": 0.960778483062043,
+        "blockTypeConfidenceScore": 0.9999774699527387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 281,
+      "bottomRightX": 622,
+      "bottomRightY": 313,
+      "content": "दुर्गे हृदरे शीर्षे विन्ध्यवासिनि तच्छिखा ॥ ४३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.794818101681766,
+        "minimumContentConfidenceScore": 0.33115079326046465,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 317,
+      "bottomRightX": 583,
+      "bottomRightY": 350,
+      "content": "असुरान्ते मर्दिनि खाद् युड्डपूर्वप्रिये पुनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8190784347758004,
+        "minimumContentConfidenceScore": 0.4113641712205266,
+        "blockTypeConfidenceScore": 0.9999927282861518
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 350,
+      "bottomRightX": 561,
+      "bottomRightY": 381,
+      "content": "लासयडितयं वश्मै देवसिद्धमुपूजिते ॥ ४४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8028095196179411,
+        "minimumContentConfidenceScore": 0.49271798141418116,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 388,
+      "bottomRightX": 589,
+      "bottomRightY": 419,
+      "content": "नन्दिनि खाद्रचयुगं महायोगेश्वरि क्रमात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9402937675918359,
+        "minimumContentConfidenceScore": 0.7949836779277653,
+        "blockTypeConfidenceScore": 0.9999670993193821
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 421,
+      "bottomRightX": 630,
+      "bottomRightY": 452,
+      "content": "शूलिन्यादा हुंफडन्ताः पञ्चाङ्गमनवः स्मृताः ॥ ४५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8995319056597127,
+        "minimumContentConfidenceScore": 0.6597123219441208,
+        "blockTypeConfidenceScore": 0.9999442131656885
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 455,
+      "bottomRightX": 695,
+      "bottomRightY": 709,
+      "content": "शूलिनीदुर्गामन्त्रमाह ज्वलेति । अत्र भूतानि पञ्च । इन्द्रियाणि ज्ञान-\nकर्मेन्द्रियाणि दश । तेषां सङ्गलने पञ्चदशसंख्या भवन्ति । न तु \"अङ्गानां वामतो\nगतिः\" इति क्रमेण मन्त्राचरगणना विधेया । तथा सति पञ्चोत्तरशताचरसंख्या\nभवति । भूतेन्द्रियाचरैः पञ्चदशाचरैः । हुं बीजं खाद्वा शक्तिः । ग्रहैत्यादि\nबिनियोगोक्तिः । ग्रहाणामष्टादशानाम् । चुद्राणां स्तम्भविदेशोत्सादोच्चाटनभ्रम-\nमारणव्याधीनाम् । आदिशब्दात् भूतप्रितडाकिन्यादीनाम् । नाशक इत्यनेन\nबिनियोगं वदता प्रणवशक्तिदृसिंहदुर्गाबीजपुटितत्वं वषडन्तत्वमपि सूचितम् ।\nदुर्गे हृदिति ब्रह्मन्वः । एवं शीर्षेऽपि । तच्छिखेति । तस्य मन्त्रस्य शिखामन्त्र इत्यर्थः ।\nयुड्डपूर्वप्रिये युड्डप्रिये । देवैत्यादि महायोगेश्वरि पश्यन्तम् । अस्तमिति शेषः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9223272060539125,
+        "minimumContentConfidenceScore": 0.2729899565876668,
+        "blockTypeConfidenceScore": 0.9997038526352292
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 239,
+      "topLeftY": 711,
+      "bottomRightX": 659,
+      "bottomRightY": 737,
+      "content": "\"वश्मैसुरान्ते मर्दिनि युड्डपूर्वप्रिये पुनः । लासयडितयं चास्त्रम्\" ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9360629638724851,
+        "minimumContentConfidenceScore": 0.5750132105687713,
+        "blockTypeConfidenceScore": 0.9998075140497616
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 739,
+      "bottomRightX": 695,
+      "bottomRightY": 849,
+      "content": "इति वा पाठः । पञ्चाङ्गमनवः क्रमात् प्रत्येकं शूलिन्यादा हुंफडन्ताः स्मृता इति\nसम्बन्धः । प्रयोगस्तु शूलिनि दुर्गे हुंफट् हृदयाय नम इत्यादि । साम्प्रदायिकास्तु\nपूर्वपूर्वोत्तुविह्वलमङ्गानां वदन्ति । तेन शूलिनि दुर्गे वरदे हुं फट् शिरसे खाद्वा\nइत्यादि प्रयोगः । अन्ये तु कामनाविशेषेऽन्यथाङ्गान्याहुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9461973893819724,
+        "minimumContentConfidenceScore": 0.45586064608970117,
+        "blockTypeConfidenceScore": 0.9999697217572346
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 294,
+      "topLeftY": 853,
+      "bottomRightX": 553,
+      "bottomRightY": 879,
+      "content": "दुर्गे हृदयमाख्यातं वरदे तच्छिरः शिखा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9459181488607107,
+        "minimumContentConfidenceScore": 0.7477266321193343,
+        "blockTypeConfidenceScore": 0.9992589485806092
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 294,
+      "topLeftY": 880,
+      "bottomRightX": 574,
+      "bottomRightY": 908,
+      "content": "विन्ध्यवासिनि वश्मै खादसुरान्ते तु मर्दिनि ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9830453270390246,
+        "minimumContentConfidenceScore": 0.9336532374050409,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 294,
+      "topLeftY": 910,
+      "bottomRightX": 538,
+      "bottomRightY": 937,
+      "content": "युड्डप्रिये युतं चास्त्रं चासयडितयं भवेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9690600058392845,
+        "minimumContentConfidenceScore": 0.9225481371218338,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 294,
+      "topLeftY": 939,
+      "bottomRightX": 564,
+      "bottomRightY": 966,
+      "content": "एषामादौ शूलिनीति पदं तारादिकं वदेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9897305576559492,
+        "minimumContentConfidenceScore": 0.9457111948715139,
+        "blockTypeConfidenceScore": 0.9999728210205924
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "index": 7,
+  "dimensions": {
+    "dpi": 113,
+    "height": 1018,
+    "width": 697
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9578468440811314,
+    "minimumPageConfidenceScore": 0.12290535931018011,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 75,
+      "topLeftY": 113,
+      "bottomRightX": 188,
+      "bottomRightY": 133,
+      "content": "Published by :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9765901585721369,
+        "minimumContentConfidenceScore": 0.9305170050761555,
+        "blockTypeConfidenceScore": 0.9395701268795719
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 142,
+      "bottomRightX": 357,
+      "bottomRightY": 165,
+      "content": "SRI SATGURU PUBLICATIONS",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997555506679107,
+        "minimumContentConfidenceScore": 0.9927751013946192,
+        "blockTypeConfidenceScore": 0.8804099868145139
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 167,
+      "bottomRightX": 190,
+      "bottomRightY": 185,
+      "content": "A Division of",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999860924987836,
+        "minimumContentConfidenceScore": 0.9999755626925522,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 187,
+      "bottomRightX": 312,
+      "bottomRightY": 208,
+      "content": "INDIAN BOOKS CENTRE,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999312269652991,
+        "minimumContentConfidenceScore": 0.9998325219014761,
+        "blockTypeConfidenceScore": 0.999991059383269
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 212,
+      "bottomRightX": 233,
+      "bottomRightY": 232,
+      "content": "40/5, Shakti Nagar,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99997419254109,
+        "minimumContentConfidenceScore": 0.9999605944144974,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 234,
+      "bottomRightX": 194,
+      "bottomRightY": 254,
+      "content": "Delhi—110007",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918580521085838,
+        "minimumContentConfidenceScore": 0.9918580521085838,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 259,
+      "bottomRightX": 141,
+      "bottomRightY": 277,
+      "content": "INDIA.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999968012327639,
+        "minimumContentConfidenceScore": 0.9999968012327639,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 375,
+      "bottomRightX": 615,
+      "bottomRightY": 465,
+      "content": "All Rights Reserved. No Part of this work covered by the Copyrights here on may be reproduced or copied in any form or by any means—Graphics, Electronics, or Mechanical including photocopying, microfiche reading without written permission from the publishers.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956629878871391,
+        "minimumContentConfidenceScore": 0.8624281616322254,
+        "blockTypeConfidenceScore": 0.9998486271126596
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 479,
+      "bottomRightX": 615,
+      "bottomRightY": 522,
+      "content": "The publisher are grateful to Shri R.S. Sastri, for his guidance in translation of this work.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998448191207252,
+        "minimumContentConfidenceScore": 0.9990621097123631,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 617,
+      "bottomRightX": 296,
+      "bottomRightY": 637,
+      "content": "First Edition—Delhi—1988",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957681934994342,
+        "minimumContentConfidenceScore": 0.9915409169311521,
+        "blockTypeConfidenceScore": 0.9998237205412498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 333,
+      "topLeftY": 542,
+      "bottomRightX": 555,
+      "bottomRightY": 746,
+      "content": "![img-3.jpeg](img-3.jpeg)",
+      "imageId": "img-3.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9785930218549883
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 738,
+      "bottomRightX": 276,
+      "bottomRightY": 758,
+      "content": "I.S.B.N.—81-7030-175-4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908753351857736,
+        "minimumContentConfidenceScore": 0.9908753351857736,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 855,
+      "bottomRightX": 171,
+      "bottomRightY": 874,
+      "content": "Printed at :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982402176624467,
+        "minimumContentConfidenceScore": 0.9947478322197687,
+        "blockTypeConfidenceScore": 0.9947394573177692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 883,
+      "bottomRightX": 278,
+      "bottomRightY": 906,
+      "content": "Arun Composing Agency",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970496341119285,
+        "minimumContentConfidenceScore": 0.9912856149574765,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 907,
+      "bottomRightX": 269,
+      "bottomRightY": 928,
+      "content": "D-102, New Seelampur,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996982064508858,
+        "minimumContentConfidenceScore": 0.9991022288244494,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 929,
+      "bottomRightX": 179,
+      "bottomRightY": 949,
+      "content": "elhi-110053,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969296168740329,
+        "minimumContentConfidenceScore": 0.9969296168740329,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    }
+  ]
+}

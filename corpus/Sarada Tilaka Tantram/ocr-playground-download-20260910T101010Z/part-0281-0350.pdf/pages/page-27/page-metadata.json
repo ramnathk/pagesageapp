@@ -1,0 +1,431 @@
+{
+  "index": 26,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1023,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9184783220482281,
+    "minimumPageConfidenceScore": 0.1538912530300473
+  },
+  "blocks": [
+    {
+      "topLeftX": 295,
+      "topLeftY": 71,
+      "bottomRightX": 397,
+      "bottomRightY": 95,
+      "content": "हतौयः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7470399916438278,
+        "minimumContentConfidenceScore": 0.3874291754430338,
+        "blockTypeConfidenceScore": 0.9736114013401415
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 563,
+      "topLeftY": 79,
+      "bottomRightX": 598,
+      "bottomRightY": 97,
+      "content": "२०८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9845214740572462,
+        "minimumContentConfidenceScore": 0.9845214740572462,
+        "blockTypeConfidenceScore": 0.9999983494141376
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 106,
+      "bottomRightX": 494,
+      "bottomRightY": 141,
+      "content": "कुण्डे द्विहस्ते ता ज्ञेया रसवेदगुणाङ्गुलाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7766055022616163,
+        "minimumContentConfidenceScore": 0.4318667870154017,
+        "blockTypeConfidenceScore": 0.4996937548002851
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 141,
+      "bottomRightX": 499,
+      "bottomRightY": 178,
+      "content": "चतुर्द्द्वैश्च कुण्डेषु वसुतर्कयुगाङ्गुलाः ॥ ७१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7987136512474174,
+        "minimumContentConfidenceScore": 0.41018956882142954,
+        "blockTypeConfidenceScore": 0.9985374177961318
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 190,
+      "bottomRightX": 596,
+      "bottomRightY": 216,
+      "content": "तेन रत्निमात्रे समयवः कण्ठः अरत्निमात्रे साद्वैसस्यवः । तदुक्तं मन्त्रसुक्तावल्लाम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7319610021783629,
+        "minimumContentConfidenceScore": 0.4752017398909993,
+        "blockTypeConfidenceScore": 0.9989409945180464
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 217,
+      "bottomRightX": 551,
+      "bottomRightY": 244,
+      "content": "कण्ठोऽष्टयवैर्द्वैस्तमानेषु कुण्डेषु अरत्निमित्रेषु च साद्वैससम्भिर्यवैः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8839793617650905,
+        "minimumContentConfidenceScore": 0.7330342472177235,
+        "blockTypeConfidenceScore": 0.9999393261531683
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 245,
+      "bottomRightX": 360,
+      "bottomRightY": 270,
+      "content": "रत्निमित्रेषु च समभिर्यवैः । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.971117812929453,
+        "minimumContentConfidenceScore": 0.8399358049144087,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 273,
+      "bottomRightX": 430,
+      "bottomRightY": 298,
+      "content": "कामिके त्वन्यथोक्तम्—चैत्राकीशेन तस्यैष्ठः । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8755916365991446,
+        "minimumContentConfidenceScore": 0.535442541629253,
+        "blockTypeConfidenceScore": 0.9982832390729283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 302,
+      "bottomRightX": 532,
+      "bottomRightY": 328,
+      "content": "सोमशशुरपि—बहिरिकाङ्गुलः कण्ठो हाङ्गुलः क्वचिदागमे । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9019486888964204,
+        "minimumContentConfidenceScore": 0.6890015942096972,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 331,
+      "bottomRightX": 605,
+      "bottomRightY": 356,
+      "content": "सान्यदायिकासु प्रथमपञ्चमेव मन्त्रन्ते बहुतन्त्रसम्भ्रतेः । तदुक्तम् एकहस्तसुपक्रम्य—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8078632107977842,
+        "minimumContentConfidenceScore": 0.6225685425635967,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 358,
+      "bottomRightX": 569,
+      "bottomRightY": 383,
+      "content": "खाताद्वाच्छेङ्गुलः कण्ठस्तदाच्छे मेखलाः क्रमात् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9126682877259101,
+        "minimumContentConfidenceScore": 0.6029521684597753,
+        "blockTypeConfidenceScore": 0.999890577847346
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 386,
+      "bottomRightX": 550,
+      "bottomRightY": 411,
+      "content": "पिङ्गलामतेऽपि—खातादिकाङ्गुलं त्याज्यं मेखलानां स्थितिभवेत् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9368080191357212,
+        "minimumContentConfidenceScore": 0.7104060615325267,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 414,
+      "bottomRightX": 432,
+      "bottomRightY": 438,
+      "content": "अन्यत्रापि—कण्ठोऽङ्गुलादृष्टिः कार्थैः । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8231828484022422,
+        "minimumContentConfidenceScore": 0.3384461661029768,
+        "blockTypeConfidenceScore": 0.9999787811971367
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 441,
+      "bottomRightX": 544,
+      "bottomRightY": 467,
+      "content": "सिद्धान्तशेखरेऽपि—कुण्डे हस्तमिते कण्ठं कुर्यादिकाङ्गुलं ततः । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9394998861060427,
+        "minimumContentConfidenceScore": 0.724213361019025,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 470,
+      "bottomRightX": 498,
+      "bottomRightY": 495,
+      "content": "कालीत्तरे च—खाताद्वाच्छेङ्गुलः कण्ठः सव्यैकुण्डेष्वयं विधिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8817083870899403,
+        "minimumContentConfidenceScore": 0.6116600343301566,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 498,
+      "bottomRightX": 505,
+      "bottomRightY": 522,
+      "content": "चतुर्विंशतिमं भागमङ्गुलं परिकल्पयेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902437062255904,
+        "minimumContentConfidenceScore": 0.9651486682940793,
+        "blockTypeConfidenceScore": 0.9998631664550408
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 524,
+      "bottomRightX": 598,
+      "bottomRightY": 549,
+      "content": "तद्दोकाकारैव्याख्यातम्—यवोऽष्टगुणितोऽङ्गुलमित्यादिना प्रसिद्देनैव हस्ताङ्गुल-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.839673535358838,
+        "minimumContentConfidenceScore": 0.6444644109386656,
+        "blockTypeConfidenceScore": 0.9999607816804097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 552,
+      "bottomRightX": 596,
+      "bottomRightY": 579,
+      "content": "व्यवहारेण हीमानुसारात् कुण्डसुक्तम् । इयन्तु खातादिमानकथनार्थं परिमाणं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8636680150122353,
+        "minimumContentConfidenceScore": 0.7538396809333598,
+        "blockTypeConfidenceScore": 0.9999542257282243
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 580,
+      "bottomRightX": 596,
+      "bottomRightY": 606,
+      "content": "क्रियते । चिकीर्षितकुण्डचेतं चतुर्विंशतिधा विभज्य यावांचतुर्विंशतिमो भाग-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9512775634563779,
+        "minimumContentConfidenceScore": 0.809273517751897,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 608,
+      "bottomRightX": 596,
+      "bottomRightY": 635,
+      "content": "स्तावत्परिमाणमङ्गुलं परिकल्पयेदिति । अतएव सव्यैकुण्डेष्वयं विधिरित्युक्तम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9859224699439488,
+        "minimumContentConfidenceScore": 0.9518745012075933,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 637,
+      "bottomRightX": 504,
+      "bottomRightY": 662,
+      "content": "अन्यत्रापि—कण्ठोऽष्टयवमात्रः स्यात् कुण्डे तु करमात्रके । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9810105255778749,
+        "minimumContentConfidenceScore": 0.9236972193822334,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 664,
+      "bottomRightX": 565,
+      "bottomRightY": 689,
+      "content": "अन्यत्रापि—कुण्डस्यैककरस्य वाङ्मयगतिं नेमिभवेदङ्गुलम् । इति । ॥ ७० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8984946981475335,
+        "minimumContentConfidenceScore": 0.4685467569255711,
+        "blockTypeConfidenceScore": 0.9999877215940446
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 692,
+      "bottomRightX": 596,
+      "bottomRightY": 717,
+      "content": "द्विहस्तादिकुण्डानां विस्तारायामं सूचयन् मेखला आह कुण्ड इति । अत्र",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7902652662174955,
+        "minimumContentConfidenceScore": 0.32599132322137847,
+        "blockTypeConfidenceScore": 0.9998401658941259
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 719,
+      "bottomRightX": 596,
+      "bottomRightY": 744,
+      "content": "सव्यैत्र षष्ठाष्टमहादशांशैः पूर्वोक्तवन्मेखलाः कार्थैः । विस्तारोत्थेपतो ज्ञेया",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8521670511787117,
+        "minimumContentConfidenceScore": 0.5749862755781191,
+        "blockTypeConfidenceScore": 0.9999796156266157
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 747,
+      "bottomRightX": 596,
+      "bottomRightY": 773,
+      "content": "इति वच्चमाणं पूर्वैवत् सव्यैत्र सम्बद्धते । रसवेदगुणाङ्गुला इति । अन्ध-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8523016970845433,
+        "minimumContentConfidenceScore": 0.4198479485821163,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 774,
+      "bottomRightX": 596,
+      "bottomRightY": 800,
+      "content": "मन्तरमाचार्यैर्द्वैश्चितं शिष्यवृद्धिपरीचार्यै शिष्याणामूहापोहवृद्धिर्वैथा स्वादिति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7611399293575267,
+        "minimumContentConfidenceScore": 0.5637538845593472,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 802,
+      "bottomRightX": 596,
+      "bottomRightY": 828,
+      "content": "तत्र पञ्चाङ्गुलानि पञ्च यवाः हे यूके हतौयं प्रथमा । चतुरङ्गुलानि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9309816211851967,
+        "minimumContentConfidenceScore": 0.6334359404925889,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 830,
+      "bottomRightX": 596,
+      "bottomRightY": 857,
+      "content": "ही यवौ मध्या । हे अङ्गुले षड् यवाः पञ्च यूकाः अन्ध्या । अत्र यद्यपि त्रिपञ्च-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9004524309512895,
+        "minimumContentConfidenceScore": 0.5387597019003815,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 859,
+      "bottomRightX": 349,
+      "bottomRightY": 884,
+      "content": "सप्तनवहस्तानां मेखला नोलास्तथापि अये",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7354171169310203,
+        "minimumContentConfidenceScore": 0.5859891387596647,
+        "blockTypeConfidenceScore": 0.9999384917900483
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 190,
+      "topLeftY": 891,
+      "bottomRightX": 429,
+      "bottomRightY": 917,
+      "content": "एकहस्तमितं कुण्डमेकलचे विधीयते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9385595778690989,
+        "minimumContentConfidenceScore": 0.7887372217996808,
+        "blockTypeConfidenceScore": 0.999216574760583
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 190,
+      "topLeftY": 920,
+      "bottomRightX": 442,
+      "bottomRightY": 945,
+      "content": "लक्षणां दशकं यावत्तावहस्तेन वदैयेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8227619346903694,
+        "minimumContentConfidenceScore": 0.6776650684052988,
+        "blockTypeConfidenceScore": 0.9999781851762466
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 952,
+      "bottomRightX": 145,
+      "bottomRightY": 970,
+      "content": "२७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9296713826076543,
+        "minimumContentConfidenceScore": 0.9296713826076543,
+        "blockTypeConfidenceScore": 0.9999951032871975
+      },
+      "type": "footer"
+    }
+  ]
+}

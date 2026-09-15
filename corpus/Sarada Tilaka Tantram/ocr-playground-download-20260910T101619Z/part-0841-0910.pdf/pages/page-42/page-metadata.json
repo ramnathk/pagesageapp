@@ -1,0 +1,405 @@
+{
+  "index": 41,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1020,
+    "width": 731
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.929182750598156,
+    "minimumPageConfidenceScore": 0.10014484552176829
+  },
+  "blocks": [
+    {
+      "topLeftX": 154,
+      "topLeftY": 78,
+      "bottomRightX": 187,
+      "bottomRightY": 94,
+      "content": "७८०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.600665783268226,
+        "minimumContentConfidenceScore": 0.600665783268226,
+        "blockTypeConfidenceScore": 0.9994517101371343
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 348,
+      "topLeftY": 72,
+      "bottomRightX": 455,
+      "bottomRightY": 97,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6567787871091519,
+        "minimumContentConfidenceScore": 0.560553093875666,
+        "blockTypeConfidenceScore": 0.9424189345572793
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 113,
+      "bottomRightX": 539,
+      "bottomRightY": 144,
+      "content": "प्रणवाया व्याहृतयः सप्त स्युस्तत्पदादिका ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8605500031411779,
+        "minimumContentConfidenceScore": 0.6765956450215072,
+        "blockTypeConfidenceScore": 0.9789680669757256
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 144,
+      "bottomRightX": 574,
+      "bottomRightY": 177,
+      "content": "चतुर्विंशत्यचरात्मा गायत्रौ शिरसाऽन्विता ॥ २",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8950669734909917,
+        "minimumContentConfidenceScore": 0.6223078259227737,
+        "blockTypeConfidenceScore": 0.9997077842497862
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 177,
+      "bottomRightX": 527,
+      "bottomRightY": 209,
+      "content": "सर्ववेदोद्धृतः सारो मन्त्रोऽयं समुदाहृतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9115517581479468,
+        "minimumContentConfidenceScore": 0.7425337583223683,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 209,
+      "bottomRightX": 571,
+      "bottomRightY": 239,
+      "content": "ब्रह्मा देव्यादिगायत्री परमात्मा समीरिताः ॥ ३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9746746700572012,
+        "minimumContentConfidenceScore": 0.930027508467032,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 239,
+      "bottomRightX": 561,
+      "bottomRightY": 270,
+      "content": "कृप्याद्याः प्रणवस्येते मुनिभिः परिकीर्तिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8352204039227613,
+        "minimumContentConfidenceScore": 0.641280650924903,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 270,
+      "bottomRightX": 522,
+      "bottomRightY": 301,
+      "content": "जमदग्निभरद्वाजभृगृगौतमकश्चपान् ॥ ४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9069554225974943,
+        "minimumContentConfidenceScore": 0.7218303177760758,
+        "blockTypeConfidenceScore": 0.9999566097022262
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 301,
+      "bottomRightX": 555,
+      "bottomRightY": 335,
+      "content": "विश्वामिववसिष्ठाख्यौ व्याहृतीनामृषीन्विदुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8200660291398872,
+        "minimumContentConfidenceScore": 0.6363883208350269,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 335,
+      "bottomRightX": 565,
+      "bottomRightY": 368,
+      "content": "गायतृपिष्णिगथाऽनुष्टुवहृदतीपङ्क्तयः पुनः ॥ ५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8962279687493256,
+        "minimumContentConfidenceScore": 0.609762564829882,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 367,
+      "bottomRightX": 575,
+      "bottomRightY": 398,
+      "content": "विष्टुवजगत्यौ छन्दांसि कथितानि मनाभिभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8465512869559217,
+        "minimumContentConfidenceScore": 0.7127300696372463,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 397,
+      "bottomRightX": 565,
+      "bottomRightY": 429,
+      "content": "सप्ताचिरनिलः सूर्यो वाक्पतिर्वरुणो हषः ॥ ६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9035934031722368,
+        "minimumContentConfidenceScore": 0.6998187063524347,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 428,
+      "bottomRightX": 562,
+      "bottomRightY": 458,
+      "content": "विश्वेदेवाः क्रमादासां देवताः परिकीर्तिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9807907871846068,
+        "minimumContentConfidenceScore": 0.9272790528332947,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 458,
+      "bottomRightX": 602,
+      "bottomRightY": 492,
+      "content": "गायत्या मुनिराख्यातो विश्वामिवो महाद्युतिः ॥ ७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.916296432055919,
+        "minimumContentConfidenceScore": 0.6699849878600057,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 492,
+      "bottomRightX": 541,
+      "bottomRightY": 525,
+      "content": "गायत्री छन्द इत्युक्तं देवता सविता स्मृता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9148249552553442,
+        "minimumContentConfidenceScore": 0.5364022020743956,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 524,
+      "bottomRightX": 602,
+      "bottomRightY": 556,
+      "content": "शिरसाऽस्य मुनिर्ब्रह्मा छन्दो देव्यादिका स्मृता ॥ ८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9800454335805535,
+        "minimumContentConfidenceScore": 0.9143420610156071,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 555,
+      "bottomRightX": 544,
+      "bottomRightY": 586,
+      "content": "गायत्री परमात्माऽस्य देवता कथिता बुधैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9913507093498234,
+        "minimumContentConfidenceScore": 0.9678668851295236,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 586,
+      "bottomRightX": 562,
+      "bottomRightY": 618,
+      "content": "व्याहृतीः सप्त भूराद्या हन्मुखांसोरुयुग्मके ॥ ९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.904373858179797,
+        "minimumContentConfidenceScore": 0.6348313838104889,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 617,
+      "bottomRightX": 563,
+      "bottomRightY": 649,
+      "content": "जठरे न्यस्य मन्त्रज्ञो गायत्याणैस्तनी न्यसेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8659024361717775,
+        "minimumContentConfidenceScore": 0.55818384622567,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 648,
+      "bottomRightX": 575,
+      "bottomRightY": 680,
+      "content": "पत्नमिषु ध्वजे नाभौ हृत्कण्ठभुजसमिषु ॥ १०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8167449155849341,
+        "minimumContentConfidenceScore": 0.3772780159024959,
+        "blockTypeConfidenceScore": 0.9999715097912857
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 680,
+      "bottomRightX": 595,
+      "bottomRightY": 708,
+      "content": "एतत्तु वेदसारस्य शिरस्वाच्छिर् हैरितम् । इति ॥ १ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8859463752878398,
+        "minimumContentConfidenceScore": 0.5326450616409384,
+        "blockTypeConfidenceScore": 0.9970469913827124
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 709,
+      "bottomRightX": 644,
+      "bottomRightY": 735,
+      "content": "प्रणवाया इति प्रतियाहृति सम्बन्धते । तत्पदादिकेलस्याऽग्निमेष सम्बन्धः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8315594830730826,
+        "minimumContentConfidenceScore": 0.5132205313993343,
+        "blockTypeConfidenceScore": 0.9983586830761755
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 736,
+      "bottomRightX": 647,
+      "bottomRightY": 766,
+      "content": "शिरसेति । ॐ आपो ज्योती रसोऽस्तं ब्रह्म भूर्भुवः स्वरोमिति । मुनिभिः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.945130315142309,
+        "minimumContentConfidenceScore": 0.8345399578718208,
+        "blockTypeConfidenceScore": 0.99992609570002
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 766,
+      "bottomRightX": 509,
+      "bottomRightY": 791,
+      "content": "परिकीर्तिता कृप्याद्याः प्रणवस्य समीरिता इति सम्बन्धः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9895685500963396,
+        "minimumContentConfidenceScore": 0.9587829396958956,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 793,
+      "bottomRightX": 390,
+      "bottomRightY": 820,
+      "content": "यस्याः कल्पोहं वोजादिप्रोक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8708968155910147,
+        "minimumContentConfidenceScore": 0.8361265077797919,
+        "blockTypeConfidenceScore": 0.998661761713164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 822,
+      "bottomRightX": 513,
+      "bottomRightY": 849,
+      "content": "रे इत्येतत् तु वोजं स्याद्यवर्णं शक्तिरुच्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.91530264364772,
+        "minimumContentConfidenceScore": 0.7105863761033548,
+        "blockTypeConfidenceScore": 0.9991379069832856
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 851,
+      "bottomRightX": 580,
+      "bottomRightY": 877,
+      "content": "शिल्पेतत्कीलकं प्रोक्तं गायत्रास्विपदाकनः ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.868374544324863,
+        "minimumContentConfidenceScore": 0.5815751373080776,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 150,
+      "topLeftY": 879,
+      "bottomRightX": 647,
+      "bottomRightY": 908,
+      "content": "कल्पान्तरे—यं तु वोजं स्यादौ शक्तिर् च कीलकम् । इति ॥२॥३॥४॥५॥६॥७॥८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9366056230070223,
+        "minimumContentConfidenceScore": 0.7354983120816334,
+        "blockTypeConfidenceScore": 0.9999098858976037
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 909,
+      "bottomRightX": 647,
+      "bottomRightY": 938,
+      "content": "मन्त्रज्ञो न्यसेदित्यनेन प्रणवं विन्यस्य सप्तव्याहृतीर्विन्यस्तव्या इत्युक्तं भवति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9613743892599259,
+        "minimumContentConfidenceScore": 0.8578664867090201,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 939,
+      "bottomRightX": 516,
+      "bottomRightY": 965,
+      "content": "यदाहुः—यं नमो ब्रह्मणे नाभौ हृदये उं च विष्णवे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8664110469582599,
+        "minimumContentConfidenceScore": 0.4066706061641927,
+        "blockTypeConfidenceScore": 0.9999784235841962
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "index": 45,
+  "dimensions": {
+    "dpi": 114,
+    "height": 1020,
+    "width": 703
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9555459190637936,
+    "minimumPageConfidenceScore": 0.2813758322215448,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 98,
+      "topLeftY": 34,
+      "bottomRightX": 120,
+      "bottomRightY": 52,
+      "content": "30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999952316511552,
+        "minimumContentConfidenceScore": 0.9999952316511552,
+        "blockTypeConfidenceScore": 0.9999984044335105
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 528,
+      "topLeftY": 26,
+      "bottomRightX": 648,
+      "bottomRightY": 49,
+      "content": "Śāradātilakam",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9143093638083828,
+        "minimumContentConfidenceScore": 0.9143093638083828,
+        "blockTypeConfidenceScore": 0.9999782679777797
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 208,
+      "topLeftY": 79,
+      "bottomRightX": 523,
+      "bottomRightY": 216,
+      "content": "![img-7.jpeg](img-7.jpeg)",
+      "imageId": "img-7.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9942645476295843
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 208,
+      "topLeftY": 262,
+      "bottomRightX": 517,
+      "bottomRightY": 403,
+      "content": "![img-8.jpeg](img-8.jpeg)",
+      "imageId": "img-8.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9999808076722754
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 206,
+      "topLeftY": 445,
+      "bottomRightX": 512,
+      "bottomRightY": 585,
+      "content": "![img-9.jpeg](img-9.jpeg)",
+      "imageId": "img-9.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9999477890584575
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 331,
+      "topLeftY": 590,
+      "bottomRightX": 422,
+      "bottomRightY": 612,
+      "content": "Diagram 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999957680989942,
+        "minimumContentConfidenceScore": 0.9999924898711537,
+        "blockTypeConfidenceScore": 0.9998937958019426
+      },
+      "type": "caption"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 623,
+      "bottomRightX": 642,
+      "bottomRightY": 943,
+      "content": "33. These squares shall be filled by (1) White (2) Yellow (3) Red and (4) Black colours. The surrounded ways shall be filled by green colour.\n34. In Ankurārpaṇa three kinds of vessels were established. These are Pālikā, Paṇcamukhī and Śarāvas.\n35. Out of these First Hari-formed Second is Brahma-formed and Third is Śiva formed The height of these-vessels shall be 16, 12 and Angulas respectively.\n36. After cleansing the vessels, these shall be surrounded thrice by a thread and some rice shall be kept inside.\n37. With sandal, Darbha-grass and Kurcha (made by Darbhgrass) the vessels shall be kept on the Three sets of Four squares. Four Pālikas on the Western set, Four Pāñcamukhis on the",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919969042490507,
+        "minimumContentConfidenceScore": 0.7367462964001259,
+        "blockTypeConfidenceScore": 0.9977656569924411
+      },
+      "type": "list"
+    }
+  ]
+}

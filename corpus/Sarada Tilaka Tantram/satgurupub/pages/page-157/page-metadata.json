@@ -1,0 +1,68 @@
+{
+  "index": 156,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1018,
+    "width": 708
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9576193473256998,
+    "minimumPageConfidenceScore": 0.2638663421104695,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 59,
+      "topLeftY": 40,
+      "bottomRightX": 295,
+      "bottomRightY": 68,
+      "content": "Śāradātilakam—XII Paṭala",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7568100516384977,
+        "minimumContentConfidenceScore": 0.6979143126321489,
+        "blockTypeConfidenceScore": 0.9998887698152209
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 600,
+      "topLeftY": 55,
+      "bottomRightX": 631,
+      "bottomRightY": 78,
+      "content": "139",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950634761414819,
+        "minimumContentConfidenceScore": 0.9950634761414819,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 95,
+      "bottomRightX": 590,
+      "bottomRightY": 581,
+      "content": "![img-21.jpeg](img-21.jpeg)",
+      "imageId": "img-21.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 591,
+      "bottomRightX": 624,
+      "bottomRightY": 973,
+      "content": "132. In this Piṭham nine Śaktis shall be worshipped Vibhūti, Unnati, Kanti, Srṣṭi Kīrti, Sannati, Vyuṣṭi, Utkrṣṭi, Ṛddhi west of the place of Mātaṅgī place.\n133. After completion of every worship 'श्री शक्तकमलासनाय नमः' shall be told and assumed. रो ही श्री are the letters for assumption of Āsana (sitting).\n134. By Mūlamantra idol shall be assumed and Devatā is to be called for in it.\n135. In the following way it shall be working. Rati etc. Devatās in three angles, Hṛllekhā etc five in the middle and in four directions.\n136. Aṅga Devatās shall be worshipped in pre-told way, as they carry Pāśa, Aṅkuśa, Abhaya and Vara gestures.\n137. In the Direction Bāṇa Devatās and 5+4 one Bāṇa Devatā in front, Anaṅgakusuma etc. Devatās in the middle of petals.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9816827896618374,
+        "minimumContentConfidenceScore": 0.6471521375145434,
+        "blockTypeConfidenceScore": 0.94642268488653
+      },
+      "type": "list"
+    }
+  ]
+}

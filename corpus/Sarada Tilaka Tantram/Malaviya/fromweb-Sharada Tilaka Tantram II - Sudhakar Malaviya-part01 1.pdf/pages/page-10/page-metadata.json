@@ -1,0 +1,41 @@
+{
+  "index": 9,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1020,
+    "width": 574
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9275627572744655,
+    "minimumPageConfidenceScore": 0.26965964805377696
+  },
+  "blocks": [
+    {
+      "topLeftX": 126,
+      "topLeftY": 271,
+      "bottomRightX": 397,
+      "bottomRightY": 323,
+      "content": "# शारदातिलकतन्त्रम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8957227101751151,
+        "minimumContentConfidenceScore": 0.7926149246006876,
+        "blockTypeConfidenceScore": 0.9965181414186031
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 333,
+      "bottomRightX": 335,
+      "bottomRightY": 376,
+      "content": "(द्वितीयो भागः)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998674842984197,
+        "minimumContentConfidenceScore": 0.9980958726834329,
+        "blockTypeConfidenceScore": 0.9982712404793982
+      },
+      "type": "text"
+    }
+  ]
+}

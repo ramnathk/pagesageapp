@@ -1,0 +1,262 @@
+{
+  "index": 42,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1019,
+    "width": 694
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9255786632123199,
+    "minimumPageConfidenceScore": 0.12656015093115847
+  },
+  "blocks": [
+    {
+      "topLeftX": 231,
+      "topLeftY": 69,
+      "bottomRightX": 347,
+      "bottomRightY": 93,
+      "content": "त्रयोदशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8792465527644374,
+        "minimumContentConfidenceScore": 0.7185710959193693,
+        "blockTypeConfidenceScore": 0.9754755344878218
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 511,
+      "topLeftY": 73,
+      "bottomRightX": 548,
+      "bottomRightY": 94,
+      "content": "५७५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7012608945118144,
+        "minimumContentConfidenceScore": 0.7012608945118144,
+        "blockTypeConfidenceScore": 0.9999677051023016
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 104,
+      "bottomRightX": 474,
+      "bottomRightY": 139,
+      "content": "हिरख्यगर्भे जगदीशितारं कविं पुराणं रविमण्डलस्थम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9151411330689352,
+        "minimumContentConfidenceScore": 0.6145966431984858,
+        "blockTypeConfidenceScore": 0.9977885621335307
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 142,
+      "bottomRightX": 506,
+      "bottomRightY": 174,
+      "content": "गजाननं यं प्रविशन्ति सन्तस्तत्कालयोगैस्तमहं प्रपद्ये ॥ १४७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9715076463006623,
+        "minimumContentConfidenceScore": 0.8536238053253825,
+        "blockTypeConfidenceScore": 0.9999616160839557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 179,
+      "bottomRightX": 477,
+      "bottomRightY": 211,
+      "content": "वेदान्तगीतं पुरुषं भजेऽहमात्मानमानन्दघनं हृदिस्थम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9448526313316215,
+        "minimumContentConfidenceScore": 0.8302831602591281,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 215,
+      "bottomRightX": 548,
+      "bottomRightY": 247,
+      "content": "गजाननं यन्महसा जनानां विद्वान्धकारो विलयं प्रयाति ॥ १४८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9526708951312001,
+        "minimumContentConfidenceScore": 0.7599255389493917,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 251,
+      "bottomRightX": 502,
+      "bottomRightY": 283,
+      "content": "शम्भोः समालोक्य जटाकलापे शशाङ्कखण्डं निजपुष्करेण ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9180288320658126,
+        "minimumContentConfidenceScore": 0.855120516970253,
+        "blockTypeConfidenceScore": 0.9999861719135179
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 287,
+      "bottomRightX": 551,
+      "bottomRightY": 320,
+      "content": "स्वभन्दन्तं प्रविचिन्त्य सौग्ध्यादाकृष्टकामः श्रियमातनोतु ॥ १४९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8381785372719568,
+        "minimumContentConfidenceScore": 0.546243145779539,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 322,
+      "bottomRightX": 502,
+      "bottomRightY": 355,
+      "content": "विद्वागैलानां विनिपातनार्थं यं नारिकेलैः कदलीफलादैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8771178094877786,
+        "minimumContentConfidenceScore": 0.7319236287020512,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 359,
+      "bottomRightX": 519,
+      "bottomRightY": 392,
+      "content": "प्रतारयन्तो मदवारयास्यं प्रापुर्नरोऽभीष्टमहं भजे तम् ॥ १५०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9137808345988916,
+        "minimumContentConfidenceScore": 0.762746393861402,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 396,
+      "bottomRightX": 447,
+      "bottomRightY": 428,
+      "content": "यच्चैरनेकैर्बहुभिस्तपोमिराराध्यमाद्यं गजराजवक्त्रम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8856312124869484,
+        "minimumContentConfidenceScore": 0.8261404074697746,
+        "blockTypeConfidenceScore": 0.9999685297375228
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 432,
+      "bottomRightX": 576,
+      "bottomRightY": 465,
+      "content": "सुत्थाऽनया ये विधिना सुवन्ति ते सर्वलक्ष्मीनिधयो भवन्ति ॥ १५१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9441907538791795,
+        "minimumContentConfidenceScore": 0.743430060598962,
+        "blockTypeConfidenceScore": 0.9999625696857427
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 470,
+      "bottomRightX": 449,
+      "bottomRightY": 500,
+      "content": "इति श्रीशारदातिलक्ष्मि त्रयोदशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9542651906073193,
+        "minimumContentConfidenceScore": 0.7909219753693524,
+        "blockTypeConfidenceScore": 0.7848698359006776
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 505,
+      "bottomRightX": 548,
+      "bottomRightY": 559,
+      "content": "तत्कालयोगैरिति हिरख्यगर्भाद्यवतारो गणैश्च एवैको लीलया भवति । परमा\nअरूपत्वादित्यर्थः ॥ १४७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8884889084661023,
+        "minimumContentConfidenceScore": 0.5110896980736047,
+        "blockTypeConfidenceScore": 0.9996776428194508
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 563,
+      "bottomRightX": 338,
+      "bottomRightY": 589,
+      "content": "तदेव रूपमाह वेदान्तगीतमिति ॥ १४८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943468221881863,
+        "minimumContentConfidenceScore": 0.9803288505683125,
+        "blockTypeConfidenceScore": 0.9984869044365235
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 592,
+      "bottomRightX": 516,
+      "bottomRightY": 618,
+      "content": "मौग्ध्यादिति लीलया । तस्य कदाचिदपि ज्ञानभ्रंशभावात् ॥ १४९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9492624740100167,
+        "minimumContentConfidenceScore": 0.796885488028641,
+        "blockTypeConfidenceScore": 0.9999650728993075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 621,
+      "bottomRightX": 516,
+      "bottomRightY": 648,
+      "content": "विघ्नेत्यादिना भक्तवात्स्वसुतम् । नर इति बहुवचनम् ॥ १५०॥१५१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8947938196124012,
+        "minimumContentConfidenceScore": 0.4966485300058781,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 651,
+      "bottomRightX": 472,
+      "bottomRightY": 677,
+      "content": "इति श्रीशारदातिलकटीकायां सक्षम्यदायकतव्याख्यायां",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8615144264764524,
+        "minimumContentConfidenceScore": 0.6062695526200781,
+        "blockTypeConfidenceScore": 0.9859498232786441
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 679,
+      "bottomRightX": 419,
+      "bottomRightY": 705,
+      "content": "पदार्थादर्शाभिख्यायां त्रयोदशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9462643669042206,
+        "minimumContentConfidenceScore": 0.7880789454757491,
+        "blockTypeConfidenceScore": 0.9900241172472529
+      },
+      "type": "text"
+    }
+  ]
+}

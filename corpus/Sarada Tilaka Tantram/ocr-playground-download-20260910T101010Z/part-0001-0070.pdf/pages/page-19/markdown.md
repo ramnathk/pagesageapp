@@ -1,0 +1,9 @@
+Mantrādhvā all the Mantras are meant. Padas are words formed by the combination of the letters. Verses 92-95 describe the process of the purification of the Adhvās. The word Adhvā means a pathway; here, these six are the six paths which lead to Brahman-experience,
+
+Verse 96 says that the Guru first transfers his own Chaitanya into the Shishya. This is followed by an account of some further rites. In verse 110 it is said that the Guru should worship his own Devatā who is placed in the body of the Shishya and then (V. 111) communicate the Vidyā (Mantra) to the disciple. The Shishya then mentally recites the Mantra meditating on the oneness of the Guru, the Mantra and the Devatā and thereafter bows to the Guru lying flat on the ground and placing the feet of the Guru on his head and offers up to the Guru his own body and all he is possessed of. Rāghava here gives a detailed account of all that is done, citing texts from different Shāstras. Other rites connected with Kriyāvatī Dīkshā end with verse 115.
+
+Verses 116-120 contain rules relating to Varṇamayī Dīkshā.
+
+Verses 121 to 126 speak of Kalāvatī and verses 127-139 of Vedhamayī Dīkshā.
+
+By Vedha Dīkshā, it is said, the disciple attains the perfection of Shiva immediately on initiation. These three forms of initiation are not for men of average competency. Varṇa Dīkshā is for persons who are above the average. Kalāvatī is for those of a still higher competency and Vedhamayī is for the highest class of aspirants. In the commentary it is stated that Utpalāchārya the Guru of Lakshmana was initiated in this way by Somānandāchārya. He gives another instance of initiation in this way, that of Shivasvāmī by Chandeshvarāchārya. The process is briefly described in verses 127 to 139. This is followed by injunctions relating to Homa after initiation. The commentator cites a text which says that there are, besides the above four, ten other kinds of initiation which go by the generic name of Ānavī.

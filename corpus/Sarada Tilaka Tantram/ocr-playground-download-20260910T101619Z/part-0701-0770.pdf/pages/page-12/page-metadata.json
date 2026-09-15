@@ -1,0 +1,379 @@
+{
+  "index": 11,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 754
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9161103651380523,
+    "minimumPageConfidenceScore": 0.049332252251520305
+  },
+  "blocks": [
+    {
+      "topLeftX": 198,
+      "topLeftY": 128,
+      "bottomRightX": 229,
+      "bottomRightY": 150,
+      "content": "११०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6939361089892937,
+        "minimumContentConfidenceScore": 0.6939361089892937,
+        "blockTypeConfidenceScore": 0.997848926436468
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 402,
+      "topLeftY": 116,
+      "bottomRightX": 510,
+      "bottomRightY": 140,
+      "content": "भारतातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7577135241540214,
+        "minimumContentConfidenceScore": 0.6114251389124359,
+        "blockTypeConfidenceScore": 0.7989893050443393
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 252,
+      "topLeftY": 155,
+      "bottomRightX": 558,
+      "bottomRightY": 187,
+      "content": "गले विवस्वता युक्तं त्रिविक्रममनन्तरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9103632534989531,
+        "minimumContentConfidenceScore": 0.7742674518772039,
+        "blockTypeConfidenceScore": 0.9891155650097831
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 189,
+      "bottomRightX": 600,
+      "bottomRightY": 227,
+      "content": "वामपार्श्वस्थमिन्द्रेण वामनास्त्यमथांसके ॥ १५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8784262977924473,
+        "minimumContentConfidenceScore": 0.6538867112889398,
+        "blockTypeConfidenceScore": 0.9999042841054026
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 256,
+      "topLeftY": 225,
+      "bottomRightX": 567,
+      "bottomRightY": 263,
+      "content": "पुष्पा श्रीधरनामानं गले पर्जन्यसंयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9755102604549656,
+        "minimumContentConfidenceScore": 0.9394212260715982,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 258,
+      "topLeftY": 264,
+      "bottomRightX": 599,
+      "bottomRightY": 296,
+      "content": "ऋषीकेशाच्चयं पृष्ठे पद्मनामं ततः परम् ॥ १६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9523440117047978,
+        "minimumContentConfidenceScore": 0.7176825341653696,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 296,
+      "bottomRightX": 603,
+      "bottomRightY": 333,
+      "content": "त्वष्टा दामोदरं पश्चाद्विष्णुना ककुदि न्यसेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9442076568864409,
+        "minimumContentConfidenceScore": 0.8386207220692674,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 333,
+      "bottomRightX": 629,
+      "bottomRightY": 370,
+      "content": "हादशार्थं महामन्त्रं ततो मूर्ध्नि प्रविन्यसेत् ॥ १७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8715087383877896,
+        "minimumContentConfidenceScore": 0.614117114606575,
+        "blockTypeConfidenceScore": 0.9999395645427589
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 205,
+      "topLeftY": 364,
+      "bottomRightX": 703,
+      "bottomRightY": 432,
+      "content": "गले श्रीवावामभागे । वामपार्श्वस्थमित्यतो वामपदानुठत्तेहभयत् । तदुक्तं\nदक्षिणपार्श्वसतद्गले तथा वामत्रय इति । अन्धत्वोभयत् गलखाने कर्णमाहुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8710315956856554,
+        "minimumContentConfidenceScore": 0.4602072312368359,
+        "blockTypeConfidenceScore": 0.9998373057981433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 207,
+      "topLeftY": 421,
+      "bottomRightX": 704,
+      "bottomRightY": 488,
+      "content": "ऋषीकेशाच्चयमिति पूर्वेण सम्यग्यते । त्वष्टे त्वस्वापि पूर्वेणाऽन्वयः । ककुदीति\nपृष्ठगतश्रीवामागे । तदुक्तं खायश्चुवे नारसिंहे—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8635898512488409,
+        "minimumContentConfidenceScore": 0.45404173225218725,
+        "blockTypeConfidenceScore": 0.9999166796485691
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 309,
+      "topLeftY": 486,
+      "bottomRightX": 563,
+      "bottomRightY": 511,
+      "content": "केशवं विन्यसेत्तार्श्वमूढैदेभ्य विष्णुना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7770387846391161,
+        "minimumContentConfidenceScore": 0.5415011280463768,
+        "blockTypeConfidenceScore": 0.7768870539265731
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 310,
+      "topLeftY": 513,
+      "bottomRightX": 580,
+      "bottomRightY": 542,
+      "content": "नाभी नारायणं देवं विष्णुं तेन समन्वितम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9133163475428292,
+        "minimumContentConfidenceScore": 0.6529033495330503,
+        "blockTypeConfidenceScore": 0.9999849798550975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 310,
+      "topLeftY": 542,
+      "bottomRightX": 580,
+      "bottomRightY": 569,
+      "content": "माधवं ऋदि विन्यस्मेत् मन्थयेन च संयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7958927482364928,
+        "minimumContentConfidenceScore": 0.40448444576278303,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 312,
+      "topLeftY": 569,
+      "bottomRightX": 565,
+      "bottomRightY": 597,
+      "content": "मन्थयान्तेन संयुक्तं गले गोविन्दसंज्ञकम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9214741739070742,
+        "minimumContentConfidenceScore": 0.7897094787139317,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 312,
+      "topLeftY": 597,
+      "bottomRightX": 575,
+      "bottomRightY": 626,
+      "content": "विष्णुं भूतस्वरेणाऽथ दधपार्श्वे विनायकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9314130792730699,
+        "minimumContentConfidenceScore": 0.7621771314509592,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 313,
+      "topLeftY": 626,
+      "bottomRightX": 544,
+      "bottomRightY": 654,
+      "content": "तदंशे माळबीजेन सूदनं मधुपूर्वकम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7982158629392633,
+        "minimumContentConfidenceScore": 0.5009241075932092,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 315,
+      "topLeftY": 654,
+      "bottomRightX": 568,
+      "bottomRightY": 684,
+      "content": "विन्दुना शिवयुक्तेन दधकर्णं त्रिविक्रमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9088775222209854,
+        "minimumContentConfidenceScore": 0.7882968410321233,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 315,
+      "topLeftY": 684,
+      "bottomRightX": 559,
+      "bottomRightY": 712,
+      "content": "वामनं श्रीधरं चैव ऋषीकेशमतः परम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988563782237768,
+        "minimumContentConfidenceScore": 0.9617750175338038,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 317,
+      "topLeftY": 712,
+      "bottomRightX": 568,
+      "bottomRightY": 740,
+      "content": "वामे चैकारमोकारमीकारं विन्दुना सह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9487227339009097,
+        "minimumContentConfidenceScore": 0.8844311426725492,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 740,
+      "bottomRightX": 565,
+      "bottomRightY": 771,
+      "content": "विन्दुना पद्मनामं च पृष्ठदेभ्य तदङ्गयुक्त् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9110508222356658,
+        "minimumContentConfidenceScore": 0.6372777966749692,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 320,
+      "topLeftY": 771,
+      "bottomRightX": 592,
+      "bottomRightY": 797,
+      "content": "अन्धं ककुदि दामेन हादशाच्चमिति श्रुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8553268927407215,
+        "minimumContentConfidenceScore": 0.4358532061597571,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 320,
+      "topLeftY": 797,
+      "bottomRightX": 583,
+      "bottomRightY": 826,
+      "content": "हादशेमानि बीजानि नादविन्दुयुतानि च ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.972108490136925,
+        "minimumContentConfidenceScore": 0.8918323074116328,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 320,
+      "topLeftY": 826,
+      "bottomRightX": 636,
+      "bottomRightY": 855,
+      "content": "आदित्वा हादश प्रोक्ता हादशाच्चरसंयुताः । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9355842698780129,
+        "minimumContentConfidenceScore": 0.7338902351802699,
+        "blockTypeConfidenceScore": 0.9999666225125773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 241,
+      "topLeftY": 853,
+      "bottomRightX": 671,
+      "bottomRightY": 886,
+      "content": "अन्धवापि—केशवादि युगपट्कमूर्तिभिर्ध्वालपूर्वमिहिराचमोऽन्तगान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8136048994876163,
+        "minimumContentConfidenceScore": 0.6181969821762839,
+        "blockTypeConfidenceScore": 0.9991151777863486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 320,
+      "topLeftY": 880,
+      "bottomRightX": 717,
+      "bottomRightY": 913,
+      "content": "हादशाच्चरभवाचरेः स्वरेः लौववर्षरहितेः पृथग् न्यसेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8465875361702206,
+        "minimumContentConfidenceScore": 0.574358463860677,
+        "blockTypeConfidenceScore": 0.9999701985655173
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 222,
+      "topLeftY": 912,
+      "bottomRightX": 719,
+      "bottomRightY": 946,
+      "content": "केशवादि मूर्तीनां मन्त्रोहेशाच्च लौवरहितत्वं गम्यते । महामन्त्रमष्टाच्चरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8947170017736248,
+        "minimumContentConfidenceScore": 0.6221452311422955,
+        "blockTypeConfidenceScore": 0.9998884325500351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 223,
+      "topLeftY": 941,
+      "bottomRightX": 689,
+      "bottomRightY": 977,
+      "content": "तदुक्तं मन्त्रतन्त्रप्रकाये—पष्टाच्चरेण सहितं विन्यसेद् हादशाच्चरम् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9646680296015548,
+        "minimumContentConfidenceScore": 0.7521079666612288,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 223,
+      "topLeftY": 972,
+      "bottomRightX": 677,
+      "bottomRightY": 1005,
+      "content": "“मन्त्रविन्मूर्ध्वालष्टाच्चरेण साहैमित्यर्थः” इति पद्मपादाचार्य्याः ॥ ११-१७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9302871499553457,
+        "minimumContentConfidenceScore": 0.7384625112413241,
+        "blockTypeConfidenceScore": 0.9995765096094261
+      },
+      "type": "text"
+    }
+  ]
+}

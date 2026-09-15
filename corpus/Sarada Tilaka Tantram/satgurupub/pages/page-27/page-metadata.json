@@ -1,0 +1,67 @@
+{
+  "index": 26,
+  "dimensions": {
+    "dpi": 117,
+    "height": 1022,
+    "width": 690
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.968680405313813,
+    "minimumPageConfidenceScore": 0.26679584494417785,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 288,
+      "topLeftY": 142,
+      "bottomRightX": 443,
+      "bottomRightY": 167,
+      "content": "# ŚĀRDĀTILAKAM",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8081360128590385,
+        "minimumContentConfidenceScore": 0.6224591072655349,
+        "blockTypeConfidenceScore": 0.983093609530402
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 304,
+      "topLeftY": 174,
+      "bottomRightX": 425,
+      "bottomRightY": 195,
+      "content": "# *IInd PATALA*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7910002816803119,
+        "minimumContentConfidenceScore": 0.778789862401101,
+        "blockTypeConfidenceScore": 0.7500092433449029
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 87,
+      "topLeftY": 220,
+      "bottomRightX": 639,
+      "bottomRightY": 912,
+      "content": "1. Hereafter I narrate the manifestation of Vaikhari. Instigated by the air-pressure the letters come through the Suṣumṇā channel ..\n2. And manifest by the instruments like throat etc. organs. Out of these the vowels are called Lunar (Saumyā) and consonants (Saurā).\n3. From य to क्ष are called Vyāpakas which are fiery (Āgneya). There are sixteen vowels and twenty five consonants.\n4. The twenty for consonants are twenty for Tatvas, the letter 'म' being the Puruṣa. The ten Vyāpakas are the givers of Kāma, Artha and Dharma.\n5. The first (of each couple of vowels) is short 'हस्व' and 2nd is long (दीर्घ). They all Śivaśakti-formed in the order i.e. Shorts are Śiva and longs are Śakti. Bindu is the 8th letter of shorts and Visarga is the 8th letter of the longs.\n6. Bindu is said Puruṣa & Ravi (Sun), and Visarga is said Śakti & moon. The four vowels in the middle 7th, 8th, 9th and 10th are neuter. (i.e. ऋ, ऋ, लृ, लृ)\n7. Shorts stand in Piṅgalanāḍi, Longs in Iḍānāḍi and other four neuters in Suṣumnanāḍi.\n8. Since without the vowels consonants cannot be articulated the scholars called the letters united Śiva and Śakti.\n9. Since the letters have originated from Bindu, from which the Five Bhutas (elements) emanated the letters fall under Five heads.\n10. The letters have been classified into Vāyavīya, Agneya, Parthiva, Jalīya and Akāśīya.\n11. Since ए is the resulted letter of म+इ...",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917853837312517,
+        "minimumContentConfidenceScore": 0.6104238221450881,
+        "blockTypeConfidenceScore": 0.9889909051266105
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 172,
+      "topLeftY": 912,
+      "bottomRightX": 466,
+      "bottomRightY": 984,
+      "content": "ऐ ,, ,, ,, ,, म+ए...\nमो ,, ,, ,, ,, म+उ...\nमो ,, ,, ,, ,, म+मो...",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9436187923824315,
+        "minimumContentConfidenceScore": 0.45995951154544007,
+        "blockTypeConfidenceScore": 0.45607820457384846
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,925 @@
+{
+  "index": 94,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1023,
+    "width": 663
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9782486857460403,
+    "minimumPageConfidenceScore": 0.24860934124352388,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 259,
+      "topLeftY": 78,
+      "bottomRightX": 374,
+      "bottomRightY": 101,
+      "content": "# श्लोकानुक्रमणिका",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9757986985102443,
+        "minimumContentConfidenceScore": 0.9525245002905673,
+        "blockTypeConfidenceScore": 0.8162763122004882
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 519,
+      "topLeftY": 83,
+      "bottomRightX": 565,
+      "bottomRightY": 102,
+      "content": "११५१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9759483023159822,
+        "minimumContentConfidenceScore": 0.9759483023159822,
+        "blockTypeConfidenceScore": 0.9916260978276529
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 116,
+      "bottomRightX": 305,
+      "bottomRightY": 139,
+      "content": "नाभेः कण्ठावधि व्याप्ता ३५६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.965897672567847,
+        "minimumContentConfidenceScore": 0.8835065458880121,
+        "blockTypeConfidenceScore": 0.7041154940825377
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 141,
+      "bottomRightX": 305,
+      "bottomRightY": 164,
+      "content": "नाभौ गुह्ये पुनश्चोवों ५८७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9557040475184666,
+        "minimumContentConfidenceScore": 0.8774085618580796,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 165,
+      "bottomRightX": 305,
+      "bottomRightY": 187,
+      "content": "नामादिबीजसहितौ ६३४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931602018949238,
+        "minimumContentConfidenceScore": 0.9865859558441756,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 189,
+      "bottomRightX": 305,
+      "bottomRightY": 213,
+      "content": "नामालिख्य मकारकोष्ठयुगले १०५१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9845813834013156,
+        "minimumContentConfidenceScore": 0.9665592918794597,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 214,
+      "bottomRightX": 305,
+      "bottomRightY": 237,
+      "content": "नाम्न आद्यन्तमध्येषु १०४०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9393903932199507,
+        "minimumContentConfidenceScore": 0.8845761289020624,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 238,
+      "bottomRightX": 305,
+      "bottomRightY": 259,
+      "content": "नारसिंहमिदं यन्त्रं ७७४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994976390548126,
+        "minimumContentConfidenceScore": 0.987936430608549,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 261,
+      "bottomRightX": 305,
+      "bottomRightY": 283,
+      "content": "नारायणीति नरकार्णवतारिणीति ६०३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9643758403474291,
+        "minimumContentConfidenceScore": 0.9391213304100706,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 285,
+      "bottomRightX": 305,
+      "bottomRightY": 306,
+      "content": "नारिकेलदलैर्वशैः १६२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9747910717607361,
+        "minimumContentConfidenceScore": 0.9516870504853073,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 308,
+      "bottomRightX": 305,
+      "bottomRightY": 330,
+      "content": "नारिकेलफलैस्तदृ ६४३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9334522677001491,
+        "minimumContentConfidenceScore": 0.8756280648807363,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 332,
+      "bottomRightX": 305,
+      "bottomRightY": 353,
+      "content": "नारिकेलफलं पक्वं ६४७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9874996132128393,
+        "minimumContentConfidenceScore": 0.9647055206148633,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 355,
+      "bottomRightX": 305,
+      "bottomRightY": 379,
+      "content": "नारिकेलैस्तिलैः शुद्धैः ६२१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.979386118746922,
+        "minimumContentConfidenceScore": 0.9673953784035995,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 380,
+      "bottomRightX": 305,
+      "bottomRightY": 402,
+      "content": "नारिकेलैः कृतो होम ६२४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9899802591741664,
+        "minimumContentConfidenceScore": 0.9648316643498608,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 404,
+      "bottomRightX": 305,
+      "bottomRightY": 427,
+      "content": "नारी सा लभते पुत्रं ८९३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966516108257233,
+        "minimumContentConfidenceScore": 0.9922315567764856,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 429,
+      "bottomRightX": 305,
+      "bottomRightY": 452,
+      "content": "नाशयेत्सकलान् भूतान् ८९७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9809301427727292,
+        "minimumContentConfidenceScore": 0.9596500642013346,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 453,
+      "bottomRightX": 305,
+      "bottomRightY": 474,
+      "content": "नाशयेदचिरादेव ७५५, ८७९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972192214713869,
+        "minimumContentConfidenceScore": 0.9942620389815225,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 476,
+      "bottomRightX": 305,
+      "bottomRightY": 498,
+      "content": "नासारन्ध्रे मध्यमाभ्या ११०२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9711171223013255,
+        "minimumContentConfidenceScore": 0.9535930114337627,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 500,
+      "bottomRightX": 305,
+      "bottomRightY": 522,
+      "content": "नासार्द्धेन्दुमदम्बु तन्मनुयुतं ४२१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9208395878811032,
+        "minimumContentConfidenceScore": 0.8183258807742503,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 523,
+      "bottomRightX": 305,
+      "bottomRightY": 545,
+      "content": "निक्षिपेत्सलिले तस्मि ६७६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9926800637253991,
+        "minimumContentConfidenceScore": 0.9854385628837512,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 547,
+      "bottomRightX": 305,
+      "bottomRightY": 569,
+      "content": "निक्षिपेदिदक्षु परिधीन् ३२७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9714296774481994,
+        "minimumContentConfidenceScore": 0.9458211596183151,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 570,
+      "bottomRightX": 305,
+      "bottomRightY": 593,
+      "content": "निक्षिप्य कुम्भे तां मुद्रा ४०३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960914855911002,
+        "minimumContentConfidenceScore": 0.9866069396822806,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 594,
+      "bottomRightX": 305,
+      "bottomRightY": 616,
+      "content": "निक्षिप्य भागौ द्वौ कृत्वा ३३३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9750320912215151,
+        "minimumContentConfidenceScore": 0.8865216903832422,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 617,
+      "bottomRightX": 305,
+      "bottomRightY": 639,
+      "content": "निक्षिप्य विधिना यत्र ९६७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990576099872993,
+        "minimumContentConfidenceScore": 0.9975910343104344,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 641,
+      "bottomRightX": 305,
+      "bottomRightY": 664,
+      "content": "निगृह्यते महारोगैः १०५५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944753547031434,
+        "minimumContentConfidenceScore": 0.9860673911861246,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 666,
+      "bottomRightX": 305,
+      "bottomRightY": 687,
+      "content": "निग्रहाख्यमिदं यन्त्रं १०५५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9781564075637196,
+        "minimumContentConfidenceScore": 0.9347619802042576,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 689,
+      "bottomRightX": 305,
+      "bottomRightY": 711,
+      "content": "निजप्रियाभ्यां सहितौ ६३१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977867751810502,
+        "minimumContentConfidenceScore": 0.9956311661330455,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 713,
+      "bottomRightX": 305,
+      "bottomRightY": 735,
+      "content": "निजभवन निवासा १११२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978625880631696,
+        "minimumContentConfidenceScore": 0.9975522848017215,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 737,
+      "bottomRightX": 305,
+      "bottomRightY": 759,
+      "content": "नित्यमष्टोत्तरशतं ७५५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892163651847223,
+        "minimumContentConfidenceScore": 0.9789446216479113,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 761,
+      "bottomRightX": 305,
+      "bottomRightY": 783,
+      "content": "नित्यशो दक्षिणामूर्तिं ८७३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9879836452210871,
+        "minimumContentConfidenceScore": 0.9753267677637806,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 784,
+      "bottomRightX": 305,
+      "bottomRightY": 832,
+      "content": "नित्यानन्दवपुर्निरन्तरगलत्पञ्चा-\nशदर्णैः क्रमाद् १",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9281370426327094,
+        "minimumContentConfidenceScore": 0.7874394332945539,
+        "blockTypeConfidenceScore": 0.9994765876980807
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 834,
+      "bottomRightX": 305,
+      "bottomRightY": 879,
+      "content": "नित्यायतं रुचिरकम्बु-\nविलासचौर्यं १०८५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988184967824622,
+        "minimumContentConfidenceScore": 0.9679389515290395,
+        "blockTypeConfidenceScore": 0.9999355119347216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 881,
+      "bottomRightX": 305,
+      "bottomRightY": 903,
+      "content": "नित्या निरञ्जना किलन्ना ५३१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9048627782327735,
+        "minimumContentConfidenceScore": 0.6258955976089944,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 905,
+      "bottomRightX": 305,
+      "bottomRightY": 927,
+      "content": "नित्यं निवेद्य नैवेद्यं ९१९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9894973585238283,
+        "minimumContentConfidenceScore": 0.9771982456452187,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 929,
+      "bottomRightX": 305,
+      "bottomRightY": 951,
+      "content": "नित्यं नैमित्तिकं काम्यं २१८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962441968442813,
+        "minimumContentConfidenceScore": 0.9894589635139112,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 117,
+      "bottomRightX": 559,
+      "bottomRightY": 141,
+      "content": "नित्यं मन्त्रैर्बुधः कुर्या ५३४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908286949162928,
+        "minimumContentConfidenceScore": 0.9699211207181544,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 143,
+      "bottomRightX": 559,
+      "bottomRightY": 164,
+      "content": "नित्यं सहस्रमष्टार्धं ८७३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9811378984800291,
+        "minimumContentConfidenceScore": 0.9435985481258881,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 166,
+      "bottomRightX": 559,
+      "bottomRightY": 188,
+      "content": "नित्यं सहस्रमानेन ७७३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969555962923883,
+        "minimumContentConfidenceScore": 0.9910648129993457,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 190,
+      "bottomRightX": 559,
+      "bottomRightY": 214,
+      "content": "नित्यां भजेद् बालशाशाङ्कचूडां ५२७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9644633125502757,
+        "minimumContentConfidenceScore": 0.9089031878638036,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 215,
+      "bottomRightX": 559,
+      "bottomRightY": 237,
+      "content": "निधाय तस्य शिरसि ९७६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993535660801753,
+        "minimumContentConfidenceScore": 0.9988467340755448,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 239,
+      "bottomRightX": 559,
+      "bottomRightY": 260,
+      "content": "निधिभिः सेव्यते नित्यं ४४७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985556983897785,
+        "minimumContentConfidenceScore": 0.9967126392666122,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 262,
+      "bottomRightX": 559,
+      "bottomRightY": 285,
+      "content": "निम्बतैलान्वितैर्लोणे ६१४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9687642172340961,
+        "minimumContentConfidenceScore": 0.9383791475350701,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 287,
+      "bottomRightX": 559,
+      "bottomRightY": 308,
+      "content": "निरवद्या विशालाक्षी ९५१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9887799219524638,
+        "minimumContentConfidenceScore": 0.9809294552215374,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 310,
+      "bottomRightX": 559,
+      "bottomRightY": 333,
+      "content": "निरुह्य वायव्येऽङ्गारान् ३३२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9797764368703316,
+        "minimumContentConfidenceScore": 0.9481275343848725,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 334,
+      "bottomRightX": 559,
+      "bottomRightY": 355,
+      "content": "निरोधिका भवेद्दहिन ६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9229934389392328,
+        "minimumContentConfidenceScore": 0.7793614014768278,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 357,
+      "bottomRightX": 559,
+      "bottomRightY": 379,
+      "content": "निरोधिकायामर्द्धन्दौ ६०८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9673086143143018,
+        "minimumContentConfidenceScore": 0.9348275467862285,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 381,
+      "bottomRightX": 559,
+      "bottomRightY": 402,
+      "content": "निरंशः सत्वहीनश्च ८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9825698157352662,
+        "minimumContentConfidenceScore": 0.9510403242881478,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 404,
+      "bottomRightX": 559,
+      "bottomRightY": 427,
+      "content": "निर्गुणः सगुणश्चेति १६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997259533803749,
+        "minimumContentConfidenceScore": 0.9941749491452528,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 429,
+      "bottomRightX": 559,
+      "bottomRightY": 452,
+      "content": "निर्मिता रौप्यमणिभि १०३०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9780619822198803,
+        "minimumContentConfidenceScore": 0.9358027280823366,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 453,
+      "bottomRightX": 559,
+      "bottomRightY": 475,
+      "content": "निर्मिता शङ्खमणिभिः १०३०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9802405653783772,
+        "minimumContentConfidenceScore": 0.9411242381760389,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 477,
+      "bottomRightX": 559,
+      "bottomRightY": 500,
+      "content": "निवसेत् कमला तस्मिन् ८११",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978483660095626,
+        "minimumContentConfidenceScore": 0.9954172138878116,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 501,
+      "bottomRightX": 559,
+      "bottomRightY": 523,
+      "content": "निवृत्तिर्जानुपर्यन्तं ३५६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9859365581274029,
+        "minimumContentConfidenceScore": 0.9718957654756953,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 524,
+      "bottomRightX": 559,
+      "bottomRightY": 547,
+      "content": "निवृत्तिः सप्रतिष्ठा स्याद् २८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948129103818578,
+        "minimumContentConfidenceScore": 0.9827217835559224,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 549,
+      "bottomRightX": 559,
+      "bottomRightY": 570,
+      "content": "निवृत्त्याद्यास्ततः कोणे ८६०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9897587350835177,
+        "minimumContentConfidenceScore": 0.9720781251808353,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 572,
+      "bottomRightX": 559,
+      "bottomRightY": 595,
+      "content": "निवृत्त्याद्याः कलाः पञ्च ३४१, ३४३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9859714504842811,
+        "minimumContentConfidenceScore": 0.9483624344894228,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 597,
+      "bottomRightX": 559,
+      "bottomRightY": 617,
+      "content": "निवृत्त्याद्याः कलाः पञ्च ३५६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999961166993091,
+        "minimumContentConfidenceScore": 0.9999353945955455,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 620,
+      "bottomRightX": 559,
+      "bottomRightY": 642,
+      "content": "निवेदयेद् बलित्वेन ९२६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958727133766274,
+        "minimumContentConfidenceScore": 0.9951914735957796,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 644,
+      "bottomRightX": 559,
+      "bottomRightY": 667,
+      "content": "निवेशयेद्यथापूर्वं ९९९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9921109612561188,
+        "minimumContentConfidenceScore": 0.988062913601615,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 668,
+      "bottomRightX": 559,
+      "bottomRightY": 689,
+      "content": "निषण्णः पश्चिमे मन्त्री ६६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9820724445726605,
+        "minimumContentConfidenceScore": 0.9332266771288252,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 691,
+      "bottomRightX": 559,
+      "bottomRightY": 713,
+      "content": "निःक्षिप्य क्षीरसंमिश्रे ९९०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991126492451277,
+        "minimumContentConfidenceScore": 0.9775155050566625,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 715,
+      "bottomRightX": 559,
+      "bottomRightY": 737,
+      "content": "नीराज्य तौ नयेद्बाह्ये ७८३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9571738805966137,
+        "minimumContentConfidenceScore": 0.8857771497941945,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 739,
+      "bottomRightX": 559,
+      "bottomRightY": 761,
+      "content": "नीलकण्ठाय ठद्बन्दं ८७८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8455190150030689,
+        "minimumContentConfidenceScore": 0.5387788770203196,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 763,
+      "bottomRightX": 559,
+      "bottomRightY": 784,
+      "content": "नीलप्रवालरुचिरं विलसत्त्रिनेत्रं ८८१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9483268276172897,
+        "minimumContentConfidenceScore": 0.8711831047116341,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 786,
+      "bottomRightX": 559,
+      "bottomRightY": 809,
+      "content": "नीलाञ्जनाद्रिनिभमूर्ध्वपिशङ्गकेशं ९०८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9449620274692145,
+        "minimumContentConfidenceScore": 0.8913532707267829,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 811,
+      "bottomRightX": 559,
+      "bottomRightY": 833,
+      "content": "नीला नाभेरधस्तादरुणरुचिरधः ५२४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901037062216863,
+        "minimumContentConfidenceScore": 0.978957868236135,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 835,
+      "bottomRightX": 559,
+      "bottomRightY": 857,
+      "content": "नीलांशुकाबद्ध नितम्बबिम्बां ६१६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936965479678834,
+        "minimumContentConfidenceScore": 0.9879256640887634,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 859,
+      "bottomRightX": 559,
+      "bottomRightY": 881,
+      "content": "नीलोत्पलकपालाढ्य ५३१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.982023142706137,
+        "minimumContentConfidenceScore": 0.9653191526986158,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 883,
+      "bottomRightX": 559,
+      "bottomRightY": 904,
+      "content": "नीलोत्पलानां श्रियमाहरन्ती ६१७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9859736508084658,
+        "minimumContentConfidenceScore": 0.9593421584612739,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 906,
+      "bottomRightX": 559,
+      "bottomRightY": 929,
+      "content": "नृसिंहशक्तिबीजे द्वे ७७३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9556990459850297,
+        "minimumContentConfidenceScore": 0.8712591565081348,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 319,
+      "topLeftY": 930,
+      "bottomRightX": 559,
+      "bottomRightY": 951,
+      "content": "नेत्रमग्रे दिशास्वस्त्रं ३०५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9824713918833717,
+        "minimumContentConfidenceScore": 0.971881132346571,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    }
+  ]
+}

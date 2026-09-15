@@ -1,0 +1,353 @@
+{
+  "index": 55,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1021,
+    "width": 737
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9313674417066529,
+    "minimumPageConfidenceScore": 0.163669754186903
+  },
+  "blocks": [
+    {
+      "topLeftX": 144,
+      "topLeftY": 89,
+      "bottomRightX": 180,
+      "bottomRightY": 107,
+      "content": "७८४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7600641840822222,
+        "minimumContentConfidenceScore": 0.7600641840822222,
+        "blockTypeConfidenceScore": 0.9988216997875727
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 339,
+      "topLeftY": 86,
+      "bottomRightX": 448,
+      "bottomRightY": 110,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6949829645653784,
+        "minimumContentConfidenceScore": 0.6852807123897224,
+        "blockTypeConfidenceScore": 0.8761725391883678
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 123,
+      "bottomRightX": 577,
+      "bottomRightY": 153,
+      "content": "ग्न्याद्यः पञ्चाच्चरः पादो ज्ञेयो ज्ञानेन्द्रियात्मकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.776574449770024,
+        "minimumContentConfidenceScore": 0.39994196210178273,
+        "blockTypeConfidenceScore": 0.987477786780219
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 154,
+      "bottomRightX": 594,
+      "bottomRightY": 189,
+      "content": "धूमाद्योऽन्यः पञ्चवर्षः स्मृतः कर्मेन्द्रियात्मकः ॥ ६४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.924180400983782,
+        "minimumContentConfidenceScore": 0.7859679677461535,
+        "blockTypeConfidenceScore": 0.9999632848858607
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 190,
+      "bottomRightX": 534,
+      "bottomRightY": 225,
+      "content": "श्वाद्यस्तृतीयः पञ्चार्णः पञ्चभूतमयः स्मृतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.942135811978709,
+        "minimumContentConfidenceScore": 0.7345024213741305,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 225,
+      "bottomRightX": 559,
+      "bottomRightY": 253,
+      "content": "त्वाद्यः सप्ताच्चरः पादश्चतुर्थी धातुरूपकः ॥ ६५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9600516916785217,
+        "minimumContentConfidenceScore": 0.8778856874710802,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 253,
+      "bottomRightX": 512,
+      "bottomRightY": 284,
+      "content": "दःपूर्वः पञ्चमः पाद् ऊर्मिरूपः षड्चरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9254105022835294,
+        "minimumContentConfidenceScore": 0.7523813145048336,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 284,
+      "bottomRightX": 608,
+      "bottomRightY": 316,
+      "content": "तोवर्षादिः षड्गीऽन्यः पाट्कौशिकमयो मतः ॥ ६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8213772295353364,
+        "minimumContentConfidenceScore": 0.6623376174833344,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 316,
+      "bottomRightX": 531,
+      "bottomRightY": 346,
+      "content": "सोपूर्वः पञ्चवर्षोऽन्यः शब्दादिमय द्वैरितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9379994657251233,
+        "minimumContentConfidenceScore": 0.8077207847934169,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 346,
+      "bottomRightX": 584,
+      "bottomRightY": 377,
+      "content": "सेवर्णाद्योऽष्टमो ज्ञेयः पञ्चार्णो वचनादिकः ॥ ६७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9539680019329673,
+        "minimumContentConfidenceScore": 0.8538315354547071,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 378,
+      "bottomRightX": 525,
+      "bottomRightY": 411,
+      "content": "एवं तत्त्वसमायोगात् पादकृप्तिरुदौरिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9287804193671252,
+        "minimumContentConfidenceScore": 0.7450461729314556,
+        "blockTypeConfidenceScore": 0.9999566097022262
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 411,
+      "bottomRightX": 553,
+      "bottomRightY": 439,
+      "content": "तत्तत्पदाच्चरोत्पन्नास्तावत्यो वक्त्रिदेवताः ॥ ६८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9006829347845682,
+        "minimumContentConfidenceScore": 0.7995993848414159,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 439,
+      "bottomRightX": 519,
+      "bottomRightY": 470,
+      "content": "प्रधानमूर्तिप्रतिमाः स्वस्वर्णादितप्रभाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9098160287512775,
+        "minimumContentConfidenceScore": 0.75294088599298,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 471,
+      "bottomRightX": 556,
+      "bottomRightY": 502,
+      "content": "प्रज्वलत्केशवदना भीमदंष्ट्रा भयानकाः ॥ ६९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9613148124984742,
+        "minimumContentConfidenceScore": 0.8984857404946887,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 502,
+      "bottomRightX": 519,
+      "bottomRightY": 530,
+      "content": "देवता इन्द्रियोत्पन्ना ऊर्ध्वहृष्टय द्वैरिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9664356040392054,
+        "minimumContentConfidenceScore": 0.8766612432445415,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 530,
+      "bottomRightX": 577,
+      "bottomRightY": 562,
+      "content": "देवता भूतपादोत्थास्तिर्यग्वक्राः प्रकीर्तिताः ॥ ७०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.946746734363505,
+        "minimumContentConfidenceScore": 0.8118992489823741,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 563,
+      "bottomRightX": 524,
+      "bottomRightY": 595,
+      "content": "धातुरूपाच्चरोद्भूता उभयाननशोभिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9879619742209239,
+        "minimumContentConfidenceScore": 0.9673688396239242,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 595,
+      "bottomRightX": 582,
+      "bottomRightY": 623,
+      "content": "ऊर्मिजा ऊर्ध्ववदना कोशोत्थास्तिर्यगाननाः ॥ ७१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9831849656843298,
+        "minimumContentConfidenceScore": 0.9486197409775474,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 624,
+      "bottomRightX": 594,
+      "bottomRightY": 656,
+      "content": "एताः सर्वाः स्मृताः क्रीवा इन्द्रियार्थोद्भूवाः स्त्रियः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9591724411956355,
+        "minimumContentConfidenceScore": 0.8454703085655213,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 656,
+      "bottomRightX": 559,
+      "bottomRightY": 687,
+      "content": "अधस्तिर्यङ्मुखोपेता द्वैरिता वर्णदेवताः ॥ ७२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9596141426267559,
+        "minimumContentConfidenceScore": 0.8962648246916473,
+        "blockTypeConfidenceScore": 0.9999732978321718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 252,
+      "topLeftY": 688,
+      "bottomRightX": 601,
+      "bottomRightY": 712,
+      "content": "अभिचारकृतानां च मनुपादाष्टकं जपेत् ॥ इति ॥ ६३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9623657733757081,
+        "minimumContentConfidenceScore": 0.7497507804566391,
+        "blockTypeConfidenceScore": 0.9881911001874569
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 153,
+      "topLeftY": 715,
+      "bottomRightX": 642,
+      "bottomRightY": 772,
+      "content": "ज्ञानेन्द्रियात्मक इति । प्राणरसनचक्षुःश्रोत्रलगरूपाणि ज्ञानेन्द्रियाणि । तदा-\nत्मकलं वर्णक्रमेण । एवमथेऽपि । कर्मेति । वाक्पाणिपादपायूपखानि ॥६४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9087660414181403,
+        "minimumContentConfidenceScore": 0.5542121069170918,
+        "blockTypeConfidenceScore": 0.9992945406114271
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 153,
+      "topLeftY": 773,
+      "bottomRightX": 642,
+      "bottomRightY": 820,
+      "content": "पञ्च भूतानि । पृथिव्यसेजोवायुकाशानि । धालिति । त्वगच्छड्मांस-\nमेदोऽस्थिमज्जाश्रुक्राणि ॥ ६५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8753418898181653,
+        "minimumContentConfidenceScore": 0.5129729166773872,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 153,
+      "topLeftY": 823,
+      "bottomRightX": 642,
+      "bottomRightY": 907,
+      "content": "ऊर्ध्वति । वुभुचापिपासाशोकमोहजराम्बुलुरूपाः । पाट्कौशिकेति ।\nस्वायुस्थिमज्जालड्मांसान्नाणि । शब्दादिति । शब्दस्वर्गरूपरसगन्धाः ।\nवचनेति । वचनादानगतिविसर्गानन्दाः ॥ ६६ ॥ ६७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9188838045275982,
+        "minimumContentConfidenceScore": 0.6251355583110959,
+        "blockTypeConfidenceScore": 0.9999744898630243
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 909,
+      "bottomRightX": 579,
+      "bottomRightY": 935,
+      "content": "एवं तत्त्वसमायोगादित्यनेन एतदच्चरैस्तत्त्वव्यासः सूचितः ॥ ६८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9238622294334444,
+        "minimumContentConfidenceScore": 0.7720404801138976,
+        "blockTypeConfidenceScore": 0.9999861719135179
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 937,
+      "bottomRightX": 642,
+      "bottomRightY": 964,
+      "content": "इन्द्रियोत्पन्ना इति । आष्पदहयोत्थाः । इन्द्रियार्थोद्भूवाः स्त्रियः अधस्ति-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9196147750376581,
+        "minimumContentConfidenceScore": 0.48077381616308645,
+        "blockTypeConfidenceScore": 0.9999779467683537
+      },
+      "type": "text"
+    }
+  ]
+}

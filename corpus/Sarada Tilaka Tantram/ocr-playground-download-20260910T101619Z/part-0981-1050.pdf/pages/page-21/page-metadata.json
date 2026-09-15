@@ -1,0 +1,379 @@
+{
+  "index": 20,
+  "dimensions": {
+    "dpi": 117,
+    "height": 1024,
+    "width": 745
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9342679753795431,
+    "minimumPageConfidenceScore": 0.09369994643170397
+  },
+  "blocks": [
+    {
+      "topLeftX": 252,
+      "topLeftY": 78,
+      "bottomRightX": 364,
+      "bottomRightY": 98,
+      "content": "पञ्चविंशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8588449617245578,
+        "minimumContentConfidenceScore": 0.6468788071782077,
+        "blockTypeConfidenceScore": 0.9900262987059928
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 523,
+      "topLeftY": 81,
+      "bottomRightX": 559,
+      "bottomRightY": 99,
+      "content": "८८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7169304801458098,
+        "minimumContentConfidenceScore": 0.7169304801458098,
+        "blockTypeConfidenceScore": 0.9999991747059936
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 113,
+      "bottomRightX": 465,
+      "bottomRightY": 145,
+      "content": "धारयेत् पूरितं योगी चतुःषष्ट्या तु माचया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9072384023658311,
+        "minimumContentConfidenceScore": 0.6299044728794961,
+        "blockTypeConfidenceScore": 0.9960888415364453
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 147,
+      "bottomRightX": 504,
+      "bottomRightY": 175,
+      "content": "सुषुमृणामध्यगं सम्यक् दाविंशन्मावया शनैः ॥ १७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8898858293560056,
+        "minimumContentConfidenceScore": 0.6148558182303634,
+        "blockTypeConfidenceScore": 0.9999355119347216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 175,
+      "bottomRightX": 433,
+      "bottomRightY": 203,
+      "content": "नाड्या पिङ्गलया चैनं रेचयेद्योगवित्तमः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9397690312317077,
+        "minimumContentConfidenceScore": 0.7645817790531988,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 205,
+      "bottomRightX": 477,
+      "bottomRightY": 234,
+      "content": "प्राणायाममिमं प्राहुर्योगशास्त्रविशारदाः ॥ १८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9651927433218506,
+        "minimumContentConfidenceScore": 0.8965781608697039,
+        "blockTypeConfidenceScore": 0.9999885560391694
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 236,
+      "bottomRightX": 455,
+      "bottomRightY": 265,
+      "content": "भूयो भूयः क्रमात्स्व व्यत्यासेन समाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.920738104818089,
+        "minimumContentConfidenceScore": 0.7690995719641421,
+        "blockTypeConfidenceScore": 0.9999934435319415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 267,
+      "bottomRightX": 456,
+      "bottomRightY": 294,
+      "content": "मावाहद्विक्रमेणैव सम्यग्द्वादश षोडश ॥ १९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8765722410551489,
+        "minimumContentConfidenceScore": 0.6232588968933744,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 295,
+      "bottomRightX": 459,
+      "bottomRightY": 324,
+      "content": "प्राणायामो हि द्विविधः सगर्भोऽगर्भ एव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9614488913208428,
+        "minimumContentConfidenceScore": 0.836831327229696,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 325,
+      "bottomRightX": 467,
+      "bottomRightY": 358,
+      "content": "जपध्यानादिभिर्वुक्तं सगर्भं तं विदुषुधाः ॥ २०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9274297842994823,
+        "minimumContentConfidenceScore": 0.753755162511543,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 358,
+      "bottomRightX": 430,
+      "bottomRightY": 386,
+      "content": "तदपेतं विगर्भं च प्राणायामं परे विदुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9830607617230994,
+        "minimumContentConfidenceScore": 0.9008199572048091,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 387,
+      "bottomRightX": 474,
+      "bottomRightY": 418,
+      "content": "क्रमादभ्यसतः पुंसो देहं खेदोद्भमोऽधमः ॥ २१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9019353389431456,
+        "minimumContentConfidenceScore": 0.722610912946691,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 419,
+      "bottomRightX": 451,
+      "bottomRightY": 447,
+      "content": "मध्यमः कम्पसंयुक्तो भूमित्थागः परो मतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9356516055219105,
+        "minimumContentConfidenceScore": 0.7775408077865229,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 448,
+      "bottomRightX": 465,
+      "bottomRightY": 477,
+      "content": "उत्तमस्य गुणावाप्तिर्यावच्छीलनमिष्यते ॥ २२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8923989290264394,
+        "minimumContentConfidenceScore": 0.7600646144964827,
+        "blockTypeConfidenceScore": 0.9999704369697439
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 479,
+      "bottomRightX": 433,
+      "bottomRightY": 503,
+      "content": "जानु प्रदचिषोक्त्व न दुतं न विलम्बितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8471874872941533,
+        "minimumContentConfidenceScore": 0.6035071695503256,
+        "blockTypeConfidenceScore": 0.9990080906481895
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 505,
+      "bottomRightX": 521,
+      "bottomRightY": 530,
+      "content": "अङ्गुलिस्फोटनं कुर्यात् सा माचेति प्रकीर्त्तिता ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9308022460899906,
+        "minimumContentConfidenceScore": 0.7517083075354792,
+        "blockTypeConfidenceScore": 0.9998940341734035
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 532,
+      "bottomRightX": 562,
+      "bottomRightY": 585,
+      "content": "आकर्षयेदिति पूरकः । पूरितं धारयेदिति कुञ्चकः । सुषुमृणामध्यगं सम्यगिति\nपूर्वेण सम्बध्यते । रेचयेदिति रेचकः । केचन रेचकादिकुञ्चकान्तं मन्यन्ते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9206769957927639,
+        "minimumContentConfidenceScore": 0.5816707656514513,
+        "blockTypeConfidenceScore": 0.9999005893344576
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 586,
+      "bottomRightX": 562,
+      "bottomRightY": 640,
+      "content": "एवं क्रमाद् भूयोभूयः पौनःपुन्येन क्रमेण एकैकहृद्वा द्विजिहृद्वादिक्रमेण\nतस्य व्यत्यासेन उक्तवैपरोत्वेन दादश षोडश वा प्राणायामान् समाचरेदित्यन्वयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8967248851382026,
+        "minimumContentConfidenceScore": 0.5911127797178537,
+        "blockTypeConfidenceScore": 0.9999790196052284
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 642,
+      "bottomRightX": 454,
+      "bottomRightY": 668,
+      "content": "तदुक्तम्—शुचिः प्राणायामान् प्रणवसहितान् षोडश वशी",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9319025022880443,
+        "minimumContentConfidenceScore": 0.8295298712506387,
+        "blockTypeConfidenceScore": 0.9993247779859099
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 670,
+      "bottomRightX": 411,
+      "bottomRightY": 694,
+      "content": "प्रमाते सायं च प्रतिदिवसमेवं वितनुते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9067173448634963,
+        "minimumContentConfidenceScore": 0.708503488572934,
+        "blockTypeConfidenceScore": 0.9999865295319578
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 698,
+      "bottomRightX": 415,
+      "bottomRightY": 724,
+      "content": "द्विजो यस्तु भूणप्रहणनक्तताहोऽभिकलितं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6743933325938262,
+        "minimumContentConfidenceScore": 0.6132459745069258,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 726,
+      "bottomRightX": 471,
+      "bottomRightY": 750,
+      "content": "पुनन्वते मासादपि दुरिततुलौघदहनाः ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9368044524957546,
+        "minimumContentConfidenceScore": 0.7360956451838262,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 752,
+      "bottomRightX": 561,
+      "bottomRightY": 806,
+      "content": "परमतमाह झोकेन जपेति । परे बुधा विदुरित्यन्वयः । अयं च प्राणायामः\nपूजाविषय इति ज्ञेयम् । तदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9554943127022351,
+        "minimumContentConfidenceScore": 0.7002111474191983,
+        "blockTypeConfidenceScore": 0.9999853374722015
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 808,
+      "bottomRightX": 403,
+      "bottomRightY": 832,
+      "content": "अयं प्राणायामः सकलदुरितध्वंसनकरो",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902732070121104,
+        "minimumContentConfidenceScore": 0.9714073421566063,
+        "blockTypeConfidenceScore": 0.9995835370363235
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 833,
+      "bottomRightX": 440,
+      "bottomRightY": 860,
+      "content": "विगर्भः प्रोक्तोऽसौ शतगुणफलो गर्भकलितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9618552923869299,
+        "minimumContentConfidenceScore": 0.8600654290726532,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 862,
+      "bottomRightX": 419,
+      "bottomRightY": 889,
+      "content": "जपध्यानापेतः स तु निगदितो गर्भरहितः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9773753398854772,
+        "minimumContentConfidenceScore": 0.9224440976112837,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 890,
+      "bottomRightX": 470,
+      "bottomRightY": 916,
+      "content": "सगर्भस्तदयुक्तो मुनिपरिहृदैर्यागनिरतैः ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9379933944125953,
+        "minimumContentConfidenceScore": 0.8393611634754677,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 919,
+      "bottomRightX": 451,
+      "bottomRightY": 944,
+      "content": "शौजनं प्राणायामस्येति शेषः ॥ १६॥१७॥१८॥१९॥२०॥२१॥२२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8252446866289116,
+        "minimumContentConfidenceScore": 0.4621370086374802,
+        "blockTypeConfidenceScore": 0.9808137834101728
+      },
+      "type": "text"
+    }
+  ]
+}

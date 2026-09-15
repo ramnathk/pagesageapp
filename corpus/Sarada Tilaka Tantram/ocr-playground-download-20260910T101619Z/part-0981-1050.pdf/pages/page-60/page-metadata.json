@@ -1,0 +1,41 @@
+{
+  "index": 59,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 676
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9027048094436468,
+    "minimumPageConfidenceScore": 0.25198945941653533
+  },
+  "blocks": [
+    {
+      "topLeftX": 73,
+      "topLeftY": 71,
+      "bottomRightX": 106,
+      "bottomRightY": 92,
+      "content": "६३८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.49896160360740127,
+        "minimumContentConfidenceScore": 0.49896160360740127,
+        "blockTypeConfidenceScore": 0.9990249082577503
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 273,
+      "topLeftY": 65,
+      "bottomRightX": 373,
+      "bottomRightY": 90,
+      "content": "# भारतातिलकम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.774271671725447,
+        "minimumContentConfidenceScore": 0.5609751112902688,
+        "blockTypeConfidenceScore": 0.7549035832481186
+      },
+      "type": "title"
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "index": 27,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 740
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9119797635588587,
+    "minimumPageConfidenceScore": 0.1010997693629655
+  },
+  "blocks": [
+    {
+      "topLeftX": 167,
+      "topLeftY": 78,
+      "bottomRightX": 200,
+      "bottomRightY": 97,
+      "content": "४८०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9647148508596924,
+        "minimumContentConfidenceScore": 0.9647148508596924,
+        "blockTypeConfidenceScore": 0.9995770720535582
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 371,
+      "topLeftY": 72,
+      "bottomRightX": 479,
+      "bottomRightY": 97,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.705375029129558,
+        "minimumContentConfidenceScore": 0.6503405447124639,
+        "blockTypeConfidenceScore": 0.9885560000325253
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 172,
+      "topLeftY": 110,
+      "bottomRightX": 659,
+      "bottomRightY": 144,
+      "content": "आलिख्य कोष्ठानि विकारसंख्यान्यन्तश्चतुष्के प्रणवं ससाध्यम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9054219409449104,
+        "minimumContentConfidenceScore": 0.8360884174652726,
+        "blockTypeConfidenceScore": 0.9973100260896299
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 147,
+      "bottomRightX": 679,
+      "bottomRightY": 178,
+      "content": "अन्येष्वपि द्वादश मन्त्रवर्णान् लिखेदिदं यन्त्रमशेषवच्छम् ॥ १०८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8423950500614372,
+        "minimumContentConfidenceScore": 0.5021648083147099,
+        "blockTypeConfidenceScore": 0.9999675761227764
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 183,
+      "bottomRightX": 525,
+      "bottomRightY": 218,
+      "content": "मायाङ्क्षुगवत्यन्ते माङ्क्षिरिपदं वदेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8060879744498327,
+        "minimumContentConfidenceScore": 0.5380798226699884,
+        "blockTypeConfidenceScore": 0.9998344457103422
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 222,
+      "bottomRightX": 516,
+      "bottomRightY": 254,
+      "content": "अन्नपूर्णे ठयुगलं मनुः सप्तदशाचरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8680240612799534,
+        "minimumContentConfidenceScore": 0.6835548491083251,
+        "blockTypeConfidenceScore": 0.9999680529300359
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 257,
+      "bottomRightX": 641,
+      "bottomRightY": 289,
+      "content": "अङ्गानि मायया कुर्यात्ततो देवो विचिन्तयेत् ॥ १०९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8995915836064945,
+        "minimumContentConfidenceScore": 0.7277520082005382,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 279,
+      "topLeftY": 294,
+      "bottomRightX": 536,
+      "bottomRightY": 327,
+      "content": "रक्तां विचित्रवसनां नवचन्द्रचूडा-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9235652979922048,
+        "minimumContentConfidenceScore": 0.8307392212830986,
+        "blockTypeConfidenceScore": 0.9995927085890111
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 279,
+      "topLeftY": 328,
+      "bottomRightX": 544,
+      "bottomRightY": 355,
+      "content": "मन्त्रप्रदाननिरतां स्तनभारनमाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8680018759966238,
+        "minimumContentConfidenceScore": 0.6566989582821924,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 281,
+      "topLeftY": 357,
+      "bottomRightX": 539,
+      "bottomRightY": 388,
+      "content": "नृत्यन्तमिन्दुशकलाभरणं विलोक्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8733689540223183,
+        "minimumContentConfidenceScore": 0.8084909886276194,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 281,
+      "topLeftY": 389,
+      "bottomRightX": 608,
+      "bottomRightY": 421,
+      "content": "हृष्टां भजेद्भगवतौ भवदुःखहन्तीम् ॥ ११०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9197530632365496,
+        "minimumContentConfidenceScore": 0.80436327510104,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 276,
+      "topLeftY": 423,
+      "bottomRightX": 542,
+      "bottomRightY": 450,
+      "content": "अङ्गैर्वाणैश्च शब्दाद्यैराकर्षणस्तिकैः परम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8410960305457292,
+        "minimumContentConfidenceScore": 0.5740408171755934,
+        "blockTypeConfidenceScore": 0.9999394453479565
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 276,
+      "topLeftY": 452,
+      "bottomRightX": 555,
+      "bottomRightY": 479,
+      "content": "श्रीत्रादिभिश्च बृहान्तैराकर्षणस्तिमैः परम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8009714253213085,
+        "minimumContentConfidenceScore": 0.5879489817772787,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 276,
+      "topLeftY": 482,
+      "bottomRightX": 543,
+      "bottomRightY": 507,
+      "content": "प्राणाअशक्तिचैतन्यं मनोऽहङ्कारभावकान् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9206319634761032,
+        "minimumContentConfidenceScore": 0.8230474741831184,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 277,
+      "topLeftY": 510,
+      "bottomRightX": 515,
+      "bottomRightY": 535,
+      "content": "शरीरं चाष्टपवेच्चाकर्षणीपदपविमान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9279775570639198,
+        "minimumContentConfidenceScore": 0.8323746040809716,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 277,
+      "topLeftY": 538,
+      "bottomRightX": 628,
+      "bottomRightY": 564,
+      "content": "ब्राह्मणाद्या लोकपालांश्च तदक्षाणि च तद्दृष्टिः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8478937546477215,
+        "minimumContentConfidenceScore": 0.5641626700493131,
+        "blockTypeConfidenceScore": 0.9999856950894335
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 217,
+      "topLeftY": 567,
+      "bottomRightX": 552,
+      "bottomRightY": 593,
+      "content": "यन्त्रं च—चिकोणपट्कोणवृत्तं यन्त्रं क्त्वा सहस्रकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8343426470755738,
+        "minimumContentConfidenceScore": 0.6749994601671238,
+        "blockTypeConfidenceScore": 0.99990261549654
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 595,
+      "bottomRightX": 573,
+      "bottomRightY": 622,
+      "content": "तन्मध्ये विलिखेत् पूर्वं विद्याथं च ततः परम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8836336744621951,
+        "minimumContentConfidenceScore": 0.5561895458649856,
+        "blockTypeConfidenceScore": 0.9999846222381212
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 279,
+      "topLeftY": 624,
+      "bottomRightX": 534,
+      "bottomRightY": 650,
+      "content": "वर्णत्रयं त्रिकोणेषु पट्कोणेषु षड्चरान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8954244122349067,
+        "minimumContentConfidenceScore": 0.7223393795782322,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 279,
+      "topLeftY": 653,
+      "bottomRightX": 560,
+      "bottomRightY": 679,
+      "content": "तद्वाह्वहस्तवोथ्या तु मालकां वेष्टयेत् क्रमात् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8197564729425494,
+        "minimumContentConfidenceScore": 0.48417567381251936,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 280,
+      "topLeftY": 682,
+      "bottomRightX": 547,
+      "bottomRightY": 707,
+      "content": "एवं मध्ये प्रविन्यासादृश यन्त्राणि कल्पयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776123768952057,
+        "minimumContentConfidenceScore": 0.8987321169516304,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 280,
+      "topLeftY": 710,
+      "bottomRightX": 511,
+      "bottomRightY": 736,
+      "content": "जपपूजनसम्पातैर्व्याख्याङ्क्षिवसुखियः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7964161861314255,
+        "minimumContentConfidenceScore": 0.5929479919026445,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 281,
+      "topLeftY": 739,
+      "bottomRightX": 676,
+      "bottomRightY": 764,
+      "content": "भूरत्नकीर्तिसौभाग्यनिधिकान्तोश्च साधयेत् ॥ इति ॥१०५॥१०७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9259252927134407,
+        "minimumContentConfidenceScore": 0.6796642280732665,
+        "blockTypeConfidenceScore": 0.9999777083605178
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 767,
+      "bottomRightX": 684,
+      "bottomRightY": 821,
+      "content": "यन्त्रमाह आलिख्येति । विकाराः षोडश । लिखेदिति अग्रादिप्राद-\nलिखेन ॥ १०८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8918643866993268,
+        "minimumContentConfidenceScore": 0.6966584616639787,
+        "blockTypeConfidenceScore": 0.9994796838931574
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 831,
+      "bottomRightX": 685,
+      "bottomRightY": 944,
+      "content": "अन्नपूर्णामन्त्रमाह मायेति । हृतमः । अन्न नमः शब्दसकारस्य रोहले\nगुषे च उकार इति श्रेयम् । ठयुगलं खाहा । अन्न सप्तदशाचर इत्युक्तेः हि अ\nहत्यत्र न यणादेशः । केचनास्य प्रणवादिलमाहुः । ब्रह्मा ऋषिः अनुष्टुप् इन्दः\nमाया बीजं खाहा शक्तिः । माययेति षड्दीच्युक्त्या ॥ १०९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8644160057083548,
+        "minimumContentConfidenceScore": 0.43904593271211095,
+        "blockTypeConfidenceScore": 0.9998278914121209
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 207,
+      "topLeftY": 947,
+      "bottomRightX": 679,
+      "bottomRightY": 972,
+      "content": "अन्नप्रदाननिरतामिति विनियोगोक्तिः । इन्द्रशकलाभरणं शिवम् ॥ ११० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9610601395587027,
+        "minimumContentConfidenceScore": 0.8297854925683623,
+        "blockTypeConfidenceScore": 0.9996569141998303
+      },
+      "type": "text"
+    }
+  ]
+}

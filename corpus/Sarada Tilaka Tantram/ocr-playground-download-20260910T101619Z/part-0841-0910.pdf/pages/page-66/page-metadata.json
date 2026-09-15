@@ -1,0 +1,54 @@
+{
+  "index": 65,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 754
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.8928102846248976,
+    "minimumPageConfidenceScore": 0.12395868677271475
+  },
+  "blocks": [
+    {
+      "topLeftX": 171,
+      "topLeftY": 82,
+      "bottomRightX": 205,
+      "bottomRightY": 101,
+      "content": "८०४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5525169355918984,
+        "minimumContentConfidenceScore": 0.5525169355918984,
+        "blockTypeConfidenceScore": 0.9878478908017179
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 363,
+      "topLeftY": 75,
+      "bottomRightX": 476,
+      "bottomRightY": 102,
+      "content": "# शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9600907689775791,
+        "minimumContentConfidenceScore": 0.9060500814234549,
+        "blockTypeConfidenceScore": 0.621427355629989
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 246,
+      "topLeftY": 112,
+      "bottomRightX": 589,
+      "bottomRightY": 286,
+      "content": "शत्र्या सन्तर्प्य विप्रांश्च मन्त्रमूर्तिं विस्वज्य च ।\nसमुद्रगायां नद्यां तु कण्ठमात्रे जले स्थितः ॥\nअहोरात्रं जपेन्मन्त्रमष्टाधिकसङ्खकम् ।\nशृङ् मनुं तं स्त्रीकुर्यात् । इति ॥ १४७ ॥\nइति श्रीशारदातिलकटीकायां सन्नम्रदायकतव्याख्यायां\nपदार्थादर्शाभिख्यायामिकविंशः पटलः ॥ ॐ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9042643430828076,
+        "minimumContentConfidenceScore": 0.3063727099803715,
+        "blockTypeConfidenceScore": 0.9924525595205208
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "index": 33,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 732
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9360429001511493,
+    "minimumPageConfidenceScore": 0.10362233908874285
+  },
+  "blocks": [
+    {
+      "topLeftX": 171,
+      "topLeftY": 89,
+      "bottomRightX": 207,
+      "bottomRightY": 107,
+      "content": "७७२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8923476358169211,
+        "minimumContentConfidenceScore": 0.8923476358169211,
+        "blockTypeConfidenceScore": 0.99832946501403
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 84,
+      "bottomRightX": 482,
+      "bottomRightY": 107,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7323160548549938,
+        "minimumContentConfidenceScore": 0.7050421184300997,
+        "blockTypeConfidenceScore": 0.9466010852656122
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 122,
+      "bottomRightX": 620,
+      "bottomRightY": 152,
+      "content": "प्राक्प्रोक्तविधिना कुम्भान् स्थापयित्वाऽत्र देशिकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8913914329078201,
+        "minimumContentConfidenceScore": 0.8203513008879829,
+        "blockTypeConfidenceScore": 0.9985413401444762
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 152,
+      "bottomRightX": 610,
+      "bottomRightY": 187,
+      "content": "अभ्यर्च्य गन्धपुष्पाद्यैस्तज्जलैः प्रोचयेद्भजान् ॥ १२३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8743772345500525,
+        "minimumContentConfidenceScore": 0.7671086709209332,
+        "blockTypeConfidenceScore": 0.9999306250083795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 188,
+      "bottomRightX": 536,
+      "bottomRightY": 219,
+      "content": "अश्वशालामनेनैव वर्धन्ते ते दिने दिने ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9295503987360325,
+        "minimumContentConfidenceScore": 0.8214948758212955,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 220,
+      "bottomRightX": 587,
+      "bottomRightY": 254,
+      "content": "युद्धेषु महती शक्तिजायते पूर्वतोऽधिका ॥ १२४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8660634337234173,
+        "minimumContentConfidenceScore": 0.6656514072063799,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 256,
+      "bottomRightX": 583,
+      "bottomRightY": 287,
+      "content": "सर्वरोगाः प्रणख्यन्ति कृत्वाद्रोहाः परैः कृताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.842821601848637,
+        "minimumContentConfidenceScore": 0.5888788096452888,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 289,
+      "bottomRightX": 603,
+      "bottomRightY": 320,
+      "content": "अस्मात्परतराः रक्षा नास्ति तेषां महीतले ॥ १२५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8250413191893069,
+        "minimumContentConfidenceScore": 0.4904413395497978,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 325,
+      "bottomRightX": 553,
+      "bottomRightY": 357,
+      "content": "अभिषिच्य महीपालं परेषां विजयोदातम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9589770685811925,
+        "minimumContentConfidenceScore": 0.8376630279807444,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 358,
+      "bottomRightX": 633,
+      "bottomRightY": 390,
+      "content": "उक्तेन विधिना मन्त्री यामिन्यां बलिमाहरेत् ॥ १२६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9153648410912255,
+        "minimumContentConfidenceScore": 0.6868789712490311,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 396,
+      "bottomRightX": 544,
+      "bottomRightY": 425,
+      "content": "अन्यूनाङ्गमजं हत्वा राजसं प्रागुदाहतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9616386030487384,
+        "minimumContentConfidenceScore": 0.9290721949252375,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 425,
+      "bottomRightX": 574,
+      "bottomRightY": 455,
+      "content": "बलिप्रदानसमये रिपूणां सर्वसैन्यकम् ॥ १२७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9815034683293758,
+        "minimumContentConfidenceScore": 0.9349098502171027,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 456,
+      "bottomRightX": 522,
+      "bottomRightY": 486,
+      "content": "निवेदयेद्वलित्वेन वटुकाय विशिष्टधीः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9164135347981811,
+        "minimumContentConfidenceScore": 0.7392735371688905,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 488,
+      "bottomRightX": 596,
+      "bottomRightY": 519,
+      "content": "विदर्भयेच्छवुनाश्च बलिमन्त्रं तथा सुधीः ॥ १२८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.903087202376668,
+        "minimumContentConfidenceScore": 0.6793382686005945,
+        "blockTypeConfidenceScore": 0.9999814036965474
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 171,
+      "topLeftY": 519,
+      "bottomRightX": 664,
+      "bottomRightY": 547,
+      "content": "त्रिकोणम् । यथाविधोति । वटुकमन्त्रावभ्यर्च्य वटुकं च तत्र पूजयित्वेर्थः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9057433194132334,
+        "minimumContentConfidenceScore": 0.6800475740719761,
+        "blockTypeConfidenceScore": 0.9996843142860659
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 171,
+      "topLeftY": 550,
+      "bottomRightX": 279,
+      "bottomRightY": 571,
+      "content": "॥ १२१ ॥ १२२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9871294598394055,
+        "minimumContentConfidenceScore": 0.9372100556596132,
+        "blockTypeConfidenceScore": 0.9922859733017713
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 576,
+      "bottomRightX": 664,
+      "bottomRightY": 602,
+      "content": "प्राक्प्रोक्तविधिना । चतुर्थोक्तविधिना । कुम्भानिति पञ्च । अत्र । पञ्चसु",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9493658453847706,
+        "minimumContentConfidenceScore": 0.6366571531363366,
+        "blockTypeConfidenceScore": 0.9998606637548391
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 171,
+      "topLeftY": 603,
+      "bottomRightX": 622,
+      "bottomRightY": 632,
+      "content": "कुम्भेषु । अभ्यर्च्येति । मध्ये वटुकम् ईशानं चतुर्थ्या मूर्तीरिति शेषः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8709298226834317,
+        "minimumContentConfidenceScore": 0.45717980456596374,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 213,
+      "topLeftY": 633,
+      "bottomRightX": 520,
+      "bottomRightY": 656,
+      "content": "उक्तञ्च—पञ्चात्मानं पदं कृत्वा खालिसे शृङ्खलते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7296145234058583,
+        "minimumContentConfidenceScore": 0.3544785681167438,
+        "blockTypeConfidenceScore": 0.9996616793175533
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 269,
+      "topLeftY": 659,
+      "bottomRightX": 571,
+      "bottomRightY": 687,
+      "content": "कोषेषु स्थापयेत् दृष्ट्या कलशान् पञ्च शोभनान् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8219902357847416,
+        "minimumContentConfidenceScore": 0.2535996165680355,
+        "blockTypeConfidenceScore": 0.9996181992749325
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 269,
+      "topLeftY": 689,
+      "bottomRightX": 542,
+      "bottomRightY": 717,
+      "content": "धूपादिवासितान् भूयो जलैरापूरयेत् पृथक् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9730614446044525,
+        "minimumContentConfidenceScore": 0.9268019400222987,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 269,
+      "topLeftY": 718,
+      "bottomRightX": 538,
+      "bottomRightY": 743,
+      "content": "माणिक्यं मौक्तिकं वचं नीलं मरकतं तथा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9079775214320766,
+        "minimumContentConfidenceScore": 0.7353829686954887,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 269,
+      "topLeftY": 745,
+      "bottomRightX": 530,
+      "bottomRightY": 773,
+      "content": "प्रोक्तानि पञ्च रत्नानि निच्छिष्य तेषु पञ्चसु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9374709105509055,
+        "minimumContentConfidenceScore": 0.6668316329619911,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 269,
+      "topLeftY": 774,
+      "bottomRightX": 581,
+      "bottomRightY": 800,
+      "content": "वत्र देवं च मूर्तीच्च समभ्यर्च्य यथाविधि ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9529536852999336,
+        "minimumContentConfidenceScore": 0.7086707041202571,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 802,
+      "bottomRightX": 515,
+      "bottomRightY": 831,
+      "content": "अन्यत्र तु—सुवर्णं रजतं सुक्ता राजावर्त्तं प्रवालकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8762738522201173,
+        "minimumContentConfidenceScore": 0.4452087737474906,
+        "blockTypeConfidenceScore": 0.9998778254072664
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 267,
+      "topLeftY": 834,
+      "bottomRightX": 452,
+      "bottomRightY": 858,
+      "content": "रत्नपञ्चकमाख्यातम् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9855024022096339,
+        "minimumContentConfidenceScore": 0.942511720849808,
+        "blockTypeConfidenceScore": 0.9999606624830781
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 863,
+      "bottomRightX": 659,
+      "bottomRightY": 889,
+      "content": "गजान् अश्वान् शालाश्च गजाश्वशालां प्रोचयेदिति सम्बन्धः । ते गजा अश्वाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9074192811163283,
+        "minimumContentConfidenceScore": 0.5739057452895138,
+        "blockTypeConfidenceScore": 0.9998711513688372
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 890,
+      "bottomRightX": 659,
+      "bottomRightY": 917,
+      "content": "शक्तिजायत इति । तेषामित्यनुपज्यते । रोगाः प्रणख्यन्तीत्यत्रापि । अभि-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9678616370224636,
+        "minimumContentConfidenceScore": 0.852279837976933,
+        "blockTypeConfidenceScore": 0.9999934435319415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 918,
+      "bottomRightX": 659,
+      "bottomRightY": 946,
+      "content": "शिष्येति हरेदित्यन्तं पूर्वोक्ताभिषेकवल्लोरनुवादः ॥ १२३ ॥ १२४ ॥ १२५ ॥ १२६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9657250978411249,
+        "minimumContentConfidenceScore": 0.7484036807158482,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 947,
+      "bottomRightX": 622,
+      "bottomRightY": 976,
+      "content": "तत्रैव विशेषमाह । अन्यूनेव्यादिना ॥ १२७॥१२८॥१२९॥१३०॥१३१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8521995827710975,
+        "minimumContentConfidenceScore": 0.5836635453315119,
+        "blockTypeConfidenceScore": 0.9994700380728284
+      },
+      "type": "text"
+    }
+  ]
+}

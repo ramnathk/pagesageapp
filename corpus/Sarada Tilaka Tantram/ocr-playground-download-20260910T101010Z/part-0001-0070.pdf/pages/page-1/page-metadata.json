@@ -1,0 +1,28 @@
+{
+  "index": 0,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 712
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9319448227366532,
+    "minimumPageConfidenceScore": 0.19483286255605697
+  },
+  "blocks": [
+    {
+      "topLeftX": 92,
+      "topLeftY": 66,
+      "bottomRightX": 552,
+      "bottomRightY": 115,
+      "content": "# ŚĀRADĀ-TILAKA-TANTRAM",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987171533456116,
+        "minimumContentConfidenceScore": 0.9795631481598438,
+        "blockTypeConfidenceScore": 0.9546017776538791
+      },
+      "type": "title"
+    }
+  ]
+}

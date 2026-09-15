@@ -1,0 +1,418 @@
+{
+  "index": 31,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1019,
+    "width": 723
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9191733016347724,
+    "minimumPageConfidenceScore": 0.20016915193277682
+  },
+  "blocks": [
+    {
+      "topLeftX": 128,
+      "topLeftY": 71,
+      "bottomRightX": 153,
+      "bottomRightY": 90,
+      "content": "७४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7959874297660964,
+        "minimumContentConfidenceScore": 0.7959874297660964,
+        "blockTypeConfidenceScore": 0.9997741699912498
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 321,
+      "topLeftY": 66,
+      "bottomRightX": 426,
+      "bottomRightY": 91,
+      "content": "भारतातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7880715663576623,
+        "minimumContentConfidenceScore": 0.5971983730572331,
+        "blockTypeConfidenceScore": 0.8346758918999071
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 104,
+      "bottomRightX": 340,
+      "bottomRightY": 131,
+      "content": "दशमपटलामपि भुवनेशीध्याने—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6786233437685378,
+        "minimumContentConfidenceScore": 0.6561000155449133,
+        "blockTypeConfidenceScore": 0.9624983315977869
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 132,
+      "bottomRightX": 530,
+      "bottomRightY": 158,
+      "content": "दवेऽहुशामये प्रोक्ते वामे पाशमघेष्टदम् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8817621054064405,
+        "minimumContentConfidenceScore": 0.575175297020053,
+        "blockTypeConfidenceScore": 0.9989254113902947
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 166,
+      "bottomRightX": 292,
+      "bottomRightY": 192,
+      "content": "तन्नान्तरे सरस्वतीध्याने—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8474993584158024,
+        "minimumContentConfidenceScore": 0.7028587732044146,
+        "blockTypeConfidenceScore": 0.9999589936855495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 195,
+      "bottomRightX": 504,
+      "bottomRightY": 221,
+      "content": "साचस्रककलशोईवाड्युगलाच्चाधः समुद्रामयं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6640321010615368,
+        "minimumContentConfidenceScore": 0.5803010417461263,
+        "blockTypeConfidenceScore": 0.9967730799685405
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 223,
+      "bottomRightX": 595,
+      "bottomRightY": 249,
+      "content": "हस्तं दचिणमन्यतः सवरदं यस्माः करै पुस्तकम् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7846309700606157,
+        "minimumContentConfidenceScore": 0.4658173146864489,
+        "blockTypeConfidenceScore": 0.9999191826344888
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 253,
+      "bottomRightX": 316,
+      "bottomRightY": 278,
+      "content": "सौत्रामणीतन्त्रे पञ्चमीध्याने—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7523190449621497,
+        "minimumContentConfidenceScore": 0.558489973655134,
+        "blockTypeConfidenceScore": 0.9999364654825127
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 281,
+      "bottomRightX": 494,
+      "bottomRightY": 308,
+      "content": "चक्रं खड्गं सुपलमभयं दचिणाभिर्भुजाभिः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9281624359535677,
+        "minimumContentConfidenceScore": 0.8393630477193144,
+        "blockTypeConfidenceScore": 0.9999019003761905
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 310,
+      "bottomRightX": 553,
+      "bottomRightY": 336,
+      "content": "शङ्खं खेटं हलमपि वरं विभ्रती वामदेभिः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9089295807811634,
+        "minimumContentConfidenceScore": 0.6836432715514803,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 340,
+      "bottomRightX": 282,
+      "bottomRightY": 364,
+      "content": "तन्नान्तरे नित्याध्याने—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8421339569440145,
+        "minimumContentConfidenceScore": 0.6859999977065033,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 266,
+      "topLeftY": 370,
+      "bottomRightX": 386,
+      "bottomRightY": 393,
+      "content": "कपालमभयन्तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9682498390869112,
+        "minimumContentConfidenceScore": 0.9365695299403052,
+        "blockTypeConfidenceScore": 0.9834648491396378
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 266,
+      "topLeftY": 397,
+      "bottomRightX": 473,
+      "bottomRightY": 421,
+      "content": "दधानां दचिणैर्हस्तैः । इत्यादि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9299952077238366,
+        "minimumContentConfidenceScore": 0.8297312253000311,
+        "blockTypeConfidenceScore": 0.9998636431688657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 424,
+      "bottomRightX": 501,
+      "bottomRightY": 450,
+      "content": "अन्यत्रापि—पागं पताकां चक्षैऽपि शाङ्खं चापं वरं करैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.884534053266897,
+        "minimumContentConfidenceScore": 0.5412349988307835,
+        "blockTypeConfidenceScore": 0.9988693874716564
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 453,
+      "bottomRightX": 481,
+      "bottomRightY": 478,
+      "content": "दधानां वामपार्श्वैः सव्वैभरणभूषितैः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8456308639065401,
+        "minimumContentConfidenceScore": 0.6374771469295478,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 481,
+      "bottomRightX": 510,
+      "bottomRightY": 507,
+      "content": "अङ्गुष्ठं ततो दण्डं खड्गं वाणं तथाऽभयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8961307036347513,
+        "minimumContentConfidenceScore": 0.46658875416184065,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 510,
+      "bottomRightX": 523,
+      "bottomRightY": 536,
+      "content": "दधानां दचिणैर्हस्तैरासीनां पञ्चविष्टरे ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9725642513962142,
+        "minimumContentConfidenceScore": 0.8856911421651367,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 539,
+      "bottomRightX": 473,
+      "bottomRightY": 565,
+      "content": "कादिमतेऽपि—बुद्धि देव महेशान खूलसुखस्वरूपयोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8694164413739205,
+        "minimumContentConfidenceScore": 0.7656380643950185,
+        "blockTypeConfidenceScore": 0.9999350351575294
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 567,
+      "bottomRightX": 513,
+      "bottomRightY": 593,
+      "content": "ध्यानयोः कश्चैणां सिद्धिं विविधां फलयोगतः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9219971500149438,
+        "minimumContentConfidenceScore": 0.696432223529658,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 596,
+      "bottomRightX": 469,
+      "bottomRightY": 620,
+      "content": "तासां तत्तत्करैषूलेन्वायुधान्यथ शेषतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8635299261008568,
+        "minimumContentConfidenceScore": 0.7010916703383785,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 623,
+      "bottomRightX": 510,
+      "bottomRightY": 649,
+      "content": "गृहं वच्छे महेशानि क्रमेण त्वं हि सान्यतम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.788035957937644,
+        "minimumContentConfidenceScore": 0.26010136467087347,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 652,
+      "bottomRightX": 497,
+      "bottomRightY": 677,
+      "content": "वामदचिणयोः स्यातां द्विभुजै तु वराभयौ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8659328217575869,
+        "minimumContentConfidenceScore": 0.5884731622632686,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 680,
+      "bottomRightX": 501,
+      "bottomRightY": 706,
+      "content": "पाशाङ्कुशी चतुर्वोही षड्भुजै चापसायकौ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8727306390899578,
+        "minimumContentConfidenceScore": 0.7026657111176808,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 709,
+      "bottomRightX": 532,
+      "bottomRightY": 734,
+      "content": "चक्षैखड्गावष्टभुजै गदाशूले दयोदिते । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9260356364699155,
+        "minimumContentConfidenceScore": 0.7056045118584481,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 737,
+      "bottomRightX": 629,
+      "bottomRightY": 789,
+      "content": "अतो यत्र यत्र शक्तिध्याने वराभये तत्र तत्र प्रायोऽभयं दचिणै वामे वरमिति\nभ्रेयम् । यत्तुत्तरपट्टके—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8830620804504442,
+        "minimumContentConfidenceScore": 0.538521222447791,
+        "blockTypeConfidenceScore": 0.9977625714502119
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 793,
+      "bottomRightX": 515,
+      "bottomRightY": 818,
+      "content": "वामेनाभयसंयुक्तां वरदां दचिणैन तु । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9680661552701714,
+        "minimumContentConfidenceScore": 0.8493103199403907,
+        "blockTypeConfidenceScore": 0.9999896288992495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 821,
+      "bottomRightX": 504,
+      "bottomRightY": 847,
+      "content": "अन्यत्रापि—पुस्तकञ्चामयं वामे दचिणै चाचमालिकाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9476212601392294,
+        "minimumContentConfidenceScore": 0.7861570853904563,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 850,
+      "bottomRightX": 413,
+      "bottomRightY": 874,
+      "content": "वरदानरतां देवीम् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.970931349173562,
+        "minimumContentConfidenceScore": 0.8593998380485037,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 877,
+      "bottomRightX": 628,
+      "bottomRightY": 904,
+      "content": "एतत् स्वस्वगुरुसम्पदायानुसारेण तत्तेहेवताविशेषे बोहव्यमित्यलम् । क्रमादिति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8984124050779505,
+        "minimumContentConfidenceScore": 0.710282428938155,
+        "blockTypeConfidenceScore": 0.9962341089621456
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 906,
+      "bottomRightX": 628,
+      "bottomRightY": 932,
+      "content": "सौम्यकलादीनां श्वेतादयः । अनेन वर्णवस्त्रमाल्यभूषाणां ग्रहणम् । एव-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9049426808247036,
+        "minimumContentConfidenceScore": 0.673652257001459,
+        "blockTypeConfidenceScore": 0.999876276066191
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 934,
+      "bottomRightX": 274,
+      "bottomRightY": 959,
+      "content": "मषेऽपि भ्रेयम् ॥ १६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9237380198511316,
+        "minimumContentConfidenceScore": 0.7460738053842142,
+        "blockTypeConfidenceScore": 0.9982094696163968
+      },
+      "type": "text"
+    }
+  ]
+}

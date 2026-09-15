@@ -1,0 +1,431 @@
+{
+  "index": 31,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1022,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9437089737614128,
+    "minimumPageConfidenceScore": 0.12722906603522557
+  },
+  "blocks": [
+    {
+      "topLeftX": 159,
+      "topLeftY": 88,
+      "bottomRightX": 192,
+      "bottomRightY": 105,
+      "content": "२८४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.984548670813607,
+        "minimumContentConfidenceScore": 0.984548670813607,
+        "blockTypeConfidenceScore": 0.9981104604129747
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 359,
+      "topLeftY": 86,
+      "bottomRightX": 465,
+      "bottomRightY": 109,
+      "content": "# शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9521187144627513,
+        "minimumContentConfidenceScore": 0.939296379852683,
+        "blockTypeConfidenceScore": 0.6074460688414222
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 123,
+      "bottomRightX": 538,
+      "bottomRightY": 147,
+      "content": "तत्त्वन्यासं लिपिन्यासं मन्त्रन्यासञ्च विन्यसेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9310709366107977,
+        "minimumContentConfidenceScore": 0.8521106215605552,
+        "blockTypeConfidenceScore": 0.9987409489861385
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 151,
+      "bottomRightX": 493,
+      "bottomRightY": 175,
+      "content": "प्राणप्रतिष्ठामन्त्रेण प्रतिष्ठापनमाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9894818509745743,
+        "minimumContentConfidenceScore": 0.9760001898359764,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 179,
+      "bottomRightX": 538,
+      "bottomRightY": 205,
+      "content": "पूजाच्च मछुतीं कुर्यात् स्वतन्त्रोक्तां यथाविधि ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.846869883504969,
+        "minimumContentConfidenceScore": 0.5401956906862756,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 209,
+      "bottomRightX": 581,
+      "bottomRightY": 235,
+      "content": "यागहीनादिषु प्रायः संप्रोक्षणविधिः स्मृतः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.930306084708352,
+        "minimumContentConfidenceScore": 0.759948921942651,
+        "blockTypeConfidenceScore": 0.9999765163221908
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 237,
+      "bottomRightX": 525,
+      "bottomRightY": 261,
+      "content": "अन्यत्रापि—शालग्रामे मणी यन्त्रे मण्डले प्रतिमासु वा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9198717749847777,
+        "minimumContentConfidenceScore": 0.771609361232313,
+        "blockTypeConfidenceScore": 0.9997742685671689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 265,
+      "bottomRightX": 571,
+      "bottomRightY": 290,
+      "content": "नित्यपूजा हरेः कार्या न तु केवलभूतले ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.950539291874845,
+        "minimumContentConfidenceScore": 0.7289792312596834,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 294,
+      "bottomRightX": 301,
+      "bottomRightY": 319,
+      "content": "रामपूर्व्यतापनीवेऽपि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6493762869530043,
+        "minimumContentConfidenceScore": 0.6493762869530043,
+        "blockTypeConfidenceScore": 0.8655185043513047
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 322,
+      "bottomRightX": 519,
+      "bottomRightY": 346,
+      "content": "सोभयस्वाऽस्य देवस्य विग्रहो यन्त्रकल्पना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8782377896060345,
+        "minimumContentConfidenceScore": 0.5712438167267468,
+        "blockTypeConfidenceScore": 0.9998367099361437
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 350,
+      "bottomRightX": 581,
+      "bottomRightY": 374,
+      "content": "विना यन्त्रेण चेत् पूजा देवता न प्रसीदति ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9924902780049691,
+        "minimumContentConfidenceScore": 0.9374233272790982,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 379,
+      "bottomRightX": 267,
+      "bottomRightY": 401,
+      "content": "संहितायामपि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9644915778596356,
+        "minimumContentConfidenceScore": 0.9644915778596356,
+        "blockTypeConfidenceScore": 0.9971063665322567
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 406,
+      "bottomRightX": 499,
+      "bottomRightY": 430,
+      "content": "यन्त्रं मन्त्रमयं प्राहुर्देवता मन्त्ररूपिणी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.968942057998451,
+        "minimumContentConfidenceScore": 0.8659038224681446,
+        "blockTypeConfidenceScore": 0.9999742514560126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 436,
+      "bottomRightX": 516,
+      "bottomRightY": 459,
+      "content": "यन्त्रेणाऽपूजितो देवः सहसा न प्रसीदति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9805156053869911,
+        "minimumContentConfidenceScore": 0.8936115651769203,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 463,
+      "bottomRightX": 565,
+      "bottomRightY": 488,
+      "content": "तथा—सर्वेषामपि मन्त्राणां यन्त्रे पूजा प्रशस्तते । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9789265434007781,
+        "minimumContentConfidenceScore": 0.918406122146468,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 491,
+      "bottomRightX": 298,
+      "bottomRightY": 516,
+      "content": "ईशानशिवेनाप्युक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9071230524871412,
+        "minimumContentConfidenceScore": 0.9071230524871412,
+        "blockTypeConfidenceScore": 0.9819200735170428
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 518,
+      "bottomRightX": 525,
+      "bottomRightY": 543,
+      "content": "शक्तिं निजैक्षेन तथैव चक्रे चिते पटे वा यजनं न भूमौ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8784411472462211,
+        "minimumContentConfidenceScore": 0.4575156514622638,
+        "blockTypeConfidenceScore": 0.9999221623902257
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 546,
+      "bottomRightX": 637,
+      "bottomRightY": 572,
+      "content": "मोहादसी खण्डिलगां यजेचेद् स्वय्येत् त्रिवर्गादिति मन्त्रसिहाः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.860374028310339,
+        "minimumContentConfidenceScore": 0.4521006471742085,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 575,
+      "bottomRightX": 655,
+      "bottomRightY": 601,
+      "content": "शिवपूजा तु शिवमूर्तौ शिवलिङ्गे स्थिरे चले वा कार्या । तत्र चले पाषाणादि-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8844779418647778,
+        "minimumContentConfidenceScore": 0.5845285614240782,
+        "blockTypeConfidenceScore": 0.9999159645108857
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 604,
+      "bottomRightX": 655,
+      "bottomRightY": 629,
+      "content": "लिङ्गे यत् पञ्चस्रबादिलक्षणमुक्तं तदवश्यं द्रष्टव्यम् । रत्नलिङ्गादौ तु तत्तलक्षण-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8924479310210534,
+        "minimumContentConfidenceScore": 0.7034670915539634,
+        "blockTypeConfidenceScore": 0.9999797348316635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 631,
+      "bottomRightX": 440,
+      "bottomRightY": 655,
+      "content": "भावेऽपि न दोषः । तदुक्तं हयशीर्षपञ्चराचे—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9543560426406,
+        "minimumContentConfidenceScore": 0.7748715732782935,
+        "blockTypeConfidenceScore": 0.9999694833531786
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 660,
+      "bottomRightX": 517,
+      "bottomRightY": 685,
+      "content": "न कुर्याञ्जक्षणोहारं रत्नजानां चलात्मनाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8689065258470299,
+        "minimumContentConfidenceScore": 0.5239200169047076,
+        "blockTypeConfidenceScore": 0.9913283957609322
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 688,
+      "bottomRightX": 534,
+      "bottomRightY": 713,
+      "content": "सृ[स्व]प्रभा लक्षणन्त्रेषां स्वर्णजानामपि द्विज ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8143704031933201,
+        "minimumContentConfidenceScore": 0.5112029509032778,
+        "blockTypeConfidenceScore": 0.9999810460826691
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 716,
+      "bottomRightX": 528,
+      "bottomRightY": 742,
+      "content": "तस्मात् लक्षणोहारं कुर्यात् पाषाणलिङ्गवत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9289054375001445,
+        "minimumContentConfidenceScore": 0.6954851129139767,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 744,
+      "bottomRightX": 516,
+      "bottomRightY": 770,
+      "content": "अचलानां तैजसानां क्वचिदिष्वेत लक्षणम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9339057752768438,
+        "minimumContentConfidenceScore": 0.7394813639019719,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 773,
+      "bottomRightX": 515,
+      "bottomRightY": 798,
+      "content": "लक्षणं कल्पनीयन्तु स्वाप्यलिङ्गे यथाविधि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9563870527376913,
+        "minimumContentConfidenceScore": 0.8285011008304068,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 802,
+      "bottomRightX": 574,
+      "bottomRightY": 829,
+      "content": "चललिङ्गे कुशा[ऽङ्गुला]ग्रेण लक्षणं कल्पयेद् गुरुः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9474132662971684,
+        "minimumContentConfidenceScore": 0.780595597786707,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 832,
+      "bottomRightX": 576,
+      "bottomRightY": 856,
+      "content": "मनसा चिन्तवेद्यापि लक्षणं लिङ्गसंस्थितम् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.964779807394908,
+        "minimumContentConfidenceScore": 0.8144187466900742,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 156,
+      "topLeftY": 858,
+      "bottomRightX": 268,
+      "bottomRightY": 884,
+      "content": "सोमशम्भुनाऽपि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8743013537530588,
+        "minimumContentConfidenceScore": 0.8743013537530588,
+        "blockTypeConfidenceScore": 0.9957577713873034
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 887,
+      "bottomRightX": 495,
+      "bottomRightY": 912,
+      "content": "रत्नजे लक्षणोहारो न लौहै न सरिङ्गवे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9093501895167975,
+        "minimumContentConfidenceScore": 0.6985624527568957,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 915,
+      "bottomRightX": 517,
+      "bottomRightY": 940,
+      "content": "लिङ्गेषु च न लौहेषु न दृष्टं क्वचिदागमे ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9694843405374863,
+        "minimumContentConfidenceScore": 0.7983515307317345,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 259,
+      "topLeftY": 943,
+      "bottomRightX": 552,
+      "bottomRightY": 968,
+      "content": "स्वरूपं लक्षणं तैषां प्रभा रत्नेषु निर्मला । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9598827374250707,
+        "minimumContentConfidenceScore": 0.7220148761570196,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "index": 60,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1023,
+    "width": 730
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9850350798366414,
+    "minimumPageConfidenceScore": 0.3425355263880574
+  },
+  "blocks": [
+    {
+      "topLeftX": 310,
+      "topLeftY": 47,
+      "bottomRightX": 424,
+      "bottomRightY": 63,
+      "content": "INTRODUCTION",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999782054678554,
+        "minimumContentConfidenceScore": 0.9999782054678554,
+        "blockTypeConfidenceScore": 0.9999970289517748
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 597,
+      "topLeftY": 48,
+      "bottomRightX": 618,
+      "bottomRightY": 67,
+      "content": "57",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999964237340748,
+        "minimumContentConfidenceScore": 0.9999964237340748,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 81,
+      "bottomRightX": 620,
+      "bottomRightY": 126,
+      "content": "Verses 87-110 is a hymn to the Devī Ānandamayī (Bliss) who is Shabda Brahman and Cause of the Universe.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994930589923174,
+        "minimumContentConfidenceScore": 0.9358109747327078,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 128,
+      "bottomRightX": 620,
+      "bottomRightY": 483,
+      "content": "The hymn begins by saying \"O Mother! I sing Thy praise so that thereby my words may be purified. Thou art the primordial Mother of all. Thou hast created the bodies of Brahmā, Vishnu and Shiva and Thou dost create, maintain and withdraw into Thyself the three worlds.\" Again the hymn says (V. 91) that though the Devī is the first of all (preceded creation) yet She is in the first flush of Her youth; though She is the daughter of the rocky Mountain (Himālaya) yet is She soft (kind); though She is the Mother of the Vedas, She is not seen by them; though meditated upon, She is beyond the scope of the mind. It is again said (V. 102) that Shiva not satisfied with looking at and admiring Her with two eyes created in the excess of his adoration a third eye on his forehead the more fully to see the beauty of Her thighs.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998817669518357,
+        "minimumContentConfidenceScore": 0.8742198569584985,
+        "blockTypeConfidenceScore": 0.9999738938465109
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 279,
+      "topLeftY": 496,
+      "bottomRightX": 453,
+      "bottomRightY": 517,
+      "content": "## CHAPTER XXV.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9257289578933281,
+        "minimumContentConfidenceScore": 0.7772227528799793,
+        "blockTypeConfidenceScore": 0.9999483850412226
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 528,
+      "bottomRightX": 620,
+      "bottomRightY": 693,
+      "content": "This chapter deals with Yoga. It begins by saying (Vv. 1-3) that according to Vedānta the union of Jīva and Ātmā is Yoga; according to the Shaivas, the knowledge of the oneness of Shiva and Ātmā is Yoga; according to the Uttarāmnāya the realisation of the inseprateness of Shiva and Shakti is Yoga. The dualistic Vaishnavas and others say that the knowledge of the Purānapurusha is Yoga.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975929482020793,
+        "minimumContentConfidenceScore": 0.9369373630708637,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 693,
+      "bottomRightX": 620,
+      "bottomRightY": 763,
+      "content": "Purānapurusha, according to the dualistic Vaishnava, is Purushottama; Sānkhya says it is Purusha; Naiyāyikas say it is Ishvara.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987391620672622,
+        "minimumContentConfidenceScore": 0.8424364722880198,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 763,
+      "bottomRightX": 620,
+      "bottomRightY": 903,
+      "content": "The first thing, the aspirant for Yoga has to do, is (V.4) to conquer the six enemies, namely, Kāma (Desire for sexual and other enjoyment), Krodha (Urge to injure), Lobha (Thirst for wealth and the like), Moha (Ignorance of the Real, the Tattva), Mada (Pride of birth, wealth, learning and the like), Matsara (Envy).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996853343794371,
+        "minimumContentConfidenceScore": 0.9908576072529609,
+        "blockTypeConfidenceScore": 0.9999866487378297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 903,
+      "bottomRightX": 618,
+      "bottomRightY": 927,
+      "content": "These can be conquered by (V. 5) the eight limbs",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999733803180995,
+        "minimumContentConfidenceScore": 0.9999003509614339,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 934,
+      "bottomRightX": 156,
+      "bottomRightY": 951,
+      "content": "8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999984264621273,
+        "minimumContentConfidenceScore": 0.999984264621273,
+        "blockTypeConfidenceScore": 0.9989808027196839
+      },
+      "type": "footer"
+    }
+  ]
+}

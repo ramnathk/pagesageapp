@@ -1,0 +1,42 @@
+{
+  "index": 124,
+  "dimensions": {
+    "dpi": 124,
+    "height": 1024,
+    "width": 733
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.7918080781698174,
+    "minimumPageConfidenceScore": 0.05669335037673283,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 84,
+      "topLeftY": 32,
+      "bottomRightX": 321,
+      "bottomRightY": 55,
+      "content": "Sāradātilkam—IXth Paṭala",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 625,
+      "topLeftY": 41,
+      "bottomRightX": 657,
+      "bottomRightY": 59,
+      "content": "107",
+      "confidenceScores": null,
+      "type": "header"
+    },
+    {
+      "topLeftX": 123,
+      "topLeftY": 77,
+      "bottomRightX": 658,
+      "bottomRightY": 136,
+      "content": "ग & भ ; In major directed angles छं and in sub-directions angles लृं shall be written.",
+      "confidenceScores": null,
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "index": 56,
+  "dimensions": {
+    "dpi": 117,
+    "height": 1016,
+    "width": 705
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9515460567012812,
+    "minimumPageConfidenceScore": 0.3050094557545158,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 97,
+      "topLeftY": 41,
+      "bottomRightX": 332,
+      "bottomRightY": 66,
+      "content": "Śāradātilakam—IIIrd Paṭala",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9469984480828724,
+        "minimumContentConfidenceScore": 0.9433080876087641,
+        "blockTypeConfidenceScore": 0.9998537915587473
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 620,
+      "topLeftY": 49,
+      "bottomRightX": 641,
+      "bottomRightY": 66,
+      "content": "41",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999969005680498,
+        "minimumContentConfidenceScore": 0.9999969005680498,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 284,
+      "topLeftY": 85,
+      "bottomRightX": 491,
+      "bottomRightY": 108,
+      "content": "# SarvatoBhadra Maṇḍala",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9490909713767111,
+        "minimumContentConfidenceScore": 0.8519528492100928,
+        "blockTypeConfidenceScore": 0.8772510576281733
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 125,
+      "bottomRightX": 631,
+      "bottomRightY": 620,
+      "content": "![img-17.jpeg](img-17.jpeg)",
+      "imageId": "img-17.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 639,
+      "bottomRightX": 643,
+      "bottomRightY": 981,
+      "content": "109. Will be called Vithikā-13th (52 squares)—15th (60 squares) surrounds will be Doors, Shobha, Upashabha, & Astras shall be done.\n110. Padmamaṇḍala (Even to prepare Padma above maṇḍala is needed). The Lotus-area \\((6\\times 6)\\) shall be left. 1/12 of the length shall be extended and then 3 circles shall be done (equally) as shown in Padma kuṇḍa.\n111. The first surround is Karṇika, second is Keśara and third is for the leaves of the lotus and 1/12 portion extended is for endings of the petals.\n112. By the measurement of the third (leaves) circle (Eight) \\(8\\frac{1}{2}\\) moons shall be done (——) putting the 'r' upon the ending of Keśara.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9755805646817998,
+        "minimumContentConfidenceScore": 0.7094695754715873,
+        "blockTypeConfidenceScore": 0.9930234152374314
+      },
+      "type": "list"
+    }
+  ]
+}

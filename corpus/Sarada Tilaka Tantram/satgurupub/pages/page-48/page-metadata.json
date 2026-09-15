@@ -1,0 +1,94 @@
+{
+  "index": 47,
+  "dimensions": {
+    "dpi": 113,
+    "height": 1018,
+    "width": 691
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9570558113866794,
+    "minimumPageConfidenceScore": 0.27428032480682224,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 119,
+      "topLeftY": 47,
+      "bottomRightX": 143,
+      "bottomRightY": 67,
+      "content": "32",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998412384322287,
+        "minimumContentConfidenceScore": 0.9998412384322287,
+        "blockTypeConfidenceScore": 0.9999353585013988
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 551,
+      "topLeftY": 42,
+      "bottomRightX": 664,
+      "bottomRightY": 67,
+      "content": "Śāradātilkām",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8862867363170792,
+        "minimumContentConfidenceScore": 0.8862867363170792,
+        "blockTypeConfidenceScore": 0.9999859702952731
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 83,
+      "bottomRightX": 664,
+      "bottomRightY": 460,
+      "content": "50. In the middle of East and North-East Ācāryakuṇḍa shall done the measurement shall be in Hastas only.\n51. Caturaśra is an auspicious one and the scholars of Tāntric works have suggested 24 Aṅgulas (inches) for its measurement.\n52. Aṅgula is a unit of measurement i.e. for the length of the middle portion (Parva) of the middle finger of the right hand of Yajamāna.\n53. 1/8th of the Aṅgula is called one Yava. To prepare Yonikuṇḍa—Caturasra shall be divided 5 × 5 squares as shown in diagram No. 3.\n54. 1/8th of the length shall be extended in the north and 1/4 of the Karṇasutra shall be the redium to take half circle in the South-side. Adjoining all the points results in Yonikuṇḍa as shown in the diagram.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9815781086376274,
+        "minimumContentConfidenceScore": 0.4845058245822648,
+        "blockTypeConfidenceScore": 0.9669078218704256
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 476,
+      "bottomRightX": 327,
+      "bottomRightY": 538,
+      "content": "# योनिकुण्डम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8715339358284062,
+        "minimumContentConfidenceScore": 0.7548169263886502,
+        "blockTypeConfidenceScore": 0.9278708984914287
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 477,
+      "bottomRightX": 647,
+      "bottomRightY": 893,
+      "content": "![img-10.jpeg](img-10.jpeg)",
+      "imageId": "img-10.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9999609008813933
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 909,
+      "bottomRightX": 658,
+      "bottomRightY": 954,
+      "content": "55. The Caturasra shall be divided into 10 × 10 and 1/10 of the length shall be left in north and south sides.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9822937607239738,
+        "minimumContentConfidenceScore": 0.6192724304483316,
+        "blockTypeConfidenceScore": 0.9575434223189409
+      },
+      "type": "list"
+    }
+  ]
+}

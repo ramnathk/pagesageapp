@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""OCR a PDF through the Mistral OCR API and drop the output into books/<slug>/.
+"""OCR a PDF through the Mistral OCR API and drop the output into <slug>/ next to the source PDF (or under --out-root).
 
 Settings are hardcoded from docs/ocr-run-settings.md §1 (block confidence,
 markdown tables, image extraction, header/footer) -- this is the programmatic
@@ -27,12 +27,15 @@ import os
 import re
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 from pypdf import PdfReader, PdfWriter
 
 MAX_BYTES = 50 * 1024 * 1024
 MAX_PAGES_PER_REQUEST = 1000
+RATE_LIMIT_RETRIES = 5
+RATE_LIMIT_BACKOFF_SECONDS = 60
 FIXTURE = Path(__file__).parent.parent / "books/kalikapurana/pages/page-1/page-metadata.json"
 
 _CAMEL_RE = re.compile(r"_([a-z0-9])")
@@ -101,21 +104,34 @@ def chunk_pdf(pdf_path: Path, work_dir: Path) -> list[Path]:
 
 
 def ocr_chunk(client, pdf_path: Path):
+    from mistralai.client import errors
+
     uploaded = client.files.upload(
         file={"file_name": pdf_path.name, "content": open(pdf_path, "rb")},
         purpose="ocr",
     )
     signed = client.files.get_signed_url(file_id=uploaded.id)
-    response = client.ocr.process(
-        model="mistral-ocr-latest",
-        document={"type": "document_url", "document_url": signed.url},
-        include_blocks=True,
-        confidence_scores_granularity="block",
-        table_format="markdown",
-        include_image_base64=True,
-        extract_header=True,
-        extract_footer=True,
-    )
+
+    for attempt in range(RATE_LIMIT_RETRIES + 1):
+        try:
+            response = client.ocr.process(
+                model="mistral-ocr-latest",
+                document={"type": "document_url", "document_url": signed.url},
+                include_blocks=True,
+                confidence_scores_granularity="block",
+                table_format="markdown",
+                include_image_base64=True,
+                extract_header=True,
+                extract_footer=True,
+            )
+            break
+        except errors.SDKError as e:
+            if e.raw_response.status_code != 429 or attempt == RATE_LIMIT_RETRIES:
+                raise
+            wait = RATE_LIMIT_BACKOFF_SECONDS * (attempt + 1)
+            print(f"  rate limited, waiting {wait}s before retry ({attempt + 1}/{RATE_LIMIT_RETRIES})...")
+            time.sleep(wait)
+
     return to_camel(response.model_dump(mode="json"))
 
 
@@ -160,8 +176,12 @@ def verify(pages_root: Path, expected_pages: int) -> None:
         # confidence setting didn't take. Not all-scored -- an image-only
         # block legitimately has no content confidence (no caption to score).
         scored = [b for b in meta["blocks"] if (b.get("confidenceScores") or {}).get("averageContentConfidenceScore") is not None]
-        if meta["blocks"]:
-            assert scored, f"{p}: confidence didn't take -- 0 of {len(meta['blocks'])} blocks scored"
+        if meta["blocks"] and not scored:
+            # Mistral intermittently drops block-level confidence for a single
+            # page while the page-level average and neighboring pages are
+            # fine -- a warning, not a hard failure, so one flaky page doesn't
+            # abort a whole multi-hundred-page book.
+            print(f"  WARNING {p.name}: confidence didn't take -- 0 of {len(meta['blocks'])} blocks scored")
         unscored = len(meta["blocks"]) - len(scored)
         if unscored:
             print(f"  {p.name}: {unscored} block(s) with no content confidence (ok if image-only)")
@@ -175,8 +195,8 @@ def verify(pages_root: Path, expected_pages: int) -> None:
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("pdf", type=Path)
-    ap.add_argument("--slug", required=True, help="books/<slug>/ output directory name")
-    ap.add_argument("--out-root", type=Path, default=Path("books"), help="default: books/ (repo convention, see docs/book-storage.md)")
+    ap.add_argument("--slug", required=True, help="<slug>/ output directory name")
+    ap.add_argument("--out-root", type=Path, help="default: the source PDF's own directory (pass 'books' for the docs/book-storage.md convention instead)")
     ap.add_argument("--pages", help="spot-check a few pages first, e.g. '0' or '0-2' (0-indexed) -- per docs/ocr-run-settings.md §1a. Skips splitting/full-book verify.")
     args = ap.parse_args()
 
@@ -187,7 +207,8 @@ def main():
     from mistralai.client import Mistral
     client = Mistral(api_key=api_key)
 
-    out_dir = args.out_root / args.slug
+    out_root = args.out_root or args.pdf.resolve().parent
+    out_dir = out_root / args.slug
     raw_dir = out_dir / "_raw"  # cache only, gitignored -- see .gitignore
     raw_dir.mkdir(parents=True, exist_ok=True)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -221,7 +242,7 @@ def main():
         return
 
     source_dest = out_dir / "source.pdf"
-    if not source_dest.exists():
+    if not source_dest.exists() and source_dest.resolve() != args.pdf.resolve():
         source_dest.write_bytes(args.pdf.read_bytes())
 
     total_pages = len(PdfReader(args.pdf).pages)

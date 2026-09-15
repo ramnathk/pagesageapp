@@ -1,0 +1,81 @@
+{
+  "index": 68,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1018,
+    "width": 723
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9747115890313598,
+    "minimumPageConfidenceScore": 0.15518014715648157
+  },
+  "blocks": [
+    {
+      "topLeftX": 274,
+      "topLeftY": 45,
+      "bottomRightX": 387,
+      "bottomRightY": 61,
+      "content": "INTRODUCTION",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999783840585995,
+        "minimumContentConfidenceScore": 0.9999783840585995,
+        "blockTypeConfidenceScore": 0.9483128992232654
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 564,
+      "topLeftY": 46,
+      "bottomRightX": 585,
+      "bottomRightY": 66,
+      "content": "65",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997145752382884,
+        "minimumContentConfidenceScore": 0.9997145752382884,
+        "blockTypeConfidenceScore": 0.9999961486463206
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 76,
+      "bottomRightX": 588,
+      "bottomRightY": 508,
+      "content": "![img-1.jpeg](img-1.jpeg)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.8640979065370678
+      },
+      "type": "image",
+      "imageId": "img-1.jpeg"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 521,
+      "bottomRightX": 590,
+      "bottomRightY": 939,
+      "content": "7. This is a creative evolution, without any vikāra or diversifying change, in Saguna Shiva, caused by His will (Ishvara-chodita). In Him, the infinite energised conscious Being, there awakes, first of all, conscious energy, the Shakti or Mahāmāyā who is the Mother of the world and with whom He is one. This Shakti or, rather, Shiva-Shakti, rouses in Herself a cosmic creative vibration, not yet gathered in diversified centres, and is called Nāda. This infinite undifferentiated conscious vibratory energy becomes next somewhat consolidated (ghanibhūta), that is, attains a state of imminent differentiation (vyākaraṇonmukhatā). This is called Para (supreme) Bindu. He is more significantly called Shabda-Brahma, the universal conscious sound, the cosmic toll in which shape Saguna Shiva, the Parameshvara, rings out the creation as an endless diversity of conscious energy. (It should be remembered that mass and energy are interchangeable according to modern science). In the individual living being it is the Kundalinī energy. Shabda—Brahma is the first creative aspect of the Great God out of which evolve the differentiations of conscious energy in three forms, namely Bindu, the parent of will or volition, Bīja, the parent of perception or cognition, and Nāda, the parent of action which springs out of a combination of cognition and volition. (Cf. Parāsya shaktirvividhaiva shrūyate Svābhāviki jñānavalakriyā cha. Shvetāshvatara Up. VI. 8). In volition there is the play of desire, born of ignorance. In it, therefore, Tamas, that is, the blinding potency (guna) of Prakriti, pre-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9938608133684731,
+        "minimumContentConfidenceScore": 0.7525181509742163,
+        "blockTypeConfidenceScore": 0.9975977569168252
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 150,
+      "topLeftY": 948,
+      "bottomRightX": 161,
+      "bottomRightY": 963,
+      "content": "9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999427828150717,
+        "minimumContentConfidenceScore": 0.9999427828150717,
+        "blockTypeConfidenceScore": 0.9999709326024169
+      },
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "index": 15,
+  "dimensions": {
+    "dpi": 113,
+    "height": 1020,
+    "width": 693
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.6499142344229891,
+    "minimumPageConfidenceScore": 0.06287795832150286,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 96,
+      "topLeftY": 175,
+      "bottomRightX": 610,
+      "bottomRightY": 276,
+      "content": "good and all, but being an unifed Y is a kind of an unifed and Y\nvied you of, we had to use it like the people who are\nhas nothing, and that's some kind of the kind of\npersonally you are in a way of our life.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.3285594743200323,
+        "minimumContentConfidenceScore": 0.06583752469639814,
+        "blockTypeConfidenceScore": 0.9970300450809566
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 284,
+      "bottomRightX": 610,
+      "bottomRightY": 385,
+      "content": "you do not want to know that all he is doing so much? I am a bit\nno change you are a bit, you are not to be done for a bit, and\nredued by the world, and the world is not to be done for a bit, and\ncould not have yet you are not to be done for a bit, and",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.4628002385821599,
+        "minimumContentConfidenceScore": 0.07004260422086615,
+        "blockTypeConfidenceScore": 0.9999679337281997
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 390,
+      "bottomRightX": 610,
+      "bottomRightY": 491,
+      "content": "bong, and not to be a bit of the way of the world, and\nto be a bit of the world, and the world is a bit of the world\nof the world, and the world is a bit of the world, and the world is a bit of the world.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.734392953422215,
+        "minimumContentConfidenceScore": 0.1292050897805551,
+        "blockTypeConfidenceScore": 0.9999763971175267
+      },
+      "type": "text"
+    }
+  ]
+}

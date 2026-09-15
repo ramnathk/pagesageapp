@@ -1,0 +1,158 @@
+{
+  "index": 5,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1022,
+    "width": 716
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.8983616872990954,
+    "minimumPageConfidenceScore": 0.1233074656791262
+  },
+  "blocks": [
+    {
+      "topLeftX": 145,
+      "topLeftY": 69,
+      "bottomRightX": 180,
+      "bottomRightY": 90,
+      "content": "१८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7882401703045626,
+        "minimumContentConfidenceScore": 0.7882401703045626,
+        "blockTypeConfidenceScore": 0.9997738401089762
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 338,
+      "topLeftY": 64,
+      "bottomRightX": 445,
+      "bottomRightY": 89,
+      "content": "शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9249263017416436,
+        "minimumContentConfidenceScore": 0.9116207617097686,
+        "blockTypeConfidenceScore": 0.9415030263750154
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 200,
+      "topLeftY": 98,
+      "bottomRightX": 541,
+      "bottomRightY": 169,
+      "content": "# अष्टादशांश्चित्ते च न्यसेदेकं बहिर्बुधः ।\nअमयेतेन मानेन हतं कुण्डमनुत्तमम् ॥ ५८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8209426621506224,
+        "minimumContentConfidenceScore": 0.5661502272634747,
+        "blockTypeConfidenceScore": 0.677323425731944
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 143,
+      "topLeftY": 183,
+      "bottomRightX": 646,
+      "bottomRightY": 268,
+      "content": "विन्यासाद् ब्रह्मस्रजान्तात् तदभावधिलम्बनात् ॥ इति\nकादिमते षट्त्रिंशदधिकशताङ्गुलानि न्यूनानि समभुजताऽस्ति । पश्चवतिपरिधि-\nरेखाभिप्रायं चैदं लचणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8757904753162549,
+        "minimumContentConfidenceScore": 0.6277077416696364,
+        "blockTypeConfidenceScore": 0.9990851910605628
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 143,
+      "topLeftY": 269,
+      "bottomRightX": 646,
+      "bottomRightY": 410,
+      "content": "“त्रिभागहृदितो मत्स्यैस्त्रिभिर्नैशाचरं भवेत्” इति कामिकेऽपि ।\nतत्र चतुर्वर्गचिन्तामणिकारैः स्थानत्रये भागचयहृदिरिति व्याख्यातम् । तन्मते\nचतुःपञ्चाङ्गुलान्धधिकानि । अन्यैस्तु अग्रे त्रंगशहृदिः उभयपार्श्वे अहोर्हेतया\nएकांशहृदिरिति व्याख्यातम् । तन्मते चतुःपञ्चाङ्गुलानि न्यूनानि । उभयमतेऽपि\nविषमभुजतैवैत्यलम् ॥ ५९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8840143478179313,
+        "minimumContentConfidenceScore": 0.31934748675750374,
+        "blockTypeConfidenceScore": 0.9996567950896345
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 143,
+      "topLeftY": 410,
+      "bottomRightX": 646,
+      "bottomRightY": 523,
+      "content": "चतुरस्त्रप्रकृतितया हतं कुण्डमाह अष्टादशेति । चेत्ते पूर्ववचतुरसमध्यसूत्रे\nअष्टादशांश्चिष्टादशधा विभक्ते एकमंशं बहिः कश्चिन्नपि सूत्रे वर्हयेत् । तेन मानेन\nमध्यात् तन्मानेन वहितमानेन अमयेत् तदा हतं पूर्वाभिमुखं कुण्डम् । न विद्यते\nउत्तमं यच्चादित्यनुत्तमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8869173329726445,
+        "minimumContentConfidenceScore": 0.5609849496842456,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 143,
+      "topLeftY": 525,
+      "bottomRightX": 647,
+      "bottomRightY": 766,
+      "content": "अत्र चेत्तोपपत्तिः । तत्राष्टादशांशः १ अङ्गुलं २ यवौ ५ युकाः ।\nतत्र हते क्ते व्यासे एतद्विगुणं २ अङ्गुले ५ यवाः २ यूके एतावहृदिते तदा\n२६ अङ्गुलानि एकाङ्गुलस्य हीं दतीयांशी । अयं व्यासः २६$^{१}$ सर्वश्रितः $^{१०}$ ।\nअथवा यच्चकदुक्तप्रकारेणैव न्यासः । तत्र हीं अष्टादशांशी तेन एको नवमांशः तस्य\nसमच्छेदार्थे न्यासः $^{१४}$ समच्छेदौ $^{१५}$ योगः $^{१६}$ त्रिभिरपवर्तितः स एवाङ्गः ।\nततो “व्यासस्य वर्गे” इत्यादिप्रकारेण लब्धं चेत्तफलं पञ्चशती अष्टाधिकानि पञ्चाशद्\nअङ्गुलानि । तेनाष्टादशाङ्गुलं चेत्तं न्यूनं भवति । तेन चेत्तफलाव्यभिचारी\nसर्वोतुगतप्रकारस्तूच्यते—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9000868416135133,
+        "minimumContentConfidenceScore": 0.4482931688496262,
+        "blockTypeConfidenceScore": 0.9996662062353423
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 244,
+      "topLeftY": 768,
+      "bottomRightX": 503,
+      "bottomRightY": 795,
+      "content": "हतकुण्डे मध्यसूत्रं चतुर्विंशतिधा भजेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9335004614532039,
+        "minimumContentConfidenceScore": 0.754913066164082,
+        "blockTypeConfidenceScore": 0.8825995197840776
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 244,
+      "topLeftY": 796,
+      "bottomRightX": 480,
+      "bottomRightY": 823,
+      "content": "एकांशपञ्चविंशांशसहितं साहैमंशकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9278130071531492,
+        "minimumContentConfidenceScore": 0.8685529634960887,
+        "blockTypeConfidenceScore": 0.9991042300659947
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 244,
+      "topLeftY": 824,
+      "bottomRightX": 541,
+      "bottomRightY": 851,
+      "content": "बहिर्न्यस्य अमन्यध्याद् हतं कुण्डमितीरितम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.792110293592441,
+        "minimumContentConfidenceScore": 0.27961139169654686,
+        "blockTypeConfidenceScore": 0.9957860223118866
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 143,
+      "topLeftY": 852,
+      "bottomRightX": 646,
+      "bottomRightY": 948,
+      "content": "अत्र साहैमंशकमङ्गुलं चत्वारो यवाः एकस्य पञ्चविंशांशाः २ यूके ४ लिख्या अहे-\nसहिताः । हते क्ते एतद्विगुणं ३ अङ्गुलानि ० यवाः ५ युकाः १ लिख्या । तेन\nसर्वस्य व्यासस्य न्यासः २७$^{१}$ अयं सर्वश्रितः $^{१०}$ “व्यासस्य वर्गे मनवान्नि”",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9519608008192946,
+        "minimumContentConfidenceScore": 0.48518667240836644,
+        "blockTypeConfidenceScore": 0.9995105279186625
+      },
+      "type": "text"
+    }
+  ]
+}

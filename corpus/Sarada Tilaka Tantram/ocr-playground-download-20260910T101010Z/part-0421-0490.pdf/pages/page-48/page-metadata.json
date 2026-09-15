@@ -1,0 +1,93 @@
+{
+  "index": 47,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1023,
+    "width": 732
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.8967760153944769,
+    "minimumPageConfidenceScore": 0.1851759522830412
+  },
+  "blocks": [
+    {
+      "topLeftX": 183,
+      "topLeftY": 83,
+      "bottomRightX": 215,
+      "bottomRightY": 103,
+      "content": "३००",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.47169474946679996,
+        "minimumContentConfidenceScore": 0.47169474946679996,
+        "blockTypeConfidenceScore": 0.9992083798942152
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 372,
+      "topLeftY": 78,
+      "bottomRightX": 478,
+      "bottomRightY": 101,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8266584563640995,
+        "minimumContentConfidenceScore": 0.7398403302593387,
+        "blockTypeConfidenceScore": 0.9392665158752522
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 114,
+      "bottomRightX": 552,
+      "bottomRightY": 144,
+      "content": "अङ्गेनारीश्वरः प्रोक्तो देवता तत्त्वविदिभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8382639352661041,
+        "minimumContentConfidenceScore": 0.5627469643464215,
+        "blockTypeConfidenceScore": 0.7956962683949147
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 144,
+      "bottomRightX": 594,
+      "bottomRightY": 176,
+      "content": "हसा षड्दौर्धयुक्तेन कुर्यादङ्गानि देशिकः ॥ ४०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8038777918298141,
+        "minimumContentConfidenceScore": 0.6330196705545956,
+        "blockTypeConfidenceScore": 0.9955689235607438
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 238,
+      "topLeftY": 180,
+      "bottomRightX": 610,
+      "bottomRightY": 207,
+      "content": "तथा—यादीन् धातुप्राणशक्तिकौधावानात्मने युतान् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9046881327710702,
+        "minimumContentConfidenceScore": 0.6504438045421429,
+        "blockTypeConfidenceScore": 0.9976679952193733
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 205,
+      "bottomRightX": 509,
+      "bottomRightY": 229,
+      "content": "अन्यत्रापि—जीवं शक्तिं क्रोधमप्यात्मने तान् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9576389453956132,
+        "minimumContentConfidenceScore": 0.8663680573968813,
+        "blockTypeConfidenceScore": 0.9952464646376488
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "index": 159,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1023,
+    "width": 745
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9645550210197018,
+    "minimumPageConfidenceScore": 0.2539145261533548,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 127,
+      "topLeftY": 29,
+      "bottomRightX": 160,
+      "bottomRightY": 49,
+      "content": "142",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999685297375228,
+        "minimumContentConfidenceScore": 0.9999685297375228,
+        "blockTypeConfidenceScore": 0.9999970289517748
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 556,
+      "topLeftY": 14,
+      "bottomRightX": 685,
+      "bottomRightY": 43,
+      "content": "Śāradātilakam",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9205156837172943,
+        "minimumContentConfidenceScore": 0.9205156837172943,
+        "blockTypeConfidenceScore": 0.9997813725017396
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 65,
+      "bottomRightX": 695,
+      "bottomRightY": 452,
+      "content": "163. I meditate upon you with all devotions always as the illuminating thunderbolts, adorned with high-quality ornaments, by new hairheap implied Trivati (the beautiest middle part of ladies) the middle part—Oh the supreme of the worlds.\n\n164. Let us meditate Her in the heart as She brings the beauty of blue lotuses, by shining like sun, her hair-dressing has been beautified by Kadamba flowers. She is Mātaṅgakanyā (daughter) of Himālaya).\n\n165. Oh Maheśi, I meditate you as smiling faced, reddish-cheeked beautified-lipped, having vast eyes and decorated by ornaments.\n\n166. One who meditates Mātaṅgini by this invocation as She is the wife of Śaṅkara and Devatā of words-will attain unending wealth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917128565043001,
+        "minimumContentConfidenceScore": 0.6723076674042063,
+        "blockTypeConfidenceScore": 0.9464445762063258
+      },
+      "type": "list"
+    }
+  ]
+}

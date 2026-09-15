@@ -1,0 +1,54 @@
+{
+  "index": 40,
+  "dimensions": {
+    "dpi": 117,
+    "height": 1023,
+    "width": 696
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9567754759349408,
+    "minimumPageConfidenceScore": 0.290627642845633,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 59,
+      "topLeftY": 48,
+      "bottomRightX": 287,
+      "bottomRightY": 71,
+      "content": "Śāradātilakam—IInd Paṭala",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8601237540760232,
+        "minimumContentConfidenceScore": 0.8521286137979442,
+        "blockTypeConfidenceScore": 0.9998819498503118
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 577,
+      "topLeftY": 50,
+      "bottomRightX": 602,
+      "bottomRightY": 70,
+      "content": "25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999871255623688,
+        "minimumContentConfidenceScore": 0.9999871255623688,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 45,
+      "topLeftY": 91,
+      "bottomRightX": 604,
+      "bottomRightY": 337,
+      "content": "151. A disciple shall keep the Upadeśas (Mantra, Pūjā and Rahasyas) and he shall perform Sandhyā thrice a day regularly, and he shall know the Āgamācharas.\n152. He is only eligible for studentship and none-else ; who has the above characters.\n153. To ascertain the fitness of the student, it takes one year in the case of Brahmins, two years for Kṣatriya, three years for Vāṅśya, and four years for a Śūdra. (Thus after having the keen examination only) a candidate is eligible for studentship in Dīkṣā, Yāga and Vratas. etc.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9887842206810266,
+        "minimumContentConfidenceScore": 0.592518003338339,
+        "blockTypeConfidenceScore": 0.9706477854599991
+      },
+      "type": "list"
+    }
+  ]
+}

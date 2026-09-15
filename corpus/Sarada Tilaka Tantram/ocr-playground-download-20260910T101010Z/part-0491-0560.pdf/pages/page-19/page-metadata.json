@@ -1,0 +1,314 @@
+{
+  "index": 18,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1023,
+    "width": 715
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9253471854879883,
+    "minimumPageConfidenceScore": 0.096632039480664
+  },
+  "blocks": [
+    {
+      "topLeftX": 274,
+      "topLeftY": 78,
+      "bottomRightX": 374,
+      "bottomRightY": 97,
+      "content": "सप्तमः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8981100439719412,
+        "minimumContentConfidenceScore": 0.881898949435191,
+        "blockTypeConfidenceScore": 0.9954487662706282
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 550,
+      "topLeftY": 79,
+      "bottomRightX": 585,
+      "bottomRightY": 100,
+      "content": "४११",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.96916267000974,
+        "minimumContentConfidenceScore": 0.96916267000974,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 112,
+      "bottomRightX": 473,
+      "bottomRightY": 145,
+      "content": "उत्पलानि प्रशस्तानि सिन्धुवाराङ्कुराणि च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9345584661026154,
+        "minimumContentConfidenceScore": 0.7378229491908883,
+        "blockTypeConfidenceScore": 0.9988220517079268
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 147,
+      "bottomRightX": 518,
+      "bottomRightY": 179,
+      "content": "भजन् सरखतौ नित्यमेतानि परिवर्जयेत् ॥ ११४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9274342251229458,
+        "minimumContentConfidenceScore": 0.8065838915482605,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 184,
+      "bottomRightX": 455,
+      "bottomRightY": 215,
+      "content": "ब्रह्मातं रञ्जनं विलम्बं करङ्गं लशुनन्तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6188330031524775,
+        "minimumContentConfidenceScore": 0.34629486721841524,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 218,
+      "bottomRightX": 525,
+      "bottomRightY": 254,
+      "content": "तैलं पलाग्रहुं पिण्डाकं शाङ्क्षाष्टमपि भोजने ॥ ११५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7976956247263854,
+        "minimumContentConfidenceScore": 0.5134608883573394,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 254,
+      "bottomRightX": 477,
+      "bottomRightY": 291,
+      "content": "सर्वे पर्युषितं त्याज्यं सदा सारखतार्यिना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9239151315194412,
+        "minimumContentConfidenceScore": 0.7332573188220618,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 294,
+      "bottomRightX": 535,
+      "bottomRightY": 329,
+      "content": "नाचरेद्विशि ताम्बूलं स्त्रियं गच्छेद्विदा न च ॥ ११६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.904955912601478,
+        "minimumContentConfidenceScore": 0.6336689063890996,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 331,
+      "bottomRightX": 502,
+      "bottomRightY": 363,
+      "content": "न सन्ध्ययोः खपेज्जातु नाशुचिः किञ्चिदुचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9228514939268604,
+        "minimumContentConfidenceScore": 0.7702703082489865,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 366,
+      "bottomRightX": 535,
+      "bottomRightY": 398,
+      "content": "प्रदोषेषु भवेन्नौनी दिग्वस्त्रां न विलोकयेत् ॥ ११७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9252751417475275,
+        "minimumContentConfidenceScore": 0.7239061847111022,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 402,
+      "bottomRightX": 495,
+      "bottomRightY": 434,
+      "content": "न पुष्पितां स्त्रियं गच्छेद्व निन्देद्वामलोचनाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8993811372784104,
+        "minimumContentConfidenceScore": 0.6804570400543252,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 438,
+      "bottomRightX": 530,
+      "bottomRightY": 471,
+      "content": "न मृषा वचनं ब्रूयाद्वाक्रामेत् पुस्तकं सुधीः ॥ ११८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.893756646143468,
+        "minimumContentConfidenceScore": 0.5134898549490177,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 475,
+      "bottomRightX": 475,
+      "bottomRightY": 506,
+      "content": "अचराख्यानि पलाणि नोपेच्छेत न लङ्कयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7943034064322719,
+        "minimumContentConfidenceScore": 0.5514596530241653,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 509,
+      "bottomRightX": 477,
+      "bottomRightY": 544,
+      "content": "चतुर्दशाष्टमीपर्वप्रतिपदृग्रहणेषु च ॥ ११९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9594740847809112,
+        "minimumContentConfidenceScore": 0.8524810438701246,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 546,
+      "bottomRightX": 462,
+      "bottomRightY": 581,
+      "content": "संक्रमेषु च सर्वेषु विद्यां नैव पठेद् बुधः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9683795579142598,
+        "minimumContentConfidenceScore": 0.8932061878397383,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 584,
+      "bottomRightX": 532,
+      "bottomRightY": 617,
+      "content": "व्याख्याने सन्ध्यजैन्द्रिद्रामालखं जृम्भनं पुनः ॥ १२०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9129513926156827,
+        "minimumContentConfidenceScore": 0.7053274923343434,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 619,
+      "bottomRightX": 444,
+      "bottomRightY": 649,
+      "content": "क्रोधं निष्टीवनं तद्वन्नीचाङ्कस्पर्शनन्तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8302240635460072,
+        "minimumContentConfidenceScore": 0.5438587234720923,
+        "blockTypeConfidenceScore": 0.9999858142961154
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 651,
+      "bottomRightX": 477,
+      "bottomRightY": 683,
+      "content": "मनुष्यसर्पमार्जारमगङ्गुकनकुलादयः ॥ १२१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9332407915207045,
+        "minimumContentConfidenceScore": 0.7999348062558546,
+        "blockTypeConfidenceScore": 0.999823958874181
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 683,
+      "bottomRightX": 590,
+      "bottomRightY": 822,
+      "content": "एतानि वच्छमाणानि भोजने परिवर्जयेदिति सम्बन्धः । ब्रह्मातं अवार इति\nकान्यकुलभाषायाम् । रञ्जनं गाजर इति प्रसिद्धम् । कलङ्कं क्षणबीजः\nफलविशेषः कलिङ्गङ् इति गुर्जरभाषायां खर्वुजा इति गौडभाषायाम् । रोड इति\nकान्यकुलभाषायाम् । तैलं प्रत्यर्चं व्यञ्जनाद्यसम्पृक्तम् । शाङ्क्षाष्टं सिंघाङ् इति\nकान्यकुलभाषायाम् । साङ्क्षाष्टमित्यपपाठः साङ्क्षाष्टभोजनस्य विहितत्वात् । यदाहुः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8828849518411204,
+        "minimumContentConfidenceScore": 0.3670207316000616,
+        "blockTypeConfidenceScore": 0.9992225259202394
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 825,
+      "bottomRightX": 444,
+      "bottomRightY": 849,
+      "content": "दानं प्रतिग्रहो होमो भोजनं बलिरेव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9552601871307665,
+        "minimumContentConfidenceScore": 0.8642140993008325,
+        "blockTypeConfidenceScore": 0.9992675189857811
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 853,
+      "bottomRightX": 500,
+      "bottomRightY": 880,
+      "content": "साङ्क्षाष्टेन सदा काथेमसुरेभ्योऽन्यथा भवेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.937716415797162,
+        "minimumContentConfidenceScore": 0.6599004268242696,
+        "blockTypeConfidenceScore": 0.9999789004002659
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 881,
+      "bottomRightX": 590,
+      "bottomRightY": 938,
+      "content": "सर्वे पर्युषितं छतपक्रमपि । नाचरेद्विशि ताम्बूलमित्यस्यायमर्थः । रात्रौ सुखे\nताम्बूलं कल्ला न शयनं काथेमित्यर्थः । स्मृतिरपि—“ताम्बूलं वदनात् त्यजेत्” इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9108038923569292,
+        "minimumContentConfidenceScore": 0.3989410171987319,
+        "blockTypeConfidenceScore": 0.9999893904859
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 939,
+      "bottomRightX": 569,
+      "bottomRightY": 965,
+      "content": "दिग्वस्त्रां नन्नां स्त्रीयामपि ॥ ११३॥११४॥११५॥११६॥११७॥११८॥११९॥१२० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8610577541747602,
+        "minimumContentConfidenceScore": 0.5081131551106888,
+        "blockTypeConfidenceScore": 0.9877694090678784
+      },
+      "type": "text"
+    }
+  ]
+}

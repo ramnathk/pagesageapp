@@ -1,0 +1,161 @@
+{
+  "index": 23,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 716
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9563955355428065,
+    "minimumPageConfidenceScore": 0.09496396054550242
+  },
+  "blocks": [
+    {
+      "topLeftX": 129,
+      "topLeftY": 31,
+      "bottomRightX": 152,
+      "bottomRightY": 51,
+      "content": "२०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.951171193501181,
+        "minimumContentConfidenceScore": 0.951171193501181,
+        "blockTypeConfidenceScore": 0.9905479611312684
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 337,
+      "topLeftY": 28,
+      "bottomRightX": 435,
+      "bottomRightY": 53,
+      "content": "शारदातिलकम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9104481028198168,
+        "minimumContentConfidenceScore": 0.9104481028198168,
+        "blockTypeConfidenceScore": 0.8032083789260992
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 66,
+      "bottomRightX": 179,
+      "bottomRightY": 91,
+      "content": "विषया:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.965967287678794,
+        "minimumContentConfidenceScore": 0.965967287678794,
+        "blockTypeConfidenceScore": 0.9357489999749509
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 325,
+      "topLeftY": 66,
+      "bottomRightX": 374,
+      "bottomRightY": 91,
+      "content": "पृष्ठाङ्कः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8853094936191218,
+        "minimumContentConfidenceScore": 0.8853094936191218,
+        "blockTypeConfidenceScore": 0.9899717748851238
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 114,
+      "bottomRightX": 317,
+      "bottomRightY": 143,
+      "content": "# **वयोविंशः पटलः**",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8430443620411454,
+        "minimumContentConfidenceScore": 0.6052453049577969,
+        "blockTypeConfidenceScore": 0.9305178300906625
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 160,
+      "bottomRightX": 374,
+      "bottomRightY": 920,
+      "content": "|  अथ त्रास्वकप्रकरणम् | ८२७  |\n| --- | --- |\n|  * चौतत्रास्वकसमन्वः | ”  |\n|  ऋष्यादि | ”  |\n|  ध्यानम् । पुरखरणादि | ८२८  |\n|  * तन्नान्तरोक्तत्रास्वकयन्वम् | ८३०  |\n|  शताचरसमन्वः | ८३१  |\n|  षड्वन्यासः । वर्णन्यासः | ”  |\n|  ध्यानम् | ”  |\n|  पुरखरणादि | ८३२  |\n|  अथ वरुणप्रकरणम् | ८३४  |\n|  वारुषी ऋक् | ”  |\n|  ऋष्यादि | ”  |\n|  ध्यानम् | ”  |\n|  पुरखरणादि | ”  |\n|  अथ प्राणप्रतिष्ठाप्रकरणम् | ८३६  |\n|  प्राणप्रतिष्ठामन्वः | ”  |\n|  ऋष्यादि | ८३७  |\n|  * पञ्चपादाचार्यमेतम् | ”  |\n|  ध्यानम् । पुरखरणादि | ८३८  |\n|  पुनलीप्रयोगः | ८४०  |\n|  * ऋताप्राणप्रतिष्ठाप्रकारः | ८४१  |\n|  प्राणप्रतिष्ठायन्तम् | ८४२  |\n|  अथ मुद्राप्रकरणम् | ”  |\n|  * मुद्राप्रबन्ध्युत्पत्तिः | ”  |\n|  आवाहन्यादिपञ्चमुद्राः | ८४३  |\n|  धेनुमुद्रा | ”  |\n|  मण्डामुद्रा | ८४४  |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9361983373906565,
+        "minimumContentConfidenceScore": 0.7351940004380437,
+        "blockTypeConfidenceScore": 0.7237610273968805
+      },
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 387,
+      "topLeftY": 66,
+      "bottomRightX": 439,
+      "bottomRightY": 91,
+      "content": "विषया:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996616744885581,
+        "minimumContentConfidenceScore": 0.9996616744885581,
+        "blockTypeConfidenceScore": 0.9999438555760236
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 586,
+      "topLeftY": 66,
+      "bottomRightX": 636,
+      "bottomRightY": 91,
+      "content": "पृष्ठाङ्कः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997228000208912,
+        "minimumContentConfidenceScore": 0.9997228000208912,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 387,
+      "topLeftY": 96,
+      "bottomRightX": 636,
+      "bottomRightY": 805,
+      "content": "|  अथ मालाप्रकरणम् | ८४४  |\n| --- | --- |\n|  अचमालालचणम् | ”  |\n|  * अचमालाशब्दव्युत्पत्तिः | ”  |\n|  मालामेदे फलमेदः | ८४५  |\n|  * विविधतन्त्रोक्ताचमालाविधिः | ८४६  |\n|  * शैवागमोक्तजपप्रकारः | ८४७  |\n|  * अङ्गुलिपवेणि जपविधिः | ८४८  |\n|  अथ षट्कर्मप्रकरणम् | ८४८  |\n|  षट्कर्माणि | ”  |\n|  षट्कर्मदेवताः | ”  |\n|  षट्कर्मदिङ्निरूपणम् | ”  |\n|  * पुष्पलचणम् | ”  |\n|  अङ्गोरात्रमध्यं ऋतुकालाः | ८५०  |\n|  आसनानि | ८५१  |\n|  षण्मुद्राः | ”  |\n|  भूतोदयनियमः | ”  |\n|  मन्त्रवोजवर्णाः | ८५२  |\n|  यथनलचणम् | ८५६  |\n|  विदर्भलचणम् | ”  |\n|  सम्पुटलचणम् | ”  |\n|  रोधनलचणम् | ”  |\n|  योगलचणम् | ८५७  |\n|  पञ्चलचणम् | ”  |\n|  षट्कर्मोक्तमन्त्रवर्णाः | ८५८  |\n|  * यन्त्राधारनिर्णयः | ८५८  |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.937755377204028,
+        "minimumContentConfidenceScore": 0.726260929905795,
+        "blockTypeConfidenceScore": 0.9992444268070766
+      },
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 823,
+      "bottomRightX": 571,
+      "bottomRightY": 858,
+      "content": "# **चतुर्विंशः पटलः**",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9906305787475757,
+        "minimumContentConfidenceScore": 0.9735165726088042,
+        "blockTypeConfidenceScore": 0.9973882875940601
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 387,
+      "topLeftY": 869,
+      "bottomRightX": 630,
+      "bottomRightY": 923,
+      "content": "|  अथ यन्त्रप्रकरणम् | ८६०  |\n| --- | --- |\n|  * यन्त्रशब्दव्युत्पत्तिः | ”  |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992541349393861,
+        "minimumContentConfidenceScore": 0.9984311716815,
+        "blockTypeConfidenceScore": 0.9992533540413328
+      },
+      "type": "table",
+      "tableId": null
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "index": 52,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1023,
+    "width": 718
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9195942160461915,
+    "minimumPageConfidenceScore": 0.1655415066026099
+  },
+  "blocks": [
+    {
+      "topLeftX": 264,
+      "topLeftY": 82,
+      "bottomRightX": 361,
+      "bottomRightY": 102,
+      "content": "प्रथमः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.980426764586038,
+        "minimumContentConfidenceScore": 0.9638198522385255,
+        "blockTypeConfidenceScore": 0.9736432010328795
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 549,
+      "topLeftY": 82,
+      "bottomRightX": 575,
+      "bottomRightY": 102,
+      "content": "२५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5643935182568474,
+        "minimumContentConfidenceScore": 0.5643935182568474,
+        "blockTypeConfidenceScore": 0.9999794233127227
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 115,
+      "bottomRightX": 495,
+      "bottomRightY": 331,
+      "content": "पीता भूमिः पञ्चभूतान्येकैकाधारतो विदुः ।\nशब्दस्यर्थरूपरसगन्धा भूतगुणाः स्मृताः ॥ २२\nवृत्तं दिवस्तत् षड्विन्दुलाञ्छितं मातरिश्वनः ।\nत्रिकोणं स्वस्तिकोपेतं वक्त्रैरहैन्दुसंयुतम् ॥ २३\nअश्वोजमक्षसो भूमेश्वतुरसं सवञ्चकम् ।\nतत्तद्भूतसमाभानि मण्डलानि विदुर्बुधाः ॥ २४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8944036156827139,
+        "minimumContentConfidenceScore": 0.5326440473762912,
+        "blockTypeConfidenceScore": 0.9664178022534397
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 343,
+      "bottomRightX": 561,
+      "bottomRightY": 371,
+      "content": "खमपि सुषिरचिक्कमीरणः स्याचलनपरः परिपाकवान् क्षणानुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8499388059947933,
+        "minimumContentConfidenceScore": 0.5428273355940817,
+        "blockTypeConfidenceScore": 0.9874225746750744
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 374,
+      "bottomRightX": 399,
+      "bottomRightY": 399,
+      "content": "जलमपि रसवद् घना धरा । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9794908713878081,
+        "minimumContentConfidenceScore": 0.9068473230757155,
+        "blockTypeConfidenceScore": 0.9997395955194279
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 401,
+      "bottomRightX": 578,
+      "bottomRightY": 435,
+      "content": "एतेस्तानि ज्ञायन्ते इत्यर्थः । एकैकाधारत इति । स्वस्वकारणाधाराणीत्यर्थः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.914206077978371,
+        "minimumContentConfidenceScore": 0.6486363305810992,
+        "blockTypeConfidenceScore": 0.9976332307215241
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 437,
+      "bottomRightX": 375,
+      "bottomRightY": 469,
+      "content": "तदुक्तम्—परस्परानुप्रविष्टैर्महाभूतैश्चतुर्विधैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9429313803843501,
+        "minimumContentConfidenceScore": 0.8859644359502095,
+        "blockTypeConfidenceScore": 0.999005711272425
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 158,
+      "topLeftY": 466,
+      "bottomRightX": 519,
+      "bottomRightY": 496,
+      "content": "व्यासाकाशैर्जगत् सर्वं ह्रस्वं निष्पाद्यतेऽखिलम् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8132684744853931,
+        "minimumContentConfidenceScore": 0.36696721145776284,
+        "blockTypeConfidenceScore": 0.9999008277075381
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 498,
+      "bottomRightX": 540,
+      "bottomRightY": 529,
+      "content": "अन्यत्रापि—व्योन्नि मरुदत्र दहनस्तत्रापस्तासु संस्थिता पृथ्वी । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8201927920086346,
+        "minimumContentConfidenceScore": 0.38869242838139284,
+        "blockTypeConfidenceScore": 0.9999903441405488
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 527,
+      "bottomRightX": 563,
+      "bottomRightY": 559,
+      "content": "भूतगुणाः तत्तदिशेषगुणा इति नैयायिकाः । यदा शब्दो गुणो वियतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9638905732211404,
+        "minimumContentConfidenceScore": 0.8250184834830959,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 556,
+      "bottomRightX": 580,
+      "bottomRightY": 616,
+      "content": "शब्दस्यर्थो वायोः । तौ रूपज्ञाम्बेः । रसेन सह तानि जलस्य । गन्धेन सह\nपञ्च पृथिव्या इति सांख्याः । इदमेव स्फोटयितुमेकैकाधारत इत्युक्तिः । उक्तश्च",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8903417409523505,
+        "minimumContentConfidenceScore": 0.4233443998474879,
+        "blockTypeConfidenceScore": 0.9999327704835214
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 619,
+      "bottomRightX": 458,
+      "bottomRightY": 650,
+      "content": "ईशानशिवेन—शब्दैकगुण आकाशः शब्दस्यर्थगुणो मरुत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9602947967478302,
+        "minimumContentConfidenceScore": 0.9119420870992273,
+        "blockTypeConfidenceScore": 0.9996333275157971
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 649,
+      "bottomRightX": 430,
+      "bottomRightY": 676,
+      "content": "शब्दस्यर्थरूपगुणैस्त्रिगुणं तेज इत्यते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8338867423006795,
+        "minimumContentConfidenceScore": 0.5394746900059909,
+        "blockTypeConfidenceScore": 0.9995349425236921
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 676,
+      "bottomRightX": 418,
+      "bottomRightY": 706,
+      "content": "शब्दस्यर्थरूपरसगुणैराप चतुर्गुणाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9505067555447814,
+        "minimumContentConfidenceScore": 0.8665070923125112,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 705,
+      "bottomRightX": 560,
+      "bottomRightY": 734,
+      "content": "शब्दस्यर्थरूपरसगन्धैः पञ्चगुणा मही ॥ इति ॥ २०-२२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9780437630904768,
+        "minimumContentConfidenceScore": 0.8379407414146355,
+        "blockTypeConfidenceScore": 0.9999208513000997
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 737,
+      "bottomRightX": 582,
+      "bottomRightY": 828,
+      "content": "भूतमण्डलान्याह वृत्तमिति । दिवः आकाशस्य वृत्तम् । तद्वृत्तमेव\nसमभागेन वृत्तपरिधिरेखामध्ये षड्विन्दुलाञ्छितं मातरिश्वनः वायोः । त्रिकोण-\nमूढीग्रम् । “जहं वक्त्रैरधः शक्तिः” इत्युक्तत्वात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9199712415876982,
+        "minimumContentConfidenceScore": 0.592102484296656,
+        "blockTypeConfidenceScore": 0.9996865778227431
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 825,
+      "bottomRightX": 490,
+      "bottomRightY": 856,
+      "content": "अन्यत्रापि—इन्द्रराचसवायव्यकोणैस्तदङ्किमण्डलम् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9517012454092406,
+        "minimumContentConfidenceScore": 0.8071227409180951,
+        "blockTypeConfidenceScore": 0.9999622120822376
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 850,
+      "bottomRightX": 580,
+      "bottomRightY": 886,
+      "content": "स्वस्तिकोपेतम् त्रिकोणसम्पातरेखाः सम्बद्धे तत्र स्वस्तिकाकारं कुव्यादित्यर्थः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8173045747258855,
+        "minimumContentConfidenceScore": 0.5288413269747947,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 882,
+      "bottomRightX": 500,
+      "bottomRightY": 915,
+      "content": "तदुक्तम्—हृदि त्रिकोणं निर्गच्छत् स्वस्तिके रक्षतेजसि । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9583824654198322,
+        "minimumContentConfidenceScore": 0.7795487806082056,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 907,
+      "bottomRightX": 584,
+      "bottomRightY": 974,
+      "content": "स्वस्तिकं नाम परस्परसम्बद्धं विदिगगतचतुर्वक्तं रेखाद्ययम् । वक्त्रैरिति\nपूर्वेणान्वेति । अहैन्दुसंयुतम् अश्वोजमक्षस इति सम्बन्धः । अहैन्दी संयुतम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9151300982470286,
+        "minimumContentConfidenceScore": 0.6032015742512712,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 980,
+      "bottomRightX": 114,
+      "bottomRightY": 996,
+      "content": "४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9381687767573459,
+        "minimumContentConfidenceScore": 0.9381687767573459,
+        "blockTypeConfidenceScore": 0.9999962586844076
+      },
+      "type": "footer"
+    }
+  ]
+}

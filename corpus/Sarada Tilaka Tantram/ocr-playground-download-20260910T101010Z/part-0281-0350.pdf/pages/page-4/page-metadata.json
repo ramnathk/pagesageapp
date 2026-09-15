@@ -1,0 +1,431 @@
+{
+  "index": 3,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1022,
+    "width": 720
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9207288714644921,
+    "minimumPageConfidenceScore": 0.10268583626850525
+  },
+  "blocks": [
+    {
+      "topLeftX": 137,
+      "topLeftY": 79,
+      "bottomRightX": 169,
+      "bottomRightY": 100,
+      "content": "१८६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8628556187352722,
+        "minimumContentConfidenceScore": 0.8628556187352722,
+        "blockTypeConfidenceScore": 0.9845083836500617
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 339,
+      "topLeftY": 76,
+      "bottomRightX": 446,
+      "bottomRightY": 100,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7770996342779362,
+        "minimumContentConfidenceScore": 0.737289018122822,
+        "blockTypeConfidenceScore": 0.8316765932563318
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 112,
+      "bottomRightX": 565,
+      "bottomRightY": 138,
+      "content": "इति लम्बमानीय चैत्रफलं सम्पाद्य सन्तोष्टव्यम् । अथवा लम्बं विनैव",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8819696723407985,
+        "minimumContentConfidenceScore": 0.5919212657247012,
+        "blockTypeConfidenceScore": 0.9999048800367747
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 238,
+      "topLeftY": 140,
+      "bottomRightX": 560,
+      "bottomRightY": 169,
+      "content": "सत्यैर्दोर्ध्वतिदलं चतुःस्थितं बाहुभिर्विरहितच्च तदतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7095889475182593,
+        "minimumContentConfidenceScore": 0.46213308597950625,
+        "blockTypeConfidenceScore": 0.9999609008813933
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 170,
+      "bottomRightX": 543,
+      "bottomRightY": 197,
+      "content": "मूलमस्फुटफलं चतुर्भुजं स्पष्टमेतदुदितं त्रिवाहुक् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8331696197142321,
+        "minimumContentConfidenceScore": 0.6297238641131202,
+        "blockTypeConfidenceScore": 0.9999817613105537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 198,
+      "bottomRightX": 595,
+      "bottomRightY": 224,
+      "content": "इति प्रकारिणानीय सन्तोष्टव्यम् । मूलशेषाद्वाधानयनार्थं प्रकार उच्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9511296359105716,
+        "minimumContentConfidenceScore": 0.7126022684033042,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 238,
+      "topLeftY": 226,
+      "bottomRightX": 479,
+      "bottomRightY": 253,
+      "content": "मूलशेषं त्ववयवसंख्यानिच्चमथो भजेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8758047297618722,
+        "minimumContentConfidenceScore": 0.6103467069542339,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 239,
+      "topLeftY": 255,
+      "bottomRightX": 486,
+      "bottomRightY": 280,
+      "content": "द्विच्चस्वैकेन मूलेन फलं त्ववयवा मताः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.868583220459819,
+        "minimumContentConfidenceScore": 0.6304282247497321,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 282,
+      "bottomRightX": 347,
+      "bottomRightY": 306,
+      "content": "अथवा भास्कराचार्यौक्त मार्गेण—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8368564231586095,
+        "minimumContentConfidenceScore": 0.6212759005478895,
+        "blockTypeConfidenceScore": 0.9993820435246498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 238,
+      "topLeftY": 309,
+      "bottomRightX": 482,
+      "bottomRightY": 338,
+      "content": "वर्गेण महतेष्टेन वधात् छेदांशयोर्हेतात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.919192752146109,
+        "minimumContentConfidenceScore": 0.7084616126134424,
+        "blockTypeConfidenceScore": 0.9996884839934937
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 238,
+      "topLeftY": 340,
+      "bottomRightX": 470,
+      "bottomRightY": 365,
+      "content": "पदं गुणपदच्छुखच्छिन्नकं निकटं भवेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8909360969702191,
+        "minimumContentConfidenceScore": 0.47084050489308604,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 367,
+      "bottomRightX": 635,
+      "bottomRightY": 393,
+      "content": "इत्यानियमासन्नमूलम् । यत् कस्यचिदतिगणितन्नाभिमानिनः आगमन्नाभि-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8848814724972254,
+        "minimumContentConfidenceScore": 0.7250553302512863,
+        "blockTypeConfidenceScore": 0.9999464778947144
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 396,
+      "bottomRightX": 280,
+      "bottomRightY": 419,
+      "content": "मानिनश्च लब्धणहयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8269781127554907,
+        "minimumContentConfidenceScore": 0.669771922997998,
+        "blockTypeConfidenceScore": 0.9999070253984754
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 238,
+      "topLeftY": 423,
+      "bottomRightX": 463,
+      "bottomRightY": 448,
+      "content": "चैत्रत्रंशं पुरसुखैमधयोभयपार्श्वयोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7764751470151734,
+        "minimumContentConfidenceScore": 0.6434078647376158,
+        "blockTypeConfidenceScore": 0.9990223676032928
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 238,
+      "topLeftY": 450,
+      "bottomRightX": 583,
+      "bottomRightY": 477,
+      "content": "वहैयित्वा कृतैः सूत्रैः कुण्डं त्रस्त्रं त्रिभिर्भवेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7885483394020096,
+        "minimumContentConfidenceScore": 0.4748626593989379,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 239,
+      "topLeftY": 479,
+      "bottomRightX": 432,
+      "bottomRightY": 503,
+      "content": "चैत्रस्य मध्यमगुणे जिनभागभक्ते",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8788332369995441,
+        "minimumContentConfidenceScore": 0.7864787867494121,
+        "blockTypeConfidenceScore": 0.9999252613624905
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 238,
+      "topLeftY": 506,
+      "bottomRightX": 506,
+      "bottomRightY": 533,
+      "content": "श्रोष्ठोः पृथक् शरलवान् परिवर्द्धा धीमान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8979674556717846,
+        "minimumContentConfidenceScore": 0.6742298049623365,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 239,
+      "topLeftY": 535,
+      "bottomRightX": 446,
+      "bottomRightY": 561,
+      "content": "अथे विनाऽष्टमलवेन दशाय सूत्रै-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7697283260801118,
+        "minimumContentConfidenceScore": 0.5558689161636169,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 238,
+      "topLeftY": 563,
+      "bottomRightX": 538,
+      "bottomRightY": 588,
+      "content": "स्त्रस्त्रि त्रिभिर्भवति कुण्डमिह प्रयुक्तैः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9363810680106984,
+        "minimumContentConfidenceScore": 0.6674515288358438,
+        "blockTypeConfidenceScore": 0.9999901057270286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 590,
+      "bottomRightX": 635,
+      "bottomRightY": 617,
+      "content": "अत्र पूर्वोक्तलक्षणं किञ्चिन्नं चास्त्रं द्वितीयन्तु महालम्बम् । चैत्रफले च",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.836119444417461,
+        "minimumContentConfidenceScore": 0.48454346682461163,
+        "blockTypeConfidenceScore": 0.9999049992201816
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 619,
+      "bottomRightX": 633,
+      "bottomRightY": 646,
+      "content": "एकयवन्मुनता । तेन यत् किञ्चिदेतत् । अत्र चैत्रफलसाम्यात् त्रस्त्राकारत्वाच्च",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9412317715537297,
+        "minimumContentConfidenceScore": 0.5348016458618537,
+        "blockTypeConfidenceScore": 0.9999554177126959
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 648,
+      "bottomRightX": 633,
+      "bottomRightY": 674,
+      "content": "त्रिकोणकुण्डतेति चेत् तदा कुण्डस्वरूपमननुगतं स्यात् । यदा ३१ अङ्गुलानि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9603492845902805,
+        "minimumContentConfidenceScore": 0.8663111880206179,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 676,
+      "bottomRightX": 633,
+      "bottomRightY": 702,
+      "content": "६ यवाः लम्बः । भूः ३६ अङ्गुलानि २ यवौ । अत्रापि चैत्रफलं समानमेव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9737108120719082,
+        "minimumContentConfidenceScore": 0.8649522915431173,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 704,
+      "bottomRightX": 633,
+      "bottomRightY": 730,
+      "content": "एवं सहस्रधा त्रस्त्रं कुण्डं स्यात् । अत्रस्त्रस्त्रिकुण्डे चैत्रफलानयनमेव न",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9652595202365385,
+        "minimumContentConfidenceScore": 0.7196700159043697,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 732,
+      "bottomRightX": 443,
+      "bottomRightY": 758,
+      "content": "प्रमाणम् । समत्रिभुजता चावश्यमपेचितैत्यलम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8963867723239561,
+        "minimumContentConfidenceScore": 0.7020439910696814,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 761,
+      "bottomRightX": 633,
+      "bottomRightY": 788,
+      "content": "अथ शुखे कात्यायनः—प्रजगे यावानग्निः सपचपुङ्क्तविशेषः तावद् द्विगुणं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8157782873660053,
+        "minimumContentConfidenceScore": 0.5301531311461259,
+        "blockTypeConfidenceScore": 0.999914891812595
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 789,
+      "bottomRightX": 618,
+      "bottomRightY": 815,
+      "content": "चतुरस्त्रं कृत्वा यः पुरस्तात् करणीमध्ये शङ्खः यो च श्रोष्ठोः सोऽग्निः । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8680118861955408,
+        "minimumContentConfidenceScore": 0.4623923239244725,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 816,
+      "bottomRightX": 635,
+      "bottomRightY": 844,
+      "content": "अस्त्रार्थः संचित उच्यते । यावतः चैत्रस्य त्रस्त्रता कर्तुमिष्टा तत्चैत्रं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9053521097064867,
+        "minimumContentConfidenceScore": 0.7184579206707818,
+        "blockTypeConfidenceScore": 0.999874250008407
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 845,
+      "bottomRightX": 633,
+      "bottomRightY": 872,
+      "content": "द्विगुणितं न्यसेत् । ततः प्रतीचीसूत्रकोणोभयतः सकाशात् मध्यसूत्राद्यावधि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9161827234476759,
+        "minimumContentConfidenceScore": 0.7432043670502145,
+        "blockTypeConfidenceScore": 0.9999901057270286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 874,
+      "bottomRightX": 633,
+      "bottomRightY": 899,
+      "content": "सूत्रहयं दद्यात् इति । अस्य चैत्रफलमङ्गुलहयमधिकम् । इदन्तु ऋषिणा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9360927464226082,
+        "minimumContentConfidenceScore": 0.8009234489479438,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 900,
+      "bottomRightX": 633,
+      "bottomRightY": 928,
+      "content": "शिश्वदुर्विज्ञेशो मामूत् इत्युपेचितमिति तदुत्तिकारैरेव व्याख्यातम् । इयं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8612175475877575,
+        "minimumContentConfidenceScore": 0.41125800955286673,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 929,
+      "bottomRightX": 633,
+      "bottomRightY": 957,
+      "content": "लम्बता तु तत्रेष्टकाचितिसम्पादनार्थम् । न तु कुण्डाकारतासम्पादनार्थम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9830215386687913,
+        "minimumContentConfidenceScore": 0.8968113393429068,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "index": 37,
+  "dimensions": {
+    "dpi": 118,
+    "height": 1016,
+    "width": 730
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9183312823746406,
+    "minimumPageConfidenceScore": 0.12907303512009527
+  },
+  "blocks": [
+    {
+      "topLeftX": 165,
+      "topLeftY": 91,
+      "bottomRightX": 196,
+      "bottomRightY": 110,
+      "content": "१५०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9227029724063052,
+        "minimumContentConfidenceScore": 0.9227029724063052,
+        "blockTypeConfidenceScore": 0.999088046889143
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 354,
+      "topLeftY": 85,
+      "bottomRightX": 457,
+      "bottomRightY": 108,
+      "content": "शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9543705042424673,
+        "minimumContentConfidenceScore": 0.9431291714184336,
+        "blockTypeConfidenceScore": 0.8168261268382495
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 122,
+      "bottomRightX": 566,
+      "bottomRightY": 174,
+      "content": "सुगन्धित्रीहिगन्धा च शृङ्गन्धयुता च या ।\nसर्वेषामेव वर्णानां भूमिः साधारणी मता ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.927946299091238,
+        "minimumContentConfidenceScore": 0.4310642097518864,
+        "blockTypeConfidenceScore": 0.9981915337109512
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 216,
+      "topLeftY": 177,
+      "bottomRightX": 531,
+      "bottomRightY": 202,
+      "content": "तथा—ब्राला भूमिं परीक्षितं पूर्वोदकञ्जवनां शृङ्गाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.740628984259473,
+        "minimumContentConfidenceScore": 0.42511359157207923,
+        "blockTypeConfidenceScore": 0.9989712104373378
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 204,
+      "bottomRightX": 512,
+      "bottomRightY": 230,
+      "content": "असङ्गटां तथाच्छ्रवां वणैस्तीयपरिभूताम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7249721889089701,
+        "minimumContentConfidenceScore": 0.5510923372657938,
+        "blockTypeConfidenceScore": 0.9999057143427474
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 232,
+      "bottomRightX": 523,
+      "bottomRightY": 257,
+      "content": "संपूर्त्यमाशे खाते तु तथाऽधिकस्रदां शृङ्गाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8498872787671538,
+        "minimumContentConfidenceScore": 0.4318301163142892,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 259,
+      "bottomRightX": 508,
+      "bottomRightY": 285,
+      "content": "कुसुमप्रकरस्तदत् यस्तामन्त्रानिस्रच्छति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7482646260087836,
+        "minimumContentConfidenceScore": 0.36309751462673,
+        "blockTypeConfidenceScore": 0.9999796156266157
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 286,
+      "bottomRightX": 537,
+      "bottomRightY": 311,
+      "content": "न निब्बोति तथा दीपस्तोयं शीघ्रं न जीथेति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8008024165477574,
+        "minimumContentConfidenceScore": 0.4259844027304323,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 313,
+      "bottomRightX": 512,
+      "bottomRightY": 339,
+      "content": "श्वेतारुणा पीतकृष्णा विप्रादीनां प्रशस्तते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8684308033668188,
+        "minimumContentConfidenceScore": 0.7190780063254203,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 341,
+      "bottomRightX": 544,
+      "bottomRightY": 366,
+      "content": "आध्यासङ्गगन्धमध्यानां तुल्यगन्धा तु या भवेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9066195068464254,
+        "minimumContentConfidenceScore": 0.5319616055342257,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 368,
+      "bottomRightX": 533,
+      "bottomRightY": 394,
+      "content": "मधुरा च कषाया च अज्ञा च कटुका च या ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9052116373123585,
+        "minimumContentConfidenceScore": 0.37215263902934526,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 396,
+      "bottomRightX": 570,
+      "bottomRightY": 421,
+      "content": "कुशैः शरैस्तथा काशैर्दूळीभिर्या च संश्रता । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8748884562868118,
+        "minimumContentConfidenceScore": 0.6859984438467259,
+        "blockTypeConfidenceScore": 0.9998508914142256
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 423,
+      "bottomRightX": 512,
+      "bottomRightY": 449,
+      "content": "प्रयोगसारेऽपि—वितस्तिमात्रविस्तारं निर्माय विवरं भुवि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9629262251017534,
+        "minimumContentConfidenceScore": 0.9142102908899267,
+        "blockTypeConfidenceScore": 0.9991912235781456
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 451,
+      "bottomRightX": 569,
+      "bottomRightY": 476,
+      "content": "निःचिपेत् तां सद्दं तस्मिन् तासु शिष्टासु शोभनम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8975834670714912,
+        "minimumContentConfidenceScore": 0.3833889737343352,
+        "blockTypeConfidenceScore": 0.9997548466106552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 478,
+      "bottomRightX": 498,
+      "bottomRightY": 503,
+      "content": "समासु मध्यमं विद्यावृगनास्तथममुच्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.890995198344193,
+        "minimumContentConfidenceScore": 0.6040619028069147,
+        "blockTypeConfidenceScore": 0.9999891520726072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 505,
+      "bottomRightX": 516,
+      "bottomRightY": 531,
+      "content": "परीच्छैवं प्रयत्नेन लब्धा भूमिं कनीयसीम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8449564295927363,
+        "minimumContentConfidenceScore": 0.5334238529274359,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 533,
+      "bottomRightX": 598,
+      "bottomRightY": 558,
+      "content": "अङ्गारतुषकेशास्त्रिहीनं कलाऽथ भूतलम् । इत्यादिना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8919102473252315,
+        "minimumContentConfidenceScore": 0.5693550939042996,
+        "blockTypeConfidenceScore": 0.999557690840919
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 560,
+      "bottomRightX": 649,
+      "bottomRightY": 586,
+      "content": "तुपेति । तुषा धान्यत्वचः अङ्गारो निर्वापितमुत्सुकम् । आदिशब्दात् अस्थि-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8833719989878049,
+        "minimumContentConfidenceScore": 0.5514492701498648,
+        "blockTypeConfidenceScore": 0.9925807950380072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 588,
+      "bottomRightX": 589,
+      "bottomRightY": 613,
+      "content": "केशपाषाणभस्त्रादिशत्वं तदजिते । अन्यथा दोषदर्शनात् । यदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8493940721090203,
+        "minimumContentConfidenceScore": 0.6504964977204797,
+        "blockTypeConfidenceScore": 0.999392997372288
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 615,
+      "bottomRightX": 536,
+      "bottomRightY": 641,
+      "content": "वाशिष्ठाम्—स्वन्धमाने यदा कुण्डे पाषाणः प्राप्यते भुवि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8902977428527664,
+        "minimumContentConfidenceScore": 0.5630078171064641,
+        "blockTypeConfidenceScore": 0.9999622120822376
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 643,
+      "bottomRightX": 512,
+      "bottomRightY": 668,
+      "content": "तदाऽपस्तत्वे चास्त्रिकेशाङ्गारैर्धनचयः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7619186779177468,
+        "minimumContentConfidenceScore": 0.5774078373575342,
+        "blockTypeConfidenceScore": 0.9999444515564443
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 670,
+      "bottomRightX": 587,
+      "bottomRightY": 696,
+      "content": "भस्त्रनाऽस्मिन्मयं प्रोक्तं तुषैः प्रोक्ता दरिद्रता । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9256550735939728,
+        "minimumContentConfidenceScore": 0.6132052544544746,
+        "blockTypeConfidenceScore": 0.9999457627138926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 698,
+      "bottomRightX": 542,
+      "bottomRightY": 723,
+      "content": "तत्र शल्यज्ञानमादियामलीकाहिवलचक्राद् श्रेयम् । तद्वयथा—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8123736456736268,
+        "minimumContentConfidenceScore": 0.5667929692699779,
+        "blockTypeConfidenceScore": 0.999526010213828
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 263,
+      "topLeftY": 725,
+      "bottomRightX": 518,
+      "bottomRightY": 751,
+      "content": "अहिचक्रं प्रवध्यामि यथा सर्वैन्द्रभाषितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8323059638124597,
+        "minimumContentConfidenceScore": 0.4424386034866163,
+        "blockTypeConfidenceScore": 0.9997522252927893
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 263,
+      "topLeftY": 753,
+      "bottomRightX": 533,
+      "bottomRightY": 778,
+      "content": "द्रव्यं शल्यं तथा शून्यं येन जानन्ति साधकाः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9850989599132559,
+        "minimumContentConfidenceScore": 0.9322387826507478,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 263,
+      "topLeftY": 780,
+      "bottomRightX": 523,
+      "bottomRightY": 805,
+      "content": "जङ्घे रेखाष्टकं लिख्यं तिथैक् पञ्च तथैव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8857362871090466,
+        "minimumContentConfidenceScore": 0.577246125412109,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 263,
+      "topLeftY": 808,
+      "bottomRightX": 505,
+      "bottomRightY": 833,
+      "content": "अहिचक्रे भवन्त्येवमष्टाविंशतिकीष्टकाः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9399835685978287,
+        "minimumContentConfidenceScore": 0.8575094118469082,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 263,
+      "topLeftY": 835,
+      "bottomRightX": 533,
+      "bottomRightY": 860,
+      "content": "तत्र पौष्णास्त्रिनीयाम्य कात्तिकामवभाग्यमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8637456837038809,
+        "minimumContentConfidenceScore": 0.6632675737574211,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 263,
+      "topLeftY": 862,
+      "bottomRightX": 539,
+      "bottomRightY": 888,
+      "content": "उत्तराफाल्युनो लिख्या पङ्क्तौ तत्सप्तकं भुवम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8083085278180278,
+        "minimumContentConfidenceScore": 0.6784616597461901,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 263,
+      "topLeftY": 890,
+      "bottomRightX": 497,
+      "bottomRightY": 915,
+      "content": "अहिचक्रोऽजपादचै शतभं ब्राह्मसर्पमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7736309333649145,
+        "minimumContentConfidenceScore": 0.5285436358981239,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 263,
+      "topLeftY": 917,
+      "bottomRightX": 550,
+      "bottomRightY": 943,
+      "content": "पुष्पं हस्तं समालेख्यं हितीयां पङ्क्तिमास्त्रितम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8604868887489919,
+        "minimumContentConfidenceScore": 0.6877380975310873,
+        "blockTypeConfidenceScore": 0.999991059383269
+      },
+      "type": "text"
+    }
+  ]
+}

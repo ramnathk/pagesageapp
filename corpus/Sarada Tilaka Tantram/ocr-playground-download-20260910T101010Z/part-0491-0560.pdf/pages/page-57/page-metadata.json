@@ -1,0 +1,314 @@
+{
+  "index": 56,
+  "dimensions": {
+    "dpi": 118,
+    "height": 1022,
+    "width": 732
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.904698566025079,
+    "minimumPageConfidenceScore": 0.10783553290548711
+  },
+  "blocks": [
+    {
+      "topLeftX": 290,
+      "topLeftY": 92,
+      "bottomRightX": 385,
+      "bottomRightY": 112,
+      "content": "नवमः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9371276078662357,
+        "minimumContentConfidenceScore": 0.8965191730228957,
+        "blockTypeConfidenceScore": 0.9913560951057397
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 555,
+      "topLeftY": 95,
+      "bottomRightX": 590,
+      "bottomRightY": 112,
+      "content": "४४८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.773485842870623,
+        "minimumContentConfidenceScore": 0.773485842870623,
+        "blockTypeConfidenceScore": 0.9999994498037452
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 126,
+      "bottomRightX": 516,
+      "bottomRightY": 161,
+      "content": "शक्त्यन्तःस्थितसाधकस्मै भवने वक्त्रैर्वृतं शक्तिभि-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7790102895186434,
+        "minimumContentConfidenceScore": 0.5793190486704017,
+        "blockTypeConfidenceScore": 0.9575168654250532
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 161,
+      "bottomRightX": 514,
+      "bottomRightY": 193,
+      "content": "वाङ्मो कोणगते युतं हरिहरैर्वर्णैः कपोलापितैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8675345672194762,
+        "minimumContentConfidenceScore": 0.5814571695062819,
+        "blockTypeConfidenceScore": 0.9999685297375228
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 193,
+      "bottomRightX": 488,
+      "bottomRightY": 228,
+      "content": "पश्चात्तैः पुनरौयुतैर्लिपिभिरप्यावीतमिष्टार्थदं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9073863419842159,
+        "minimumContentConfidenceScore": 0.8826741509444216,
+        "blockTypeConfidenceScore": 0.9999626888833015
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 228,
+      "bottomRightX": 566,
+      "bottomRightY": 264,
+      "content": "यन्त्रं भूपुरमध्यगं त्रिगुणितं सौभाग्यसम्पत्प्रदम् ॥ ५१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8864550079343174,
+        "minimumContentConfidenceScore": 0.47891414672382593,
+        "blockTypeConfidenceScore": 0.9992126470262583
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 262,
+      "bottomRightX": 474,
+      "bottomRightY": 288,
+      "content": "मन्त्री शीघ्रमित्यनेन प्रयुतहोम इत्युक्तम् । यत् प्रयोगसारे—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7836887103337808,
+        "minimumContentConfidenceScore": 0.33097140891065124,
+        "blockTypeConfidenceScore": 0.9999086940219724
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 198,
+      "topLeftY": 288,
+      "bottomRightX": 456,
+      "bottomRightY": 315,
+      "content": "वश्वायाऽश्वत्यराजीवतिलचौरैर्व्यथाक्रमात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8412405744400515,
+        "minimumContentConfidenceScore": 0.6839280412494088,
+        "blockTypeConfidenceScore": 0.9998314664706156
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 198,
+      "topLeftY": 315,
+      "bottomRightX": 520,
+      "bottomRightY": 344,
+      "content": "जुड्याद् ब्राह्मणादीनां तथैवाऽयुतसंख्यया ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9095014164635181,
+        "minimumContentConfidenceScore": 0.49276762697770066,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 344,
+      "bottomRightX": 591,
+      "bottomRightY": 427,
+      "content": "साधुसाधितमित्यष्टोत्तरसहस्रं जप्तम् । पुत्तलीमिति दादशाङ्गुलायामाम् ।\nभक्ष्येदिति दक्षिणपादाङ्गुछादिवामपादाङ्गुछान्तम् । स्त्रियान्तु वैपरीत्यम् ।\nभक्ष्यनेति गोमयभक्ष्यना । चतुरस्र इति श्रेयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8725772900742809,
+        "minimumContentConfidenceScore": 0.5094189114386781,
+        "blockTypeConfidenceScore": 0.9998432643503727
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 427,
+      "bottomRightX": 531,
+      "bottomRightY": 454,
+      "content": "पुत्रसञ्चावनायां पलाशभक्ष्य इत्यपेचितार्थद्योतनिकायाम् । तदुक्तं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8654144893622286,
+        "minimumContentConfidenceScore": 0.5888005865971692,
+        "blockTypeConfidenceScore": 0.9999732978321718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 112,
+      "topLeftY": 454,
+      "bottomRightX": 591,
+      "bottomRightY": 481,
+      "content": "नारायणीये—भक्ष्यना लिखितां साध्यां ऋक्षेखां शकवेश्वनि । इति ॥ ३२-५० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.850935386797642,
+        "minimumContentConfidenceScore": 0.4613685830839172,
+        "blockTypeConfidenceScore": 0.9999858142961154
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 481,
+      "bottomRightX": 591,
+      "bottomRightY": 620,
+      "content": "त्रिगुणितं यन्त्रमाह शक्त्यन्तरिति । एवंभूतं त्रिगुणितं यन्त्रं सौभाग्यसम्पत्-\nप्रदमित्यन्वयः । कौहुक् तत् । वङ्गैभवने जड्वीये त्रिकोणि । शक्त्यन्तः\nशक्तिबौजमध्यस्थितम् । साध्येति साधकोपलचक्रम् । साध्यसाधककर्माणि\nयत्र तत् । तत्र प्रयोगः । देवदत्तस्य यच्चदत्तं वयं कुरु कुरु इति । तदुक्तं\nरामपूज्यैतापनीये—लिखित् साध्यं द्वितीयान्तं षष्ठ्यन्तं साधकं तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9122561924198859,
+        "minimumContentConfidenceScore": 0.36223744483026665,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 213,
+      "topLeftY": 620,
+      "bottomRightX": 396,
+      "bottomRightY": 647,
+      "content": "कुरुहयच्च तत्पार्थे । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8630365756065407,
+        "minimumContentConfidenceScore": 0.6128710581038186,
+        "blockTypeConfidenceScore": 0.9998787788491216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 647,
+      "bottomRightX": 590,
+      "bottomRightY": 703,
+      "content": "तत्र बीजरेफभागे साध्यनाम । चतुर्थस्वरभागे साधकनाम । तयोर्मध्ये\nसाधकांशि कर्म लिखेत् । तदुक्तं संहितायाम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9309618521095747,
+        "minimumContentConfidenceScore": 0.7538478260010109,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 703,
+      "bottomRightX": 462,
+      "bottomRightY": 729,
+      "content": "तच्छ्रुक्षिरेफभागे तु साध्यनामाचरं लिखेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8981369630439058,
+        "minimumContentConfidenceScore": 0.6638402190422851,
+        "blockTypeConfidenceScore": 0.9988092075852989
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 729,
+      "bottomRightX": 430,
+      "bottomRightY": 757,
+      "content": "तुरीयस्वरभागे तु साधकस्य वयं कुरु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995849935418481,
+        "minimumContentConfidenceScore": 0.9822429895082595,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 757,
+      "bottomRightX": 506,
+      "bottomRightY": 784,
+      "content": "साध्यस्योपरि संसृष्टं विलिखेत् सर्वैसिद्धये ॥ इति",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8206581417512209,
+        "minimumContentConfidenceScore": 0.6080445509331993,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 784,
+      "bottomRightX": 453,
+      "bottomRightY": 813,
+      "content": "आचार्य्याब—मध्यवर्तुलसंख्याया ऋक्षेखायाः कपोलयोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9387868564994207,
+        "minimumContentConfidenceScore": 0.7608614248940726,
+        "blockTypeConfidenceScore": 0.9999595896822684
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 813,
+      "bottomRightX": 461,
+      "bottomRightY": 839,
+      "content": "अधरे साध्यनामार्गे साधकस्योत्तरे लिखेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9287911397920332,
+        "minimumContentConfidenceScore": 0.8099684143845447,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 839,
+      "bottomRightX": 539,
+      "bottomRightY": 865,
+      "content": "अन्तराग्निन्त्रियोः कर्म साधकांशि समालिखेत् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9332948466998529,
+        "minimumContentConfidenceScore": 0.6197387536345377,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 865,
+      "bottomRightX": 588,
+      "bottomRightY": 949,
+      "content": "अनेनावश्यं हतान्तः शक्तिं लिखेदित्यप्युक्तम् । अन्यत्रापि “ठकारवेष्टितां क्त्वा”\nइति । बाङ्गे त्रिकोणाश्रमागेषु । शक्तिभिरिति बहुवचनं कपिष्ठलाधिकरण-\nन्यायेन त्रिलोकं पथ्यवश्यति । तेन त्रिभिः शक्तिबौजैः हतम् । आवरणं च गच्छहृद-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8490142921827614,
+        "minimumContentConfidenceScore": 0.2398879030174516,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 123,
+      "topLeftY": 957,
+      "bottomRightX": 147,
+      "bottomRightY": 974,
+      "content": "५७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7200357480696198,
+        "minimumContentConfidenceScore": 0.7200357480696198,
+        "blockTypeConfidenceScore": 0.9999472405418895
+      },
+      "type": "footer"
+    }
+  ]
+}

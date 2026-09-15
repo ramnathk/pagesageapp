@@ -1,0 +1,67 @@
+{
+  "index": 30,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1020,
+    "width": 711
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9083936779594405,
+    "minimumPageConfidenceScore": 0.13255786935156114
+  },
+  "blocks": [
+    {
+      "topLeftX": 280,
+      "topLeftY": 83,
+      "bottomRightX": 381,
+      "bottomRightY": 105,
+      "content": "चष्टमः पठतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7111549866983387,
+        "minimumContentConfidenceScore": 0.5259932480504258,
+        "blockTypeConfidenceScore": 0.9952537592963155
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 543,
+      "topLeftY": 85,
+      "bottomRightX": 579,
+      "bottomRightY": 105,
+      "content": "४२१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.4913778652179031,
+        "minimumContentConfidenceScore": 0.4913778652179031,
+        "blockTypeConfidenceScore": 0.99999955984293
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 118,
+      "bottomRightX": 495,
+      "bottomRightY": 873,
+      "content": "उद्यदादित्यसङ्गाशं भास्वरं शशिशीतलम् ।\nचतुर्दारसमायुक्तं हेमप्राकारशोभितम् ॥ ६२\nरत्नोपकृप्तिसंशोभिकपाटाष्टकसंयुतम् ।\nनवरत्नसमाकृप्ततुङ्गोपुरतोरणम् ॥ ६३\nहेमदग्रहसमालम्बिध्वजावलिपरिष्कृतम् ।\nनवरत्नसमावहस्तक्षराजिविराजितम् ॥ ६४\nसहस्रदीपसंयुक्तदीपदग्रहविराजितम् ।\nतप्तहाटकसंकृप्तवातायनमनोहरम् ॥ ६५\nनानावशीशुकोहवसुवर्णशतकोटिभिः ।\nकिङ्किणीमालिकायुक्तपताकाभिरलङ्कृतम् ॥ ६६\nजातरूपमयैरत्नविचित्रैरतिविस्तृतैः ।\nमाणिक्यवज्रवैदूर्यस्वर्णमालावलीयुतैः ॥ ६७\nचन्द्रान्तरसम्बद्धरत्नैर्दृष्टिमनोहरैः ।\nविचित्रैश्चितवर्णैश्च वितानेरूपशोभितम् ॥ ६८\nसर्वैरत्नसमायुक्तं हेमकुट्टिममुज्जुलम् ।\nकेतकीमालतीजातौचम्पकोत्पलकैसरैः ॥ ६९\nमल्लिकातुलसीजातौन्दावर्तकदम्बकैः ।\nएतेरन्यैश्च कुमुमेरलङ्कृतमहीतलम् ॥ ७०\nचम्बुकाश्मीरकस्तूरीमृगनाभितमालकैः ।\nचन्दनागुरुकर्पूरैरामोदितदिगन्तरम् ॥ ७१\nएवं सच्चिन्त्य मनसा मण्डपं सुमनोहरम् ।\nतन्मध्ये भावयैन्मन्यौ पारिजात मनोहरम् ॥ ७२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9434076560674604,
+        "minimumContentConfidenceScore": 0.592543950299532,
+        "blockTypeConfidenceScore": 0.9616787111069719
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 877,
+      "bottomRightX": 581,
+      "bottomRightY": 962,
+      "content": "नानावशीशुकेनेति पताकाविशेषणम् । जातरूपमयैरित्यादि वितानेरित्यश्च\nविशेषणम् । तथा च पृथिव्यनन्तरं चौरसिन्धुं दीपम् उद्यानं महासरः पुलिनं\nमण्डपं पारिजातं रत्नसिंहासनं सम्पूजयेत् । शेषं समानम् । कुट्टिममिति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9257205829100777,
+        "minimumContentConfidenceScore": 0.6231080692935094,
+        "blockTypeConfidenceScore": 0.830591106206923
+      },
+      "type": "text"
+    }
+  ]
+}

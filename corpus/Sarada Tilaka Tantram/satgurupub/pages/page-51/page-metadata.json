@@ -1,0 +1,81 @@
+{
+  "index": 50,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1024,
+    "width": 715
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9519310665019238,
+    "minimumPageConfidenceScore": 0.248967638260765,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 68,
+      "topLeftY": 78,
+      "bottomRightX": 306,
+      "bottomRightY": 103,
+      "content": "Śāradātilakam—IIIrd Paṭala",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9361050239242978,
+        "minimumContentConfidenceScore": 0.9105117912362863,
+        "blockTypeConfidenceScore": 0.9999787631206836
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 614,
+      "topLeftY": 83,
+      "bottomRightX": 638,
+      "bottomRightY": 103,
+      "content": "35",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999837877990074,
+        "minimumContentConfidenceScore": 0.9999837877990074,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 245,
+      "topLeftY": 216,
+      "bottomRightX": 459,
+      "bottomRightY": 240,
+      "content": "Ṣaḍasra Radium Kuṇḍam",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931054180420023,
+        "minimumContentConfidenceScore": 0.987725741750579,
+        "blockTypeConfidenceScore": 0.7544472167664895
+      },
+      "type": "caption"
+    },
+    {
+      "topLeftX": 52,
+      "topLeftY": 269,
+      "bottomRightX": 653,
+      "bottomRightY": 769,
+      "content": "![img-14.jpeg](img-14.jpeg)",
+      "imageId": "img-14.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 49,
+      "topLeftY": 891,
+      "bottomRightX": 630,
+      "bottomRightY": 962,
+      "content": "61-62. The 1/18 of the Caturasra length shall be extended upto 'O' point and a circle shall be taken from the middle. Then three circle shall be done (equally) for Karṇikā etc.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9893155060417878,
+        "minimumContentConfidenceScore": 0.8069572019703225,
+        "blockTypeConfidenceScore": 0.8819709187485375
+      },
+      "type": "text"
+    }
+  ]
+}

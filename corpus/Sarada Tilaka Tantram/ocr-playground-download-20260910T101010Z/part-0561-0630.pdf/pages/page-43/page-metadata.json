@@ -1,0 +1,418 @@
+{
+  "index": 42,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 704
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9192962583568305,
+    "minimumPageConfidenceScore": 0.12444019803257188
+  },
+  "blocks": [
+    {
+      "topLeftX": 276,
+      "topLeftY": 53,
+      "bottomRightX": 393,
+      "bottomRightY": 73,
+      "content": "एकादशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9265490966803434,
+        "minimumContentConfidenceScore": 0.8492084879151233,
+        "blockTypeConfidenceScore": 0.9889791514987007
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 556,
+      "topLeftY": 53,
+      "bottomRightX": 590,
+      "bottomRightY": 72,
+      "content": "५०५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6527464118720991,
+        "minimumContentConfidenceScore": 0.6527464118720991,
+        "blockTypeConfidenceScore": 0.9999996698821269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 91,
+      "bottomRightX": 476,
+      "bottomRightY": 119,
+      "content": "गुटिकां गोमयोत्पन्नां हुत्वाऽष्टशतसंख्यया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9172474278920405,
+        "minimumContentConfidenceScore": 0.7781016365026291,
+        "blockTypeConfidenceScore": 0.9968312379572106
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 120,
+      "bottomRightX": 532,
+      "bottomRightY": 154,
+      "content": "सप्ताहात् कुरुते मन्त्री विडेऽपि स्निग्धयोर्मिथः ॥ ६१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8012647225369619,
+        "minimumContentConfidenceScore": 0.30192834684916736,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 143,
+      "topLeftY": 158,
+      "bottomRightX": 483,
+      "bottomRightY": 186,
+      "content": "गृहीत्वा गोमयं व्योमि त्रिसहस्रं जपेत्ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9207863442051579,
+        "minimumContentConfidenceScore": 0.8509961437368039,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 144,
+      "topLeftY": 190,
+      "bottomRightX": 517,
+      "bottomRightY": 220,
+      "content": "गमिष्यतां द्वारदेशे निखातं स्तम्भनं भवेत् ॥ ६२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9616914655899199,
+        "minimumContentConfidenceScore": 0.8446247122759429,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 144,
+      "topLeftY": 224,
+      "bottomRightX": 470,
+      "bottomRightY": 258,
+      "content": "बहुनोक्तेन किं सर्वे साधयेनानुनाऽमुना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.822339673412513,
+        "minimumContentConfidenceScore": 0.4445423763491802,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 261,
+      "bottomRightX": 505,
+      "bottomRightY": 288,
+      "content": "उत्तिष्ठपदमाभाष्य पुरुषि स्यात्पदं ततः ॥ ६३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.953398620197424,
+        "minimumContentConfidenceScore": 0.8735564729189292,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 147,
+      "topLeftY": 294,
+      "bottomRightX": 492,
+      "bottomRightY": 327,
+      "content": "पितामहः सनेतेन्दुः स्वपिषि स्याद्वयं च मे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9058761665529165,
+        "minimumContentConfidenceScore": 0.6832070203052095,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 329,
+      "bottomRightX": 504,
+      "bottomRightY": 359,
+      "content": "समुपस्थितमुच्चार्य्य यदि शक्यमनन्तरम् ॥ ६४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9601847419424852,
+        "minimumContentConfidenceScore": 0.8725508924067207,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 149,
+      "topLeftY": 363,
+      "bottomRightX": 455,
+      "bottomRightY": 394,
+      "content": "अशक्यं वा पुनस्तन्मे वदेद्भगवतिं ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9477031111780357,
+        "minimumContentConfidenceScore": 0.8105495182135857,
+        "blockTypeConfidenceScore": 0.9999659073064342
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 149,
+      "topLeftY": 396,
+      "bottomRightX": 514,
+      "bottomRightY": 429,
+      "content": "शमयाऽग्निवधुः सप्ततिंशद्वर्णात्मको मनुः ॥ ६५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9265850912740893,
+        "minimumContentConfidenceScore": 0.7448814684733694,
+        "blockTypeConfidenceScore": 0.9999831917733143
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 429,
+      "bottomRightX": 441,
+      "bottomRightY": 458,
+      "content": "तदुक्तम्—पक्षवे साध्वनामादौ भवेद्भगवदक्तमः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8131674573209204,
+        "minimumContentConfidenceScore": 0.5385221122921386,
+        "blockTypeConfidenceScore": 0.9989463475711611
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 196,
+      "topLeftY": 458,
+      "bottomRightX": 377,
+      "bottomRightY": 482,
+      "content": "मारणे चैतदुद्दिष्टम् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9053702075781358,
+        "minimumContentConfidenceScore": 0.7509459053580674,
+        "blockTypeConfidenceScore": 0.9986992135629682
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 483,
+      "bottomRightX": 494,
+      "bottomRightY": 514,
+      "content": "इदन्तु जपकर्मणि । हीमे तु स्यादापदात् पूर्वं नामोच्चारणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9009941918248691,
+        "minimumContentConfidenceScore": 0.5671571646778844,
+        "blockTypeConfidenceScore": 0.9999649536978265
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 514,
+      "bottomRightX": 466,
+      "bottomRightY": 540,
+      "content": "उक्तश्च गौतमेन—स सर्वजनमन्त्रेषु तत्र नामानि योजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8741246627959415,
+        "minimumContentConfidenceScore": 0.46828783328424456,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 208,
+      "topLeftY": 540,
+      "bottomRightX": 549,
+      "bottomRightY": 566,
+      "content": "हीमे स्यादापदात् पूर्वं मन्त्रान्ते जपकर्मणि ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971933179572756,
+        "minimumContentConfidenceScore": 0.9869103326798775,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 569,
+      "bottomRightX": 495,
+      "bottomRightY": 602,
+      "content": "तदुक्तमाचार्य्यै:—तिलसिद्धार्थैर्जुङ्गयाञ्जनं मन्त्री सपत्ननामयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8869201480968961,
+        "minimumContentConfidenceScore": 0.6995526303003432,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 598,
+      "bottomRightX": 604,
+      "bottomRightY": 625,
+      "content": "स तु रोगाभिहतात्मा स्तुतिमेति न तत्र सन्देहः ॥ इति ॥ ६० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9388955504394604,
+        "minimumContentConfidenceScore": 0.5724153571126567,
+        "blockTypeConfidenceScore": 0.9999874831811497
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 125,
+      "topLeftY": 627,
+      "bottomRightX": 491,
+      "bottomRightY": 655,
+      "content": "अष्टशतैलष्टोत्तरशतम् । विडेऽपि नित्यं वियोगमित्यपि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.795934542676318,
+        "minimumContentConfidenceScore": 0.461682703789045,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 656,
+      "bottomRightX": 480,
+      "bottomRightY": 682,
+      "content": "दिष्टौ मिथौ वियोगितौ भवतः । इत्युक्तेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9196317551506124,
+        "minimumContentConfidenceScore": 0.7453287512389049,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 684,
+      "bottomRightX": 457,
+      "bottomRightY": 715,
+      "content": "ध्यानविशेषोऽन्यत्—दधती मुशलं शूलं गरकुभ्रदयं करैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8198879992272023,
+        "minimumContentConfidenceScore": 0.5962779378825074,
+        "blockTypeConfidenceScore": 0.9999670993193821
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 231,
+      "topLeftY": 713,
+      "bottomRightX": 569,
+      "bottomRightY": 740,
+      "content": "कृष्णा दिगम्बराः ध्येया मूर्तिर्विदेशकारिणी ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8794682434548011,
+        "minimumContentConfidenceScore": 0.7384463073141356,
+        "blockTypeConfidenceScore": 0.9998880750057809
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 741,
+      "bottomRightX": 608,
+      "bottomRightY": 774,
+      "content": "गोमयमित्यानडुहमित्युपदेशात् । व्योमि गोमयं गृहीत्वेति । भूमिस्सृग्गोमयं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9384686078450997,
+        "minimumContentConfidenceScore": 0.7110571822320582,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 774,
+      "bottomRightX": 600,
+      "bottomRightY": 802,
+      "content": "न प्राच्यमित्यर्थः । तदुक्तम्—\"अस्पष्टकुङ्क्तीमयन्बन्तरिक्षे\" इति ॥ ६१ ॥ ६२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9288318970109002,
+        "minimumContentConfidenceScore": 0.6025210962340142,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 800,
+      "bottomRightX": 609,
+      "bottomRightY": 833,
+      "content": "वनदुर्गामन्त्रमाह उत्तिष्ठेति । ततः पुरुषि पदं स्यादित्यन्वयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9693967857320707,
+        "minimumContentConfidenceScore": 0.8961596634016421,
+        "blockTypeConfidenceScore": 0.9999347967690184
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 103,
+      "topLeftY": 828,
+      "bottomRightX": 612,
+      "bottomRightY": 859,
+      "content": "पितामहः ककारः सनेतेन्दुः इकारबिन्दुसहितः । तेन किमिति । अयं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9102277483626574,
+        "minimumContentConfidenceScore": 0.38025307546821996,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 858,
+      "bottomRightX": 612,
+      "bottomRightY": 888,
+      "content": "च मे इति चकारो न मन्त्रमध्ये । यदि शक्यमशक्यश्चेति । अमन्तमेव स्वरूपम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9688277616959117,
+        "minimumContentConfidenceScore": 0.7841972987588768,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 886,
+      "bottomRightX": 612,
+      "bottomRightY": 917,
+      "content": "भगवतिमिति शब्दकर्मणि हितैषा मन्त्रे तु सम्बुद्धिः । अतः वा तन्ने अचराणि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8019348608054564,
+        "minimumContentConfidenceScore": 0.4298601128806781,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 915,
+      "bottomRightX": 547,
+      "bottomRightY": 949,
+      "content": "कौलकानि । इह दुर्गं इत्यकौलकानि । तदुक्तमौषानसंहितायाम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7795623820274944,
+        "minimumContentConfidenceScore": 0.203831879678165,
+        "blockTypeConfidenceScore": 0.9999712713868034
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 135,
+      "topLeftY": 957,
+      "bottomRightX": 156,
+      "bottomRightY": 974,
+      "content": "६४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9296928899232376,
+        "minimumContentConfidenceScore": 0.9296928899232376,
+        "blockTypeConfidenceScore": 0.9999597281672588
+      },
+      "type": "footer"
+    }
+  ]
+}

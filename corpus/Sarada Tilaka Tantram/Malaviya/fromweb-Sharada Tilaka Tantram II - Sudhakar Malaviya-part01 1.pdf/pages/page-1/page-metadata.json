@@ -1,0 +1,55 @@
+{
+  "index": 0,
+  "dimensions": {
+    "dpi": 125,
+    "height": 1020,
+    "width": 687
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9147986536998164,
+    "minimumPageConfidenceScore": 0.15609574063068807
+  },
+  "blocks": [
+    {
+      "topLeftX": 79,
+      "topLeftY": 53,
+      "bottomRightX": 637,
+      "bottomRightY": 166,
+      "content": "# शारदातिलकतन्त्रम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9135865393242459,
+        "minimumContentConfidenceScore": 0.8273128915915074,
+        "blockTypeConfidenceScore": 0.997474389448873
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 237,
+      "bottomRightX": 571,
+      "bottomRightY": 868,
+      "content": "![img-0.jpeg](img-0.jpeg)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "image",
+      "imageId": "img-0.jpeg"
+    },
+    {
+      "topLeftX": 228,
+      "topLeftY": 960,
+      "bottomRightX": 466,
+      "bottomRightY": 1011,
+      "content": "डॉ० सुधाकर मालवीय",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9869911503486413,
+        "minimumContentConfidenceScore": 0.9686064014681108,
+        "blockTypeConfidenceScore": 0.5598880305167128
+      },
+      "type": "text"
+    }
+  ]
+}

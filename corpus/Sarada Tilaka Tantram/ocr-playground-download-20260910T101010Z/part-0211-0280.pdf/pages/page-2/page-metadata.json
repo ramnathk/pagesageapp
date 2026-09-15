@@ -1,0 +1,366 @@
+{
+  "index": 1,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1021,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9264419983853913,
+    "minimumPageConfidenceScore": 0.13855439514514842
+  },
+  "blocks": [
+    {
+      "topLeftX": 160,
+      "topLeftY": 90,
+      "bottomRightX": 191,
+      "bottomRightY": 109,
+      "content": "११४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9457307562147679,
+        "minimumContentConfidenceScore": 0.9457307562147679,
+        "blockTypeConfidenceScore": 0.999303614342093
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 356,
+      "topLeftY": 85,
+      "bottomRightX": 459,
+      "bottomRightY": 109,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7392682530735459,
+        "minimumContentConfidenceScore": 0.6504523864982911,
+        "blockTypeConfidenceScore": 0.851179894479436
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 121,
+      "bottomRightX": 556,
+      "bottomRightY": 153,
+      "content": "चतुरस्रां भुवं भित्त्वा कोष्टानां नवकं लिखित् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8555741177790488,
+        "minimumContentConfidenceScore": 0.6839175989398693,
+        "blockTypeConfidenceScore": 0.998379951991327
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 155,
+      "bottomRightX": 587,
+      "bottomRightY": 189,
+      "content": "पूर्व्यकोष्टादि विलिखित् सप्तवर्गाननुक्रमात् ॥ १३३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8908620576787062,
+        "minimumContentConfidenceScore": 0.7220851377707869,
+        "blockTypeConfidenceScore": 0.9999681721318864
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 217,
+      "topLeftY": 192,
+      "bottomRightX": 556,
+      "bottomRightY": 224,
+      "content": "लक्ष्मीश्वे मध्यकोष्टे खरान् युग्मक्रमाक्षिखित् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8426152949376361,
+        "minimumContentConfidenceScore": 0.6283628943126085,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 217,
+      "topLeftY": 227,
+      "bottomRightX": 599,
+      "bottomRightY": 261,
+      "content": "दिच्च पूर्व्यादितो यत्र चेताख्याद्यचरस्थितम् ॥ १३४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7725095574141011,
+        "minimumContentConfidenceScore": 0.5602190977847312,
+        "blockTypeConfidenceScore": 0.9999563713049341
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 263,
+      "bottomRightX": 653,
+      "bottomRightY": 317,
+      "content": "तस्य दीपस्थानमिति । कश्चै जपादिकम् । अतएव वच्छति “मन्त्राणां\nसिद्धिसाधनम्” इति ॥ १३२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8774450562571191,
+        "minimumContentConfidenceScore": 0.44992820369049114,
+        "blockTypeConfidenceScore": 0.9999336048345919
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 318,
+      "bottomRightX": 653,
+      "bottomRightY": 399,
+      "content": "दीपस्थानज्ञानार्थं कूर्मचक्रमाह चतुरिति । तत्र हे रेखे पूर्व्यापरायते हे\nदक्षिणोत्तरायते चतुरस्रमध्ये कूर्मात् । तदा नवकोष्टानि सम्पद्यन्ते । तेषु नवसु\nकोष्टेषु नव चेतपालाः पूज्याः । यदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9146454820843588,
+        "minimumContentConfidenceScore": 0.6548498884644963,
+        "blockTypeConfidenceScore": 0.9999854566779314
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 401,
+      "bottomRightX": 488,
+      "bottomRightY": 425,
+      "content": "चेतपालाः नवैतेषु दीपेणा नवकोष्टके ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8490879053463196,
+        "minimumContentConfidenceScore": 0.6384896188367857,
+        "blockTypeConfidenceScore": 0.9456018492835895
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 427,
+      "bottomRightX": 512,
+      "bottomRightY": 454,
+      "content": "अस्ततो हृषभः शैलराजो वासुकिरर्थक्षत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7492664919276161,
+        "minimumContentConfidenceScore": 0.3908220550814219,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 457,
+      "bottomRightX": 529,
+      "bottomRightY": 482,
+      "content": "शक्तिक्षत्[पूः] पद्मयोनिश्च महाशङ्क्य ते नव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8592460059721391,
+        "minimumContentConfidenceScore": 0.6271330165058137,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 484,
+      "bottomRightX": 601,
+      "bottomRightY": 510,
+      "content": "हायाहलगणोपेतान् मध्यात् पूर्व्यादितो यजेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.927679926147911,
+        "minimumContentConfidenceScore": 0.5544668928161867,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 511,
+      "bottomRightX": 653,
+      "bottomRightY": 537,
+      "content": "पूर्व्यकोष्टादि पूर्व्यदिक्कोष्टमारभ्य इत्यर्थः । सप्तवर्गानिति कचटतपयशान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9653643006265414,
+        "minimumContentConfidenceScore": 0.9193744809406671,
+        "blockTypeConfidenceScore": 0.9999862911193472
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 540,
+      "bottomRightX": 662,
+      "bottomRightY": 593,
+      "content": "अनुक्रमाद् विलिखित् इति उत्तरान्तम् । अत यथासम्भवं मध्यत भारभ्य\nप्रतिकोष्टम् । यदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9023951960034776,
+        "minimumContentConfidenceScore": 0.4870145294082391,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 594,
+      "bottomRightX": 515,
+      "bottomRightY": 619,
+      "content": "पूर्व्यकोष्टे कवर्गस्य पञ्चकं मध्यतः क्रमात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9767722597095069,
+        "minimumContentConfidenceScore": 0.9260545197627115,
+        "blockTypeConfidenceScore": 0.9998784213083194
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 620,
+      "bottomRightX": 604,
+      "bottomRightY": 646,
+      "content": "मध्यतोऽन्यत्र चास्मेये चवर्गश्चैवमेव हि ॥ इति ॥१३३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.905060828908683,
+        "minimumContentConfidenceScore": 0.6335772313510698,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 648,
+      "bottomRightX": 625,
+      "bottomRightY": 674,
+      "content": "मध्यकोष्टे खरान् युग्मक्रमाक्षिखित् इति । तत्र लेखनप्रकार उक्तोऽन्यत्र—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8999843030127921,
+        "minimumContentConfidenceScore": 0.657980197781272,
+        "blockTypeConfidenceScore": 0.9999816421070834
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 676,
+      "bottomRightX": 508,
+      "bottomRightY": 701,
+      "content": "मध्यकोष्टे पुरोभागे अकारहयमालिखित् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9331340374635168,
+        "minimumContentConfidenceScore": 0.7570991632128193,
+        "blockTypeConfidenceScore": 0.9996056920152503
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 703,
+      "bottomRightX": 551,
+      "bottomRightY": 729,
+      "content": "आस्मेयामिहयं विख्यात् याम्ये तुहयमालिखित् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8229838117884946,
+        "minimumContentConfidenceScore": 0.6252538780439562,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 730,
+      "bottomRightX": 509,
+      "bottomRightY": 755,
+      "content": "नैऋत्ये ऋहयं विख्याहारूणे ऋहयन्तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7973037862929121,
+        "minimumContentConfidenceScore": 0.6397215080928883,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 757,
+      "bottomRightX": 526,
+      "bottomRightY": 783,
+      "content": "वायव्यामिहयं विख्यात् सौम्यामोहयमिष्यते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8784335268440719,
+        "minimumContentConfidenceScore": 0.8096157187755292,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 785,
+      "bottomRightX": 581,
+      "bottomRightY": 810,
+      "content": "हैशे चात्म्ययुगं विख्यादेवं न्यस्य विचारयेत् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8890712834031387,
+        "minimumContentConfidenceScore": 0.5503401625036839,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 814,
+      "bottomRightX": 563,
+      "bottomRightY": 839,
+      "content": "अयं लेखनक्रमः क्रमेणानेन विभजेत् इति वच्यमाशेन सूचित एव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.926197411394999,
+        "minimumContentConfidenceScore": 0.7072255767078517,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 841,
+      "bottomRightX": 508,
+      "bottomRightY": 867,
+      "content": "चेताख्येति । अत चैत्रशब्दो आमादीनामुपलचक्रः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8833592364883668,
+        "minimumContentConfidenceScore": 0.6971810152556642,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 874,
+      "bottomRightX": 551,
+      "bottomRightY": 899,
+      "content": "यदुक्तम्—पीठं चैवं पुरश्चापि नगरं आममेव च । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9006357456217846,
+        "minimumContentConfidenceScore": 0.5380139285904179,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 903,
+      "bottomRightX": 297,
+      "bottomRightY": 928,
+      "content": "तत्त्वज्ञानमन्यलोकम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.38947952359648996,
+        "minimumContentConfidenceScore": 0.38947952359648996,
+        "blockTypeConfidenceScore": 0.9974563615474014
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 930,
+      "bottomRightX": 578,
+      "bottomRightY": 956,
+      "content": "कादिनान्तं भवेत् चेत् आमः स्यात् पादिमान्तकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8428568382137768,
+        "minimumContentConfidenceScore": 0.4638656434896321,
+        "blockTypeConfidenceScore": 0.9998079907079543
+      },
+      "type": "text"
+    }
+  ]
+}

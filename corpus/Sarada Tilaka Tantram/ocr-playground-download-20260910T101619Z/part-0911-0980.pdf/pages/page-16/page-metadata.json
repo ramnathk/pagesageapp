@@ -1,0 +1,405 @@
+{
+  "index": 15,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 728
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9166174380705204,
+    "minimumPageConfidenceScore": 0.09265612353688818
+  },
+  "blocks": [
+    {
+      "topLeftX": 145,
+      "topLeftY": 79,
+      "bottomRightX": 182,
+      "bottomRightY": 100,
+      "content": "८२४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5907319622823964,
+        "minimumContentConfidenceScore": 0.5907319622823964,
+        "blockTypeConfidenceScore": 0.9990953983348422
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 340,
+      "topLeftY": 74,
+      "bottomRightX": 450,
+      "bottomRightY": 98,
+      "content": "शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9140989383269367,
+        "minimumContentConfidenceScore": 0.9064023973798043,
+        "blockTypeConfidenceScore": 0.9587403482636742
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 110,
+      "bottomRightX": 520,
+      "bottomRightY": 145,
+      "content": "निवेशयेद्ययापूर्वे साधकेन्द्रो विधानवित् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9392826934283711,
+        "minimumContentConfidenceScore": 0.8335689043559026,
+        "blockTypeConfidenceScore": 0.9964051007452617
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 146,
+      "bottomRightX": 568,
+      "bottomRightY": 176,
+      "content": "अपरां वच्यमाणेन विधानेन प्रकल्पयेत् ॥ १५३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8447140618179699,
+        "minimumContentConfidenceScore": 0.7140276944569194,
+        "blockTypeConfidenceScore": 0.9998236013675309
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 178,
+      "bottomRightX": 487,
+      "bottomRightY": 214,
+      "content": "वराहपारावतविट्तिललूप्रपगारामठैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.807871604657303,
+        "minimumContentConfidenceScore": 0.6163048462692592,
+        "blockTypeConfidenceScore": 0.999869363679742
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 214,
+      "bottomRightX": 579,
+      "bottomRightY": 246,
+      "content": "व्रणकृद्भिर्वसिद्धार्थसाध्यवामाङ्ग्रिरेणुभिः ॥ १५४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9045955036933812,
+        "minimumContentConfidenceScore": 0.7147773072089296,
+        "blockTypeConfidenceScore": 0.9999787811971367
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 247,
+      "bottomRightX": 504,
+      "bottomRightY": 281,
+      "content": "महिषीमूचसंपिष्टैः पूर्वीकलवणान्वितैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8972987288639772,
+        "minimumContentConfidenceScore": 0.8112746392784069,
+        "blockTypeConfidenceScore": 0.9999834301824576
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 281,
+      "bottomRightX": 600,
+      "bottomRightY": 314,
+      "content": "विधाय पुत्तलीं सम्यक् प्राणस्थापनमाचरेत् ॥ १५५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9204599721641373,
+        "minimumContentConfidenceScore": 0.6917088522568906,
+        "blockTypeConfidenceScore": 0.9999901057270286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 315,
+      "bottomRightX": 525,
+      "bottomRightY": 351,
+      "content": "जपपूजादिकं सर्वं कुर्यात् प्रागुक्तवर्त्मना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9764178095691669,
+        "minimumContentConfidenceScore": 0.9250429560612832,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 351,
+      "bottomRightX": 587,
+      "bottomRightY": 382,
+      "content": "ततः पूर्वोदिते कुण्डे राली प्रज्वलितेऽनले ॥ १५६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.831212968768498,
+        "minimumContentConfidenceScore": 0.44479027522409653,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 382,
+      "bottomRightX": 555,
+      "bottomRightY": 414,
+      "content": "दुर्गां वा भद्रकालीं वा समाराध्य यथाविधि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.977697600533328,
+        "minimumContentConfidenceScore": 0.8631256427308377,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 414,
+      "bottomRightX": 566,
+      "bottomRightY": 444,
+      "content": "धारयन्निशितं शस्त्रं सव्यहस्तेन साधकः ॥ १५७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9164565699941067,
+        "minimumContentConfidenceScore": 0.7593620443196835,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 452,
+      "bottomRightX": 532,
+      "bottomRightY": 484,
+      "content": "वामपादं समारभ्य दक्षिणाङ्ग्युवसानकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9380628097203207,
+        "minimumContentConfidenceScore": 0.8155280339011061,
+        "blockTypeConfidenceScore": 0.9997434082413271
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 484,
+      "bottomRightX": 615,
+      "bottomRightY": 513,
+      "content": "छित्त्वा छित्त्वा प्रजुडुयाद्भिराहारो जितेन्द्रियः ॥ १५८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8480760879685132,
+        "minimumContentConfidenceScore": 0.39900541769463116,
+        "blockTypeConfidenceScore": 0.9994139531844797
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 514,
+      "bottomRightX": 638,
+      "bottomRightY": 540,
+      "content": "विधानविदित्थनेन पुत्तलीनां हाङ्गुलाधःखननमुक्तम् ॥ १५९॥१५१॥१५२॥१५३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.866290844102792,
+        "minimumContentConfidenceScore": 0.7219660947085721,
+        "blockTypeConfidenceScore": 0.9946186822108837
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 541,
+      "bottomRightX": 646,
+      "bottomRightY": 571,
+      "content": "लूप्रपथं शृङ्खी पिप्पलि मरीचानि । रामठं छिङ्गुः । व्रणकृद्भातः । निम्बं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8296029183125686,
+        "minimumContentConfidenceScore": 0.4698202508365886,
+        "blockTypeConfidenceScore": 0.9998699595757519
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 571,
+      "bottomRightX": 560,
+      "bottomRightY": 598,
+      "content": "निम्बवीजम् । भज तिलभज्ञातनिम्बवीजसिद्धार्थानां तैलं चाच्यम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7757583128613362,
+        "minimumContentConfidenceScore": 0.3470632352531811,
+        "blockTypeConfidenceScore": 0.9999868871505255
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 599,
+      "bottomRightX": 560,
+      "bottomRightY": 627,
+      "content": "तदुक्तमाचार्यैः—सनिम्बतिलसिद्धार्थव्रणकृतेलसंयुतैः । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.967653732130777,
+        "minimumContentConfidenceScore": 0.8877652445375054,
+        "blockTypeConfidenceScore": 0.9999901057270286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 627,
+      "bottomRightX": 644,
+      "bottomRightY": 655,
+      "content": "पूर्वीकलवर्णं सामुद्रम् । सम्यक् पुत्तलीं विधायेत्थनेन तन्त्रान्तरोक्तो विशेषः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8699832272980937,
+        "minimumContentConfidenceScore": 0.6802220789714706,
+        "blockTypeConfidenceScore": 0.9999645960934689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 657,
+      "bottomRightX": 221,
+      "bottomRightY": 683,
+      "content": "सूचितः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8973689472456392,
+        "minimumContentConfidenceScore": 0.8973689472456392,
+        "blockTypeConfidenceScore": 0.9990455685702576
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 251,
+      "topLeftY": 689,
+      "bottomRightX": 530,
+      "bottomRightY": 713,
+      "content": "चायामः पादयोस्तस्यां चाकव्याचतुरङ्गुलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8478634610076999,
+        "minimumContentConfidenceScore": 0.7431943510802481,
+        "blockTypeConfidenceScore": 0.9034727407703435
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 251,
+      "topLeftY": 714,
+      "bottomRightX": 541,
+      "bottomRightY": 743,
+      "content": "पादोनहाङ्गुला कुचिस्तावदेवाङ्गुलोदरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9222282135087344,
+        "minimumContentConfidenceScore": 0.8302725614648592,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 251,
+      "topLeftY": 744,
+      "bottomRightX": 526,
+      "bottomRightY": 770,
+      "content": "चङ्गुलहयमावज्ञात् कच्छदेषस्य मानकम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8648056360379498,
+        "minimumContentConfidenceScore": 0.5857717016327544,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 251,
+      "topLeftY": 770,
+      "bottomRightX": 536,
+      "bottomRightY": 798,
+      "content": "गिरसो वक्रमानं स्यात् साहैहयमिहाङ्गुलैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7153530781476454,
+        "minimumContentConfidenceScore": 0.48208684929481815,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 251,
+      "topLeftY": 799,
+      "bottomRightX": 603,
+      "bottomRightY": 828,
+      "content": "हादशाङ्गुलयः सर्वाः साध्यपुत्तलिकाः स्मृताः ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9307622656904645,
+        "minimumContentConfidenceScore": 0.7170582125062324,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 149,
+      "topLeftY": 829,
+      "bottomRightX": 297,
+      "bottomRightY": 854,
+      "content": "तन्त्रान्तरे तु विशेषः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9873159881099413,
+        "minimumContentConfidenceScore": 0.9715844086335353,
+        "blockTypeConfidenceScore": 0.9927882498854258
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 251,
+      "topLeftY": 857,
+      "bottomRightX": 490,
+      "bottomRightY": 883,
+      "content": "पञ्चांशेन सुखं कृत्वा तदर्देन गलं पुनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7474142998990679,
+        "minimumContentConfidenceScore": 0.4019140480518414,
+        "blockTypeConfidenceScore": 0.999693725952704
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 251,
+      "topLeftY": 885,
+      "bottomRightX": 512,
+      "bottomRightY": 912,
+      "content": "गिष्टेन सर्वाख्यङ्गानि पुत्तलीनां प्रकल्पयेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9071514506840345,
+        "minimumContentConfidenceScore": 0.6683324135112912,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 251,
+      "topLeftY": 913,
+      "bottomRightX": 525,
+      "bottomRightY": 942,
+      "content": "मारणे दारुरूपां तां हादशाङ्गुलसञ्चिताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9375851092763201,
+        "minimumContentConfidenceScore": 0.8627107164100148,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 251,
+      "topLeftY": 943,
+      "bottomRightX": 557,
+      "bottomRightY": 971,
+      "content": "वच्यवत्यङ्गुलां वापि कुर्यान्माचाङ्गुलैः क्रमात् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8811359687456009,
+        "minimumContentConfidenceScore": 0.5558283679366977,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    }
+  ]
+}

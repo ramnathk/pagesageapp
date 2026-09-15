@@ -1,0 +1,353 @@
+{
+  "index": 17,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 741
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9208842638074805,
+    "minimumPageConfidenceScore": 0.1380542247619147
+  },
+  "blocks": [
+    {
+      "topLeftX": 169,
+      "topLeftY": 98,
+      "bottomRightX": 202,
+      "bottomRightY": 117,
+      "content": "५५०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8694751307159839,
+        "minimumContentConfidenceScore": 0.8694751307159839,
+        "blockTypeConfidenceScore": 0.9995702588334603
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 362,
+      "topLeftY": 95,
+      "bottomRightX": 471,
+      "bottomRightY": 117,
+      "content": "शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.839948557437644,
+        "minimumContentConfidenceScore": 0.7948697692518253,
+        "blockTypeConfidenceScore": 0.9320650365799724
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 223,
+      "topLeftY": 129,
+      "bottomRightX": 541,
+      "bottomRightY": 165,
+      "content": "कर्णिकायां चतुर्दिक्षु प्रथमं पूजयेदिमान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8499212426688538,
+        "minimumContentConfidenceScore": 0.540692359511243,
+        "blockTypeConfidenceScore": 0.981348361754745
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 167,
+      "bottomRightX": 567,
+      "bottomRightY": 196,
+      "content": "गणाधिपं गणेशानं हतौयं गणनायकम् ॥ १०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9036302534177386,
+        "minimumContentConfidenceScore": 0.6322596489113971,
+        "blockTypeConfidenceScore": 0.9998133530919079
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 201,
+      "bottomRightX": 531,
+      "bottomRightY": 233,
+      "content": "गणक्रीडं पीतगौररत्ननीलरुचः क्रमात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.915955839341091,
+        "minimumContentConfidenceScore": 0.7355273014420917,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 239,
+      "bottomRightX": 608,
+      "bottomRightY": 270,
+      "content": "सर्वाङ्गागेन्द्रभूषाद्यान् मछ्यलक्षितपुष्करान् ॥ ११",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8213684565293478,
+        "minimumContentConfidenceScore": 0.6136194491992074,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 273,
+      "bottomRightX": 527,
+      "bottomRightY": 306,
+      "content": "यथापूर्वं ततोऽभ्यर्च्चं कैसरेष्वङ्गदेवताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7448863719784645,
+        "minimumContentConfidenceScore": 0.5064012112871951,
+        "blockTypeConfidenceScore": 0.9999767547297425
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 308,
+      "bottomRightX": 591,
+      "bottomRightY": 337,
+      "content": "पत्नमध्येषु विधिवद्भक्तुरुडादिकान् यजेत् ॥ १२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8720666949532703,
+        "minimumContentConfidenceScore": 0.6973477460213232,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 338,
+      "bottomRightX": 498,
+      "bottomRightY": 370,
+      "content": "वक्रतुरुडमेकदंष्ट्रं महोदरगजाननी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9122366015837567,
+        "minimumContentConfidenceScore": 0.8718822331441952,
+        "blockTypeConfidenceScore": 0.9999846222381212
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 375,
+      "bottomRightX": 571,
+      "bottomRightY": 404,
+      "content": "लम्बोदराश्चं विकटं विघ्नराजमनन्तरम् ॥ १३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8725363923028032,
+        "minimumContentConfidenceScore": 0.6795720207432019,
+        "blockTypeConfidenceScore": 0.9999737746439785
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 406,
+      "bottomRightX": 541,
+      "bottomRightY": 436,
+      "content": "धूम्रवर्णे दलायेषु ब्राह्मणायाः पूजयेत्ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8545631911049035,
+        "minimumContentConfidenceScore": 0.7464559047314651,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 439,
+      "bottomRightX": 588,
+      "bottomRightY": 470,
+      "content": "लोकपालांस्तदस्त्राणि देवमित्यं समर्चयेत् ॥ १४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.953998515901868,
+        "minimumContentConfidenceScore": 0.8969733725709971,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 473,
+      "bottomRightX": 576,
+      "bottomRightY": 503,
+      "content": "सिद्धमन्त्रः प्रकुर्वीत प्रयोगान् कल्पचोदितान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9620720423043391,
+        "minimumContentConfidenceScore": 0.9312305460298829,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 506,
+      "bottomRightX": 571,
+      "bottomRightY": 538,
+      "content": "तर्पयेत्सलिलैः शुद्धैर्दिनशो गणनायकम् ॥ १५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8976883595932218,
+        "minimumContentConfidenceScore": 0.756470852899045,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 541,
+      "bottomRightX": 524,
+      "bottomRightY": 572,
+      "content": "चतुस्त्वारिंशदाद्यं चतुःशतमतन्द्रितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9255169196941194,
+        "minimumContentConfidenceScore": 0.8049621271509783,
+        "blockTypeConfidenceScore": 0.9999755626925522
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 576,
+      "bottomRightX": 582,
+      "bottomRightY": 608,
+      "content": "प्राप्नुयान् मण्डलाद्वर्गमीष्टमधिकं नरः ॥ १६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9328347095983271,
+        "minimumContentConfidenceScore": 0.8037427299615891,
+        "blockTypeConfidenceScore": 0.9997892823863724
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 171,
+      "topLeftY": 612,
+      "bottomRightX": 671,
+      "bottomRightY": 664,
+      "content": "सामान्यत उक्तम् । तदपवादायाऽत्र प्रथममित्युक्तिः । यदव्याख्यानावसरे चत\nएव मयोक्तं ग्रन्थकृता इदं वचनं सम्भवाभिप्रायेणोक्तमिति ॥ ८॥१०॥११॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8493060346413769,
+        "minimumContentConfidenceScore": 0.4447722750080312,
+        "blockTypeConfidenceScore": 0.9983709214482127
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 171,
+      "topLeftY": 667,
+      "bottomRightX": 671,
+      "bottomRightY": 724,
+      "content": "यथापूर्व्यं चतुर्थपटलोक्तरोत्या । विधिवदिति गणपतिवीजादि । इदं\nसमर्चयेदिति । मन्त्रत्रयस्य पूजा समानेव । तदुक्तमीशानशिवेन—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9018610518785061,
+        "minimumContentConfidenceScore": 0.4643841195057199,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 728,
+      "bottomRightX": 571,
+      "bottomRightY": 753,
+      "content": "पञ्चान्तकं विन्दुयुतं सनादं बीजं गणेशस्य वदन्त्यथान्ये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8924216060329585,
+        "minimumContentConfidenceScore": 0.7330645318475479,
+        "blockTypeConfidenceScore": 0.9995031442529472
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 756,
+      "bottomRightX": 645,
+      "bottomRightY": 781,
+      "content": "जकारविन्दन्तसुदीरयन्ति तुष्वस्तयोः स्यादिधिरेव उक्तः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.867736882313399,
+        "minimumContentConfidenceScore": 0.5561579398769614,
+        "blockTypeConfidenceScore": 0.9999879600069962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 171,
+      "topLeftY": 784,
+      "bottomRightX": 671,
+      "bottomRightY": 838,
+      "content": "मायावीजादी तु षड्दले भामोदादीन् पूजयेदिति विशेषः । तर्पणप्रयोगाच\nसर्वेमन्त्राणां साधारणा एव । तर्पणे तु सर्वेषामयं विशेषः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9228019879541295,
+        "minimumContentConfidenceScore": 0.4872760867983314,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 841,
+      "bottomRightX": 547,
+      "bottomRightY": 868,
+      "content": "क्रोडन् हेममयोदयाद्रिशिखरे स्थिताऽवतीर्णैः बुधा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6045920397313637,
+        "minimumContentConfidenceScore": 0.27452292430316205,
+        "blockTypeConfidenceScore": 0.9998706746514326
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 871,
+      "bottomRightX": 532,
+      "bottomRightY": 897,
+      "content": "सोपानेषु समेत्य रुक्मकलितेष्वजादि मध्ये वह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6059628436451986,
+        "minimumContentConfidenceScore": 0.30263047791260916,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 901,
+      "bottomRightX": 539,
+      "bottomRightY": 929,
+      "content": "भुक्ता प्रीतमना यथा पुरमसौ सम्पूजितो विघ्नराट्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8592910281810157,
+        "minimumContentConfidenceScore": 0.3657437478809143,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 930,
+      "bottomRightX": 668,
+      "bottomRightY": 958,
+      "content": "कुर्व्यादित्युपसि स्मृतः स सकलान् कामांस्तथा तर्पितः ॥ इति ॥१२॥१३॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9340119327030637,
+        "minimumContentConfidenceScore": 0.6797654989490327,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 198,
+      "topLeftY": 959,
+      "bottomRightX": 671,
+      "bottomRightY": 984,
+      "content": "तर्पयेदिति । गं गणेशं तर्पयामीति प्रयोगः । क्रमाचतुःशतमिति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9829964781455405,
+        "minimumContentConfidenceScore": 0.9401421550386934,
+        "blockTypeConfidenceScore": 0.9998037008360482
+      },
+      "type": "text"
+    }
+  ]
+}

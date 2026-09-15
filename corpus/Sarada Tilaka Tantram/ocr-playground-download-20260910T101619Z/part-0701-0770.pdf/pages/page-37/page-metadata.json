@@ -1,0 +1,418 @@
+{
+  "index": 36,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1021,
+    "width": 758
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9265181427292742,
+    "minimumPageConfidenceScore": 0.07638459207983803
+  },
+  "blocks": [
+    {
+      "topLeftX": 289,
+      "topLeftY": 80,
+      "bottomRightX": 395,
+      "bottomRightY": 100,
+      "content": "पञ्चदशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9701622955653586,
+        "minimumContentConfidenceScore": 0.9602198815061963,
+        "blockTypeConfidenceScore": 0.9576531666116361
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 558,
+      "topLeftY": 83,
+      "bottomRightX": 591,
+      "bottomRightY": 103,
+      "content": "६३५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7630625713844437,
+        "minimumContentConfidenceScore": 0.7630625713844437,
+        "blockTypeConfidenceScore": 0.9999994498037452
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 150,
+      "topLeftY": 113,
+      "bottomRightX": 457,
+      "bottomRightY": 146,
+      "content": "जानकीवल्लभायाऽथ भवेत् पावकवल्लभा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9583005355611869,
+        "minimumContentConfidenceScore": 0.8652399625030534,
+        "blockTypeConfidenceScore": 0.7052624415290919
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 153,
+      "topLeftY": 151,
+      "bottomRightX": 519,
+      "bottomRightY": 181,
+      "content": "हुमादिरेषः कथितो राममन्त्रो दगाचरः ॥ १०१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8850769040155889,
+        "minimumContentConfidenceScore": 0.6696120803807463,
+        "blockTypeConfidenceScore": 0.9792663427682042
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 186,
+      "bottomRightX": 463,
+      "bottomRightY": 212,
+      "content": "सुश्रीवः पञ्चमः प्रोक्तः षष्ठ उक्तो विभीषणः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9362928197133977,
+        "minimumContentConfidenceScore": 0.7068395151939812,
+        "blockTypeConfidenceScore": 0.835231796433511
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 216,
+      "bottomRightX": 461,
+      "bottomRightY": 239,
+      "content": "अङ्गदः सप्तमः प्रोक्तो नौलोऽष्टम उदाहृतः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.918512262637436,
+        "minimumContentConfidenceScore": 0.6684673917907616,
+        "blockTypeConfidenceScore": 0.999911673717352
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 243,
+      "bottomRightX": 426,
+      "bottomRightY": 269,
+      "content": "नारदश्च वसिष्ठश्च वामदेवस्तुतोयकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9228399863413868,
+        "minimumContentConfidenceScore": 0.8702485370966045,
+        "blockTypeConfidenceScore": 0.9999369422603869
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 272,
+      "bottomRightX": 464,
+      "bottomRightY": 294,
+      "content": "जावालो गौतमचापि भरदाजोऽथ कश्चपः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8847709662864984,
+        "minimumContentConfidenceScore": 0.7830896611955476,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 297,
+      "bottomRightX": 473,
+      "bottomRightY": 322,
+      "content": "वास्त्रीकिचाष्टमः प्रोक्तो लच्छौचापि सरस्वती ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8330759328174372,
+        "minimumContentConfidenceScore": 0.46946773132034153,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 325,
+      "bottomRightX": 492,
+      "bottomRightY": 351,
+      "content": "रतिप्रीती कीर्त्तिकान्तो तुष्टिपुष्टो इमाः क्रमात् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8555667423886678,
+        "minimumContentConfidenceScore": 0.6460935080118805,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 354,
+      "bottomRightX": 458,
+      "bottomRightY": 378,
+      "content": "सृष्टिर्जयन्तविजयी सिद्धार्थः काथैसाधकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8474001291837577,
+        "minimumContentConfidenceScore": 0.7441097206061258,
+        "blockTypeConfidenceScore": 0.9999841454156853
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 381,
+      "bottomRightX": 452,
+      "bottomRightY": 407,
+      "content": "अशोकश्चैव पूर्वस्यां श्रीवल्लभ्य गदा तथा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8802706208381018,
+        "minimumContentConfidenceScore": 0.7553907895031682,
+        "blockTypeConfidenceScore": 0.9999806884689187
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 410,
+      "bottomRightX": 473,
+      "bottomRightY": 434,
+      "content": "पाञ्चजन्यः कौलुभाख्यो वनमाला च दक्षिणे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8858745430216254,
+        "minimumContentConfidenceScore": 0.5217084588866411,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 437,
+      "bottomRightX": 458,
+      "bottomRightY": 463,
+      "content": "उत्तरे चक्रपञ्चे च शाङ्कर् वाणाय खड्गकाम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8511067388527577,
+        "minimumContentConfidenceScore": 0.680914838205926,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 466,
+      "bottomRightX": 557,
+      "bottomRightY": 492,
+      "content": "पश्चिमे धर्मगरुडधर्मपालसुमन्तकान् ॥ इति ॥ ८८॥१०० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9284173059673988,
+        "minimumContentConfidenceScore": 0.7488278456666159,
+        "blockTypeConfidenceScore": 0.9996785958667588
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 493,
+      "bottomRightX": 411,
+      "bottomRightY": 516,
+      "content": "दगाचरोऽपि स्वतन्त्रो मन्त्रः । तद्व्यादिकं यथा --",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8851592196316134,
+        "minimumContentConfidenceScore": 0.5696442922538895,
+        "blockTypeConfidenceScore": 0.9827974868641921
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 519,
+      "bottomRightX": 484,
+      "bottomRightY": 546,
+      "content": "दगाचरोऽयं मन्त्रोऽस्य वसिष्ठः स्यादृषिर्विराट् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9078994852504522,
+        "minimumContentConfidenceScore": 0.7468569514108088,
+        "blockTypeConfidenceScore": 0.9996691844880347
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 549,
+      "bottomRightX": 454,
+      "bottomRightY": 572,
+      "content": "छन्दस्तु देवता रामः सोतापाणिपरिग्रही ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9154396201741448,
+        "minimumContentConfidenceScore": 0.66150952038283,
+        "blockTypeConfidenceScore": 0.9999680529300359
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 575,
+      "bottomRightX": 494,
+      "bottomRightY": 602,
+      "content": "आद्यं बीजं द्विटः शक्तिः कामिनाङ्गानि पूर्ववत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8778272623598845,
+        "minimumContentConfidenceScore": 0.50489426737269,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 605,
+      "bottomRightX": 448,
+      "bottomRightY": 630,
+      "content": "शिरोललाटभूमध्व तालुकच्छेषु ऋष्यपि ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7061574602111375,
+        "minimumContentConfidenceScore": 0.3898952581451954,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 633,
+      "bottomRightX": 476,
+      "bottomRightY": 657,
+      "content": "नाभ्यमुजानुपादेषु दगार्थान् विन्ध्यसेनमनोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.753911949649702,
+        "minimumContentConfidenceScore": 0.5090752867659267,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 660,
+      "bottomRightX": 428,
+      "bottomRightY": 684,
+      "content": "अयोध्यानगरे चित्रसर्वसीर्वर्णमण्डपे ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9030038291986533,
+        "minimumContentConfidenceScore": 0.7733703535688291,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 688,
+      "bottomRightX": 428,
+      "bottomRightY": 712,
+      "content": "मन्दारपुष्पैरावडविताने तोरणाञ्चिते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9540040538460471,
+        "minimumContentConfidenceScore": 0.9059407041395405,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 716,
+      "bottomRightX": 449,
+      "bottomRightY": 741,
+      "content": "सिंहासने समारूढं पुष्पकीपरि राघवम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.904352668513388,
+        "minimumContentConfidenceScore": 0.6744060370296563,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 744,
+      "bottomRightX": 446,
+      "bottomRightY": 769,
+      "content": "रक्षोभिर्हिरिभिर्मौलैर्दिव्ययानगतेः शुभैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7934043422922658,
+        "minimumContentConfidenceScore": 0.6473382663538202,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 773,
+      "bottomRightX": 455,
+      "bottomRightY": 798,
+      "content": "संस्तूयमानं सुनिभिः प्रज्ञैश्च परिसेवितम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8825249207983863,
+        "minimumContentConfidenceScore": 0.7484632619629058,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 801,
+      "bottomRightX": 442,
+      "bottomRightY": 826,
+      "content": "सीतालङ्कृतवामाङ्कं लच्छीनोपसेवितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8599337180175551,
+        "minimumContentConfidenceScore": 0.7615935470986775,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 829,
+      "bottomRightX": 429,
+      "bottomRightY": 853,
+      "content": "श्रामं प्रसन्नवदनं सर्वाभरणभूषितम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8563559128232054,
+        "minimumContentConfidenceScore": 0.4976451928872088,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 857,
+      "bottomRightX": 467,
+      "bottomRightY": 881,
+      "content": "ध्यानान्ते च जपेनमन्त्रं वर्णलचं विचक्षणः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9106669420394021,
+        "minimumContentConfidenceScore": 0.6327941526131904,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 884,
+      "bottomRightX": 489,
+      "bottomRightY": 910,
+      "content": "दशांशं लुङ्कयाद्वैक्षैः फलैर्मधुरसंयुतैः ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8629573986839376,
+        "minimumContentConfidenceScore": 0.3536384696680803,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 915,
+      "bottomRightX": 341,
+      "bottomRightY": 939,
+      "content": "अस्य पूजा षड्चरवदेव ज्ञेया ॥ १०१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7901894128277737,
+        "minimumContentConfidenceScore": 0.4068439875506844,
+        "blockTypeConfidenceScore": 0.6219940474008201
+      },
+      "type": "text"
+    }
+  ]
+}

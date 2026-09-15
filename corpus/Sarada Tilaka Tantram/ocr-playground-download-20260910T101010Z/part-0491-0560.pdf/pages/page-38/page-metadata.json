@@ -1,0 +1,366 @@
+{
+  "index": 37,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 730
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9347983125169181,
+    "minimumPageConfidenceScore": 0.10363503848916086
+  },
+  "blocks": [
+    {
+      "topLeftX": 167,
+      "topLeftY": 80,
+      "bottomRightX": 198,
+      "bottomRightY": 99,
+      "content": "४३०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.895447538579113,
+        "minimumContentConfidenceScore": 0.895447538579113,
+        "blockTypeConfidenceScore": 0.9998920698480857
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 363,
+      "topLeftY": 75,
+      "bottomRightX": 473,
+      "bottomRightY": 100,
+      "content": "शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8835748692357759,
+        "minimumContentConfidenceScore": 0.8653560144984483,
+        "blockTypeConfidenceScore": 0.9346742003420775
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 222,
+      "topLeftY": 110,
+      "bottomRightX": 569,
+      "bottomRightY": 144,
+      "content": "रचन्तु त्वां सदा देवाः सम्पदः सन्तु सर्वदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9464136830610715,
+        "minimumContentConfidenceScore": 0.823973223129059,
+        "blockTypeConfidenceScore": 0.9930595048816129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 223,
+      "topLeftY": 147,
+      "bottomRightX": 633,
+      "bottomRightY": 182,
+      "content": "अथोत्यायाऽभिषिक्तः सन् वाससी परिधाय च ॥ १३१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9510860183203161,
+        "minimumContentConfidenceScore": 0.7675531974090369,
+        "blockTypeConfidenceScore": 0.9999581592914675
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 223,
+      "topLeftY": 184,
+      "bottomRightX": 571,
+      "bottomRightY": 218,
+      "content": "यथाविधि समाचम्य दण्डवत् प्रणमेद् गुरुम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.938286437768079,
+        "minimumContentConfidenceScore": 0.8695424289304207,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 223,
+      "topLeftY": 219,
+      "bottomRightX": 621,
+      "bottomRightY": 252,
+      "content": "वस्त्रैराभरणैर्धान्यैर्धनै[गन्धे]गौमहिषादिभिः ॥ १३२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9355100982948906,
+        "minimumContentConfidenceScore": 0.8070438443350699,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 256,
+      "bottomRightX": 521,
+      "bottomRightY": 287,
+      "content": "दासीदासैश्च विधिवत्तोषयेदेवताधिया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9339314832158929,
+        "minimumContentConfidenceScore": 0.8868721658516256,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 223,
+      "topLeftY": 291,
+      "bottomRightX": 616,
+      "bottomRightY": 327,
+      "content": "ब्राह्मणान् भोजयेत् पश्चाहीनान्धव्रूपणैः सह ॥ १३३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9120863680374837,
+        "minimumContentConfidenceScore": 0.5548852724589096,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 329,
+      "bottomRightX": 529,
+      "bottomRightY": 362,
+      "content": "महान्तमुत्पन्नं कुर्य्याद्भवने वन्धुभिः सह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8344308373981362,
+        "minimumContentConfidenceScore": 0.652629421919496,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 365,
+      "bottomRightX": 593,
+      "bottomRightY": 398,
+      "content": "तदा कृतार्थमात्मानं मन्यते मनुजोत्तमः ॥ १३४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9446534016160912,
+        "minimumContentConfidenceScore": 0.7663173434045362,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 402,
+      "bottomRightX": 571,
+      "bottomRightY": 434,
+      "content": "अभिषिक्तो नरपतिः परान् विजयतेऽचिरात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.98572557263983,
+        "minimumContentConfidenceScore": 0.9492344974694608,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 437,
+      "bottomRightX": 586,
+      "bottomRightY": 470,
+      "content": "पहेच्छुः पद्माप्नोति राजपुत्री न संशयः ॥ १३५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9288355336029479,
+        "minimumContentConfidenceScore": 0.7411558254072905,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 473,
+      "bottomRightX": 579,
+      "bottomRightY": 506,
+      "content": "अभिषिक्ता सती बन्ध्या सूते पुत्रं महामतिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9390852963807157,
+        "minimumContentConfidenceScore": 0.8278289116928281,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 508,
+      "bottomRightX": 580,
+      "bottomRightY": 539,
+      "content": "महारोगेषु जातेषु कृत्वाद्दोषेषु देशिकः ॥ १३६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9043011867651097,
+        "minimumContentConfidenceScore": 0.5217851161198291,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 540,
+      "bottomRightX": 542,
+      "bottomRightY": 572,
+      "content": "भूतेषु दुर्निमित्तादी विदध्यादभिषेचनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9067541951914899,
+        "minimumContentConfidenceScore": 0.7709121219999192,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 572,
+      "bottomRightX": 608,
+      "bottomRightY": 605,
+      "content": "सर्वसम्पत्करं पुंसां सर्वसौभाग्यसिद्धिदम् ॥ १३७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9517848301009442,
+        "minimumContentConfidenceScore": 0.8058286528616374,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 606,
+      "bottomRightX": 514,
+      "bottomRightY": 639,
+      "content": "सर्वैरोगप्रशमनं सर्वापहिनिवारकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9039332335150103,
+        "minimumContentConfidenceScore": 0.8225823463405337,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 639,
+      "bottomRightX": 583,
+      "bottomRightY": 671,
+      "content": "गर्भरचाकरं स्त्रीणां दीर्घायुर्जनकं परम् ॥ १३८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9771998185452532,
+        "minimumContentConfidenceScore": 0.9230488506155263,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 676,
+      "bottomRightX": 555,
+      "bottomRightY": 707,
+      "content": "प्रसूतानामपि स्त्रीणां सूतिकागाररचकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.985381384527265,
+        "minimumContentConfidenceScore": 0.9450167135588233,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 707,
+      "bottomRightX": 557,
+      "bottomRightY": 740,
+      "content": "प्रणष्टपुष्पगर्भाणां पुष्पगर्भाभिरचयम् ॥ १३९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9579759641732606,
+        "minimumContentConfidenceScore": 0.8642916372165093,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 742,
+      "bottomRightX": 543,
+      "bottomRightY": 776,
+      "content": "आसन्नशत्रुभीतानां नाशनश्च महीभूताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.804199656211265,
+        "minimumContentConfidenceScore": 0.7163572805652776,
+        "blockTypeConfidenceScore": 0.9999892712787918
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 776,
+      "bottomRightX": 572,
+      "bottomRightY": 805,
+      "content": "अभिषेकमिमं प्राङ्गुरागमार्थविशारदाः ॥ १४०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9442477554933324,
+        "minimumContentConfidenceScore": 0.8534271576581335,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 809,
+      "bottomRightX": 567,
+      "bottomRightY": 841,
+      "content": "वैदादिखितसाध्यनाम युगशः श्रोशक्रिमारान्वितं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9183444404846693,
+        "minimumContentConfidenceScore": 0.874125391912627,
+        "blockTypeConfidenceScore": 0.9988108725526873
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 841,
+      "bottomRightX": 548,
+      "bottomRightY": 873,
+      "content": "किञ्चल्केषु दिनेशपत्रविलसन्नन्त्राचरं तडहिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8430317160359883,
+        "minimumContentConfidenceScore": 0.6717586709754156,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 876,
+      "bottomRightX": 667,
+      "bottomRightY": 904,
+      "content": "स्फुटेति कुशादिना युगपत् । सुमङ्गलाभिः चिरगढीभिरित्यर्थः । आशिषमेवाच",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7828372479921772,
+        "minimumContentConfidenceScore": 0.36815304168224133,
+        "blockTypeConfidenceScore": 0.9908019656306863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 907,
+      "bottomRightX": 355,
+      "bottomRightY": 930,
+      "content": "मद्रमद्विति ॥ १२०—१४० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8425512723043318,
+        "minimumContentConfidenceScore": 0.3832254437896729,
+        "blockTypeConfidenceScore": 0.9997196983330024
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 934,
+      "bottomRightX": 667,
+      "bottomRightY": 963,
+      "content": "यन्त्रमाह वैदादीति । पद्मं पद्मरूपं यन्त्रं लिखेदिति सम्बन्धः । किं विशिष्टम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9037212673112318,
+        "minimumContentConfidenceScore": 0.4608492835168463,
+        "blockTypeConfidenceScore": 0.9974143776751223
+      },
+      "type": "text"
+    }
+  ]
+}

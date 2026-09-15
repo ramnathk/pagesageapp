@@ -1,0 +1,3 @@
+151. A disciple shall keep the Upadeśas (Mantra, Pūjā and Rahasyas) and he shall perform Sandhyā thrice a day regularly, and he shall know the Āgamācharas.
+152. He is only eligible for studentship and none-else ; who has the above characters.
+153. To ascertain the fitness of the student, it takes one year in the case of Brahmins, two years for Kṣatriya, three years for Vāṅśya, and four years for a Śūdra. (Thus after having the keen examination only) a candidate is eligible for studentship in Dīkṣā, Yāga and Vratas. etc.

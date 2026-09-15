@@ -1,0 +1,366 @@
+{
+  "index": 13,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 723
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9230287359325764,
+    "minimumPageConfidenceScore": 0.09746173210206548
+  },
+  "blocks": [
+    {
+      "topLeftX": 135,
+      "topLeftY": 77,
+      "bottomRightX": 170,
+      "bottomRightY": 98,
+      "content": "२२२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5417075658156255,
+        "minimumContentConfidenceScore": 0.5417075658156255,
+        "blockTypeConfidenceScore": 0.9995183402526016
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 332,
+      "topLeftY": 72,
+      "bottomRightX": 445,
+      "bottomRightY": 97,
+      "content": "भारतातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7488819862592815,
+        "minimumContentConfidenceScore": 0.625926263896949,
+        "blockTypeConfidenceScore": 0.95929686613118
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 108,
+      "bottomRightX": 547,
+      "bottomRightY": 144,
+      "content": "कुशीतराजिपुष्पाद्भिर्द्वैत्वाऽर्थे प्रथमेत् सुधीः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7480983025597419,
+        "minimumContentConfidenceScore": 0.5365271319357003,
+        "blockTypeConfidenceScore": 0.9993650179209501
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 145,
+      "bottomRightX": 542,
+      "bottomRightY": 172,
+      "content": "मन्त्रेरेतेः प्रयोगादावन्ते संयतमानसः ॥ १३८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9258494570075282,
+        "minimumContentConfidenceScore": 0.7190694174226103,
+        "blockTypeConfidenceScore": 0.9999580400908106
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 176,
+      "bottomRightX": 493,
+      "bottomRightY": 204,
+      "content": "त्वमाननममिव्रन्न निशाया हव्यवाहन ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8227112480096208,
+        "minimumContentConfidenceScore": 0.588769142846967,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 208,
+      "bottomRightX": 547,
+      "bottomRightY": 235,
+      "content": "हविषा मन्त्रजसेन ह्यगो भव तया सह ॥ १३९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8621431196492906,
+        "minimumContentConfidenceScore": 0.33268819222031776,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 239,
+      "bottomRightX": 471,
+      "bottomRightY": 271,
+      "content": "जातवेदो महादेव तप्तजाम्बुनदप्रभ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.927113176573577,
+        "minimumContentConfidenceScore": 0.7422877336545797,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 273,
+      "bottomRightX": 559,
+      "bottomRightY": 303,
+      "content": "स्वाहापते विश्वभक्तं लवणं दह शत्रुहन् ॥ १४०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8637953791392908,
+        "minimumContentConfidenceScore": 0.6467604935210842,
+        "blockTypeConfidenceScore": 0.9999616160839557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 303,
+      "bottomRightX": 536,
+      "bottomRightY": 331,
+      "content": "ॐ ह्रीं शर्वरि शर्वाणि ग्रस्तं मुक्तं त्वया जगत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8528111818767298,
+        "minimumContentConfidenceScore": 0.4976441231844364,
+        "blockTypeConfidenceScore": 0.9857963022779984
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 334,
+      "bottomRightX": 542,
+      "bottomRightY": 363,
+      "content": "महादेवि नमस्तुभ्यं वरदे कामदा भव ॥ १४१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956491525151636,
+        "minimumContentConfidenceScore": 0.9830857090250634,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 366,
+      "bottomRightX": 489,
+      "bottomRightY": 393,
+      "content": "तमोमयि महादेवि महादेवस्य सुव्रते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9452947227364747,
+        "minimumContentConfidenceScore": 0.8418465430931883,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 396,
+      "bottomRightX": 581,
+      "bottomRightY": 428,
+      "content": "चियामि पुरुषं ह्यल्या वशमानय देवि[व्यु]मे ॥ १४२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8283408274442088,
+        "minimumContentConfidenceScore": 0.2848214327785157,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 428,
+      "bottomRightX": 506,
+      "bottomRightY": 461,
+      "content": "ॐ दुर्गं स[दु]र्गादिरहिते दुर्गसंरोधनार्गति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9262330075585623,
+        "minimumContentConfidenceScore": 0.7450735930762411,
+        "blockTypeConfidenceScore": 0.9999879600069962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 462,
+      "bottomRightX": 554,
+      "bottomRightY": 491,
+      "content": "चक्रशङ्खधरे देवि दुष्टशत्रु[सत्व]भयङ्करि ॥ १४३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9763339653091071,
+        "minimumContentConfidenceScore": 0.9397824884992544,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 493,
+      "bottomRightX": 515,
+      "bottomRightY": 521,
+      "content": "नमस्ते दह शत्रून् मे वशमानय चरिहके ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8968732168672402,
+        "minimumContentConfidenceScore": 0.3928308414372204,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 523,
+      "bottomRightX": 558,
+      "bottomRightY": 550,
+      "content": "शाकम्भरि महादेवि शरणं मे भवाऽनघे ॥ १४४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9526488721044767,
+        "minimumContentConfidenceScore": 0.8385995854484108,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 553,
+      "bottomRightX": 521,
+      "bottomRightY": 583,
+      "content": "ॐ भद्रकालि भवाभीष्टे भद्रसिद्धिप्रदायिनि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9746616990214468,
+        "minimumContentConfidenceScore": 0.9024891332406276,
+        "blockTypeConfidenceScore": 0.9999625696857427
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 587,
+      "bottomRightX": 541,
+      "bottomRightY": 614,
+      "content": "सपत्नान्ते हन हन दह शोभय तापय ॥ १४५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8837017221671482,
+        "minimumContentConfidenceScore": 0.4219510047999286,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 617,
+      "bottomRightX": 530,
+      "bottomRightY": 647,
+      "content": "शूलासिशक्तिवज्राद्यैरुत्कल्योत्कल्य मारय ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8604481922459702,
+        "minimumContentConfidenceScore": 0.6380065318090333,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 650,
+      "bottomRightX": 587,
+      "bottomRightY": 679,
+      "content": "महादेवि महाकालि रत्नाऽस्मानचतात्मिके ॥ १४६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.932425911455236,
+        "minimumContentConfidenceScore": 0.6729531294877183,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 686,
+      "bottomRightX": 510,
+      "bottomRightY": 711,
+      "content": "हादशाङ्गुलकं वापि कुण्डादुचतमासनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9078801249550388,
+        "minimumContentConfidenceScore": 0.6958040517668752,
+        "blockTypeConfidenceScore": 0.9995121952477934
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 713,
+      "bottomRightX": 542,
+      "bottomRightY": 740,
+      "content": "तस्मिन् सुविमलं वस्त्रं भास्तीर्यादी सुशोभनम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8657733788954033,
+        "minimumContentConfidenceScore": 0.5979987260118347,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 742,
+      "bottomRightX": 494,
+      "bottomRightY": 768,
+      "content": "सूक्ष्मं चतुर्गुणोक्तत्वं सप्तहस्तायतं नवम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8557495621417243,
+        "minimumContentConfidenceScore": 0.6886370025635073,
+        "blockTypeConfidenceScore": 0.9999847414437658
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 770,
+      "bottomRightX": 483,
+      "bottomRightY": 796,
+      "content": "तस्मीपरि परिस्तीर्यं रक्तवस्त्रहयं पुनः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8840125072924598,
+        "minimumContentConfidenceScore": 0.7323817869315538,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 798,
+      "bottomRightX": 569,
+      "bottomRightY": 824,
+      "content": "विशालमतिसूक्ष्मं च पूर्ववद्गुणितं नवम् ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9840506950429555,
+        "minimumContentConfidenceScore": 0.9537212568713906,
+        "blockTypeConfidenceScore": 0.9999806884689187
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 135,
+      "topLeftY": 826,
+      "bottomRightX": 641,
+      "bottomRightY": 911,
+      "content": "तन्मान्तरोक्तप्रकारिणासनं परिकल्प्य तत्र पूर्वोक्तं पीठं परिपूज्य देवतामावाच्च\nपूर्ववत् सावरणं सम्पूज्य रक्तचन्दनादिना वच्चमाश्रद्ध्ययुत्तेन श्वजलेन रूप्यं\nचषकमापूर्यं तेनाच्चै दयात् । ततो वच्चमाश्रमन्दैर्देवतासुपतिष्ठेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8452477053474345,
+        "minimumContentConfidenceScore": 0.41794769457562825,
+        "blockTypeConfidenceScore": 0.9988915108070889
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 135,
+      "topLeftY": 913,
+      "bottomRightX": 640,
+      "bottomRightY": 968,
+      "content": "कुशीतं रक्तचन्दनम् । राजिः राजिका । प्रयोगादाविति । एतन्मन्त्र-\nप्रयोगादावन्ते च । भ्रम वशीक्षतो यद्यपि एते एव देवते तथापि नतिप्रकारण-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9128545307418099,
+        "minimumContentConfidenceScore": 0.3235989197548903,
+        "blockTypeConfidenceScore": 0.9999280027712771
+      },
+      "type": "text"
+    }
+  ]
+}

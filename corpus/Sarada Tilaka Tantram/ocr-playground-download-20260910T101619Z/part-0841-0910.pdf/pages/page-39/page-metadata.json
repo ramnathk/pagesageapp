@@ -1,0 +1,93 @@
+{
+  "index": 38,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1017,
+    "width": 723
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9171832266280775,
+    "minimumPageConfidenceScore": 0.13054877620853317
+  },
+  "blocks": [
+    {
+      "topLeftX": 279,
+      "topLeftY": 76,
+      "bottomRightX": 371,
+      "bottomRightY": 100,
+      "content": "विंशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9233963673442606,
+        "minimumContentConfidenceScore": 0.8781289716845291,
+        "blockTypeConfidenceScore": 0.9454837240702342
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 545,
+      "topLeftY": 81,
+      "bottomRightX": 583,
+      "bottomRightY": 98,
+      "content": "७७७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8300098162165124,
+        "minimumContentConfidenceScore": 0.8300098162165124,
+        "blockTypeConfidenceScore": 0.9999710059631927
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 116,
+      "bottomRightX": 538,
+      "bottomRightY": 552,
+      "content": "विषाशनाय विहरदृढषस्कन्धमुपेयुषे ।\nसरिहामसमावङ्कपदाय नमो नमः ॥ १५५\nशुद्धाय शुद्धभावाय शुद्धानामन्तरात्मने ।\nपुरान्तकाय पूर्णाय पुष्यनास्ते नमो नमः ॥ १५६\nभक्ताय निजभक्तानां भुक्तिमुक्तिप्रदायिने ।\nविवाससे विवासाय विश्वेशाय नमो नमः ॥ १५७\nविमूर्तिमूलभूताय विनेत्राय नमो नमः ।\nत्रिधाम्नां धामरूपाय जन्मभ्राय नमो नमः ॥ १५८\nदेवासुरशिरोरत्नकिरणारुणिताङ्कये ।\nकान्ताय निजकान्तायै दत्तार्थाय नमो नमः ॥ १५९\nस्तोत्रेणाऽनेन पूजायां प्रीणयेज्जगतः पतिम् ।\nभुक्तिमुक्तिप्रदं भक्त्या सर्वैच्चं परमेश्वरम् ॥ १६०\nइति श्रीशारदातिलके विंशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9488367141056919,
+        "minimumContentConfidenceScore": 0.4584750343027545,
+        "blockTypeConfidenceScore": 0.9444345048049057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 560,
+      "bottomRightX": 586,
+      "bottomRightY": 699,
+      "content": "अविचिन्त्याय । दयत्ताभावात् । कालायाऽन्तकाय ॥ १५३ ॥ १५४ ॥\nसरिद् गङ्गा सैष. दाम तेन प्रवदः कपर्दी जटानूतो शेन तच्चै । “कपर्दीऽस्य\nजटानूतः” इति कोषः ॥ १५५ ॥ १५६ ॥ १५७ ॥\nविमूर्तेः ब्रह्मविष्णुरुद्रमूर्तेः । त्रिधाम्नामिति सूर्याग्निचन्द्रमसाम् ॥ १५८ ॥\n॥ १५९ ॥ १६० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.923728601051071,
+        "minimumContentConfidenceScore": 0.29457379043739174,
+        "blockTypeConfidenceScore": 0.9952439851952752
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 700,
+      "bottomRightX": 512,
+      "bottomRightY": 754,
+      "content": "इति श्रीशारदातिलकटीकायां सक्तम्रदायकतव्याख्यायां\nपदार्थादर्शाभिख्यायां विंशतिः पटलः ॥ ॐ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9337526705481055,
+        "minimumContentConfidenceScore": 0.6114010602601611,
+        "blockTypeConfidenceScore": 0.9891439066136676
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 975,
+      "bottomRightX": 135,
+      "bottomRightY": 992,
+      "content": "८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7960214912323809,
+        "minimumContentConfidenceScore": 0.7960214912323809,
+        "blockTypeConfidenceScore": 0.9999539518916626
+      },
+      "type": "footer"
+    }
+  ]
+}

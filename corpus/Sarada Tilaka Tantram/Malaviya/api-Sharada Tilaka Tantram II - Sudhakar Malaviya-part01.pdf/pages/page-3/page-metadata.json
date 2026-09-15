@@ -1,0 +1,42 @@
+{
+  "index": 2,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1024,
+    "width": 677
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9403262589663864,
+    "minimumPageConfidenceScore": 0.12166380784945824,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 0,
+      "topLeftY": 0,
+      "bottomRightX": 88,
+      "bottomRightY": 1023,
+      "content": "The quick brown fox jumps over the lazy dog.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9386827426136395,
+        "minimumContentConfidenceScore": 0.6369904023613069,
+        "blockTypeConfidenceScore": 0.8638803284834629
+      },
+      "type": "aside_text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 0,
+      "bottomRightX": 676,
+      "bottomRightY": 1023,
+      "content": "![img-1.jpeg](img-1.jpeg)",
+      "imageId": "img-1.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9924244979052652
+      },
+      "type": "image"
+    }
+  ]
+}

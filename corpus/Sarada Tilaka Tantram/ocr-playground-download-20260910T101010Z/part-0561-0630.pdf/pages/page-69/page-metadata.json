@@ -1,0 +1,327 @@
+{
+  "index": 68,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1018,
+    "width": 700
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9291339633006737,
+    "minimumPageConfidenceScore": 0.0989297110206421
+  },
+  "blocks": [
+    {
+      "topLeftX": 261,
+      "topLeftY": 82,
+      "bottomRightX": 364,
+      "bottomRightY": 102,
+      "content": "हाद्यः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7663723610630663,
+        "minimumContentConfidenceScore": 0.3806375238743461,
+        "blockTypeConfidenceScore": 0.9924381512763074
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 526,
+      "topLeftY": 84,
+      "bottomRightX": 557,
+      "bottomRightY": 104,
+      "content": "५२१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5853433888939513,
+        "minimumContentConfidenceScore": 0.5853433888939513,
+        "blockTypeConfidenceScore": 0.9999963687225065
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 117,
+      "bottomRightX": 420,
+      "bottomRightY": 150,
+      "content": "पादद्वयं मलयजं पादं कुङ्कुमक्रीसरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7736153093522492,
+        "minimumContentConfidenceScore": 0.4353427621734216,
+        "blockTypeConfidenceScore": 0.9885681812781865
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 153,
+      "bottomRightX": 505,
+      "bottomRightY": 185,
+      "content": "पादं गोरोचनायाश्च तानि पिष्टा हिमाक्षसा ॥ ६५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9408192322382656,
+        "minimumContentConfidenceScore": 0.7761940324916192,
+        "blockTypeConfidenceScore": 0.9999709137801864
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 187,
+      "bottomRightX": 479,
+      "bottomRightY": 222,
+      "content": "विदध्यातिलकं भूयो यान् पश्येद् यैर्विलोक्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9521815975232696,
+        "minimumContentConfidenceScore": 0.8547164360858478,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 224,
+      "bottomRightX": 568,
+      "bottomRightY": 259,
+      "content": "यान् स्यथेत् स्यथ्यते यैर्वा वध्या: स्युस्तस्य तेऽचिरात् ॥ ६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8163342248471408,
+        "minimumContentConfidenceScore": 0.4047380431829312,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 260,
+      "bottomRightX": 434,
+      "bottomRightY": 294,
+      "content": "कर्पूरकपिचोराणि समभागानि कल्पयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9730688234757803,
+        "minimumContentConfidenceScore": 0.9180001005628639,
+        "blockTypeConfidenceScore": 0.9999438555760236
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 297,
+      "bottomRightX": 493,
+      "bottomRightY": 329,
+      "content": "चतुर्भागा जटामांसी तावती रोचना मता ॥ ६७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930208137336407,
+        "minimumContentConfidenceScore": 0.9829615157123651,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 332,
+      "bottomRightX": 483,
+      "bottomRightY": 366,
+      "content": "कुङ्कुमं सप्तभागं खाद् दिग्भागं चन्दनं मतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9462079659065562,
+        "minimumContentConfidenceScore": 0.7423437585084572,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 366,
+      "bottomRightX": 462,
+      "bottomRightY": 395,
+      "content": "चगुरुर्नवभागः खादिति भागक्रमेण च ॥ ६८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9389618157329657,
+        "minimumContentConfidenceScore": 0.7930106412737459,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 397,
+      "bottomRightX": 483,
+      "bottomRightY": 432,
+      "content": "हिमाङ्गिः कन्यया पिष्टमेतत् सर्वं सुसाधितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.873123708042551,
+        "minimumContentConfidenceScore": 0.5096048898540103,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 432,
+      "bottomRightX": 534,
+      "bottomRightY": 465,
+      "content": "चादाय तिलकं भाले कुव्याद् भूमिपतीन् नरान् ॥ ६९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9343598674290077,
+        "minimumContentConfidenceScore": 0.6206087778099113,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 468,
+      "bottomRightX": 465,
+      "bottomRightY": 498,
+      "content": "वनितां मदगर्वाख्यां मदोन्मत्तान् मतङ्गजान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9175992775207937,
+        "minimumContentConfidenceScore": 0.7763600483671408,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 499,
+      "bottomRightX": 465,
+      "bottomRightY": 530,
+      "content": "सिंहव्याघ्रान् महासर्पान् भूतवैतालराच्चसान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9581440575180677,
+        "minimumContentConfidenceScore": 0.8761106988727259,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 530,
+      "bottomRightX": 446,
+      "bottomRightY": 562,
+      "content": "दर्शनादेव वश्येत् तिलकं धारयन्नरः ॥ ७०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9241359206316858,
+        "minimumContentConfidenceScore": 0.7233382140985686,
+        "blockTypeConfidenceScore": 0.9999903441405488
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 566,
+      "bottomRightX": 464,
+      "bottomRightY": 597,
+      "content": "मध्याद्यं नवयोनिषु प्रविलिखेद्दौजानि वर्णास्त्रिणो",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7668106336931982,
+        "minimumContentConfidenceScore": 0.28909221247211686,
+        "blockTypeConfidenceScore": 0.9998536324154215
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 598,
+      "bottomRightX": 466,
+      "bottomRightY": 631,
+      "content": "गायत्युः पुनरष्टपत्रविवरेष्वालिख्य लिप्या हतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8648670217311295,
+        "minimumContentConfidenceScore": 0.49586263199694663,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 633,
+      "bottomRightX": 423,
+      "bottomRightY": 664,
+      "content": "भूविम्बदितयेन मन्मथयुजा कोणेषु संवेष्टितं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8799945454769271,
+        "minimumContentConfidenceScore": 0.7823562132132741,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 664,
+      "bottomRightX": 476,
+      "bottomRightY": 695,
+      "content": "यन्नं त्रैपुरमीरितं त्रिभुवनप्रचोभकं श्रीप्रदम् ॥ ७१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8600661580891013,
+        "minimumContentConfidenceScore": 0.5506308867926659,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 700,
+      "bottomRightX": 502,
+      "bottomRightY": 734,
+      "content": "चस्मिन् यन्ने समावाच्च सम्यक् सम्पूज्य देवताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8888819321228209,
+        "minimumContentConfidenceScore": 0.7114482629555777,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 734,
+      "bottomRightX": 468,
+      "bottomRightY": 762,
+      "content": "होमेन कृतसम्पातं लाच्चालोङ्चयाहतम् ॥ ७२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9444002560546918,
+        "minimumContentConfidenceScore": 0.7942583795759022,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 51,
+      "topLeftY": 768,
+      "bottomRightX": 301,
+      "bottomRightY": 795,
+      "content": "हिमाक्षसा नौहारोदकेन ॥ ५४—६६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9266348176265098,
+        "minimumContentConfidenceScore": 0.7454293621356922,
+        "blockTypeConfidenceScore": 0.9561737591671949
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 797,
+      "bottomRightX": 558,
+      "bottomRightY": 880,
+      "content": "कपि रक्षचन्दनम् । चोरं कचुरं शटीति यावत् । दिग्भागं दशभागम् ।\nकन्यया पिष्टमिति । कञ्चचतुर्दशीरात्री श्मशाने सन्नदायेन पिष्टम् । सुसाधित-\nमिति एतन्मन्त्रजसम् ॥ ६७॥६८॥६९॥७० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9155329736024498,
+        "minimumContentConfidenceScore": 0.5776174316124004,
+        "blockTypeConfidenceScore": 0.9995298213066496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 50,
+      "topLeftY": 882,
+      "bottomRightX": 558,
+      "bottomRightY": 965,
+      "content": "यन्नमाह मध्येति । प्रविलिखेत् प्रादलिख्येन एवं त्रिराहत्तिरभवति ।\nगायत्प्राखिपुरागायत्प्राः । लिप्या माठकया । भूविम्बदितयेन परस्परमति-\nमिषेन । मन्मथबीजं मैरव्या एव ॥ ७१॥७२॥७३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8710023338215533,
+        "minimumContentConfidenceScore": 0.5573258926435335,
+        "blockTypeConfidenceScore": 0.9999309825823998
+      },
+      "type": "text"
+    }
+  ]
+}

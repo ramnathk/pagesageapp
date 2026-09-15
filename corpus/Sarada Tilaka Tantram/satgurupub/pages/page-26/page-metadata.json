@@ -1,0 +1,54 @@
+{
+  "index": 25,
+  "dimensions": {
+    "dpi": 113,
+    "height": 1018,
+    "width": 694
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.965806519904879,
+    "minimumPageConfidenceScore": 0.1558836784657001,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 54,
+      "topLeftY": 51,
+      "bottomRightX": 78,
+      "bottomRightY": 71,
+      "content": "10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997639021543535,
+        "minimumContentConfidenceScore": 0.9997639021543535,
+        "blockTypeConfidenceScore": 0.9999908668668083
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 472,
+      "topLeftY": 44,
+      "bottomRightX": 593,
+      "bottomRightY": 67,
+      "content": "Śāradātilakam",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9229477174317943,
+        "minimumContentConfidenceScore": 0.9229477174317943,
+        "blockTypeConfidenceScore": 0.999465606253587
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 89,
+      "bottomRightX": 593,
+      "bottomRightY": 289,
+      "content": "111. Multiplied by fifty becomes of fifty letters-malikā and creates Rudra and others who are one with the letters.\n112. Nirodhikā is fire, and Ardhendu is moon. Assemble of both becomes Binduātmā the Sun who is the ocean of Tejas.\n113. Since the letters (Varṇas) born from Bindu who is one with Śiva and Śakti, those are Agniṣoma formed for the letters took birth from the Sun also who is one with Śiva, Śakti, Soma, Sūrya and Agni.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997694363736094,
+        "minimumContentConfidenceScore": 0.948175945059864,
+        "blockTypeConfidenceScore": 0.9977629273487384
+      },
+      "type": "list"
+    }
+  ]
+}

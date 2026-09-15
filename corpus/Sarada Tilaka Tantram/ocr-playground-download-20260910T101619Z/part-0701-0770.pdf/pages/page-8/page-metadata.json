@@ -1,0 +1,418 @@
+{
+  "index": 7,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1022,
+    "width": 756
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9179498939570752,
+    "minimumPageConfidenceScore": 0.07500632908400949
+  },
+  "blocks": [
+    {
+      "topLeftX": 178,
+      "topLeftY": 91,
+      "bottomRightX": 212,
+      "bottomRightY": 113,
+      "content": "६०६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8065809557748068,
+        "minimumContentConfidenceScore": 0.8065809557748068,
+        "blockTypeConfidenceScore": 0.9776751421092389
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 371,
+      "topLeftY": 85,
+      "bottomRightX": 479,
+      "bottomRightY": 109,
+      "content": "शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8418046426439145,
+        "minimumContentConfidenceScore": 0.7968301586195632,
+        "blockTypeConfidenceScore": 0.8924046258768902
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 232,
+      "topLeftY": 123,
+      "bottomRightX": 614,
+      "bottomRightY": 157,
+      "content": "कुडोल्काय हृदाख्यातं महोल्काय शिरः स्मृतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8535640964882433,
+        "minimumContentConfidenceScore": 0.5529051136827305,
+        "blockTypeConfidenceScore": 0.9967983087021292
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 232,
+      "topLeftY": 159,
+      "bottomRightX": 636,
+      "bottomRightY": 194,
+      "content": "वीरोल्काय शिखा प्रोक्ता द्युल्काय कवचं स्मृतम् ॥ ४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8990955128237645,
+        "minimumContentConfidenceScore": 0.5702232757766852,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 232,
+      "topLeftY": 196,
+      "bottomRightX": 550,
+      "bottomRightY": 229,
+      "content": "सहस्रोल्कायाऽस्त्रमुक्तमङ्गलमग्निरियं मता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8952382262395725,
+        "minimumContentConfidenceScore": 0.6937942478299008,
+        "blockTypeConfidenceScore": 0.9999814036965474
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 232,
+      "topLeftY": 229,
+      "bottomRightX": 612,
+      "bottomRightY": 261,
+      "content": "भूयो वर्णमैनोः षड्भिः षडङ्गानि समाचरेत् ॥ ५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8799334204725376,
+        "minimumContentConfidenceScore": 0.5639337288101514,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 263,
+      "bottomRightX": 616,
+      "bottomRightY": 290,
+      "content": "साधनारायणो नामाऽन्तर्यामोति देशिकाः । तदुक्तं मन्त्रतन्त्रप्रकाथे—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9095466618729966,
+        "minimumContentConfidenceScore": 0.8046460559937605,
+        "blockTypeConfidenceScore": 0.9997863034267085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 292,
+      "bottomRightX": 540,
+      "bottomRightY": 317,
+      "content": "अन्तर्यामो ऋषिः कन्दो गायत्री । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8975561583001124,
+        "minimumContentConfidenceScore": 0.5835825061237762,
+        "blockTypeConfidenceScore": 0.9999188250646881
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 320,
+      "bottomRightX": 577,
+      "bottomRightY": 347,
+      "content": "प्रत्यर्थं स्रष्टादि यथा—गौतमश्च भरद्वाजो विश्वामित्र ऋषिस्तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7361752311856947,
+        "minimumContentConfidenceScore": 0.2735330422515743,
+        "blockTypeConfidenceScore": 0.999940398906774
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 349,
+      "bottomRightX": 575,
+      "bottomRightY": 374,
+      "content": "जमदग्निर्वशिष्ठश्च कश्चपोऽत्रिश्च कुक्षजः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7654884482928508,
+        "minimumContentConfidenceScore": 0.5346315662687133,
+        "blockTypeConfidenceScore": 0.999964238492877
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 377,
+      "bottomRightX": 583,
+      "bottomRightY": 404,
+      "content": "गायत्युष्णिगनुष्टुप् च हृष्टो पङ्क्तिरेव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8035591617340249,
+        "minimumContentConfidenceScore": 0.24992823684228715,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 406,
+      "bottomRightX": 679,
+      "bottomRightY": 435,
+      "content": "त्रिष्टुक्षगत्यौ च विराट् वसवोऽष्टौ च देवता ॥ इति ॥२॥१॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9311178708397466,
+        "minimumContentConfidenceScore": 0.5438691128472133,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 208,
+      "topLeftY": 435,
+      "bottomRightX": 680,
+      "bottomRightY": 462,
+      "content": "पञ्चाङ्गमन्त्रोहारमाह कुडोल्कायेत्यादि । चतुर्थन्त्रोहारेण सर्वेषां",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.885480067135694,
+        "minimumContentConfidenceScore": 0.7812337731790001,
+        "blockTypeConfidenceScore": 0.9995975922128882
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 182,
+      "topLeftY": 464,
+      "bottomRightX": 542,
+      "bottomRightY": 490,
+      "content": "स्राहान्तता जातिः पूर्वमुक्ता । उक्तं च मन्त्रतन्त्रप्रकाथे—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9295666033789068,
+        "minimumContentConfidenceScore": 0.7205261511931675,
+        "blockTypeConfidenceScore": 0.9999730594272631
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 281,
+      "topLeftY": 491,
+      "bottomRightX": 523,
+      "bottomRightY": 519,
+      "content": "उक्तैः कुदमाहावीरद्युसहस्रेति पूर्वकैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8573438281601393,
+        "minimumContentConfidenceScore": 0.5938119652860423,
+        "blockTypeConfidenceScore": 0.9999336048345919
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 281,
+      "topLeftY": 521,
+      "bottomRightX": 597,
+      "bottomRightY": 546,
+      "content": "एषां विभक्तियुक्तानां भवेदन्तेऽग्निवक्षभा ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.953462584280496,
+        "minimumContentConfidenceScore": 0.8632962544705485,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 207,
+      "topLeftY": 548,
+      "bottomRightX": 590,
+      "bottomRightY": 576,
+      "content": "अन्यत्रापि—कुडोल्कादिपदेवैर्हिर्जायान्तैर्जातिसंयुतैः । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9329245472484237,
+        "minimumContentConfidenceScore": 0.7322044302775377,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 577,
+      "bottomRightX": 564,
+      "bottomRightY": 608,
+      "content": "अङ्गलमग्निरियं मतेल्यनेन पूर्वं करन्यासः सूचितः । स यथा—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9294709999029874,
+        "minimumContentConfidenceScore": 0.7019690558609223,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 282,
+      "topLeftY": 606,
+      "bottomRightX": 581,
+      "bottomRightY": 632,
+      "content": "कुच्याल्करयोर्विधिवत् स्रष्टादिन्यासमष्टमन्त्राणैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8121939036583568,
+        "minimumContentConfidenceScore": 0.5875894869353883,
+        "blockTypeConfidenceScore": 0.9998970137814459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 282,
+      "topLeftY": 633,
+      "bottomRightX": 583,
+      "bottomRightY": 660,
+      "content": "दक्षिणतर्जन्याया स्रष्टिः स्राहामतर्जनीं यावत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9163207891020584,
+        "minimumContentConfidenceScore": 0.7654861423100582,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 282,
+      "topLeftY": 662,
+      "bottomRightX": 597,
+      "bottomRightY": 688,
+      "content": "तर्जन्युभयाद्येह स्थितिः कनिष्ठादयान्तिका क्रमतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8356558983571345,
+        "minimumContentConfidenceScore": 0.6446598190464393,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 282,
+      "topLeftY": 691,
+      "bottomRightX": 547,
+      "bottomRightY": 716,
+      "content": "स्रष्टेर्विपरीतः स्यात् संहारोऽयं करि प्रीतः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7767294382472082,
+        "minimumContentConfidenceScore": 0.5544065289290653,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 282,
+      "topLeftY": 719,
+      "bottomRightX": 624,
+      "bottomRightY": 746,
+      "content": "अष्टाङ्गं विन्यस्य स्थितिक्रमादङ्गपञ्चकं न्यसेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9815776195624885,
+        "minimumContentConfidenceScore": 0.9320838166922994,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 749,
+      "bottomRightX": 350,
+      "bottomRightY": 773,
+      "content": "तत्र विधेयो नारायणीये—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8980583373589489,
+        "minimumContentConfidenceScore": 0.7767672303797655,
+        "blockTypeConfidenceScore": 0.9980066298590118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 285,
+      "topLeftY": 775,
+      "bottomRightX": 547,
+      "bottomRightY": 802,
+      "content": "कनिष्ठादि तदन्तानामङ्गुलीनां त्रिपर्वसु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9537205544600671,
+        "minimumContentConfidenceScore": 0.8987157703721284,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 282,
+      "topLeftY": 805,
+      "bottomRightX": 654,
+      "bottomRightY": 831,
+      "content": "ज्येष्ठाश्रेण क्रमात्तारदधानष्टाचरान् न्यसेत् ॥ इति ॥ ४॥५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8747291143080919,
+        "minimumContentConfidenceScore": 0.6217145557210333,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 210,
+      "topLeftY": 834,
+      "bottomRightX": 682,
+      "bottomRightY": 858,
+      "content": "पञ्चाङ्गमुक्ताऽष्टाङ्गमाह भूय इति । तत्र षडङ्गवदेव षडचराणि विन्यस्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9689606477666136,
+        "minimumContentConfidenceScore": 0.9366591852564321,
+        "blockTypeConfidenceScore": 0.9999611392834032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 860,
+      "bottomRightX": 614,
+      "bottomRightY": 888,
+      "content": "गां उदराय नमः यं प्रष्टाय नमः इति कुचिपृष्ठयोर्न्यसेत् । तदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9075583260322799,
+        "minimumContentConfidenceScore": 0.5889322952607154,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 285,
+      "topLeftY": 890,
+      "bottomRightX": 552,
+      "bottomRightY": 916,
+      "content": "अष्टाचरेण व्यस्तेन कुर्य्याञ्चाऽष्टाङ्गकं सुष्ठीः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8597776382345685,
+        "minimumContentConfidenceScore": 0.5736937873881847,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 285,
+      "topLeftY": 918,
+      "bottomRightX": 574,
+      "bottomRightY": 943,
+      "content": "सङ्घिक्तरःशिखावर्मनेत्रास्त्रोदरपृष्ठके ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.911518204301293,
+        "minimumContentConfidenceScore": 0.6466946496001963,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 182,
+      "topLeftY": 945,
+      "bottomRightX": 325,
+      "bottomRightY": 974,
+      "content": "हैथानशिवेनाप्युक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9024886033622929,
+        "minimumContentConfidenceScore": 0.9024886033622929,
+        "blockTypeConfidenceScore": 0.9747330287421855
+      },
+      "type": "text"
+    }
+  ]
+}

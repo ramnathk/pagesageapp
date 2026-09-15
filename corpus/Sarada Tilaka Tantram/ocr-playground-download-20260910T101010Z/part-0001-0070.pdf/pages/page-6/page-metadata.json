@@ -1,0 +1,80 @@
+{
+  "index": 5,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1020,
+    "width": 742
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9803822376876474,
+    "minimumPageConfidenceScore": 0.29449828915508436
+  },
+  "blocks": [
+    {
+      "topLeftX": 380,
+      "topLeftY": 20,
+      "bottomRightX": 493,
+      "bottomRightY": 38,
+      "content": "INTRODUCTION",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999983827622303,
+        "minimumContentConfidenceScore": 0.999983827622303,
+        "blockTypeConfidenceScore": 0.8514171297836105
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 182,
+      "topLeftY": 55,
+      "bottomRightX": 685,
+      "bottomRightY": 101,
+      "content": "(5) A Press Copy of the first eight chapters of the book prepared by the late Pandit Satish Chandra Siddhāntabhūshana.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966487361468197,
+        "minimumContentConfidenceScore": 0.9548203625358358,
+        "blockTypeConfidenceScore": 0.9856198988889782
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 103,
+      "bottomRightX": 685,
+      "bottomRightY": 268,
+      "content": "There are several other commentaries on the Shāradā which have not been published. There is one such named Shabdārtha-chintāmani in the Sanskrit College Library, Calcutta, by Premanidhi Pāntha a well-known authority on Tantra Shāstra. His wife Prānamanjari wrote a commentary on the Tantrarāja an abstruse Tantrik work published as Vols. VIII & XII of the present series.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934048038743349,
+        "minimumContentConfidenceScore": 0.8229531448232612,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 270,
+      "bottomRightX": 683,
+      "bottomRightY": 693,
+      "content": "Nothing much about Lakshmana Deshikendra the author of the Shāradātilaka is known. At the end of his book he says that his father was Shrikrishna, his grand-father was Āchārya Pandita and his great-grand-father was Mahābala. All of them, he says, were men of great piety and erudition and enjoyed great reputation for the same. We are not aware if he wrote any other book. Rāghava places him on a very high pedestal and gives us the further information that Lakshmana was the disciple of Utpalāchārya and in the line of his Gurus are Utpalāchārya, Somānanda, Vasumat and Shrikantha. He further says that Lakshmana was impelled to write the book because of his compassion for men who wanted to know something about all the different forms of worship, but could not do so by reason of the voluminousness of the different Tantras, each of which dealt with a single form of worship, and also because of the abstruse character of the same. These Tantras the majority of men of his time were unable to master, as they were of limited intelligence and short-lived.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990085172113772,
+        "minimumContentConfidenceScore": 0.9273687578702259,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 694,
+      "bottomRightX": 677,
+      "bottomRightY": 910,
+      "content": "Of Rāghava we get the following particulars. His family belonged to Mahārāshtra and the name of the village is Janasthāna (Nasik). His grand-father was Rāmeshvara Bhatta and his father Prithvīdhara. Both of them were famed for their great learning. Prithvīdhara migrated to Vārānasī (Benares) and died there. The son was instructed in and became a master of the Vedānta and all other forms of Nyāya, Bhattānaya, Ganita (Mathematics) in all its forms, Sāhitya (Belles Lettres), Āyurveda, the Kalās (Fine Arts), Kāmashāstra (Science of",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9890612240589134,
+        "minimumContentConfidenceScore": 0.6182347768867403,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    }
+  ]
+}

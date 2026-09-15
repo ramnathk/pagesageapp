@@ -1,0 +1,301 @@
+{
+  "index": 41,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 715
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9297889946913005,
+    "minimumPageConfidenceScore": 0.16204071223136488
+  },
+  "blocks": [
+    {
+      "topLeftX": 140,
+      "topLeftY": 79,
+      "bottomRightX": 172,
+      "bottomRightY": 102,
+      "content": "२६४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5610881680595425,
+        "minimumContentConfidenceScore": 0.5610881680595425,
+        "blockTypeConfidenceScore": 0.9989771375920671
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 341,
+      "topLeftY": 76,
+      "bottomRightX": 451,
+      "bottomRightY": 101,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7961998373008028,
+        "minimumContentConfidenceScore": 0.7543671544967568,
+        "blockTypeConfidenceScore": 0.9520989510664739
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 112,
+      "bottomRightX": 520,
+      "bottomRightY": 146,
+      "content": "भावाच्च पूजयेत् तस्यां देवीमावरथैः सह ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8189049535616384,
+        "minimumContentConfidenceScore": 0.5813755585393419,
+        "blockTypeConfidenceScore": 0.9986098092381293
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 148,
+      "bottomRightX": 543,
+      "bottomRightY": 182,
+      "content": "अङ्गेरावरणं पूर्वं द्वितीयं युग्मशः खरैः ॥ १३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8179186449068627,
+        "minimumContentConfidenceScore": 0.5981395357897384,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 185,
+      "bottomRightX": 525,
+      "bottomRightY": 221,
+      "content": "अष्टवर्गैस्तृतीयं स्यात् तच्छन्निभिरनन्तरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.911482236940511,
+        "minimumContentConfidenceScore": 0.7879133079557813,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 223,
+      "bottomRightX": 585,
+      "bottomRightY": 257,
+      "content": "पञ्चमं मादृभिः प्रोक्तं षष्ठं लोकेश्वरैः स्मृतम् ॥ १४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9065439083955353,
+        "minimumContentConfidenceScore": 0.5836461317565905,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 259,
+      "bottomRightX": 525,
+      "bottomRightY": 290,
+      "content": "लोकपालायुधैः प्रोक्तं वञ्चादैः सप्तमं ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9300032834881886,
+        "minimumContentConfidenceScore": 0.6020769891498146,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 293,
+      "bottomRightX": 545,
+      "bottomRightY": 327,
+      "content": "विधिनाऽनेन वर्गैशीमुपचारैः प्रपूजयेत् ॥ १५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9621906774077331,
+        "minimumContentConfidenceScore": 0.8469906381749571,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 335,
+      "bottomRightX": 568,
+      "bottomRightY": 368,
+      "content": "व्यापिनी पालिनी पश्चात् पावनी क्लेदिनी तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9408998918983456,
+        "minimumContentConfidenceScore": 0.6351145961274095,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 372,
+      "bottomRightX": 612,
+      "bottomRightY": 408,
+      "content": "धारिणी मालिनी भूयो हंसिनी शान्तिनी स्मृता ॥ १६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997547776391419,
+        "minimumContentConfidenceScore": 0.9940952244774315,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 415,
+      "bottomRightX": 524,
+      "bottomRightY": 449,
+      "content": "शुभाः पत्रेषु सम्पूज्या धृताच्चगुणपुस्तकाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8790201406884041,
+        "minimumContentConfidenceScore": 0.6172601157933396,
+        "blockTypeConfidenceScore": 0.999991059383269
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 451,
+      "bottomRightX": 590,
+      "bottomRightY": 484,
+      "content": "ब्राह्मी माहेश्वरी भूयः कौमारी वैष्णवी मता ॥ १७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9564440041430076,
+        "minimumContentConfidenceScore": 0.8380480394161534,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 492,
+      "bottomRightX": 532,
+      "bottomRightY": 524,
+      "content": "वाराञ्चनन्तरेन्द्राणी चामुण्डा सप्तमी मता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9415044063213462,
+        "minimumContentConfidenceScore": 0.7547265652256291,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 195,
+      "topLeftY": 528,
+      "bottomRightX": 598,
+      "bottomRightY": 562,
+      "content": "अष्टमी स्यान्महालक्ष्मीः प्रोक्ताः खुर्विश्वमातरः ॥ १८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.893459061047888,
+        "minimumContentConfidenceScore": 0.6631063459640879,
+        "blockTypeConfidenceScore": 0.9999710329823779
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 135,
+      "topLeftY": 569,
+      "bottomRightX": 644,
+      "bottomRightY": 624,
+      "content": "पूजा । अयं पीठमन्त्रः सर्वमादृकामन्त्रसाधारण इति श्रेयम् । अन्ये लब्ध्या\nव्याच्यते । वर्णोक्तं न वर्णोक्तकर्णिकावोजादिना चासनमन्त्रेषेति । तत्र प्रयोगः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8439513423613483,
+        "minimumContentConfidenceScore": 0.38858744322260147,
+        "blockTypeConfidenceScore": 0.9994089522497214
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 627,
+      "bottomRightX": 644,
+      "bottomRightY": 683,
+      "content": "हूसीः सर्वशक्तिकमलासनाय नमः । एवमये सरस्वतीमन्त्रेऽपि । पञ्चपादाचार्यैस्तु\nॐ ह्रीं वर्णोक्ताय सरस्वत्यासनाय नमः इति पीठमन्त्रः सूचितः इत्युक्तम् ॥११॥१२॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9371060709450809,
+        "minimumContentConfidenceScore": 0.7297592571171453,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 685,
+      "bottomRightX": 644,
+      "bottomRightY": 768,
+      "content": "भावाच्चेति । चतुर्थोऽत्रप्रकारेण । अङ्गेरावरणं कर्णिकामध्ये इति श्रेयम् ।\nयुग्मशः खरैरिति । तत्र प्रयोगः । अं आं नमः । \"वोजैः पूजा स्वाद् विभक्त्या\nवियुक्तैः\" इत्याचार्यैक्तेः । एवमष्टवर्गैष्वपि । उक्तश्च संहितायाम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8989896196645385,
+        "minimumContentConfidenceScore": 0.3839342228294424,
+        "blockTypeConfidenceScore": 0.9999647152949072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 770,
+      "bottomRightX": 522,
+      "bottomRightY": 798,
+      "content": "नियोच्च स्वरयुग्मान्ते नमस्कारं पृथक् पृथक् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.937341464282671,
+        "minimumContentConfidenceScore": 0.8437831507377145,
+        "blockTypeConfidenceScore": 0.9988643920526277
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 799,
+      "bottomRightX": 558,
+      "bottomRightY": 826,
+      "content": "तथैव कादिवर्गेषु नमस्कारं पृथक् चिपेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939939561100803,
+        "minimumContentConfidenceScore": 0.9753668873032642,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 133,
+      "topLeftY": 827,
+      "bottomRightX": 644,
+      "bottomRightY": 882,
+      "content": "तच्छन्निभिरिति वर्गशक्तिभिः पत्रमध्योपरि । अत्र तच्छन्नीनां वर्गरूप-\nमन्त्रादिलं श्रेयम् । तथा स्वयमेव वञ्चति—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8952214109351564,
+        "minimumContentConfidenceScore": 0.4395889429502893,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 883,
+      "bottomRightX": 553,
+      "bottomRightY": 911,
+      "content": "वर्णमन्त्रयुताः प्रोक्तलक्षणाः सर्वसिद्धिदाः । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.974820964922244,
+        "minimumContentConfidenceScore": 0.9326161605220576,
+        "blockTypeConfidenceScore": 0.9999536297383403
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 913,
+      "bottomRightX": 642,
+      "bottomRightY": 969,
+      "content": "अनन्तरमिति चतुर्थम् । मादृभिरिति पत्राये । लोकेश्वरैरायुधैषेति पञ्चाद्\nबहिर्मूषुरे । [शान्तिनीत्यत्र शक्तिनीति पाठोऽपि ह्यस्ते] ॥१३॥१४॥१५॥१६॥१७॥१८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8663863147471134,
+        "minimumContentConfidenceScore": 0.4562823269969339,
+        "blockTypeConfidenceScore": 0.9979618689370766
+      },
+      "type": "text"
+    }
+  ]
+}

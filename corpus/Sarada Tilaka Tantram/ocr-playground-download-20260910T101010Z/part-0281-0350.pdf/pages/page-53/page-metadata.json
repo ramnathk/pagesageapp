@@ -1,0 +1,431 @@
+{
+  "index": 52,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1024,
+    "width": 763
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9201804625240584,
+    "minimumPageConfidenceScore": 0.14112942418992303
+  },
+  "blocks": [
+    {
+      "topLeftX": 306,
+      "topLeftY": 66,
+      "bottomRightX": 407,
+      "bottomRightY": 92,
+      "content": "चतुर्थः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9829750819688194,
+        "minimumContentConfidenceScore": 0.9754980282119794,
+        "blockTypeConfidenceScore": 0.8395906509222087
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 577,
+      "topLeftY": 71,
+      "bottomRightX": 610,
+      "bottomRightY": 92,
+      "content": "२३५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8876420498318934,
+        "minimumContentConfidenceScore": 0.8876420498318934,
+        "blockTypeConfidenceScore": 0.9999987895695205
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 105,
+      "bottomRightX": 489,
+      "bottomRightY": 131,
+      "content": "सच्चिन्त्य मन्त्री तन्मध्ये निमज्जेत् सुसमाहितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8690548713976937,
+        "minimumContentConfidenceScore": 0.6061548799763374,
+        "blockTypeConfidenceScore": 0.9980391640265988
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 133,
+      "bottomRightX": 478,
+      "bottomRightY": 160,
+      "content": "मूलमन्त्रं समावर्त्य मनसोक्षिस्व चाकृतिम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8321034601577976,
+        "minimumContentConfidenceScore": 0.5502040171915356,
+        "blockTypeConfidenceScore": 0.9999399221272516
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 164,
+      "bottomRightX": 470,
+      "bottomRightY": 188,
+      "content": "उत्पायाऽऽचम्य तत्पश्चात् षडङ्गन्याससंयुतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8963513805253307,
+        "minimumContentConfidenceScore": 0.7514640003280937,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 193,
+      "bottomRightX": 469,
+      "bottomRightY": 216,
+      "content": "आत्मानं मूलमन्त्रेण मुद्रया कलशाख्यया ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8748380745333394,
+        "minimumContentConfidenceScore": 0.7545496761518343,
+        "blockTypeConfidenceScore": 0.9999899865198352
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 219,
+      "bottomRightX": 525,
+      "bottomRightY": 245,
+      "content": "सप्तकलोऽभिषिच्छाऽथ मनुना मन्त्रितैर्जलैः । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9323781921062602,
+        "minimumContentConfidenceScore": 0.7270986101663691,
+        "blockTypeConfidenceScore": 0.9999778275635193
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 249,
+      "bottomRightX": 251,
+      "bottomRightY": 273,
+      "content": "वशिष्ठसंहितायामपि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.964995087822656,
+        "minimumContentConfidenceScore": 0.964995087822656,
+        "blockTypeConfidenceScore": 0.6157343645705433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 278,
+      "bottomRightX": 465,
+      "bottomRightY": 303,
+      "content": "विन्यस्याङ्गे षडङ्गानि प्राणायामपुरःसरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9578674104391554,
+        "minimumContentConfidenceScore": 0.8525458131145869,
+        "blockTypeConfidenceScore": 0.9875464905576229
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 305,
+      "bottomRightX": 457,
+      "bottomRightY": 333,
+      "content": "श्रीसूर्यमण्डलात्तीर्थमाक्रचाऽङ्गुसमुद्रया ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8615267471266468,
+        "minimumContentConfidenceScore": 0.7234180225402941,
+        "blockTypeConfidenceScore": 0.9999827149515604
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 336,
+      "bottomRightX": 449,
+      "bottomRightY": 361,
+      "content": "वमित्यनेन चाज्ञाव्य कवचेनावगुण्ठयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8526999447243446,
+        "minimumContentConfidenceScore": 0.6427743864009821,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 364,
+      "bottomRightX": 478,
+      "bottomRightY": 390,
+      "content": "संरच्छास्त्रेण मूलेन मन्त्रयेद्वृद्ध[द्रस]संख्यया ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8762188515493599,
+        "minimumContentConfidenceScore": 0.7880633737281194,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 393,
+      "bottomRightX": 506,
+      "bottomRightY": 417,
+      "content": "निमज्ज्य तस्मिन् श्रीदेवं ध्यायेच्छक्र्या जपन्मनुम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8267019767266603,
+        "minimumContentConfidenceScore": 0.6079233014932043,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 422,
+      "bottomRightX": 496,
+      "bottomRightY": 447,
+      "content": "उन्मज्ज्य कुम्भसुद्राच्च बद्धा स्रायाद् द्विषट् ततः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7792294823488716,
+        "minimumContentConfidenceScore": 0.5368609395746597,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 450,
+      "bottomRightX": 463,
+      "bottomRightY": 474,
+      "content": "शालग्रामशिलातोयं तुलसीगन्धमिश्रितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9078893558898987,
+        "minimumContentConfidenceScore": 0.7896767434983323,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 478,
+      "bottomRightX": 475,
+      "bottomRightY": 502,
+      "content": "कला शङ्के भ्रामयंस्त्विः प्रचिपेद्विजमूर्ध्वेनि ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7474614406237408,
+        "minimumContentConfidenceScore": 0.4951459368206744,
+        "blockTypeConfidenceScore": 0.9999867679437158
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 506,
+      "bottomRightX": 456,
+      "bottomRightY": 529,
+      "content": "शालग्रामशिलातोयमपीला यस्तु मस्तके ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9144904800842975,
+        "minimumContentConfidenceScore": 0.8345833335639821,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 533,
+      "bottomRightX": 444,
+      "bottomRightY": 558,
+      "content": "प्रक्षेपणं प्रकुर्वीतं ब्रह्महा स निगद्यते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8728433906597535,
+        "minimumContentConfidenceScore": 0.5493687706042729,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 561,
+      "bottomRightX": 476,
+      "bottomRightY": 586,
+      "content": "विष्णुपादोदकात् पूर्वं विप्रपादोदकं पिबेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9235133791639865,
+        "minimumContentConfidenceScore": 0.8103411599013589,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 589,
+      "bottomRightX": 451,
+      "bottomRightY": 613,
+      "content": "विरुदमाचरग्नोद्दादाऽहा स निगद्यते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8766408502877941,
+        "minimumContentConfidenceScore": 0.510090572935606,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 616,
+      "bottomRightX": 492,
+      "bottomRightY": 641,
+      "content": "प्रथिव्यां यानि तीर्थानि तानि तीर्थानि सागरैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9208618267725537,
+        "minimumContentConfidenceScore": 0.646571562390902,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 645,
+      "bottomRightX": 470,
+      "bottomRightY": 668,
+      "content": "ससागराणि तीर्थानि पादे विप्रस्य दधिषे ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.879076755495542,
+        "minimumContentConfidenceScore": 0.3847096901392423,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 672,
+      "bottomRightX": 480,
+      "bottomRightY": 702,
+      "content": "ततः संक्षेपतो देवान् मनुषांस्तर्पयेत् पितॄन् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9371789293777081,
+        "minimumContentConfidenceScore": 0.7486062627725061,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 702,
+      "bottomRightX": 472,
+      "bottomRightY": 726,
+      "content": "पीडयिलाम्बरं चोरु प्रचाल्याचम्य यत्नतः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7702235895438834,
+        "minimumContentConfidenceScore": 0.5337448398982688,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 729,
+      "bottomRightX": 431,
+      "bottomRightY": 752,
+      "content": "धारयेद्वाससी शृहे परिधानोत्तरीयके ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8421245102479742,
+        "minimumContentConfidenceScore": 0.639499462223343,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 756,
+      "bottomRightX": 477,
+      "bottomRightY": 781,
+      "content": "अच्छ्रुते सुहृशे शृहे आचमेत् पीठसंस्थितः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7069042241102094,
+        "minimumContentConfidenceScore": 0.4490851141060573,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 785,
+      "bottomRightX": 552,
+      "bottomRightY": 814,
+      "content": "जर्द्धपूण्ड्रं त्रिपूण्ड्रं वा कला सन्ध्यां समाचरेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8539167638651344,
+        "minimumContentConfidenceScore": 0.4737324904285096,
+        "blockTypeConfidenceScore": 0.9999756818971167
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 816,
+      "bottomRightX": 339,
+      "bottomRightY": 842,
+      "content": "अङ्गुश-कुम्भ-शङ्खसुद्रालक्षणानि यथा—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9286765952004004,
+        "minimumContentConfidenceScore": 0.8584710055932813,
+        "blockTypeConfidenceScore": 0.9683853424258004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 843,
+      "bottomRightX": 454,
+      "bottomRightY": 866,
+      "content": "दचमुष्टिष्वहीतस्य वाममुष्टेसु मध्यमाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8234759459171769,
+        "minimumContentConfidenceScore": 0.4881084660871265,
+        "blockTypeConfidenceScore": 0.9998207413625799
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 869,
+      "bottomRightX": 458,
+      "bottomRightY": 894,
+      "content": "प्रसाध्ये तर्ज्यन्याकुञ्चेत् सेयमङ्गुशसुद्रिका ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8076558874083447,
+        "minimumContentConfidenceScore": 0.5964128715951761,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 897,
+      "bottomRightX": 464,
+      "bottomRightY": 921,
+      "content": "दचाङ्गुष्ठे पराङ्गुष्ठं चिद्या हस्तहयेन तु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8484091447948586,
+        "minimumContentConfidenceScore": 0.5563797446098183,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 925,
+      "bottomRightX": 487,
+      "bottomRightY": 949,
+      "content": "सावकाशाऽकंसुष्टिं कुर्यात् कुम्भस्य सुद्रिका ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8698553611126851,
+        "minimumContentConfidenceScore": 0.6841314815605526,
+        "blockTypeConfidenceScore": 0.9999718673999347
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Bhūtas. This is described in greater detail in Chapter VI. It is here also stated that the five Bhūtas originate from the five Kalās,—Nivṛtti, Pratishthā, Vidyā, Shānti and Shāntyatītā which in their turn have originated from Nāda.
+
+Verse 27 says that this universe of moving and motionless objects is composed of the five Bhūtas. Motionless objects are divided into countless forms such as mountains, trees and the like. Moving objects (V. 28) are of three kinds, viz., (1) Moisture-born (Sveda-ja), (2) Egg-born (Anda-ja) and (3) Womb-born (Jarāyu-ja). Moisture produces worms and the like, from eggs are born serpents and the like, and from the womb (V. 29) are born human beings and the like.
+
+Then the text goes on describing how out of the union of man and woman conception takes place and explains the cause of the birth of a male, female and hermaphrodite. In verse 31 it is said that some disembodied soul bound by its own actions (Karma) enters into the foetus and animates it.
+
+In this connection Rāghava cites another text which describes the birth of a tree from its seed, the process being somewhat similar to Maithuna Srishti.
+
+Verses 32 to 38 describe the gradual growth, day after day, month after month, of this foetus; how from a tiny gelatinous lump it grows into full human shape with all its senses. Rāghava cites among others a text from Adhyātmaviveka which describes this process of growth and says that the Ojo-dhātu (Ojas) comes into the foetus in the eighth month and is then in a constant state of restlessness, now moving into the mother, now returning to the child. This Ojas is of a transparent yellowish red (Shuddham ā-pīta-raktam), and is the immediate cause (Nimitta) of vitality.
+
+In verse 39 the author says that the body born partakes of the nature of Fire and Moon or the Sun and the Moon. The right side is Sun, the left side is Moon. In verse 40, the text speaks of the principal Nādīs and in Verse 43 it says that the Nādīs are countless. Verse 44 speaks of the ten airs, viz., Prāna, Apāna, Samāna, Vyāna and Udāna;

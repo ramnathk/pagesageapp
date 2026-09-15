@@ -1,0 +1,146 @@
+{
+  "index": 2,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 708
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9357988999883744,
+    "minimumPageConfidenceScore": 0.10553468217287419
+  },
+  "blocks": [
+    {
+      "topLeftX": 70,
+      "topLeftY": 55,
+      "bottomRightX": 595,
+      "bottomRightY": 155,
+      "content": "# ŚĀRADĀ-TILAKA\n# TANTRAM",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7918004430917268,
+        "minimumContentConfidenceScore": 0.4494666933887405,
+        "blockTypeConfidenceScore": 0.9999210896780105
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 238,
+      "bottomRightX": 440,
+      "bottomRightY": 261,
+      "content": "Text with Introduction",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999964634726292,
+        "minimumContentConfidenceScore": 0.9999942779868433,
+        "blockTypeConfidenceScore": 0.9999395645427589
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 286,
+      "topLeftY": 272,
+      "bottomRightX": 379,
+      "bottomRightY": 296,
+      "content": "Edited By",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999912978013366,
+        "minimumContentConfidenceScore": 0.9999893904859,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 200,
+      "topLeftY": 312,
+      "bottomRightX": 463,
+      "bottomRightY": 339,
+      "content": "ARTHUR AVALON",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999502400875573,
+        "minimumContentConfidenceScore": 0.9999131558835489,
+        "blockTypeConfidenceScore": 0.9875242859025147
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 303,
+      "topLeftY": 424,
+      "bottomRightX": 403,
+      "bottomRightY": 462,
+      "content": "39487",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.929867421010547,
+        "minimumContentConfidenceScore": 0.929867421010547,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 549,
+      "bottomRightX": 191,
+      "bottomRightY": 587,
+      "content": "Salt",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5083527644372859,
+        "minimumContentConfidenceScore": 0.5083527644372859,
+        "blockTypeConfidenceScore": 0.9999409948851344
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 595,
+      "bottomRightX": 235,
+      "bottomRightY": 644,
+      "content": "Sas / Ava",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6151445608759624,
+        "minimumContentConfidenceScore": 0.3305672512436176,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 232,
+      "topLeftY": 653,
+      "bottomRightX": 383,
+      "bottomRightY": 802,
+      "content": "![img-0.jpeg](img-0.jpeg)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9970744853968327
+      },
+      "type": "image",
+      "imageId": "img-0.jpeg"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 857,
+      "bottomRightX": 481,
+      "bottomRightY": 879,
+      "content": "MOTILAL BANARSIDASS",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970517286305502,
+        "minimumContentConfidenceScore": 0.9948057638177495,
+        "blockTypeConfidenceScore": 0.962646779120933
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 882,
+      "bottomRightX": 512,
+      "bottomRightY": 901,
+      "content": "DELHI :: VARANASI :: PATNA",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945981348254967,
+        "minimumContentConfidenceScore": 0.9752702966461524,
+        "blockTypeConfidenceScore": 0.9999853374722015
+      },
+      "type": "text"
+    }
+  ]
+}

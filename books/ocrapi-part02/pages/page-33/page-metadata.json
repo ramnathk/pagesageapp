@@ -1,0 +1,457 @@
+{
+  "index": 32,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 677
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9623240215562717,
+    "minimumPageConfidenceScore": 0.21307443175036841,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 235,
+      "topLeftY": 57,
+      "bottomRightX": 333,
+      "bottomRightY": 77,
+      "content": "सप्तदशः पटलः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987991569618456,
+        "minimumContentConfidenceScore": 0.9832142853120386,
+        "blockTypeConfidenceScore": 0.9905246304576092
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 499,
+      "topLeftY": 58,
+      "bottomRightX": 537,
+      "bottomRightY": 77,
+      "content": "८३१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9666498945633138,
+        "minimumContentConfidenceScore": 0.9666498945633138,
+        "blockTypeConfidenceScore": 0.9999996148625269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 251,
+      "topLeftY": 94,
+      "bottomRightX": 320,
+      "bottomRightY": 114,
+      "content": "# कामगायत्री",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952915927322752,
+        "minimumContentConfidenceScore": 0.9924227367154145,
+        "blockTypeConfidenceScore": 0.910432147170095
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 119,
+      "bottomRightX": 452,
+      "bottomRightY": 149,
+      "content": "कामदेवायशब्दान्ते विद्महे डेऽन्तमीरयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8596460016977439,
+        "minimumContentConfidenceScore": 0.650485264275141,
+        "blockTypeConfidenceScore": 0.9760821362687702
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 110,
+      "topLeftY": 149,
+      "bottomRightX": 529,
+      "bottomRightY": 177,
+      "content": "पुष्पबाणं धीमहि स्यात् तन्नोऽनङ्गः प्रचोदयात् ॥ १४५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9858221376333782,
+        "minimumContentConfidenceScore": 0.9169387747720634,
+        "blockTypeConfidenceScore": 0.9998415959451853
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 182,
+      "bottomRightX": 530,
+      "bottomRightY": 207,
+      "content": "कामगायत्रीमुद्भरति कामदेवायेति । डेऽन्तं पुष्पबाणं पुष्पबाणाय ॥ १४५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9756576451131715,
+        "minimumContentConfidenceScore": 0.7953352466771375,
+        "blockTypeConfidenceScore": 0.999453128601561
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 30,
+      "topLeftY": 210,
+      "bottomRightX": 541,
+      "bottomRightY": 284,
+      "content": "अब कामगायत्री का उद्धार कहते हैं—'कामदेवाय' शब्द के अन्त में 'विद्महे', तदनन्तर 'पुष्पबाणाय धीमहि', तदनन्तर 'तन्नोऽनङ्गः प्रचोदयात्' कहे । यह काम गायत्री का उद्धार हुआ ॥ १४५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9821235522755526,
+        "minimumContentConfidenceScore": 0.7287372243417536,
+        "blockTypeConfidenceScore": 0.9991939609679384
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 232,
+      "topLeftY": 290,
+      "bottomRightX": 337,
+      "bottomRightY": 310,
+      "content": "# कामदेवमालामन्त्रः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946903786261121,
+        "minimumContentConfidenceScore": 0.9924227367154145,
+        "blockTypeConfidenceScore": 0.9811756126368336
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 315,
+      "bottomRightX": 447,
+      "bottomRightY": 344,
+      "content": "नमोऽन्ते कामदेवाय वदेत् सर्वजनं ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946606862056306,
+        "minimumContentConfidenceScore": 0.9822866764669639,
+        "blockTypeConfidenceScore": 0.9902255952419008
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 344,
+      "bottomRightX": 523,
+      "bottomRightY": 370,
+      "content": "प्रियाय सर्ववर्णान्ते जनसम्मोहनाय च ॥ १४६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948693876497483,
+        "minimumContentConfidenceScore": 0.9689558673009133,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 370,
+      "bottomRightX": 447,
+      "bottomRightY": 398,
+      "content": "ज्वलद्वयं प्रज्वलार्णान् वदेत् सर्वजनस्य च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9740592859101141,
+        "minimumContentConfidenceScore": 0.8858203406343822,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 398,
+      "bottomRightX": 447,
+      "bottomRightY": 425,
+      "content": "हृदयं मम शब्दान्ते वशं कुरुयुगं शिरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945252552430729,
+        "minimumContentConfidenceScore": 0.9806118300821095,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 425,
+      "bottomRightX": 523,
+      "bottomRightY": 453,
+      "content": "मालामनुरयं साष्टचत्वारिंशद्भिरक्षरैः ॥ १४७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9836973349948652,
+        "minimumContentConfidenceScore": 0.9363024818811213,
+        "blockTypeConfidenceScore": 0.9999819997211749
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 30,
+      "topLeftY": 457,
+      "bottomRightX": 541,
+      "bottomRightY": 502,
+      "content": "मालामन्त्रमाह नमोऽन्ते इति । सर्व इति यद्वर्णद्वयं तदन्ते । हृदयमिति स्वरूपम् ।\nशिरः स्वाहा । अयं स्वतन्त्रो मन्त्रः । अस्यर्थ्यादिकं यथा—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9452097606307182,
+        "minimumContentConfidenceScore": 0.545306647431126,
+        "blockTypeConfidenceScore": 0.9991548058289854
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 507,
+      "bottomRightX": 427,
+      "bottomRightY": 530,
+      "content": "नारदो जगती कामो मुन्याद्याः परिकीर्तिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9855622596070567,
+        "minimumContentConfidenceScore": 0.9275186472192917,
+        "blockTypeConfidenceScore": 0.7545652234916568
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 530,
+      "bottomRightX": 394,
+      "bottomRightY": 553,
+      "content": "सप्तसप्तनवमुनिदशाष्टार्णैः षडङ्गकम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9897113282242,
+        "minimumContentConfidenceScore": 0.9768140043303356,
+        "blockTypeConfidenceScore": 0.999697061777755
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 553,
+      "bottomRightX": 396,
+      "bottomRightY": 573,
+      "content": "यद्वाऽमृतोद्भवश्चैव परो मकरकेतनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818263438553643,
+        "minimumContentConfidenceScore": 0.9465751470043876,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 573,
+      "bottomRightX": 398,
+      "bottomRightY": 596,
+      "content": "सङ्कल्पजन्मान्यश्चाऽक्षतरूपेक्षुधनुर्धरौ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9680107305088019,
+        "minimumContentConfidenceScore": 0.9385927333676545,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 596,
+      "bottomRightX": 412,
+      "bottomRightY": 618,
+      "content": "पुष्पबाणश्च कामाद्यैर्जस्वाहान्तैः षडङ्गकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9307464565679819,
+        "minimumContentConfidenceScore": 0.7322038249236634,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 618,
+      "bottomRightX": 414,
+      "bottomRightY": 641,
+      "content": "बाणान् भालास्यगलहृदाधारेषु प्रविन्यसेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891548386797445,
+        "minimumContentConfidenceScore": 0.971513355503146,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 641,
+      "bottomRightX": 407,
+      "bottomRightY": 662,
+      "content": "शेषमन्यतु पूजादिकामबीजवदीरितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9637514825606943,
+        "minimumContentConfidenceScore": 0.896064856228241,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 662,
+      "bottomRightX": 410,
+      "bottomRightY": 682,
+      "content": "जपादौ मारबीजाद्यो जगत्रयवशीकरः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9551141362912546,
+        "minimumContentConfidenceScore": 0.9098685589858255,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 682,
+      "bottomRightX": 410,
+      "bottomRightY": 706,
+      "content": "विलिप्य गन्धपङ्क्तेन लिखेदष्टदलाम्बुजम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9720573275548755,
+        "minimumContentConfidenceScore": 0.9463119335593874,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 706,
+      "bottomRightX": 410,
+      "bottomRightY": 727,
+      "content": "कर्णिकायां लिखेद्वद्विपुटितं मण्डलद्वयम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9200115156585886,
+        "minimumContentConfidenceScore": 0.6906972576733772,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 727,
+      "bottomRightX": 435,
+      "bottomRightY": 749,
+      "content": "तस्य मध्ये लिखेत्कामं साध्याख्याकर्मसंयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966725513175362,
+        "minimumContentConfidenceScore": 0.9899614326779631,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 749,
+      "bottomRightX": 441,
+      "bottomRightY": 770,
+      "content": "साध्याख्यापुटितैः कामैस्तं कामं वेष्टयेद् बुधः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9872095954244092,
+        "minimumContentConfidenceScore": 0.9440959349259855,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 770,
+      "bottomRightX": 421,
+      "bottomRightY": 793,
+      "content": "श्रियं च षट्सु कोणेषु ऐन्द्रनिरुद्धतिवायुषु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9371673837098308,
+        "minimumContentConfidenceScore": 0.72913932992803,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 793,
+      "bottomRightX": 414,
+      "bottomRightY": 815,
+      "content": "आलिखेच्च तथा मायां वह्निवारुणशूलिषु ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9838447773034986,
+        "minimumContentConfidenceScore": 0.9732024500088026,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 815,
+      "bottomRightX": 414,
+      "bottomRightY": 836,
+      "content": "अक्षरैः कामगायत्र्या वेष्टयेत् केसरे सुधीः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9707798909452748,
+        "minimumContentConfidenceScore": 0.8814524933004658,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 836,
+      "bottomRightX": 386,
+      "bottomRightY": 859,
+      "content": "मारमालामनोर्वर्णैर्दलेष्वष्टसु मन्त्रवित् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9915995716976131,
+        "minimumContentConfidenceScore": 0.9818569264341809,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 859,
+      "bottomRightX": 416,
+      "bottomRightY": 880,
+      "content": "लिखेद् गुहाननसंख्यैर्मातृकां तु विलेखयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943574889377265,
+        "minimumContentConfidenceScore": 0.977264921612045,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 880,
+      "bottomRightX": 438,
+      "bottomRightY": 902,
+      "content": "भूविम्बं च लिखेद्बाह्ये श्रीमाये दिग्विदिक्ष्वपि ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9516569305832444,
+        "minimumContentConfidenceScore": 0.8777608178568049,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 902,
+      "bottomRightX": 407,
+      "bottomRightY": 922,
+      "content": "यन्त्रमेवं समालिख्य जातरूपमये पटे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9817039011035981,
+        "minimumContentConfidenceScore": 0.9359118978983644,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 922,
+      "bottomRightX": 410,
+      "bottomRightY": 946,
+      "content": "राजते ताम्रपट्टे वा भूर्जे क्षौममयेऽपि वा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9597790088186846,
+        "minimumContentConfidenceScore": 0.8620438872800885,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "index": 4,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1020,
+    "width": 672
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9612383249159974,
+    "minimumPageConfidenceScore": 0.24284709862623502,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 350,
+      "topLeftY": 61,
+      "bottomRightX": 400,
+      "bottomRightY": 79,
+      "content": "प्रकाशक",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999291267017038,
+        "minimumContentConfidenceScore": 0.9999291267017038,
+        "blockTypeConfidenceScore": 0.9824616139797562
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 273,
+      "topLeftY": 82,
+      "bottomRightX": 476,
+      "bottomRightY": 116,
+      "content": "# चौखम्बा संस्कृत प्रतिष्ठान",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9929894749969861,
+        "minimumContentConfidenceScore": 0.9770226476651187,
+        "blockTypeConfidenceScore": 0.8164472754373029
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 213,
+      "topLeftY": 114,
+      "bottomRightX": 535,
+      "bottomRightY": 147,
+      "content": "( भारतीय संस्कृति एवं साहित्य के प्रकाशक तथा वितरक )",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9747693434612538,
+        "minimumContentConfidenceScore": 0.7539036303982357,
+        "blockTypeConfidenceScore": 0.9999790196052284
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 269,
+      "topLeftY": 143,
+      "bottomRightX": 479,
+      "bottomRightY": 166,
+      "content": "38 यू . ए . बंगलो रोड, जवाहरनगर",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9342833554690806,
+        "minimumContentConfidenceScore": 0.5309200773064566,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 314,
+      "topLeftY": 166,
+      "bottomRightX": 432,
+      "bottomRightY": 188,
+      "content": "पो० बा० नं० 2113",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.985627380811736,
+        "minimumContentConfidenceScore": 0.9581216682420498,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 327,
+      "topLeftY": 191,
+      "bottomRightX": 418,
+      "bottomRightY": 211,
+      "content": "दिल्ली 110007",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999345801271039,
+        "minimumContentConfidenceScore": 0.999881779190595,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 321,
+      "topLeftY": 217,
+      "bottomRightX": 422,
+      "bottomRightY": 239,
+      "content": "फोन : 3956391",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997277214678156,
+        "minimumContentConfidenceScore": 0.9991897953878672,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 313,
+      "topLeftY": 308,
+      "bottomRightX": 428,
+      "bottomRightY": 334,
+      "content": "सर्वाधिकार सुरक्षित",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991685288112386,
+        "minimumContentConfidenceScore": 0.9991661117239036,
+        "blockTypeConfidenceScore": 0.9940829802583261
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 340,
+      "bottomRightX": 428,
+      "bottomRightY": 360,
+      "content": "प्रथम संस्करण 2001",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99981193011069,
+        "minimumContentConfidenceScore": 0.9995693055607076,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 365,
+      "bottomRightX": 422,
+      "bottomRightY": 390,
+      "content": "(1-2 भाग सम्पूर्ण)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993628929596259,
+        "minimumContentConfidenceScore": 0.9984917836371886,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 325,
+      "topLeftY": 392,
+      "bottomRightX": 410,
+      "bottomRightY": 411,
+      "content": "मूल्य 600.00",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995964590483117,
+        "minimumContentConfidenceScore": 0.9993059404776555,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 321,
+      "topLeftY": 501,
+      "bottomRightX": 414,
+      "bottomRightY": 520,
+      "content": "अन्य प्राप्तिस्थान",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9270322407721607,
+        "minimumContentConfidenceScore": 0.8545348659045316,
+        "blockTypeConfidenceScore": 0.9993615652631811
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 256,
+      "topLeftY": 522,
+      "bottomRightX": 475,
+      "bottomRightY": 556,
+      "content": "# चौखम्बा सुरभारती प्रकाशन",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990546815676304,
+        "minimumContentConfidenceScore": 0.9973038929566563,
+        "blockTypeConfidenceScore": 0.9840711223460156
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 272,
+      "topLeftY": 557,
+      "bottomRightX": 459,
+      "bottomRightY": 581,
+      "content": "के० 37/117, गोपालमन्दिर लेन",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9892445473534429,
+        "minimumContentConfidenceScore": 0.9608082237901686,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 246,
+      "topLeftY": 582,
+      "bottomRightX": 481,
+      "bottomRightY": 605,
+      "content": "पो० बा० नं० 1129, वाराणसी 221001",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994827200033093,
+        "minimumContentConfidenceScore": 0.998120715178645,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 348,
+      "topLeftY": 611,
+      "bottomRightX": 449,
+      "bottomRightY": 657,
+      "content": "फोन : { 335263\n333371",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8916407988235151,
+        "minimumContentConfidenceScore": 0.4867349507751003,
+        "blockTypeConfidenceScore": 0.9917486764726159
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 362,
+      "topLeftY": 676,
+      "bottomRightX": 373,
+      "bottomRightY": 688,
+      "content": "*",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990776946942044,
+        "minimumContentConfidenceScore": 0.9990776946942044,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 322,
+      "topLeftY": 722,
+      "bottomRightX": 402,
+      "bottomRightY": 740,
+      "content": "प्रधान वितरक",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998833914945546,
+        "minimumContentConfidenceScore": 0.9998203838716296,
+        "blockTypeConfidenceScore": 0.9999394453479565
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 285,
+      "topLeftY": 743,
+      "bottomRightX": 437,
+      "bottomRightY": 774,
+      "content": "# चौखम्बा विद्याभवन",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999349389955608,
+        "minimumContentConfidenceScore": 0.9981149691117912,
+        "blockTypeConfidenceScore": 0.9940729671899288
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 244,
+      "topLeftY": 777,
+      "bottomRightX": 475,
+      "bottomRightY": 805,
+      "content": "चौक ( बनारस स्टेट बैंक भवन के पीछे )",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992982327616693,
+        "minimumContentConfidenceScore": 0.996767394969784,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 241,
+      "topLeftY": 804,
+      "bottomRightX": 475,
+      "bottomRightY": 826,
+      "content": "पो० बा० नं० 1069, वाराणसी 221001",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999678849971537,
+        "minimumContentConfidenceScore": 0.9999261577502877,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 311,
+      "topLeftY": 829,
+      "bottomRightX": 406,
+      "bottomRightY": 848,
+      "content": "फोन : 320404",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999805130695338,
+        "minimumContentConfidenceScore": 0.9999469546810004,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 873,
+      "bottomRightX": 241,
+      "bottomRightY": 894,
+      "content": "कम्प्यूटर टाइप सेंटर :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9621014250003115,
+        "minimumContentConfidenceScore": 0.8511263305773725,
+        "blockTypeConfidenceScore": 0.8806223849255554
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 106,
+      "topLeftY": 896,
+      "bottomRightX": 249,
+      "bottomRightY": 919,
+      "content": "चित्तरञ्जन कम्प्यूटर वर्क्स",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9630452112016165,
+        "minimumContentConfidenceScore": 0.8978149589244552,
+        "blockTypeConfidenceScore": 0.9999241886396754
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 921,
+      "bottomRightX": 207,
+      "bottomRightY": 940,
+      "content": "नई दिल्ली",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999849205340827,
+        "minimumContentConfidenceScore": 0.9999734173340906,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 521,
+      "topLeftY": 885,
+      "bottomRightX": 564,
+      "bottomRightY": 905,
+      "content": "मुद्रक :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.953940849985423,
+        "minimumContentConfidenceScore": 0.9079733635149234,
+        "blockTypeConfidenceScore": 0.9999023771230333
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 482,
+      "topLeftY": 907,
+      "bottomRightX": 596,
+      "bottomRightY": 927,
+      "content": "ए० के० लिथोग्राफर",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973519025929894,
+        "minimumContentConfidenceScore": 0.9947142016452705,
+        "blockTypeConfidenceScore": 0.9998431451888738
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 527,
+      "topLeftY": 930,
+      "bottomRightX": 560,
+      "bottomRightY": 950,
+      "content": "दिल्ली",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999808078626972,
+        "minimumContentConfidenceScore": 0.9999808078626972,
+        "blockTypeConfidenceScore": 0.9999818805158571
+      },
+      "type": "text"
+    }
+  ]
+}

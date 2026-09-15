@@ -1,0 +1,392 @@
+{
+  "index": 10,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1021,
+    "width": 718
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9286551819892623,
+    "minimumPageConfidenceScore": 0.10691110445191683
+  },
+  "blocks": [
+    {
+      "topLeftX": 250,
+      "topLeftY": 77,
+      "bottomRightX": 356,
+      "bottomRightY": 100,
+      "content": "द्वितीयः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.878295335360602,
+        "minimumContentConfidenceScore": 0.7090611463872981,
+        "blockTypeConfidenceScore": 0.9285045436267649
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 528,
+      "topLeftY": 79,
+      "bottomRightX": 561,
+      "bottomRightY": 99,
+      "content": "१२३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7260537112214627,
+        "minimumContentConfidenceScore": 0.7260537112214627,
+        "blockTypeConfidenceScore": 0.9999981293366762
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 111,
+      "bottomRightX": 404,
+      "bottomRightY": 149,
+      "content": "वाङ्मनःकायवसुभिर्गुरुशुश्रूषणे रतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9600554678138343,
+        "minimumContentConfidenceScore": 0.8843228098769826,
+        "blockTypeConfidenceScore": 0.9831768005698218
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 149,
+      "bottomRightX": 510,
+      "bottomRightY": 183,
+      "content": "व्यक्ताभिमानो गुरुषु जातिविद्याधनादिभिः ॥ १४७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8986019653891271,
+        "minimumContentConfidenceScore": 0.6484961477022264,
+        "blockTypeConfidenceScore": 0.9997752218229847
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 183,
+      "bottomRightX": 427,
+      "bottomRightY": 218,
+      "content": "गुर्व्यैच्चापालनार्थे हि प्राणव्ययरतोद्यतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.882109210281749,
+        "minimumContentConfidenceScore": 0.570386184384189,
+        "blockTypeConfidenceScore": 0.9999631656845929
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 218,
+      "bottomRightX": 508,
+      "bottomRightY": 252,
+      "content": "विह्वल च स्वकार्य्याणि गुरुकार्थ्यरतः सदा ॥ १४८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8109155451059876,
+        "minimumContentConfidenceScore": 0.5816124184978686,
+        "blockTypeConfidenceScore": 0.9999091707720544
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 252,
+      "bottomRightX": 467,
+      "bottomRightY": 288,
+      "content": "दासवन्निवसेद् यस्तु गुरौ भक्त्या सदा शिशुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9276993756978761,
+        "minimumContentConfidenceScore": 0.717188655959227,
+        "blockTypeConfidenceScore": 0.999984264621273
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 114,
+      "topLeftY": 288,
+      "bottomRightX": 487,
+      "bottomRightY": 324,
+      "content": "कुर्व्यैच्चाचां दिवाराली गुरुभक्तिपरायणः ॥ १४९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8503932445874591,
+        "minimumContentConfidenceScore": 0.5609833305191194,
+        "blockTypeConfidenceScore": 0.9999159645108857
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 334,
+      "bottomRightX": 502,
+      "bottomRightY": 392,
+      "content": "व्यासादिभिः । वाङ्मन इत्यादिना अवचक्रतोक्ता । एतादृश इत्यनेन\nयुवा विनयताशिषकरणः करुणालयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8999721796354992,
+        "minimumContentConfidenceScore": 0.5487841873675079,
+        "blockTypeConfidenceScore": 0.9961213693122363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 398,
+      "bottomRightX": 379,
+      "bottomRightY": 426,
+      "content": "इत्यादि ग्रन्थान्तरोक्तं दृष्टव्यम् । यत् प्रयोगसारे—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9363525008743832,
+        "minimumContentConfidenceScore": 0.7349588644615066,
+        "blockTypeConfidenceScore": 0.9997544891578143
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 426,
+      "bottomRightX": 465,
+      "bottomRightY": 452,
+      "content": "तत्रापि भक्तियुक्ताय पुत्राय वसुदाय च । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9711847562866418,
+        "minimumContentConfidenceScore": 0.9244060718373212,
+        "blockTypeConfidenceScore": 0.998550136016087
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 452,
+      "bottomRightX": 442,
+      "bottomRightY": 482,
+      "content": "नारायणीयेऽपि—कुर्व्यैच्चाचायैशुश्रूषां मनोवाक्कायकश्चैभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8415821678926081,
+        "minimumContentConfidenceScore": 0.6615507262815619,
+        "blockTypeConfidenceScore": 0.999985933501902
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 172,
+      "topLeftY": 482,
+      "bottomRightX": 457,
+      "bottomRightY": 509,
+      "content": "शुद्धभावो महोत्साहो बोढा शिष्य इति स्मृतः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8767996624145619,
+        "minimumContentConfidenceScore": 0.62462045032582,
+        "blockTypeConfidenceScore": 0.9999643576942727
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 509,
+      "bottomRightX": 467,
+      "bottomRightY": 537,
+      "content": "न तृपदेशः पुत्रस्य व्यत्ययी वसुदस्तथा । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9284323033577616,
+        "minimumContentConfidenceScore": 0.8111769577002614,
+        "blockTypeConfidenceScore": 0.9999736554414602
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 540,
+      "bottomRightX": 497,
+      "bottomRightY": 570,
+      "content": "नापर इत्यनेनाऽन्यस्य निषेध उक्तः । तथा चान्यत्र शिष्यदीधानुक्ता—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9180408239826217,
+        "minimumContentConfidenceScore": 0.6544536355961261,
+        "blockTypeConfidenceScore": 0.9999803308534772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 570,
+      "bottomRightX": 414,
+      "bottomRightY": 597,
+      "content": "एवमादिगुणैर्युक्तं न शिष्यन्तु परिग्रहेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.951499084442926,
+        "minimumContentConfidenceScore": 0.8551471499764625,
+        "blockTypeConfidenceScore": 0.999838020821372
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 597,
+      "bottomRightX": 461,
+      "bottomRightY": 623,
+      "content": "ऋद्धीयाद् यदि तद्दोषः प्रायो गुरुमपि स्मृतेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8631967592617497,
+        "minimumContentConfidenceScore": 0.6072018847565612,
+        "blockTypeConfidenceScore": 0.9999749666753994
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 623,
+      "bottomRightX": 436,
+      "bottomRightY": 651,
+      "content": "अमात्यदोषो राजानं पतिं जायाक्रतो यथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9265682397377358,
+        "minimumContentConfidenceScore": 0.7571672412704806,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 651,
+      "bottomRightX": 437,
+      "bottomRightY": 678,
+      "content": "तथा शिष्यकृतो दोषो गुरुः प्राप्नोत्यसंशयः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9059222417828782,
+        "minimumContentConfidenceScore": 0.8045695401240094,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 678,
+      "bottomRightX": 455,
+      "bottomRightY": 705,
+      "content": "स्नेहाद्वा लोभतो वापि यदि ऋद्धाति दोषया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8717701791000192,
+        "minimumContentConfidenceScore": 0.6621293845479531,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 705,
+      "bottomRightX": 447,
+      "bottomRightY": 733,
+      "content": "तस्मिन् गुरौ सशिष्ये तु देवतागाप आपतेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9081709793039675,
+        "minimumContentConfidenceScore": 0.6394127307220255,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 733,
+      "bottomRightX": 497,
+      "bottomRightY": 760,
+      "content": "तस्माच्छिष्यं गुरुर्नित्यं परोच्च तु परिग्रहेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9293996627585067,
+        "minimumContentConfidenceScore": 0.7875987828760681,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 765,
+      "bottomRightX": 223,
+      "bottomRightY": 791,
+      "content": "भुवनेशीपरिजातेऽपि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9116878962647491,
+        "minimumContentConfidenceScore": 0.9116878962647491,
+        "blockTypeConfidenceScore": 0.9931473301134278
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 791,
+      "bottomRightX": 497,
+      "bottomRightY": 818,
+      "content": "अशिष्ये कथयेद् यस्तु स महापातकी भवेत् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9792437647351634,
+        "minimumContentConfidenceScore": 0.8966577261835305,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 822,
+      "bottomRightX": 218,
+      "bottomRightY": 847,
+      "content": "ग्रन्थान्तरे तु विशेषः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9302920663235179,
+        "minimumContentConfidenceScore": 0.8248726686123247,
+        "blockTypeConfidenceScore": 0.9997748643483101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 847,
+      "bottomRightX": 414,
+      "bottomRightY": 874,
+      "content": "गुरुच्यमाने वचने वदेदित्यं वचस्तदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9278246427615228,
+        "minimumContentConfidenceScore": 0.852024092651571,
+        "blockTypeConfidenceScore": 0.9991520686627784
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 874,
+      "bottomRightX": 425,
+      "bottomRightY": 900,
+      "content": "प्रसीद नाथ देवेति तथेति च कृतादरम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9447203687401678,
+        "minimumContentConfidenceScore": 0.8251859268945587,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 900,
+      "bottomRightX": 432,
+      "bottomRightY": 927,
+      "content": "प्रणम्योपविशीत् पार्थे तथा गच्छेदनुचया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.847411145354599,
+        "minimumContentConfidenceScore": 0.7080651326694879,
+        "blockTypeConfidenceScore": 0.9999902249342363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 168,
+      "topLeftY": 927,
+      "bottomRightX": 436,
+      "bottomRightY": 955,
+      "content": "सुखावलोकी सेवेत कुर्व्यादादिष्टमादरात् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9243345878395283,
+        "minimumContentConfidenceScore": 0.8307503826503689,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    }
+  ]
+}

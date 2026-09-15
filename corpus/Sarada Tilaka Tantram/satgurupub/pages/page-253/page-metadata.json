@@ -1,0 +1,54 @@
+{
+  "index": 252,
+  "dimensions": {
+    "dpi": 115,
+    "height": 1023,
+    "width": 682
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9546753030905639,
+    "minimumPageConfidenceScore": 0.21400673158369915,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 76,
+      "topLeftY": 35,
+      "bottomRightX": 303,
+      "bottomRightY": 58,
+      "content": "Śāradātilakam—XX Patala",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8406851353230147,
+        "minimumContentConfidenceScore": 0.7157930895798285,
+        "blockTypeConfidenceScore": 0.999164203104391
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 592,
+      "topLeftY": 35,
+      "bottomRightX": 623,
+      "bottomRightY": 55,
+      "content": "233",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995818695009093,
+        "minimumContentConfidenceScore": 0.9995818695009093,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 77,
+      "bottomRightX": 626,
+      "bottomRightY": 261,
+      "content": "158. You are the root of Brahmā. Viṣṇu and Iśwara, You have three eyes, obeisance to you.\n159. You are the light of sun, moon and fire You avert rebirth, to you obeisance.\n160. You are charming and beloved. You have given your own half body to your beloved. Obeisance to you again and again.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995114786304353,
+        "minimumContentConfidenceScore": 0.9065955426682434,
+        "blockTypeConfidenceScore": 0.9994702762487295
+      },
+      "type": "list"
+    }
+  ]
+}

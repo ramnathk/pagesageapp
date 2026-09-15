@@ -1,0 +1,54 @@
+{
+  "index": 1,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 735
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9370178142165263,
+    "minimumPageConfidenceScore": 0.26529844314647666
+  },
+  "blocks": [
+    {
+      "topLeftX": 219,
+      "topLeftY": 56,
+      "bottomRightX": 628,
+      "bottomRightY": 109,
+      "content": "# प्राचीनभारतीयतन्त्रशास्त्रशेखरीभूतं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9887129255022542,
+        "minimumContentConfidenceScore": 0.9774501691073918,
+        "blockTypeConfidenceScore": 0.8242950156339209
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 281,
+      "topLeftY": 137,
+      "bottomRightX": 553,
+      "bottomRightY": 191,
+      "content": "# शारदातिलकतन्त्रम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744494491321567,
+        "minimumContentConfidenceScore": 0.9740425099517731,
+        "blockTypeConfidenceScore": 0.9240310537194607
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 260,
+      "topLeftY": 360,
+      "bottomRightX": 572,
+      "bottomRightY": 479,
+      "content": "श्री आर्थर अवलॉन महाभागैः\nसारगर्भितयाडङ्गलभाषाभूमिकया\nसन्दृढम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9396983132491482,
+        "minimumContentConfidenceScore": 0.7164723296731182,
+        "blockTypeConfidenceScore": 0.9487056376052603
+      },
+      "type": "text"
+    }
+  ]
+}

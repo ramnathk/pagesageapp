@@ -1,0 +1,808 @@
+{
+  "index": 14,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1019,
+    "width": 729
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9614683263378645,
+    "minimumPageConfidenceScore": 0.08772503367588348
+  },
+  "blocks": [
+    {
+      "topLeftX": 306,
+      "topLeftY": 44,
+      "bottomRightX": 381,
+      "bottomRightY": 70,
+      "content": "सूर्योपवम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5121708707750616,
+        "minimumContentConfidenceScore": 0.5121708707750616,
+        "blockTypeConfidenceScore": 0.7445184632993954
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 579,
+      "topLeftY": 50,
+      "bottomRightX": 601,
+      "bottomRightY": 70,
+      "content": "११",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9889765632565439,
+        "minimumContentConfidenceScore": 0.9889765632565439,
+        "blockTypeConfidenceScore": 0.9997967493468431
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 79,
+      "bottomRightX": 144,
+      "bottomRightY": 103,
+      "content": "विषया:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9312897663151282,
+        "minimumContentConfidenceScore": 0.9312897663151282,
+        "blockTypeConfidenceScore": 0.6779605471653705
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 107,
+      "bottomRightX": 341,
+      "bottomRightY": 135,
+      "content": "* जयादष्टशक्तिध्यानम् ४८५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8091741139423617,
+        "minimumContentConfidenceScore": 0.5817165220354049,
+        "blockTypeConfidenceScore": 0.7400644296707782
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 139,
+      "bottomRightX": 341,
+      "bottomRightY": 163,
+      "content": "यन्त्रम् ४८६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8388342733685743,
+        "minimumContentConfidenceScore": 0.680477142092481,
+        "blockTypeConfidenceScore": 0.9997532976492673
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 165,
+      "bottomRightX": 341,
+      "bottomRightY": 192,
+      "content": "महिषमर्दिनीमन्त्रः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8152539751361044,
+        "minimumContentConfidenceScore": 0.8152539751361044,
+        "blockTypeConfidenceScore": 0.999596877536152
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 194,
+      "bottomRightX": 341,
+      "bottomRightY": 219,
+      "content": "ध्यानम् । पुरखरणादि ४८७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9308473063150371,
+        "minimumContentConfidenceScore": 0.8927019117887267,
+        "blockTypeConfidenceScore": 0.9998809241038948
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 221,
+      "bottomRightX": 341,
+      "bottomRightY": 247,
+      "content": "जयदुर्गामन्त्रः ४८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818926486087829,
+        "minimumContentConfidenceScore": 0.9649124027586861,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 251,
+      "bottomRightX": 341,
+      "bottomRightY": 276,
+      "content": "* ऋष्यादि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.952399240633936,
+        "minimumContentConfidenceScore": 0.9057029378541727,
+        "blockTypeConfidenceScore": 0.9998436218640537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 279,
+      "bottomRightX": 341,
+      "bottomRightY": 305,
+      "content": "ध्यानम् । पुरखरणादि ४८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914642238251139,
+        "minimumContentConfidenceScore": 0.9663510266667545,
+        "blockTypeConfidenceScore": 0.9999755626925522
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 307,
+      "bottomRightX": 341,
+      "bottomRightY": 333,
+      "content": "शूलिनोदुर्गामन्त्रः । ऋष्यादि ५००",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9722078717632779,
+        "minimumContentConfidenceScore": 0.9105024394039232,
+        "blockTypeConfidenceScore": 0.9999508881865387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 335,
+      "bottomRightX": 341,
+      "bottomRightY": 360,
+      "content": "ध्यानम् । पुरखरणादि ५०१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998747346614733,
+        "minimumContentConfidenceScore": 0.9952553436989033,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 362,
+      "bottomRightX": 341,
+      "bottomRightY": 388,
+      "content": "षड्सन्ध्यानप्रकारः ५०३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7862000062431191,
+        "minimumContentConfidenceScore": 0.5978542783234789,
+        "blockTypeConfidenceScore": 0.9999332472523584
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 392,
+      "bottomRightX": 341,
+      "bottomRightY": 417,
+      "content": "* ध्यानविशेषः ५०४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9810264563210612,
+        "minimumContentConfidenceScore": 0.9449678477275921,
+        "blockTypeConfidenceScore": 0.9999271684321565
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 419,
+      "bottomRightX": 341,
+      "bottomRightY": 445,
+      "content": "वनदुर्गामन्त्रः ५०५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9774145013141113,
+        "minimumContentConfidenceScore": 0.9554248487372179,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 447,
+      "bottomRightX": 341,
+      "bottomRightY": 472,
+      "content": "ऋष्यादि ५०६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981135018103677,
+        "minimumContentConfidenceScore": 0.9975087946609164,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 474,
+      "bottomRightX": 341,
+      "bottomRightY": 500,
+      "content": "ध्यानम् । पुरखरणादि ५०७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996317782613133,
+        "minimumContentConfidenceScore": 0.9986465906190946,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 502,
+      "bottomRightX": 341,
+      "bottomRightY": 527,
+      "content": "ध्यानान्तरम् । प्रयोगः ५०८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9927357179879894,
+        "minimumContentConfidenceScore": 0.9729241991077362,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 530,
+      "bottomRightX": 341,
+      "bottomRightY": 556,
+      "content": "* चाचायौक्तध्यानम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8132838759535739,
+        "minimumContentConfidenceScore": 0.6267421246863084,
+        "blockTypeConfidenceScore": 0.9998910545815152
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 558,
+      "bottomRightX": 341,
+      "bottomRightY": 583,
+      "content": "* कुलिकलचरम् ५११",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9177407178632754,
+        "minimumContentConfidenceScore": 0.7636032280334467,
+        "blockTypeConfidenceScore": 0.9999836685934766
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 585,
+      "bottomRightX": 341,
+      "bottomRightY": 611,
+      "content": "पुत्तलीप्रयोगः ५१२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8689759938308481,
+        "minimumContentConfidenceScore": 0.7385649310117477,
+        "blockTypeConfidenceScore": 0.9999818805158571
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 614,
+      "bottomRightX": 341,
+      "bottomRightY": 640,
+      "content": "* कामनामेदे ध्यानमेदः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9506803755256351,
+        "minimumContentConfidenceScore": 0.913247555963495,
+        "blockTypeConfidenceScore": 0.9999874831811497
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 642,
+      "bottomRightX": 341,
+      "bottomRightY": 667,
+      "content": "* कामनामेदे प्रतिमामेदः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9863537509450474,
+        "minimumContentConfidenceScore": 0.9598849584733058,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 669,
+      "bottomRightX": 341,
+      "bottomRightY": 695,
+      "content": "* प्रयोगकालादिविधिः ५१५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9688284564964905,
+        "minimumContentConfidenceScore": 0.9516676734606591,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 697,
+      "bottomRightX": 341,
+      "bottomRightY": 722,
+      "content": "चायुधकल्पनविधिः ५१६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8207444477322288,
+        "minimumContentConfidenceScore": 0.6431242382606753,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 724,
+      "bottomRightX": 341,
+      "bottomRightY": 750,
+      "content": "वनदुर्गायन्त्रम् ५१८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.952017282300331,
+        "minimumContentConfidenceScore": 0.907164340776944,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 153,
+      "topLeftY": 784,
+      "bottomRightX": 267,
+      "bottomRightY": 809,
+      "content": "# **द्वादशः पटलः**",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8397575234894403,
+        "minimumContentConfidenceScore": 0.6630262488015692,
+        "blockTypeConfidenceScore": 0.49757382635434794
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 820,
+      "bottomRightX": 341,
+      "bottomRightY": 846,
+      "content": "अथ मैरवीप्रकरणम् ५१८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7289450200800438,
+        "minimumContentConfidenceScore": 0.4658798814917072,
+        "blockTypeConfidenceScore": 0.9991696820606369
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 848,
+      "bottomRightX": 341,
+      "bottomRightY": 873,
+      "content": "त्रिपुरमैरवीमन्त्रः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.957077543873155,
+        "minimumContentConfidenceScore": 0.957077543873155,
+        "blockTypeConfidenceScore": 0.9999815229018083
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 875,
+      "bottomRightX": 341,
+      "bottomRightY": 901,
+      "content": "* त्रिपुराशब्दव्युत्पत्तिः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9795166117450448,
+        "minimumContentConfidenceScore": 0.9599928901075823,
+        "blockTypeConfidenceScore": 0.9999735362389561
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 903,
+      "bottomRightX": 341,
+      "bottomRightY": 928,
+      "content": "अथवा वाक्यामशक्तित्वम् ५२०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7208678111997896,
+        "minimumContentConfidenceScore": 0.3134903301527833,
+        "blockTypeConfidenceScore": 0.9999756818971167
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 356,
+      "topLeftY": 83,
+      "bottomRightX": 408,
+      "bottomRightY": 107,
+      "content": "विषया:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981553994715923,
+        "minimumContentConfidenceScore": 0.9981553994715923,
+        "blockTypeConfidenceScore": 0.9999166796485691
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 556,
+      "topLeftY": 83,
+      "bottomRightX": 601,
+      "bottomRightY": 107,
+      "content": "पृष्ठाङ्कः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7839134306654898,
+        "minimumContentConfidenceScore": 0.7839134306654898,
+        "blockTypeConfidenceScore": 0.9993665657281368
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 111,
+      "bottomRightX": 601,
+      "bottomRightY": 137,
+      "content": "ऋष्यादि ५२०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969209288872303,
+        "minimumContentConfidenceScore": 0.9943424506286245,
+        "blockTypeConfidenceScore": 0.9995393491895492
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 139,
+      "bottomRightX": 601,
+      "bottomRightY": 163,
+      "content": "न्यासक्रमः ५२१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9907078592761843,
+        "minimumContentConfidenceScore": 0.9823312968598421,
+        "blockTypeConfidenceScore": 0.9999823573372132
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 356,
+      "topLeftY": 165,
+      "bottomRightX": 601,
+      "bottomRightY": 192,
+      "content": "* दीपन्युच्चारः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7986742592151304,
+        "minimumContentConfidenceScore": 0.5983731442544913,
+        "blockTypeConfidenceScore": 0.9999083364559224
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 194,
+      "bottomRightX": 601,
+      "bottomRightY": 219,
+      "content": "नवयोनिन्यासः ५२२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9451922124703804,
+        "minimumContentConfidenceScore": 0.8927312656220415,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 221,
+      "bottomRightX": 601,
+      "bottomRightY": 247,
+      "content": "ध्यानम् ५२५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991254907382081,
+        "minimumContentConfidenceScore": 0.9825414212469791,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 251,
+      "bottomRightX": 601,
+      "bottomRightY": 276,
+      "content": "पुरखरणादि । पूजायन्त्रम् ५२६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958514123205635,
+        "minimumContentConfidenceScore": 0.9856736716264041,
+        "blockTypeConfidenceScore": 0.9999837877990074
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 279,
+      "bottomRightX": 601,
+      "bottomRightY": 305,
+      "content": "नवशक्तिनामानि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.961092113169593,
+        "minimumContentConfidenceScore": 0.961092113169593,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 307,
+      "bottomRightX": 601,
+      "bottomRightY": 333,
+      "content": "पौठमन्त्रः ५२७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9651611381575417,
+        "minimumContentConfidenceScore": 0.9310724137896234,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 356,
+      "topLeftY": 335,
+      "bottomRightX": 601,
+      "bottomRightY": 360,
+      "content": "* भागमशब्दव्युत्पत्तिः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9302595878877598,
+        "minimumContentConfidenceScore": 0.8607374003487549,
+        "blockTypeConfidenceScore": 0.9999872447683118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 362,
+      "bottomRightX": 601,
+      "bottomRightY": 388,
+      "content": "तिलकक्षिया ५३१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6962468356519758,
+        "minimumContentConfidenceScore": 0.6344942155378755,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 392,
+      "bottomRightX": 601,
+      "bottomRightY": 417,
+      "content": "त्रिपुरमैरवीयन्त्रम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9494270783777328,
+        "minimumContentConfidenceScore": 0.9494270783777328,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 419,
+      "bottomRightX": 601,
+      "bottomRightY": 445,
+      "content": "सीभाग्यदयनम् ५३२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8661466014353048,
+        "minimumContentConfidenceScore": 0.7329165468089905,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 447,
+      "bottomRightX": 601,
+      "bottomRightY": 472,
+      "content": "मनोभवाक्कयन्त्रम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8378392047353276,
+        "minimumContentConfidenceScore": 0.8378392047353276,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 474,
+      "bottomRightX": 601,
+      "bottomRightY": 500,
+      "content": "वालामन्त्रः ५३३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9176998422986178,
+        "minimumContentConfidenceScore": 0.8363719230400333,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 356,
+      "topLeftY": 502,
+      "bottomRightX": 601,
+      "bottomRightY": 527,
+      "content": "* थापोच्चारः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9335160854787045,
+        "minimumContentConfidenceScore": 0.8671270525465309,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 530,
+      "bottomRightX": 601,
+      "bottomRightY": 556,
+      "content": "त्रिपुरमैरवीगायचौ ५३४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9444881319876752,
+        "minimumContentConfidenceScore": 0.9077404036981612,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 558,
+      "bottomRightX": 601,
+      "bottomRightY": 583,
+      "content": "त्रिपुरमैरवीस्तवः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9126372300453489,
+        "minimumContentConfidenceScore": 0.9126372300453489,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 585,
+      "bottomRightX": 601,
+      "bottomRightY": 611,
+      "content": "राजमातङ्गिनीमन्त्रः ५३७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9307481516266201,
+        "minimumContentConfidenceScore": 0.8756273665383629,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 356,
+      "topLeftY": 614,
+      "bottomRightX": 601,
+      "bottomRightY": 640,
+      "content": "* युग्मिषालाप्रबन्धलचरम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7985738805038072,
+        "minimumContentConfidenceScore": 0.5972662410008198,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 642,
+      "bottomRightX": 601,
+      "bottomRightY": 667,
+      "content": "न्यासक्रमः । पदविभागः ५३८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984522653602096,
+        "minimumContentConfidenceScore": 0.9966075968943953,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 669,
+      "bottomRightX": 601,
+      "bottomRightY": 695,
+      "content": "ध्यानम् । पुरखरणादि ५४१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9738176666156854,
+        "minimumContentConfidenceScore": 0.8953916547042956,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 697,
+      "bottomRightX": 601,
+      "bottomRightY": 722,
+      "content": "राजमातङ्गिनीमुतिः ५४४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8691573214906398,
+        "minimumContentConfidenceScore": 0.7500080777512815,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 356,
+      "topLeftY": 724,
+      "bottomRightX": 601,
+      "bottomRightY": 750,
+      "content": "* निम्बतेलनिःसारषप्रकारः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8643360769741655,
+        "minimumContentConfidenceScore": 0.7288358015233968,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 752,
+      "bottomRightX": 601,
+      "bottomRightY": 777,
+      "content": "* रत्नमालाप्रबन्धलचरम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9150872313369747,
+        "minimumContentConfidenceScore": 0.8668420230942463,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 417,
+      "topLeftY": 812,
+      "bottomRightX": 547,
+      "bottomRightY": 837,
+      "content": "# **वयोदशः पटलः**",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9632209909339041,
+        "minimumContentConfidenceScore": 0.8900269846213958,
+        "blockTypeConfidenceScore": 0.9997752218229847
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 851,
+      "bottomRightX": 601,
+      "bottomRightY": 875,
+      "content": "अथ गणपतिप्रकरणम् ५४७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960828665354661,
+        "minimumContentConfidenceScore": 0.9938338562150948,
+        "blockTypeConfidenceScore": 0.9999660265080288
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 877,
+      "bottomRightX": 601,
+      "bottomRightY": 903,
+      "content": "गणपतिवीजम् । ऋष्यादि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9755195213492845,
+        "minimumContentConfidenceScore": 0.9269593084136415,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 374,
+      "topLeftY": 905,
+      "bottomRightX": 601,
+      "bottomRightY": 930,
+      "content": "ध्यानम् ५४८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999157055203785,
+        "minimumContentConfidenceScore": 0.9998700333152706,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    }
+  ]
+}
