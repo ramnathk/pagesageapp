@@ -332,15 +332,24 @@ def test_footnote_markers_are_anchored_in_the_built_page(tmp_path, repo_root):
 
 
 def test_unmatched_marker_renders_without_a_link(tmp_path, repo_root):
-    """OCR dropped these notes; the marker stays visible but offers no dead link."""
+    """OCR dropped these notes; the marker offers no dead link -- and says so.
+
+    Previously the unlinked marker was byte-identical to a working one, so a
+    reader only learned it was dead by clicking it. It now carries `fnm-dead`
+    and a trailing degree sign; see the reader-visible-footnote-gaps spec.
+    """
     manifest, _ = _publishable(tmp_path, repo_root)
     out = tmp_path / "site"
     build(tmp_path, manifest, out)
     html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
 
     import re
-    unlinked = re.findall(r'<sup class="fnm">([^<])</sup>', html)
+    unlinked = re.findall(r'<sup class="fnm fnm-dead"[^>]*>([^<]*)</sup>', html)
     assert len(unlinked) == 4, f"expected the 4 known orphan markers, got {unlinked}"
+    assert all(m.endswith("°") for m in unlinked), \
+        f"every orphan marker carries the ° convention, got {unlinked}"
+    # No anchor: the "never guess" rule is unchanged by the marking.
+    assert not re.search(r'<sup class="fnm fnm-dead"[^>]*><a', html)
 
 
 def test_page_level_keys_never_reach_the_site(tmp_path, repo_root):
@@ -413,8 +422,27 @@ def test_other_markers_survive_alongside_a_manual_one():
 def test_unlinked_bracket_marker_renders_without_a_link():
     from ocrapp.build_site import _with_markers
     out = _with_markers("x[^9]", [{"n": 9}], bracket=True)
-    assert '<sup class="fnm">9</sup>' in out
-    assert "<a" not in out
+    assert 'class="fnm fnm-dead"' in out
+    assert "9°</sup>" in out, "the ° is what a reader actually sees"
+    assert "<a" not in out, "still no dead link -- 'never guess' is unchanged"
+
+
+def test_dead_marker_names_the_missing_note_in_its_title():
+    """The tooltip is the only explanation a reader gets on hover, so it must
+    name which note is missing rather than say something generic."""
+    from ocrapp.build_site import _with_markers
+    out = _with_markers("x[^9]", [{"n": 9}], bracket=True)
+    assert 'title="Footnote 9 is missing from the scanned page"' in out
+
+
+def test_working_marker_gains_no_dead_marking():
+    """The ° must not bleed onto resolved markers -- otherwise the convention
+    says nothing."""
+    from ocrapp.build_site import _with_markers
+    out = _with_markers("dharma[^3] and", [{"n": 3, "target": "b-p1-019"}],
+                        bracket=True)
+    assert "fnm-dead" not in out
+    assert "°" not in out
 
 
 def test_superscript_path_is_untouched():
@@ -452,3 +480,112 @@ def test_same_number_cited_twice_consumes_refs_in_order():
     out = _with_markers("x[^1]y[^1]z", refs, bracket=True)
     assert out.count('<a href="#b-a">1</a>') == 1
     assert out.count('<a href="#b-b">1</a>') == 1
+
+
+# --- Reader-visible footnote gaps (issue-types.md §1, §2) --------------------
+# Spec: docs/superpowers/specs/2026-09-15-reader-visible-footnote-gaps-design.md
+
+
+def test_uncited_notes_are_marked_for_the_reader(tmp_path, repo_root):
+    """A printed note nothing points at reads as ordinary small print today.
+
+    The fixture's 7 uncited notes are the §2 half of the broken link; the
+    count is the same one test_footnotes.py locks in.
+    """
+    manifest, _ = _publishable(tmp_path, repo_root)
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+    html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
+
+    assert html.count("u-uncited") == 7, "the 7 known uncited notes"
+
+
+def test_cited_note_is_not_marked_uncited(tmp_path, repo_root):
+    """The note page 1's marker 1 resolves to has a backlink, so it is fine."""
+    manifest, _ = _publishable(tmp_path, repo_root)
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+    html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
+
+    import re
+    para = re.search(r'<p class="([^"]*)"[^>]*id="kalikapurana-p1-006"', html)
+    assert para, "the cited note should still render with its anchor id"
+    assert "u-uncited" not in para.group(1)
+
+
+def test_cross_page_manual_link_does_not_read_as_uncited(tmp_path, repo_root):
+    """Regression for the trap the whole book-wide pass exists to avoid.
+
+    apply_links() writes the forward ref but *no backlink* when the target sits
+    on another page -- normal, and the case manual linking exists for
+    (manual_links.py:21-23). So `footnote_markers == []` does not mean uncited
+    once a human has linked across pages. fn_counts() is still right for the
+    editor, where such a note wants a look; on the reader site the note IS
+    linked, and marking it would print a false claim to a reader.
+
+    p1-011 is genuinely one of the 7 uncited notes, and p6-002 is on another
+    page -- the same pairing test_build_applies_manual_links uses.
+    """
+    from ocrapp import annotations as ann
+
+    manifest, ocr = _publishable(tmp_path, repo_root)
+    body, note = "kalikapurana-p6-002", "kalikapurana-p1-011"
+    ann.update(ocr, body, {"footnote_links": [{"target": note, "n": 5}]})
+
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+    html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
+
+    import re
+    para = re.search(rf'<p class="([^"]*)"[^>]*id="{note}"', html)
+    assert para, f"{note} should still render with its anchor id"
+    assert "u-uncited" not in para.group(1), (
+        "a note linked from another page is cited, not uncited -- marking it "
+        "tells the reader something untrue"
+    )
+    # And the count drops by exactly that one.
+    assert html.count("u-uncited") == 6
+
+
+def test_editorial_note_documents_the_convention(tmp_path, repo_root):
+    """Without this line the ° reads as a typo rather than a convention."""
+    manifest, _ = _publishable(tmp_path, repo_root)
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+    html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
+
+    assert "could not be recovered from the scan" in html
+    assert "°" in html
+
+
+def test_a_clean_book_carries_no_editorial_note(tmp_path, repo_root):
+    """A book with no footnote gaps must look exactly as it does today."""
+    from ocrapp.build_site import render_book
+    from ocrapp.config import load_books
+
+    manifest, _ = _publishable(tmp_path, repo_root)
+    book = load_books(manifest, tmp_path)[0]
+    units = [{"id": "b-1", "page": 1, "type": "text", "reading_order": 0,
+              "text": "clean prose", "unit_type": None, "language": None,
+              "script": "iast-latin", "footnote_refs": None,
+              "footnote_n": None, "footnote_markers": None}]
+    html = render_book(book, units)
+    assert "could not be recovered" not in html
+    assert "°" not in html
+
+
+def test_uncited_marking_publishes_no_block_ids(tmp_path, repo_root):
+    """`footnote_markers` newly reaches reflow()'s units, so pin that it only
+    ever decides a CSS class -- the backlink ids themselves stay private.
+
+    A note's *own* id is already published as its anchor; a citing body block's
+    id has no reason to be.
+    """
+    manifest, _ = _publishable(tmp_path, repo_root)
+    out = tmp_path / "site"
+    build(tmp_path, manifest, out)
+    html = (out / "kalikapurana" / "index.html").read_text(encoding="utf-8")
+
+    assert "footnote_markers" not in html
+    # p1-002 cites note p1-006; it is a body block, so its id must not appear.
+    assert "kalikapurana-p1-002" not in html

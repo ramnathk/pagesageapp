@@ -14,6 +14,7 @@ from .annotations import prefill_of, load as load_annotations
 from .config import load_books
 from .footnotes import bracket_markers, marker_digits
 from .manual_links import apply_links
+from .summary import fn_counts
 
 # Only these unit fields ever reach the public site. This is an allowlist, not
 # a denylist: adding a field to the annotation record must not be able to leak
@@ -55,6 +56,9 @@ def reflow(registry, annotations) -> list[dict]:
                 "script": a.get("script") or b.get("script"),
                 "footnote_refs": b.get("footnote_refs"),
                 "footnote_n": b.get("footnote_n"),
+                # Carried so the renderer can mark a note nothing points at.
+                # Not sufficient on its own -- see _uncited_ids().
+                "footnote_markers": b.get("footnote_markers"),
             }
             if _join_into(units, unit):
                 continue
@@ -161,19 +165,46 @@ def _with_markers(escaped: str, refs, bracket: bool = False) -> str:
                        f"{glyph}</a></sup>")
         else:
             # Unlinked on purpose: OCR dropped the note. Guessing here is the
-            # failure mode spec section 6a rejected.
-            out.append(f'<sup class="fnm">{glyph}</sup>')
+            # failure mode spec section 6a rejected -- but *marked*, because
+            # "don't guess" and "don't tell the reader" are separate choices and
+            # only the first was ever decided. Bare, this was byte-identical to
+            # a working marker, so a reader learned it was dead by clicking it.
+            out.append(f'<sup class="fnm fnm-dead" title="Footnote {n} is '
+                       f'missing from the scanned page">{glyph}°</sup>')
         last = pos + width
     out.append(escaped[last:])
     return "".join(out)
 
 
-def _render_unit(unit, page_anchors: set) -> str:
+def _uncited_ids(units) -> set:
+    """Ids of notes that nothing in the whole book points at.
+
+    Resolved book-wide, not per block, and that is the whole point. A manual
+    link to a note on another page writes the forward ref but *no backlink*
+    (manual_links.py: "the note often sits on another page, which is exactly
+    the case manual linking exists for"), so an empty `footnote_markers` does
+    not mean uncited once a human has linked across pages.
+
+    summary.fn_counts() stays the single source of truth for the predicate --
+    it is locked to fnCounts() in app.js by test_summary.py. It is right as-is
+    for the editor, where such a note does want a human look; here the note is
+    genuinely cited, and marking it would tell a reader something untrue.
+    """
+    cited = {ref.get("target")
+             for u in units for ref in (u.get("footnote_refs") or [])
+             if ref.get("target")}
+    return {u["id"] for u in units
+            if fn_counts(u)[1] and u["id"] not in cited}
+
+
+def _render_unit(unit, page_anchors: set, uncited: set = frozenset()) -> str:
     text = unit["text"]
     classes = ["u"]
     if unit.get("unit_type"):
         classes.append("t-" + re.sub(r"[^a-z]", "", unit["unit_type"].lower()))
     classes.append("k-" + re.sub(r"[^a-z]", "", unit["type"].lower()))
+    if unit["id"] in uncited:
+        classes.append("u-uncited")
     cls = " ".join(classes)
 
     anchor = ""
@@ -214,7 +245,16 @@ def _render_unit(unit, page_anchors: set) -> str:
 
 def render_book(book, units) -> str:
     anchors: set = set()
-    body = "\n".join(filter(None, (_render_unit(u, anchors) for u in units)))
+    uncited = _uncited_ids(units)
+    body = "\n".join(filter(None,
+                            (_render_unit(u, anchors, uncited) for u in units)))
+    # Stated, not left to be guessed: unexplained, the ° reads as a typo. Only
+    # for a book that actually has gaps -- a clean book renders as before.
+    gaps = ""
+    if uncited or any(not r.get("target")
+                      for u in units for r in (u.get("footnote_refs") or [])):
+        gaps = ('<p class="gaps">Some footnote references could not be '
+                'recovered from the scan and are marked °.</p>')
     src = ""
     if book.source_note or book.source_url:
         note = html.escape(book.source_note or "")
@@ -232,7 +272,7 @@ def render_book(book, units) -> str:
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<header><a class="home" href="../">← all texts</a><h1>{title}</h1>{src}</header>
+<header><a class="home" href="../">← all texts</a><h1>{title}</h1>{src}{gaps}</header>
 <main>
 {body}
 </main>

@@ -94,8 +94,22 @@ figure.u img { max-width: 100%; height: auto; border: 1px solid var(--rule); }
   .t-reference, .k-references { color: #a49a89; }
 }
 
-/* Footnote markers. Unlinked ones (OCR dropped the note) keep the superscript
-   but get no anchor, so they read as printed without offering a dead link. */
+/* Footnote markers. Unlinked ones (OCR dropped the note) get no anchor, so they
+   never offer a dead link -- and are marked, rather than left looking live. */
 sup.fnm { vertical-align: super; font-size: .7em; line-height: 0; }
 sup.fnm a { text-decoration: none; }
 .k-references:target { background: #fdf3d7; }
+
+/* Both halves of a broken footnote link share one convention: a trailing °.
+   A marker whose note OCR never captured (§1), and a printed note whose marker
+   was eaten (§2). One glyph so a reader learns one thing.
+
+   Deliberately achromatic and full-contrast: the reader palette has no warning
+   hue, amber was rejected against `references` (its type colour is already
+   orange), and dashed rules were rejected as visually noisy -- see
+   test_css_cascade.py. The ° carries the signal, so it survives greyscale and
+   print, which colour alone would not. */
+sup.fnm-dead { color: var(--muted); cursor: help; }
+p.u-uncited::after { content: " °"; color: var(--muted); }
+.gaps { color: var(--muted); font-size: .8rem; margin: .45rem 0 0;
+  font-style: italic; }

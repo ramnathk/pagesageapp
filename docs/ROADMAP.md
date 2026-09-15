@@ -28,6 +28,9 @@ no roadmap. §10 of the overall design doc points here.)
 - OCR run settings: [`ocr-run-settings.md`](ocr-run-settings.md)
 - Where books live: [`book-storage.md`](book-storage.md) — one `books/` dir, one manifest, `test:` flag
 - Acceptance criteria: [`acceptance-criteria.md`](acceptance-criteria.md)
+- What can be wrong with a page: [`issue-types.md`](issue-types.md) — the
+  page/block-level problems a scanned text can have, and what we do about each
+  today (book-level capture problems stay in this file)
 
 ## Running the tests locally
 
