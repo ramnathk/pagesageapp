@@ -1,0 +1,9 @@
+## CHAPTER VI.
+
+Deals with the Devī Mātrikā or Sarasvatī whose body is composed of the Letters of the Alphabet. The letters taken together form a Mantra of which the Rishi is Brahmā, the Chhandah is Gāyatrī and Sarasvatī, the Devatā. It should be noted that whenever a Mantra is mentioned the name of its Muni or Rishi is first given, then the Chhandah and then the Devatā.
+
+In the Prapanchsāra ( Ch. VII. ) also, the Sādhanā of the Devī Sarasvatī is first introduced as she is the Queen of the Letters and Awakener of all knowledge ( Bodha-dīpikā ).
+
+Verse 4 gives the Dhyāna of Sarasvatī. Her body is composed of the said letters and on her forehead is a fragment of the Moon. Her breasts are large and high. She is carrying in each of her ( four ) hands ( 1 ) the gesture of Jnāna-mudrā, ( 2 ) a rosary of Rudrāksha, ( 3 ) a jar full of nectar and ( 4 ) the gesture of Pustaka-mudrā. She is white and has three eyes.
+
+Rāghava here quotes a long passage from the Tantrāntara giving Dhyānas of all the different letters. Verses 5-8 contain rules relating to Nyāsa of the letters and verse 9 speaks of Purashcharana. It is by Purashcharana that the Sādhaka becomes an adept in the Mantra. The Mantra has to be repeated in manner enjoined a specified number of times followed by Homa and other rites. Verse 10 gives the Yantra. This is followed by rules relating to her rituals with the names of her attendant Shaktis and their Dhyānas. These Shaktis are mostly the intellectual powers personified. After ritualistic worship, Nyāsa ( verses 28, 29 ) should be done in three ways, namely, Srishti ( creative ), Sthiti ( continuing ), and Samhāra ( withdrawing ). After Sthiti Nyāsa she should be meditated upon along with her consort. The Dhyāna is given in verse 30. After Samhāra Nyāsa she is to be again meditated upon as the Queen of the Letters. The Dhyāna is given in verse 33.

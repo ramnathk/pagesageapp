@@ -1,0 +1,172 @@
+{
+  "index": 10,
+  "dimensions": {
+    "dpi": 117,
+    "height": 1017,
+    "width": 687
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9603941771855031,
+    "minimumPageConfidenceScore": 0.2652263455761264,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 252,
+      "topLeftY": 101,
+      "bottomRightX": 424,
+      "bottomRightY": 122,
+      "content": "## ŚĀRADĀTILAKAM",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9907009211417641,
+        "minimumContentConfidenceScore": 0.9838747881114953,
+        "blockTypeConfidenceScore": 0.997795920529829
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 285,
+      "topLeftY": 136,
+      "bottomRightX": 390,
+      "bottomRightY": 156,
+      "content": "### Introduction",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997743162281795,
+        "minimumContentConfidenceScore": 0.9995560233777132,
+        "blockTypeConfidenceScore": 0.9850098662050911
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 173,
+      "bottomRightX": 615,
+      "bottomRightY": 307,
+      "content": "To understand the Āgamic works one shall be aware of Sāṅkhya Philosophy in wide. Especially to know a little bit of Śāradātilakam atleast the fundamental knowledge of the Sāṅkhya Philosophy is very essential. Since in Sāṅkhya Philosophy these are twenty five Tatwas, to symbolise the same Śāradātilakam has been classified into twenty five Paṭalas.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967488070819323,
+        "minimumContentConfidenceScore": 0.9080481700500712,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 322,
+      "bottomRightX": 615,
+      "bottomRightY": 400,
+      "content": "The twenty five Tatwas of Sāṅkhya Philosophy is classified like this. मूल प्रकृति रवि कृतिः महदायाः प्रकृति विकृतयः सप्तषोडशकश्च विकारः न प्रकृतिर्नविकृतिः पुरुषः ॥ (सां का०)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9547405572715248,
+        "minimumContentConfidenceScore": 0.622694816260372,
+        "blockTypeConfidenceScore": 0.9998455286252442
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 410,
+      "bottomRightX": 509,
+      "bottomRightY": 549,
+      "content": "|  पुरुष | and | Prakṛti  |\n| --- | --- | --- |\n|   |  | Mahāt  |\n|   |  | Ahaṅkāra  |\n|   |  | —Set of 16—  |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.986942547034256,
+        "minimumContentConfidenceScore": 0.9610420859437694,
+        "blockTypeConfidenceScore": 0.7979955225634637
+      },
+      "type": "table",
+      "tableId": "tbl-1.md"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 559,
+      "bottomRightX": 615,
+      "bottomRightY": 605,
+      "content": "Five Tanmātras, five Jñānendriyas and five Karmendriya and Manas.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967934357092605,
+        "minimumContentConfidenceScore": 0.9845850656075101,
+        "blockTypeConfidenceScore": 0.9939054832434534
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 606,
+      "bottomRightX": 307,
+      "bottomRightY": 627,
+      "content": "Out of five Tanmātras—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993092893881298,
+        "minimumContentConfidenceScore": 0.99732024231785,
+        "blockTypeConfidenceScore": 0.9997405487130877
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 640,
+      "bottomRightX": 315,
+      "bottomRightY": 665,
+      "content": "Five Bhatas, (पृथिवी etc.)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9489900502817661,
+        "minimumContentConfidenceScore": 0.8171870343761513,
+        "blockTypeConfidenceScore": 0.9998040583355825
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 666,
+      "bottomRightX": 615,
+      "bottomRightY": 716,
+      "content": "Prakṛti—is Śabda Brahman and Kuṇḍalinī Śakti, Śakarārdha-Śārīriṇī etc, Māyā and Avidyā etc.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9788311325192413,
+        "minimumContentConfidenceScore": 0.9067070463431157,
+        "blockTypeConfidenceScore": 0.9999710329823779
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 721,
+      "bottomRightX": 258,
+      "bottomRightY": 743,
+      "content": "Mahāt is—Intelligence",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8632179948386661,
+        "minimumContentConfidenceScore": 0.7266292097178613,
+        "blockTypeConfidenceScore": 0.999583179702916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 748,
+      "bottomRightX": 306,
+      "bottomRightY": 772,
+      "content": "Ahaṅkāra—'I'ness—egoism.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9227221176814374,
+        "minimumContentConfidenceScore": 0.9227221176814374,
+        "blockTypeConfidenceScore": 0.9999471930724098
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 771,
+      "bottomRightX": 476,
+      "bottomRightY": 890,
+      "content": "- (1) Śabda Tanmātra —sound or spatiality\n- (2) Sparṣa ,, —touch or vitality\n- (3) Rūpa ,, —form or luminosity\n- (4) Rasa ,, —taste or fluidity\n- (5) Candha ,, —smell or solidity",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9697191138846843,
+        "minimumContentConfidenceScore": 0.4334813500073436,
+        "blockTypeConfidenceScore": 0.6510288800834029
+      },
+      "type": "list"
+    }
+  ]
+}

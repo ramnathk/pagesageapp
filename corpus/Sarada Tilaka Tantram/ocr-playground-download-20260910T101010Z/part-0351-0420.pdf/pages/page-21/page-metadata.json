@@ -1,0 +1,353 @@
+{
+  "index": 20,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1020,
+    "width": 715
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9304203582579849,
+    "minimumPageConfidenceScore": 0.11421221268482556
+  },
+  "blocks": [
+    {
+      "topLeftX": 269,
+      "topLeftY": 86,
+      "bottomRightX": 370,
+      "bottomRightY": 112,
+      "content": "चतुर्थः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9580076044878512,
+        "minimumContentConfidenceScore": 0.9451019812543267,
+        "blockTypeConfidenceScore": 0.9714581648655242
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 535,
+      "topLeftY": 91,
+      "bottomRightX": 571,
+      "bottomRightY": 111,
+      "content": "२७३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7614003299974398,
+        "minimumContentConfidenceScore": 0.7614003299974398,
+        "blockTypeConfidenceScore": 0.9999948832121296
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 126,
+      "bottomRightX": 467,
+      "bottomRightY": 157,
+      "content": "हिमादिरचितं कुम्भमस्त्राद्विः चालितान्तरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8287362602393588,
+        "minimumContentConfidenceScore": 0.6921056855569077,
+        "blockTypeConfidenceScore": 0.9906593316253506
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 160,
+      "bottomRightX": 460,
+      "bottomRightY": 194,
+      "content": "चन्दनागुरुकर्पूरधूपितं शोभनाकृतिम् ॥ ७०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9479917536187897,
+        "minimumContentConfidenceScore": 0.8784369718123758,
+        "blockTypeConfidenceScore": 0.9998096589988692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 197,
+      "bottomRightX": 452,
+      "bottomRightY": 230,
+      "content": "आविष्टिताङ्गं नीरम्भुं तन्तुना चिगुणात्मना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8374451004620811,
+        "minimumContentConfidenceScore": 0.49861276977535246,
+        "blockTypeConfidenceScore": 0.9999413524701386
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 233,
+      "bottomRightX": 486,
+      "bottomRightY": 265,
+      "content": "अर्चितं गन्धपुष्पाद्यैः कूर्चोच्चतसमन्वितम् ॥ ७१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8998354312930692,
+        "minimumContentConfidenceScore": 0.6602138508297121,
+        "blockTypeConfidenceScore": 0.9998097781709263
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 270,
+      "bottomRightX": 572,
+      "bottomRightY": 322,
+      "content": "पोतमन्त्राच तत्तन्मन्त्रे वच्छन्ते । सवराभया इति ध्यानम् । आसां वर्णा अप्युक्ता\nआचार्यैः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8523659055879187,
+        "minimumContentConfidenceScore": 0.62250632877275,
+        "blockTypeConfidenceScore": 0.9945906158518318
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 326,
+      "bottomRightX": 464,
+      "bottomRightY": 352,
+      "content": "श्वेता क्षण्या रक्षा पीता श्यामाऽनलोपमा शक्ता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7393679309403197,
+        "minimumContentConfidenceScore": 0.33958576831670695,
+        "blockTypeConfidenceScore": 0.9908018484406511
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 356,
+      "bottomRightX": 507,
+      "bottomRightY": 381,
+      "content": "अच्छनजपासमाने तेजोरूपाच शक्तयः प्रोत्साः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8728836953672314,
+        "minimumContentConfidenceScore": 0.6359763841893008,
+        "blockTypeConfidenceScore": 0.9997950020498901
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 385,
+      "bottomRightX": 459,
+      "bottomRightY": 411,
+      "content": "मण्डूकादि एतदन्तं नित्यपूजायामपि समानम् ॥ ६७॥६८॥६८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9478746033941697,
+        "minimumContentConfidenceScore": 0.8501606292269294,
+        "blockTypeConfidenceScore": 0.9996606071757228
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 414,
+      "bottomRightX": 570,
+      "bottomRightY": 468,
+      "content": "एवं पूजिते पीठे कुम्भस्वापनमाह हिमादिति । आदिशब्देन राजततास्त्र-\nसन्ध्याः शक्त्यनुसारेण श्रेयाः । कुम्भं कलशम् । तदुक्तं महाकपिलपञ्चरात्रे—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8859755362101664,
+        "minimumContentConfidenceScore": 0.5513882609625914,
+        "blockTypeConfidenceScore": 0.9999613776818321
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 470,
+      "bottomRightX": 432,
+      "bottomRightY": 494,
+      "content": "सौवर्णं कलशं रम्यं रौप्यं ताम्रमथापि वा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.927860452757076,
+        "minimumContentConfidenceScore": 0.697486565177165,
+        "blockTypeConfidenceScore": 0.9995837752683634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 497,
+      "bottomRightX": 490,
+      "bottomRightY": 524,
+      "content": "निर्दोषं सन्ध्यं वापि चन्दनेन विलेपितम् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9745310605748427,
+        "minimumContentConfidenceScore": 0.9249604386411251,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 527,
+      "bottomRightX": 447,
+      "bottomRightY": 553,
+      "content": "अन्यत्रापि—सौवर्णं राजतं वापि मार्तिकं वा यथोदितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9346641063952814,
+        "minimumContentConfidenceScore": 0.685469453072158,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 556,
+      "bottomRightX": 482,
+      "bottomRightY": 581,
+      "content": "चालयेदस्तमन्त्रेण कुम्भं सम्यक् सुरेश्वरि ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.941310034584113,
+        "minimumContentConfidenceScore": 0.7790490749251873,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 584,
+      "bottomRightX": 338,
+      "bottomRightY": 611,
+      "content": "अन्यत्र कलशशब्दव्युत्पत्तिः प्रमाणञ्चोक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.93204793588554,
+        "minimumContentConfidenceScore": 0.835925634542478,
+        "blockTypeConfidenceScore": 0.998691247309237
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 613,
+      "bottomRightX": 449,
+      "bottomRightY": 638,
+      "content": "कलां कलां गृहीत्वा वै देवानां विश्वकश्चैष्णा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9114584476043365,
+        "minimumContentConfidenceScore": 0.6684100793082662,
+        "blockTypeConfidenceScore": 0.999921447248621
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 641,
+      "bottomRightX": 432,
+      "bottomRightY": 666,
+      "content": "निर्मितोऽयं सुरैर्वस्मात् कलशस्तेन उच्यते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8626223863197724,
+        "minimumContentConfidenceScore": 0.6407607803633774,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 669,
+      "bottomRightX": 442,
+      "bottomRightY": 694,
+      "content": "पञ्चाशब्दङ्गुलव्यास उत्सेधः षोडशाङ्गुलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7696018001616735,
+        "minimumContentConfidenceScore": 0.4544599442704932,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 698,
+      "bottomRightX": 490,
+      "bottomRightY": 723,
+      "content": "कलशानां प्रमाणन्तु मुखमष्टाङ्गुलं भवेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9863485113508713,
+        "minimumContentConfidenceScore": 0.9329197399768742,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 725,
+      "bottomRightX": 570,
+      "bottomRightY": 835,
+      "content": "पञ्चपादाचार्यैस्तु कलाः शेरते इति व्युत्पत्तिः कता । अस्त्राद्विः अस्त्रमन्त्र-\nजसोदकैः । त्रिगुणात्मना त्रिगुणेन सत्त्वादिगुणरूपेण च तन्तुना आविष्टिताङ्गम् ।\nतेन कण्ठे सूत्रवेष्टनं कुर्वन्ति । नीरम्भुमिति कुम्भविशेषणम् । तदुक्तं वायवीय-\nसंहितायाम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.942990816653275,
+        "minimumContentConfidenceScore": 0.6303938334431958,
+        "blockTypeConfidenceScore": 0.9999318169392539
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 838,
+      "bottomRightX": 421,
+      "bottomRightY": 865,
+      "content": "सौवर्णं राजतं वापि ताम्रं सन्ध्यमेव वा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9872638610645094,
+        "minimumContentConfidenceScore": 0.9356384161647671,
+        "blockTypeConfidenceScore": 0.9999877215940446
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 868,
+      "bottomRightX": 421,
+      "bottomRightY": 894,
+      "content": "गन्धपुष्पाचताकीर्णं कुशदृढौडुरार्चितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8637332843414177,
+        "minimumContentConfidenceScore": 0.631396401465581,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 897,
+      "bottomRightX": 464,
+      "bottomRightY": 922,
+      "content": "सितस्राहतं कण्ठे नववस्त्रयुगाहतम् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9075741129927329,
+        "minimumContentConfidenceScore": 0.47381488942288935,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 924,
+      "bottomRightX": 570,
+      "bottomRightY": 979,
+      "content": "केचित् नीरम्भं यथा स्वात्तथा तन्तुना आविष्टिताङ्गमिति योजयन्ति । तन्मते\nसर्वोऽपि घटः तन्तुवेष्टितो भवति । तदात्राङ्गशब्दवैयर्थे स्यात् । अन्यत्र विशेषः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.918317604075485,
+        "minimumContentConfidenceScore": 0.5252367457924472,
+        "blockTypeConfidenceScore": 0.9999507689867486
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 986,
+      "bottomRightX": 115,
+      "bottomRightY": 1005,
+      "content": "३५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.4295319990919684,
+        "minimumContentConfidenceScore": 0.4295319990919684,
+        "blockTypeConfidenceScore": 0.9999595631316933
+      },
+      "type": "footer"
+    }
+  ]
+}

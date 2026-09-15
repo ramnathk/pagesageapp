@@ -1,0 +1,42 @@
+{
+  "index": 8,
+  "dimensions": {
+    "dpi": 114,
+    "height": 1017,
+    "width": 678
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.993170043558923,
+    "minimumPageConfidenceScore": 0.1578904179334519,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 265,
+      "topLeftY": 84,
+      "bottomRightX": 397,
+      "bottomRightY": 117,
+      "content": "# Contents",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999808026071924,
+        "minimumContentConfidenceScore": 0.9996199860349345,
+        "blockTypeConfidenceScore": 0.9522218601790585
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 126,
+      "bottomRightX": 600,
+      "bottomRightY": 733,
+      "content": "|  Sl. No. |  |  |  | Page  |\n| --- | --- | --- | --- | --- |\n|   | Introduction | ... | ... | VII  |\n|  1. | Ist Paṭala | ... | ... | 1  |\n|  2. | IInd Paṭala | ... | ... | 11  |\n|  3. | IIIrd Paṭala | ... | ... | 26  |\n|  4. | IVth Paṭala | ... | ... | 45  |\n|  5. | Vth Paṭala | ... | ... | 57  |\n|  6. | VIth Paṭala | ... | ... | 71  |\n|  7. | VIIth Paṭala | ... | ... | 81  |\n|  8. | VIIIth Paṭala | ... | ... | 91  |\n|  9. | IXth Paṭala | ... | ... | 103  |\n|  10. | Xth Paṭala | ... | ... | 112  |\n|  11. | XIth Paṭala | ... | ... | 122  |\n|  12. | XIIth Paṭala | ... | ... | 130  |\n|  13. | XIIIth Paṭala | ... | ... | 143  |\n|  14. | XIVth Paṭala | ... | ... | 155  |\n|  15. | XVth Paṭala | ... | ... | 166  |\n|  16. | XVIth Paṭala | ... | ... | 178  |\n|  17. | XVIIth Paṭala | ... | ... | 190  |\n|  18. | XVIIIth Paṭala | ... | ... | 202  |\n|  19. | XIXth Paṭala | ... | ... | 212  |\n|  20. | XXth Paṭala | ... | ... | 222  |\n|  21. | XXIth Paṭala | ... | ... | 234  |\n|  22. | XXIIth Paṭala | ... | ... | 245  |\n|  23. | XXIIIth Paṭala | ... | ... | 257  |\n|  24. | XXIVth Paṭala | ... | ... | 267  |\n|  25. | XXVth Paṭala | ... | ... | 277  |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950259675654441,
+        "minimumContentConfidenceScore": 0.9519414231871502,
+        "blockTypeConfidenceScore": 0.9995013578763287
+      },
+      "type": "table",
+      "tableId": "tbl-0.md"
+    }
+  ]
+}

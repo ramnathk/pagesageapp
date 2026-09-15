@@ -1,0 +1,379 @@
+{
+  "index": 1,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 745
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9208021950200262,
+    "minimumPageConfidenceScore": 0.14527746522698592
+  },
+  "blocks": [
+    {
+      "topLeftX": 183,
+      "topLeftY": 89,
+      "bottomRightX": 216,
+      "bottomRightY": 111,
+      "content": "६००",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9145866696744691,
+        "minimumContentConfidenceScore": 0.9145866696744691,
+        "blockTypeConfidenceScore": 0.9978298010155182
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 377,
+      "topLeftY": 82,
+      "bottomRightX": 485,
+      "bottomRightY": 107,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6483822563447197,
+        "minimumContentConfidenceScore": 0.4989493507010444,
+        "blockTypeConfidenceScore": 0.9400999304906102
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 118,
+      "bottomRightX": 566,
+      "bottomRightY": 153,
+      "content": "अङ्गपूजां पुरा कृत्वा मूर्तीरष्टौ दलेष्विमाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.782127056933677,
+        "minimumContentConfidenceScore": 0.5140295453081294,
+        "blockTypeConfidenceScore": 0.9765465371787916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 154,
+      "bottomRightX": 588,
+      "bottomRightY": 182,
+      "content": "जातवेदाः सप्तजिह्वो हव्यवाहनसंज्ञकः ॥ १०५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9092864904094782,
+        "minimumContentConfidenceScore": 0.7427904484197994,
+        "blockTypeConfidenceScore": 0.9998667417706172
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 236,
+      "topLeftY": 185,
+      "bottomRightX": 542,
+      "bottomRightY": 219,
+      "content": "अश्वोदरजसंज्ञोऽन्यः पुनर्वैश्वानराह्वयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.914417475889192,
+        "minimumContentConfidenceScore": 0.8315948838338358,
+        "blockTypeConfidenceScore": 0.9999703177676235
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 236,
+      "topLeftY": 220,
+      "bottomRightX": 618,
+      "bottomRightY": 252,
+      "content": "कौमारतेजाः खादिश्वमुखो देवमुखः परः ॥ १०६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9431241845619948,
+        "minimumContentConfidenceScore": 0.6986132712713103,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 255,
+      "bottomRightX": 593,
+      "bottomRightY": 287,
+      "content": "अर्च्याः स्वस्तिकशक्तिम्यां विराजितकराम्बुजाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.902040311507079,
+        "minimumContentConfidenceScore": 0.7883635914741782,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 288,
+      "bottomRightX": 594,
+      "bottomRightY": 318,
+      "content": "लोकैशानचैयेद्वाच्चे वज्राद्यायुधसंयुतान् ॥ १०७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8353377638525852,
+        "minimumContentConfidenceScore": 0.593490289847491,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 324,
+      "bottomRightX": 559,
+      "bottomRightY": 356,
+      "content": "इति संपूजयेद्भिर्ल्यं जपेत् सार्यं सहस्रकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8781982261965616,
+        "minimumContentConfidenceScore": 0.6216034268533308,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 357,
+      "bottomRightX": 594,
+      "bottomRightY": 386,
+      "content": "जायते वत्सराद्वर्गधनधान्यसमृद्धिमान् ॥ १०८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9371430725485926,
+        "minimumContentConfidenceScore": 0.7549354802119064,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 391,
+      "bottomRightX": 537,
+      "bottomRightY": 421,
+      "content": "साज्यमन्नं प्रजुड्याहत्सराल्भते श्रियम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8143510218084367,
+        "minimumContentConfidenceScore": 0.6349617385913038,
+        "blockTypeConfidenceScore": 0.9999802116501774
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 422,
+      "bottomRightX": 565,
+      "bottomRightY": 454,
+      "content": "कुसुमैर्ब्रह्महृद्ब्रह्म दधिच्चौद्रष्टतमुतैः ॥ १०९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8066252858315052,
+        "minimumContentConfidenceScore": 0.6132996258990634,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 456,
+      "bottomRightX": 577,
+      "bottomRightY": 484,
+      "content": "करवीरप्रसूनैर्वा मण्डलात् स्यात्समृद्धिमान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9065231116851411,
+        "minimumContentConfidenceScore": 0.799048163636236,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 486,
+      "bottomRightX": 596,
+      "bottomRightY": 514,
+      "content": "धर्मासं कपिलाञ्चेन जुड्याहत्सरान्तरे ॥ ११०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8530869718846128,
+        "minimumContentConfidenceScore": 0.40894729916253303,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 515,
+      "bottomRightX": 588,
+      "bottomRightY": 544,
+      "content": "तस्य सच्चायते लब्धीः कौर्तिस्वेलोक्यवन्दिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7606890534873373,
+        "minimumContentConfidenceScore": 0.5885114567499832,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 546,
+      "bottomRightX": 626,
+      "bottomRightY": 578,
+      "content": "शालिभिर्जुड्याह्निर्ल्यं विधिनाऽष्टोत्तरं शतम् ॥ १११",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9622244530250909,
+        "minimumContentConfidenceScore": 0.8536640300564973,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 578,
+      "bottomRightX": 532,
+      "bottomRightY": 607,
+      "content": "ब्रीहिगोमहिषाद्वाद्यैर्भवनं तस्य पूर्य्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8990783549617066,
+        "minimumContentConfidenceScore": 0.74074877167208,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 609,
+      "bottomRightX": 610,
+      "bottomRightY": 638,
+      "content": "तिलहोमेन महतौ लब्धीमाप्नोति मानवः ॥ ११२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9357295549408086,
+        "minimumContentConfidenceScore": 0.8132974990652679,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 640,
+      "bottomRightX": 531,
+      "bottomRightY": 671,
+      "content": "पलाशविल्वखदिरशमीदुग्धमहौरुहाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9198649186655139,
+        "minimumContentConfidenceScore": 0.8398306782193092,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 672,
+      "bottomRightX": 591,
+      "bottomRightY": 701,
+      "content": "विकङ्गतारम्बधयोः समिद्धिः करवीरजैः ॥ ११३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8716794792366193,
+        "minimumContentConfidenceScore": 0.6035700812888475,
+        "blockTypeConfidenceScore": 0.999963523288439
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 701,
+      "bottomRightX": 676,
+      "bottomRightY": 728,
+      "content": "विधिनेति षोडशोपचारैः । प्रोक्तलक्षणमुक्तध्यानम् । मूर्तीनां कथनमन्यमूर्ति-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9341925638978062,
+        "minimumContentConfidenceScore": 0.7731577650629365,
+        "blockTypeConfidenceScore": 0.9988282359826388
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 730,
+      "bottomRightX": 553,
+      "bottomRightY": 756,
+      "content": "निष्ठस्वर्थम् । प्रयोगसार नारायणीययोरन्या मूर्त्य चज्ञाः —",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7214332161901563,
+        "minimumContentConfidenceScore": 0.3891294652915534,
+        "blockTypeConfidenceScore": 0.9999784235841962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 280,
+      "topLeftY": 758,
+      "bottomRightX": 544,
+      "bottomRightY": 784,
+      "content": "अग्निर्वैश्वानरः पश्चात्परः प्रोक्तो हुताशनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.949795825755885,
+        "minimumContentConfidenceScore": 0.9013143104506244,
+        "blockTypeConfidenceScore": 0.9994328855961183
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 280,
+      "topLeftY": 786,
+      "bottomRightX": 520,
+      "bottomRightY": 811,
+      "content": "हृतवर्क्या जातवेदास्ततथापि हृतावहः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7920541671976995,
+        "minimumContentConfidenceScore": 0.39227961416520346,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 280,
+      "topLeftY": 814,
+      "bottomRightX": 576,
+      "bottomRightY": 840,
+      "content": "भूयो देवमुखः सप्तजिह्वचेत्यग्निमूर्तयः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9696545725039223,
+        "minimumContentConfidenceScore": 0.8463755922606339,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 179,
+      "topLeftY": 844,
+      "bottomRightX": 591,
+      "bottomRightY": 867,
+      "content": "एता व्याहृतित्रयरहिते मन्त्रे ज्ञेयाः ॥ १०४ ॥ १०५ ॥ १०६ ॥ १०७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9600381038954651,
+        "minimumContentConfidenceScore": 0.6672635926770853,
+        "blockTypeConfidenceScore": 0.9990919736326599
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 205,
+      "topLeftY": 870,
+      "bottomRightX": 673,
+      "bottomRightY": 897,
+      "content": "जपेत् सार्यं सहस्रकमिति नित्यजपसंख्योक्ता । इयं सर्वत्रापि ज्ञेया ॥ १०८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.961393249971725,
+        "minimumContentConfidenceScore": 0.7738032640194287,
+        "blockTypeConfidenceScore": 0.999909289963248
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 900,
+      "bottomRightX": 674,
+      "bottomRightY": 980,
+      "content": "जुड्यादिति ध्वजासम् । विधिनाऽष्टोत्तरं शतमिति । विधिनेति प्रति\nप्रतिपदं चैत्यक्तम् । नित्यं जुड्यात् प्रति प्रतिपदं चैति विकल्पः । एकेन\nनित्यमष्टोत्तरं शतमिति । दुग्धमहौरुह एकस्य यस्य कस्य चिदग्रहणात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9081181242698602,
+        "minimumContentConfidenceScore": 0.3735067046678956,
+        "blockTypeConfidenceScore": 0.999818953880008
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "index": 10,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1017,
+    "width": 732
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9153844598796695,
+    "minimumPageConfidenceScore": 0.10460528458131253
+  },
+  "blocks": [
+    {
+      "topLeftX": 234,
+      "topLeftY": 77,
+      "bottomRightX": 343,
+      "bottomRightY": 101,
+      "content": "हाविंशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7601459898701414,
+        "minimumContentConfidenceScore": 0.5123595289544205,
+        "blockTypeConfidenceScore": 0.9576663127977891
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 505,
+      "topLeftY": 82,
+      "bottomRightX": 540,
+      "bottomRightY": 103,
+      "content": "८१८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6695970425120215,
+        "minimumContentConfidenceScore": 0.6695970425120215,
+        "blockTypeConfidenceScore": 0.9999867955547704
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 117,
+      "bottomRightX": 474,
+      "bottomRightY": 148,
+      "content": "यस्य नामा स वक्षः स्यादनेन विधिनाऽचिरात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7985403301666197,
+        "minimumContentConfidenceScore": 0.49086199058107843,
+        "blockTypeConfidenceScore": 0.9964009585074126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 148,
+      "bottomRightX": 457,
+      "bottomRightY": 178,
+      "content": "शुद्धं लवयमादाय जुहुयान्मधुरान्वितम् ॥ ११८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9142796694297642,
+        "minimumContentConfidenceScore": 0.8337975410934251,
+        "blockTypeConfidenceScore": 0.9998376633096937
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 183,
+      "bottomRightX": 429,
+      "bottomRightY": 213,
+      "content": "ऋनपञ्चाशदाहुत्या वशं नयति वाञ्छितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9264799133044919,
+        "minimumContentConfidenceScore": 0.7810106661024623,
+        "blockTypeConfidenceScore": 0.9999444515564443
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 213,
+      "bottomRightX": 495,
+      "bottomRightY": 244,
+      "content": "नित्यं शुद्धेन लोथेन हुत्वा शत्रून् वशं नयेत् ॥ १२०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8955372645817123,
+        "minimumContentConfidenceScore": 0.6924393065101093,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 244,
+      "bottomRightX": 382,
+      "bottomRightY": 275,
+      "content": "मधुरचयसंयुक्तैर्लवधेः साधु चूर्णितैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9223755868771344,
+        "minimumContentConfidenceScore": 0.7925765131910955,
+        "blockTypeConfidenceScore": 0.9999759203026506
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 275,
+      "bottomRightX": 429,
+      "bottomRightY": 305,
+      "content": "जुहुयादृश्येद्वारोर्नरान् नरपतीनपि ॥ १२१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9411620329401067,
+        "minimumContentConfidenceScore": 0.8327289548828408,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 305,
+      "bottomRightX": 396,
+      "bottomRightY": 336,
+      "content": "मन्त्रं क्रथादृतीयादि प्रजपेद्यावदष्टमी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8076471141666994,
+        "minimumContentConfidenceScore": 0.437048665423234,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 336,
+      "bottomRightX": 512,
+      "bottomRightY": 369,
+      "content": "पुत्तलौः पञ्च कुर्वीत साङ्गोपाङ्गाः समाः शुभाः ॥ १२२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705684910353782,
+        "minimumContentConfidenceScore": 0.8854343640252611,
+        "blockTypeConfidenceScore": 0.9999805692637573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 369,
+      "bottomRightX": 431,
+      "bottomRightY": 399,
+      "content": "एका साध्यहुमेथ स्यादन्या पिष्टमयी मता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9599201069826243,
+        "minimumContentConfidenceScore": 0.8022959226474046,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 399,
+      "bottomRightX": 524,
+      "bottomRightY": 433,
+      "content": "चक्रिहस्तमुदाऽन्या स्यादन्या सिक्क्यमयी स्मृता ॥ १२३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9156145991595844,
+        "minimumContentConfidenceScore": 0.7381292597052276,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 433,
+      "bottomRightX": 409,
+      "bottomRightY": 463,
+      "content": "लवयं पोतसम्भूतं चूर्णितं परिशोधितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.933984928309273,
+        "minimumContentConfidenceScore": 0.7489804752772093,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 463,
+      "bottomRightX": 497,
+      "bottomRightY": 493,
+      "content": "कुडवं प्रोचयेत् चौरदध्याज्यमधुभिः क्रमात् ॥ १२४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.968492311619582,
+        "minimumContentConfidenceScore": 0.9106968001365583,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 493,
+      "bottomRightX": 451,
+      "bottomRightY": 522,
+      "content": "गुह्याज्यमधुभिः सम्यङ्मिश्रितेनाऽमुना ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9367696947820607,
+        "minimumContentConfidenceScore": 0.8248734210050196,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 94,
+      "topLeftY": 522,
+      "bottomRightX": 492,
+      "bottomRightY": 554,
+      "content": "कुर्वीत पुत्तलौ सौम्यां सर्वावयवशोभिताम् ॥ १२५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9597912099464324,
+        "minimumContentConfidenceScore": 0.8281376124949179,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 559,
+      "bottomRightX": 541,
+      "bottomRightY": 586,
+      "content": "विश्वहमिति । प्रचालितं पूर्ववत् । लवयेति सैन्धवम् । एवमथेपि ॥ ११८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9172132434298592,
+        "minimumContentConfidenceScore": 0.6106703257907418,
+        "blockTypeConfidenceScore": 0.9967638416299492
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 591,
+      "bottomRightX": 172,
+      "bottomRightY": 612,
+      "content": "॥ ११८॥१२०॥१२१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9685563461941055,
+        "minimumContentConfidenceScore": 0.9131084830164359,
+        "blockTypeConfidenceScore": 0.9312238668359029
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 615,
+      "bottomRightX": 541,
+      "bottomRightY": 641,
+      "content": "प्रयोगान्तरमाह मन्त्रमित्यादिना । यावदष्टमिति क्रथाः । कुर्वीत-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8460736944260155,
+        "minimumContentConfidenceScore": 0.3401148933444669,
+        "blockTypeConfidenceScore": 0.9990640110992808
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 645,
+      "bottomRightX": 344,
+      "bottomRightY": 670,
+      "content": "व्यष्टमाम् । साङ्गोपाङ्गा इति । अङ्गानि तु—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8688149137030331,
+        "minimumContentConfidenceScore": 0.3693722111403786,
+        "blockTypeConfidenceScore": 0.9999221623902257
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 672,
+      "bottomRightX": 416,
+      "bottomRightY": 698,
+      "content": "कहस्तद्व्यापार्कटी पल्लक्ष्मी कन्धराभुजौ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5703021230746155,
+        "minimumContentConfidenceScore": 0.21247784065706513,
+        "blockTypeConfidenceScore": 0.9952286350355226
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 700,
+      "bottomRightX": 373,
+      "bottomRightY": 725,
+      "content": "पृष्ठं तमीदरं तृक् जज्ञे द्रव्यज्ञसंग्रहः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6481281965021527,
+        "minimumContentConfidenceScore": 0.395627292685882,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 727,
+      "bottomRightX": 429,
+      "bottomRightY": 754,
+      "content": "उपाङ्गानि भूपुटी च तारागच्छी च नासिका ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9772918837215648,
+        "minimumContentConfidenceScore": 0.9268748718824296,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 755,
+      "bottomRightX": 432,
+      "bottomRightY": 781,
+      "content": "भोछी तु दथना जिह्वा चिबुकास्यं सनामि च ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8323623529330058,
+        "minimumContentConfidenceScore": 0.6359254638996256,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 783,
+      "bottomRightX": 399,
+      "bottomRightY": 809,
+      "content": "जघनं योनिगुच्छ्रे च जामुनी मणिबन्धकौ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8486692626838485,
+        "minimumContentConfidenceScore": 0.6152153345674131,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 812,
+      "bottomRightX": 496,
+      "bottomRightY": 840,
+      "content": "पार्व्योगुल्फी तवाऽङ्गुल्यः करयोः पादयोस्तले ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8606927671695133,
+        "minimumContentConfidenceScore": 0.4543607287354119,
+        "blockTypeConfidenceScore": 0.9999678145263777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 842,
+      "bottomRightX": 536,
+      "bottomRightY": 868,
+      "content": "साध्यहुमेथेति । साध्यनचतहुमेथ । साध्यनचतहुवानचिन्तेव वञ्चति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7540369422292853,
+        "minimumContentConfidenceScore": 0.47791732812185395,
+        "blockTypeConfidenceScore": 0.9998841419983222
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 870,
+      "bottomRightX": 536,
+      "bottomRightY": 898,
+      "content": "पिष्टमयीति । तच्छुलपिष्टमयी । चक्षी कुलालः । सिक्क्यं मधुविक्क्यम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.872946107359985,
+        "minimumContentConfidenceScore": 0.5245460485397405,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 898,
+      "bottomRightX": 536,
+      "bottomRightY": 926,
+      "content": "पोतसम्भूतमिति सासुद्रम् । अमुना लवयेन । सौम्यां सुन्दरोम् । पञ्चाऽपि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9203459848301817,
+        "minimumContentConfidenceScore": 0.555050953793295,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 39,
+      "topLeftY": 928,
+      "bottomRightX": 310,
+      "bottomRightY": 953,
+      "content": "हादशाङ्गुलाः ॥ १२२॥१२३॥१२४॥१२५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776366375807144,
+        "minimumContentConfidenceScore": 0.9256786422355204,
+        "blockTypeConfidenceScore": 0.9984310486585303
+      },
+      "type": "text"
+    }
+  ]
+}

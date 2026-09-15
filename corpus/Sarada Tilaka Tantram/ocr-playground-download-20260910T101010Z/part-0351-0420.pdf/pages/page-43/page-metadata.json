@@ -1,0 +1,418 @@
+{
+  "index": 42,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1020,
+    "width": 706
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.924254642669381,
+    "minimumPageConfidenceScore": 0.10664992625385036
+  },
+  "blocks": [
+    {
+      "topLeftX": 261,
+      "topLeftY": 57,
+      "bottomRightX": 360,
+      "bottomRightY": 85,
+      "content": "चतुर्थः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9428183722767046,
+        "minimumContentConfidenceScore": 0.9293355174540651,
+        "blockTypeConfidenceScore": 0.9523873827102405
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 535,
+      "topLeftY": 64,
+      "bottomRightX": 572,
+      "bottomRightY": 85,
+      "content": "२८५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9829979369715395,
+        "minimumContentConfidenceScore": 0.9829979369715395,
+        "blockTypeConfidenceScore": 0.9999992847450957
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 96,
+      "bottomRightX": 455,
+      "bottomRightY": 132,
+      "content": "चक्रसृष्टं समाप्तातं त्वजेत् पर्युषितं गुरुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7934004829639405,
+        "minimumContentConfidenceScore": 0.5611330300753515,
+        "blockTypeConfidenceScore": 0.9880297822804228
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 134,
+      "bottomRightX": 504,
+      "bottomRightY": 165,
+      "content": "देवश्च मस्तकं कुर्यात् कुमुमोपहितं सदा ॥ १०५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9058781809071138,
+        "minimumContentConfidenceScore": 0.6787861088925307,
+        "blockTypeConfidenceScore": 0.9999612584807916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 169,
+      "bottomRightX": 459,
+      "bottomRightY": 201,
+      "content": "पूजाकाली देवताया नोपरि भ्रामयेत् करम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.923779852502928,
+        "minimumContentConfidenceScore": 0.7045615327008107,
+        "blockTypeConfidenceScore": 0.9998983248184907
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 203,
+      "bottomRightX": 442,
+      "bottomRightY": 237,
+      "content": "चगुरुशीरगुग्गुलुशर्करामधुचन्दनैः ॥ १०६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9598022117795227,
+        "minimumContentConfidenceScore": 0.8797299453610007,
+        "blockTypeConfidenceScore": 0.9991521876546772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 242,
+      "bottomRightX": 435,
+      "bottomRightY": 266,
+      "content": "उत्सृष्टं न क्रियायोग्यं सदायोग्यं परापरि ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8738247601669732,
+        "minimumContentConfidenceScore": 0.6784521688058164,
+        "blockTypeConfidenceScore": 0.993122403741467
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 269,
+      "bottomRightX": 428,
+      "bottomRightY": 295,
+      "content": "पत्रेषु तुलसी श्रेष्ठा विश्वमामलकं शुभम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8564685105584298,
+        "minimumContentConfidenceScore": 0.5138423800941331,
+        "blockTypeConfidenceScore": 0.9999464778947144
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 297,
+      "bottomRightX": 434,
+      "bottomRightY": 322,
+      "content": "मरुको देवकञ्चारी विष्णुकान्ता तथैव च ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8334212490679379,
+        "minimumContentConfidenceScore": 0.4445654450534616,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 325,
+      "bottomRightX": 437,
+      "bottomRightY": 349,
+      "content": "अपामार्गोऽथ गान्धारी पत्नी सुरभिसंज्ञिका ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8699594312499022,
+        "minimumContentConfidenceScore": 0.7396514236853604,
+        "blockTypeConfidenceScore": 0.9999933243243502
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 352,
+      "bottomRightX": 423,
+      "bottomRightY": 380,
+      "content": "नागवल्लीदलं दूर्वा कुशपत्रं तथा मतम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8506881024384941,
+        "minimumContentConfidenceScore": 0.6048753591011634,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 382,
+      "bottomRightX": 415,
+      "bottomRightY": 406,
+      "content": "पञ्चभागस्थदृच्छ्रपुष्पं धात्वीदलं तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8492798770874066,
+        "minimumContentConfidenceScore": 0.5719440405904158,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 409,
+      "bottomRightX": 437,
+      "bottomRightY": 435,
+      "content": "फलेऽप्यामलकं श्रेष्ठं वादरं तिन्तिषीभवम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9215324641516277,
+        "minimumContentConfidenceScore": 0.8306539515919122,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 437,
+      "bottomRightX": 416,
+      "bottomRightY": 464,
+      "content": "दाहिमं मातुलुङ्गञ्च जम्बीरं पनसोऽवम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8722644562104174,
+        "minimumContentConfidenceScore": 0.742673929543686,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 466,
+      "bottomRightX": 412,
+      "bottomRightY": 492,
+      "content": "कदली चूतसम्भूतं श्रेष्ठं जम्बूफलन्तथा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.96179874762307,
+        "minimumContentConfidenceScore": 0.8999530636384344,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 494,
+      "bottomRightX": 483,
+      "bottomRightY": 521,
+      "content": "यजेदेतैः सदा विष्णुं पत्रैः पुण्यैः फलैस्तथा । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9072183115030139,
+        "minimumContentConfidenceScore": 0.5893620911270353,
+        "blockTypeConfidenceScore": 0.9999604240811819
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 523,
+      "bottomRightX": 439,
+      "bottomRightY": 548,
+      "content": "तथा—दिवसे दिवसोत्फुकैः पुण्यैः पूजा तथा निशि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9314664360036694,
+        "minimumContentConfidenceScore": 0.7937666653797907,
+        "blockTypeConfidenceScore": 0.9998722239692784
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 550,
+      "bottomRightX": 468,
+      "bottomRightY": 577,
+      "content": "पुष्पाभावे प्रवालैर्वा पूजयेद्व न कोरकैः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9027593871390324,
+        "minimumContentConfidenceScore": 0.5391401726591528,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 579,
+      "bottomRightX": 471,
+      "bottomRightY": 604,
+      "content": "अन्यार्थमाहृतं दुष्टं तथैवान्योपभुक्तकम् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9235956601768641,
+        "minimumContentConfidenceScore": 0.7819756857108299,
+        "blockTypeConfidenceScore": 0.9999879600069962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 606,
+      "bottomRightX": 388,
+      "bottomRightY": 635,
+      "content": "गुरुरित्यनेन केषुचित् पर्युषितेषु दोषाभाव इत्युक्तम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9403378925282165,
+        "minimumContentConfidenceScore": 0.7974703354279695,
+        "blockTypeConfidenceScore": 0.9978075518038946
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 638,
+      "bottomRightX": 203,
+      "bottomRightY": 662,
+      "content": "यत् ज्ञानमालायाम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9759498412443173,
+        "minimumContentConfidenceScore": 0.9676027642300734,
+        "blockTypeConfidenceScore": 0.9631335339916527
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 663,
+      "bottomRightX": 415,
+      "bottomRightY": 691,
+      "content": "न पर्युषितदोषोऽस्ति जलजोत्पलचम्पके ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9849488569378023,
+        "minimumContentConfidenceScore": 0.946314895429656,
+        "blockTypeConfidenceScore": 0.9996698992746561
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 692,
+      "bottomRightX": 461,
+      "bottomRightY": 717,
+      "content": "तुलस्थगस्त्यवकुले विश्वगङ्गाजले तथा ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9242890038557254,
+        "minimumContentConfidenceScore": 0.6293253989281996,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 719,
+      "bottomRightX": 398,
+      "bottomRightY": 744,
+      "content": "पण्डितैर्दिनसंख्यया केषाच्चित् पर्युषितदोषाभाव उक्तः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8957967665179802,
+        "minimumContentConfidenceScore": 0.7661847235494578,
+        "blockTypeConfidenceScore": 0.9999789004002659
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 746,
+      "bottomRightX": 478,
+      "bottomRightY": 773,
+      "content": "विश्वापामार्गजातीतुलसिगमिश्रता केतकीसङ्गदूर्वा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8408714614505457,
+        "minimumContentConfidenceScore": 0.8398042793579638,
+        "blockTypeConfidenceScore": 0.9999349159632668
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 775,
+      "bottomRightX": 481,
+      "bottomRightY": 799,
+      "content": "मन्दाभोजाहिदर्भा सुनितिलतगरा ब्रह्मकञ्चारमली ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8721661843594389,
+        "minimumContentConfidenceScore": 0.7767034334502655,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 803,
+      "bottomRightX": 495,
+      "bottomRightY": 829,
+      "content": "चम्पाश्रारातिकुभोमहवकदमना विश्वतोऽज्ञानि च स्मुः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7394255544374069,
+        "minimumContentConfidenceScore": 0.45794873598410074,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 831,
+      "bottomRightX": 548,
+      "bottomRightY": 857,
+      "content": "त्रिंशतत्रेकाथैरौशोदधिनिधिवसुभूभूयमा भूय एवम् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9442040266423167,
+        "minimumContentConfidenceScore": 0.6965099749624081,
+        "blockTypeConfidenceScore": 0.9999885560391694
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 860,
+      "bottomRightX": 558,
+      "bottomRightY": 884,
+      "content": "शता शतपत्रम् । सङ्गं सङ्गराजः । मन्दो मन्दारः । भाहि द्वोषकलशः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8710803687823613,
+        "minimumContentConfidenceScore": 0.4019370321914699,
+        "blockTypeConfidenceScore": 0.9987516508842084
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 887,
+      "bottomRightX": 557,
+      "bottomRightY": 913,
+      "content": "ब्रह्म पलाशः । भक्षारातिः करवीरः । एषां यथायोग्यं पत्रपुष्पाणि भाञ्चाणि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8919381673510919,
+        "minimumContentConfidenceScore": 0.5032793415479062,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 916,
+      "bottomRightX": 557,
+      "bottomRightY": 942,
+      "content": "भरयः षट् । यमो हयम् । एवम् एकाङ्क्षा भाञ्चतानां दिनसंख्या । भूय",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9094354155583696,
+        "minimumContentConfidenceScore": 0.7138721859668805,
+        "blockTypeConfidenceScore": 0.9999918938339075
+      },
+      "type": "text"
+    }
+  ]
+}

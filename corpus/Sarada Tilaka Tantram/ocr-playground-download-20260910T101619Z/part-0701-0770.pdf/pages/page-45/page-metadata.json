@@ -1,0 +1,106 @@
+{
+  "index": 44,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1017,
+    "width": 722
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.8771042701735231,
+    "minimumPageConfidenceScore": 0.14376934486825652
+  },
+  "blocks": [
+    {
+      "topLeftX": 272,
+      "topLeftY": 81,
+      "bottomRightX": 379,
+      "bottomRightY": 103,
+      "content": "पञ्चदशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9509117825337757,
+        "minimumContentConfidenceScore": 0.9018557634323882,
+        "blockTypeConfidenceScore": 0.9855253093230596
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 541,
+      "topLeftY": 81,
+      "bottomRightX": 575,
+      "bottomRightY": 103,
+      "content": "१४२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6184187700676915,
+        "minimumContentConfidenceScore": 0.6184187700676915,
+        "blockTypeConfidenceScore": 0.999989546435314
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 132,
+      "topLeftY": 116,
+      "bottomRightX": 541,
+      "bottomRightY": 379,
+      "content": "मञ्जरीं शालिसम्भूतां मधुरवयलोलिताम् ।\nलुङ्गयाल्माधिते वङ्गी मण्डलात् खाङ्गरापतिः ॥ १४४\nशुक्रवारे दिनमुखे एहीत्वा साध्यभूष्टदम् ।\nतामभसि विनिच्छिष्य शोधितेऽत्र चरुं पचेत् ॥ १४५\nपयोऽत्रताभ्यां सहितं लुङ्गयात् हुताशने ।\nअगमासं शुक्रवारेषु हुत्वैवं प्राप्नुयान्महीम् ॥ १४६\nधरामेवं भजन्मन्त्रौ पशुरवधनादिभिः ।\nधरायाः वल्लभः स खाङ्गात् कार्या विचारणा ॥ १४७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8633328295389576,
+        "minimumContentConfidenceScore": 0.5364768747157509,
+        "blockTypeConfidenceScore": 0.9819063965846416
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 385,
+      "bottomRightX": 481,
+      "bottomRightY": 414,
+      "content": "इति श्रीशारदातिलकिं पञ्चदशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9415960886719592,
+        "minimumContentConfidenceScore": 0.7191917001005825,
+        "blockTypeConfidenceScore": 0.8493187130852285
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 79,
+      "topLeftY": 420,
+      "bottomRightX": 583,
+      "bottomRightY": 503,
+      "content": "बाऽऽन्येयादिषु । तत्कलाः इति निहितिप्रतिष्ठाविद्याशान्तयः ।\nस्रमनोरथा-\nनित्यनेन पृथिवीप्राप्तौ स्ववीजयोगः । धनधान्यलाभे श्रीयोगः ।\nकीर्त्तौ शक्ति-\nयोगोऽन्यत्र वराहवीजयोगोऽपि सूचितः ॥ १४०॥१४१॥१४२॥१४३॥१४४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8025223782208228,
+        "minimumContentConfidenceScore": 0.1767106626791555,
+        "blockTypeConfidenceScore": 0.9861087241961902
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 503,
+      "bottomRightX": 583,
+      "bottomRightY": 559,
+      "content": "शुक्रवार इति । तामभसीति लतियांशम् । दुग्धे वा ।\nतत्रैकमंशं जुझामिकं\nपात्रे इति श्रेयम् ॥ १४५॥१४६॥१४७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8427247386979508,
+        "minimumContentConfidenceScore": 0.4055081634448699,
+        "blockTypeConfidenceScore": 0.9996776428194508
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 166,
+      "topLeftY": 561,
+      "bottomRightX": 503,
+      "bottomRightY": 615,
+      "content": "इति श्रीशारदातिलकटीकायां सन्नमदायकतव्याख्यायां\nपदार्थादर्शाभिरव्यायां पञ्चदशः पटलः ॥ ॐ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.926655914324478,
+        "minimumContentConfidenceScore": 0.5896348365043833,
+        "blockTypeConfidenceScore": 0.8751226497554919
+      },
+      "type": "text"
+    }
+  ]
+}

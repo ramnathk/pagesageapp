@@ -1,0 +1,925 @@
+{
+  "index": 84,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1022,
+    "width": 667
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9694302025430127,
+    "minimumPageConfidenceScore": 0.23276781081221593,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 252,
+      "topLeftY": 91,
+      "bottomRightX": 367,
+      "bottomRightY": 115,
+      "content": "# श्लोकानुक्रमणिका",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9689724502750052,
+        "minimumContentConfidenceScore": 0.9398888925549093,
+        "blockTypeConfidenceScore": 0.9232721560401524
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 512,
+      "topLeftY": 93,
+      "bottomRightX": 558,
+      "bottomRightY": 113,
+      "content": "११४१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9922150362070604,
+        "minimumContentConfidenceScore": 0.9922150362070604,
+        "blockTypeConfidenceScore": 0.9595965098228912
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 131,
+      "bottomRightX": 300,
+      "bottomRightY": 155,
+      "content": "गुह्यहद्भूविले न्यस्येत् ४११",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9032147812527526,
+        "minimumContentConfidenceScore": 0.7610375950003927,
+        "blockTypeConfidenceScore": 0.8067794608436669
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 158,
+      "bottomRightX": 298,
+      "bottomRightY": 179,
+      "content": "गुह्याद् गुह्यतरां नित्यां ४२३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9732956524378035,
+        "minimumContentConfidenceScore": 0.9217235355147791,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 181,
+      "bottomRightX": 298,
+      "bottomRightY": 205,
+      "content": "गुह्योरुजानुयुग्मेषु ७१९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9769238741228984,
+        "minimumContentConfidenceScore": 0.963302210743174,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 206,
+      "bottomRightX": 298,
+      "bottomRightY": 227,
+      "content": "गृहग्रामादिराष्ट्राणां ९६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9479787461683022,
+        "minimumContentConfidenceScore": 0.8968926290384649,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 60,
+      "topLeftY": 229,
+      "bottomRightX": 298,
+      "bottomRightY": 251,
+      "content": "गृहीत्वा गोमयं व्याम्नि ५६१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9753565921843147,
+        "minimumContentConfidenceScore": 0.9161326545912641,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 254,
+      "bottomRightX": 298,
+      "bottomRightY": 275,
+      "content": "गृहीत्वा घृतमङ्गारान् ३३३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.990931538063662,
+        "minimumContentConfidenceScore": 0.9737555505257308,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 277,
+      "bottomRightX": 298,
+      "bottomRightY": 300,
+      "content": "गृहीत्वा तिलकं कुर्या ४८३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9840585912098018,
+        "minimumContentConfidenceScore": 0.9370778040652781,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 61,
+      "topLeftY": 302,
+      "bottomRightX": 298,
+      "bottomRightY": 322,
+      "content": "गृहीत्वा विभजेद्भस्त २१९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9742617093006153,
+        "minimumContentConfidenceScore": 0.9279726286575741,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 324,
+      "bottomRightX": 300,
+      "bottomRightY": 348,
+      "content": "गोदुग्धेन समापूर्व ६६७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8230191480193332,
+        "minimumContentConfidenceScore": 0.6672140444622031,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 350,
+      "bottomRightX": 300,
+      "bottomRightY": 371,
+      "content": "गोदुग्धेन हविः कृत्वा ६९८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964421400488843,
+        "minimumContentConfidenceScore": 0.9922163122130641,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 373,
+      "bottomRightX": 300,
+      "bottomRightY": 395,
+      "content": "गोधूमरक्तकलमा ३६१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9745850724511689,
+        "minimumContentConfidenceScore": 0.9669676321904204,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 397,
+      "bottomRightX": 300,
+      "bottomRightY": 417,
+      "content": "गोपीजनान्ते प्रवदेद् ८१९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9881414782926455,
+        "minimumContentConfidenceScore": 0.9790008277190204,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 419,
+      "bottomRightX": 300,
+      "bottomRightY": 441,
+      "content": "गोमयाम्भसि सम्पिष्टे ७४३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9568331550754007,
+        "minimumContentConfidenceScore": 0.8819957652812153,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 64,
+      "topLeftY": 443,
+      "bottomRightX": 300,
+      "bottomRightY": 465,
+      "content": "गोमूत्रेण समं सर्पिः ९६८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842233065352854,
+        "minimumContentConfidenceScore": 0.9611872370814352,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 469,
+      "bottomRightX": 300,
+      "bottomRightY": 490,
+      "content": "गोमूत्रं प्रस्थमानं स्याद् ९६७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958403517015039,
+        "minimumContentConfidenceScore": 0.9886429064456858,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 492,
+      "bottomRightX": 300,
+      "bottomRightY": 513,
+      "content": "गौर्यां पार्श्वस्थया सार्द्धं ८७७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8475182750961963,
+        "minimumContentConfidenceScore": 0.6532468864605144,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 515,
+      "bottomRightX": 300,
+      "bottomRightY": 535,
+      "content": "ग्रथनं च विदर्भश्च १०४०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9722289390953582,
+        "minimumContentConfidenceScore": 0.8973954458666737,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 537,
+      "bottomRightX": 300,
+      "bottomRightY": 561,
+      "content": "ग्रहयुक्तार्कविम्बस्थं ९७४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9755465542886212,
+        "minimumContentConfidenceScore": 0.9550763162883734,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 563,
+      "bottomRightX": 300,
+      "bottomRightY": 585,
+      "content": "ग्रामपत्तनराष्ट्रेषु ७४४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9899714542755711,
+        "minimumContentConfidenceScore": 0.9802111753972029,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 587,
+      "bottomRightX": 300,
+      "bottomRightY": 607,
+      "content": "ग्रामे गेहेऽथवा तत्र ५७६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9941614677661937,
+        "minimumContentConfidenceScore": 0.9791443724537753,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 610,
+      "bottomRightX": 300,
+      "bottomRightY": 630,
+      "content": "ग्रीष्मस्तपान्त ऊर्जोऽन्यो ८२८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930437621983955,
+        "minimumContentConfidenceScore": 0.9887571322109989,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 632,
+      "bottomRightX": 300,
+      "bottomRightY": 655,
+      "content": "ग्लौ रुद्धं प्रणवद्वयं प्रविलिखेत् १०६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9449297072334575,
+        "minimumContentConfidenceScore": 0.8130681919837719,
+        "blockTypeConfidenceScore": 0.9999879600069962
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 672,
+      "bottomRightX": 82,
+      "bottomRightY": 691,
+      "content": "# घ",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9865482341599329,
+        "minimumContentConfidenceScore": 0.9770226476651187,
+        "blockTypeConfidenceScore": 0.8224273008805459
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 704,
+      "bottomRightX": 305,
+      "bottomRightY": 726,
+      "content": "घटार्गलमिदं यन्त्रं ५०१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.954625060268179,
+        "minimumContentConfidenceScore": 0.9128883545825908,
+        "blockTypeConfidenceScore": 0.9997267277849301
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 728,
+      "bottomRightX": 305,
+      "bottomRightY": 750,
+      "content": "घटेनैनं पिधायाऽस्य ८८५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9675689693180002,
+        "minimumContentConfidenceScore": 0.924366575084216,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 752,
+      "bottomRightX": 305,
+      "bottomRightY": 775,
+      "content": "घण्टाकपालसृणिमुण्डकृपाणखेट- ८९५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9772261531054339,
+        "minimumContentConfidenceScore": 0.9564800946279424,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 777,
+      "bottomRightX": 305,
+      "bottomRightY": 800,
+      "content": "घण्टारवसमः पश्चात् ११०२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996568235233974,
+        "minimumContentConfidenceScore": 0.9944555450898249,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 802,
+      "bottomRightX": 305,
+      "bottomRightY": 823,
+      "content": "घण्टारवं महाकोपं ९०९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917429094599862,
+        "minimumContentConfidenceScore": 0.9852833164979746,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 826,
+      "bottomRightX": 305,
+      "bottomRightY": 848,
+      "content": "घातकाक्षरमिश्रं तत् ४२१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969281834201288,
+        "minimumContentConfidenceScore": 0.9937854267443045,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 850,
+      "bottomRightX": 305,
+      "bottomRightY": 871,
+      "content": "घातयद्वितयं वर्म ८९९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9660423062209761,
+        "minimumContentConfidenceScore": 0.9328405388328507,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 873,
+      "bottomRightX": 305,
+      "bottomRightY": 895,
+      "content": "घृतप्रज्ज्वलितान् दीपान् २५०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9535313041844313,
+        "minimumContentConfidenceScore": 0.8709610387033208,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 896,
+      "bottomRightX": 305,
+      "bottomRightY": 920,
+      "content": "घृतेन जुहुयाल्लक्षं ३९६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9866629012691183,
+        "minimumContentConfidenceScore": 0.9789969815009144,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 921,
+      "bottomRightX": 305,
+      "bottomRightY": 943,
+      "content": "घृते प्रज्वलितान् दर्भान् ३३३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930348686558252,
+        "minimumContentConfidenceScore": 0.9758387957741188,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 945,
+      "bottomRightX": 305,
+      "bottomRightY": 968,
+      "content": "घृते संप्लवनं कुर्यात् ३३३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.970598372007381,
+        "minimumContentConfidenceScore": 0.8855117004268065,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 312,
+      "topLeftY": 130,
+      "bottomRightX": 551,
+      "bottomRightY": 153,
+      "content": "घृत्वोत्पुनीयादस्त्रेण ३३३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9331381095722353,
+        "minimumContentConfidenceScore": 0.869498518039918,
+        "blockTypeConfidenceScore": 0.9999716289935482
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 313,
+      "topLeftY": 155,
+      "bottomRightX": 551,
+      "bottomRightY": 176,
+      "content": "घोररूपां पश्चिमास्यां ३११",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9799889757516672,
+        "minimumContentConfidenceScore": 0.9578845197648024,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 314,
+      "topLeftY": 178,
+      "bottomRightX": 551,
+      "bottomRightY": 199,
+      "content": "घोर सिंहसमासीनां ९७७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940422770640108,
+        "minimumContentConfidenceScore": 0.9875728284357157,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 314,
+      "topLeftY": 202,
+      "bottomRightX": 551,
+      "bottomRightY": 225,
+      "content": "घोरान् ज्वरान् शिरोरोगान् ६६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957136551028091,
+        "minimumContentConfidenceScore": 0.9924490644842121,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 314,
+      "topLeftY": 227,
+      "bottomRightX": 551,
+      "bottomRightY": 249,
+      "content": "घोरान्ते स्यात् क्षमा पश्चात् ८५४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972061884618821,
+        "minimumContentConfidenceScore": 0.9914122827185279,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 314,
+      "topLeftY": 251,
+      "bottomRightX": 551,
+      "bottomRightY": 274,
+      "content": "घोराभिचारभूतादीन् ५६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9949137288121941,
+        "minimumContentConfidenceScore": 0.9901291579730468,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 315,
+      "topLeftY": 288,
+      "bottomRightX": 332,
+      "bottomRightY": 306,
+      "content": "# च",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9924919730158956,
+        "minimumContentConfidenceScore": 0.9850193499383225,
+        "blockTypeConfidenceScore": 0.9995834179348707
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 321,
+      "bottomRightX": 553,
+      "bottomRightY": 343,
+      "content": "चक्रमन्त्रमिदं प्रोक्तं ७९२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9811937950757003,
+        "minimumContentConfidenceScore": 0.9550795757274841,
+        "blockTypeConfidenceScore": 0.9999763971175267
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 347,
+      "bottomRightX": 553,
+      "bottomRightY": 368,
+      "content": "चक्रशङ्खगदाखङ्ग ५४८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9551842759488192,
+        "minimumContentConfidenceScore": 0.9117531001119861,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 370,
+      "bottomRightX": 553,
+      "bottomRightY": 392,
+      "content": "चक्रशङ्खगदाम्भोजधरं ५३६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908297029815332,
+        "minimumContentConfidenceScore": 0.9816871510025698,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 394,
+      "bottomRightX": 553,
+      "bottomRightY": 415,
+      "content": "चक्रशङ्खगदाम्भोजं ७०४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994534163531743,
+        "minimumContentConfidenceScore": 0.9992243670010955,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 418,
+      "bottomRightX": 553,
+      "bottomRightY": 439,
+      "content": "चक्रशङ्खाभयाभीष्ट ८४७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9777820359951175,
+        "minimumContentConfidenceScore": 0.9567404649440198,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 441,
+      "bottomRightX": 553,
+      "bottomRightY": 464,
+      "content": "चक्रे चतुःषष्टिपदे सबिन्दू १०७१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.934524816960291,
+        "minimumContentConfidenceScore": 0.7458902980611413,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 466,
+      "bottomRightX": 553,
+      "bottomRightY": 486,
+      "content": "चक्रं घण्टां कपालञ्च ३७६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9852790675320282,
+        "minimumContentConfidenceScore": 0.9444884340990086,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 488,
+      "bottomRightX": 553,
+      "bottomRightY": 510,
+      "content": "चक्रं शङ्खमसि खेटं ९६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9666663060999732,
+        "minimumContentConfidenceScore": 0.873417926502446,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 513,
+      "bottomRightX": 553,
+      "bottomRightY": 533,
+      "content": "चक्रं शङ्खं गदां पद्मं ७७७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.951837014311342,
+        "minimumContentConfidenceScore": 0.8184055342828804,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 535,
+      "bottomRightX": 553,
+      "bottomRightY": 558,
+      "content": "चटयुग्मं तदन्ते स्यात् ८९९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9925538243417111,
+        "minimumContentConfidenceScore": 0.9862334798327483,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 560,
+      "bottomRightX": 553,
+      "bottomRightY": 581,
+      "content": "चण्डेश्वराय हृद् बीज ९२९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9787512066909934,
+        "minimumContentConfidenceScore": 0.940409131844229,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 583,
+      "bottomRightX": 553,
+      "bottomRightY": 606,
+      "content": "चण्डेश्वरं रक्ततनु त्रिनेत्रं ९२९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9040460533498192,
+        "minimumContentConfidenceScore": 0.6329855862722289,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 608,
+      "bottomRightX": 553,
+      "bottomRightY": 628,
+      "content": "चण्डेशो देवता प्रोक्ता ९२८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992968844618356,
+        "minimumContentConfidenceScore": 0.9986700955467661,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 630,
+      "bottomRightX": 553,
+      "bottomRightY": 654,
+      "content": "चतुरणं महादेव्या ५१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9525270349607783,
+        "minimumContentConfidenceScore": 0.8947172824754555,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 656,
+      "bottomRightX": 553,
+      "bottomRightY": 678,
+      "content": "चतुरस्तस्य कोणेषु ८२९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960693463240561,
+        "minimumContentConfidenceScore": 0.994023359073318,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 680,
+      "bottomRightX": 553,
+      "bottomRightY": 703,
+      "content": "चतुरस्सचतुर्दिक्षु ६१२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8826491483233079,
+        "minimumContentConfidenceScore": 0.7687893847580258,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 704,
+      "bottomRightX": 553,
+      "bottomRightY": 726,
+      "content": "चतुरस्ससमायुक्तं ६१०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9946131083264262,
+        "minimumContentConfidenceScore": 0.9899638286395371,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 728,
+      "bottomRightX": 553,
+      "bottomRightY": 750,
+      "content": "चतुरस्सां भुवं भित्वा १२०, २२९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9504451126894772,
+        "minimumContentConfidenceScore": 0.8396948996119934,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 752,
+      "bottomRightX": 553,
+      "bottomRightY": 773,
+      "content": "चतुरस्सीकृतं क्षेत्रं १८४, १९६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9689698256232167,
+        "minimumContentConfidenceScore": 0.8818227653494647,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 775,
+      "bottomRightX": 553,
+      "bottomRightY": 798,
+      "content": "चतुरसे चतुःकोष्ठे २२३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9559407071130646,
+        "minimumContentConfidenceScore": 0.9144695577260472,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 800,
+      "bottomRightX": 553,
+      "bottomRightY": 823,
+      "content": "चतुरसे चतुःषष्टि २३०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973989965859942,
+        "minimumContentConfidenceScore": 0.9945992679283477,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 824,
+      "bottomRightX": 553,
+      "bottomRightY": 846,
+      "content": "चतुरसे लिखेद्वर्णां ११०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9685872654112057,
+        "minimumContentConfidenceScore": 0.9066062883293592,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 847,
+      "bottomRightX": 553,
+      "bottomRightY": 870,
+      "content": "चतुरस्सं भवेत्तत्र १४०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9705025856448645,
+        "minimumContentConfidenceScore": 0.9381750348786393,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 871,
+      "bottomRightX": 553,
+      "bottomRightY": 893,
+      "content": "चतुरस्सं योनिमर्द्धं १७७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9848496040330015,
+        "minimumContentConfidenceScore": 0.9609739936446822,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 895,
+      "bottomRightX": 553,
+      "bottomRightY": 918,
+      "content": "चतुरावरणं प्रोक्तं ९३०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970412985249532,
+        "minimumContentConfidenceScore": 0.9921082104809724,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 919,
+      "bottomRightX": 553,
+      "bottomRightY": 941,
+      "content": "चतुर्थावरणे पूज्याः १००६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9696315829943795,
+        "minimumContentConfidenceScore": 0.912039675083284,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 316,
+      "topLeftY": 942,
+      "bottomRightX": 553,
+      "bottomRightY": 965,
+      "content": "चतुर्थी सुरनाथाद्यै ७१६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9062126614528289,
+        "minimumContentConfidenceScore": 0.7668978399622748,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    }
+  ]
+}

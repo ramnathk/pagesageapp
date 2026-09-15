@@ -1,0 +1,951 @@
+{
+  "index": 91,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1023,
+    "width": 721
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9695808336061258,
+    "minimumPageConfidenceScore": 0.18271738260518247,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 146,
+      "topLeftY": 79,
+      "bottomRightX": 195,
+      "bottomRightY": 99,
+      "content": "११४८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9823515143003597,
+        "minimumContentConfidenceScore": 0.9823515143003597,
+        "blockTypeConfidenceScore": 0.9874446126417232
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 356,
+      "topLeftY": 74,
+      "bottomRightX": 450,
+      "bottomRightY": 96,
+      "content": "शारदातिलकम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.981175307347616,
+        "minimumContentConfidenceScore": 0.981175307347616,
+        "blockTypeConfidenceScore": 0.8192917926442583
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 144,
+      "topLeftY": 117,
+      "bottomRightX": 393,
+      "bottomRightY": 142,
+      "content": "दलमूलेषु संपूज्य ४६७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9829459333620721,
+        "minimumContentConfidenceScore": 0.9728601787654761,
+        "blockTypeConfidenceScore": 0.8584896551235466
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 143,
+      "bottomRightX": 390,
+      "bottomRightY": 164,
+      "content": "दलाग्राणाञ्च यन्मानं २२६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9363100894421937,
+        "minimumContentConfidenceScore": 0.8424478356326655,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 166,
+      "bottomRightX": 390,
+      "bottomRightY": 190,
+      "content": "दलाग्रेषु ततः पूज्या ९०२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917299757627389,
+        "minimumContentConfidenceScore": 0.9841387178907478,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 147,
+      "topLeftY": 191,
+      "bottomRightX": 390,
+      "bottomRightY": 215,
+      "content": "दलाग्रेषु यजेच्छङ् ८०३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9434508094847578,
+        "minimumContentConfidenceScore": 0.8352250932217982,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 147,
+      "topLeftY": 216,
+      "bottomRightX": 392,
+      "bottomRightY": 239,
+      "content": "दलाग्रेष्वर्चयेद् बाणान् ४६७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9591738419009608,
+        "minimumContentConfidenceScore": 0.8881889702437098,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 240,
+      "bottomRightX": 392,
+      "bottomRightY": 264,
+      "content": "दलेषु पूजयेदेताः ५१५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935036924548856,
+        "minimumContentConfidenceScore": 0.986005911477084,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 149,
+      "topLeftY": 265,
+      "bottomRightX": 392,
+      "bottomRightY": 289,
+      "content": "दलेषु पूजयेन्मूर्तीः ३२९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9854613042887371,
+        "minimumContentConfidenceScore": 0.9710552157406255,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 149,
+      "topLeftY": 290,
+      "bottomRightX": 392,
+      "bottomRightY": 313,
+      "content": "दलेषु वायुवहनीन्द्र १०२३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9972327264949307,
+        "minimumContentConfidenceScore": 0.9935326091345481,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 150,
+      "topLeftY": 314,
+      "bottomRightX": 392,
+      "bottomRightY": 338,
+      "content": "दलेषु वासुदेवाद्या ७११",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9851842560049163,
+        "minimumContentConfidenceScore": 0.9722661856787785,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 151,
+      "topLeftY": 339,
+      "bottomRightX": 393,
+      "bottomRightY": 359,
+      "content": "दशकं शक्तितत्वानां ५७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9504564976313993,
+        "minimumContentConfidenceScore": 0.8541072911176325,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 152,
+      "topLeftY": 361,
+      "bottomRightX": 394,
+      "bottomRightY": 385,
+      "content": "दशधा विकृता शम्भो ५७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.984585443524494,
+        "minimumContentConfidenceScore": 0.9507683229438318,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 152,
+      "topLeftY": 387,
+      "bottomRightX": 394,
+      "bottomRightY": 409,
+      "content": "दशपङ्क्त्यष्ट वेदाग्नि ६०५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9797207928654504,
+        "minimumContentConfidenceScore": 0.9664161777932658,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 152,
+      "topLeftY": 411,
+      "bottomRightX": 394,
+      "bottomRightY": 434,
+      "content": "दश वह्नेः कलाः पूर्व २७९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9442504642293985,
+        "minimumContentConfidenceScore": 0.8555695780868677,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 153,
+      "topLeftY": 436,
+      "bottomRightX": 394,
+      "bottomRightY": 457,
+      "content": "दशलक्षं जपेन्मन्त्रं ४२५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957799590810424,
+        "minimumContentConfidenceScore": 0.9928498441786235,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 153,
+      "topLeftY": 459,
+      "bottomRightX": 394,
+      "bottomRightY": 481,
+      "content": "दशलक्षं जपेन्मन्त्रं ४४९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997704549631381,
+        "minimumContentConfidenceScore": 0.9995618636702188,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 154,
+      "topLeftY": 483,
+      "bottomRightX": 394,
+      "bottomRightY": 508,
+      "content": "दशहस्तमिते कुण्डे २१०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9919085697217839,
+        "minimumContentConfidenceScore": 0.9838182771420259,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 154,
+      "topLeftY": 509,
+      "bottomRightX": 394,
+      "bottomRightY": 530,
+      "content": "दशाक्षरेण संवेष्ट्य ७३४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9887932521601548,
+        "minimumContentConfidenceScore": 0.9729923182691216,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 532,
+      "bottomRightX": 394,
+      "bottomRightY": 554,
+      "content": "दशाक्षरं सरस्वत्या ५७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958576844572073,
+        "minimumContentConfidenceScore": 0.9887822804799253,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 556,
+      "bottomRightX": 394,
+      "bottomRightY": 579,
+      "content": "दशाहमेवं निर्वर्त्य ६९२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744774747406675,
+        "minimumContentConfidenceScore": 0.9415656888796445,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 156,
+      "topLeftY": 581,
+      "bottomRightX": 394,
+      "bottomRightY": 605,
+      "content": "दशेन्द्रियाणि भूतानि ३७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9753573035919793,
+        "minimumContentConfidenceScore": 0.9264675559248449,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 606,
+      "bottomRightX": 394,
+      "bottomRightY": 628,
+      "content": "दशैते नियमाः प्रोक्ताः १०९१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9329277442990996,
+        "minimumContentConfidenceScore": 0.8360154843187071,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 630,
+      "bottomRightX": 394,
+      "bottomRightY": 651,
+      "content": "दाडिमीफलबीजाभ ४५६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9900967118567516,
+        "minimumContentConfidenceScore": 0.9808084557282365,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 652,
+      "bottomRightX": 394,
+      "bottomRightY": 676,
+      "content": "दान्तौ साधीशबिन्द्रन्तौ १०४९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9007042151370696,
+        "minimumContentConfidenceScore": 0.7641183008975381,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 158,
+      "topLeftY": 677,
+      "bottomRightX": 394,
+      "bottomRightY": 702,
+      "content": "दारिद्र्यरोगनिर्मुक्तः ५३४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9900087138919857,
+        "minimumContentConfidenceScore": 0.98021398419889,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 704,
+      "bottomRightX": 394,
+      "bottomRightY": 726,
+      "content": "दासवत्रिवसेद् यस्तु १२९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9228702433254629,
+        "minimumContentConfidenceScore": 0.7781468228686709,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 727,
+      "bottomRightX": 394,
+      "bottomRightY": 747,
+      "content": "दासीदासैश्च विधिव ४६३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9895540035373634,
+        "minimumContentConfidenceScore": 0.9764909494453268,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 748,
+      "bottomRightX": 394,
+      "bottomRightY": 769,
+      "content": "दिक्कालादिविवर्जिते परशिवे १११६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9851923574574007,
+        "minimumContentConfidenceScore": 0.9691137978924766,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 771,
+      "bottomRightX": 394,
+      "bottomRightY": 792,
+      "content": "दिक्कालाद्यनवच्छिन्ना ४६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9721608651518052,
+        "minimumContentConfidenceScore": 0.9444610662771734,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 160,
+      "topLeftY": 794,
+      "bottomRightX": 394,
+      "bottomRightY": 815,
+      "content": "दिक्पतिभ्यो बलिं दत्त्वा ५७६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9577203450090965,
+        "minimumContentConfidenceScore": 0.9227445571161019,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 160,
+      "topLeftY": 817,
+      "bottomRightX": 394,
+      "bottomRightY": 842,
+      "content": "दिक्पत्रेषु समभ्यर्च्य ७४७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9503237973686304,
+        "minimumContentConfidenceScore": 0.8863554518065899,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 160,
+      "topLeftY": 843,
+      "bottomRightX": 394,
+      "bottomRightY": 866,
+      "content": "दिक्षु ध्वजात्रिबध्नीया १६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9715744004400136,
+        "minimumContentConfidenceScore": 0.9506731445727867,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 867,
+      "bottomRightX": 394,
+      "bottomRightY": 891,
+      "content": "दिग्दलाग्रेषु पूर्वादि ६५४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9826185367585342,
+        "minimumContentConfidenceScore": 0.9529201841305592,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 162,
+      "topLeftY": 892,
+      "bottomRightX": 394,
+      "bottomRightY": 913,
+      "content": "दिग्वातार्कप्रचेतोऽश्वि २४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9546959899681405,
+        "minimumContentConfidenceScore": 0.9096794517599455,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 162,
+      "topLeftY": 915,
+      "bottomRightX": 394,
+      "bottomRightY": 939,
+      "content": "दिनत्रयं यो जुहोति ७७८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965825197091076,
+        "minimumContentConfidenceScore": 0.9911153686140612,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 162,
+      "topLeftY": 940,
+      "bottomRightX": 394,
+      "bottomRightY": 963,
+      "content": "दिनबाणेन विद्वाङ् ९७४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9490373595066407,
+        "minimumContentConfidenceScore": 0.8679359853879072,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 405,
+      "topLeftY": 114,
+      "bottomRightX": 649,
+      "bottomRightY": 138,
+      "content": "दिनादिषु चतुश्चत्वा ६४७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9561423600874054,
+        "minimumContentConfidenceScore": 0.8699537487434194,
+        "blockTypeConfidenceScore": 0.999948146649529
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 406,
+      "topLeftY": 139,
+      "bottomRightX": 649,
+      "bottomRightY": 159,
+      "content": "दिनास्त्रमेवं कथितं ९७८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948135731735483,
+        "minimumContentConfidenceScore": 0.989669688672276,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 162,
+      "bottomRightX": 649,
+      "bottomRightY": 184,
+      "content": "दिनास्त्रेण प्रविद्धाङ् ९७२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9462680263374761,
+        "minimumContentConfidenceScore": 0.8979083749569684,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 407,
+      "topLeftY": 186,
+      "bottomRightX": 649,
+      "bottomRightY": 210,
+      "content": "दिव्यान्तरिक्षभूमिष्ठान् ९१७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9901202224436481,
+        "minimumContentConfidenceScore": 0.982743844700997,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 211,
+      "bottomRightX": 649,
+      "bottomRightY": 233,
+      "content": "दिव्यामृतार्थं मथिते महाब्धौ ८३३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9857822550797053,
+        "minimumContentConfidenceScore": 0.9611439548440773,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 236,
+      "bottomRightX": 649,
+      "bottomRightY": 258,
+      "content": "दिव्यं ज्ञानं यतो दद्यात् २३५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944018336746554,
+        "minimumContentConfidenceScore": 0.9820130438807702,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 260,
+      "bottomRightX": 649,
+      "bottomRightY": 282,
+      "content": "दिशं प्रति यथान्याय १९९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903537084577722,
+        "minimumContentConfidenceScore": 0.9803111588101745,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 408,
+      "topLeftY": 284,
+      "bottomRightX": 649,
+      "bottomRightY": 306,
+      "content": "दीक्षां प्राप्य जपेन्मन्त्रं ५८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982494894674422,
+        "minimumContentConfidenceScore": 0.9959618901406333,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 308,
+      "bottomRightX": 649,
+      "bottomRightY": 331,
+      "content": "दीपस्थानं समाश्रित्य १२०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9854969263497644,
+        "minimumContentConfidenceScore": 0.9752214477912157,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 409,
+      "topLeftY": 333,
+      "bottomRightX": 649,
+      "bottomRightY": 356,
+      "content": "दीप्तादिपूजिते पीठे ६८६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996908104685292,
+        "minimumContentConfidenceScore": 0.9924346401519998,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 410,
+      "topLeftY": 358,
+      "bottomRightX": 649,
+      "bottomRightY": 382,
+      "content": "दीप्तेन दर्भयुग्मेन ३३२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.986889909486738,
+        "minimumContentConfidenceScore": 0.9690743460877007,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 383,
+      "bottomRightX": 649,
+      "bottomRightY": 404,
+      "content": "दीर्घभाजा स्वबीजेन ६६२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986380924805385,
+        "minimumContentConfidenceScore": 0.9973790847081899,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 407,
+      "bottomRightX": 649,
+      "bottomRightY": 428,
+      "content": "दीर्घभाजा स्वबीजेन ७२७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997801259830866,
+        "minimumContentConfidenceScore": 0.9994375724660058,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 430,
+      "bottomRightX": 649,
+      "bottomRightY": 455,
+      "content": "दीर्घमायुरवाप्नोति १०१२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9613452912179803,
+        "minimumContentConfidenceScore": 0.9494969144056914,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 456,
+      "bottomRightX": 649,
+      "bottomRightY": 479,
+      "content": "दीर्घयुक्तेन बीजेन ६८२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9914517951512475,
+        "minimumContentConfidenceScore": 0.9754508192216338,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 480,
+      "bottomRightX": 649,
+      "bottomRightY": 505,
+      "content": "दीर्घाद्धैन्दुयुजाऽङ्गानि ३८७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8775816406429493,
+        "minimumContentConfidenceScore": 0.7554970021206975,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 411,
+      "topLeftY": 506,
+      "bottomRightX": 649,
+      "bottomRightY": 528,
+      "content": "दुग्धात्रपञ्चगव्याभ्यां ५७४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9643731399257917,
+        "minimumContentConfidenceScore": 0.9295315026623543,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 529,
+      "bottomRightX": 649,
+      "bottomRightY": 552,
+      "content": "दुर्गाद्या वरदा विन्ध्य ५५७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9545003786085908,
+        "minimumContentConfidenceScore": 0.9093417627183491,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 412,
+      "topLeftY": 553,
+      "bottomRightX": 649,
+      "bottomRightY": 577,
+      "content": "दुर्गा वा भद्रकालीं वा १०००",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.929327175459649,
+        "minimumContentConfidenceScore": 0.655629889228784,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 578,
+      "bottomRightX": 649,
+      "bottomRightY": 601,
+      "content": "दुर्भगां सुभगां भूयः ८९१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898488547567063,
+        "minimumContentConfidenceScore": 0.9721969694211035,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 602,
+      "bottomRightX": 649,
+      "bottomRightY": 625,
+      "content": "दुर्मुखं मदनावत्या ६३१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.983222569272373,
+        "minimumContentConfidenceScore": 0.9729407748113885,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 626,
+      "bottomRightX": 649,
+      "bottomRightY": 649,
+      "content": "दुर्वर्णान्ताऽथ गाण्या ९६३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9156229665612012,
+        "minimumContentConfidenceScore": 0.824840158264269,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 650,
+      "bottomRightX": 649,
+      "bottomRightY": 674,
+      "content": "दूर्वाचरुभ्यां साज्याभ्यां ८११",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9206356806633993,
+        "minimumContentConfidenceScore": 0.8633825073597302,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 675,
+      "bottomRightX": 649,
+      "bottomRightY": 698,
+      "content": "दूर्वाहोमो भवेन्नृणां ५५८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9520798743560194,
+        "minimumContentConfidenceScore": 0.9230593436634358,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 699,
+      "bottomRightX": 649,
+      "bottomRightY": 722,
+      "content": "दूर्वाभिराज्यसिक्ताभि ४५८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9784797403690826,
+        "minimumContentConfidenceScore": 0.9571405819253644,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 723,
+      "bottomRightX": 649,
+      "bottomRightY": 745,
+      "content": "दूर्वाः पयोघृताभ्यक्ता ७७३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9796062165999917,
+        "minimumContentConfidenceScore": 0.9592504930274973,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 747,
+      "bottomRightX": 649,
+      "bottomRightY": 769,
+      "content": "दृश्यते प्राणिभिः सर्वे ५००",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776243771138485,
+        "minimumContentConfidenceScore": 0.9145576359575959,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 770,
+      "bottomRightX": 649,
+      "bottomRightY": 792,
+      "content": "दृष्टिं निधाय स्वैक्येन ६७७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99503039094598,
+        "minimumContentConfidenceScore": 0.9878202534513607,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 793,
+      "bottomRightX": 649,
+      "bottomRightY": 815,
+      "content": "देवता ईन्द्रियोत्पन्ना ९५५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9671596961955902,
+        "minimumContentConfidenceScore": 0.905043378537582,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 817,
+      "bottomRightX": 649,
+      "bottomRightY": 840,
+      "content": "देवता कथितः कृष्णः ८१३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984284137045828,
+        "minimumContentConfidenceScore": 0.9958478514633564,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 841,
+      "bottomRightX": 649,
+      "bottomRightY": 865,
+      "content": "देवताकालमुद्रादीन् १०४४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9908191293413574,
+        "minimumContentConfidenceScore": 0.9818046256776264,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 866,
+      "bottomRightX": 649,
+      "bottomRightY": 888,
+      "content": "देवतादिवाराहोऽस्य ७३८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943977863698588,
+        "minimumContentConfidenceScore": 0.9889345044497244,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 890,
+      "bottomRightX": 649,
+      "bottomRightY": 912,
+      "content": "देवता देशिकैरुक्ता ५८०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973586009135468,
+        "minimumContentConfidenceScore": 0.992501109115992,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 914,
+      "bottomRightX": 649,
+      "bottomRightY": 937,
+      "content": "देवतामात्मनः शिष्ये ३४९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981000260476328,
+        "minimumContentConfidenceScore": 0.9973236808097692,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 413,
+      "topLeftY": 939,
+      "bottomRightX": 649,
+      "bottomRightY": 963,
+      "content": "देवता सर्वभूतानां ७४६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997309895663843,
+        "minimumContentConfidenceScore": 0.9992660463647656,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    }
+  ]
+}

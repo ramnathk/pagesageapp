@@ -1,0 +1,3 @@
+111. Multiplied by fifty becomes of fifty letters-malikā and creates Rudra and others who are one with the letters.
+112. Nirodhikā is fire, and Ardhendu is moon. Assemble of both becomes Binduātmā the Sun who is the ocean of Tejas.
+113. Since the letters (Varṇas) born from Bindu who is one with Śiva and Śakti, those are Agniṣoma formed for the letters took birth from the Sun also who is one with Śiva, Śakti, Soma, Sūrya and Agni.

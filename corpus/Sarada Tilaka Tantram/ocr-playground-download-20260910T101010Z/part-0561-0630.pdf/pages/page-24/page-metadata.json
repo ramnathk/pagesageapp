@@ -1,0 +1,405 @@
+{
+  "index": 23,
+  "dimensions": {
+    "dpi": 116,
+    "height": 1018,
+    "width": 751
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9326348383079238,
+    "minimumPageConfidenceScore": 0.0695828307459673
+  },
+  "blocks": [
+    {
+      "topLeftX": 217,
+      "topLeftY": 99,
+      "bottomRightX": 249,
+      "bottomRightY": 118,
+      "content": "४८५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.324778826832686,
+        "minimumContentConfidenceScore": 0.324778826832686,
+        "blockTypeConfidenceScore": 0.9985135728042788
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 401,
+      "topLeftY": 97,
+      "bottomRightX": 505,
+      "bottomRightY": 119,
+      "content": "शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8973039252552707,
+        "minimumContentConfidenceScore": 0.8799518154658639,
+        "blockTypeConfidenceScore": 0.9676789021699586
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 268,
+      "topLeftY": 131,
+      "bottomRightX": 598,
+      "bottomRightY": 160,
+      "content": "ऋषिः सस्मोहनन्कन्दो गायत्री देवता मनोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9326858149969498,
+        "minimumContentConfidenceScore": 0.6386179185023291,
+        "blockTypeConfidenceScore": 0.998841080582522
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 268,
+      "topLeftY": 161,
+      "bottomRightX": 646,
+      "bottomRightY": 193,
+      "content": "त्रिपुटाख्या दिरुक्कैस्तैर्वीजैरङ्गानि घट् क्रमात् ॥ ८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7938434329068835,
+        "minimumContentConfidenceScore": 0.5622420830727138,
+        "blockTypeConfidenceScore": 0.9998712705336739
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 268,
+      "topLeftY": 197,
+      "bottomRightX": 553,
+      "bottomRightY": 226,
+      "content": "पारिजातवने रम्ये मण्डपे मणिकुहिमे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9241533282422448,
+        "minimumContentConfidenceScore": 0.7969081501240697,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 268,
+      "topLeftY": 226,
+      "bottomRightX": 582,
+      "bottomRightY": 256,
+      "content": "रत्नसिंहासने सौम्ये पद्मे षट्कोणशोभिते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9748609316604281,
+        "minimumContentConfidenceScore": 0.9120633806032353,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 268,
+      "topLeftY": 258,
+      "bottomRightX": 635,
+      "bottomRightY": 287,
+      "content": "अधस्तात् कल्पहृदस्य निष्पक्षां देवतां स्मरेत् ॥ ८०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8778304163175468,
+        "minimumContentConfidenceScore": 0.6489149235136236,
+        "blockTypeConfidenceScore": 0.9999768739326302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 241,
+      "topLeftY": 292,
+      "bottomRightX": 571,
+      "bottomRightY": 322,
+      "content": "चापं पाशाम्बुजसरसिजान्यङ्कुशं पुष्पवाणान्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8972801316818849,
+        "minimumContentConfidenceScore": 0.7669609813813033,
+        "blockTypeConfidenceScore": 0.9998277722379049
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 241,
+      "topLeftY": 322,
+      "bottomRightX": 583,
+      "bottomRightY": 350,
+      "content": "विभाणां तां करसरसिजै रत्नमौलिं चिनेचाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9267701448690224,
+        "minimumContentConfidenceScore": 0.8098074013752038,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 241,
+      "topLeftY": 355,
+      "bottomRightX": 541,
+      "bottomRightY": 385,
+      "content": "हैमाज्ञाभां कुचभरनतां रत्नमञ्जीरकाञ्ची-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8613656596926229,
+        "minimumContentConfidenceScore": 0.6563623544787651,
+        "blockTypeConfidenceScore": 0.9999929667012066
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 241,
+      "topLeftY": 385,
+      "bottomRightX": 593,
+      "bottomRightY": 420,
+      "content": "यैवैयाद्यैर्विलसिततनुं भावयेच्छक्तिमाद्यान् ॥ ८१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.893813232664871,
+        "minimumContentConfidenceScore": 0.6956614334854769,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 265,
+      "topLeftY": 420,
+      "bottomRightX": 549,
+      "bottomRightY": 450,
+      "content": "चामरादर्शताम्बूलकरण्डकसमुद्रकान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9358293101419641,
+        "minimumContentConfidenceScore": 0.871751952443631,
+        "blockTypeConfidenceScore": 0.9998841419983222
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 265,
+      "topLeftY": 450,
+      "bottomRightX": 598,
+      "bottomRightY": 481,
+      "content": "वहन्तीभिः कुचाताभिर्दूतीभिः परिवारिताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9320648490539,
+        "minimumContentConfidenceScore": 0.8206282205540565,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 265,
+      "topLeftY": 481,
+      "bottomRightX": 612,
+      "bottomRightY": 507,
+      "content": "करुणास्ततवधिंख्या पद्मन्तीं साधकं दृशा ॥ ८२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.830276445300993,
+        "minimumContentConfidenceScore": 0.6077301883454987,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 210,
+      "topLeftY": 510,
+      "bottomRightX": 544,
+      "bottomRightY": 533,
+      "content": "इति श्रेयम् । आर्द्धं बीजं द्वितीयं शक्तिः ॥ ८८ ॥ ८८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9112718175831018,
+        "minimumContentConfidenceScore": 0.27004989048369865,
+        "blockTypeConfidenceScore": 0.9985931665282842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 210,
+      "topLeftY": 536,
+      "bottomRightX": 687,
+      "bottomRightY": 560,
+      "content": "पारिजातेति । पारिजातवने मण्डपे कल्पहृदस्याऽधस्तान्मणिकुहिमे रत्न-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9821198149112611,
+        "minimumContentConfidenceScore": 0.9181051001400624,
+        "blockTypeConfidenceScore": 0.9996477414761661
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 210,
+      "topLeftY": 562,
+      "bottomRightX": 686,
+      "bottomRightY": 587,
+      "content": "सिंहासने पद्मे निष्पक्षां देवतां स्मरेदित्यन्वयः । अधिकरण्यः सप्तम्यः । पद्मे",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9470060803162662,
+        "minimumContentConfidenceScore": 0.5838927543784269,
+        "blockTypeConfidenceScore": 0.9999902249342363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 210,
+      "topLeftY": 589,
+      "bottomRightX": 686,
+      "bottomRightY": 614,
+      "content": "चतुःपते अष्टपते च । तत्र षट्कोणकर्णिकायां चतुःपतमन्यत् तत्कर्णिकायाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8740543465215449,
+        "minimumContentConfidenceScore": 0.5026115483558141,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 210,
+      "topLeftY": 617,
+      "bottomRightX": 659,
+      "bottomRightY": 642,
+      "content": "उक्तं च नारायणीये—यजेदैनां चतुःपते षट्कोणस्वाम्बुजे च ताम् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9229263207128149,
+        "minimumContentConfidenceScore": 0.6153773639971505,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 210,
+      "topLeftY": 644,
+      "bottomRightX": 686,
+      "bottomRightY": 669,
+      "content": "अथ चैतदुक्तं भवति । अनन्तरं सुवर्णभूमिं पारिजातवनं रत्नमण्डपे मणिकुहिमं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9677124557128631,
+        "minimumContentConfidenceScore": 0.9200990129645571,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 210,
+      "topLeftY": 672,
+      "bottomRightX": 440,
+      "bottomRightY": 697,
+      "content": "रत्नसिंहासनं पूजयेत् । शेषं समानम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9792070183444594,
+        "minimumContentConfidenceScore": 0.885575898160767,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 305,
+      "topLeftY": 699,
+      "bottomRightX": 613,
+      "bottomRightY": 724,
+      "content": "नवकनकभासुरोर्वीविरचितमणिकुहिमे सकल्पतरी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9399266652185269,
+        "minimumContentConfidenceScore": 0.8979486089675212,
+        "blockTypeConfidenceScore": 0.9991900333806649
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 210,
+      "topLeftY": 727,
+      "bottomRightX": 344,
+      "bottomRightY": 748,
+      "content": "इत्याचार्य्यैः ॥ ८० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.873330479828988,
+        "minimumContentConfidenceScore": 0.4978861882815538,
+        "blockTypeConfidenceScore": 0.9988480977808227
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 236,
+      "topLeftY": 753,
+      "bottomRightX": 687,
+      "bottomRightY": 780,
+      "content": "चापमितीच्चचापम् । आयुधध्यानं वामाधस्तात् ददाधःपथैन्तम् । तदुक्तम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8934493285763251,
+        "minimumContentConfidenceScore": 0.6584181725488849,
+        "blockTypeConfidenceScore": 0.9999800924450729
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 236,
+      "topLeftY": 781,
+      "bottomRightX": 498,
+      "bottomRightY": 807,
+      "content": "आचार्यैः—ध्यायेहृताञ्चयुगपाशवराङ्कुशैच्च-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7854799085585997,
+        "minimumContentConfidenceScore": 0.7854799085585997,
+        "blockTypeConfidenceScore": 0.9999480274500657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 305,
+      "topLeftY": 809,
+      "bottomRightX": 615,
+      "bottomRightY": 833,
+      "content": "चापां सपुष्पविशिखां नवहेमवर्णाम् ॥ इति ॥ ८१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9512450074239986,
+        "minimumContentConfidenceScore": 0.7720073318499463,
+        "blockTypeConfidenceScore": 0.9999732978321718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 206,
+      "topLeftY": 836,
+      "bottomRightX": 686,
+      "bottomRightY": 862,
+      "content": "ताम्बूलकरण्डकमित्येकम् । समुद्रकः सम्पुटकः गन्धादिस्थापनपात्रम् । दूतीभि-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9230963471379569,
+        "minimumContentConfidenceScore": 0.7993346750807108,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 206,
+      "topLeftY": 863,
+      "bottomRightX": 684,
+      "bottomRightY": 888,
+      "content": "रिति हृषिनी सूथ्या आदित्या प्रभावतीति चतस्रः । सौम्यादिचतुर्दलस्राः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8268092860401779,
+        "minimumContentConfidenceScore": 0.3038869336359583,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 206,
+      "topLeftY": 891,
+      "bottomRightX": 684,
+      "bottomRightY": 915,
+      "content": "एता आपि द्विभुजाः । दक्षिणहस्ते चामरादि वामहस्तेऽभयम् । तदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9589733840095417,
+        "minimumContentConfidenceScore": 0.8552993279829404,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 232,
+      "topLeftY": 917,
+      "bottomRightX": 604,
+      "bottomRightY": 942,
+      "content": "निरायुधे करै प्रोक्ती वरः साधारणः सदा । अभयच्च । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9398196369210505,
+        "minimumContentConfidenceScore": 0.7690346434951801,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    }
+  ]
+}

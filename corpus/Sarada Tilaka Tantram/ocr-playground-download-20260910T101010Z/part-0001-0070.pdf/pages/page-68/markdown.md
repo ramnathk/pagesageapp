@@ -1,0 +1,15 @@
+by Tāntrik Sādhakas. At least in the absence of further elucidation by the author himself we cannot be justified in identifying his Saguna-Nirguna Shiva with the Nirguna Brahma of Shankara's philosophy. Moreover, it should be considered that Tantra being preeminently an upāsanā shāstra cannot hold up Nirguna Brahma, who is in no way associated with the fiction of creation, as the object of upāsanā. Upāsanā must, somehow, be theistic.
+
+3. The authority for such a view of monism may be found in such texts of Shruti as,—
+
+"te dhyānayogūnugatā āpashyan devātmashakting svagunairnīgūdham" (Shvetāshvatara Upanizad 1, 3)—Rapt in meditative concentration they saw the self-energy (ātma-shakti) of the Divinity hidden by its potencies (gunas);
+
+"māyāng tu prakrīting vidyān māyinang tu maheshvaram" (Ibid IV, 10)—Māyā should be known as Prakriti and the Māyī [the lord of of Māyā] as Maheshvara (great Ishvara);
+
+"sa vishvakrīdvishvavidātmayonirjnah kālakāla gunī sarvavit" (Ibid VI, 16)—He is the maker of the universe, the knower of the universe, Himself His own cause, the sentient, the death of Death (or time), the possessor of gunas (potencies), the cogniser of all.
+
+4. The association of the Divinity with Prakriti or Māyā is pithily put forth in the Gītā,—"daivī hyesā gunamayī mama māyā duratyayā" (Bhagavad-Gīta VII, 14)—this Divine Māyā of mine, consisting of gunas (potencies), is difficult to surpass.
+
+5. Indeed all sects of Upāsakas, the treaders of the path of Bhakti principally, seem to have idealised a form of Divinity in which the Supreme, who is all consciousness, is associated with unconscious creative energy for the purpose of creation which is His sport (līlā), maintaining at the same time His own purity and blissfulness. According to the dualistic Vaisnavas, He is ever saguna, possessed of infinite inscrutable potencies, the nirguna aspect being only a passive phase in His creative manifestation or emanation. He is the infinite God with infinite expansion out of whom an infinite number of atomic Jīvas have been flung out as pawns in His divine Sport of Love, ever remaining distinct from Him but finding their summum bonum in their service of Him in His kingdom of Heaven. According to the Shāktas He is saguna as the Creator and nirguna as the Liberator, all Jīvas being, on liberation, merged in the infinitude of His eternal Being. He is both saguna and nirguna, neither saguna nor nirguna, beyond all gunas but still of them. Between Him, the Shiva, and the Jīva, there is only the bar of the bonds of individuality (Jīvahood). The Jīva, when he has thrown off this bondage, becomes Shiva, "Pāshabaddho bhavejjīvah pāshamukto maheshvaraḥ".
+
+6. Saguna Shiva, "rich in the wealth of Existence or Being, Consciousness and Bliss", is the Self-sufficient (svatantra, svayampūrṇa) energised conscious Being out of whom creation is evolved. He is both the material and the efficient cause of the creation. The first steps of the evolution are as follows—

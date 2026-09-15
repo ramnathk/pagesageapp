@@ -1,0 +1,418 @@
+{
+  "index": 30,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1020,
+    "width": 710
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.926931963757997,
+    "minimumPageConfidenceScore": 0.13741233815096704
+  },
+  "blocks": [
+    {
+      "topLeftX": 258,
+      "topLeftY": 57,
+      "bottomRightX": 343,
+      "bottomRightY": 82,
+      "content": "चिन्तः पटलः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6172470243286885,
+        "minimumContentConfidenceScore": 0.32850680561584195,
+        "blockTypeConfidenceScore": 0.9710674655270922
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 537,
+      "topLeftY": 63,
+      "bottomRightX": 574,
+      "bottomRightY": 85,
+      "content": "७६८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6120591412816632,
+        "minimumContentConfidenceScore": 0.6120591412816632,
+        "blockTypeConfidenceScore": 0.9999942780057326
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 98,
+      "bottomRightX": 407,
+      "bottomRightY": 129,
+      "content": "मुद्गपायससंयुक्तो मधुरवयलोलितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8477282440502815,
+        "minimumContentConfidenceScore": 0.7784699197288225,
+        "blockTypeConfidenceScore": 0.9851475232278147
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 131,
+      "bottomRightX": 523,
+      "bottomRightY": 163,
+      "content": "साच्चिको मांसरहितः शेषमन्यत् पुरोक्तवत् ॥ ८६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8885220420732599,
+        "minimumContentConfidenceScore": 0.7188545019043796,
+        "blockTypeConfidenceScore": 0.999730659576738
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 163,
+      "bottomRightX": 493,
+      "bottomRightY": 194,
+      "content": "ब्राह्मणो नियतः शृङ्खः साच्चिकं बलिमाहरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8670015605687863,
+        "minimumContentConfidenceScore": 0.5431548835920764,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 194,
+      "bottomRightX": 491,
+      "bottomRightY": 226,
+      "content": "साधयेन्मनुनाऽनेन भस्म सर्वार्थसिद्धिदम् ॥ ८७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9417895700176977,
+        "minimumContentConfidenceScore": 0.8481699576907635,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 226,
+      "bottomRightX": 458,
+      "bottomRightY": 257,
+      "content": "उशीरं चन्दनं कुष्टं घनसारं सकुङ्कुमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9414340933340747,
+        "minimumContentConfidenceScore": 0.8933815680329644,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 257,
+      "bottomRightX": 522,
+      "bottomRightY": 288,
+      "content": "श्वेतार्कमूलं वाराहीं लच्छौं चौरमहीरुहाम् ॥ ८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8418331391896432,
+        "minimumContentConfidenceScore": 0.3132750819571798,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 288,
+      "bottomRightX": 477,
+      "bottomRightY": 321,
+      "content": "त्वचो विल्वतरोर्मूलं शोषयित्वा सुचूर्णयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8858139124610529,
+        "minimumContentConfidenceScore": 0.6554009217212157,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 321,
+      "bottomRightX": 512,
+      "bottomRightY": 352,
+      "content": "चूर्णं व्योम्नि गृहीतेन गोमयेन विमिश्रितम् ॥ ८९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9161977991909417,
+        "minimumContentConfidenceScore": 0.7356498254921107,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 352,
+      "bottomRightX": 474,
+      "bottomRightY": 383,
+      "content": "कृत्वा पिण्डानि संशोध्य संस्कृते हव्यवाहने ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8146619878345708,
+        "minimumContentConfidenceScore": 0.6312282237279131,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 383,
+      "bottomRightX": 536,
+      "bottomRightY": 417,
+      "content": "मूलेन दग्ध्वा तद्भस्म शृङ्खपात्रे विनिःश्विपेत् ॥ १००",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8810348022478257,
+        "minimumContentConfidenceScore": 0.6779898319702375,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 417,
+      "bottomRightX": 471,
+      "bottomRightY": 449,
+      "content": "श्वेतकीमालतीपुत्र्यैर्वासयेद् भस्म शोधितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.928156896761222,
+        "minimumContentConfidenceScore": 0.7394408010143352,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 449,
+      "bottomRightX": 509,
+      "bottomRightY": 480,
+      "content": "च्युतं प्रजपेन्मन्तं स्पृष्टा भस्म सुपूजितम् ॥ १०१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8793036718000435,
+        "minimumContentConfidenceScore": 0.5402261928631944,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 480,
+      "bottomRightX": 468,
+      "bottomRightY": 511,
+      "content": "एतदादाय दिनशः प्रातः पुरुडुङ्गरोति यः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9239414333055033,
+        "minimumContentConfidenceScore": 0.5570241139942153,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 511,
+      "bottomRightX": 529,
+      "bottomRightY": 541,
+      "content": "तस्य रोगाः प्रणश्यन्ति कृत्वाद्रोहमहाग्राहाः ॥ १०२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8745990708487333,
+        "minimumContentConfidenceScore": 0.6381355341813725,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 541,
+      "bottomRightX": 445,
+      "bottomRightY": 573,
+      "content": "रिपुचौरमृगादिभ्यो भयमस्य न जायते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9613677436066101,
+        "minimumContentConfidenceScore": 0.8489964033151715,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 573,
+      "bottomRightX": 505,
+      "bottomRightY": 605,
+      "content": "वर्धन्ते सम्पदः सर्वाः पूज्यते सकलैर्जनैः ॥ १०३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776481916182602,
+        "minimumContentConfidenceScore": 0.9172218294530515,
+        "blockTypeConfidenceScore": 0.9999700793634253
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 611,
+      "bottomRightX": 505,
+      "bottomRightY": 637,
+      "content": "मधुमत्स्वकपिल्यादि बलिद्रव्यं समीरितम् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9214457482748419,
+        "minimumContentConfidenceScore": 0.7282283343991215,
+        "blockTypeConfidenceScore": 0.9994874244809898
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 637,
+      "bottomRightX": 409,
+      "bottomRightY": 666,
+      "content": "मरीचैर्जीरकेचैव गुडखण्डैस्तथैव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9121097565130594,
+        "minimumContentConfidenceScore": 0.7126110214384644,
+        "blockTypeConfidenceScore": 0.9999902249342363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 666,
+      "bottomRightX": 433,
+      "bottomRightY": 695,
+      "content": "शालितन्दुलसम्भ्रज्ञगोचौरेण समन्वितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8716756563813585,
+        "minimumContentConfidenceScore": 0.6373179242031621,
+        "blockTypeConfidenceScore": 0.9999880792130387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 695,
+      "bottomRightX": 476,
+      "bottomRightY": 724,
+      "content": "सैन्धवं दग्धमीनेन पलव्रयसमन्वितम् ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9394235233472629,
+        "minimumContentConfidenceScore": 0.8144458549498728,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 62,
+      "topLeftY": 726,
+      "bottomRightX": 426,
+      "bottomRightY": 754,
+      "content": "तथाऽन्यत्रापि—पलव्रयं मापचूर्णं दधि चौरं छतं तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8734201866708887,
+        "minimumContentConfidenceScore": 0.4499391138738714,
+        "blockTypeConfidenceScore": 0.999881281645592
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 754,
+      "bottomRightX": 493,
+      "bottomRightY": 782,
+      "content": "गुडोदनेन संयुक्तं मिष्रीकृत्व विचचणः ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8509526998209679,
+        "minimumContentConfidenceScore": 0.3375417182902041,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 784,
+      "bottomRightX": 512,
+      "bottomRightY": 812,
+      "content": "केचित् फलव्रयमिति पाठमपठन् । तच्चिन्त्यम् ॥ ८५ ॥ ८६ ॥ ८७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.981984967593252,
+        "minimumContentConfidenceScore": 0.9072820624786652,
+        "blockTypeConfidenceScore": 0.9999825957461574
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 812,
+      "bottomRightX": 448,
+      "bottomRightY": 840,
+      "content": "भस्मसाधनमेवाह उशीरमित्यादि । घनसारः कर्पूरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9512079701907323,
+        "minimumContentConfidenceScore": 0.7991499261289786,
+        "blockTypeConfidenceScore": 0.9999552985160037
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 171,
+      "topLeftY": 840,
+      "bottomRightX": 477,
+      "bottomRightY": 868,
+      "content": "वाराहीं शूकरो कालीं मागधीं गृहीत कारिका ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7819115536369099,
+        "minimumContentConfidenceScore": 0.40640501837806825,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 870,
+      "bottomRightX": 424,
+      "bottomRightY": 898,
+      "content": "इति कैयटदेवनिघण्टौ वाराहीनान्नो भीषधीं प्रसिद्वा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8034096135665041,
+        "minimumContentConfidenceScore": 0.5719264648992982,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 171,
+      "topLeftY": 901,
+      "bottomRightX": 495,
+      "bottomRightY": 927,
+      "content": "शमी लच्छौंः शिवा शीता माह्व्या केशव्रत्फला ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7408271795703012,
+        "minimumContentConfidenceScore": 0.43136202468954343,
+        "blockTypeConfidenceScore": 0.9999824765407688
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 927,
+      "bottomRightX": 588,
+      "bottomRightY": 956,
+      "content": "इति कैयटदेवनिघण्टौ लच्छौशब्देन शमी उक्ता । व्योम्नि गृहीतेनिति भूतला-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9355910003826915,
+        "minimumContentConfidenceScore": 0.745660571958564,
+        "blockTypeConfidenceScore": 0.9998482695971889
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 964,
+      "bottomRightX": 134,
+      "bottomRightY": 980,
+      "content": "८७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.976219060216898,
+        "minimumContentConfidenceScore": 0.976219060216898,
+        "blockTypeConfidenceScore": 0.9995199883305638
+      },
+      "type": "footer"
+    }
+  ]
+}

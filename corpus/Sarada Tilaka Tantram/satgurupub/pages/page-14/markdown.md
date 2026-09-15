@@ -1,0 +1,5 @@
+Prakṛti is Kuṇḍalini and Kuṇḍalini Śakti moves from Mūlādhāra cakra and goes to other 5 cakras and the Sahasrāra. She joins with Śiva who is beseated in the Sahasrāra lotus.
+
+Here in the last Paṭala some Āsanas, which are very very important to cultivate the mind for meditation have been explained. The yogas are two in number i.e. Sabīja and Nirbīja. Samādhi (the perfect meditation undiscontinued) where a yogin depends upon Bijākṣara is Sabīja Samādhi and not with Bijākṣara is Nirbīja Samādhi there yogi will concentrate all his mind on Nirguṇa Brahman which is the goal and whole of Adwaita Philosophy. No doubt, the Upāsana is worthless in Adwaita Philosophy. But that will be helpful to attain Adwaita Bhāranā by cultivation of the mind.
+
+In practice Śāradātilakam holds more beneficial than any other work in Tantra. A familiar devoted scholar only can understand the superiority and importance of the great Āgamic work.

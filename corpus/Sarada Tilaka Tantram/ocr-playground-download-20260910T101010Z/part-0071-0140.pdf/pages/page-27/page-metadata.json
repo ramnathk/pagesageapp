@@ -1,0 +1,43 @@
+{
+  "index": 26,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1017,
+    "width": 722
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.8802940774322913,
+    "minimumPageConfidenceScore": 0.19131550354415766
+  },
+  "blocks": [
+    {
+      "topLeftX": 100,
+      "topLeftY": 273,
+      "bottomRightX": 540,
+      "bottomRightY": 717,
+      "content": "![img-0.jpeg](img-0.jpeg)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.7134160755475596
+      },
+      "type": "image",
+      "imageId": "img-0.jpeg"
+    },
+    {
+      "topLeftX": 661,
+      "topLeftY": 0,
+      "bottomRightX": 714,
+      "bottomRightY": 1007,
+      "content": "![img-1.jpeg](img-1.jpeg)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9639710352841269
+      },
+      "type": "image",
+      "imageId": "img-1.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+67. Since Yogini controls Prana and Apana Vayus, the Kundalini rises up to the state of Sabda-Brahman in the Tejas, which is equivalent to the shinings of crores of lightings; The overcoming Sakti is having the lusture of Japa flower, and full of nectar in the form of happiness, and She comes to the state of Siva.
+68. When She comes from and goes to her Mūlādhāra cakra, She gives the good of result of practicing Yoga. Being pacified She is Kalpa-Vrkṣa for her devotees.
+69. The six Yoga lotus Cakras Kundalini Sakti who is like residing shoots, every peaceful and Nivara at Adharacakra, by nector and who is rising in the middle of Kodanda (base-stick) thus she shall be meditated as Somavit mayi Goddess.
+70. Ic the heart lotus she is like son's reflection, being jealous of lightning in shining, having the illuminating features, one who is cradicating the darkness, (the Tamogunas from the hearts of devotees and going to achieve Nada Brahmam who is imperi-hable and ever spread.
+71. She is the mother of alphabets and She has reached the whole world through the Varnas. She is sprinkling Lord Siva by the nectar-pot.
+72. She is Sabda Brahmam in all aspects She shall be meditated as the giver of boons to enrich our speech She is also wetted in the nectar while running through the six Cakras. i.e. in Mula (base) forehead and heart, She is explained as a beautiful maid having high breasts.
+73. While taking round and round from one lotus to another lotus she enshrines the lotuses and gives light even in the house of Lord Siva and Atman will be awared and she gladdens the charm of her presence.
+74. Let Sakti risen from the Mūlādhāra cakra, worshipping Lord Śiva, do good for us.
+75. Let the consort of Lord Siva, being red like Sindoora, whose head is beautified by crescent, having high-breasts, bring endless wealth to us,

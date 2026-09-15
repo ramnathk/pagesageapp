@@ -1,0 +1,769 @@
+{
+  "index": 4,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1024,
+    "width": 750
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9432745217735948,
+    "minimumPageConfidenceScore": 0.07257866239778545
+  },
+  "blocks": [
+    {
+      "topLeftX": 290,
+      "topLeftY": 34,
+      "bottomRightX": 373,
+      "bottomRightY": 67,
+      "content": "# सूचीपत्रम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9326573169931403,
+        "minimumContentConfidenceScore": 0.8984005698083399,
+        "blockTypeConfidenceScore": 0.9923380914514066
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 68,
+      "bottomRightX": 224,
+      "bottomRightY": 91,
+      "content": "* टीकोक्तविषया: ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8518075156334778,
+        "minimumContentConfidenceScore": 0.5825196766731024,
+        "blockTypeConfidenceScore": 0.9098748975829287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 99,
+      "bottomRightX": 129,
+      "bottomRightY": 121,
+      "content": "विषया:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9985379915261866,
+        "minimumContentConfidenceScore": 0.9985379915261866,
+        "blockTypeConfidenceScore": 0.995512212316941
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 99,
+      "bottomRightX": 324,
+      "bottomRightY": 119,
+      "content": "पृष्ठाङ्कः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8752388338075301,
+        "minimumContentConfidenceScore": 0.8752388338075301,
+        "blockTypeConfidenceScore": 0.9999669801176596
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 127,
+      "bottomRightX": 324,
+      "bottomRightY": 151,
+      "content": "अथ मङ्गलाचरणम् । मङ्गलुतिः १",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8950882662775559,
+        "minimumContentConfidenceScore": 0.7030371128923735,
+        "blockTypeConfidenceScore": 0.6787494374534416
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 156,
+      "bottomRightX": 324,
+      "bottomRightY": 181,
+      "content": "* आगमस्मृतेः श्रुतिमूलकलम् \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7244817194554636,
+        "minimumContentConfidenceScore": 0.39274869174247273,
+        "blockTypeConfidenceScore": 0.9962899559632062
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 185,
+      "bottomRightX": 324,
+      "bottomRightY": 207,
+      "content": "* शिवशक्त्योरविनामावः ३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8473778762508261,
+        "minimumContentConfidenceScore": 0.756237070679771,
+        "blockTypeConfidenceScore": 0.9999712713868034
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 211,
+      "bottomRightX": 324,
+      "bottomRightY": 236,
+      "content": "* शब्दब्रह्मणः कुण्डलीस्वरूपलम् ५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8987002195325338,
+        "minimumContentConfidenceScore": 0.8040533813480166,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 241,
+      "bottomRightX": 324,
+      "bottomRightY": 267,
+      "content": "* शब्दब्रह्मशब्दव्युत्पत्तिः ६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9853613439977306,
+        "minimumContentConfidenceScore": 0.9742383536395939,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 271,
+      "bottomRightX": 324,
+      "bottomRightY": 294,
+      "content": "शक्तिस्रुतिः १०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8771756458095951,
+        "minimumContentConfidenceScore": 0.7548985759301847,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 299,
+      "bottomRightX": 324,
+      "bottomRightY": 323,
+      "content": "गुरुस्रुतिः ११",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9861452174623786,
+        "minimumContentConfidenceScore": 0.9725226345122562,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 330,
+      "bottomRightX": 324,
+      "bottomRightY": 353,
+      "content": "* गुरुस्वरूपम् \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8812640798920918,
+        "minimumContentConfidenceScore": 0.7199647040870495,
+        "blockTypeConfidenceScore": 0.9999883176260755
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 357,
+      "bottomRightX": 324,
+      "bottomRightY": 380,
+      "content": "ग्रन्थप्रयोजनम् १२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9300184349089871,
+        "minimumContentConfidenceScore": 0.8609954059262599,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 385,
+      "bottomRightX": 324,
+      "bottomRightY": 408,
+      "content": "ग्रन्थप्रतिपाद्यविषया: १३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9980207243403931,
+        "minimumContentConfidenceScore": 0.9963218964347205,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 414,
+      "bottomRightX": 324,
+      "bottomRightY": 439,
+      "content": "* शारदाशब्दव्युत्पत्तिः \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9613712189900272,
+        "minimumContentConfidenceScore": 0.90568817706563,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 442,
+      "bottomRightX": 324,
+      "bottomRightY": 464,
+      "content": "* ऋषिशब्दार्थः \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9869397912767747,
+        "minimumContentConfidenceScore": 0.9632186773936752,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 469,
+      "bottomRightX": 324,
+      "bottomRightY": 494,
+      "content": "* कन्दःशब्दव्युत्पत्तिः \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9700289926772583,
+        "minimumContentConfidenceScore": 0.9119921246725413,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 498,
+      "bottomRightX": 324,
+      "bottomRightY": 521,
+      "content": "* मन्त्रोहिष्टदेवतास्वरूपम् १४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9753074291106545,
+        "minimumContentConfidenceScore": 0.9282926998893286,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 524,
+      "bottomRightX": 324,
+      "bottomRightY": 547,
+      "content": "* विनियोगशब्दार्थः \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996159641677531,
+        "minimumContentConfidenceScore": 0.9991626491686161,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 552,
+      "bottomRightX": 324,
+      "bottomRightY": 579,
+      "content": "* कन्दऋषिदेवताश्वाने श्रुतिस्मृत्या गम",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8896279429598093,
+        "minimumContentConfidenceScore": 0.8037396624069552,
+        "blockTypeConfidenceScore": 0.9999716289935482
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 125,
+      "topLeftY": 584,
+      "bottomRightX": 324,
+      "bottomRightY": 606,
+      "content": "प्रमाणम् \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962327339457309,
+        "minimumContentConfidenceScore": 0.9942591269514796,
+        "blockTypeConfidenceScore": 0.9999334856404999
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 608,
+      "bottomRightX": 334,
+      "bottomRightY": 661,
+      "content": "शिवस्य निर्गुणसगुणमेदेन\nदैविध्यम् १५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9570412301031477,
+        "minimumContentConfidenceScore": 0.9051776567817206,
+        "blockTypeConfidenceScore": 0.9994337191228584
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 666,
+      "bottomRightX": 324,
+      "bottomRightY": 691,
+      "content": "* देवतासूक्ष्मस्वरूपम् \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9574045562256345,
+        "minimumContentConfidenceScore": 0.8728556414486229,
+        "blockTypeConfidenceScore": 0.9999616160839557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 695,
+      "bottomRightX": 324,
+      "bottomRightY": 719,
+      "content": "* न्यासजपादीनां सूक्ष्मस्वरूपम् \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9541372040550277,
+        "minimumContentConfidenceScore": 0.8206451149420594,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 723,
+      "bottomRightX": 334,
+      "bottomRightY": 746,
+      "content": "शक्त्याविर्भावः । नादोत्पत्तिः १६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9777845951748427,
+        "minimumContentConfidenceScore": 0.9166760192009498,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 751,
+      "bottomRightX": 324,
+      "bottomRightY": 776,
+      "content": "ततो विन्दूद्ववः \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.927580659887331,
+        "minimumContentConfidenceScore": 0.7894833989470396,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 780,
+      "bottomRightX": 334,
+      "bottomRightY": 803,
+      "content": "नादोत्पत्तिदोष्ठिमेदः । १७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8533536919155481,
+        "minimumContentConfidenceScore": 0.5721828356957327,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 807,
+      "bottomRightX": 324,
+      "bottomRightY": 832,
+      "content": "तस्य पारम्पर्यम् । रोद्ग्राह्यत्पत्तिः \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9085666905424044,
+        "minimumContentConfidenceScore": 0.7383809607903054,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 835,
+      "bottomRightX": 334,
+      "bottomRightY": 887,
+      "content": "तस्य ज्ञानेच्छाक्रियामेदेन\nवक्षीन्कर्कस्वरूपलम् १८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.840141049961925,
+        "minimumContentConfidenceScore": 0.6036670236751872,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 107,
+      "topLeftY": 892,
+      "bottomRightX": 324,
+      "bottomRightY": 915,
+      "content": "शब्दब्रह्मोत्पत्तिः \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950963856914947,
+        "minimumContentConfidenceScore": 0.9943013167007353,
+        "blockTypeConfidenceScore": 0.9999815229018083
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 346,
+      "topLeftY": 96,
+      "bottomRightX": 396,
+      "bottomRightY": 117,
+      "content": "विषया:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999117966654837,
+        "minimumContentConfidenceScore": 0.9999117966654837,
+        "blockTypeConfidenceScore": 0.9999636424897494
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 544,
+      "topLeftY": 96,
+      "bottomRightX": 591,
+      "bottomRightY": 116,
+      "content": "पृष्ठाङ्कः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998126343282646,
+        "minimumContentConfidenceScore": 0.9998126343282646,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 363,
+      "topLeftY": 123,
+      "bottomRightX": 592,
+      "bottomRightY": 146,
+      "content": "तस्य चैतन्यात्मकता १८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9015574189905321,
+        "minimumContentConfidenceScore": 0.7210785440206118,
+        "blockTypeConfidenceScore": 0.9998830693632708
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 363,
+      "topLeftY": 150,
+      "bottomRightX": 592,
+      "bottomRightY": 175,
+      "content": "तस्य कुण्डलीरूपेण प्राणिदेह",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.931126740505985,
+        "minimumContentConfidenceScore": 0.7973678484522797,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 383,
+      "topLeftY": 182,
+      "bottomRightX": 592,
+      "bottomRightY": 205,
+      "content": "स्थितिः २०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7839620197911166,
+        "minimumContentConfidenceScore": 0.56863231378423,
+        "blockTypeConfidenceScore": 0.9999719866022398
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 363,
+      "topLeftY": 210,
+      "bottomRightX": 584,
+      "bottomRightY": 234,
+      "content": "पश्यन्तीशब्दसृष्टिकथनारभः \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9285836986147347,
+        "minimumContentConfidenceScore": 0.8747424864200117,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 363,
+      "topLeftY": 239,
+      "bottomRightX": 584,
+      "bottomRightY": 262,
+      "content": "सदाशिवैशरुद्रविष्णुब्रह्मोत्पत्तिः \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9473599001744897,
+        "minimumContentConfidenceScore": 0.8967457026675671,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 346,
+      "topLeftY": 268,
+      "bottomRightX": 584,
+      "bottomRightY": 291,
+      "content": "* अर्थसृष्टिकथनारभः \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958590655799945,
+        "minimumContentConfidenceScore": 0.9904142976828534,
+        "blockTypeConfidenceScore": 0.9999197785820156
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 346,
+      "topLeftY": 296,
+      "bottomRightX": 592,
+      "bottomRightY": 347,
+      "content": "* प्रक्षतेः कालस्य चापेचिक-\nनित्यलम् २१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9401042379038573,
+        "minimumContentConfidenceScore": 0.7434650775304841,
+        "blockTypeConfidenceScore": 0.9999771123402672
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 346,
+      "topLeftY": 353,
+      "bottomRightX": 584,
+      "bottomRightY": 377,
+      "content": "* पुरुषस्य स्ततो नित्यलम् \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8764133823860618,
+        "minimumContentConfidenceScore": 0.3889054799968052,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 346,
+      "topLeftY": 380,
+      "bottomRightX": 584,
+      "bottomRightY": 433,
+      "content": "* कार्यमार्चं प्रति कालस्य\nनिमित्तलम् \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9577773158588256,
+        "minimumContentConfidenceScore": 0.7118616638365184,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 346,
+      "topLeftY": 440,
+      "bottomRightX": 584,
+      "bottomRightY": 462,
+      "content": "* लवादिकाललक्षणम् \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9767236437530226,
+        "minimumContentConfidenceScore": 0.9307472848460894,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 367,
+      "topLeftY": 467,
+      "bottomRightX": 592,
+      "bottomRightY": 489,
+      "content": "तत्त्वसृष्टिकथनारभः २२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952786484939167,
+        "minimumContentConfidenceScore": 0.9913595195288668,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 368,
+      "topLeftY": 495,
+      "bottomRightX": 586,
+      "bottomRightY": 517,
+      "content": "महत्त्वस्रोत्पत्तिः \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7978189116958405,
+        "minimumContentConfidenceScore": 0.5960103328193093,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 346,
+      "topLeftY": 520,
+      "bottomRightX": 592,
+      "bottomRightY": 572,
+      "content": "* व्याख्याप्रामाखे आचार्यवचनोप-\nन्यासः पञ्चपादाचार्यौक्तिश्च \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8531169510404809,
+        "minimumContentConfidenceScore": 0.5788113931874452,
+        "blockTypeConfidenceScore": 0.9999667417142571
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 366,
+      "topLeftY": 576,
+      "bottomRightX": 595,
+      "bottomRightY": 601,
+      "content": "अङ्गद्वारोत्पत्तिः । तस्य त्रैविध्यम् २३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8748409850523551,
+        "minimumContentConfidenceScore": 0.6549602781923441,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 369,
+      "topLeftY": 605,
+      "bottomRightX": 589,
+      "bottomRightY": 628,
+      "content": "ततो देवेन्द्रियभूतानामुत्पत्तिः \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945646516037795,
+        "minimumContentConfidenceScore": 0.984458249422607,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 369,
+      "topLeftY": 633,
+      "bottomRightX": 589,
+      "bottomRightY": 656,
+      "content": "पञ्चतथाच्रोत्पत्तिः \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9027495483174026,
+        "minimumContentConfidenceScore": 0.8060844290788945,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 369,
+      "topLeftY": 663,
+      "bottomRightX": 596,
+      "bottomRightY": 687,
+      "content": "पञ्चभूतोत्पत्तिः २४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9930414305495414,
+        "minimumContentConfidenceScore": 0.9864900554883248,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 369,
+      "topLeftY": 690,
+      "bottomRightX": 589,
+      "bottomRightY": 715,
+      "content": "भूतवर्णनिरूपणम् \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950091378336018,
+        "minimumContentConfidenceScore": 0.9902211287241467,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 369,
+      "topLeftY": 721,
+      "bottomRightX": 596,
+      "bottomRightY": 743,
+      "content": "भूतमण्डलस्वरूपम् २५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950935512950458,
+        "minimumContentConfidenceScore": 0.9903178975248921,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 369,
+      "topLeftY": 749,
+      "bottomRightX": 596,
+      "bottomRightY": 772,
+      "content": "पञ्चभूतकला: २६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9912269433957299,
+        "minimumContentConfidenceScore": 0.9826025094786685,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 354,
+      "topLeftY": 775,
+      "bottomRightX": 600,
+      "bottomRightY": 800,
+      "content": "* अपक्षीक्षतभूतवीजानि २७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8969528256362871,
+        "minimumContentConfidenceScore": 0.6913163983487924,
+        "blockTypeConfidenceScore": 0.999853394075417
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 375,
+      "topLeftY": 805,
+      "bottomRightX": 600,
+      "bottomRightY": 827,
+      "content": "जगतः पञ्चभूतात्मकलम् २८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9560040430268698,
+        "minimumContentConfidenceScore": 0.8873319539879543,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 375,
+      "topLeftY": 834,
+      "bottomRightX": 592,
+      "bottomRightY": 856,
+      "content": "चराचरस्वरूपम् \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983026120162157,
+        "minimumContentConfidenceScore": 0.9971439980208084,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 354,
+      "topLeftY": 861,
+      "bottomRightX": 592,
+      "bottomRightY": 884,
+      "content": "* त्रिवृत्करणम् \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.937303560430217,
+        "minimumContentConfidenceScore": 0.8122407067556295,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 354,
+      "topLeftY": 888,
+      "bottomRightX": 592,
+      "bottomRightY": 911,
+      "content": "* पञ्चीकरणम् \"",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9163730979978687,
+        "minimumContentConfidenceScore": 0.7509296317240781,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 8,
+      "bottomRightX": 94,
+      "bottomRightY": 980,
+      "content": "Recd from Eastern Bookinkers\nPill No. 539 dtd 29/11/82 for Rs. 17.5/- S.No. 125",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7370593847840745,
+        "minimumContentConfidenceScore": 0.30996178835249344,
+        "blockTypeConfidenceScore": 0.9393101106242776
+      },
+      "type": "aside_text"
+    }
+  ]
+}

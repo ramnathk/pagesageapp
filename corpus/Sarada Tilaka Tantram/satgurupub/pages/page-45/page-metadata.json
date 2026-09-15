@@ -1,0 +1,94 @@
+{
+  "index": 44,
+  "dimensions": {
+    "dpi": 117,
+    "height": 1022,
+    "width": 693
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9598230123802032,
+    "minimumPageConfidenceScore": 0.26900126854341555,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 95,
+      "topLeftY": 50,
+      "bottomRightX": 331,
+      "bottomRightY": 78,
+      "content": "Śāradātilakam—IIIrd Paṭala",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.919398930801864,
+        "minimumContentConfidenceScore": 0.8785156098546448,
+        "blockTypeConfidenceScore": 0.9999468004582014
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 621,
+      "topLeftY": 60,
+      "bottomRightX": 649,
+      "bottomRightY": 81,
+      "content": "29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999653112986742,
+        "minimumContentConfidenceScore": 0.9999653112986742,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 119,
+      "bottomRightX": 634,
+      "bottomRightY": 615,
+      "content": "![img-6.jpeg](img-6.jpeg)",
+      "imageId": "img-6.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9997132646894823
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 76,
+      "topLeftY": 651,
+      "bottomRightX": 648,
+      "bottomRightY": 808,
+      "content": "28-30. 7 days before, (to Dīkṣā-day) for all being auspicious Aṅkurārpaṇa shall be performed according to the rules and regulations. Shālā shall be built to the North of Maṇḍapa & that shall be well protected and West-East (lengthy square=an oblong) and then, Maṇḍala shall be prepared Five lines shall be drawn measuring Five Hastas from West to East. (D-2) The difference shall be 12 inches (Aṅgulas).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9864196441001234,
+        "minimumContentConfidenceScore": 0.6416491976123077,
+        "blockTypeConfidenceScore": 0.9958959667770642
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 828,
+      "bottomRightX": 648,
+      "bottomRightY": 874,
+      "content": "31. In the same measurement eleven lines shall be put from South to North. Thus Fourty squares were made.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9834257127801486,
+        "minimumContentConfidenceScore": 0.746995445566294,
+        "blockTypeConfidenceScore": 0.994761869603024
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 889,
+      "bottomRightX": 649,
+      "bottomRightY": 960,
+      "content": "32. Four ways shall be removed and two, two squares in the middle of the Four squares also shall be removed thus three sets of Four squares only exist in the shown diagram.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997233644837478,
+        "minimumContentConfidenceScore": 0.9952012884030055,
+        "blockTypeConfidenceScore": 0.9999916554191085
+      },
+      "type": "text"
+    }
+  ]
+}

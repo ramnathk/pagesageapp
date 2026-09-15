@@ -1,0 +1,340 @@
+{
+  "index": 52,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 737
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9247083441926387,
+    "minimumPageConfidenceScore": 0.171341523897345
+  },
+  "blocks": [
+    {
+      "topLeftX": 301,
+      "topLeftY": 51,
+      "bottomRightX": 404,
+      "bottomRightY": 75,
+      "content": "हतीयः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7891806545529038,
+        "minimumContentConfidenceScore": 0.47402839460951873,
+        "blockTypeConfidenceScore": 0.9933929010870995
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 576,
+      "topLeftY": 57,
+      "bottomRightX": 609,
+      "bottomRightY": 78,
+      "content": "१६५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.658614052822767,
+        "minimumContentConfidenceScore": 0.658614052822767,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 153,
+      "topLeftY": 89,
+      "bottomRightX": 499,
+      "bottomRightY": 122,
+      "content": "# तत्त्विभागमिति चेतेऽरत्निमाचसमन्विताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8075647826849452,
+        "minimumContentConfidenceScore": 0.5653630830252674,
+        "blockTypeConfidenceScore": 0.5619998409040997
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 153,
+      "topLeftY": 126,
+      "bottomRightX": 530,
+      "bottomRightY": 158,
+      "content": "# चतुरस्त्रां ततो वेदों मण्डलाय प्रकल्पयेत् ॥ २७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8669399055210938,
+        "minimumContentConfidenceScore": 0.50392619324287,
+        "blockTypeConfidenceScore": 0.7977153589286272
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 172,
+      "bottomRightX": 606,
+      "bottomRightY": 227,
+      "content": "वेदिनिर्माणमाह तदिति । तस्य मण्डपमध्यसूत्रस्य यस्त्रिभागः हतीयभागः\nतस्मिन्ने चेत् । अन्यथा चैतफलस्य हतीयांशग्रहणे यत्किञ्चिदेव स्यात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8496761579925455,
+        "minimumContentConfidenceScore": 0.5357092916329845,
+        "blockTypeConfidenceScore": 0.9987214482331321
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 231,
+      "bottomRightX": 454,
+      "bottomRightY": 257,
+      "content": "तदुक्तम्—ततो मण्डपसूत्रन्तु चिगुणं परिकल्पयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9128521941832103,
+        "minimumContentConfidenceScore": 0.8089642009439499,
+        "blockTypeConfidenceScore": 0.9978634565735383
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 198,
+      "topLeftY": 259,
+      "bottomRightX": 535,
+      "bottomRightY": 284,
+      "content": "पूर्वादिषु क्रमात् तस्य मध्यभागेन वेदिका ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9621274509799663,
+        "minimumContentConfidenceScore": 0.772266435171956,
+        "blockTypeConfidenceScore": 0.9992912074964337
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 291,
+      "bottomRightX": 496,
+      "bottomRightY": 317,
+      "content": "फलतश्च नवमभागेन वेदिका भवति । तदुक्तं सिद्धान्तशेखरे—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9091543182104981,
+        "minimumContentConfidenceScore": 0.6305959222652356,
+        "blockTypeConfidenceScore": 0.999598783361312
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 200,
+      "topLeftY": 321,
+      "bottomRightX": 535,
+      "bottomRightY": 344,
+      "content": "नवांशं मण्डपं कृत्वा मध्यांशे वेदिका मता । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.949723063560934,
+        "minimumContentConfidenceScore": 0.7763146904721548,
+        "blockTypeConfidenceScore": 0.9998541091101509
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 350,
+      "bottomRightX": 609,
+      "bottomRightY": 403,
+      "content": "अरत्निमात्रसमुत्ततां हस्तमात्रसमुत्ततां चतुरस्त्रां वेदिं मण्डपमध्ये मण्डलाय\nवच्चमाणसव्यैतोमद्भमण्डलाय कल्पयेत् । मण्डपकथने तदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9304257073062238,
+        "minimumContentConfidenceScore": 0.6066362372425269,
+        "blockTypeConfidenceScore": 0.9999543449247886
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 405,
+      "bottomRightX": 513,
+      "bottomRightY": 430,
+      "content": "चतुर्द्दौरयुक्तं ततस्तस्य मध्ये बुधस्त्रिभागैकभागेन वेदीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.878063149684316,
+        "minimumContentConfidenceScore": 0.6082390326985195,
+        "blockTypeConfidenceScore": 0.9996915815141679
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 433,
+      "bottomRightX": 609,
+      "bottomRightY": 459,
+      "content": "अरत्निप्रमाणोत्ततां दर्पणान्तर्निभां मनोहारिणीं चापि कूथ्यात् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9129559614745326,
+        "minimumContentConfidenceScore": 0.544807106190801,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 462,
+      "bottomRightX": 609,
+      "bottomRightY": 516,
+      "content": "बहुभिर्भयकारैररत्निशब्दो हस्तेऽपि प्रयुक्तः । यथा कादिमते अङ्गुललचणसुखा—\nतैयतुर्भिर्भवैन्मुष्टि वितस्तिस्तैस्त्रिभिर्गुणैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9088808708359127,
+        "minimumContentConfidenceScore": 0.6558059855576881,
+        "blockTypeConfidenceScore": 0.9996370203172751
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 199,
+      "topLeftY": 518,
+      "bottomRightX": 529,
+      "bottomRightY": 544,
+      "content": "अरत्निस्तद्दृश्येन स्याद्वस्तः तद्दृश्यतः शिवे ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8249726046779765,
+        "minimumContentConfidenceScore": 0.5167042985888413,
+        "blockTypeConfidenceScore": 0.999947073876698
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 547,
+      "bottomRightX": 611,
+      "bottomRightY": 656,
+      "content": "काव्यायनेनापि शूल्वे बहुषु स्थलेषु अरत्निशब्दो हस्ते प्रयुक्तः । मन्त्रसुखावच्चा-\nमपि अयुतहोमार्थे द्विहस्तकुष्ठकथने “दशाङ्गुलाधिकाऽरत्निः” इत्युक्तम् । तत्रैव\nलचहोमे च चतुर्हस्तोत्रौ “चतुर्विंशत्यङ्गुलाधिकाऽरत्निः” इति । तेनात्राऽप्यरत्नि-\nशब्दो हस्तमात्रे व्याख्यातः । तदुक्तं वशिष्ठसंहितायाम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9127679667422504,
+        "minimumContentConfidenceScore": 0.528041475531026,
+        "blockTypeConfidenceScore": 0.9999644768920447
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 200,
+      "topLeftY": 658,
+      "bottomRightX": 535,
+      "bottomRightY": 684,
+      "content": "हस्तोत्रताच्च विस्तीर्णां चतुर्हस्तैः समन्ततः । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9261141851872561,
+        "minimumContentConfidenceScore": 0.7447452912304714,
+        "blockTypeConfidenceScore": 0.9999315785515103
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 687,
+      "bottomRightX": 494,
+      "bottomRightY": 713,
+      "content": "मन्त्रसुखावच्चामपि—हृष्टकाभिर्मृदा वाऽपि वेदी दर्पणसन्निभा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.91321287488922,
+        "minimumContentConfidenceScore": 0.7300870193308927,
+        "blockTypeConfidenceScore": 0.9999756818971167
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 239,
+      "topLeftY": 715,
+      "bottomRightX": 592,
+      "bottomRightY": 741,
+      "content": "राजहस्तोच्छ्रया काथ्या विदुषा सिद्धिमिच्छ्रता ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9191559808057609,
+        "minimumContentConfidenceScore": 0.7013267708992948,
+        "blockTypeConfidenceScore": 0.9999525569523512
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 746,
+      "bottomRightX": 381,
+      "bottomRightY": 772,
+      "content": "राजहस्तो मध्यमाङ्गुल्यन्तः । पञ्चरात्रेऽपि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9743488654036759,
+        "minimumContentConfidenceScore": 0.9482132441507335,
+        "blockTypeConfidenceScore": 0.9994713479828099
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 123,
+      "topLeftY": 773,
+      "bottomRightX": 525,
+      "bottomRightY": 798,
+      "content": "वेदी मण्डपस्य त्रिभागतः । चतुर्थांशोच्छ्रितिस्तस्याः । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9845894140856871,
+        "minimumContentConfidenceScore": 0.935080085338752,
+        "blockTypeConfidenceScore": 0.999940398906774
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 802,
+      "bottomRightX": 469,
+      "bottomRightY": 828,
+      "content": "क्रियासारेऽपि—त्रिभागं मण्डपं कृत्वा मध्यभागस्तु वेदिका ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9755831949270917,
+        "minimumContentConfidenceScore": 0.9219258051080917,
+        "blockTypeConfidenceScore": 0.9999365846769599
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 200,
+      "topLeftY": 832,
+      "bottomRightX": 454,
+      "bottomRightY": 857,
+      "content": "हस्तमानं तदुत्सेधं चतुरस्त्रं समं यथा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9502090952785146,
+        "minimumContentConfidenceScore": 0.8031536372534839,
+        "blockTypeConfidenceScore": 0.999800364305984
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 200,
+      "topLeftY": 860,
+      "bottomRightX": 458,
+      "bottomRightY": 887,
+      "content": "पक्षाभिर्वाऽप्यपक्षाभिरिष्टकाभिर्दृढं यथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9605035682463896,
+        "minimumContentConfidenceScore": 0.8819073300199518,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 200,
+      "topLeftY": 888,
+      "bottomRightX": 487,
+      "bottomRightY": 913,
+      "content": "कर्त्तव्या वेदिका चेष्टा तदभावे स्रदाऽपि वा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8648563203329627,
+        "minimumContentConfidenceScore": 0.5417806955165784,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 201,
+      "topLeftY": 915,
+      "bottomRightX": 508,
+      "bottomRightY": 940,
+      "content": "अवक्रपाश्चौ सुखिन्धा दर्पणोदरसन्निभा । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8410292007471404,
+        "minimumContentConfidenceScore": 0.5225161253919205,
+        "blockTypeConfidenceScore": 0.9999685297375228
+      },
+      "type": "text"
+    }
+  ]
+}

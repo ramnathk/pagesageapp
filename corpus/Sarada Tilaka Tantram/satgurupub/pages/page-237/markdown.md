@@ -1,0 +1,8 @@
+74. A triangle is to be drawn by flowers juice and in the middle Bījākṣara. Upon this Fire shall be worshipped and 108 Āhutis shall be sacrificed by ghee.
+75. The existing ghee shall be sprinkled upon the seal made by three metals and if it is upon the body, it can cure any type of diseases caused by Bhūtas, Vetalas, and Kṛtyas.
+76. In the Śaṭkoṇa this mantra is to be written except 'र' on the fore-head. It is to be encircled by two squares (Bhu-and-Pura). Thus this yantra is called enemy of planets' bad results.
+77. In the angles 'र' and ॐ in the triangle. It is drawn in a vessel and cow-ghee is filled. Then a light (flame) may be done by a thread.
+78. By a pot it shall be closed and upon the backside of the pot this yantra is to be written. A diseased person by saturn may be beseated upon this and Japa of Cintāmaṇi mantra is to be done. Any cruel-planet also creates his body immediately by this method.
+79. This mantra is to be written on a Śaṭkoṇa in the angles consonants and घो and ऊ in the conditions, it is to be covered by ॐ and two squares (Bhu and Pura). This yantra can give all goals of life.
+80. A triangle in a Śaṭkoṇa and Sādhya's name in the triangle, Aṅgmantras in six-angles, on eight petals eight letters of Mūlamantra. र, क, ज, म, र, य, घो and ऊ outside Kalā devatās (16 vowels), encircled by क etc. consonants thrice and ल with Nṛsiṁha Mūlamantra also to be written. Which yantra can remove all sorrows and bad results of planets.
+81. Upon this yantra pots may be kept filled with water in the pre-told way and Abhiṣeka may be done for a cure of Kṛtyas bad results.

@@ -1,0 +1,353 @@
+{
+  "index": 5,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 744
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9232449137807232,
+    "minimumPageConfidenceScore": 0.12095097095849719
+  },
+  "blocks": [
+    {
+      "topLeftX": 147,
+      "topLeftY": 90,
+      "bottomRightX": 181,
+      "bottomRightY": 107,
+      "content": "७४४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8678878006542989,
+        "minimumContentConfidenceScore": 0.8678878006542989,
+        "blockTypeConfidenceScore": 0.9998583561106297
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 343,
+      "topLeftY": 83,
+      "bottomRightX": 449,
+      "bottomRightY": 107,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7344633271010506,
+        "minimumContentConfidenceScore": 0.7039171996083518,
+        "blockTypeConfidenceScore": 0.9353216204058286
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 200,
+      "topLeftY": 120,
+      "bottomRightX": 531,
+      "bottomRightY": 152,
+      "content": "एकलचं जपेद्दौजमित्यं मन्तौ विचिन्तयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7978222937006876,
+        "minimumContentConfidenceScore": 0.5728559165808856,
+        "blockTypeConfidenceScore": 0.9977473810667596
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 152,
+      "bottomRightX": 545,
+      "bottomRightY": 187,
+      "content": "च्युतं मधुना सिक्केजुडुयात्तिलतराडुलेः ॥ ५८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8757666907289632,
+        "minimumContentConfidenceScore": 0.6025473035178853,
+        "blockTypeConfidenceScore": 0.9999877215940446
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 187,
+      "bottomRightX": 531,
+      "bottomRightY": 220,
+      "content": "शैवोदिते यजेत्पौठे प्रागङ्गैः षड्भिरिरितैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8986652633135724,
+        "minimumContentConfidenceScore": 0.8053580802937673,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 220,
+      "bottomRightX": 547,
+      "bottomRightY": 253,
+      "content": "हषाद्यमाहिभिः पश्चाल्लोकपालैस्तदायुधैः ॥ ६०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7951374403973114,
+        "minimumContentConfidenceScore": 0.320002015199599,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 255,
+      "bottomRightX": 490,
+      "bottomRightY": 290,
+      "content": "एवमभ्यर्चयेद् देवमर्धनारीश्वरं परम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9660454910616372,
+        "minimumContentConfidenceScore": 0.9209362982384931,
+        "blockTypeConfidenceScore": 0.9999866487378297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 290,
+      "bottomRightX": 560,
+      "bottomRightY": 320,
+      "content": "तेजःकान्तियशोलच्छौवाचां भवति वल्लभः ॥ ६१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9374984824554218,
+        "minimumContentConfidenceScore": 0.8220856100193981,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 326,
+      "bottomRightX": 506,
+      "bottomRightY": 358,
+      "content": "प्रासादाद्यं जपेन्मन्त्रमयुतं रोगशान्तये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9459936178222283,
+        "minimumContentConfidenceScore": 0.8598957348521404,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 359,
+      "bottomRightX": 540,
+      "bottomRightY": 389,
+      "content": "खराहतमिदं बीजं विगलत्परमास्ततम् ॥ ६२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8794527790359663,
+        "minimumContentConfidenceScore": 0.7479226126028818,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 392,
+      "bottomRightX": 537,
+      "bottomRightY": 426,
+      "content": "चन्द्रविम्बस्थितं मूर्ध्नि ध्यातं खेडगदापहम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9290343946944415,
+        "minimumContentConfidenceScore": 0.7846128666743226,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 429,
+      "bottomRightX": 584,
+      "bottomRightY": 462,
+      "content": "प्रतिलोमात्स्वरावीतं बीजं वङ्गिण्डै स्थितम् ॥ ६३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8987075722293346,
+        "minimumContentConfidenceScore": 0.4618515502220556,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 466,
+      "bottomRightX": 541,
+      "bottomRightY": 498,
+      "content": "रेफादिव्यञ्जनोल्लासि षट्कोषाभिहतं बहिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.93337215603921,
+        "minimumContentConfidenceScore": 0.8459076283470609,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 500,
+      "bottomRightX": 577,
+      "bottomRightY": 535,
+      "content": "भूतार्त्तस्य स्मृतं मूर्ध्नि भूतमाशु विनाशयेत् ॥ ६४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9346160765030558,
+        "minimumContentConfidenceScore": 0.7321233094847376,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 537,
+      "bottomRightX": 565,
+      "bottomRightY": 571,
+      "content": "बीजं चन्द्रगतं वीतं खरैः षोडशभिः क्रमात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.920352335098067,
+        "minimumContentConfidenceScore": 0.7429251003095403,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 574,
+      "bottomRightX": 550,
+      "bottomRightY": 606,
+      "content": "गलत्परमुधापूरं नेत्रे ध्यातं रुजं हरेत् ॥ ६५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9122474038409931,
+        "minimumContentConfidenceScore": 0.8025654621944055,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 609,
+      "bottomRightX": 529,
+      "bottomRightY": 644,
+      "content": "एवमेव स्मृतं बीजं कुच्ची शूलादिरोगहृत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9050070390378594,
+        "minimumContentConfidenceScore": 0.5613798439508592,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 203,
+      "topLeftY": 646,
+      "bottomRightX": 560,
+      "bottomRightY": 679,
+      "content": "स्फोटे विषज्वरे दाहे मोहे शौर्यगदे भमे ॥ ६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8569735044145133,
+        "minimumContentConfidenceScore": 0.5864858881596259,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 683,
+      "bottomRightX": 584,
+      "bottomRightY": 709,
+      "content": "यदाहुराचार्याः—हावभावललिताधनारिकं भीषणाधमयवा महेश्वरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8946128898536699,
+        "minimumContentConfidenceScore": 0.7857481791066766,
+        "blockTypeConfidenceScore": 0.9979120074921832
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 256,
+      "topLeftY": 712,
+      "bottomRightX": 649,
+      "bottomRightY": 739,
+      "content": "पाशसीत्पलकपालशूलिनं चिन्तयेज्जपविधौ विभूतये ॥ इति ॥५८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9340354335371286,
+        "minimumContentConfidenceScore": 0.8140037218704819,
+        "blockTypeConfidenceScore": 0.9990721022164776
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 175,
+      "topLeftY": 740,
+      "bottomRightX": 618,
+      "bottomRightY": 766,
+      "content": "यजेत्पौठे । उमेशमित्यर्थः । परमर्धनारीश्वरम् एवमभ्यर्चयेदित्यन्त्रयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.951824343847487,
+        "minimumContentConfidenceScore": 0.792379620130209,
+        "blockTypeConfidenceScore": 0.9999713905890374
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 767,
+      "bottomRightX": 640,
+      "bottomRightY": 822,
+      "content": "एवसुपदेशमार्गैषित्यर्थः । तत्र शैवं पीठं सम्पूज्याहैनारीश्वरमावाह्याऽभ्यर्च्याऽङ्गैः\nप्रथमावरणं राघष्टवर्णैर्द्वितीयं माळभिः हतोर्यं तदनु लोकपालैर्वज्याद्यैच् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7869413288669814,
+        "minimumContentConfidenceScore": 0.43403489404436363,
+        "blockTypeConfidenceScore": 0.9999883176260755
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 823,
+      "bottomRightX": 539,
+      "bottomRightY": 852,
+      "content": "तदुक्तमाचार्यैः—भारभ्यादिज्वलनमथ दिक्कसंखैरष्टभिर्मनोर्वर्णैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8454901693749387,
+        "minimumContentConfidenceScore": 0.7118455513937373,
+        "blockTypeConfidenceScore": 0.9999880792130387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 245,
+      "topLeftY": 856,
+      "bottomRightX": 620,
+      "bottomRightY": 880,
+      "content": "भाराधयेच् माळभिरिति संप्रोक्तः प्रयोगविधिरपरः ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9432609376680147,
+        "minimumContentConfidenceScore": 0.783045004402424,
+        "blockTypeConfidenceScore": 0.9995992598036237
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 882,
+      "bottomRightX": 640,
+      "bottomRightY": 940,
+      "content": "चन्द्रविम्बस्थितं ठकारखं मूर्ध्नि ध्यातं विषार्त्तस्वेति शेषः । वङ्गिण्डै इति ।\nउर्ध्वाये त्रिकोणै । रेफादिति रक्पमरयानि ॥ ५८॥६०॥६१॥६२॥६३॥६४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8896259180654082,
+        "minimumContentConfidenceScore": 0.5895572932179923,
+        "blockTypeConfidenceScore": 0.9999493386194785
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 942,
+      "bottomRightX": 640,
+      "bottomRightY": 969,
+      "content": "चन्द्रगतं ठकारगम् । एवमेवेति ठकारगं स्वराहतं गलत्परमुधारूपमिति ॥६५॥६६॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9024700355888728,
+        "minimumContentConfidenceScore": 0.588635967241106,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "text"
+    }
+  ]
+}

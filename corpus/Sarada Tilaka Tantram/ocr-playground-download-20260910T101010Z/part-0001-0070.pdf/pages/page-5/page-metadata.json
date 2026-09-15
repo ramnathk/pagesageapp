@@ -1,0 +1,106 @@
+{
+  "index": 4,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 749
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9736684457095127,
+    "minimumPageConfidenceScore": 0.2880016344942162
+  },
+  "blocks": [
+    {
+      "topLeftX": 283,
+      "topLeftY": 65,
+      "bottomRightX": 484,
+      "bottomRightY": 89,
+      "content": "# INTRODUCTION.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7810787410064266,
+        "minimumContentConfidenceScore": 0.5621681255483849,
+        "blockTypeConfidenceScore": 0.9995030251610733
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 111,
+      "bottomRightX": 647,
+      "bottomRightY": 453,
+      "content": "The text alone of this book was first published by Rasikamohana Chattopādhyāya, who brought out so many Tantrik works, from Calcutta, in the Bengali year 1285 (A. D. 1880), and it was printed in the Bengali character. Shortly thereafter Pandit Jīvānanda Vidyāsāgara brought out an edition in Devanāgara character. The first edition printed (in Benares) along with the commentary of Rāghavabhatta was in the Samvat era 1953 (A. D. 1886). This book was also published along with a commentary named Gūdhārthadīpikā by Mādhavabhatta in the Samvat era 1941. This latter commentary is older than that of Rāghavabhatta, for Rāghava in some places cites it and controverts its interpretation. Rāghava says that he wrote his commentary in the Samvat year 1551 (A. D. 1484).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969099108259954,
+        "minimumContentConfidenceScore": 0.9101073101661384,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 443,
+      "bottomRightX": 651,
+      "bottomRightY": 666,
+      "content": "The present edition is published in compliance with the desire of His Highness the late Mahārājādhirāja Rameshwar Singh of Darbhanga, the President of the Āgamānusandhānasamiti. His knowledge of, and reverence for, the Brahmanik scriptures were very great, and being a great admirer of Rāghava's commentary he felt that a better presentment of the book was desirable. The Benares edition was evidently based on a single manuscript, and suffers in consequence. We have had the advantage of consulting the following manuscripts :—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9950363852051991,
+        "minimumContentConfidenceScore": 0.7383652859185402,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 657,
+      "bottomRightX": 651,
+      "bottomRightY": 736,
+      "content": "(1) Manuscript loaned by the Asiatic Society of Bengal through the courtesy of its erudite Secretary Mr. Johan van Manen, C.I.E.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973926823736764,
+        "minimumContentConfidenceScore": 0.9567597738370807,
+        "blockTypeConfidenceScore": 0.4989960739553969
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 728,
+      "bottomRightX": 651,
+      "bottomRightY": 808,
+      "content": "(2) Manuscript loaned by Kumar Sharat Kumāra Roy, M.A., of Dighapatia, Founder and President of the Varendra Research Society, Rajshahi, Bengal.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994171256394495,
+        "minimumContentConfidenceScore": 0.9956823464757893,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 799,
+      "bottomRightX": 651,
+      "bottomRightY": 858,
+      "content": "(3) A summary of Rāghava's commentary presented to us by Rai Ishvari Prasad of Kāliyasthāna, Patna.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9725101501024811,
+        "minimumContentConfidenceScore": 0.7008916331809535,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 847,
+      "bottomRightX": 649,
+      "bottomRightY": 905,
+      "content": "(4) A manuscript belonging to Pandit Amūlya Charana Vidyābhūshana, a copy of which was obtained.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9926929470885322,
+        "minimumContentConfidenceScore": 0.9334487533773534,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    }
+  ]
+}

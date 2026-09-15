@@ -1,0 +1,301 @@
+{
+  "index": 23,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1019,
+    "width": 727
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9290366208009776,
+    "minimumPageConfidenceScore": 0.12258786271470044
+  },
+  "blocks": [
+    {
+      "topLeftX": 180,
+      "topLeftY": 89,
+      "bottomRightX": 214,
+      "bottomRightY": 109,
+      "content": "५५६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9560391045198994,
+        "minimumContentConfidenceScore": 0.9560391045198994,
+        "blockTypeConfidenceScore": 0.9988328821945962
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 383,
+      "topLeftY": 82,
+      "bottomRightX": 490,
+      "bottomRightY": 105,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7860328066536706,
+        "minimumContentConfidenceScore": 0.756130633854389,
+        "blockTypeConfidenceScore": 0.974033143067977
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 120,
+      "bottomRightX": 532,
+      "bottomRightY": 151,
+      "content": "चतुःसहस्रसंयुतां चत्वारिंशत्प्रहस्रकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8735585658182806,
+        "minimumContentConfidenceScore": 0.8024345232384655,
+        "blockTypeConfidenceScore": 0.9837763727446684
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 151,
+      "bottomRightX": 612,
+      "bottomRightY": 212,
+      "content": "दशांशं जुहुयाद् द्रव्यैरष्टाभिर्मीदकादिभिः ॥ ३८\nतप्यैर्द्विनशो नित्यं प्रागुक्तेनैव वर्त्मना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8674539079654995,
+        "minimumContentConfidenceScore": 0.5047726010350991,
+        "blockTypeConfidenceScore": 0.9998860489022633
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 214,
+      "bottomRightX": 592,
+      "bottomRightY": 245,
+      "content": "प्रागुक्ते पूजयेत्पीठे विधिना गणनायकम् ॥ ४०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9386461966960572,
+        "minimumContentConfidenceScore": 0.8233634879990556,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 245,
+      "bottomRightX": 563,
+      "bottomRightY": 275,
+      "content": "त्रिकोणवाच्ये पूर्वादि चतुर्दिवु समर्चयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7942377898196382,
+        "minimumContentConfidenceScore": 0.6261256078894507,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 275,
+      "bottomRightX": 590,
+      "bottomRightY": 307,
+      "content": "चयस्यविल्वहत्वाधः श्रियं श्रीपतिमर्चयेत् ॥ ४१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.888675283662016,
+        "minimumContentConfidenceScore": 0.47151211406943244,
+        "blockTypeConfidenceScore": 0.9999923706636761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 313,
+      "bottomRightX": 535,
+      "bottomRightY": 343,
+      "content": "पद्मयुग्मधरा पद्मा शङ्खचक्रधरो हरिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9801571049118248,
+        "minimumContentConfidenceScore": 0.9515639144224293,
+        "blockTypeConfidenceScore": 0.9999434979901243
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 343,
+      "bottomRightX": 606,
+      "bottomRightY": 373,
+      "content": "दक्षिणे वटहत्वाधो गौरीं गौरीपतिं यजेत् ॥ ४२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9136766103768414,
+        "minimumContentConfidenceScore": 0.7133942684611629,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 373,
+      "bottomRightX": 552,
+      "bottomRightY": 406,
+      "content": "पाशाङ्कुशधरा गौरी टङ्कशूलधरो हरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9505295895242056,
+        "minimumContentConfidenceScore": 0.7999979589716933,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 406,
+      "bottomRightX": 613,
+      "bottomRightY": 437,
+      "content": "पश्चिमे पिप्पलस्याऽधो रतिं रतिपतिं यजेत् ॥ ४३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9406875603068195,
+        "minimumContentConfidenceScore": 0.7723858662263305,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 438,
+      "bottomRightX": 571,
+      "bottomRightY": 465,
+      "content": "रतिरुत्पलहस्ताख्या कोदण्डास्त्रधरः स्मरः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9174376059394285,
+        "minimumContentConfidenceScore": 0.7940135576847923,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 465,
+      "bottomRightX": 623,
+      "bottomRightY": 500,
+      "content": "सौम्ये प्रियङ्गुहत्वाधो महीं पोत्रिणमर्चयेत् ॥ ४४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8439481647026384,
+        "minimumContentConfidenceScore": 0.5485429914211665,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 502,
+      "bottomRightX": 539,
+      "bottomRightY": 534,
+      "content": "शुकत्रीह्यग्रहस्ता भूर्गदाचक्रधरः पतिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9059122470540207,
+        "minimumContentConfidenceScore": 0.689425567680488,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 534,
+      "bottomRightX": 580,
+      "bottomRightY": 566,
+      "content": "देवाग्रे पूजयेद्वच्छीसहितं गोपनायकम् ॥ ४५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9172777873971578,
+        "minimumContentConfidenceScore": 0.6434071762553515,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 570,
+      "bottomRightX": 632,
+      "bottomRightY": 603,
+      "content": "षट्सु कोणेषु सम्पूज्या चामोदायाः प्रियान्विताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.927977290652774,
+        "minimumContentConfidenceScore": 0.8093500806531871,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 603,
+      "bottomRightX": 590,
+      "bottomRightY": 634,
+      "content": "चामोदं सिद्धिसहितमयकोणे समर्चयेत् ॥ ४६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9675362167593118,
+        "minimumContentConfidenceScore": 0.8416979137291264,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 638,
+      "bottomRightX": 567,
+      "bottomRightY": 669,
+      "content": "सप्तह्या युतमभ्यर्चेत् प्रमोदं वङ्किकोणतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7989223953215147,
+        "minimumContentConfidenceScore": 0.4675949024869988,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 669,
+      "bottomRightX": 596,
+      "bottomRightY": 702,
+      "content": "सुमुखं कान्तिसंयुक्तमीशकोणे समर्चयेत् ॥ ४७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9551527700720559,
+        "minimumContentConfidenceScore": 0.8527138258227326,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 708,
+      "bottomRightX": 613,
+      "bottomRightY": 732,
+      "content": "पुष्टिमन्त्रजप उन्नः । स गुरुसुखादवगन्तव्यः ॥ ३५॥३६॥३७॥३८॥३८॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8624460512119235,
+        "minimumContentConfidenceScore": 0.4361593610086692,
+        "blockTypeConfidenceScore": 0.9443568909390271
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 733,
+      "bottomRightX": 683,
+      "bottomRightY": 844,
+      "content": "प्राकृप्रोक्तेनेति । चतुःशतं चतुचत्वारिंशहारमित्यर्थः । प्रागुक्ते पीठे इति ।\nपूर्व्यमन्त्रोक्ताः पीठशक्तयः पीठमन्त्रास्वात्रापि ज्ञेया इत्यर्थः । गणनायकं पूजयेदिति\nत्रिकोण इति शेषः । विधिनेति वच्छमाधिन । यन्त्रं तु ध्यानावसर एवोक्तम् ।\nसावरणमिति शेषः ॥ ४० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.912290729223368,
+        "minimumContentConfidenceScore": 0.5074589511392079,
+        "blockTypeConfidenceScore": 0.9997394763702844
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 848,
+      "bottomRightX": 686,
+      "bottomRightY": 960,
+      "content": "पञ्चमियुनपूजामाह त्रिकोणेति । टङ्कः परशुः । उत्पलयुक्तौ हस्तौ\nताभ्यामाख्या । चस्त्रं वाणः । पोत्रिणं वराहम् । वङ्किकोणतः इति ।\nपुरःकल्पितपूर्व्येदिगपेचया यो वङ्किकोणस्त्वेत्यर्थः । एवमीशकोण इत्यत्रापि ।\nएवं पश्चिमनेक्टेतवायुकोणेष्वपि ज्ञेयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9369636904086283,
+        "minimumContentConfidenceScore": 0.6611478822526052,
+        "blockTypeConfidenceScore": 0.9999511265788857
+      },
+      "type": "text"
+    }
+  ]
+}

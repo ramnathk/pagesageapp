@@ -1,0 +1,327 @@
+{
+  "index": 10,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1020,
+    "width": 719
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9285040121668161,
+    "minimumPageConfidenceScore": 0.12605871479196146
+  },
+  "blocks": [
+    {
+      "topLeftX": 275,
+      "topLeftY": 69,
+      "bottomRightX": 374,
+      "bottomRightY": 90,
+      "content": "सप्तमः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9293764720778602,
+        "minimumContentConfidenceScore": 0.8390830679469683,
+        "blockTypeConfidenceScore": 0.9884806242778319
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 548,
+      "topLeftY": 69,
+      "bottomRightX": 581,
+      "bottomRightY": 89,
+      "content": "४०३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8584420299941594,
+        "minimumContentConfidenceScore": 0.8584420299941594,
+        "blockTypeConfidenceScore": 0.9999991747059936
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 153,
+      "topLeftY": 103,
+      "bottomRightX": 442,
+      "bottomRightY": 134,
+      "content": "तरुणशकलमिन्दोर्विभती शुभकान्तिः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9014933528835145,
+        "minimumContentConfidenceScore": 0.8773243977248414,
+        "blockTypeConfidenceScore": 0.9905327613169422
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 139,
+      "bottomRightX": 468,
+      "bottomRightY": 172,
+      "content": "कुचभरनमिताङ्गी सन्निषखा सिताङ्गे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8516989782150027,
+        "minimumContentConfidenceScore": 0.645990142070619,
+        "blockTypeConfidenceScore": 0.9999778275635193
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 177,
+      "bottomRightX": 419,
+      "bottomRightY": 207,
+      "content": "निजकरकमलोद्यज्ञे खनीपुस्तकश्रीः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8282489056081512,
+        "minimumContentConfidenceScore": 0.7160097069501222,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 212,
+      "bottomRightX": 499,
+      "bottomRightY": 245,
+      "content": "सकलविभवसिद्धै पातु वाग्देवता नः ॥ ६७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8974699258103643,
+        "minimumContentConfidenceScore": 0.5737996205623076,
+        "blockTypeConfidenceScore": 0.9996243934539321
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 251,
+      "bottomRightX": 435,
+      "bottomRightY": 280,
+      "content": "दशलचं जपेन्मन्तं दशांशं जुहुयात्ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8374397403122327,
+        "minimumContentConfidenceScore": 0.6245078869227593,
+        "blockTypeConfidenceScore": 0.9993571601955027
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 284,
+      "bottomRightX": 489,
+      "bottomRightY": 318,
+      "content": "पुगडरीकैः पयोभ्यक्तैस्तिलेर्वा मधुरासुतैः ॥ ६८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.867261858445851,
+        "minimumContentConfidenceScore": 0.7246837728873632,
+        "blockTypeConfidenceScore": 0.999979258013377
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 321,
+      "bottomRightX": 474,
+      "bottomRightY": 352,
+      "content": "माहकोदीरिते पीठे वागीशौमर्चयेत् सुधीः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8578141073934556,
+        "minimumContentConfidenceScore": 0.5746918280593633,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 356,
+      "bottomRightX": 503,
+      "bottomRightY": 393,
+      "content": "वर्णाज्जेनासनं दद्यान्मूर्तिं मूलेन कल्पयेत् ॥ ६९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9086253723086778,
+        "minimumContentConfidenceScore": 0.7634354168166873,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 396,
+      "bottomRightX": 492,
+      "bottomRightY": 427,
+      "content": "चादावङ्गानि सम्पूज्य पञ्चाच्छक्तीरिमा यजेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9191715026013025,
+        "minimumContentConfidenceScore": 0.7358687678722887,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 432,
+      "bottomRightX": 561,
+      "bottomRightY": 465,
+      "content": "योगा सत्या च विमला ज्ञाना बुद्धिः स्मृतिः पुनः ॥ ७०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9803194782851632,
+        "minimumContentConfidenceScore": 0.9302911014696271,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 468,
+      "bottomRightX": 458,
+      "bottomRightY": 498,
+      "content": "मेधा प्रज्ञा च पत्रेषु मुद्रापुस्तकधारिणीः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9249652388553936,
+        "minimumContentConfidenceScore": 0.593419489265652,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 503,
+      "bottomRightX": 528,
+      "bottomRightY": 534,
+      "content": "दलाग्रेषु समभ्यर्च्यां ब्राह्मणाद्यास्ता यथाविधि ॥ ७१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8922254368993546,
+        "minimumContentConfidenceScore": 0.7614802400555327,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 540,
+      "bottomRightX": 489,
+      "bottomRightY": 570,
+      "content": "लाकपाला बहिः पूज्यास्तेषामस्त्राणि तद्दहिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.845315189392079,
+        "minimumContentConfidenceScore": 0.6350757781338119,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 573,
+      "bottomRightX": 474,
+      "bottomRightY": 604,
+      "content": "एवं सम्पूजयेन्मन्त्रौ जपहोमादितत्वरः ॥ ७२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9164983423911022,
+        "minimumContentConfidenceScore": 0.7683228765477962,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 608,
+      "bottomRightX": 440,
+      "bottomRightY": 638,
+      "content": "ब्रह्मचर्यरतः शुहः शुहदन्तनखादिकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8459564551168852,
+        "minimumContentConfidenceScore": 0.5012832710325913,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 640,
+      "bottomRightX": 492,
+      "bottomRightY": 671,
+      "content": "संस्मरन् सर्व्ववनिताः सततं देवताधिया ॥ ७३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9216272451002919,
+        "minimumContentConfidenceScore": 0.7040296932906613,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 675,
+      "bottomRightX": 584,
+      "bottomRightY": 731,
+      "content": "तरुणेति । तरुणशकलं बालखण्डम् । करकमलेलुपमितसमासः । दले\nलेखनी वामि पुस्तकमित्यायुधध्यानम् ॥ ६७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9004769531629602,
+        "minimumContentConfidenceScore": 0.43990914738732534,
+        "blockTypeConfidenceScore": 0.9969261294610621
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 732,
+      "bottomRightX": 584,
+      "bottomRightY": 788,
+      "content": "सुधीरित्यनेनावाहनादिश्लोकेषु स्त्रीलिङ्गयोग उज्ञः । पीठमन्त्रमुहरति वर्णाने-\nनेति । ह्यसौः वाग्वादिनीयोगपीठाय नमः इति प्रयोगः ॥ ६८॥६८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8355021055674384,
+        "minimumContentConfidenceScore": 0.3895757648994871,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 71,
+      "topLeftY": 789,
+      "bottomRightX": 584,
+      "bottomRightY": 875,
+      "content": "पञ्चाच्छक्तीरिति । पञ्चादिति चतुर्थावरणे । तेनादावङ्गाहृतिः कर्णिकायाम् ।\nद्वितीया स्वरहृद्घाष्टकेन । लतौयाऽष्टवर्गैः । चतुर्थी योगादिशक्तिभिः । दक्षिणादित\nइति यावत् । तासां ध्यानमुक्तमीशानशिवेन—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9165338260810477,
+        "minimumContentConfidenceScore": 0.5571489210834799,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 878,
+      "bottomRightX": 429,
+      "bottomRightY": 904,
+      "content": "सपुस्तकजपस्रजो विमलहारमत्युज्ज्वलाः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.860820210405341,
+        "minimumContentConfidenceScore": 0.7939677972246337,
+        "blockTypeConfidenceScore": 0.9941551989887327
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 907,
+      "bottomRightX": 438,
+      "bottomRightY": 930,
+      "content": "शशाङ्कसहशप्रभाः प्रतिदलस्थिताः शक्तयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9065004823818525,
+        "minimumContentConfidenceScore": 0.8022116715723181,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 933,
+      "bottomRightX": 505,
+      "bottomRightY": 961,
+      "content": "चतुर्थहृतिगा यजेत् कथितदक्षिणाशादिकाः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9560125973571768,
+        "minimumContentConfidenceScore": 0.8687244031548477,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "text"
+    }
+  ]
+}

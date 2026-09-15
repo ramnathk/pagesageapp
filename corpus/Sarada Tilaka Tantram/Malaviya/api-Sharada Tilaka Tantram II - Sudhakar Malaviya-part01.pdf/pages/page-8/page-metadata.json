@@ -1,0 +1,68 @@
+{
+  "index": 7,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1022,
+    "width": 615
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9372027748886803,
+    "minimumPageConfidenceScore": 0.19895047318338263,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 235,
+      "topLeftY": 204,
+      "bottomRightX": 305,
+      "bottomRightY": 232,
+      "content": "# समर्पणम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951476451565755,
+        "minimumContentConfidenceScore": 0.9924226193336777,
+        "blockTypeConfidenceScore": 0.7476095334573906
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 95,
+      "topLeftY": 260,
+      "bottomRightX": 462,
+      "bottomRightY": 745,
+      "content": "![img-4.jpeg](img-4.jpeg)",
+      "imageId": "img-4.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 54,
+      "topLeftY": 780,
+      "bottomRightX": 473,
+      "bottomRightY": 805,
+      "content": "पीताम्बरापीठ दतिया के स्वामी जी को समर्पित श्रद्धा सुमन *",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909028220250109,
+        "minimumContentConfidenceScore": 0.9315715473403638,
+        "blockTypeConfidenceScore": 0.927529768281431
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 371,
+      "topLeftY": 812,
+      "bottomRightX": 507,
+      "bottomRightY": 837,
+      "content": "— सुधाकर मालवीय",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9816869837224708,
+        "minimumContentConfidenceScore": 0.9481730130042333,
+        "blockTypeConfidenceScore": 0.999653221266674
+      },
+      "type": "text"
+    }
+  ]
+}

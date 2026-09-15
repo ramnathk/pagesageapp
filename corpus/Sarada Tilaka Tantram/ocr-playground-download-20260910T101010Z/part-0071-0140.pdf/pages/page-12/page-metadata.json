@@ -1,0 +1,148 @@
+{
+  "index": 11,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1021,
+    "width": 722
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9474218314144521,
+    "minimumPageConfidenceScore": 0.07365033622636018
+  },
+  "blocks": [
+    {
+      "topLeftX": 137,
+      "topLeftY": 36,
+      "bottomRightX": 152,
+      "bottomRightY": 53,
+      "content": "८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9003310859274123,
+        "minimumContentConfidenceScore": 0.9003310859274123,
+        "blockTypeConfidenceScore": 0.9715665143283679
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 342,
+      "topLeftY": 34,
+      "bottomRightX": 450,
+      "bottomRightY": 57,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8720536840484027,
+        "minimumContentConfidenceScore": 0.7524187198074676,
+        "blockTypeConfidenceScore": 0.7844004624842471
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 71,
+      "bottomRightX": 190,
+      "bottomRightY": 95,
+      "content": "विषया:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8712433518798982,
+        "minimumContentConfidenceScore": 0.8712433518798982,
+        "blockTypeConfidenceScore": 0.5761587828328661
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 332,
+      "topLeftY": 71,
+      "bottomRightX": 382,
+      "bottomRightY": 95,
+      "content": "पृष्ठाङ्कः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7791140955921706,
+        "minimumContentConfidenceScore": 0.7791140955921706,
+        "blockTypeConfidenceScore": 0.9978528922069388
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 397,
+      "topLeftY": 71,
+      "bottomRightX": 450,
+      "bottomRightY": 95,
+      "content": "विषया:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993878663727689,
+        "minimumContentConfidenceScore": 0.9993878663727689,
+        "blockTypeConfidenceScore": 0.9999846222381212
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 594,
+      "topLeftY": 71,
+      "bottomRightX": 644,
+      "bottomRightY": 95,
+      "content": "पृष्ठाङ्कः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998210766979662,
+        "minimumContentConfidenceScore": 0.9998210766979662,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 137,
+      "topLeftY": 102,
+      "bottomRightX": 382,
+      "bottomRightY": 915,
+      "content": "|  ❁ ज्ञानसुद्रा । पुस्तकसुद्रा | ”  |\n| --- | --- |\n|  ❁ प्रकारादिमाटकावर्णध्यानम् | ३५८  |\n|  अचरन्यासस्थानानि | ३६१  |\n|  पुरचरणम् | ३६२  |\n|  माटकाचक्रमम् | ३६३  |\n|  पीठग्रह्यः | ”  |\n|  ❁ पीठग्रह्यानां ध्यानम् | ”  |\n|  आवरणदेवतानामानि | ३६४  |\n|  ब्राह्मणादीनां ध्यानकथनम् | ३६५  |\n|  ❁ ब्राह्मणादीनां बीजानि | ”  |\n|  सृष्टिन्यासः । स्थितिन्यासः | ३६६  |\n|  वर्णेश्वरीध्यानम् | ”  |\n|  संहारन्यासः | ३६७  |\n|  संहारमाटकाध्यानम् | ”  |\n|  असा ऋष्यादि | ३६८  |\n|  भारदाध्यानम् | ”  |\n|  श्रीकण्ठमाटकाप्रकरणम् | ”  |\n|  ऋष्यादि | ३६८  |\n|  अष्टौम्बिकेशध्यानम् | ३७१  |\n|  केशवादिमाटकान्यासः | ”  |\n|  ❁ वर्णनायिकानामानि | ”  |\n|  ❁ कामरतिध्यानम् | ”  |\n|  ❁ गणपतिस्थीध्यानम् | ”  |\n|  अष्टौलक्ष्मीध्यानम् | ३७२  |\n|  विष्णुजननीध्यानम् | ३७३  |\n|  महालक्ष्मीध्यानम् | ”  |\n|  समस्तजननीध्यानम् | ३७४  |\n|  ❁ वर्णजननीध्यानम् | ”  |\n|  सञ्चोष्टनीध्यानम् | ३७५  |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9240105409813912,
+        "minimumContentConfidenceScore": 0.6772032586458597,
+        "blockTypeConfidenceScore": 0.47374052382548526
+      },
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 102,
+      "bottomRightX": 644,
+      "bottomRightY": 439,
+      "content": "|  ब्राह्मणादीनां | ३७६  |\n| --- | --- |\n|  प्रपञ्चयागः | ३७७  |\n|  काम्यकर्मकथनम् | ३७८  |\n|  ❁ मधुरव्रयम् | ३८०  |\n|  अभिचारहरहीमः | ३८१  |\n|  ❁ माटकाचराणास्वपादि | ”  |\n|  ब्राह्मीच्छतपाकप्रकारः | ३८२  |\n|  ❁ तन्नायुर्वेदोक्तवचनानि | ”  |\n|  माटकापूजा | ३८३  |\n|  त्रिशक्तिसुद्रिका | ३८५  |\n|  नवरत्नसुद्रिका | ३८६  |\n|  माटकाधारणयन्त्रम् | ३८७  |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9270647318977805,
+        "minimumContentConfidenceScore": 0.8554200391074311,
+        "blockTypeConfidenceScore": 0.9983801895587778
+      },
+      "type": "table",
+      "tableId": null
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 459,
+      "bottomRightX": 575,
+      "bottomRightY": 484,
+      "content": "सप्तमः पटलः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7951608965817274,
+        "minimumContentConfidenceScore": 0.6214278744789752,
+        "blockTypeConfidenceScore": 0.5239252939063294
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 395,
+      "topLeftY": 497,
+      "bottomRightX": 641,
+      "bottomRightY": 915,
+      "content": "|  अथ भूतलिपिप्रकरणम् | ३८८  |\n| --- | --- |\n|  भूतलिपिमन्त्रः | ”  |\n|  नववर्गोच्चरकथनम् | ”  |\n|  वर्णानां भूतात्मकत्वम् | ”  |\n|  नववर्गदेवताः | ३८०  |\n|  लिपितरुस्तरूपम् | ”  |\n|  वागीश्वरीध्यानम् | ३८१  |\n|  पुरचरणम् | ३८२  |\n|  अङ्गावरणदेवताः | ३८३  |\n|  होमादिविधिः | ३८६  |\n|  वियदृयन्त्रम् | ”  |\n|  ❁ भूतराशिषु अष्टोदयः | ३८७  |\n|  वायव्ययन्त्रम् | ३८८  |\n|  ❁ नचतसुखसैविचारः | ”  |\n|  आमेययन्त्रम् | ३८८  |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9156368791948069,
+        "minimumContentConfidenceScore": 0.838886115853802,
+        "blockTypeConfidenceScore": 0.9999697217572346
+      },
+      "type": "table",
+      "tableId": null
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "index": 42,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1023,
+    "width": 722
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.92292145700645,
+    "minimumPageConfidenceScore": 0.10747486057234124
+  },
+  "blocks": [
+    {
+      "topLeftX": 264,
+      "topLeftY": 23,
+      "bottomRightX": 359,
+      "bottomRightY": 42,
+      "content": "प्रथमः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9621394448207647,
+        "minimumContentConfidenceScore": 0.9189354567850397,
+        "blockTypeConfidenceScore": 0.9985102871590787
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 541,
+      "topLeftY": 25,
+      "bottomRightX": 564,
+      "bottomRightY": 43,
+      "content": "१५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8847160736892172,
+        "minimumContentConfidenceScore": 0.8847160736892172,
+        "blockTypeConfidenceScore": 0.999999889960675
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 52,
+      "bottomRightX": 468,
+      "bottomRightY": 88,
+      "content": "निर्गुणः सगुणश्चेति शिवो ज्ञेयः सनातनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9500081034438076,
+        "minimumContentConfidenceScore": 0.8499590233156861,
+        "blockTypeConfidenceScore": 0.8661362957277838
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 90,
+      "bottomRightX": 486,
+      "bottomRightY": 127,
+      "content": "निर्गुणः प्रह्लतरन्यः सगुणः सकलः स्मृतः ॥ ६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8972413471308577,
+        "minimumContentConfidenceScore": 0.4252985755480545,
+        "blockTypeConfidenceScore": 0.9998283680800286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 58,
+      "topLeftY": 131,
+      "bottomRightX": 567,
+      "bottomRightY": 269,
+      "content": "सच्चादेः प्रधानाप्रधानस्य समुच्चये । मन्त्रयन्त्राणामित्येकपदोपादानेऽपि सुन्यादीनां\nयथायोगं सम्बन्धः । तत्र सुनिच्छन्दसी होमतर्पणि च मन्त्र एव । देवतादीनि\nभ्रन्थान्युभयत्वापि । सन्नातपातलु यन्त्रे तदुपलचितेषु प्रतिकृतिकुञ्चशिलाप्रतिमा-\nगुलिकातैलष्टतादिषु सम्बन्धते । एतानि देवतोपासकस्य स्मूलरूपतयोक्तानि ।\nयेषां सूक्ष्मरूपं यथा । यदाहुः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8685144909645254,
+        "minimumContentConfidenceScore": 0.4106384380791656,
+        "blockTypeConfidenceScore": 0.9998934382484954
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 162,
+      "topLeftY": 272,
+      "bottomRightX": 436,
+      "bottomRightY": 298,
+      "content": "स्वाक्तैव देवता प्रोक्ता मनोन्ना विश्वविद्यहा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7732449347050855,
+        "minimumContentConfidenceScore": 0.540257980624297,
+        "blockTypeConfidenceScore": 0.7539736891236954
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 301,
+      "bottomRightX": 439,
+      "bottomRightY": 327,
+      "content": "न्यासस्तु देवताकलात् स्वाक्तनो देहकल्पना ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.833397282471835,
+        "minimumContentConfidenceScore": 0.6493891996198502,
+        "blockTypeConfidenceScore": 0.9999731786297104
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 330,
+      "bottomRightX": 399,
+      "bottomRightY": 355,
+      "content": "जपस्तन्त्रयतारूपभावनं सम्यगौस्तिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8099331543046148,
+        "minimumContentConfidenceScore": 0.6330813454549126,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 359,
+      "bottomRightX": 415,
+      "bottomRightY": 384,
+      "content": "पूजा तु चञ्चललेऽपि तन्त्रयन्त्राप्रमत्तता ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.932519596170669,
+        "minimumContentConfidenceScore": 0.7484599874363587,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 388,
+      "bottomRightX": 436,
+      "bottomRightY": 412,
+      "content": "होमो विश्वविकल्पानामाकन्यस्तमयो मतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8910290472866147,
+        "minimumContentConfidenceScore": 0.8222895464670886,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 415,
+      "bottomRightX": 409,
+      "bottomRightY": 442,
+      "content": "एषामन्योन्यसम्भेलभावनं तर्पणं स्मृतम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9392399706126742,
+        "minimumContentConfidenceScore": 0.7796746518309026,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 444,
+      "bottomRightX": 451,
+      "bottomRightY": 469,
+      "content": "अभिषेकस्तु विद्या स्वादाकैव स्वाश्रयो महान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8173743042901734,
+        "minimumContentConfidenceScore": 0.5865664112338982,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 472,
+      "bottomRightX": 444,
+      "bottomRightY": 499,
+      "content": "प्रयोगाः स्वरूपाधीनां हेतोः स्वाक्तविमर्शनम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.962556405616603,
+        "minimumContentConfidenceScore": 0.9069056476324601,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 501,
+      "bottomRightX": 428,
+      "bottomRightY": 525,
+      "content": "सन्ध्यासु भजनं तासामादिमध्यान्तवर्जनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9288945037478642,
+        "minimumContentConfidenceScore": 0.7873893401145327,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 528,
+      "bottomRightX": 531,
+      "bottomRightY": 553,
+      "content": "मोहाञ्चानादिदुःखानामाकन्यस्तमयो हठम् ॥ इति ॥४॥५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8781442151470594,
+        "minimumContentConfidenceScore": 0.6663566592924638,
+        "blockTypeConfidenceScore": 0.9999462394998376
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 555,
+      "bottomRightX": 569,
+      "bottomRightY": 668,
+      "content": "सृष्टिं वक्तुमुपोद्घातमाह निर्गुण इति । सनातनो नित्यः शिवो निर्गुणः\nसगुणश्च ज्ञेयः । आध्यस्य स्वरूपमाह निरिति । प्रह्लतरन्यः तत्सम्बन्धशून्यः ।\nषष्ठा एवात्र प्राधान्येनोद्देश्यत्वात् । तेन सूक्ष्म इत्यर्थः । अतएवान्यशब्दार्थो-\nभावात् न पञ्चमीयम् । तथा सत्वनुवादे पथैवसानं स्यात् । यदुक्तं प्रयोगसारि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9354070531655029,
+        "minimumContentConfidenceScore": 0.5739850949503781,
+        "blockTypeConfidenceScore": 0.9999758010998766
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 673,
+      "bottomRightX": 439,
+      "bottomRightY": 697,
+      "content": "नित्यः सर्वगतः सूक्ष्मः सदानन्दो निरामयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9110665006428961,
+        "minimumContentConfidenceScore": 0.4821785377597914,
+        "blockTypeConfidenceScore": 0.9998991591117187
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 701,
+      "bottomRightX": 489,
+      "bottomRightY": 726,
+      "content": "विकाररहितः साच्ची शिवो ज्ञेयः सनातनः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9756714535418175,
+        "minimumContentConfidenceScore": 0.8171369641023394,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 729,
+      "bottomRightX": 431,
+      "bottomRightY": 757,
+      "content": "नारायणीयेऽपि—निष्क्रियं निर्गुणं शान्तमानन्दमजमव्ययम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9805329533420547,
+        "minimumContentConfidenceScore": 0.9582464131980444,
+        "blockTypeConfidenceScore": 0.9999783043793048
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 760,
+      "bottomRightX": 399,
+      "bottomRightY": 784,
+      "content": "अजरामरमव्यक्तमज्ञेयमचलं ध्रुवम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9587995339929529,
+        "minimumContentConfidenceScore": 0.8912078045074944,
+        "blockTypeConfidenceScore": 0.9999592320834669
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 787,
+      "bottomRightX": 445,
+      "bottomRightY": 812,
+      "content": "ज्ञानात्मकं परं ब्रह्म स्वसंवेद्यं हृदि स्थितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8692431445164056,
+        "minimumContentConfidenceScore": 0.48917645042694463,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 815,
+      "bottomRightX": 509,
+      "bottomRightY": 842,
+      "content": "सत्यं वृष्टेः परं नित्यं निष्फलं निष्कलं स्मृतम् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.884555165868886,
+        "minimumContentConfidenceScore": 0.5862070672200329,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 844,
+      "bottomRightX": 572,
+      "bottomRightY": 897,
+      "content": "हितीयस्य स्वरूपमाह स इति । सगुणः सकलः कला प्रह्लतिः तत्सहितः ।\nसांख्यमते सत्वरजस्तमसां साम्यावस्था प्रधाना परपव्यांया प्रह्लतिः । अतएव सगुण",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9246926343876216,
+        "minimumContentConfidenceScore": 0.4402386512472896,
+        "blockTypeConfidenceScore": 0.9999474314675137
+      },
+      "type": "text"
+    }
+  ]
+}

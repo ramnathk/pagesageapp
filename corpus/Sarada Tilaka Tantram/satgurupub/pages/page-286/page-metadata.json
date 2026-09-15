@@ -1,0 +1,67 @@
+{
+  "index": 285,
+  "dimensions": {
+    "dpi": 116,
+    "height": 1016,
+    "width": 699
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9552614063766821,
+    "minimumPageConfidenceScore": 0.1896421786061357,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 66,
+      "topLeftY": 57,
+      "bottomRightX": 99,
+      "bottomRightY": 80,
+      "content": "266",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960434247493919,
+        "minimumContentConfidenceScore": 0.9960434247493919,
+        "blockTypeConfidenceScore": 0.9999750770724258
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 488,
+      "topLeftY": 49,
+      "bottomRightX": 611,
+      "bottomRightY": 74,
+      "content": "Śāradātilakam",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8827964684016832,
+        "minimumContentConfidenceScore": 0.8827964684016832,
+        "blockTypeConfidenceScore": 0.9999584628807351
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 56,
+      "topLeftY": 97,
+      "bottomRightX": 609,
+      "bottomRightY": 450,
+      "content": "140. Mantra recited in beginning, middle and endings of name is Rodhana i.e. in Vidweṣana rites.\n141. Yoga is to recite name in the endings of mantra—i.e. Uccāṭana and Pallava is to recite the mantra in the endings of name i.e., in Māraṇa—rites.\n142. In six rites suggested colours are white, red, yellow, mixed, black, coffee colours\n143. The materials to write Yantra are Candana (Sandal). Rocana, Niśā ashes of house and burial fire. The eight poisons for\n144. Māraṇa—rites are falcon, fire, salt-balls, juice of Dhattūra flowers, ashes of house, three mixed (Śuṇṭhi, Pippal and Marica).\n145. To attain above said results one shall perform the rites after understanding the Gods times, Madras (gestures) and colours, etc. properly.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9913560115395859,
+        "minimumContentConfidenceScore": 0.7805965213304481,
+        "blockTypeConfidenceScore": 0.9899391796325616
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 292,
+      "topLeftY": 460,
+      "bottomRightX": 376,
+      "bottomRightY": 475,
+      "content": "— — o — —",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6627403251360434,
+        "minimumContentConfidenceScore": 0.33832224610700884,
+        "blockTypeConfidenceScore": 0.49993193517658
+      },
+      "type": "text"
+    }
+  ]
+}

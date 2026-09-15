@@ -1,0 +1,108 @@
+{
+  "index": 48,
+  "dimensions": {
+    "dpi": 117,
+    "height": 1022,
+    "width": 696
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.954949361850256,
+    "minimumPageConfidenceScore": 0.21393171514718526,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 61,
+      "topLeftY": 73,
+      "bottomRightX": 304,
+      "bottomRightY": 95,
+      "content": "Sāradātilakam—IIIrd Paṭala",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9464075767602711,
+        "minimumContentConfidenceScore": 0.933848150071833,
+        "blockTypeConfidenceScore": 0.9989679242881921
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 592,
+      "topLeftY": 78,
+      "bottomRightX": 614,
+      "bottomRightY": 95,
+      "content": "33",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987246587045717,
+        "minimumContentConfidenceScore": 0.9987246587045717,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 116,
+      "bottomRightX": 615,
+      "bottomRightY": 162,
+      "content": "56. ½ (moon) circle shall be taken by ⅔th measurement which results in a beautiful (north-faced) Ardha-Chandra-Kuṇḍa (Dia. No. 4)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898391210650723,
+        "minimumContentConfidenceScore": 0.8272714483156007,
+        "blockTypeConfidenceScore": 0.8651722442950079
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 168,
+      "bottomRightX": 608,
+      "bottomRightY": 492,
+      "content": "![img-11.jpeg](img-11.jpeg)",
+      "imageId": "img-11.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 502,
+      "bottomRightX": 621,
+      "bottomRightY": 572,
+      "content": "57. In a Caturasra ¼ of the length shall be extended in both the sides (as shown in diagram) and adjoining all the points to East makes a beautiful Tryasrakuṇḍa.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917421156535156,
+        "minimumContentConfidenceScore": 0.7555233344187714,
+        "blockTypeConfidenceScore": 0.9998965370444355
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 261,
+      "topLeftY": 574,
+      "bottomRightX": 386,
+      "bottomRightY": 596,
+      "content": "Tryasra Kuṇḍa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990064910186283,
+        "minimumContentConfidenceScore": 0.9985536648332898,
+        "blockTypeConfidenceScore": 0.8154157266522942
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 601,
+      "bottomRightX": 616,
+      "bottomRightY": 1022,
+      "content": "![img-12.jpeg](img-12.jpeg)",
+      "imageId": "img-12.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9999796156266157
+      },
+      "type": "image"
+    }
+  ]
+}

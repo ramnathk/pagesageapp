@@ -1,0 +1,41 @@
+{
+  "index": 14,
+  "dimensions": {
+    "dpi": 114,
+    "height": 1019,
+    "width": 680
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9757893262779426,
+    "minimumPageConfidenceScore": 0.35693139480369485,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 283,
+      "topLeftY": 132,
+      "bottomRightX": 412,
+      "bottomRightY": 165,
+      "content": "# Warning",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8395560370194572,
+        "minimumContentConfidenceScore": 0.6791642849804571,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 78,
+      "topLeftY": 185,
+      "bottomRightX": 613,
+      "bottomRightY": 488,
+      "content": "* If any person on the basis of Yantras as provided in this book commits any nefarious acts which causes loss etc., to any body then for his actions the authors/editors/translators, printer and publisher will not be responsible in any way whatsoever.\n* The Mantras/Yantras as provided in this book if are tried by any body and is not crowned with success, which entirely depends on Sadhaka, the author/Editors/Translators, Printer and Publisher will not be responsible in any way for such failures.\n* The Mantras/Yantra be practised and used for the help, good cause and service of Mankind. These should not be used for any nefarious means. the responsibility of such actions will be only that of the Sadhaka.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9913951058011833,
+        "minimumContentConfidenceScore": 0.5608633058547212,
+        "blockTypeConfidenceScore": 0.9957851946095139
+      },
+      "type": "list"
+    }
+  ]
+}

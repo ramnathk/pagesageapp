@@ -1,0 +1,120 @@
+{
+  "index": 58,
+  "dimensions": {
+    "dpi": 117,
+    "height": 1016,
+    "width": 695
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.958984670519502,
+    "minimumPageConfidenceScore": 0.28986208625389975,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 88,
+      "topLeftY": 47,
+      "bottomRightX": 322,
+      "bottomRightY": 69,
+      "content": "Sāradātilakam—IIIrd Paṭala",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9109057091775499,
+        "minimumContentConfidenceScore": 0.9090182331792601,
+        "blockTypeConfidenceScore": 0.9988133680456782
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 613,
+      "topLeftY": 51,
+      "bottomRightX": 634,
+      "bottomRightY": 68,
+      "content": "43",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999984502816872,
+        "minimumContentConfidenceScore": 0.9999984502816872,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 89,
+      "bottomRightX": 635,
+      "bottomRightY": 165,
+      "content": "127. Three lines white, red and black shall be drawn surrounding the Maṇḍala. This is the Sarvatobhadra in a usual way.\n128. Caturasramanḍala.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842683250408656,
+        "minimumContentConfidenceScore": 0.6411605259483548,
+        "blockTypeConfidenceScore": 0.9993704946491998
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 171,
+      "bottomRightX": 635,
+      "bottomRightY": 216,
+      "content": "The Caturasra (square) shall be divided into 12 × 12 resulting in. 124 squares.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9821921188880808,
+        "minimumContentConfidenceScore": 0.8406887878113971,
+        "blockTypeConfidenceScore": 0.9997011124519718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 223,
+      "bottomRightX": 635,
+      "bottomRightY": 291,
+      "content": "130. Doors and Śobhās are like the previous one, there is no Upaśobhā. Existing 6 will be Koṇas & colour etc. are as the previous.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9927405045760433,
+        "minimumContentConfidenceScore": 0.9100365367306814,
+        "blockTypeConfidenceScore": 0.6513481046584605
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 346,
+      "topLeftY": 294,
+      "bottomRightX": 372,
+      "bottomRightY": 312,
+      "content": "Or",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998221713713075,
+        "minimumContentConfidenceScore": 0.9998221713713075,
+        "blockTypeConfidenceScore": 0.9065718341105626
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 321,
+      "bottomRightX": 632,
+      "bottomRightY": 470,
+      "content": "131. \\(8 \\times 8\\) squares shall be done, 4 in the middle is for lotus.\n132. Four Vithis shall be done ending with the Maṇḍala in the shown-way. Four lotus shall be drawn in east-west-north & south\n133. In sub-directions the 4-squares shall be divided into \\(4 \\times 4\\) (and angle-squares shall be erased) resulting in 4 Svastikas-form.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9944742528333649,
+        "minimumContentConfidenceScore": 0.8518492890933527,
+        "blockTypeConfidenceScore": 0.9999833109787883
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 489,
+      "bottomRightX": 611,
+      "bottomRightY": 955,
+      "content": "![img-18.jpeg](img-18.jpeg)",
+      "imageId": "img-18.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9998415959451853
+      },
+      "type": "image"
+    }
+  ]
+}

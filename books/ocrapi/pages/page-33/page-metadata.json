@@ -1,0 +1,340 @@
+{
+  "index": 32,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1023,
+    "width": 695
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9601254427541743,
+    "minimumPageConfidenceScore": 0.2656002638610638,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 129,
+      "topLeftY": 70,
+      "bottomRightX": 166,
+      "bottomRightY": 88,
+      "content": "५६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9794089369342093,
+        "minimumContentConfidenceScore": 0.9794089369342093,
+        "blockTypeConfidenceScore": 0.9998343792101481
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 335,
+      "topLeftY": 66,
+      "bottomRightX": 429,
+      "bottomRightY": 87,
+      "content": "शारदातिलकम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9857991490631655,
+        "minimumContentConfidenceScore": 0.9857991490631655,
+        "blockTypeConfidenceScore": 0.9680945436749012
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 102,
+      "bottomRightX": 608,
+      "bottomRightY": 127,
+      "content": "अनेनैवेति । तत्र विधानम् । प्रातः स्नानादिकम् । जपस्त्वयुतम् । तदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903025592910233,
+        "minimumContentConfidenceScore": 0.9611957819277065,
+        "blockTypeConfidenceScore": 0.9998280105863513
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 249,
+      "topLeftY": 131,
+      "bottomRightX": 513,
+      "bottomRightY": 154,
+      "content": "सौम्ये कर्मफलावाप्त्यै सहस्रं प्रजपेत् मनुम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9631753743985071,
+        "minimumContentConfidenceScore": 0.8424995613391439,
+        "blockTypeConfidenceScore": 0.9986032709311811
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 249,
+      "topLeftY": 154,
+      "bottomRightX": 562,
+      "bottomRightY": 177,
+      "content": "उच्चाटनादिक्षुद्रेषु विशेषात्तं तथाऽयुतम् ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9638146850563528,
+        "minimumContentConfidenceScore": 0.8397174358528376,
+        "blockTypeConfidenceScore": 0.9999700793634253
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 129,
+      "topLeftY": 179,
+      "bottomRightX": 634,
+      "bottomRightY": 228,
+      "content": "अत्र मन्त्रे भयशब्दात् पूर्वं ग्रहपदादिदानं ज्ञेयम् । ग्रहभयं क्षुद्रभयं रिपुभयम् । एवमग्रेऽपि चौरभयमित्यादि ज्ञेयम् । क्षुद्रशब्दार्थ उक्तो नारायणीये—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9735876231668379,
+        "minimumContentConfidenceScore": 0.8005389952870461,
+        "blockTypeConfidenceScore": 0.9999108393991315
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 229,
+      "bottomRightX": 623,
+      "bottomRightY": 256,
+      "content": "स्तम्भो विद्वेषणोच्चाटावुत्सादो भ्रममरणे । व्याधिश्चेति स्मृतं क्षुद्रम् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9725497147215751,
+        "minimumContentConfidenceScore": 0.8674511941390096,
+        "blockTypeConfidenceScore": 0.999921924012059
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 259,
+      "bottomRightX": 628,
+      "bottomRightY": 284,
+      "content": "नाभिमात्रोदक इति नद्यादौ । देवीं स्मरन्निति तन्त्रान्तरोक्तध्यानम् । यदाहुः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9844225228319983,
+        "minimumContentConfidenceScore": 0.935104564881895,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 252,
+      "topLeftY": 288,
+      "bottomRightX": 517,
+      "bottomRightY": 311,
+      "content": "शङ्खारिनिधिपात्रेष्टकरां रक्तां स्वलङ्कृताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9600578105240529,
+        "minimumContentConfidenceScore": 0.879206448966514,
+        "blockTypeConfidenceScore": 0.9957583625869322
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 253,
+      "topLeftY": 311,
+      "bottomRightX": 513,
+      "bottomRightY": 334,
+      "content": "भानुबिम्बसरोजस्थां दुर्गमितां स्फुरत्प्रभाम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9449024277845606,
+        "minimumContentConfidenceScore": 0.8902110671532006,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 253,
+      "topLeftY": 334,
+      "bottomRightX": 513,
+      "bottomRightY": 353,
+      "content": "अष्टोत्तरशतं नद्यां नाभिमात्रे जले स्थितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965371902397817,
+        "minimumContentConfidenceScore": 0.9856920168544444,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 253,
+      "topLeftY": 353,
+      "bottomRightX": 557,
+      "bottomRightY": 377,
+      "content": "संयतः प्रजपेन् मन्त्रमचिराच्छ्रीप्रसिद्धये ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9896288287160981,
+        "minimumContentConfidenceScore": 0.9692872455588712,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 177,
+      "topLeftY": 382,
+      "bottomRightX": 490,
+      "bottomRightY": 406,
+      "content": "महतीं श्रियमिति । श्रीबीजादित्वमपि ज्ञेयम् ॥ ७८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976206831463518,
+        "minimumContentConfidenceScore": 0.9938966499990607,
+        "blockTypeConfidenceScore": 0.9989804897027644
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 409,
+      "bottomRightX": 640,
+      "bottomRightY": 505,
+      "content": "इसी प्रकार साधक इस मन्त्र का दस हजार जप करे तो वह ग्रह बाधा क्षुद्रभय एवं रिपु बाधा पर विजय प्राप्त करता है । नाभि मात्र जल में स्थित हो सूर्य में देवी का ध्यान करते हुये प्रतिदिन १०८ बार जप करने से साधक को महती श्री की प्राप्ति होती है ॥ ७८ ॥.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967207587685991,
+        "minimumContentConfidenceScore": 0.9261741617088046,
+        "blockTypeConfidenceScore": 0.9999369422603869
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 509,
+      "bottomRightX": 550,
+      "bottomRightY": 541,
+      "content": "अयुतं वटवृक्षोत्थैः सशृङ्गैरर्चितेऽनले ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9694292171331302,
+        "minimumContentConfidenceScore": 0.8914504490259121,
+        "blockTypeConfidenceScore": 0.9932512826823363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 541,
+      "bottomRightX": 611,
+      "bottomRightY": 565,
+      "content": "होमं समिद्वैरैः कुर्यान्नाशयेदापदां कुलम् ॥ ७९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9503921699963083,
+        "minimumContentConfidenceScore": 0.6710539390542756,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 565,
+      "bottomRightX": 550,
+      "bottomRightY": 592,
+      "content": "घोराभिचारभूतादीन् शमयेद्विधिनाऽमुना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.983055454594397,
+        "minimumContentConfidenceScore": 0.9699423817601549,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 592,
+      "bottomRightX": 614,
+      "bottomRightY": 619,
+      "content": "अपामार्गसमिद्भर्वा तिलैर्वा काननोद्भवैः ॥ ८० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9629184874090894,
+        "minimumContentConfidenceScore": 0.790963299714752,
+        "blockTypeConfidenceScore": 0.999985933501902
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 622,
+      "bottomRightX": 643,
+      "bottomRightY": 671,
+      "content": "अर्चिते अनले सशृङ्गैः साग्रभागैर्वटवृक्षोत्थैः समिद्वैरैर्युतं होमं कुर्यादिति सम्बन्धः । काननोद्भवैस्तिलैर्जर्तिलैः ॥ ७९-८० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9749120973841688,
+        "minimumContentConfidenceScore": 0.869145078148972,
+        "blockTypeConfidenceScore": 0.9999840262101118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 673,
+      "bottomRightX": 643,
+      "bottomRightY": 726,
+      "content": "वरोह युक्त वट की समिधा से सुसंस्कृत सुपूजित अग्नि में होम करने वाला पुरुष अपनी समस्त आपदाओं का विनाश कर देता है ॥ ७९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984839804543689,
+        "minimumContentConfidenceScore": 0.9844274054712371,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 726,
+      "bottomRightX": 645,
+      "bottomRightY": 800,
+      "content": "अपामार्ग की समिधा अथवा वन में उत्पन्न होने वाला तिल (जर्तिला) से इस मन्त्र के द्वारा किये गये होम से साधक, घोर से घोर अभिचार तथा भूतादि जन्य उपद्रवों को नष्ट कर देता है ॥ ८० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9951517420869856,
+        "minimumContentConfidenceScore": 0.8492239316276019,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 220,
+      "topLeftY": 805,
+      "bottomRightX": 533,
+      "bottomRightY": 835,
+      "content": "अभीष्टसिद्ध्यै जुहुयादाकैर्मन्त्री समिद्वैरैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9812645562963681,
+        "minimumContentConfidenceScore": 0.9576148767084696,
+        "blockTypeConfidenceScore": 0.9923452525391779
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 220,
+      "topLeftY": 835,
+      "bottomRightX": 594,
+      "bottomRightY": 861,
+      "content": "सहस्रमर्कवारादि दिवसान् दश संयतः ॥ ८१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967144923720223,
+        "minimumContentConfidenceScore": 0.9924682751526885,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 185,
+      "topLeftY": 865,
+      "bottomRightX": 639,
+      "bottomRightY": 891,
+      "content": "मन्त्रीति—अनेन सूर्य चतुरक्षरादित्वं सूचितम् । सहस्रमिति प्रत्यहम् ॥ ८१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9640909332898845,
+        "minimumContentConfidenceScore": 0.7536778600161682,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 893,
+      "bottomRightX": 648,
+      "bottomRightY": 943,
+      "content": "अपनी अभीष्टसिद्धि के लिये साधक अर्क (मन्दार) की लकड़ी से रविवार से आरम्भ कर दश दिन पर्यन्त प्रतिदिन सहस्र संख्या में होम करे ॥ ८१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9906349406688396,
+        "minimumContentConfidenceScore": 0.889562010146236,
+        "blockTypeConfidenceScore": 0.9999759203026506
+      },
+      "type": "text"
+    }
+  ]
+}

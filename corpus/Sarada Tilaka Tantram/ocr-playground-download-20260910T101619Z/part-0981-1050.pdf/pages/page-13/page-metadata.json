@@ -1,0 +1,379 @@
+{
+  "index": 12,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 768
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9379221993681645,
+    "minimumPageConfidenceScore": 0.13200081707631098
+  },
+  "blocks": [
+    {
+      "topLeftX": 259,
+      "topLeftY": 58,
+      "bottomRightX": 378,
+      "bottomRightY": 86,
+      "content": "चतुर्विंशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9330472830152757,
+        "minimumContentConfidenceScore": 0.8938208941081894,
+        "blockTypeConfidenceScore": 0.9221674765535146
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 532,
+      "topLeftY": 67,
+      "bottomRightX": 566,
+      "bottomRightY": 87,
+      "content": "८६१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8935111950884813,
+        "minimumContentConfidenceScore": 0.8935111950884813,
+        "blockTypeConfidenceScore": 0.9999942780057326
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 97,
+      "bottomRightX": 384,
+      "bottomRightY": 127,
+      "content": "ऊरु स्मरामि जितहस्तिकरावलेपौ",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8535864708520847,
+        "minimumContentConfidenceScore": 0.7114008676944547,
+        "blockTypeConfidenceScore": 0.9993576364353933
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 129,
+      "bottomRightX": 390,
+      "bottomRightY": 165,
+      "content": "स्यौल्येन पण्डुरतया परिभूतरम्भौ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8856982901658407,
+        "minimumContentConfidenceScore": 0.6115146070645777,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 166,
+      "bottomRightX": 390,
+      "bottomRightY": 197,
+      "content": "श्रोणीभरस्य सहनौ परिकल्पा दत्तौ",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9204722346017525,
+        "minimumContentConfidenceScore": 0.8752462115848063,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 200,
+      "bottomRightX": 449,
+      "bottomRightY": 229,
+      "content": "स्तम्भाविवाऽम्ब वयसा तव मध्यमेन ॥ १०३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9263404226978973,
+        "minimumContentConfidenceScore": 0.6821202778828338,
+        "blockTypeConfidenceScore": 0.99998879445232
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 232,
+      "bottomRightX": 414,
+      "bottomRightY": 265,
+      "content": "श्रोण्यौ स्तनौ च युगपत् प्रथयिष्यतोच्चै-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9301309287370902,
+        "minimumContentConfidenceScore": 0.8848245703600441,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 268,
+      "bottomRightX": 390,
+      "bottomRightY": 295,
+      "content": "बाल्यात्परेण वयसा परिक्लष्टसारः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8757522576138361,
+        "minimumContentConfidenceScore": 0.7436255352401702,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 300,
+      "bottomRightX": 386,
+      "bottomRightY": 332,
+      "content": "रोमावलौविलसितेन विभाव्यमूर्त्ति-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9701709259242184,
+        "minimumContentConfidenceScore": 0.9594583362805151,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 333,
+      "bottomRightX": 440,
+      "bottomRightY": 365,
+      "content": "मध्यस्तव स्फुरतु मे हृदयस्य मध्ये ॥ १०४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9731498967171113,
+        "minimumContentConfidenceScore": 0.8627912504785746,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 370,
+      "bottomRightX": 375,
+      "bottomRightY": 403,
+      "content": "सस्युः स्मरस्य हरनेत्रहृताशभीरो-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8139737845104627,
+        "minimumContentConfidenceScore": 0.6298443805929425,
+        "blockTypeConfidenceScore": 0.9999892712787918
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 403,
+      "bottomRightX": 365,
+      "bottomRightY": 431,
+      "content": "लावण्यवारिभरितं नवयौवनेन ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9112466801847959,
+        "minimumContentConfidenceScore": 0.8100341976509313,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 440,
+      "bottomRightX": 361,
+      "bottomRightY": 467,
+      "content": "आपाद्य दत्तमिव पल्ललमप्रधृष्टं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6788500153482078,
+        "minimumContentConfidenceScore": 0.5887874260712685,
+        "blockTypeConfidenceScore": 0.9999313401638235
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 470,
+      "bottomRightX": 466,
+      "bottomRightY": 499,
+      "content": "नामिं कदापि तव देवि न विस्मरेयम् ॥ १०५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9186251709975298,
+        "minimumContentConfidenceScore": 0.5041696585412386,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 504,
+      "bottomRightX": 352,
+      "bottomRightY": 534,
+      "content": "द्वैशोपगृहपिशुनं भसितं दधाने",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9188237314153543,
+        "minimumContentConfidenceScore": 0.7910103322134627,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 534,
+      "bottomRightX": 377,
+      "bottomRightY": 567,
+      "content": "काश्मीरैकर्दममनु स्तनपङ्कजं ते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9233818878484583,
+        "minimumContentConfidenceScore": 0.8929186540177912,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 571,
+      "bottomRightX": 391,
+      "bottomRightY": 600,
+      "content": "स्नानोत्यितस्य करिणः जगलव्यफेनी",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6854007129236,
+        "minimumContentConfidenceScore": 0.43010840636512987,
+        "blockTypeConfidenceScore": 0.9999905825550351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 601,
+      "bottomRightX": 454,
+      "bottomRightY": 639,
+      "content": "सिन्दूरितौ स्मरयतः समदस्य कुम्भौ ॥ १०६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9696857611137543,
+        "minimumContentConfidenceScore": 0.8492434171707581,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 641,
+      "bottomRightX": 403,
+      "bottomRightY": 670,
+      "content": "कण्ठातिरिक्तगलदुज्ज्वलकान्तिधारा-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.945089486936573,
+        "minimumContentConfidenceScore": 0.945089486936573,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 670,
+      "bottomRightX": 393,
+      "bottomRightY": 700,
+      "content": "शोभी भुजौ निजरिपोर्मकरध्वजेन ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9396709335530626,
+        "minimumContentConfidenceScore": 0.8029624023486022,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 702,
+      "bottomRightX": 396,
+      "bottomRightY": 735,
+      "content": "कण्ठग्रहाय रचितौ किल दीर्घपाशौ",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.931141548934497,
+        "minimumContentConfidenceScore": 0.8378474746040978,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 736,
+      "bottomRightX": 444,
+      "bottomRightY": 771,
+      "content": "मातर्मम स्मृतिपथं न विलङ्घयेथाः ॥ १०७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9709558287876884,
+        "minimumContentConfidenceScore": 0.848183119291014,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 783,
+      "bottomRightX": 465,
+      "bottomRightY": 808,
+      "content": "अवलेपो गर्वः । मध्यमेन वयसा यौवनेन ॥ १०३॥१०४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9116206773933736,
+        "minimumContentConfidenceScore": 0.5296022014831805,
+        "blockTypeConfidenceScore": 0.9959057797795976
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 816,
+      "bottomRightX": 249,
+      "bottomRightY": 836,
+      "content": "पल्ललमल्पसरः ॥ १०५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9293226480915565,
+        "minimumContentConfidenceScore": 0.7235586593437295,
+        "blockTypeConfidenceScore": 0.9998462436543534
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 842,
+      "bottomRightX": 359,
+      "bottomRightY": 866,
+      "content": "पिशुनं सूचकम् । भसितं भस्म ॥ १०६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.987383971178339,
+        "minimumContentConfidenceScore": 0.9507001808193816,
+        "blockTypeConfidenceScore": 0.9999382534007133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 867,
+      "bottomRightX": 564,
+      "bottomRightY": 892,
+      "content": "कण्ठातिरिक्तेति । हरकण्ठादतिरिक्तौ अधिकौ । बन्धनीयादधिकेनैव",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9327687515694815,
+        "minimumContentConfidenceScore": 0.8324590549664679,
+        "blockTypeConfidenceScore": 0.9999167988406579
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 895,
+      "bottomRightX": 564,
+      "bottomRightY": 921,
+      "content": "पाथेन बन्धनं घटते । यद्वा कण्ठात्यार्वतीकण्ठात् प्रतिरिक्ते अधिके अतएव",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8918518540900069,
+        "minimumContentConfidenceScore": 0.5958086835671362,
+        "blockTypeConfidenceScore": 0.9999834301824576
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 924,
+      "bottomRightX": 444,
+      "bottomRightY": 949,
+      "content": "गलव्यौ उज्ज्वले ये कान्तिधारे तडच्छीभा ययोस्तै ॥ १०७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8063419794303954,
+        "minimumContentConfidenceScore": 0.5057885939494294,
+        "blockTypeConfidenceScore": 0.9999929667012066
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "index": 2,
+  "dimensions": {
+    "dpi": 115,
+    "height": 1019,
+    "width": 685
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9043774674916735,
+    "minimumPageConfidenceScore": 0.1505284634936651,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 504,
+      "topLeftY": 8,
+      "bottomRightX": 637,
+      "bottomRightY": 46,
+      "content": "9128",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.974393724491246,
+        "minimumContentConfidenceScore": 0.974393724491246,
+        "blockTypeConfidenceScore": 0.8203625898978439
+      },
+      "type": "header"
+    }
+  ]
+}

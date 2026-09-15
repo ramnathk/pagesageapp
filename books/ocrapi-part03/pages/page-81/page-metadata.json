@@ -1,0 +1,906 @@
+{
+  "index": 80,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1023,
+    "width": 667
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9832794617950336,
+    "minimumPageConfidenceScore": 0.22313532045054624,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 249,
+      "topLeftY": 78,
+      "bottomRightX": 363,
+      "bottomRightY": 100,
+      "content": "# श्लोकानुक्रमणिका",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902497829707165,
+        "minimumContentConfidenceScore": 0.9820104232384669,
+        "blockTypeConfidenceScore": 0.8026442888711673
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 509,
+      "topLeftY": 81,
+      "bottomRightX": 554,
+      "bottomRightY": 99,
+      "content": "११३७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8786229043728616,
+        "minimumContentConfidenceScore": 0.8786229043728616,
+        "blockTypeConfidenceScore": 0.9964784456643816
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 53,
+      "topLeftY": 116,
+      "bottomRightX": 294,
+      "bottomRightY": 258,
+      "content": "|  ओजापूकादिकं पीठं | ५१  |\n| --- | --- |\n|  ॐ ईशे शर्वरि शर्वाणि | ९९६  |\n|  ॐ कारमायादिकमेखलेऽग्नि | १०४९  |\n|  ॐ क्षारमाद्यं प्रवदन्ति सन्तो | ६५५  |\n|  ॐ दुर्गे स(दु) गीदिरहिते | ९९६  |\n|  ॐ भद्रकालि भवाभीष्टे | ९९६  |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9469621312983569,
+        "minimumContentConfidenceScore": 0.7021042525725526,
+        "blockTypeConfidenceScore": 0.6955663425165987
+      },
+      "type": "table",
+      "tableId": "tbl-63.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 270,
+      "bottomRightX": 80,
+      "bottomRightY": 293,
+      "content": "# औ",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8417756910862417,
+        "minimumContentConfidenceScore": 0.8027544271634357,
+        "blockTypeConfidenceScore": 0.8922704139680079
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 306,
+      "bottomRightX": 294,
+      "bottomRightY": 331,
+      "content": "|  औंदर्यबैन्दवाग्निभ्यां | ३२१  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9318362617654958,
+        "minimumContentConfidenceScore": 0.9318362617654958,
+        "blockTypeConfidenceScore": 0.5308235046270822
+      },
+      "type": "table",
+      "tableId": "tbl-64.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 342,
+      "bottomRightX": 75,
+      "bottomRightY": 365,
+      "content": "# अं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965675547999995,
+        "minimumContentConfidenceScore": 0.9932199794109138,
+        "blockTypeConfidenceScore": 0.9998282489203051
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 379,
+      "bottomRightX": 294,
+      "bottomRightY": 403,
+      "content": "|  अंसासक्तसुवर्णं माल्यमरुण | ६९०  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9692623891846415,
+        "minimumContentConfidenceScore": 0.9679473173318641,
+        "blockTypeConfidenceScore": 0.9993596603556619
+      },
+      "type": "table",
+      "tableId": "tbl-65.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 417,
+      "bottomRightX": 77,
+      "bottomRightY": 436,
+      "content": "# क",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990983203547608,
+        "minimumContentConfidenceScore": 0.9981967599187969,
+        "blockTypeConfidenceScore": 0.9999860527077029
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 451,
+      "bottomRightX": 294,
+      "bottomRightY": 474,
+      "content": "|  कङ्कोलमगुरुं जातिं | ९२२  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9607492974852744,
+        "minimumContentConfidenceScore": 0.9405999649022023,
+        "blockTypeConfidenceScore": 0.9787629207326043
+      },
+      "type": "table",
+      "tableId": "tbl-66.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 475,
+      "bottomRightX": 294,
+      "bottomRightY": 497,
+      "content": "|  कण्ठमात्रोदके स्थित्वा | ४८४  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.975805649851927,
+        "minimumContentConfidenceScore": 0.9573043447928329,
+        "blockTypeConfidenceScore": 0.9931499171754554
+      },
+      "type": "table",
+      "tableId": "tbl-67.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 500,
+      "bottomRightX": 294,
+      "bottomRightY": 521,
+      "content": "|  कण्ठातिरिक्तगलदुज्ज्वलकान्तिधारा-१०८४  |\n| --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9633269238661822,
+        "minimumContentConfidenceScore": 0.9633269238661822,
+        "blockTypeConfidenceScore": 0.9989926243999753
+      },
+      "type": "table",
+      "tableId": "tbl-68.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 522,
+      "bottomRightX": 294,
+      "bottomRightY": 544,
+      "content": "|  कण्ठादिकरणैर्वर्णाः | ६८  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995417522139968,
+        "minimumContentConfidenceScore": 0.995417522139968,
+        "blockTypeConfidenceScore": 0.999949934606805
+      },
+      "type": "table",
+      "tableId": "tbl-69.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 546,
+      "bottomRightX": 294,
+      "bottomRightY": 568,
+      "content": "|  कण्ठे वक्त्रे ध्रुवोर्मध्ये | ६०८  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9732842857901017,
+        "minimumContentConfidenceScore": 0.9484544759894844,
+        "blockTypeConfidenceScore": 0.999995112442896
+      },
+      "type": "table",
+      "tableId": "tbl-70.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 570,
+      "bottomRightX": 294,
+      "bottomRightY": 594,
+      "content": "|  कट्यन्धुनाभिषु हृदि | ९४७  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9496001679555905,
+        "minimumContentConfidenceScore": 0.8999646466429647,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "table",
+      "tableId": "tbl-71.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 595,
+      "bottomRightX": 294,
+      "bottomRightY": 617,
+      "content": "|  कट्यां गुह्ये पुनः पाद | ८७०  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9898220022141284,
+        "minimumContentConfidenceScore": 0.9632225405853925,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "table",
+      "tableId": "tbl-72.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 619,
+      "bottomRightX": 294,
+      "bottomRightY": 641,
+      "content": "|  कथितं पुष्पबाणस्य | ८३२  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952002721387877,
+        "minimumContentConfidenceScore": 0.9907635138903935,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "table",
+      "tableId": "tbl-73.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 643,
+      "bottomRightX": 294,
+      "bottomRightY": 666,
+      "content": "|  कदलीकुन्दमन्दार | ४५२  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955641414054567,
+        "minimumContentConfidenceScore": 0.9955641414054567,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "table",
+      "tableId": "tbl-74.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 667,
+      "bottomRightX": 294,
+      "bottomRightY": 689,
+      "content": "|  कदलीफलसंयुक्तं | ३०१  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987569950448573,
+        "minimumContentConfidenceScore": 0.9987569950448573,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "table",
+      "tableId": "tbl-75.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 690,
+      "bottomRightX": 294,
+      "bottomRightY": 713,
+      "content": "|  कन्यार्थी जुहुयाल्लाजै | ८२९  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9847920612649155,
+        "minimumContentConfidenceScore": 0.9838129046229057,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "table",
+      "tableId": "tbl-76.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 714,
+      "bottomRightX": 294,
+      "bottomRightY": 735,
+      "content": "|  कन्यामिष्टामवाप्नोति | ६६७  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.984304532644363,
+        "minimumContentConfidenceScore": 0.984304532644363,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "table",
+      "tableId": "tbl-77.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 737,
+      "bottomRightX": 294,
+      "bottomRightY": 760,
+      "content": "|  कपालशकलान् मन्त्री | ९८३  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987088491696036,
+        "minimumContentConfidenceScore": 0.998163206911654,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "table",
+      "tableId": "tbl-78.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 762,
+      "bottomRightX": 294,
+      "bottomRightY": 783,
+      "content": "|  कपालशूलविलस | ८४७  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987326851261242,
+        "minimumContentConfidenceScore": 0.9987326851261242,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "table",
+      "tableId": "tbl-79.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 784,
+      "bottomRightX": 294,
+      "bottomRightY": 807,
+      "content": "|  कपालिनं भीषणाख्यं | ९१५  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974578912562893,
+        "minimumContentConfidenceScore": 0.9973768322692736,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "table",
+      "tableId": "tbl-59.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 809,
+      "bottomRightX": 294,
+      "bottomRightY": 832,
+      "content": "|  कपाली भीषणः पश्चात् | ४९७  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983730529852952,
+        "minimumContentConfidenceScore": 0.9958639748420923,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "table",
+      "tableId": "tbl-60.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 833,
+      "bottomRightX": 294,
+      "bottomRightY": 854,
+      "content": "|  कपालेन पिधायैनं | ९८३  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9932693150216658,
+        "minimumContentConfidenceScore": 0.9906568278811679,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "table",
+      "tableId": "tbl-61.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 856,
+      "bottomRightX": 294,
+      "bottomRightY": 879,
+      "content": "|  कभाद्या वसुदाः सौर्यं | ७६  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9735429001790846,
+        "minimumContentConfidenceScore": 0.9520348860153395,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "table",
+      "tableId": "tbl-62.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 881,
+      "bottomRightX": 294,
+      "bottomRightY": 903,
+      "content": "|  करवीरप्रसूनैर्वा | ६९३  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968011501277209,
+        "minimumContentConfidenceScore": 0.9968011501277209,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "table",
+      "tableId": "tbl-63.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 904,
+      "bottomRightX": 294,
+      "bottomRightY": 927,
+      "content": "|  करस्थमातृकाम्भोजे | २८९  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991085778738285,
+        "minimumContentConfidenceScore": 0.991085778738285,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "table",
+      "tableId": "tbl-64.md"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 929,
+      "bottomRightX": 294,
+      "bottomRightY": 951,
+      "content": "|  कराग्रधृतमाणिक्य | ६२९  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969521152962607,
+        "minimumContentConfidenceScore": 0.9969521152962607,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "table",
+      "tableId": "tbl-65.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 117,
+      "bottomRightX": 547,
+      "bottomRightY": 139,
+      "content": "|  कराभ्यां बिभ्रतं पीतं | ४८१  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9834072111239366,
+        "minimumContentConfidenceScore": 0.9542942609409663,
+        "blockTypeConfidenceScore": 0.9936992094931161
+      },
+      "type": "table",
+      "tableId": "tbl-66.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 141,
+      "bottomRightX": 547,
+      "bottomRightY": 164,
+      "content": "|  करेणाऽस्य शिरः स्पृष्ट्वा | ४६२  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9895198238440076,
+        "minimumContentConfidenceScore": 0.972321144301396,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "table",
+      "tableId": "tbl-67.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 166,
+      "bottomRightX": 547,
+      "bottomRightY": 187,
+      "content": "|  करौ निदध्यादाख्यातं | १०९३  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9842564522673649,
+        "minimumContentConfidenceScore": 0.9713754284581813,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "table",
+      "tableId": "tbl-68.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 189,
+      "bottomRightX": 547,
+      "bottomRightY": 212,
+      "content": "|  कर्कोटकं ततः पद्मं | १०१५  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9856050102347708,
+        "minimumContentConfidenceScore": 0.9731421165559585,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "table",
+      "tableId": "tbl-69.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 214,
+      "bottomRightX": 547,
+      "bottomRightY": 236,
+      "content": "|  कर्णकुण्डलयोर्मीलौ | ५८७  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9864254670132401,
+        "minimumContentConfidenceScore": 0.9864254670132401,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "table",
+      "tableId": "tbl-70.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 238,
+      "bottomRightX": 547,
+      "bottomRightY": 259,
+      "content": "|  कर्णहोमे भवेद् व्याधि | ३६३  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977515287633528,
+        "minimumContentConfidenceScore": 0.9949569643032267,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "table",
+      "tableId": "tbl-71.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 261,
+      "bottomRightX": 547,
+      "bottomRightY": 284,
+      "content": "|  कर्णिकायां चतुर्दिक्षु | ६२२  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981874941490705,
+        "minimumContentConfidenceScore": 0.9975348525504377,
+        "blockTypeConfidenceScore": 0.9999818805158571
+      },
+      "type": "table",
+      "tableId": "tbl-72.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 286,
+      "bottomRightX": 547,
+      "bottomRightY": 307,
+      "content": "|  कर्णिकायां निधी पूज्यौ | ४८३  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971666555465233,
+        "minimumContentConfidenceScore": 0.9920143776670703,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "table",
+      "tableId": "tbl-73.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 309,
+      "bottomRightX": 547,
+      "bottomRightY": 331,
+      "content": "|  कर्णिकायां यजेदादौ | ८०३  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989373474061309,
+        "minimumContentConfidenceScore": 0.9787756092707399,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "table",
+      "tableId": "tbl-74.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 333,
+      "bottomRightX": 547,
+      "bottomRightY": 355,
+      "content": "|  कर्णिकायां यजेन्मूर्ती | ८४३  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971242949177456,
+        "minimumContentConfidenceScore": 0.9942605200314927,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "table",
+      "tableId": "tbl-75.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 357,
+      "bottomRightX": 547,
+      "bottomRightY": 379,
+      "content": "|  कर्तुर्दक्षिणहस्तस्य | १७८  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9940608615992121,
+        "minimumContentConfidenceScore": 0.9940608615992121,
+        "blockTypeConfidenceScore": 0.9999818805158571
+      },
+      "type": "table",
+      "tableId": "tbl-76.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 381,
+      "bottomRightX": 547,
+      "bottomRightY": 403,
+      "content": "|  कर्पूरकपिचोराणि | ५९५  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.982792637987477,
+        "minimumContentConfidenceScore": 0.982792637987477,
+        "blockTypeConfidenceScore": 0.9999862911193472
+      },
+      "type": "table",
+      "tableId": "tbl-77.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 406,
+      "bottomRightX": 547,
+      "bottomRightY": 427,
+      "content": "|  कर्पूरचूर्णहिमवारिविलोलितेन | १०८०  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9933099362507234,
+        "minimumContentConfidenceScore": 0.9933099362507234,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "table",
+      "tableId": "tbl-78.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 429,
+      "bottomRightX": 547,
+      "bottomRightY": 451,
+      "content": "|  कर्पूरशकलोनिमश्रं | ३०९  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9634885325189376,
+        "minimumContentConfidenceScore": 0.9634885325189376,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "table",
+      "tableId": "tbl-79.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 453,
+      "bottomRightX": 547,
+      "bottomRightY": 474,
+      "content": "|  कर्पूरस्फटिकावदातमनिशं | ६६३  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975787338063783,
+        "minimumContentConfidenceScore": 0.9975787338063783,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "table",
+      "tableId": "tbl-59.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 476,
+      "bottomRightX": 547,
+      "bottomRightY": 499,
+      "content": "|  कर्पूरागुरुसंयुक्तं | ५९२  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9764717382996189,
+        "minimumContentConfidenceScore": 0.9764717382996189,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "table",
+      "tableId": "tbl-60.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 501,
+      "bottomRightX": 547,
+      "bottomRightY": 521,
+      "content": "|  कर्मणोर्वहिन्तारान्त्य | ८६  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9435928299816737,
+        "minimumContentConfidenceScore": 0.9435928299816737,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "table",
+      "tableId": "tbl-61.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 523,
+      "bottomRightX": 547,
+      "bottomRightY": 546,
+      "content": "|  कर्मण्येतानि कुर्वीत | ९७६  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9706667758302399,
+        "minimumContentConfidenceScore": 0.9447022117686793,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "table",
+      "tableId": "tbl-62.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 548,
+      "bottomRightX": 547,
+      "bottomRightY": 568,
+      "content": "|  कर्मेन्द्रियाणि तन्मात्राः | ३४२  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9780929328728217,
+        "minimumContentConfidenceScore": 0.9586387911639109,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "table",
+      "tableId": "tbl-63.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 570,
+      "bottomRightX": 547,
+      "bottomRightY": 592,
+      "content": "|  कर्मेन्द्रियार्थाः संप्रोक्ता | ३६  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996882203327208,
+        "minimumContentConfidenceScore": 0.99608139199627,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "table",
+      "tableId": "tbl-64.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 594,
+      "bottomRightX": 547,
+      "bottomRightY": 616,
+      "content": "|  कर्मेन्द्रियैस्तवर्गाद्यैः | १०१९  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9730740178430051,
+        "minimumContentConfidenceScore": 0.9730740178430051,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "table",
+      "tableId": "tbl-65.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 619,
+      "bottomRightX": 547,
+      "bottomRightY": 640,
+      "content": "|  कलकामा पञ्चमी स्या | ८५५  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965474183866493,
+        "minimumContentConfidenceScore": 0.9937978721048685,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "table",
+      "tableId": "tbl-66.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 643,
+      "bottomRightX": 547,
+      "bottomRightY": 664,
+      "content": "|  कलात्मा वर्णजननी | ३८०  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993700203002867,
+        "minimumContentConfidenceScore": 0.9990062276215151,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "table",
+      "tableId": "tbl-67.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 666,
+      "bottomRightX": 547,
+      "bottomRightY": 687,
+      "content": "|  कल्पयेदात्मनो देहे | २६२  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9992332626187335,
+        "minimumContentConfidenceScore": 0.9986479475025299,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "table",
+      "tableId": "tbl-68.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 689,
+      "bottomRightX": 547,
+      "bottomRightY": 713,
+      "content": "|  कल्पवल्लीनिकुञ्जेषु | ७९९  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977219741117607,
+        "minimumContentConfidenceScore": 0.9977219741117607,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "table",
+      "tableId": "tbl-69.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 715,
+      "bottomRightX": 547,
+      "bottomRightY": 735,
+      "content": "|  कल्पशाखां रत्नघण्टां | ८४८  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975962284673754,
+        "minimumContentConfidenceScore": 0.9969249044153113,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "table",
+      "tableId": "tbl-70.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 737,
+      "bottomRightX": 547,
+      "bottomRightY": 760,
+      "content": "|  कल्पान्तार्कप्रकाशं त्रिभुवनमखिलं | ७७७  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9885936644825367,
+        "minimumContentConfidenceScore": 0.9776437046736972,
+        "blockTypeConfidenceScore": 0.9999958276922101
+      },
+      "type": "table",
+      "tableId": "tbl-71.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 762,
+      "bottomRightX": 547,
+      "bottomRightY": 783,
+      "content": "|  कल्पावसाने निखिलैः खुरैः स्वैः | ८३५  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9927169557981802,
+        "minimumContentConfidenceScore": 0.9775382303802557,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "table",
+      "tableId": "tbl-72.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 785,
+      "bottomRightX": 547,
+      "bottomRightY": 807,
+      "content": "|  कवचं पञ्चभिः प्रोक्तं | ७१८  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974742152559014,
+        "minimumContentConfidenceScore": 0.9936965763327109,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "table",
+      "tableId": "tbl-73.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 809,
+      "bottomRightX": 547,
+      "bottomRightY": 830,
+      "content": "|  कवचं भगवांश्चण्डो | ५२४  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9965378517980724,
+        "minimumContentConfidenceScore": 0.9937182017046553,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "table",
+      "tableId": "tbl-74.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 833,
+      "bottomRightX": 547,
+      "bottomRightY": 855,
+      "content": "|  कवित्वं लभते धीमान् | ४२७  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998005154093439,
+        "minimumContentConfidenceScore": 0.994425940984833,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "table",
+      "tableId": "tbl-75.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 857,
+      "bottomRightX": 547,
+      "bottomRightY": 879,
+      "content": "|  कषायतोयसम्पूर्णान् | ७५८  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981597798257543,
+        "minimumContentConfidenceScore": 0.9981597798257543,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "table",
+      "tableId": "tbl-76.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 881,
+      "bottomRightX": 547,
+      "bottomRightY": 903,
+      "content": "|  कस्तूरीकुडकुमोपेतं | ५९४  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9863507758668936,
+        "minimumContentConfidenceScore": 0.9863507758668936,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "table",
+      "tableId": "tbl-77.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 905,
+      "bottomRightX": 547,
+      "bottomRightY": 928,
+      "content": "|  काकोलूकवसायुक्ता | ५७१  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99151109969066,
+        "minimumContentConfidenceScore": 0.99151109969066,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "table",
+      "tableId": "tbl-78.md"
+    },
+    {
+      "topLeftX": 308,
+      "topLeftY": 930,
+      "bottomRightX": 547,
+      "bottomRightY": 951,
+      "content": "|  काञ्चनाद्रिसमप्रभं | ८१०  |\n| --- | --- |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9836099807300369,
+        "minimumContentConfidenceScore": 0.9836099807300369,
+        "blockTypeConfidenceScore": 0.9999941587791524
+      },
+      "type": "table",
+      "tableId": "tbl-79.md"
+    }
+  ]
+}

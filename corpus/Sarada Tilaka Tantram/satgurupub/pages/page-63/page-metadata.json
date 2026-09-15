@@ -1,0 +1,67 @@
+{
+  "index": 62,
+  "dimensions": {
+    "dpi": 117,
+    "height": 1016,
+    "width": 693
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.966803442844767,
+    "minimumPageConfidenceScore": 0.10143808028533462,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 73,
+      "topLeftY": 78,
+      "bottomRightX": 307,
+      "bottomRightY": 103,
+      "content": "Śāradātilakam—IV th Paṭala",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.978207812688726,
+        "minimumContentConfidenceScore": 0.9658229842973022,
+        "blockTypeConfidenceScore": 0.9995069137680335
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 597,
+      "topLeftY": 81,
+      "bottomRightX": 622,
+      "bottomRightY": 101,
+      "content": "47",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999576824925632,
+        "minimumContentConfidenceScore": 0.9999576824925632,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 118,
+      "bottomRightX": 627,
+      "bottomRightY": 965,
+      "content": "25. Ātman shall be meditated as one with the Supreme being, according to the method established in Yogaśāstra and purified by meditating the Cinnantra (Āma mantra—explained further).\n26. He shall meditate on the destruction of Kāryas in to Kāraṇas in the order, ending in Parmātmana (Supreme being).\n27-28. By inhaling the air (taking the breath) with the letter 'च' body shall be purified and by 'र' it shall be exhausted. In this way, the purification of the whole body is by 'र' meditating upon the letter 'च' (in between 'च' and assuming the whole-body is floating upon the ocean of Nectar.\n29-30 Meditation shall be—assuming all tatvas have been—concealed in the self and having brought the soul of Paramātman to his heart-lotus (theory of monism applies here—'सौ' is the experience) and then, he shall do Prāṇāyāma (thrice) by Mūlamantra and Nyāsa by Haṃsa-devamantra.\n31. Nyāsa is touching head, face, chest etc. in the order with the Mantra.\n32. Mātrkānyāsa shall be first done and then (Ṣaḍaṅga) Nyāsa on fingers\n33. By Astramantra a stroke (clap) shall be done on the palm of the hand and then thrice claps etc. and on the same direction—snapping the thumb and forefinger together shall be done with attention.\n34-36. The Ṣaḍaṅgnyāsa is telling—\n(1) Hṛdayāya namaḥ — touching Chest\n(2) Śirase Svāha — ,, head\n(3) Śikhāyai Vaṣat — ,, Śikhā place\n(4) Kavacāya hum — ,, Shoulders\n(5) Netratryāya Vauṣat — ,, two eyes and one hidden.\n(6) Astrāya-phaṭ — ,, clapping in the order.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9820146833651997,
+        "minimumContentConfidenceScore": 0.4144989437752186,
+        "blockTypeConfidenceScore": 0.6509437101174379
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 967,
+      "bottomRightX": 350,
+      "bottomRightY": 992,
+      "content": "Ṣaḍaṅga shall be performed.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9967022271299397,
+        "minimumContentConfidenceScore": 0.9870443484186446,
+        "blockTypeConfidenceScore": 0.972762649375193
+      },
+      "type": "text"
+    }
+  ]
+}

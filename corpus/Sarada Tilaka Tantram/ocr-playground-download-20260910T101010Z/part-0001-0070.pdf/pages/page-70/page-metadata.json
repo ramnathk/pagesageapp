@@ -1,0 +1,81 @@
+{
+  "index": 69,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 714
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9748781372965698,
+    "minimumPageConfidenceScore": 0.25699482724346134
+  },
+  "blocks": [
+    {
+      "topLeftX": 146,
+      "topLeftY": 53,
+      "bottomRightX": 169,
+      "bottomRightY": 70,
+      "content": "66",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998314664706156,
+        "minimumContentConfidenceScore": 0.9998314664706156,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 336,
+      "topLeftY": 50,
+      "bottomRightX": 445,
+      "bottomRightY": 65,
+      "content": "INTRODUCTION",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999865494601206,
+        "minimumContentConfidenceScore": 0.9999865494601206,
+        "blockTypeConfidenceScore": 0.9978692553587546
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 83,
+      "bottomRightX": 652,
+      "bottomRightY": 207,
+      "content": "dominates. In cognition there is the light of knowledge. In it Sattva, the revealing or enlightening potency of Prakriti, predominates. And in action Rajas, the active or exciting potency of Prakriti, predominates. They represent Rudra, Visnu and Brahma, the Destroyer, the Preserver and the Creator, of Hindu theology, the differentiated triple aspect of Parama Shiva or Mahāmāya or Shabda-Brahma who are one.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9936936133251781,
+        "minimumContentConfidenceScore": 0.8201636338711584,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 143,
+      "topLeftY": 204,
+      "bottomRightX": 654,
+      "bottomRightY": 309,
+      "content": "8. Out of Para Bindu or Shabda-Brahma evolves the endless diversified creation, with which we are acquainted, from the subtlest conscious energy, Mahat or intelligence, to the grossest energy constituting the physical world which seems to be entirely devoid of consciousness, though we have no right to say that it is really so. The following table (Table II) gives the order :—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9938884580690817,
+        "minimumContentConfidenceScore": 0.735757809320908,
+        "blockTypeConfidenceScore": 0.9978166908567728
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 316,
+      "bottomRightX": 659,
+      "bottomRightY": 945,
+      "content": "![img-2.jpeg](img-2.jpeg)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.7098074475420172
+      },
+      "type": "image",
+      "imageId": "img-2.jpeg"
+    }
+  ]
+}

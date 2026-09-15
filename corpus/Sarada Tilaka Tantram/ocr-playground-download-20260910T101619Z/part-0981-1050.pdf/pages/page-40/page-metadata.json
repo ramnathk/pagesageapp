@@ -1,0 +1,94 @@
+{
+  "index": 39,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1020,
+    "width": 661
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9210489044776613,
+    "minimumPageConfidenceScore": 0.15124820559754099
+  },
+  "blocks": [
+    {
+      "topLeftX": 127,
+      "topLeftY": 90,
+      "bottomRightX": 161,
+      "bottomRightY": 108,
+      "content": "८१८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7772058363216401,
+        "minimumContentConfidenceScore": 0.7772058363216401,
+        "blockTypeConfidenceScore": 0.9926194313782899
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 318,
+      "topLeftY": 84,
+      "bottomRightX": 428,
+      "bottomRightY": 108,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8374650878069052,
+        "minimumContentConfidenceScore": 0.7969622644220525,
+        "blockTypeConfidenceScore": 0.8780783890046023
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 123,
+      "bottomRightX": 533,
+      "bottomRightY": 175,
+      "content": "इति श्रीभारदातिलकटीकायां सत्वम्पदायकवव्याख्यायां\nपदार्थादर्शाभिख्यायां प्रश्नविंशः पटलः ॥ ॐ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8622067023063036,
+        "minimumContentConfidenceScore": 0.484070115018588,
+        "blockTypeConfidenceScore": 0.9642247743150953
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 283,
+      "topLeftY": 178,
+      "bottomRightX": 468,
+      "bottomRightY": 208,
+      "content": "समाप्तोऽयं पदार्थादर्शः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8867842533940035,
+        "minimumContentConfidenceScore": 0.685280210929805,
+        "blockTypeConfidenceScore": 0.9667104841531653
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 318,
+      "topLeftY": 222,
+      "bottomRightX": 437,
+      "bottomRightY": 245,
+      "content": "॥ ॐ तत् सत् ॐ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9959036006694268,
+        "minimumContentConfidenceScore": 0.9860342766085843,
+        "blockTypeConfidenceScore": 0.9994445549755642
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 162,
+      "topLeftY": 343,
+      "bottomRightX": 589,
+      "bottomRightY": 792,
+      "content": "![img-0.jpeg](img-0.jpeg)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9999612584807916
+      },
+      "type": "image",
+      "imageId": "img-0.jpeg"
+    }
+  ]
+}

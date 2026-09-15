@@ -1,0 +1,81 @@
+{
+  "index": 263,
+  "dimensions": {
+    "dpi": 115,
+    "height": 1019,
+    "width": 683
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9601794049842775,
+    "minimumPageConfidenceScore": 0.20249881949343948,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 86,
+      "topLeftY": 59,
+      "bottomRightX": 120,
+      "bottomRightY": 78,
+      "content": "244",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996361864464225,
+        "minimumContentConfidenceScore": 0.9996361864464225,
+        "blockTypeConfidenceScore": 0.9999552171624044
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 513,
+      "topLeftY": 47,
+      "bottomRightX": 632,
+      "bottomRightY": 69,
+      "content": "Sāradātilakam",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9679634617370997,
+        "minimumContentConfidenceScore": 0.9679634617370997,
+        "blockTypeConfidenceScore": 0.9999981293366762
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 93,
+      "bottomRightX": 632,
+      "bottomRightY": 502,
+      "content": "142. To prepare Pancagavya-urine of cow measuring a prastha, and \\( \\frac{1}{2} \\) of it cow-dung, ghee and milk in 1:7 ratio and curds and w-wine in 3:1 ratio,\n143. ghee and cow-urine in 1:1 ratio or all materials proportionately equal. The cows and which we are taking these matters shall be Kapila in colour, not white, not snowy colour, red and light. Suppose if it is not available it may be done by any cows.\n144. North-south, East-west, \\(8 \\times 8\\) lines 49 squares. Then corner squares shall be left. It is to be drawn on a wooden plate of Brahma-tree. In rest squares Agni Devata beigned with Sakti is to be written.\n145. Worship is to be done begin with the middle. Homa is to be done is pre-told way and Balidana is also to be done in pre-told way, its result is also explained.\n146. Yantra:—In the middle Māyā-Bija (in eight squares, eight pieces of Agneyāstra is to be written and it is to be surrounded by Varṇas. Then covered Bhū-(a square)—the yantra can avoid all distresses and can increase, protect, span of a life and fame.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9791475365229851,
+        "minimumContentConfidenceScore": 0.20249881949343948,
+        "blockTypeConfidenceScore": 0.9958977401593999
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 510,
+      "bottomRightX": 586,
+      "bottomRightY": 950,
+      "content": "![img-5.jpeg](img-5.jpeg)",
+      "imageId": "img-5.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9997378083128617
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 956,
+      "bottomRightX": 622,
+      "bottomRightY": 1002,
+      "content": "147. One who is the master of Agneyāstra (in practice) can control three worlds.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994884570661711,
+        "minimumContentConfidenceScore": 0.9377245434735269,
+        "blockTypeConfidenceScore": 0.8710073306395238
+      },
+      "type": "text"
+    }
+  ]
+}

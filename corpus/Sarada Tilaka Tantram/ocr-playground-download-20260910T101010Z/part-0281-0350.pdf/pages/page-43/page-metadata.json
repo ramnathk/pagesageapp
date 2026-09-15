@@ -1,0 +1,197 @@
+{
+  "index": 42,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1022,
+    "width": 737
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9256173575196983,
+    "minimumPageConfidenceScore": 0.2160043707759549
+  },
+  "blocks": [
+    {
+      "topLeftX": 279,
+      "topLeftY": 84,
+      "bottomRightX": 380,
+      "bottomRightY": 108,
+      "content": "हतीयः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7886129298828083,
+        "minimumContentConfidenceScore": 0.4397555501682119,
+        "blockTypeConfidenceScore": 0.9657882635326415
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 544,
+      "topLeftY": 90,
+      "bottomRightX": 579,
+      "bottomRightY": 109,
+      "content": "२२५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8261582558935694,
+        "minimumContentConfidenceScore": 0.8261582558935694,
+        "blockTypeConfidenceScore": 0.9999984044335105
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 119,
+      "bottomRightX": 446,
+      "bottomRightY": 153,
+      "content": "रञ्जयेत् पञ्चभिर्वैर्गैर्मण्डलं तन्मनोहरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7919263258461937,
+        "minimumContentConfidenceScore": 0.5229622689913401,
+        "blockTypeConfidenceScore": 0.9897111949997599
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 153,
+      "bottomRightX": 537,
+      "bottomRightY": 190,
+      "content": "पीतं हरिद्राचूर्णे स्यात् सितं तरङ्गुलसम्भवम् ॥ ११८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8376104773401817,
+        "minimumContentConfidenceScore": 0.5972642134534343,
+        "blockTypeConfidenceScore": 0.9993968074343919
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 190,
+      "bottomRightX": 447,
+      "bottomRightY": 225,
+      "content": "कुसुम्भचूर्णमरुणं क्रथां दग्धपुलाकजम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.807711374034645,
+        "minimumContentConfidenceScore": 0.46142103049529337,
+        "blockTypeConfidenceScore": 0.9999777083605178
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 225,
+      "bottomRightX": 503,
+      "bottomRightY": 258,
+      "content": "विल्वादिपवजं श्याममित्युक्तं वर्णपञ्चकम् ॥ १२०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9088987590779043,
+        "minimumContentConfidenceScore": 0.791159817035039,
+        "blockTypeConfidenceScore": 0.9999334856404999
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 258,
+      "bottomRightX": 527,
+      "bottomRightY": 288,
+      "content": "अङ्गुलोत्सेधविस्ताराः सीमारेखाः सिताः शुभाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9441222514181484,
+        "minimumContentConfidenceScore": 0.8325089082851131,
+        "blockTypeConfidenceScore": 0.9999729402230112
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 288,
+      "bottomRightX": 484,
+      "bottomRightY": 319,
+      "content": "कर्णिकां पीतवर्णेन केशराख्यरूपेण च ॥ १२१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9181011138959855,
+        "minimumContentConfidenceScore": 0.6640243721101532,
+        "blockTypeConfidenceScore": 0.9999872447683118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 319,
+      "bottomRightX": 460,
+      "bottomRightY": 350,
+      "content": "शुक्लवर्णेन पत्राणि तत्सन्धिं श्यामलेन च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8973314734075837,
+        "minimumContentConfidenceScore": 0.6458439319561138,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 350,
+      "bottomRightX": 506,
+      "bottomRightY": 383,
+      "content": "रजसा रञ्जयेनमन्ती यद्वा पीतैव कर्णिका ॥ १२२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9284085791270746,
+        "minimumContentConfidenceScore": 0.6221081963161021,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 383,
+      "bottomRightX": 465,
+      "bottomRightY": 415,
+      "content": "केशराः पीतरत्नाः स्युररूपाणि दलान्यपि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8789049617196343,
+        "minimumContentConfidenceScore": 0.6691397674897681,
+        "blockTypeConfidenceScore": 0.999921208870625
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 138,
+      "topLeftY": 415,
+      "bottomRightX": 578,
+      "bottomRightY": 448,
+      "content": "सन्धयः क्रथा[शुक्ल]वर्णाः स्युः पीतैनाऽप्यसितेन वा ॥ १२३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9406443361859023,
+        "minimumContentConfidenceScore": 0.8003184630390732,
+        "blockTypeConfidenceScore": 0.9939634248564264
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 454,
+      "bottomRightX": 579,
+      "bottomRightY": 483,
+      "content": "मण्डलरञ्जनार्थं पञ्चवर्णानाह रञ्जयेदिति । कुसुम्भेति । अन्यवारुणान्तरसुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.913608022940955,
+        "minimumContentConfidenceScore": 0.6370446936964494,
+        "blockTypeConfidenceScore": 0.9945568913242205
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 182,
+      "topLeftY": 483,
+      "bottomRightX": 468,
+      "bottomRightY": 509,
+      "content": "तथा दोषारजः चारसंयुक्तं रक्तमुच्यते । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9472597316228561,
+        "minimumContentConfidenceScore": 0.7839668296529367,
+        "blockTypeConfidenceScore": 0.997568810290291
+      },
+      "type": "text"
+    }
+  ]
+}

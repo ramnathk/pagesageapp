@@ -1,0 +1,301 @@
+{
+  "index": 23,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 732
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9126432314380781,
+    "minimumPageConfidenceScore": 0.09908281258077557
+  },
+  "blocks": [
+    {
+      "topLeftX": 155,
+      "topLeftY": 81,
+      "bottomRightX": 192,
+      "bottomRightY": 102,
+      "content": "७६२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7137434893729686,
+        "minimumContentConfidenceScore": 0.7137434893729686,
+        "blockTypeConfidenceScore": 0.9983315446541335
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 350,
+      "topLeftY": 75,
+      "bottomRightX": 461,
+      "bottomRightY": 100,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7892894577382799,
+        "minimumContentConfidenceScore": 0.7759944617797303,
+        "blockTypeConfidenceScore": 0.9667109891631674
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 211,
+      "topLeftY": 113,
+      "bottomRightX": 560,
+      "bottomRightY": 144,
+      "content": "सोपदंशं हृहत् पिण्डं कृत्वा राविषु साधकः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7692579756734151,
+        "minimumContentConfidenceScore": 0.3793956879095742,
+        "blockTypeConfidenceScore": 0.999282398582409
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 212,
+      "topLeftY": 146,
+      "bottomRightX": 590,
+      "bottomRightY": 178,
+      "content": "स्मृत्वा यथोक्तं चेतेशं तस्य हस्ते वलिं हरेत् ॥ ४२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8740634087763378,
+        "minimumContentConfidenceScore": 0.45508207326824257,
+        "blockTypeConfidenceScore": 0.9999756818971167
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 213,
+      "topLeftY": 181,
+      "bottomRightX": 530,
+      "bottomRightY": 213,
+      "content": "वलिनाऽनेन सन्तुष्टः चेतपालः प्रयच्छति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9535761755458851,
+        "minimumContentConfidenceScore": 0.8953665445560904,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 213,
+      "topLeftY": 215,
+      "bottomRightX": 576,
+      "bottomRightY": 244,
+      "content": "कान्तिं मेधां वलारोग्यतेजःपुष्टियशःश्रियः ॥ ४३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9675016708567638,
+        "minimumContentConfidenceScore": 0.8935310520934969,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 213,
+      "topLeftY": 250,
+      "bottomRightX": 525,
+      "bottomRightY": 283,
+      "content": "उद्धरेद् वटुकं डेऽन्तं आपदुच्चारणं तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.864884560895317,
+        "minimumContentConfidenceScore": 0.7201365510481115,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 283,
+      "bottomRightX": 545,
+      "bottomRightY": 315,
+      "content": "कुरुदयं पुनर्डेऽन्तं वटुकं तं समुच्चरेत् ॥ ४४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.894647258619825,
+        "minimumContentConfidenceScore": 0.5871307875965277,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 319,
+      "bottomRightX": 528,
+      "bottomRightY": 349,
+      "content": "एकविंशत्यचरात्मा शक्तिरुचो महामनुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9017073033389542,
+        "minimumContentConfidenceScore": 0.8060210608196283,
+        "blockTypeConfidenceScore": 0.9999823573372132
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 216,
+      "topLeftY": 350,
+      "bottomRightX": 568,
+      "bottomRightY": 380,
+      "content": "अभीष्टफलसंसिध्यै कीर्तितः सुरपादपः ॥ ४५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9369724069253523,
+        "minimumContentConfidenceScore": 0.8101099400638906,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 218,
+      "topLeftY": 382,
+      "bottomRightX": 550,
+      "bottomRightY": 413,
+      "content": "[ हृहदारण्यक ऋषिष्कन्दोऽनुष्टुवुदाहृतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8745383983923678,
+        "minimumContentConfidenceScore": 0.6799800421257843,
+        "blockTypeConfidenceScore": 0.997698490179959
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 218,
+      "topLeftY": 413,
+      "bottomRightX": 573,
+      "bottomRightY": 444,
+      "content": "आपदुच्चारणो देवो भैरवो देवता बुधैः ॥ ४६ ]",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9541271007782817,
+        "minimumContentConfidenceScore": 0.8493772808856688,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 218,
+      "topLeftY": 444,
+      "bottomRightX": 528,
+      "bottomRightY": 477,
+      "content": "अङ्गुलीदेहवल्लोषु मूर्तीन्यैस्तेयथा पुरा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7880029938883353,
+        "minimumContentConfidenceScore": 0.42275425601867217,
+        "blockTypeConfidenceScore": 0.9999656689032875
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 218,
+      "topLeftY": 477,
+      "bottomRightX": 557,
+      "bottomRightY": 506,
+      "content": "सद्यादिपञ्चक्रस्वाव्यशक्तिवीजपुरःसरम् ॥ ४७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9140531860883838,
+        "minimumContentConfidenceScore": 0.7423869786808157,
+        "blockTypeConfidenceScore": 0.9999432595995958
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 164,
+      "topLeftY": 506,
+      "bottomRightX": 657,
+      "bottomRightY": 560,
+      "content": "उपदंशं व्यञ्जनम् । राविषु । प्रहरादूर्ध्वम् । यथोक्तं पूर्वोक्तध्यानम् । नील-\nसारमेयारूढम् । हस्ते इति वामहस्तगतकपाले इत्यर्थः । तदुक्तं नारायणीयै—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8958863120891325,
+        "minimumContentConfidenceScore": 0.5372819524245351,
+        "blockTypeConfidenceScore": 0.999960304883893
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 263,
+      "topLeftY": 564,
+      "bottomRightX": 520,
+      "bottomRightY": 591,
+      "content": "सिद्धेनाऽनेन मन्त्रेण तत्कपाले वलिं हरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9187084588891473,
+        "minimumContentConfidenceScore": 0.7149111200950363,
+        "blockTypeConfidenceScore": 0.9994071662159685
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 264,
+      "topLeftY": 592,
+      "bottomRightX": 614,
+      "bottomRightY": 618,
+      "content": "वामदोच्चारष्टदिक्ख्यानामन्येषां चानलादिभिः ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9227706218880029,
+        "minimumContentConfidenceScore": 0.6404657792098494,
+        "blockTypeConfidenceScore": 0.9999693641511719
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 620,
+      "bottomRightX": 530,
+      "bottomRightY": 647,
+      "content": "प्रयोगसारेऽपि—अथवा प्राङ्गणे ध्याव्या चेतेशं प्रोक्तलक्षणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8037008855127242,
+        "minimumContentConfidenceScore": 0.328765535811549,
+        "blockTypeConfidenceScore": 0.9999725826157975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 266,
+      "topLeftY": 650,
+      "bottomRightX": 579,
+      "bottomRightY": 677,
+      "content": "शितिखानसमारूढं तत्कपाले वलिं हरेत् ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9373336194826206,
+        "minimumContentConfidenceScore": 0.5686315642019049,
+        "blockTypeConfidenceScore": 0.9999815229018083
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 678,
+      "bottomRightX": 661,
+      "bottomRightY": 819,
+      "content": "तत्र प्रयोगः । रात्रौ प्रहरादूर्ध्वं प्राङ्गणे गोचर्ममात्रं विलिप्य रत्नगन्धपुष्पाचतादीन्\nतत्र संख्याय कराङ्कन्यासं कृत्वा मूलं दशधा जपृता पीठं संपूज्य तत्र चेतपाल-\nमावाच्च उपचारान् कृत्वा सावरयमभ्यर्थं विजनो भूत्वा वलिमन्त्रेण वामहस्तेन\nतत्कपाले त्रिवैलिमुदकं च दत्त्वा अनलाय स्वाहेत्यादि मूर्तिभ्योऽङ्गेभ्यथ सकृदत्वा\nहस्तं प्रचाल्य स्वयं देवः सन्नष्टोत्तरशतं मूलमावर्त्यैदिति ॥ ४२॥४३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8678131738966891,
+        "minimumContentConfidenceScore": 0.2860272120304539,
+        "blockTypeConfidenceScore": 0.9999634040871428
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 822,
+      "bottomRightX": 662,
+      "bottomRightY": 934,
+      "content": "आपदुच्चारणमन्त्रमाह उदरेदिति । वटुकं डेऽन्तं वटुकाय । तथैति\nडेऽन्तम् । तेन आपदुच्चारणाय । शक्तिरुद्धः शक्तिवोजपुटितः । सुरपादपः\nसाधकानां वाञ्छितप्रदलाल्ललतहरित्यर्थः । भैरव ऋषिः गायत्रीं छन्दः । वं बीजं\nमाया शक्तिः । वेष्टनैस्त्रोऽशः क्वचिदधिकः ॥ ४४॥४५॥४६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9282458672507711,
+        "minimumContentConfidenceScore": 0.5612026323907189,
+        "blockTypeConfidenceScore": 0.9999881984200047
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 936,
+      "bottomRightX": 661,
+      "bottomRightY": 965,
+      "content": "अङ्गुलीति । अङ्गुलायङ्गुलीषु । देहैति । शिरोवदनचन्द्रगुणपादेषु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8914174147627606,
+        "minimumContentConfidenceScore": 0.67223316926174,
+        "blockTypeConfidenceScore": 0.9998555392102526
+      },
+      "type": "text"
+    }
+  ]
+}

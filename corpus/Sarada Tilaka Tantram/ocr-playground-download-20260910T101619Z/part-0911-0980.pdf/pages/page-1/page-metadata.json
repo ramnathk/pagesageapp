@@ -1,0 +1,405 @@
+{
+  "index": 0,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 723
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9292904983077203,
+    "minimumPageConfidenceScore": 0.11771484727921802
+  },
+  "blocks": [
+    {
+      "topLeftX": 312,
+      "topLeftY": 80,
+      "bottomRightX": 423,
+      "bottomRightY": 102,
+      "content": "हाविंशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8451212434623638,
+        "minimumContentConfidenceScore": 0.6057683244393697,
+        "blockTypeConfidenceScore": 0.9504577567259745
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 583,
+      "topLeftY": 86,
+      "bottomRightX": 617,
+      "bottomRightY": 102,
+      "content": "८०८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7069463807786439,
+        "minimumContentConfidenceScore": 0.7069463807786439,
+        "blockTypeConfidenceScore": 0.9997985272310203
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 115,
+      "bottomRightX": 486,
+      "bottomRightY": 149,
+      "content": "घोरसिंहसमासीनां महाभीषणदर्शनाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9712941830105092,
+        "minimumContentConfidenceScore": 0.9427916018294045,
+        "blockTypeConfidenceScore": 0.9913691662420997
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 150,
+      "bottomRightX": 545,
+      "bottomRightY": 180,
+      "content": "शूलप्रोताहृतां ध्यायन् जपन्मन्त्रमनन्यधीः ॥ ३८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9162329377473128,
+        "minimumContentConfidenceScore": 0.7919488540281739,
+        "blockTypeConfidenceScore": 0.9999480274500657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 182,
+      "bottomRightX": 452,
+      "bottomRightY": 216,
+      "content": "तर्पयेदुष्णातोयेन सर्पवक्त्रे दिनवयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9226787267119828,
+        "minimumContentConfidenceScore": 0.870155564002494,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 217,
+      "bottomRightX": 507,
+      "bottomRightY": 245,
+      "content": "यमस्व भवनं गच्छेदरातिनांच संशयः ॥ ३९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8381309252962342,
+        "minimumContentConfidenceScore": 0.5513254892746867,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 252,
+      "bottomRightX": 476,
+      "bottomRightY": 283,
+      "content": "कच्चहृद्भ्रतिकृतिं प्रतिष्ठितसमीरणाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8110205292805702,
+        "minimumContentConfidenceScore": 0.5061525101177183,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 284,
+      "bottomRightX": 563,
+      "bottomRightY": 312,
+      "content": "उष्णोदके विनिच्छिप्य विषाल्ये विधिना ततः ॥ ४०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8884255739648214,
+        "minimumContentConfidenceScore": 0.6485574185720384,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 318,
+      "bottomRightX": 485,
+      "bottomRightY": 352,
+      "content": "चर्केन्दुनलसङ्घाणां खड्गखेटकधारिणीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9141376512985575,
+        "minimumContentConfidenceScore": 0.7783621087903279,
+        "blockTypeConfidenceScore": 0.9999758010998766
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 352,
+      "bottomRightX": 512,
+      "bottomRightY": 380,
+      "content": "नयनवयनिर्गच्छदिस्फुलिङ्गशताकुलाम् ॥ ४१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9788783137925634,
+        "minimumContentConfidenceScore": 0.9366674049535021,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 381,
+      "bottomRightX": 512,
+      "bottomRightY": 412,
+      "content": "सिंहख्यां सर्पभूषाख्यां त्रैलोक्यभयदायिनीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9287220448734324,
+        "minimumContentConfidenceScore": 0.8508158034515946,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 414,
+      "bottomRightX": 536,
+      "bottomRightY": 444,
+      "content": "खड्गकृत्ताहृतां ध्यायन् प्रजपेदयुतं मनुम् ॥ ४२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9462453070782889,
+        "minimumContentConfidenceScore": 0.7195237360274384,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 444,
+      "bottomRightX": 500,
+      "bottomRightY": 475,
+      "content": "विधानिनाऽमुना शत्रुर्गस्तो भवति ऋतूना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8010940707538788,
+        "minimumContentConfidenceScore": 0.3927084171759193,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 476,
+      "bottomRightX": 537,
+      "bottomRightY": 506,
+      "content": "प्रकल्पा दुर्गायतने चिकोणं कूण्डमुत्तमम् ॥ ४३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9190251583439412,
+        "minimumContentConfidenceScore": 0.6975097366286852,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 506,
+      "bottomRightX": 511,
+      "bottomRightY": 536,
+      "content": "तत्र संज्वलिते वङ्गौ महिषीशक्रता कृताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8151576877442266,
+        "minimumContentConfidenceScore": 0.6322718383615151,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 537,
+      "bottomRightX": 518,
+      "bottomRightY": 566,
+      "content": "पुत्तलीमजरकाक्तां प्रतिष्ठितसमीरणाम् ॥ ४४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9273113660263234,
+        "minimumContentConfidenceScore": 0.7107979574354454,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 567,
+      "bottomRightX": 518,
+      "bottomRightY": 597,
+      "content": "किल्वा किल्वा प्रजुहृद्यादजरकान्वितां निशि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9022265856718302,
+        "minimumContentConfidenceScore": 0.7493313980202216,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 598,
+      "bottomRightX": 554,
+      "bottomRightY": 628,
+      "content": "ध्यात्वा दुर्गां प्रन्दत्यन्तौ महिषोरःस्थलान्तरे ॥ ४५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8871566462696464,
+        "minimumContentConfidenceScore": 0.5568909077692478,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 628,
+      "bottomRightX": 514,
+      "bottomRightY": 658,
+      "content": "शूलिन महिषखाऽङ्गं भिन्दन्तौ घोरदर्शनाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9091529176836742,
+        "minimumContentConfidenceScore": 0.6310365960307307,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 658,
+      "bottomRightX": 511,
+      "bottomRightY": 690,
+      "content": "चट्टहासैरजस्रोत्थेभीषितामुरसैनिकाम् ॥ ४६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9170006044687913,
+        "minimumContentConfidenceScore": 0.7510335621366491,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 691,
+      "bottomRightX": 475,
+      "bottomRightY": 721,
+      "content": "प्रलयानलसङ्घाणां भमन्नेववयान्विताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9122903078563671,
+        "minimumContentConfidenceScore": 0.8318229861312835,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 722,
+      "bottomRightX": 531,
+      "bottomRightY": 753,
+      "content": "सन्दष्टाधरसंभिन्नां दंष्ट्राभीममुखाम्बुजाम् ॥ ४७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9347184341512809,
+        "minimumContentConfidenceScore": 0.8005156994319571,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 754,
+      "bottomRightX": 510,
+      "bottomRightY": 783,
+      "content": "खड्गखेटकयुक्ताभिः कन्यकाभिः समाहृताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9714989973021578,
+        "minimumContentConfidenceScore": 0.9445993968165408,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 784,
+      "bottomRightX": 544,
+      "bottomRightY": 815,
+      "content": "चनेन विधिना शत्रुः प्रयाति यमसन्निधिम् ॥ ४८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9877691384842876,
+        "minimumContentConfidenceScore": 0.956117666967841,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 815,
+      "bottomRightX": 476,
+      "bottomRightY": 845,
+      "content": "दिनास्त्रमेवं कथितं शत्रुनिग्रहकारकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9318569666447926,
+        "minimumContentConfidenceScore": 0.7786885668337038,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 845,
+      "bottomRightX": 580,
+      "bottomRightY": 875,
+      "content": "कृत्यास्त्रदेशितान् कुर्यात् प्रयोगान् मन्त्रवित्तमः ॥ ४९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9791538933216964,
+        "minimumContentConfidenceScore": 0.904078526736593,
+        "blockTypeConfidenceScore": 0.9999805692637573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 877,
+      "bottomRightX": 605,
+      "bottomRightY": 905,
+      "content": "दिति । कारस्वरदर्था । चनन्यधीरित्यनेन तथैव तर्पणमित्युक्तम् ॥ ३४—३५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8843667164805235,
+        "minimumContentConfidenceScore": 0.5697958419735932,
+        "blockTypeConfidenceScore": 0.960880628536427
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 906,
+      "bottomRightX": 605,
+      "bottomRightY": 934,
+      "content": "विधिना मनुं प्रजपेदित्यन्वयः । विधिः पल्लवेन नामयोगः । खड्गेन कृतः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9003948742417958,
+        "minimumContentConfidenceScore": 0.4759559964577702,
+        "blockTypeConfidenceScore": 0.9999326512895288
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 934,
+      "bottomRightX": 360,
+      "bottomRightY": 962,
+      "content": "किषः चचितः शत्रुर्गवेति ॥ ४०—४८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7106384038677115,
+        "minimumContentConfidenceScore": 0.36708862100004447,
+        "blockTypeConfidenceScore": 0.9995688867331853
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 135,
+      "topLeftY": 968,
+      "bottomRightX": 166,
+      "bottomRightY": 987,
+      "content": "१०२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9714929518023601,
+        "minimumContentConfidenceScore": 0.9714929518023601,
+        "blockTypeConfidenceScore": 0.9985297277861526
+      },
+      "type": "footer"
+    }
+  ]
+}

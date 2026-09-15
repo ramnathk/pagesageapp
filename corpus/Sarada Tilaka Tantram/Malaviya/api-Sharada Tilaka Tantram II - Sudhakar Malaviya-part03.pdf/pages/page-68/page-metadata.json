@@ -1,0 +1,1003 @@
+{
+  "index": 67,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1022,
+    "width": 723
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9735391876884272,
+    "minimumPageConfidenceScore": 0.2743061237658155,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 157,
+      "topLeftY": 77,
+      "bottomRightX": 206,
+      "bottomRightY": 96,
+      "content": "११२४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9760165309371239,
+        "minimumContentConfidenceScore": 0.9760165309371239,
+        "blockTypeConfidenceScore": 0.9971580875951797
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 364,
+      "topLeftY": 68,
+      "bottomRightX": 456,
+      "bottomRightY": 90,
+      "content": "शारदातिलकम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9846210336587472,
+        "minimumContentConfidenceScore": 0.9846210336587472,
+        "blockTypeConfidenceScore": 0.8782338936090929
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 110,
+      "bottomRightX": 403,
+      "bottomRightY": 132,
+      "content": "प्रतिष्ठासारस्वते १२७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9841714975872518,
+        "minimumContentConfidenceScore": 0.9770685889785693,
+        "blockTypeConfidenceScore": 0.9350572485568827
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 156,
+      "topLeftY": 134,
+      "bottomRightX": 403,
+      "bottomRightY": 154,
+      "content": "प्रपञ्चसारः १०८, ६७०, ८८५,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955821346911469,
+        "minimumContentConfidenceScore": 0.9863607867696693,
+        "blockTypeConfidenceScore": 0.9995245810795839
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 179,
+      "topLeftY": 158,
+      "bottomRightX": 403,
+      "bottomRightY": 177,
+      "content": "१३२, २२१, ३०७, ६६४, ९३६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9955891117360274,
+        "minimumContentConfidenceScore": 0.9855827680634275,
+        "blockTypeConfidenceScore": 0.999704805765715
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 158,
+      "topLeftY": 179,
+      "bottomRightX": 405,
+      "bottomRightY": 199,
+      "content": "प्रयोगसारे १६, १७, १८, २१, २७,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998243045808676,
+        "minimumContentConfidenceScore": 0.9945658199755997,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 182,
+      "topLeftY": 204,
+      "bottomRightX": 405,
+      "bottomRightY": 225,
+      "content": "३१, ३२, ७१, ७३, ८५, ११८,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989862923932273,
+        "minimumContentConfidenceScore": 0.9964527262688965,
+        "blockTypeConfidenceScore": 0.9999843838268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 182,
+      "topLeftY": 228,
+      "bottomRightX": 405,
+      "bottomRightY": 249,
+      "content": "१३०, १३३, १४१, १५०, १५४,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996867469962434,
+        "minimumContentConfidenceScore": 0.9990693322713795,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 252,
+      "bottomRightX": 405,
+      "bottomRightY": 272,
+      "content": "१७०, १७२, १७४, २०५, २१२,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993883511870347,
+        "minimumContentConfidenceScore": 0.9977075356261145,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 276,
+      "bottomRightX": 405,
+      "bottomRightY": 297,
+      "content": "२१३, २२०, २२८, २३२, २३४,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998979764125606,
+        "minimumContentConfidenceScore": 0.9968946354255822,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 301,
+      "bottomRightX": 405,
+      "bottomRightY": 321,
+      "content": "२३५, २५१, २९३, ३०१, ३११,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9962169108348041,
+        "minimumContentConfidenceScore": 0.9849750716259935,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 185,
+      "topLeftY": 325,
+      "bottomRightX": 405,
+      "bottomRightY": 346,
+      "content": "३१३, ३२८, ३३७, ३४०, ३४७,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991994497918505,
+        "minimumContentConfidenceScore": 0.9660287959067394,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 350,
+      "bottomRightX": 405,
+      "bottomRightY": 370,
+      "content": "३४८, ३५२, ३५८, ३६२, ३६९,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989360659194159,
+        "minimumContentConfidenceScore": 0.99526485082836,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 373,
+      "bottomRightX": 405,
+      "bottomRightY": 394,
+      "content": "३७३, ३८४, ३९४, ४०२, ४२३,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995897063021857,
+        "minimumContentConfidenceScore": 0.9982813356747575,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 398,
+      "bottomRightX": 405,
+      "bottomRightY": 418,
+      "content": "४२४, ४४१, ४४४, ४७२, ४७८,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998846419881065,
+        "minimumContentConfidenceScore": 0.9975138636344779,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 423,
+      "bottomRightX": 405,
+      "bottomRightY": 443,
+      "content": "४८०, ४८४, ४८५, ५८८, ६१९,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9975704128699217,
+        "minimumContentConfidenceScore": 0.9887186183162442,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 447,
+      "bottomRightX": 405,
+      "bottomRightY": 466,
+      "content": "६२०, ६३७, ६५२, ६५३, ६६२,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998188052331314,
+        "minimumContentConfidenceScore": 0.999544213136985,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 190,
+      "topLeftY": 471,
+      "bottomRightX": 405,
+      "bottomRightY": 491,
+      "content": "६६६, ६७१-६७५, ६७७-६७९,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994854777328182,
+        "minimumContentConfidenceScore": 0.9990918622103784,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 495,
+      "bottomRightX": 405,
+      "bottomRightY": 516,
+      "content": "६८०, ६९०, ६९३, ६९८, ८४२,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997486076653154,
+        "minimumContentConfidenceScore": 0.9992932763074202,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 520,
+      "bottomRightX": 405,
+      "bottomRightY": 540,
+      "content": "८६०, ८६४, ८८९, ८९१, ८९३,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993209783217128,
+        "minimumContentConfidenceScore": 0.997435573801059,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 544,
+      "bottomRightX": 405,
+      "bottomRightY": 565,
+      "content": "९०७, ९०८, ९१०, १०८७,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.996311851576351,
+        "minimumContentConfidenceScore": 0.9900203726779713,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 194,
+      "topLeftY": 571,
+      "bottomRightX": 245,
+      "bottomRightY": 589,
+      "content": "११०३,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984535581537379,
+        "minimumContentConfidenceScore": 0.9984535581537379,
+        "blockTypeConfidenceScore": 0.9998747267275162
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 172,
+      "topLeftY": 590,
+      "bottomRightX": 417,
+      "bottomRightY": 611,
+      "content": "बह्वृचपरिशिष्टे ३००, ३१०, ३४०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.984833712746909,
+        "minimumContentConfidenceScore": 0.9408179204204994,
+        "blockTypeConfidenceScore": 0.9991495695453877
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 612,
+      "bottomRightX": 417,
+      "bottomRightY": 633,
+      "content": "बातुलोत्तरे १२८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9668549560397934,
+        "minimumContentConfidenceScore": 0.9344958794885152,
+        "blockTypeConfidenceScore": 0.9999870063564401
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 635,
+      "bottomRightX": 417,
+      "bottomRightY": 655,
+      "content": "बोधायने १५७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971816805300258,
+        "minimumContentConfidenceScore": 0.9952642454245774,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 657,
+      "bottomRightX": 417,
+      "bottomRightY": 677,
+      "content": "ब्रह्मयामले ७२२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9947095095028655,
+        "minimumContentConfidenceScore": 0.9904433616272595,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 678,
+      "bottomRightX": 417,
+      "bottomRightY": 700,
+      "content": "ब्रह्माण्डपुराणे २३९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999362412146066,
+        "minimumContentConfidenceScore": 0.9993297726498844,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 175,
+      "topLeftY": 701,
+      "bottomRightX": 417,
+      "bottomRightY": 721,
+      "content": "भट्टाचार्यैः ६२१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9621087868593818,
+        "minimumContentConfidenceScore": 0.926625404530365,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 177,
+      "topLeftY": 723,
+      "bottomRightX": 417,
+      "bottomRightY": 744,
+      "content": "भर्तृहरिः ४, २०, ६८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984065610660351,
+        "minimumContentConfidenceScore": 0.9943170506894516,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 177,
+      "topLeftY": 745,
+      "bottomRightX": 417,
+      "bottomRightY": 765,
+      "content": "भामहेन ६०४, ६१५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9933133904863486,
+        "minimumContentConfidenceScore": 0.9873958935510995,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 766,
+      "bottomRightX": 417,
+      "bottomRightY": 787,
+      "content": "भाष्यकारैः १८९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9857557241788131,
+        "minimumContentConfidenceScore": 0.9729864645964105,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 179,
+      "topLeftY": 788,
+      "bottomRightX": 417,
+      "bottomRightY": 808,
+      "content": "भास्कराचार्यः १८०, १८२, १८३,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9805064296387421,
+        "minimumContentConfidenceScore": 0.9224518614488488,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 810,
+      "bottomRightX": 417,
+      "bottomRightY": 831,
+      "content": "१८५, १८८, १९५, २०१, २०३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996186009958699,
+        "minimumContentConfidenceScore": 0.9986097618581155,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 832,
+      "bottomRightX": 417,
+      "bottomRightY": 852,
+      "content": "भावार्थचरणे २८३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989180235296359,
+        "minimumContentConfidenceScore": 0.998155225149827,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 182,
+      "topLeftY": 853,
+      "bottomRightX": 417,
+      "bottomRightY": 875,
+      "content": "भुवनेशीपारिजाते ९६, ११९, १३०,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870696017945173,
+        "minimumContentConfidenceScore": 0.9685105172222371,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 878,
+      "bottomRightX": 243,
+      "bottomRightY": 896,
+      "content": "४९६,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.997744556402022,
+        "minimumContentConfidenceScore": 0.997744556402022,
+        "blockTypeConfidenceScore": 0.9999917746265009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 897,
+      "bottomRightX": 417,
+      "bottomRightY": 919,
+      "content": "भुवनेश्वरीपारिजाते ४७४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993185269651823,
+        "minimumContentConfidenceScore": 0.9990515286137033,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 920,
+      "bottomRightX": 417,
+      "bottomRightY": 940,
+      "content": "भैरवस्तोत्रः १०४२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982071925736132,
+        "minimumContentConfidenceScore": 0.9966411590485318,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 941,
+      "bottomRightX": 417,
+      "bottomRightY": 962,
+      "content": "भैरवीस्तवे ५८०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9968638576687037,
+        "minimumContentConfidenceScore": 0.994808246621497,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 105,
+      "bottomRightX": 656,
+      "bottomRightY": 128,
+      "content": "भृगुसंहितायाम् ७७१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9870908023606657,
+        "minimumContentConfidenceScore": 0.978795154114488,
+        "blockTypeConfidenceScore": 0.9998289639225073
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 415,
+      "topLeftY": 129,
+      "bottomRightX": 656,
+      "bottomRightY": 148,
+      "content": "मन्त्रतन्त्रप्रकाशे २८, १०३, २३६,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9921954235766307,
+        "minimumContentConfidenceScore": 0.9692660643598918,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 150,
+      "bottomRightX": 656,
+      "bottomRightY": 170,
+      "content": "२३७, २३८, २४०, २५५, २७१,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984999547100483,
+        "minimumContentConfidenceScore": 0.9961420892766931,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 172,
+      "bottomRightX": 656,
+      "bottomRightY": 191,
+      "content": "२७२, २९२, २९४-२९६, २९८,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993342646531325,
+        "minimumContentConfidenceScore": 0.9988829256620634,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 193,
+      "bottomRightX": 656,
+      "bottomRightY": 213,
+      "content": "३००, ३१०, ३१५, ३१६, ३४७,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989758570625,
+        "minimumContentConfidenceScore": 0.9975793505013956,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 215,
+      "bottomRightX": 656,
+      "bottomRightY": 234,
+      "content": "३५०, ३५१, ३५२, ४२४,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998067939011543,
+        "minimumContentConfidenceScore": 0.9996446472221976,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 236,
+      "bottomRightX": 656,
+      "bottomRightY": 256,
+      "content": "७०१-७०४, ७०७, ७०८, ७१२,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995591313297948,
+        "minimumContentConfidenceScore": 0.9987576272394361,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 258,
+      "bottomRightX": 656,
+      "bottomRightY": 278,
+      "content": "७१३, ७१९, ७२०, ७६५, ७६७,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99967351805312,
+        "minimumContentConfidenceScore": 0.9991509821726822,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 280,
+      "bottomRightX": 656,
+      "bottomRightY": 300,
+      "content": "७६८, ७७०, ७७१, ७९५, ८२१,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990849583536235,
+        "minimumContentConfidenceScore": 0.9968961645138995,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 302,
+      "bottomRightX": 656,
+      "bottomRightY": 322,
+      "content": "८३१-८३३, ८३६, ८५५, १०३२,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981363117850874,
+        "minimumContentConfidenceScore": 0.9964258207514162,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 324,
+      "bottomRightX": 666,
+      "bottomRightY": 344,
+      "content": "मन्त्रदेवप्रकाशिका ६६४, ९८७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9948156521728532,
+        "minimumContentConfidenceScore": 0.9864343131003787,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 346,
+      "bottomRightX": 666,
+      "bottomRightY": 367,
+      "content": "मन्त्रमुक्तावली ७२, ८९, ९०, ९४,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978597966044799,
+        "minimumContentConfidenceScore": 0.9929112599214142,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 445,
+      "topLeftY": 369,
+      "bottomRightX": 666,
+      "bottomRightY": 389,
+      "content": "९६, ९९, १००, ११६, १५९,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976429022519249,
+        "minimumContentConfidenceScore": 0.9903116497504514,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 391,
+      "bottomRightX": 666,
+      "bottomRightY": 410,
+      "content": "१६०, १६२, १६३, १६५, १६८,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993528473282932,
+        "minimumContentConfidenceScore": 0.9976869345861791,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 446,
+      "topLeftY": 412,
+      "bottomRightX": 666,
+      "bottomRightY": 433,
+      "content": "२१०, २२०-२२२, २४३, ३२०,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994138734912583,
+        "minimumContentConfidenceScore": 0.9992177936549753,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 435,
+      "bottomRightX": 537,
+      "bottomRightY": 454,
+      "content": "३७२, ९८७,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99966584761659,
+        "minimumContentConfidenceScore": 0.9994262773683917,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 456,
+      "bottomRightX": 671,
+      "bottomRightY": 478,
+      "content": "मन्त्ररत्नावल्यान्तु १३५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9397008237813704,
+        "minimumContentConfidenceScore": 0.8798877601877172,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 426,
+      "topLeftY": 479,
+      "bottomRightX": 671,
+      "bottomRightY": 498,
+      "content": "मन्त्रसारसंग्रहे १३५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.989680083113463,
+        "minimumContentConfidenceScore": 0.9798814018249321,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 427,
+      "topLeftY": 499,
+      "bottomRightX": 671,
+      "bottomRightY": 520,
+      "content": "मयेन १५८, १७९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992949630242468,
+        "minimumContentConfidenceScore": 0.9808496507808989,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 522,
+      "bottomRightX": 671,
+      "bottomRightY": 543,
+      "content": "महाकपिलपञ्चरात्रे ११५, ११८, १२७,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998445602840705,
+        "minimumContentConfidenceScore": 0.9958953834067654,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 545,
+      "bottomRightX": 671,
+      "bottomRightY": 566,
+      "content": "१३२, १३७-१३९, १४१, १४३,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997956167846838,
+        "minimumContentConfidenceScore": 0.999570470880733,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 452,
+      "topLeftY": 568,
+      "bottomRightX": 671,
+      "bottomRightY": 589,
+      "content": "१४७, १५३, १५६, १५८, १६०,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999926496861459,
+        "minimumContentConfidenceScore": 0.9998155141249859,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 453,
+      "topLeftY": 591,
+      "bottomRightX": 671,
+      "bottomRightY": 613,
+      "content": "१६१, १६३, १६९, १७२, १७३,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997239604369014,
+        "minimumContentConfidenceScore": 0.9989156976752438,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 615,
+      "bottomRightX": 671,
+      "bottomRightY": 636,
+      "content": "१७५, १८८, १८९, २०७, २०९,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999252000341977,
+        "minimumContentConfidenceScore": 0.9998800947222641,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 638,
+      "bottomRightX": 671,
+      "bottomRightY": 660,
+      "content": "२१०, २२१, २२८, २३३, २३६,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994380666550372,
+        "minimumContentConfidenceScore": 0.9980422141962881,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 454,
+      "topLeftY": 662,
+      "bottomRightX": 671,
+      "bottomRightY": 683,
+      "content": "२४१, २४२, २७८, २८१, २८६,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996076449571383,
+        "minimumContentConfidenceScore": 0.9989595480033894,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 455,
+      "topLeftY": 685,
+      "bottomRightX": 671,
+      "bottomRightY": 707,
+      "content": "२९३, २९४, २९५, ३०६, ३०७,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994202135966933,
+        "minimumContentConfidenceScore": 0.9981523172663422,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 456,
+      "topLeftY": 709,
+      "bottomRightX": 671,
+      "bottomRightY": 730,
+      "content": "३१५, ३१६, ३४०, ३४७, ३५०,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994786607735406,
+        "minimumContentConfidenceScore": 0.9983004656656035,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 457,
+      "topLeftY": 732,
+      "bottomRightX": 671,
+      "bottomRightY": 754,
+      "content": "६६५, ६७३, ६७४, ७१०, ७३८,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999834095539317,
+        "minimumContentConfidenceScore": 0.9994056524812195,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 458,
+      "topLeftY": 756,
+      "bottomRightX": 671,
+      "bottomRightY": 777,
+      "content": "१०३५, १०३७, १११६,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997054018645727,
+        "minimumContentConfidenceScore": 0.9993307272839231,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 437,
+      "topLeftY": 780,
+      "bottomRightX": 682,
+      "bottomRightY": 801,
+      "content": "महाभारते ३२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9989063873595014,
+        "minimumContentConfidenceScore": 0.9986846085040287,
+        "blockTypeConfidenceScore": 0.9999265724729498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 438,
+      "topLeftY": 803,
+      "bottomRightX": 682,
+      "bottomRightY": 825,
+      "content": "महासंहितायाम् १०२८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991253207883268,
+        "minimumContentConfidenceScore": 0.9986803389730589,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 827,
+      "bottomRightX": 682,
+      "bottomRightY": 848,
+      "content": "महासम्मोहने ४७७, ४८५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9926361503861991,
+        "minimumContentConfidenceScore": 0.9788868108004529,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 439,
+      "topLeftY": 850,
+      "bottomRightX": 682,
+      "bottomRightY": 872,
+      "content": "मार्तण्डभैरवेण ६८२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9958360072145459,
+        "minimumContentConfidenceScore": 0.9952062332945779,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 440,
+      "topLeftY": 874,
+      "bottomRightX": 682,
+      "bottomRightY": 895,
+      "content": "मालिनीविजये ११५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978860264602045,
+        "minimumContentConfidenceScore": 0.9971476870519519,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 896,
+      "bottomRightX": 682,
+      "bottomRightY": 919,
+      "content": "मुक्तामणिविभूषणे ६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9945691216434809,
+        "minimumContentConfidenceScore": 0.9906205690968148,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 441,
+      "topLeftY": 920,
+      "bottomRightX": 682,
+      "bottomRightY": 941,
+      "content": "मूलनारायणीये (रहस्यपटले) ६३६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977433298147322,
+        "minimumContentConfidenceScore": 0.99460598684494,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    }
+  ]
+}

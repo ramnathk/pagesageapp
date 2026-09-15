@@ -1,0 +1,431 @@
+{
+  "index": 258,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1019,
+    "width": 722
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9675259593920476,
+    "minimumPageConfidenceScore": 0.2010325948965823
+  },
+  "blocks": [
+    {
+      "topLeftX": 155,
+      "topLeftY": 61,
+      "bottomRightX": 194,
+      "bottomRightY": 81,
+      "content": "७९२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9022171363724161,
+        "minimumContentConfidenceScore": 0.9022171363724161,
+        "blockTypeConfidenceScore": 0.9999263922579312
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 364,
+      "topLeftY": 58,
+      "bottomRightX": 459,
+      "bottomRightY": 82,
+      "content": "शारदातिलकम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9891115013227638,
+        "minimumContentConfidenceScore": 0.9891115013227638,
+        "blockTypeConfidenceScore": 0.974855321011218
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 381,
+      "topLeftY": 100,
+      "bottomRightX": 439,
+      "bottomRightY": 117,
+      "content": "चक्रमन्त्रः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7383803220402041,
+        "minimumContentConfidenceScore": 0.7383803220402041,
+        "blockTypeConfidenceScore": 0.7724131122541493
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 256,
+      "topLeftY": 123,
+      "bottomRightX": 551,
+      "bottomRightY": 152,
+      "content": "तारं नमो भगवते महासुदर्शनाय च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971836323583275,
+        "minimumContentConfidenceScore": 0.9910750634414768,
+        "blockTypeConfidenceScore": 0.9985635678123618
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 152,
+      "bottomRightX": 627,
+      "bottomRightY": 179,
+      "content": "वर्मास्त्रान्तश्चक्रमन्त्रः षोडशाक्षर ईरितः ॥ १३७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9542466022857559,
+        "minimumContentConfidenceScore": 0.8734974478697588,
+        "blockTypeConfidenceScore": 0.9998103739877774
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 184,
+      "bottomRightX": 666,
+      "bottomRightY": 233,
+      "content": "षोडशाक्षरं मन्त्रमुद्भरति तारमिति । अयमपि स्वतन्त्रो मन्त्रः । अस्यर्थ्यादि सर्वं पूर्वमन्वोक्तम् । अथास्य तन्त्रान्तरस्थं यन्त्रमुच्यते—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9295316055001381,
+        "minimumContentConfidenceScore": 0.6381951696436227,
+        "blockTypeConfidenceScore": 0.9999663841092601
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 235,
+      "bottomRightX": 543,
+      "bottomRightY": 260,
+      "content": "षट्कोणं चक्रमालिख्य तस्यारेषु सुदर्शनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9713277588965719,
+        "minimumContentConfidenceScore": 0.8700457749654595,
+        "blockTypeConfidenceScore": 0.7309777086820735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 260,
+      "bottomRightX": 536,
+      "bottomRightY": 281,
+      "content": "अष्टारं पङ्कजं बाह्ये दलेष्वष्टाक्षरं परम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9622048599220872,
+        "minimumContentConfidenceScore": 0.8471799913941909,
+        "blockTypeConfidenceScore": 0.9999717481958249
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 281,
+      "bottomRightX": 555,
+      "bottomRightY": 303,
+      "content": "तद्बाह्ये द्वादशारं स्याल्लिखेच्च द्वादशाक्षरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9702975786471644,
+        "minimumContentConfidenceScore": 0.9231083106771364,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 303,
+      "bottomRightX": 530,
+      "bottomRightY": 325,
+      "content": "षोडशारं ततः पद्मं मूलमन्त्रं समालिखेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9849955605573476,
+        "minimumContentConfidenceScore": 0.9245093335692656,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 325,
+      "bottomRightX": 523,
+      "bottomRightY": 347,
+      "content": "कामबीजेन परितो वेष्टयेद्यन्त्रमुत्तमम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9939145174553791,
+        "minimumContentConfidenceScore": 0.9792573751792728,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 347,
+      "bottomRightX": 523,
+      "bottomRightY": 368,
+      "content": "महासुदर्शनं बाह्ये विलिखेद्देशिकोत्तमः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9770650949248803,
+        "minimumContentConfidenceScore": 0.9181695162789997,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 368,
+      "bottomRightX": 523,
+      "bottomRightY": 391,
+      "content": "तारं नमो भगवते महासुदर्शनाय च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999154276163503,
+        "minimumContentConfidenceScore": 0.9998194305436546,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 391,
+      "bottomRightX": 530,
+      "bottomRightY": 411,
+      "content": "महाचक्राय च महाज्वालङे दीप्तरूपङे ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9701502837120343,
+        "minimumContentConfidenceScore": 0.8879277575081648,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 411,
+      "bottomRightX": 531,
+      "bottomRightY": 434,
+      "content": "सर्वतो रक्षयुग्मं च महावलसङे द्विटः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9670661985176031,
+        "minimumContentConfidenceScore": 0.8107360719263236,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 434,
+      "bottomRightX": 538,
+      "bottomRightY": 455,
+      "content": "मध्ये साध्यं समालिख्य प्रणवस्योदरे मुने ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9904578984410527,
+        "minimumContentConfidenceScore": 0.9528097857900283,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 455,
+      "bottomRightX": 648,
+      "bottomRightY": 477,
+      "content": "सर्वसिद्धिप्रदं यन्त्रमिति देवोऽब्रवीत् स्वयम् । इति ॥ १३७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9943240746468539,
+        "minimumContentConfidenceScore": 0.959202471824489,
+        "blockTypeConfidenceScore": 0.9999855758836753
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 199,
+      "topLeftY": 481,
+      "bottomRightX": 575,
+      "bottomRightY": 509,
+      "content": "अब १६ अक्षरात्मक सुदर्शन मन्त्र का उद्धार कहते हैं—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9699750934939799,
+        "minimumContentConfidenceScore": 0.7990453012861842,
+        "blockTypeConfidenceScore": 0.9999228775396172
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 158,
+      "topLeftY": 511,
+      "bottomRightX": 670,
+      "bottomRightY": 562,
+      "content": "प्रथम 'ॐ नमो भगवते महासुदर्शनाय', उसके बाद 'हुँ फट्' कहे । यह षोडशाक्षरात्मक सुदर्शन मन्त्र कहा गया ॥ १३७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9868239407309283,
+        "minimumContentConfidenceScore": 0.7732330670568194,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 565,
+      "bottomRightX": 556,
+      "bottomRightY": 594,
+      "content": "चक्रमन्त्रमिदं प्रोक्तं सर्वभीतिनिवारणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9974113705009746,
+        "minimumContentConfidenceScore": 0.9925404792954424,
+        "blockTypeConfidenceScore": 0.9982391661444159
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 594,
+      "bottomRightX": 632,
+      "bottomRightY": 623,
+      "content": "क्षुद्रापमृत्युशमनं राज्ञां विजयवर्धनम् ॥ १३८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9969386472573674,
+        "minimumContentConfidenceScore": 0.9906119063426794,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 370,
+      "topLeftY": 627,
+      "bottomRightX": 465,
+      "bottomRightY": 651,
+      "content": "सप्तकोष्ठयन्त्रम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909372492403812,
+        "minimumContentConfidenceScore": 0.9909372492403812,
+        "blockTypeConfidenceScore": 0.9959773174492017
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 654,
+      "bottomRightX": 498,
+      "bottomRightY": 681,
+      "content": "रेखा विलिख्याऽष्ट शिरांसि तासा-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.975561920866431,
+        "minimumContentConfidenceScore": 0.9253501749256706,
+        "blockTypeConfidenceScore": 0.9999582784885006
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 324,
+      "topLeftY": 681,
+      "bottomRightX": 556,
+      "bottomRightY": 709,
+      "content": "माबध्य बाह्ये श्रुतिशः क्रमेण ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9789514716035684,
+        "minimumContentConfidenceScore": 0.9133959694200657,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 709,
+      "bottomRightX": 487,
+      "bottomRightY": 737,
+      "content": "स्थानेहृषीकेशमनुं विभज्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910212150605199,
+        "minimumContentConfidenceScore": 0.9847217236777683,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 324,
+      "topLeftY": 737,
+      "bottomRightX": 660,
+      "bottomRightY": 765,
+      "content": "पादान् लिखेत् कोष्ठचतुष्टयस्थान् ॥ १३९ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9895276029129789,
+        "minimumContentConfidenceScore": 0.9658188919978787,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 770,
+      "bottomRightX": 463,
+      "bottomRightY": 800,
+      "content": "अष्टाक्षराणैः प्रविदर्भितांस्तान्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9112784893063135,
+        "minimumContentConfidenceScore": 0.8737871709305515,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 324,
+      "topLeftY": 800,
+      "bottomRightX": 559,
+      "bottomRightY": 827,
+      "content": "कोष्ठद्वये चक्रमनुं यथावत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9685220053383049,
+        "minimumContentConfidenceScore": 0.883001048443056,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 827,
+      "bottomRightX": 472,
+      "bottomRightY": 851,
+      "content": "मध्यस्थकोष्ठे विलिखेत्ससाध्यं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988253655435269,
+        "minimumContentConfidenceScore": 0.9788421797586331,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 324,
+      "topLeftY": 851,
+      "bottomRightX": 637,
+      "bottomRightY": 879,
+      "content": "स्यात्सप्तकोष्ठाह्वययन्त्रमेतत् ॥ १४० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935938068652295,
+        "minimumContentConfidenceScore": 0.9744312539281242,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 240,
+      "topLeftY": 879,
+      "bottomRightX": 457,
+      "bottomRightY": 906,
+      "content": "स्थाने हृषीकेश तव प्रकीर्त्या",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862911445419293,
+        "minimumContentConfidenceScore": 0.9726259833357469,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 324,
+      "topLeftY": 906,
+      "bottomRightX": 560,
+      "bottomRightY": 935,
+      "content": "जगत् प्रहृष्यत्यनुरज्यते च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9947036416168543,
+        "minimumContentConfidenceScore": 0.9802420937761706,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    }
+  ]
+}

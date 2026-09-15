@@ -1,0 +1,431 @@
+{
+  "index": 12,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1020,
+    "width": 723
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9363338367456298,
+    "minimumPageConfidenceScore": 0.06905544115352591
+  },
+  "blocks": [
+    {
+      "topLeftX": 278,
+      "topLeftY": 74,
+      "bottomRightX": 379,
+      "bottomRightY": 102,
+      "content": "चतुर्थः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9157426371047802,
+        "minimumContentConfidenceScore": 0.864779537826364,
+        "blockTypeConfidenceScore": 0.8296749519350322
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 546,
+      "topLeftY": 84,
+      "bottomRightX": 581,
+      "bottomRightY": 105,
+      "content": "२६५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7719481161243144,
+        "minimumContentConfidenceScore": 0.7719481161243144,
+        "blockTypeConfidenceScore": 0.9999742518435872
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 110,
+      "bottomRightX": 473,
+      "bottomRightY": 147,
+      "content": "अध्यस्योत्तरतः कार्ये पाठ्यं साचमन्वीयकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7825116572806816,
+        "minimumContentConfidenceScore": 0.5829541015992705,
+        "blockTypeConfidenceScore": 0.9950901532071836
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 150,
+      "bottomRightX": 505,
+      "bottomRightY": 186,
+      "content": "आत्मानं यागवस्तूनि मण्डलं प्रोचयेद् गुरुः ॥ ५०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9191380844855034,
+        "minimumContentConfidenceScore": 0.6778145247722562,
+        "blockTypeConfidenceScore": 0.9999867679437158
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 186,
+      "bottomRightX": 470,
+      "bottomRightY": 220,
+      "content": "प्रोचणीपावतोयेन मनुनाऽन्यायपि क्रमात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8699553661135863,
+        "minimumContentConfidenceScore": 0.6858329141904501,
+        "blockTypeConfidenceScore": 0.9999645960934689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 127,
+      "topLeftY": 223,
+      "bottomRightX": 495,
+      "bottomRightY": 256,
+      "content": "न्यासक्रमेण देहे स्वे धर्मादीन् पूजयेत्ततः ॥ ५१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8204889317820615,
+        "minimumContentConfidenceScore": 0.5522578781718491,
+        "blockTypeConfidenceScore": 0.9999763971175267
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 258,
+      "bottomRightX": 579,
+      "bottomRightY": 288,
+      "content": "अध्यस्योत्तरतत्त्वस्य । शक्तौ सत्यां एतानि भिन्नानि । अशक्तौ एकेनैव सर्वम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.852767576307384,
+        "minimumContentConfidenceScore": 0.4076758552201568,
+        "blockTypeConfidenceScore": 0.9999632848858607
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 109,
+      "topLeftY": 289,
+      "bottomRightX": 505,
+      "bottomRightY": 314,
+      "content": "यदाहुः—एकस्मिन्नयवा पात्रे पाद्यार्थादीनि कल्पयेत् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9037682430810257,
+        "minimumContentConfidenceScore": 0.6041556858178085,
+        "blockTypeConfidenceScore": 0.9999712713868034
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 317,
+      "bottomRightX": 580,
+      "bottomRightY": 343,
+      "content": "मनुनेति मूलमन्त्रेण प्रोचयेदिति सम्बन्धः । इदश्च सामान्यविधानम् । अन्यत्र तु",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9019135159005518,
+        "minimumContentConfidenceScore": 0.37237389446286173,
+        "blockTypeConfidenceScore": 0.9999799732399826
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 344,
+      "bottomRightX": 580,
+      "bottomRightY": 372,
+      "content": "मन्त्रविशेषे प्रोचणमन्त्र उक्तः । तत्र तेनैव प्रोचणमिति श्रेयम् । गुरुरित्यनेनेदं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8951733463846961,
+        "minimumContentConfidenceScore": 0.7373766677726117,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 373,
+      "bottomRightX": 314,
+      "bottomRightY": 399,
+      "content": "प्रोचणं त्रिरित्युक्तं भवति । यदाहुः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9797064328187186,
+        "minimumContentConfidenceScore": 0.9059015719831156,
+        "blockTypeConfidenceScore": 0.9999769931373511
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 401,
+      "bottomRightX": 526,
+      "bottomRightY": 429,
+      "content": "प्रोचयेद्भिजतनुं ततोऽमुना त्रिः करेण मनुनाऽखिलं तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8519471248495792,
+        "minimumContentConfidenceScore": 0.4632051062387016,
+        "blockTypeConfidenceScore": 0.9976248071378556
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 431,
+      "bottomRightX": 406,
+      "bottomRightY": 456,
+      "content": "साधनं कुसुमचन्दनादिकम् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9928277940931866,
+        "minimumContentConfidenceScore": 0.9667281726962413,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 458,
+      "bottomRightX": 486,
+      "bottomRightY": 485,
+      "content": "अन्यायपि यागवस्तूनि पूजाद्व्याणि क्रमात् प्रोचयेदिति सम्बन्धः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9661309799430985,
+        "minimumContentConfidenceScore": 0.8408019790364455,
+        "blockTypeConfidenceScore": 0.9999805692637573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 97,
+      "topLeftY": 487,
+      "bottomRightX": 355,
+      "bottomRightY": 513,
+      "content": "आन्तरं यागमाह न्यासेति । तदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.964242036908906,
+        "minimumContentConfidenceScore": 0.900318965976621,
+        "blockTypeConfidenceScore": 0.9998767527862662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 515,
+      "bottomRightX": 426,
+      "bottomRightY": 541,
+      "content": "द्विविधं स्यान्नव्यमनोर्वाह्यान्तरसुपासनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7593899360765658,
+        "minimumContentConfidenceScore": 0.5925532268076584,
+        "blockTypeConfidenceScore": 0.9999270492388316
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 543,
+      "bottomRightX": 486,
+      "bottomRightY": 569,
+      "content": "न्यासिनाञ्चान्तरं प्रोक्तमन्येषामुभयं तथा ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9062214111873522,
+        "minimumContentConfidenceScore": 0.629440084861544,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 571,
+      "bottomRightX": 232,
+      "bottomRightY": 595,
+      "content": "वायवीयसंहितायामपि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9823743396596151,
+        "minimumContentConfidenceScore": 0.9823743396596151,
+        "blockTypeConfidenceScore": 0.9962691308946078
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 600,
+      "bottomRightX": 444,
+      "bottomRightY": 627,
+      "content": "आदावाभ्यन्तरं यागमन्त्रिकार्थावसानकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9087526846998273,
+        "minimumContentConfidenceScore": 0.8177972646399129,
+        "blockTypeConfidenceScore": 0.9999839070045525
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 629,
+      "bottomRightX": 505,
+      "bottomRightY": 655,
+      "content": "विधाय मानवः पश्चाद् वहिर्यागं समाचरेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9272300203159956,
+        "minimumContentConfidenceScore": 0.7067668176700126,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 69,
+      "topLeftY": 658,
+      "bottomRightX": 278,
+      "bottomRightY": 682,
+      "content": "तथा संहितायां शम्भुवाक्यमपि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.973407015796414,
+        "minimumContentConfidenceScore": 0.9251330845402842,
+        "blockTypeConfidenceScore": 0.9994150247999911
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 686,
+      "bottomRightX": 426,
+      "bottomRightY": 712,
+      "content": "न स्रष्टौ ज्ञानमात्रेण परत्रेह च मङ्गलम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.819101759054595,
+        "minimumContentConfidenceScore": 0.4571722006758917,
+        "blockTypeConfidenceScore": 0.993299032870115
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 714,
+      "bottomRightX": 436,
+      "bottomRightY": 739,
+      "content": "प्राप्नोति चन्द्रवदने दानहोमादिभिर्विना ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862972697144078,
+        "minimumContentConfidenceScore": 0.9710476596090174,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 742,
+      "bottomRightX": 428,
+      "bottomRightY": 768,
+      "content": "स्रष्टसो यदि जुहुयात्र दद्यादपि नेखरि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7560807622531431,
+        "minimumContentConfidenceScore": 0.577277742819234,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 771,
+      "bottomRightX": 448,
+      "bottomRightY": 796,
+      "content": "पूजयेद् विधिना नैव कः कुर्यादितदन्वहम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9628943044446617,
+        "minimumContentConfidenceScore": 0.8464395401689222,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 799,
+      "bottomRightX": 453,
+      "bottomRightY": 824,
+      "content": "न ब्रह्मचारिणी दातुमधिकारोऽस्ति भामिनि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9669814902426058,
+        "minimumContentConfidenceScore": 0.9087602153136385,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 827,
+      "bottomRightX": 470,
+      "bottomRightY": 853,
+      "content": "गुरुभ्योऽपि च सर्वेभ्यः को वा दास्यत्वपेचितम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.92988552101219,
+        "minimumContentConfidenceScore": 0.7291932292387047,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 856,
+      "bottomRightX": 445,
+      "bottomRightY": 881,
+      "content": "नाऽरख्यवासिनां शक्तिनं ते सन्ति कलौ युगे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8314958210537411,
+        "minimumContentConfidenceScore": 0.6794735219476,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 883,
+      "bottomRightX": 441,
+      "bottomRightY": 909,
+      "content": "परिव्राह् ज्ञानमात्रेण दानहोमादिभिर्विना ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9058003738247457,
+        "minimumContentConfidenceScore": 0.6291281823419194,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 912,
+      "bottomRightX": 436,
+      "bottomRightY": 937,
+      "content": "सर्वेदुःखपिशाचेभ्यो मुक्तो भवति नान्यथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8947151902124224,
+        "minimumContentConfidenceScore": 0.6090969300167258,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 940,
+      "bottomRightX": 408,
+      "bottomRightY": 965,
+      "content": "परिव्राहविरलश्च विरलश्च स्रष्टौ तथा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9369290437612667,
+        "minimumContentConfidenceScore": 0.7057721814583181,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 973,
+      "bottomRightX": 117,
+      "bottomRightY": 989,
+      "content": "३४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9193365840604303,
+        "minimumContentConfidenceScore": 0.9193365840604303,
+        "blockTypeConfidenceScore": 0.99999543340031
+      },
+      "type": "footer"
+    }
+  ]
+}

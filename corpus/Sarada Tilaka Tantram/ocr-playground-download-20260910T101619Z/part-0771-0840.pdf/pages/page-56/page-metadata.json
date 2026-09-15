@@ -1,0 +1,353 @@
+{
+  "index": 55,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 725
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9387187390265891,
+    "minimumPageConfidenceScore": 0.1134795178968262
+  },
+  "blocks": [
+    {
+      "topLeftX": 163,
+      "topLeftY": 99,
+      "bottomRightX": 197,
+      "bottomRightY": 117,
+      "content": "७२४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.804699835695169,
+        "minimumContentConfidenceScore": 0.804699835695169,
+        "blockTypeConfidenceScore": 0.9997072660129287
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 356,
+      "topLeftY": 89,
+      "bottomRightX": 463,
+      "bottomRightY": 112,
+      "content": "शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8163941809287807,
+        "minimumContentConfidenceScore": 0.7299909776946241,
+        "blockTypeConfidenceScore": 0.9632006095020949
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 127,
+      "bottomRightX": 500,
+      "bottomRightY": 161,
+      "content": "पूर्वपश्चिमयाम्योदग्वकृषु तदनन्तरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8841504126201482,
+        "minimumContentConfidenceScore": 0.6574768718475179,
+        "blockTypeConfidenceScore": 0.9952781107434749
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 223,
+      "topLeftY": 160,
+      "bottomRightX": 601,
+      "bottomRightY": 189,
+      "content": "चतस्रो विन्यसेन् मन्त्री पुरुषस्य कलाः क्रमात् ६४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8464958882994555,
+        "minimumContentConfidenceScore": 0.7096493079497791,
+        "blockTypeConfidenceScore": 0.9998585185944591
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 190,
+      "bottomRightX": 558,
+      "bottomRightY": 227,
+      "content": "आद्या तत्पुरुषायेति विद्महे शान्तिरौरिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8843220051945682,
+        "minimumContentConfidenceScore": 0.7327508647294221,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 226,
+      "bottomRightX": 615,
+      "bottomRightY": 256,
+      "content": "महादेवाय शब्दान्ते धीमहि स्यात् ततः परम् ॥ ६५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9755820834452846,
+        "minimumContentConfidenceScore": 0.8546444515449713,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 261,
+      "bottomRightX": 565,
+      "bottomRightY": 291,
+      "content": "विद्या हितैया कथिता तन्नो रुद्रः पदं ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9288241343060719,
+        "minimumContentConfidenceScore": 0.6129790014178246,
+        "blockTypeConfidenceScore": 0.9999936819476216
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 226,
+      "topLeftY": 291,
+      "bottomRightX": 605,
+      "bottomRightY": 324,
+      "content": "प्रतिष्ठा कथिता पश्चात् हतौया स्यात् प्रचोदयात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9526728382355133,
+        "minimumContentConfidenceScore": 0.7249980440165085,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 324,
+      "bottomRightX": 612,
+      "bottomRightY": 354,
+      "content": "निहत्तिस्तत्परा सर्वाः प्रणवाद्या नमोऽन्विताः ॥ ६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9499819330357347,
+        "minimumContentConfidenceScore": 0.7566639146676877,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 356,
+      "bottomRightX": 562,
+      "bottomRightY": 391,
+      "content": "इदृशीवांसहये नामो कुक्षौ पुच्छे च वचसि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7919836805750397,
+        "minimumContentConfidenceScore": 0.5116092113963877,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 390,
+      "bottomRightX": 599,
+      "bottomRightY": 421,
+      "content": "अधोरस्य कला न्यखेदष्टौ मन्त्री यथाविधि ॥ ६७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9450368383727129,
+        "minimumContentConfidenceScore": 0.7625478168627414,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 426,
+      "bottomRightX": 535,
+      "bottomRightY": 458,
+      "content": "अधोरेभ्यस्तथा पूर्वमौरिता प्रथमा कला ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9481588700600444,
+        "minimumContentConfidenceScore": 0.8452455266568378,
+        "blockTypeConfidenceScore": 0.9999861719135179
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 231,
+      "topLeftY": 459,
+      "bottomRightX": 592,
+      "bottomRightY": 487,
+      "content": "अथ घोरेभ्य द्रव्यन्ते मोहा स्यात्तदनन्तरम् ॥ ६८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8898305433286794,
+        "minimumContentConfidenceScore": 0.6238227358358929,
+        "blockTypeConfidenceScore": 0.9999898673126559
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 232,
+      "topLeftY": 488,
+      "bottomRightX": 613,
+      "bottomRightY": 524,
+      "content": "घोरान्ते स्यात् चमा पश्चात् हतौया परिकीर्त्तिता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9059846495799624,
+        "minimumContentConfidenceScore": 0.5500691027597254,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 232,
+      "topLeftY": 522,
+      "bottomRightX": 602,
+      "bottomRightY": 555,
+      "content": "घोरतरेभ्यो निद्रा स्यात् सर्वतः सर्वतत्परा ॥ ६९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.950578838256367,
+        "minimumContentConfidenceScore": 0.753483639285896,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 233,
+      "topLeftY": 558,
+      "bottomRightX": 558,
+      "bottomRightY": 591,
+      "content": "व्याधिस्तु पञ्चमी प्रोक्ता शर्वेभ्यस्तदनन्तरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9775001972247243,
+        "minimumContentConfidenceScore": 0.9640973771358201,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 591,
+      "bottomRightX": 594,
+      "bottomRightY": 627,
+      "content": "सत्युर्निगदिता षष्ठौ नमस्ते अस्तु तत्परम् ॥ ७०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9017022270721177,
+        "minimumContentConfidenceScore": 0.5969393334244897,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 627,
+      "bottomRightX": 569,
+      "bottomRightY": 664,
+      "content": "चुधा स्यात्सप्तमी रुद्ररूपेभ्यः कथिता हषा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9117901482947003,
+        "minimumContentConfidenceScore": 0.6955832047054953,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 236,
+      "topLeftY": 659,
+      "bottomRightX": 621,
+      "bottomRightY": 691,
+      "content": "अष्टमी कथिता एता ध्रुवाद्या नमसाऽन्विताः ॥ ७१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.980655796875605,
+        "minimumContentConfidenceScore": 0.8901708396211098,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 236,
+      "topLeftY": 693,
+      "bottomRightX": 556,
+      "bottomRightY": 727,
+      "content": "गुह्यमुष्कोरुयुग्मेषु जानुजङ्गायुगे स्फिचोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9095478673473684,
+        "minimumContentConfidenceScore": 0.8488613480736307,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 726,
+      "bottomRightX": 609,
+      "bottomRightY": 756,
+      "content": "कथ्यां पार्श्वद्वये वामकला न्यखेत् चयोदश ॥ ७२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9284428244598593,
+        "minimumContentConfidenceScore": 0.7192302419548585,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 761,
+      "bottomRightX": 564,
+      "bottomRightY": 790,
+      "content": "प्रथमा वामदेवाय नमोऽन्ते स्याद्रजा कला ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9728256192173075,
+        "minimumContentConfidenceScore": 0.8484869077686514,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 237,
+      "topLeftY": 789,
+      "bottomRightX": 634,
+      "bottomRightY": 829,
+      "content": "स्याज्ज्येष्ठाय नमो रच्चा हितैया परिकीर्त्तिता ॥ ७३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9318485699377163,
+        "minimumContentConfidenceScore": 0.6711480558629184,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 826,
+      "bottomRightX": 676,
+      "bottomRightY": 886,
+      "content": "पुरुषस्य तत्पुरुषस्य । प्रचोदयादित्यग्निमेण सम्बध्यते । तत्परा चतुर्थी ।\nसर्वा इति चतुर्थ्यन्ता द्रव्यपि ॥ ६४ ॥ ६५ ॥ ६६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9431557788116074,
+        "minimumContentConfidenceScore": 0.5579564353802617,
+        "blockTypeConfidenceScore": 0.914502205866391
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 886,
+      "bottomRightX": 677,
+      "bottomRightY": 943,
+      "content": "यथाविधीति । वच्यमाणोऽङ्गुलीभिर्न्यासः सूचितः । अथ घोरेभ्य एतावा-\nतृगंशः । एता इति । चतुर्थ्यन्ता द्रव्यपि ॥ ६७ ॥ ६८ ॥ ६९ ॥ ७० ॥ ७१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9618626245609426,
+        "minimumContentConfidenceScore": 0.5218145658604608,
+        "blockTypeConfidenceScore": 0.9996974192100633
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 209,
+      "topLeftY": 944,
+      "bottomRightX": 677,
+      "bottomRightY": 971,
+      "content": "सुष्कोऽण्डकोशः । वामकला वामदेवकलाः । कलकामित्यत्र कलेति तृगंशः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9011377402779488,
+        "minimumContentConfidenceScore": 0.7797502591675661,
+        "blockTypeConfidenceScore": 0.9989955987269774
+      },
+      "type": "text"
+    }
+  ]
+}

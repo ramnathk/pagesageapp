@@ -1,0 +1,431 @@
+{
+  "index": 31,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1019,
+    "width": 695
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.944555736238413,
+    "minimumPageConfidenceScore": 0.13619860357442887
+  },
+  "blocks": [
+    {
+      "topLeftX": 134,
+      "topLeftY": 78,
+      "bottomRightX": 167,
+      "bottomRightY": 98,
+      "content": "१४४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8285067669675023,
+        "minimumContentConfidenceScore": 0.8285067669675023,
+        "blockTypeConfidenceScore": 0.9996160311849507
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 337,
+      "topLeftY": 75,
+      "bottomRightX": 444,
+      "bottomRightY": 100,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8502934445197916,
+        "minimumContentConfidenceScore": 0.7689595780536624,
+        "blockTypeConfidenceScore": 0.8346565238489015
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 113,
+      "bottomRightX": 517,
+      "bottomRightY": 140,
+      "content": "इमान्तु शाकुनौ जिह्वां मापमक्कोपरिखिताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7373262228290322,
+        "minimumContentConfidenceScore": 0.5607484294041971,
+        "blockTypeConfidenceScore": 0.9856593899492955
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 143,
+      "bottomRightX": 504,
+      "bottomRightY": 166,
+      "content": "अहाथेमं बलिं अङ्गराज शान्तिं प्रयच्छ मे ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8247847428717098,
+        "minimumContentConfidenceScore": 0.3805313032855612,
+        "blockTypeConfidenceScore": 0.999864954118506
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 171,
+      "bottomRightX": 469,
+      "bottomRightY": 196,
+      "content": "यवं छततिलोपेतं गन्धपुष्पादिसंयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8737515302065499,
+        "minimumContentConfidenceScore": 0.6775279967384612,
+        "blockTypeConfidenceScore": 0.9999475506632682
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 200,
+      "bottomRightX": 490,
+      "bottomRightY": 224,
+      "content": "अहाथेमं बलिं हृद्यं ऋगदेव नमोऽस्तु ते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8855798885685784,
+        "minimumContentConfidenceScore": 0.5774157949298772,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 228,
+      "bottomRightX": 492,
+      "bottomRightY": 254,
+      "content": "शर्करासंयुतं खण्डं वस्त्रगन्धादिसंयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9317122897809822,
+        "minimumContentConfidenceScore": 0.8727211739433335,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 257,
+      "bottomRightX": 502,
+      "bottomRightY": 281,
+      "content": "प्रीतो बलिं अहाथेमं रत्नोराज नमोऽस्तु ते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9380527657361866,
+        "minimumContentConfidenceScore": 0.641690288825424,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 285,
+      "bottomRightX": 479,
+      "bottomRightY": 312,
+      "content": "चन्दनागुरुकाष्टच् गन्धपुष्पादिभिर्वृतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8140792041125092,
+        "minimumContentConfidenceScore": 0.6348943821839784,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 314,
+      "bottomRightX": 503,
+      "bottomRightY": 339,
+      "content": "अहाथेमं बलिं हृद्यं दीवारिक नमोऽस्तु ते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9818062715301951,
+        "minimumContentConfidenceScore": 0.88993702170121,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 344,
+      "bottomRightX": 490,
+      "bottomRightY": 368,
+      "content": "इदन्तु पायसं नाथ गन्धपुष्पादिसंयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9820134861367589,
+        "minimumContentConfidenceScore": 0.9283136340621426,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 371,
+      "bottomRightX": 504,
+      "bottomRightY": 396,
+      "content": "सुश्रीव वै अहाथेमं बलिं शान्तिं प्रयच्छ मे ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9513006389055065,
+        "minimumContentConfidenceScore": 0.6258037873817717,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 400,
+      "bottomRightX": 541,
+      "bottomRightY": 425,
+      "content": "यवा[शाणि]शानि च गोदुग्धं भक्तोपरि सुरोपितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8902949404752971,
+        "minimumContentConfidenceScore": 0.610624317595659,
+        "blockTypeConfidenceScore": 0.999957920890168
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 429,
+      "bottomRightX": 497,
+      "bottomRightY": 454,
+      "content": "अहाथेमं बलिं हृद्यं जलराज नमोऽस्तु ते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983343605903229,
+        "minimumContentConfidenceScore": 0.9909560340689194,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 459,
+      "bottomRightX": 498,
+      "bottomRightY": 483,
+      "content": "मापम[यु]क्तं कृपस्तत्त्वं छतगन्धादिसंयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7492133747413293,
+        "minimumContentConfidenceScore": 0.3777099652161447,
+        "blockTypeConfidenceScore": 0.9999872447683118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 488,
+      "bottomRightX": 473,
+      "bottomRightY": 511,
+      "content": "पुष्पदन्त अहाथेमं सन्न्दोषं प्रणाशय ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8643793997069442,
+        "minimumContentConfidenceScore": 0.376926642524773,
+        "blockTypeConfidenceScore": 0.999957920890168
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 515,
+      "bottomRightX": 487,
+      "bottomRightY": 540,
+      "content": "मधुना साधितं पिष्टं गन्धाद्यैरुपशोभितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.953472224177418,
+        "minimumContentConfidenceScore": 0.9187051519974822,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 544,
+      "bottomRightX": 481,
+      "bottomRightY": 567,
+      "content": "बलिं अहाथासुरेन्द्र सन्न्दोषं प्रणाशय ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.992162635246405,
+        "minimumContentConfidenceScore": 0.9729034969252974,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 571,
+      "bottomRightX": 474,
+      "bottomRightY": 597,
+      "content": "छतश्चाञ्जसमायुक्तं कर्पूरादिस्ववासितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8537411957390427,
+        "minimumContentConfidenceScore": 0.7187685722837291,
+        "blockTypeConfidenceScore": 0.9999880792130387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 601,
+      "bottomRightX": 538,
+      "bottomRightY": 625,
+      "content": "अहाथेमं बलिं शेष[शोष] सन्न्देशान्तिं प्रयच्छ मे ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9790125549582347,
+        "minimumContentConfidenceScore": 0.8981423575194368,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 629,
+      "bottomRightX": 492,
+      "bottomRightY": 654,
+      "content": "यवजं तच्छुलं नाथ गन्धपुष्पादिशोभितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9137795245444502,
+        "minimumContentConfidenceScore": 0.6806930761674064,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 658,
+      "bottomRightX": 483,
+      "bottomRightY": 681,
+      "content": "अहाथेमं बलिं रोग सन्न्दोषं प्रणाशय ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9987016128761897,
+        "minimumContentConfidenceScore": 0.993624919649949,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 686,
+      "bottomRightX": 520,
+      "bottomRightY": 712,
+      "content": "सद्यतं मण्डक[मोदक]श्चेदमन्नाद्यैरुपशोभितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.687838427109334,
+        "minimumContentConfidenceScore": 0.3625607265385201,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 715,
+      "bottomRightX": 495,
+      "bottomRightY": 740,
+      "content": "अहाथेमं बलिं हृद्यं ऋगवाह नमोऽस्तु ते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9598775727438646,
+        "minimumContentConfidenceScore": 0.726618966825843,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 744,
+      "bottomRightX": 482,
+      "bottomRightY": 768,
+      "content": "इदन् क्षयरं चार्यं पुष्पगन्धादिसंयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7326679624688909,
+        "minimumContentConfidenceScore": 0.39795697710715594,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 772,
+      "bottomRightX": 474,
+      "bottomRightY": 796,
+      "content": "पातालेश अहाथेमं विघ्नमत्र प्रणाशयतु ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8370522451180736,
+        "minimumContentConfidenceScore": 0.7209574648105622,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 800,
+      "bottomRightX": 474,
+      "bottomRightY": 824,
+      "content": "नारिकेलोदकं भक्तं पीतवस्त्रादिसंयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.960388529981851,
+        "minimumContentConfidenceScore": 0.8969782453179903,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 828,
+      "bottomRightX": 484,
+      "bottomRightY": 853,
+      "content": "अहाथेमं बलिं मुख्य वासुदोषं प्रणाशय ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9620890353207642,
+        "minimumContentConfidenceScore": 0.7872306465948725,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 858,
+      "bottomRightX": 551,
+      "bottomRightY": 882,
+      "content": "पायसं मधुना मिर्यं नानापूजो[पीतपुष्पो]पशोभितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9405420664700721,
+        "minimumContentConfidenceScore": 0.7127850264391179,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 885,
+      "bottomRightX": 479,
+      "bottomRightY": 909,
+      "content": "अहाथेमं बलिं सोम सन्न्दोषं प्रणाशय ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9973669425839923,
+        "minimumContentConfidenceScore": 0.9893149298804305,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 913,
+      "bottomRightX": 471,
+      "bottomRightY": 938,
+      "content": "शोदनं छतसंमिश्रं गन्धपुष्पसमन्वितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8440824588547091,
+        "minimumContentConfidenceScore": 0.5267395396803738,
+        "blockTypeConfidenceScore": 0.9999650728993075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 234,
+      "topLeftY": 941,
+      "bottomRightX": 495,
+      "bottomRightY": 966,
+      "content": "अहाथेमं बलिं हृद्यं भक्षाट त्वं नमोऽस्तु ते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9437540410520453,
+        "minimumContentConfidenceScore": 0.7053880395031932,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "index": 32,
+  "dimensions": {
+    "dpi": 117,
+    "height": 1020,
+    "width": 693
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.959497662457916,
+    "minimumPageConfidenceScore": 0.13262276877697338,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 75,
+      "topLeftY": 61,
+      "bottomRightX": 301,
+      "bottomRightY": 85,
+      "content": "Śāradātilakam — IInd Paṭala",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7192799614096316,
+        "minimumContentConfidenceScore": 0.4001707328629585,
+        "blockTypeConfidenceScore": 0.9980616250236889
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 598,
+      "topLeftY": 61,
+      "bottomRightX": 621,
+      "bottomRightY": 82,
+      "content": "17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998798514722953,
+        "minimumContentConfidenceScore": 0.9998798514722953,
+        "blockTypeConfidenceScore": 0.9999998349410235
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 101,
+      "bottomRightX": 627,
+      "bottomRightY": 367,
+      "content": "61. Āgneya mantras were featured by having 'र' क, ल and ह letters more in numbers & Saumya mantras were by having स&ब more in numbers.\n62. When Prāṇavāyu turns in the right wing of the body Āgneya letters wake up and in the left wing the Saumya letters wake up.\n63. If the Prāṇavāya turns in both the Nāḍis both Āgneya & Saumya emanate. Both of them prosper the Upāsaka.\n64. Mistaken (not according to rules) Mantras will not guard the Upāsaka. The kinds of mistakes are—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9767891598024425,
+        "minimumContentConfidenceScore": 0.40408647375918993,
+        "blockTypeConfidenceScore": 0.7057329074090958
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 116,
+      "topLeftY": 378,
+      "bottomRightX": 411,
+      "bottomRightY": 446,
+      "content": "|  Chinna | Ruddha  |\n| --- | --- |\n|  Śaktihīna | Paraṇmukha  |\n|  Udirita |   |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9753159629652298,
+        "minimumContentConfidenceScore": 0.9753159629652298,
+        "blockTypeConfidenceScore": 0.9137333927223094
+      },
+      "type": "table",
+      "tableId": "tbl-9.md"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 453,
+      "bottomRightX": 417,
+      "bottomRightY": 975,
+      "content": "65. Badhira\nNetrahīna\nKīlitā\nStambhitā\nDagdha\nTrastā\nBhitā\nMalina\nTiraskṛtā.\n66. Bhedita\nSuşuptā\nMadonmatta\nMūrchita.\nHṛtāvīrya\nHīna\nPradhvasta\nBālaka.\n67. Kumāra\nYuvā\nPraudha\nVṛddha\nNistriśaka\nNirbīja\nSiddhihīna\nManda\nKūtā\n68. Niraṃśa\nSattvahīna\nKekara\nBijahīna\nDhūmita\nAlingitā\nMohita\nKṣudhātura\n69. Atidṛpta\nAṅgahīna\nAtikruddha\nAtikrūra\nSavriḍa\nŚantamānasa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9754087659880132,
+        "minimumContentConfidenceScore": 0.579400870538124,
+        "blockTypeConfidenceScore": 0.592641589796347
+      },
+      "type": "list"
+    }
+  ]
+}

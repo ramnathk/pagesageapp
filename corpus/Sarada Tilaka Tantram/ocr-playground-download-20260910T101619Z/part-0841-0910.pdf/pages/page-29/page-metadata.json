@@ -1,0 +1,93 @@
+{
+  "index": 28,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1017,
+    "width": 711
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.8919484187445995,
+    "minimumPageConfidenceScore": 0.09841936604021964
+  },
+  "blocks": [
+    {
+      "topLeftX": 258,
+      "topLeftY": 54,
+      "bottomRightX": 352,
+      "bottomRightY": 78,
+      "content": "विषः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7574047306980368,
+        "minimumContentConfidenceScore": 0.5556740809065455,
+        "blockTypeConfidenceScore": 0.9895852803700614
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 529,
+      "topLeftY": 57,
+      "bottomRightX": 567,
+      "bottomRightY": 78,
+      "content": "७६७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7685224478184423,
+        "minimumContentConfidenceScore": 0.7685224478184423,
+        "blockTypeConfidenceScore": 0.9999991747059936
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 90,
+      "bottomRightX": 525,
+      "bottomRightY": 745,
+      "content": "कृता कवलमाराध्य देवं प्रागुक्तवर्त्मना ।\nरक्तचन्दनपुष्पाद्यैर्निशि तस्मै बलिं हरेत् ॥ ७८\nततः सिध्यन्ति कार्याणि बलिनाऽनेन मन्त्रिणः ।\nजुडुयात्मर्पिषा मन्त्रौ यथोक्तां सिद्धिमाप्नुयात् ॥ ७९\nवश्याय जुडुयाहिचु शकलैर्वशयेज्जनान् ।\nजुडुयात् पुचलाभाय प्रफुल्लैः कैरवैः सुधीः ॥ ८०\nधनधान्यादिसम्पन्ने जुडुयात्तिलतगडुलैः ।\nविल्वप्रसूनैर्जुडुयान्महतौ विन्दति श्रियम् ॥ ८१\nलोणैर्मधुरसंमिश्रैर्वशयेडनिताजनान् ।\nहृष्टिकामेन होतव्यं वैतसानां समिहरैः ॥ ८२\nचक्रेन जुडुयाद्विलं धनधान्यादिसम्पदे ।\nवश्याय जुडुयान्मन्त्रौ मधुना दिवसचयम् ॥ ८३\nरोगोक्तौषधहोमेन रोगा नश्यन्ति तत्त्वगात् ।\nकृत्याद्रोहि ग्रहद्रोहि भूतापस्मारसम्भवे ॥ ८४\nव्याघ्राजिने समासौनो जुडुयादयुतं तिलैः ।\nभूतादयः पलायन्ते नैचन्ते तां दिशं भयात् ॥ ८५\nकृष्णाष्टमीं समारभ्य यावत् स्यात्तचतुर्दशौ ।\nतिलैस्तगडुलसंमिश्रैर्मधुरचयलोलितैः ॥ ८६\nविसहस्रं प्रतिदिनं जुडुयात् संस्कृतेऽनलि ।\nवटुकेश्वरमभ्यर्च्य भव्यभोज्यफलान्वितम् ॥ ८७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9147651255250894,
+        "minimumContentConfidenceScore": 0.3016828316625083,
+        "blockTypeConfidenceScore": 0.9920262860668174
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 65,
+      "topLeftY": 741,
+      "bottomRightX": 577,
+      "bottomRightY": 863,
+      "content": "पिण्डरूपं कवलं भासम् । रक्तचन्दनपुष्पाद्यैर्निशि देवमाराध्य प्रागुक्तवर्त्मना\nनिशि बलिं हरेदिति सम्बन्धः । भास्यश्चैने धूपदीपनैवेद्यानि । प्रागुक्तैत्वेन\nचैत्रपालोकवलिमन्त्रे चैत्रपालशब्दे वटुकेति पदं दत्त्वा देवहस्त इत्युक्तम् । यथो-\nक्तामिति । स्वमनसि स्थिताम् ॥ ७६॥७७॥७८॥७९॥८०॥८१॥८२॥८३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8563204351696165,
+        "minimumContentConfidenceScore": 0.3096326050170641,
+        "blockTypeConfidenceScore": 0.9237828639631812
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 68,
+      "topLeftY": 855,
+      "bottomRightX": 577,
+      "bottomRightY": 918,
+      "content": "रोगोक्तेति वैद्यकशास्त्रे यच्चिन्तु रोगे यदीपधर्मुर्जं तस्य हीमादित्यर्थैः\n॥ ८४॥८५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8547656877072339,
+        "minimumContentConfidenceScore": 0.46883538800701474,
+        "blockTypeConfidenceScore": 0.9970215130752489
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 913,
+      "bottomRightX": 580,
+      "bottomRightY": 949,
+      "content": "कृष्णत्वादि भूपतैरित्यन्तमेकः प्रयोगः । भव्यही तुल्यमावः । विषवे",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7162961579967959,
+        "minimumContentConfidenceScore": 0.3041554611880191,
+        "blockTypeConfidenceScore": 0.830769846023303
+      },
+      "type": "text"
+    }
+  ]
+}

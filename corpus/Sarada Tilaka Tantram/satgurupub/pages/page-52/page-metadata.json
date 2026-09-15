@@ -1,0 +1,81 @@
+{
+  "index": 51,
+  "dimensions": {
+    "dpi": 114,
+    "height": 1023,
+    "width": 686
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9550251820988636,
+    "minimumPageConfidenceScore": 0.28164675207930023,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 90,
+      "topLeftY": 63,
+      "bottomRightX": 112,
+      "bottomRightY": 82,
+      "content": "36",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999922514562126,
+        "minimumContentConfidenceScore": 0.9999922514562126,
+        "blockTypeConfidenceScore": 0.9999996698821269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 518,
+      "topLeftY": 51,
+      "bottomRightX": 637,
+      "bottomRightY": 73,
+      "content": "Śāradātilakam",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9755683119939943,
+        "minimumContentConfidenceScore": 0.9755683119939943,
+        "blockTypeConfidenceScore": 0.9999969739324776
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 294,
+      "topLeftY": 230,
+      "bottomRightX": 417,
+      "bottomRightY": 252,
+      "content": "Padma Kuṇḍa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9966853275036772,
+        "minimumContentConfidenceScore": 0.993565063241453,
+        "blockTypeConfidenceScore": 0.9234332467330363
+      },
+      "type": "caption"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 263,
+      "bottomRightX": 627,
+      "bottomRightY": 731,
+      "content": "![img-15.jpeg](img-15.jpeg)",
+      "imageId": "img-15.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 81,
+      "topLeftY": 857,
+      "bottomRightX": 652,
+      "bottomRightY": 974,
+      "content": "63-65. Extending the Caturasra by 1/24th of its length in all idess a new Caturasra shall be found. By the 1/4th measurement of Karṇasutra of internal (original) Caturasra shall external Chaturasra be pointed from M N O P points. Now we achieve A B C D E F G H Aṣṭasrakuṇḍam.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9782472737325808,
+        "minimumContentConfidenceScore": 0.6303271321675209,
+        "blockTypeConfidenceScore": 0.9695290823769176
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "index": 54,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1021,
+    "width": 722
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9805695643122322,
+    "minimumPageConfidenceScore": 0.35947834869232986
+  },
+  "blocks": [
+    {
+      "topLeftX": 282,
+      "topLeftY": 58,
+      "bottomRightX": 397,
+      "bottomRightY": 75,
+      "content": "INTRODUCTION",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999882978154023,
+        "minimumContentConfidenceScore": 0.9999882978154023,
+        "blockTypeConfidenceScore": 0.9748996858792481
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 575,
+      "topLeftY": 62,
+      "bottomRightX": 594,
+      "bottomRightY": 81,
+      "content": "51",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9941758176059912,
+        "minimumContentConfidenceScore": 0.9941758176059912,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 92,
+      "bottomRightX": 596,
+      "bottomRightY": 118,
+      "content": "Verses 132-134 give the Yantra for averting danger.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998696249200356,
+        "minimumContentConfidenceScore": 0.9994984573652406,
+        "blockTypeConfidenceScore": 0.9988132511155643
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 118,
+      "bottomRightX": 567,
+      "bottomRightY": 141,
+      "content": "Verses 135-136 contain the Chanda Mantra of 3 letters.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994552468628469,
+        "minimumContentConfidenceScore": 0.9953367351115592,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 105,
+      "topLeftY": 141,
+      "bottomRightX": 463,
+      "bottomRightY": 164,
+      "content": "Verse 139 gives the Dhyāna of Chanda :—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9918238094391444,
+        "minimumContentConfidenceScore": 0.9385568380617221,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 166,
+      "bottomRightX": 594,
+      "bottomRightY": 234,
+      "content": "He is red, three-eyed, garbed in red and on his head is the Moon. He has in each of his hands a battle-axe, a trident, a rosary of crystals, and a Kamandalu.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9902748069045751,
+        "minimumContentConfidenceScore": 0.7053123831550155,
+        "blockTypeConfidenceScore": 0.9999679337281997
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 236,
+      "bottomRightX": 576,
+      "bottomRightY": 260,
+      "content": "Verses 140-148 give rules of Purashcharana, and so forth.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995276549186186,
+        "minimumContentConfidenceScore": 0.9958647820554977,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 104,
+      "topLeftY": 262,
+      "bottomRightX": 421,
+      "bottomRightY": 285,
+      "content": "Verses 149-159 is a hymn to Shiva :—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999524834757123,
+        "minimumContentConfidenceScore": 0.9997211891769813,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 310,
+      "bottomRightX": 590,
+      "bottomRightY": 355,
+      "content": "Thou art the form of Earth, Water, Fire, Air, Ether, the Sacrificer, the Moon and the Sun.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998893256400687,
+        "minimumContentConfidenceScore": 0.9991086632228074,
+        "blockTypeConfidenceScore": 0.9769452726759876
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 358,
+      "bottomRightX": 484,
+      "bottomRightY": 380,
+      "content": "Thou art beneficent and abidest in all that is :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996709969275963,
+        "minimumContentConfidenceScore": 0.9977565556924662,
+        "blockTypeConfidenceScore": 0.9995117188469796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 382,
+      "bottomRightX": 273,
+      "bottomRightY": 403,
+      "content": "Obeisance to Thee !",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9865025271238821,
+        "minimumContentConfidenceScore": 0.9462527261882971,
+        "blockTypeConfidenceScore": 0.9046428086627499
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 406,
+      "bottomRightX": 376,
+      "bottomRightY": 429,
+      "content": "Thou abidest in the Upanishads,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.988756117732072,
+        "minimumContentConfidenceScore": 0.9439438388513541,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 431,
+      "bottomRightX": 497,
+      "bottomRightY": 453,
+      "content": "Thou art Shruti, Shruti owes her birth to Thee.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999861768604171,
+        "minimumContentConfidenceScore": 0.9989861004031674,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 455,
+      "bottomRightX": 338,
+      "bottomRightY": 477,
+      "content": "Thou art beyond the senses.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999594493444915,
+        "minimumContentConfidenceScore": 0.9998588761135945,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 478,
+      "bottomRightX": 350,
+      "bottomRightY": 500,
+      "content": "Thou art the eternal Mahak :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9553851790287603,
+        "minimumContentConfidenceScore": 0.734487716401182,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 502,
+      "bottomRightX": 409,
+      "bottomRightY": 525,
+      "content": "To Thee Obeisance again and again.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999682161640598,
+        "minimumContentConfidenceScore": 0.999913258025204,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 526,
+      "bottomRightX": 382,
+      "bottomRightY": 549,
+      "content": "Thou art neither gross nor subtle.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999701863455646,
+        "minimumContentConfidenceScore": 0.9998550625148414,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 550,
+      "bottomRightX": 338,
+      "bottomRightY": 572,
+      "content": "Thou art good ( Shambhu ).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999065034384254,
+        "minimumContentConfidenceScore": 0.9995337880687092,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 573,
+      "bottomRightX": 416,
+      "bottomRightY": 596,
+      "content": "Thou destroyest the ills of this world.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995765512370017,
+        "minimumContentConfidenceScore": 0.997102003585201,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 597,
+      "bottomRightX": 355,
+      "bottomRightY": 618,
+      "content": "Obeisance to Thee, O Bhava !",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998998727128304,
+        "minimumContentConfidenceScore": 0.9995145514599748,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 620,
+      "bottomRightX": 374,
+      "bottomRightY": 644,
+      "content": "Thou art far beyond all polemics.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999943515398456,
+        "minimumContentConfidenceScore": 0.9999840500952897,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 645,
+      "bottomRightX": 572,
+      "bottomRightY": 668,
+      "content": "All-knowing Thou art and grantest the fruits of penance,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997510915087096,
+        "minimumContentConfidenceScore": 0.9979768397531662,
+        "blockTypeConfidenceScore": 0.9999898673126559
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 669,
+      "bottomRightX": 401,
+      "bottomRightY": 690,
+      "content": "And the fourfold aims of human life.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999124158575502,
+        "minimumContentConfidenceScore": 0.9994463411343099,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 693,
+      "bottomRightX": 439,
+      "bottomRightY": 715,
+      "content": "Obeisance to Thee and again obeisance !",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998768773123233,
+        "minimumContentConfidenceScore": 0.999552458100851,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 716,
+      "bottomRightX": 495,
+      "bottomRightY": 740,
+      "content": "Thou hast no beginning, no middle and no end.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999765695712379,
+        "minimumContentConfidenceScore": 0.9999013915363407,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 741,
+      "bottomRightX": 295,
+      "bottomRightY": 763,
+      "content": "Thou dispellest all fear.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998769038339997,
+        "minimumContentConfidenceScore": 0.9995348343868052,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 764,
+      "bottomRightX": 374,
+      "bottomRightY": 788,
+      "content": "Attributeless art Thou and great.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998523307325371,
+        "minimumContentConfidenceScore": 0.9996184079849986,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 790,
+      "bottomRightX": 405,
+      "bottomRightY": 813,
+      "content": "Yogins alone can meditate on Thee :",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999421394578887,
+        "minimumContentConfidenceScore": 0.9997505208773283,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 815,
+      "bottomRightX": 443,
+      "bottomRightY": 837,
+      "content": "To Thee obeisance and again obeisance !",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999651026370611,
+        "minimumContentConfidenceScore": 0.9997771283082456,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 838,
+      "bottomRightX": 465,
+      "bottomRightY": 862,
+      "content": "Thou art the Universe, and beyond thought.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999116021500442,
+        "minimumContentConfidenceScore": 0.9994136156511046,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 863,
+      "bottomRightX": 397,
+      "bottomRightY": 885,
+      "content": "Thou destroyest the pride of Kāma.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996416411640592,
+        "minimumContentConfidenceScore": 0.9983095122539475,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 886,
+      "bottomRightX": 298,
+      "bottomRightY": 908,
+      "content": "Thou annihilatest Time.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982104766995611,
+        "minimumContentConfidenceScore": 0.994724485079055,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 910,
+      "bottomRightX": 388,
+      "bottomRightY": 933,
+      "content": "On Thy forehead shines the Moon.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999456396904208,
+        "minimumContentConfidenceScore": 0.9998138297528844,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 934,
+      "bottomRightX": 405,
+      "bottomRightY": 958,
+      "content": "To Thee obeisance again and again !",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999707705174786,
+        "minimumContentConfidenceScore": 0.999833373179526,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    }
+  ]
+}

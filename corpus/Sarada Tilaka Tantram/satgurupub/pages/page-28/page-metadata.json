@@ -1,0 +1,215 @@
+{
+  "index": 27,
+  "dimensions": {
+    "dpi": 113,
+    "height": 1020,
+    "width": 671
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9618899810504027,
+    "minimumPageConfidenceScore": 0.14952651432979958,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 43,
+      "topLeftY": 46,
+      "bottomRightX": 67,
+      "bottomRightY": 66,
+      "content": "12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991567099970742,
+        "minimumContentConfidenceScore": 0.9991567099970742,
+        "blockTypeConfidenceScore": 0.999999339764625
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 467,
+      "topLeftY": 39,
+      "bottomRightX": 588,
+      "bottomRightY": 63,
+      "content": "Śāradātilakam",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9435083525073067,
+        "minimumContentConfidenceScore": 0.9435083525073067,
+        "blockTypeConfidenceScore": 0.9999789831846482
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 86,
+      "bottomRightX": 358,
+      "bottomRightY": 107,
+      "content": "These are called Sandhisambhavas.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995298654302966,
+        "minimumContentConfidenceScore": 0.9981673817577158,
+        "blockTypeConfidenceScore": 0.9999419484454297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 113,
+      "bottomRightX": 465,
+      "bottomRightY": 140,
+      "content": "Note – The following chart clarifies the classification.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9811800417529737,
+        "minimumContentConfidenceScore": 0.8495663479364043,
+        "blockTypeConfidenceScore": 0.9690962948527729
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 142,
+      "bottomRightX": 480,
+      "bottomRightY": 275,
+      "content": "|  Vayavīya—अ, आ, ए, क च ट त प य and घ. | I  |\n| --- | --- |\n|  Āgneya— इ ई ऐ ख छ ठ थ फ र and क्ष. | II  |\n|  Pārthiva उ ऊ ओ ग ज ड द ब अ: and ल | III  |\n|  Jalīya ऋ ऋ औ घ झ ढ घ भ व and स | IV  |\n|  Akaśīya लू लू अं ड ज ण न म श and ह | V  |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9334750071502712,
+        "minimumContentConfidenceScore": 0.3481032982850129,
+        "blockTypeConfidenceScore": 0.9712329565573218
+      },
+      "type": "table",
+      "tableId": "tbl-6.md"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 278,
+      "bottomRightX": 584,
+      "bottomRightY": 414,
+      "content": "In a Tantric work it is said that the Third and Fourth sets are friendly in nature and first with the second also. First set is enemy to third and Fourth sets. The Second and Fourth are enemical with each other. The Fifth is neutral with all other sets. This arrangement is to that the Upāsanā of the Mantra which covers opposite letters results in the death of Upāsaka.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9976653541801551,
+        "minimumContentConfidenceScore": 0.9068461944528706,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 418,
+      "bottomRightX": 583,
+      "bottomRightY": 485,
+      "content": "12. Hereafter 38 Kalās were arranged 16+12+10 in to Saumya, Saura and Agni Kalās in respected Mandalas. The Kalā Devatas are—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990141046062017,
+        "minimumContentConfidenceScore": 0.9938868529929523,
+        "blockTypeConfidenceScore": 0.7980476071055703
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 488,
+      "bottomRightX": 465,
+      "bottomRightY": 554,
+      "content": "|  Amṛtā | Mānadā | Pūṣā  |\n| --- | --- | --- |\n|  Tuṣṭi | Puṣṭī | Ratī  |\n|  Dhṛti |  |   |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9862718166499002,
+        "minimumContentConfidenceScore": 0.9862718166499002,
+        "blockTypeConfidenceScore": 0.9966134470143442
+      },
+      "type": "table",
+      "tableId": "tbl-5.md"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 560,
+      "bottomRightX": 515,
+      "bottomRightY": 631,
+      "content": "|  13. Śaśinī | Candrikā | Kānti  |\n| --- | --- | --- |\n|  Jyotsnā | Sri | Prīti  |\n|  Angadā | Pūrṇā | Pūrṇāmṛtā  |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9850340846754948,
+        "minimumContentConfidenceScore": 0.9718667674976176,
+        "blockTypeConfidenceScore": 0.9988142024957902
+      },
+      "type": "table",
+      "tableId": "tbl-6.md"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 636,
+      "bottomRightX": 498,
+      "bottomRightY": 726,
+      "content": "|  14. Tapinī | Tāpinī | Dhūmrā  |\n| --- | --- | --- |\n|  Marīchi | Jvalinī | Ruci  |\n|  Suṣumṇā | Bhogadā | Viśvā  |\n|  Bodhinī | Dhāriṇī | Kṣamā  |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.991980707898358,
+        "minimumContentConfidenceScore": 0.9839714952989634,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "table",
+      "tableId": "tbl-5.md"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 730,
+      "bottomRightX": 514,
+      "bottomRightY": 819,
+      "content": "|  15. Dhūmrarchi | Uṣmā | Jvalinī  |\n| --- | --- | --- |\n|  Jvalinī | Visphulīnginī | Suśrī  |\n|  Surūpa | Kapilā | Havyavahā  |\n|  Kavyavahā |  |   |",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9925661948537488,
+        "minimumContentConfidenceScore": 0.9851620160158444,
+        "blockTypeConfidenceScore": 0.9999688873432871
+      },
+      "type": "table",
+      "tableId": "tbl-6.md"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 825,
+      "bottomRightX": 459,
+      "bottomRightY": 849,
+      "content": "16. Beginned with vowels and fulfillers of all wishes.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9934739602890128,
+        "minimumContentConfidenceScore": 0.945209007523606,
+        "blockTypeConfidenceScore": 0.9997395955194279
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 428,
+      "topLeftY": 853,
+      "bottomRightX": 580,
+      "bottomRightY": 875,
+      "content": "(सं भ्रमुताये नमः alike)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6247722622582091,
+        "minimumContentConfidenceScore": 0.33395598134392307,
+        "blockTypeConfidenceScore": 0.7729161414270814
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 75,
+      "topLeftY": 872,
+      "bottomRightX": 580,
+      "bottomRightY": 916,
+      "content": "Beginned with क & म, क etc. in the order and म etc. in the opposite order. (कं मं तपित्ये नमः alike)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9341683536765035,
+        "minimumContentConfidenceScore": 0.6110411091870801,
+        "blockTypeConfidenceScore": 0.9991746805186013
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 920,
+      "bottomRightX": 579,
+      "bottomRightY": 946,
+      "content": "The last 10 Devatas beginning with the letters 'मं' etc.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9074170238167044,
+        "minimumContentConfidenceScore": 0.4042869142390142,
+        "blockTypeConfidenceScore": 0.9978314083508445
+      },
+      "type": "text"
+    }
+  ]
+}

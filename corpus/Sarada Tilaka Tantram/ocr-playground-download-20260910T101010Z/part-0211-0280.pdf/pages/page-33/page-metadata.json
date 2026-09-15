@@ -1,0 +1,444 @@
+{
+  "index": 32,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1019,
+    "width": 746
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9309955511712485,
+    "minimumPageConfidenceScore": 0.11100127655166217
+  },
+  "blocks": [
+    {
+      "topLeftX": 280,
+      "topLeftY": 89,
+      "bottomRightX": 382,
+      "bottomRightY": 112,
+      "content": "हतीयः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7258323165757594,
+        "minimumContentConfidenceScore": 0.3816921426718898,
+        "blockTypeConfidenceScore": 0.9576016933894628
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 557,
+      "topLeftY": 95,
+      "bottomRightX": 591,
+      "bottomRightY": 114,
+      "content": "१४५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8993988609821809,
+        "minimumContentConfidenceScore": 0.8993988609821809,
+        "blockTypeConfidenceScore": 0.9999957635135315
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 126,
+      "bottomRightX": 521,
+      "bottomRightY": 158,
+      "content": "# अयं वास्तुवलिः प्रोक्तः सर्व्वसम्पत्समृद्धिदः ॥ १८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7889245213865951,
+        "minimumContentConfidenceScore": 0.4575875865389409,
+        "blockTypeConfidenceScore": 0.8665178811170503
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 161,
+      "bottomRightX": 453,
+      "bottomRightY": 187,
+      "content": "माषाच्च हताभ्यक्तं पुष्पगन्धादिमण्डितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6701266327236794,
+        "minimumContentConfidenceScore": 0.41598072179528667,
+        "blockTypeConfidenceScore": 0.9230247821787702
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 189,
+      "bottomRightX": 450,
+      "bottomRightY": 214,
+      "content": "षडाणेमं बलिं हृद्यमर्गलास्य नमोऽस्तु ते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8065805702765149,
+        "minimumContentConfidenceScore": 0.4995860721317009,
+        "blockTypeConfidenceScore": 0.9999666225125773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 216,
+      "bottomRightX": 488,
+      "bottomRightY": 244,
+      "content": "चौरं खण्डसमायुक्तं नानापूजो[पुष्पो]पशोभितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9207713118530587,
+        "minimumContentConfidenceScore": 0.8192946960840314,
+        "blockTypeConfidenceScore": 0.9999876023871354
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 246,
+      "bottomRightX": 419,
+      "bottomRightY": 273,
+      "content": "दैत्यमातर्गुहाणेमं सर्व्वदीर्घं प्रणाशय ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8486490088545394,
+        "minimumContentConfidenceScore": 0.7144287354339532,
+        "blockTypeConfidenceScore": 0.9999836685934766
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 275,
+      "bottomRightX": 450,
+      "bottomRightY": 301,
+      "content": "पोलिकां मधुसंयुक्तां गन्धवस्त्रादिसंयुताम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9700730472158046,
+        "minimumContentConfidenceScore": 0.9323509196981529,
+        "blockTypeConfidenceScore": 0.9999816421070834
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 303,
+      "bottomRightX": 442,
+      "bottomRightY": 329,
+      "content": "षडाणेमं बलिं हृद्यं देवमातर्नमोऽस्तु ते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9503304065445702,
+        "minimumContentConfidenceScore": 0.7790280590486879,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 332,
+      "bottomRightX": 440,
+      "bottomRightY": 358,
+      "content": "स्वर्गपातालमर्त्येषु ये देवा वास्तुसभ्रवाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9127700128698336,
+        "minimumContentConfidenceScore": 0.7751565003913831,
+        "blockTypeConfidenceScore": 0.9999870063564401
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 361,
+      "bottomRightX": 473,
+      "bottomRightY": 389,
+      "content": "षड्वन्तमुं बलिं हृद्यं तुष्टा यान्तु स्वमन्दिरम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8645215314184431,
+        "minimumContentConfidenceScore": 0.34550842258494785,
+        "blockTypeConfidenceScore": 0.9999902249342363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 391,
+      "bottomRightX": 458,
+      "bottomRightY": 415,
+      "content": "मातरो भूतवेताला ये चान्ये बलिकाङ्क्षिणः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9250432810138568,
+        "minimumContentConfidenceScore": 0.8134730043459888,
+        "blockTypeConfidenceScore": 0.9999701985655173
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 417,
+      "bottomRightX": 494,
+      "bottomRightY": 444,
+      "content": "विष्णोः परिषदा ये च तेऽपि षड्वन्तिमं बलिम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.928498059614165,
+        "minimumContentConfidenceScore": 0.758618068942905,
+        "blockTypeConfidenceScore": 0.9999924898711537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 447,
+      "bottomRightX": 469,
+      "bottomRightY": 471,
+      "content": "पिठभ्यः चैत्रपालेभ्यो बलिं दत्त्वा प्रकामतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.88507229890006,
+        "minimumContentConfidenceScore": 0.6420477424689485,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 473,
+      "bottomRightX": 503,
+      "bottomRightY": 501,
+      "content": "अभावादुक्तमार्गस्य कुशपुष्पादिभिर्यजेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9118532698829886,
+        "minimumContentConfidenceScore": 0.7490289176379429,
+        "blockTypeConfidenceScore": 0.9997488891090875
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 80,
+      "topLeftY": 504,
+      "bottomRightX": 456,
+      "bottomRightY": 529,
+      "content": "सर्व्वसम्पदित्स्वनेन दिशां बलिरप्युक्तः । तदुक्तं प्रयोगसारि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9195131229395668,
+        "minimumContentConfidenceScore": 0.6393036544499776,
+        "blockTypeConfidenceScore": 0.8915524403995421
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 531,
+      "bottomRightX": 450,
+      "bottomRightY": 557,
+      "content": "वास्तुशेष क्रियाभूतः सर्व्वरचाविभूतिक्तत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8986744887634343,
+        "minimumContentConfidenceScore": 0.788014838310048,
+        "blockTypeConfidenceScore": 0.9858632657636919
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 559,
+      "bottomRightX": 461,
+      "bottomRightY": 584,
+      "content": "भूतप्रोतिप्रदशाऽस्मिन् दिशां बलिरदीर्घ्यते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8648531734342064,
+        "minimumContentConfidenceScore": 0.6647676713107589,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 588,
+      "bottomRightX": 456,
+      "bottomRightY": 613,
+      "content": "दिक्पालपरिषत्सर्व्वभूतानुदिश्व नामभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9111247963549176,
+        "minimumContentConfidenceScore": 0.7930831734378371,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 615,
+      "bottomRightX": 485,
+      "bottomRightY": 643,
+      "content": "पूजा विसर्जनान्तो यः स विश्वेयो दिशां बलिः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9615153079825168,
+        "minimumContentConfidenceScore": 0.7175953917228455,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 646,
+      "bottomRightX": 419,
+      "bottomRightY": 671,
+      "content": "दध्यम्बरजनीपुष्पलाजशक्तुतिलाम्भसा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8196215126036339,
+        "minimumContentConfidenceScore": 0.6394741185961986,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 673,
+      "bottomRightX": 450,
+      "bottomRightY": 698,
+      "content": "द्रव्येण वितरेद्विच्च बलिं दिक्कक्रमयोगतः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8216033655096616,
+        "minimumContentConfidenceScore": 0.6309593260415798,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 700,
+      "bottomRightX": 485,
+      "bottomRightY": 725,
+      "content": "सुराणां तेजसाच्चैव प्रेतानां[प्रजानां] रचसामपि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9589484101686783,
+        "minimumContentConfidenceScore": 0.8939934240298429,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 729,
+      "bottomRightX": 473,
+      "bottomRightY": 755,
+      "content": "तथा जलानां प्राणानां नचचाणाच्च यत् पुनः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9615632835259282,
+        "minimumContentConfidenceScore": 0.7673265827009901,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 758,
+      "bottomRightX": 508,
+      "bottomRightY": 783,
+      "content": "विद्यानामधिपानाच्च तान्यथोक्ता[कान्] बलिं हरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9562899551956786,
+        "minimumContentConfidenceScore": 0.849825771170375,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 786,
+      "bottomRightX": 425,
+      "bottomRightY": 812,
+      "content": "सवाहनपदं प्रोक्ता परिवाराय शक्तये ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9555016489224141,
+        "minimumContentConfidenceScore": 0.8022938909164834,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 815,
+      "bottomRightX": 442,
+      "bottomRightY": 842,
+      "content": "तत्पार्षदेभ्यच ततः सर्व्वेभ्य इति संयुतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9408275025196905,
+        "minimumContentConfidenceScore": 0.7849818282295863,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 844,
+      "bottomRightX": 479,
+      "bottomRightY": 871,
+      "content": "भूतेभ्यच क्रमाद्रूयः प्रादचिच्छात् चिपेद्वलिम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.824110193224481,
+        "minimumContentConfidenceScore": 0.6323438457440151,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 873,
+      "bottomRightX": 435,
+      "bottomRightY": 900,
+      "content": "दिषत्पिशाचवेतालरच्छोरचामयाचिहा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8436333913663417,
+        "minimumContentConfidenceScore": 0.687921647068391,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 902,
+      "bottomRightX": 447,
+      "bottomRightY": 927,
+      "content": "दिशां बलिविशेषेण सर्व्वसम्पत्समृद्धिदः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9661972368205478,
+        "minimumContentConfidenceScore": 0.8710635781476962,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 929,
+      "bottomRightX": 498,
+      "bottomRightY": 955,
+      "content": "वास्ती गेहे प्ररोहे [प्रद्रोहे] भूतद्वोहे षड्वप्रवेशे च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8969998209090682,
+        "minimumContentConfidenceScore": 0.7676893463893536,
+        "blockTypeConfidenceScore": 0.9999805692637573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 957,
+      "bottomRightX": 577,
+      "bottomRightY": 983,
+      "content": "वितते च शान्तिहोमे दिशां बलिः सिद्धये प्रयोक्तव्यः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9315720350119238,
+        "minimumContentConfidenceScore": 0.7164473713039226,
+        "blockTypeConfidenceScore": 0.99995696730009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 993,
+      "bottomRightX": 134,
+      "bottomRightY": 1011,
+      "content": "१८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9852463363649181,
+        "minimumContentConfidenceScore": 0.9852463363649181,
+        "blockTypeConfidenceScore": 0.9999962495140806
+      },
+      "type": "footer"
+    }
+  ]
+}

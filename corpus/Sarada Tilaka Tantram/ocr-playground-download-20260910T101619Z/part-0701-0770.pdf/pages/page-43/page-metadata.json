@@ -1,0 +1,392 @@
+{
+  "index": 42,
+  "dimensions": {
+    "dpi": 118,
+    "height": 1020,
+    "width": 723
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9042406825119228,
+    "minimumPageConfidenceScore": 0.08491083087365729
+  },
+  "blocks": [
+    {
+      "topLeftX": 281,
+      "topLeftY": 83,
+      "bottomRightX": 386,
+      "bottomRightY": 103,
+      "content": "पञ्चदशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.760844287546813,
+        "minimumContentConfidenceScore": 0.6754466308080306,
+        "blockTypeConfidenceScore": 0.9514696159944422
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 537,
+      "topLeftY": 85,
+      "bottomRightX": 570,
+      "bottomRightY": 105,
+      "content": "६४१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6861779853635699,
+        "minimumContentConfidenceScore": 0.6861779853635699,
+        "blockTypeConfidenceScore": 0.9999996148625269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 179,
+      "topLeftY": 116,
+      "bottomRightX": 491,
+      "bottomRightY": 142,
+      "content": "नामिवाम्यवाः सर्गौ तस्य बीजमिष्टोच्यते । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7631877489735528,
+        "minimumContentConfidenceScore": 0.38771918431169616,
+        "blockTypeConfidenceScore": 0.9995042160804508
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 145,
+      "bottomRightX": 386,
+      "bottomRightY": 171,
+      "content": "जपपूजादिभिरिल्यादिशब्देन सम्पातः । तदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8077995951139197,
+        "minimumContentConfidenceScore": 0.5145066090446987,
+        "blockTypeConfidenceScore": 0.999795836184163
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 179,
+      "topLeftY": 173,
+      "bottomRightX": 465,
+      "bottomRightY": 196,
+      "content": "मन्त्रं सञ्जसमेतदृष्टतक्त्वसम्पातपातं करोतीति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8324268411628504,
+        "minimumContentConfidenceScore": 0.6243805436480931,
+        "blockTypeConfidenceScore": 0.9999349159632668
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 199,
+      "bottomRightX": 571,
+      "bottomRightY": 308,
+      "content": "सुसाधितमिति जपपूजासम्पातैः । श्वमवारादाविल्यादिशब्देन स्थिरराख्यादा-\nविति श्रेयम् । साङ्गं दिष्टु समर्चयेत् इत्यस्य भयमभिप्रायः । भाख्यानं वाराङ्करुपं\nभाख्या तत्र यन्त्रे वाराङ्कमावाच्च सम्पूज्य पूजोक्तकमिषं हृदयादीनि पूर्वादि\nचतुर्दिष्टु सम्पूज्य भस्त्रं दिष्टु जर्ध्वाच्च पूजयेदिति । तदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8243530206331103,
+        "minimumContentConfidenceScore": 0.39956948562590977,
+        "blockTypeConfidenceScore": 0.9997667618366811
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 310,
+      "bottomRightX": 485,
+      "bottomRightY": 335,
+      "content": "मन्त्रौ समाख्याय वाराङ्करुपं साध्यप्रदेशे निश्चनेच्च यन्त्रम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8456535120520509,
+        "minimumContentConfidenceScore": 0.5812971046516352,
+        "blockTypeConfidenceScore": 0.9996335657597036
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 83,
+      "topLeftY": 337,
+      "bottomRightX": 571,
+      "bottomRightY": 390,
+      "content": "स्थिराख्यराख्यावमिवाच्च कोलमङ्गानि दिष्टु चिपतां यथावत् ॥ इति ।\nपरमत्वर्थम् । भस्त्राऽष्टाचरोऽपि मन्त्रः प्रसङ्गेन प्रकाश्यते—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9341671446469799,
+        "minimumContentConfidenceScore": 0.7846880635170785,
+        "blockTypeConfidenceScore": 0.9999786619922026
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 393,
+      "bottomRightX": 406,
+      "bottomRightY": 418,
+      "content": "भष्टाचरे मङ्गामन्त्रे शाखादिः प्रथमाचरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8963061437408179,
+        "minimumContentConfidenceScore": 0.7257315559891747,
+        "blockTypeConfidenceScore": 0.9995468525107108
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 420,
+      "bottomRightX": 462,
+      "bottomRightY": 444,
+      "content": "द्वितीयं व्याहृतिस्तत्साहाराद्याय छदं ततः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8188768887200946,
+        "minimumContentConfidenceScore": 0.3914385972431798,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 85,
+      "topLeftY": 447,
+      "bottomRightX": 556,
+      "bottomRightY": 472,
+      "content": "भस्त्रं ब्रह्मा ऋषिः जगती छन्दः श्रीवाराष्टौ देवता । मं बीजम् । ॐ शक्तिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8820656749554049,
+        "minimumContentConfidenceScore": 0.6012768413342304,
+        "blockTypeConfidenceScore": 0.9999629272857378
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 124,
+      "topLeftY": 475,
+      "bottomRightX": 465,
+      "bottomRightY": 500,
+      "content": "ध्यानम्—कृप्याङ्गं लतिनीलवक्त्रनलिनं पञ्चस्थितं स्नातृग-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6445355581724881,
+        "minimumContentConfidenceScore": 0.3321493225262694,
+        "blockTypeConfidenceScore": 0.9996783576121202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 502,
+      "bottomRightX": 475,
+      "bottomRightY": 527,
+      "content": "चौषौशक्तिमुदारवाङ्कभिरथो शङ्खं गदामन्त्रुजम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.806023627223447,
+        "minimumContentConfidenceScore": 0.7013547060513134,
+        "blockTypeConfidenceScore": 0.9999375382330494
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 529,
+      "bottomRightX": 453,
+      "bottomRightY": 552,
+      "content": "चक्रं विश्वतसुखकान्तिमनिशं देवं वराङ्गं भजे",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.842540717595582,
+        "minimumContentConfidenceScore": 0.4587575340631251,
+        "blockTypeConfidenceScore": 0.9999878408000585
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 554,
+      "bottomRightX": 551,
+      "bottomRightY": 582,
+      "content": "भूलक्ष्मोरतिकान्तिभिः परिहतं चर्मासिसन्दीप्तिभिः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9155548335830391,
+        "minimumContentConfidenceScore": 0.8177313148095463,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 86,
+      "topLeftY": 584,
+      "bottomRightX": 329,
+      "bottomRightY": 610,
+      "content": "शेषं समानम् । भस्त्रं यन्त्रहयमुच्यते—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8561075748111937,
+        "minimumContentConfidenceScore": 0.4629263216735062,
+        "blockTypeConfidenceScore": 0.9998303939575447
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 611,
+      "bottomRightX": 423,
+      "bottomRightY": 636,
+      "content": "चतुर्दैले मध्यबीजै केसरेऽष्टाचरं मनुम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8853758545444382,
+        "minimumContentConfidenceScore": 0.7429368557814542,
+        "blockTypeConfidenceScore": 0.9999421868356455
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 638,
+      "bottomRightX": 446,
+      "bottomRightY": 664,
+      "content": "दलेष्वधसमस्ताच समस्ता व्याहृतीलिखित् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7564709342984821,
+        "minimumContentConfidenceScore": 0.6423720139207796,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 185,
+      "topLeftY": 666,
+      "bottomRightX": 413,
+      "bottomRightY": 691,
+      "content": "केसरेषु खरानष्ट पले नारायथं मनुम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8163933551169039,
+        "minimumContentConfidenceScore": 0.39455780544876556,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 185,
+      "topLeftY": 693,
+      "bottomRightX": 445,
+      "bottomRightY": 720,
+      "content": "दन्तसंख्यदले कादीन् पलेन्वानुष्टुभं मनुम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8969485105251174,
+        "minimumContentConfidenceScore": 0.6200861552253684,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 185,
+      "topLeftY": 722,
+      "bottomRightX": 454,
+      "bottomRightY": 746,
+      "content": "इचेतिनान्ना परितस्ततः पाशाङ्कुशाहतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8726177110299776,
+        "minimumContentConfidenceScore": 0.7506451541359984,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 185,
+      "topLeftY": 748,
+      "bottomRightX": 480,
+      "bottomRightY": 774,
+      "content": "खरथाहारयात्तस्य सर्वमिष्टफलं लभेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8956384148190509,
+        "minimumContentConfidenceScore": 0.55298288794057,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 144,
+      "topLeftY": 776,
+      "bottomRightX": 456,
+      "bottomRightY": 803,
+      "content": "तथा—मध्ये बीजै तथाऽष्टारे तदीयाष्टाचरं लिखेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9086325733748918,
+        "minimumContentConfidenceScore": 0.7288882964750009,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 805,
+      "bottomRightX": 438,
+      "bottomRightY": 831,
+      "content": "वहिदैष्टारपञ्चै तु मन्त्रानुष्टुभमालिखित् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8431851452421072,
+        "minimumContentConfidenceScore": 0.42718704187745515,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 833,
+      "bottomRightX": 434,
+      "bottomRightY": 859,
+      "content": "इन्द्ररूपेण तच्चक्रं वाराङ्कमिति विद्युतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8209319972854106,
+        "minimumContentConfidenceScore": 0.5371614069173704,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 860,
+      "bottomRightX": 480,
+      "bottomRightY": 885,
+      "content": "यथालामयते मन्त्रौ सर्वमेतेन साधयेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.912204485223396,
+        "minimumContentConfidenceScore": 0.5653473402337587,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 130,
+      "topLeftY": 887,
+      "bottomRightX": 414,
+      "bottomRightY": 913,
+      "content": "मन्त्रसु—परजात मङ्गाराव वराङ्काङ्गवनेर्धेव ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.750759806237349,
+        "minimumContentConfidenceScore": 0.4991038657477728,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 915,
+      "bottomRightX": 551,
+      "bottomRightY": 940,
+      "content": "वहैते योऽन्यङ् देवं वन्देऽङ्गं वालिजाघवम् ॥ इति ॥ १३२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.896753066825178,
+        "minimumContentConfidenceScore": 0.7222525940503414,
+        "blockTypeConfidenceScore": 0.9999570864969811
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 117,
+      "topLeftY": 946,
+      "bottomRightX": 141,
+      "bottomRightY": 966,
+      "content": "६१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5497941802872055,
+        "minimumContentConfidenceScore": 0.5497941802872055,
+        "blockTypeConfidenceScore": 0.9998223364423947
+      },
+      "type": "footer"
+    }
+  ]
+}

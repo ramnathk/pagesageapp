@@ -1,0 +1,69 @@
+{
+  "index": 8,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1020,
+    "width": 662
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9108349267195117,
+    "minimumPageConfidenceScore": 0.2091975513679103,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 170,
+      "topLeftY": 250,
+      "bottomRightX": 531,
+      "bottomRightY": 729,
+      "content": "![img-5.jpeg](img-5.jpeg)",
+      "imageId": "img-5.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9658605496439857
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 587,
+      "topLeftY": 339,
+      "bottomRightX": 621,
+      "bottomRightY": 438,
+      "content": "![img-6.jpeg](img-6.jpeg)",
+      "imageId": "img-6.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9026255140848041
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 766,
+      "bottomRightX": 580,
+      "bottomRightY": 786,
+      "content": "1. 2017年，公司与上海浦东发展银行股份有限公司签订了《关于使用部分闲置募集资金进行现金管理的协议》。",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7429462979466829,
+        "minimumContentConfidenceScore": 0.5292566780503125,
+        "blockTypeConfidenceScore": 0.9346392691743084
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 133,
+      "topLeftY": 804,
+      "bottomRightX": 244,
+      "bottomRightY": 821,
+      "content": "1. 2017年1月1日",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6784309858506501,
+        "minimumContentConfidenceScore": 0.4645096800848442,
+        "blockTypeConfidenceScore": 0.9971026924236557
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "index": 7,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 733
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9833531737188121,
+    "minimumPageConfidenceScore": 0.3474118549955019
+  },
+  "blocks": [
+    {
+      "topLeftX": 186,
+      "topLeftY": 0,
+      "bottomRightX": 200,
+      "bottomRightY": 15,
+      "content": "4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998396892060442,
+        "minimumContentConfidenceScore": 0.9998396892060442,
+        "blockTypeConfidenceScore": 0.9999976341629849
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 377,
+      "topLeftY": 2,
+      "bottomRightX": 487,
+      "bottomRightY": 19,
+      "content": "INTRODUCTION",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999781853299478,
+        "minimumContentConfidenceScore": 0.9999781853299478,
+        "blockTypeConfidenceScore": 0.9998005616644453
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 33,
+      "bottomRightX": 685,
+      "bottomRightY": 179,
+      "content": "of faith are dealt with in a manner which shows a complete freedom from bias, a characteristic which is peculiarly that of Brahmanik India. That is so because they recognise that all the different forms of faith in the world lead to one goal, as it has been beautifully put by Pushpadanta in his Mahimna-stotra (see Arthur Avalon's 'Greatness of Shiva').",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.994093559585579,
+        "minimumContentConfidenceScore": 0.6833211880279657,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 179,
+      "bottomRightX": 678,
+      "bottomRightY": 753,
+      "content": "It is perhaps not known that the Guru if he is wise, very seldom, if ever, initiates the disciple into his own form of worship. A disciple is initiated into that form alone for which he is competent. He is not even initiated into the form which was that of his ancestors. It is held that the man who has attained Siddhi in one particular form of worship becomes an adept in every other form and is able to understand fully these other forms. Shamkarāchārya, for instance, was a Vaishnava; but his soul-stirring hymn to the Devi in the eleventh chapter of the Prapanchasāra would lead any one to believe that he was a Shākta. His hymns to other aspects of the Supreme Brahman such as Shiva and others are just as soulfully worded. It is on this account that one belonging to the Brahmanik faith is enjoined not to speak slightingly of any other Shāstra. We have become accustomed these days to hear of the various forms of worship being in conflict with one another. But in reality there is no conflict. It is only in the early stages of Sādhanā, during, so to say, the period of probation, that the Sādhakas of the different forms of faith devote themselves exclusively to the forms into which they have been severally initiated. Ignorance of this and similar facts has in many instances led to very disastrous and discreditable results on the part of our present-day \"scientific\" researchers into Indian philosophy and culture generally.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9978502470274203,
+        "minimumContentConfidenceScore": 0.6891105412741138,
+        "blockTypeConfidenceScore": 0.9999604240811819
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 747,
+      "bottomRightX": 656,
+      "bottomRightY": 905,
+      "content": "The Shāradātilaka is divided into 25 Chapters, twentyfive being the number of the Sāmkhyan Tattvas. The first chapter, says Rāghava (under verse 87 Chapter XXV), is Prakriti as it deals with Creation. The twenty-three Chapters which follow demonstrate Prakriti-Vikriti, and the last chapter which is devoted to Yoga demonstrates Purusha which is beyond",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910231426804091,
+        "minimumContentConfidenceScore": 0.7851136732223221,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    }
+  ]
+}

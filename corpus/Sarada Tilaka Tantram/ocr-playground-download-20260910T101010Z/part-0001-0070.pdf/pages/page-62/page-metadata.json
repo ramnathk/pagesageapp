@@ -1,0 +1,145 @@
+{
+  "index": 61,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1023,
+    "width": 737
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9802772015651816,
+    "minimumPageConfidenceScore": 0.39391587188015104
+  },
+  "blocks": [
+    {
+      "topLeftX": 135,
+      "topLeftY": 35,
+      "bottomRightX": 156,
+      "bottomRightY": 55,
+      "content": "58",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998375441343129,
+        "minimumContentConfidenceScore": 0.9998375441343129,
+        "blockTypeConfidenceScore": 0.9999998349410235
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 339,
+      "topLeftY": 37,
+      "bottomRightX": 450,
+      "bottomRightY": 52,
+      "content": "INTRODUCTION",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999881090540856,
+        "minimumContentConfidenceScore": 0.9999881090540856,
+        "blockTypeConfidenceScore": 0.999110156681326
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 134,
+      "topLeftY": 71,
+      "bottomRightX": 635,
+      "bottomRightY": 118,
+      "content": "(Angas) of Yoga. These are Yama, Niyama, Āsana, Prāṇāyāma, Pratyāhāra, Dhāraṇā, Dhyāna and Samādhi.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9769471771493599,
+        "minimumContentConfidenceScore": 0.82923758258021,
+        "blockTypeConfidenceScore": 0.9994884962916362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 120,
+      "bottomRightX": 637,
+      "bottomRightY": 310,
+      "content": "Yama, it is said (V. 7.), consists of Ahimsā (Disinclination to injure), Satya (Avoidance of untruth), Āsteya (Disinclination to steal), Brahmacharya (Disinclination for sexual enjoyment), Kripā (Compassion), Ārjava (Guilelessness), Kshamā (Absence of anger towards an aggressor), Dhṛti (Imperturbability), Mitāhāra (Restriction of food to just what is needed for the preservation of the body), Shaucha (External purity leading to purity of disposition).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9893071690559733,
+        "minimumContentConfidenceScore": 0.7517770392923109,
+        "blockTypeConfidenceScore": 0.9999170372176026
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 311,
+      "bottomRightX": 637,
+      "bottomRightY": 473,
+      "content": "Rāghava cites texts which explain these more fully. He says that by Ahimsā and Brahmacharya, Kāma is vanquished; and by Kripā and Kshamā, Krodha. By the practice of Asteya, Satya and Ārjava, Lobha is killed. Mitāhāra and Shaucha destroy Moha. By Kshamā and Ārjava is Mada destroyed. Ahimsā, Kripā, Ārjava and Kshamā destroy Matsara.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957091869722249,
+        "minimumContentConfidenceScore": 0.8022617414564339,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 476,
+      "bottomRightX": 637,
+      "bottomRightY": 733,
+      "content": "Niyama comprises (V. 8.) Tapas (Penance), Santosha (Contentment), Āstikya (Belief in a future life leading to the practice of Dharma), Dāna (Charity according to one's means for discharging debts due to the Devas, Pitris and Manushyas), Devapūjana (Worship of the Ishta-devatā: Form of the Brahman adopted by the Sādhaka), Siddhānta-shravana (Listening to the teachings of the Upanishads and other Shāstras), Hrī (Aversion towards low and wicked pursuits), Mati (Discrimination), Japa (Recitation of Mantra with concentration in manner enjoined by the Guru), and Homa.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9923837877619592,
+        "minimumContentConfidenceScore": 0.7243913407092153,
+        "blockTypeConfidenceScore": 0.9999761587100603
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 736,
+      "bottomRightX": 634,
+      "bottomRightY": 783,
+      "content": "Verses 9 to 15 describe the five Āsanas, namely, Padma, Svastika, Vajra, Bhadra and Vīra.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984995445423873,
+        "minimumContentConfidenceScore": 0.9887149537364682,
+        "blockTypeConfidenceScore": 0.9977720655282715
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 785,
+      "bottomRightX": 620,
+      "bottomRightY": 810,
+      "content": "Verses 16-22 describe Prāṇāyāma and its different stages.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988965604143177,
+        "minimumContentConfidenceScore": 0.9913124134636984,
+        "blockTypeConfidenceScore": 0.9999518417671817
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 811,
+      "bottomRightX": 634,
+      "bottomRightY": 856,
+      "content": "Verses 23 defines Pratyāhāra to be the restraint of the senses from the objects thereof.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999851094960339,
+        "minimumContentConfidenceScore": 0.9999168006477974,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 133,
+      "topLeftY": 858,
+      "bottomRightX": 637,
+      "bottomRightY": 928,
+      "content": "Verses 24 and 25 describe Dhāraṇā. Shortly it means the restraint of the vital air (Prāṇa-vāyu) in different part of the Sādhaka's system.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993556646306573,
+        "minimumContentConfidenceScore": 0.991399277776276,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    }
+  ]
+}

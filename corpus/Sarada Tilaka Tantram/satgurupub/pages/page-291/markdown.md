@@ -1,0 +1,11 @@
+51. *Sanjīvana yantra* :—In the middle स्वं, with Sādhya etc. names, in the kinjalkas the vowels, in sixteen petals the स्क etc. letters upto स कार & स्वं, written in Jalīyamaṇḍala (1st paṭala) is संजीवन यन्त्र which can cure the severe diseases.
+52. *Piṇḍa yantra* :—In the middle the Piṇḍabījākṣara, on the petals the alphabets in West, North, South and East, in the middle of Garuḍa mantra ; य, र, ल, व, in sub-directions and covered by 'क' etc. is called Piṇḍayantra.
+53. The Piṇḍa Bījākṣara is झज्जी which can fulfill all goals of life.
+54. The yantra done by this mantra (Bījākṣara) can protect and accelerate the span of life and health and even the wealth.
+55. The yantra can avoid the fearence from theft, serpents, tigers, and saturns, it can protect the pregnancy of women, and can give sons. The yantra bearing upon head results in attractive powers.
+56. In the middle and Jala maṇḍala (explained in 1st paṭala) and in 'ल' letter, Sādhya etc. names with 'म' letter, in eight petals Haṃsa mantra and covered by Haṃsamantra, then surrounded by Bhū-square; bearing the yantra always upon head may cure severe fevers and name and fame, with wealth.
+57. *Vāśikaraṇa yantra* :—In the middle of 'ई' कार Sādhya etc. names, and Sādhya's name in eight petals once again, covered by Bhu and Pura Squares—results in Vāśikaraṇa.
+58. This yantra written on copper-leaf shall be worshipped which can attract all human-beings definitely.
+59. *Astra bhaya haraṇa yantra* :—(Sanjīvana) In the eight petals 'Karṇikā (middle) म in स', covered by the name of Sādhya etc. then in eight petals ठ etc. letters, enclosed by Bhū-square ; the written yantra, and kept upon the shoulders results in avoiding the fearence came out of weapons.
+60. *Jwarāpaharaṇa yantra* :—In 'ठ' Sādhya etc. names and 'स' covered by व in eight petals हंस mantra, enclosed by Jala maṇḍala, surrounded by झ is Jwara-haraṇa yantra.
+61. In ठ and झ three letters of Mṛtyuñjaya Mūlamantra, in eight petals Sādhya etc. names, the sixteen vowels in sixteen petals

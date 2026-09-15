@@ -1,0 +1,94 @@
+{
+  "index": 49,
+  "dimensions": {
+    "dpi": 116,
+    "height": 1022,
+    "width": 702
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9602723165462927,
+    "minimumPageConfidenceScore": 0.3288021082484984,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 109,
+      "topLeftY": 61,
+      "bottomRightX": 132,
+      "bottomRightY": 79,
+      "content": "34",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999634040871428,
+        "minimumContentConfidenceScore": 0.9999634040871428,
+        "blockTypeConfidenceScore": 0.9999690254453506
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 545,
+      "topLeftY": 53,
+      "bottomRightX": 668,
+      "bottomRightY": 78,
+      "content": "Śāradātilakam",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9080475602130101,
+        "minimumContentConfidenceScore": 0.9080475602130101,
+        "blockTypeConfidenceScore": 0.999985255071654
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 108,
+      "topLeftY": 98,
+      "bottomRightX": 668,
+      "bottomRightY": 150,
+      "content": "58. 1/18 th of the length shall be extended on any line and from middle of the line to the 'O' point i.e. 'R' of the circle.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970831986934228,
+        "minimumContentConfidenceScore": 0.9523666153264652,
+        "blockTypeConfidenceScore": 0.9858030209153489
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 313,
+      "topLeftY": 201,
+      "bottomRightX": 423,
+      "bottomRightY": 223,
+      "content": "Vṛtta Kuṇḍa",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9971808924334217,
+        "minimumContentConfidenceScore": 0.997132576011324,
+        "blockTypeConfidenceScore": 0.7941561635822164
+      },
+      "type": "caption"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 259,
+      "bottomRightX": 668,
+      "bottomRightY": 803,
+      "content": "![img-13.jpeg](img-13.jpeg)",
+      "imageId": "img-13.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 91,
+      "topLeftY": 837,
+      "bottomRightX": 670,
+      "bottomRightY": 1001,
+      "content": "59-60. The 1/8th of the middle line (AB) shall be extended in both the sides of Chaturasra and half circle shall be taken facing 'O' and measuring 'OA' radium. C D E F points shall be found from A and B. i.e. Totally four Matsyas on both the sides. Adjoining all the points A C D B E F makes a beautiful Ṣaḍasrakuṇḍam.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9956410320596253,
+        "minimumContentConfidenceScore": 0.7504900157096707,
+        "blockTypeConfidenceScore": 0.9994256221101737
+      },
+      "type": "text"
+    }
+  ]
+}

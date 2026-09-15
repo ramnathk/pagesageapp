@@ -9,6 +9,13 @@ Verified against the two runs already in this repo
 (`books/kalikapurana-noconf/` = wrong settings, `books/kalikapurana/` = right
 settings).
 
+**Programmatic path:** `scripts/ocr_pdf.py` runs these exact settings through
+the Mistral Python SDK instead of the web UI — splits PDFs over 50MB, batches
+sequentially, writes `books/<slug>/` in this shape directly. It confirms
+`confidence_scores_granularity="block"` is a real, SDK-validated enum value
+(§1's note above), and its output is reshaped from the SDK's snake_case
+response into the camelCase below. `ocrapp/` itself still never calls the API.
+
 ---
 
 ## 1. Required settings

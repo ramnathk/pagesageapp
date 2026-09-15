@@ -1,0 +1,10 @@
+84. By this nyāsa one way become Lord Śiva himself. He shall do Dhyāna afterwards.
+85 He is the Lord whose five faces are respectively the colour of pearl, yellow rain-cloud, mother of pearl and hibiscus flower. He has three eyes in each face. He is of the effulgence of millions of full moons. In each of his ten hands he has a trident, a battle axe, a sword, the thunderbolt, the fire, a great serpent, a bell, a goad, a noose and the gesture of dispelling fear. He is adorned with priceless gems.
+86. By this way Japa shall be done for five lakhs and with Karavīra blossoms 1/10th i.e. 50,000 Āhutis Homa is to be done.
+87. Upon the pre-told—Pīṭham Lord shall be worshipped and His idol shall be assumed by Mūlamantra. In the assumed idol Āvarṇadevatas also are to be worshipped.
+88. In the Iśānya-direction (north-west) Lord Iśāna shall be worshipped as he is holding Śakti, Damaruka and Vara-Abhaya-gestures; He has three eyes and white in colour.
+89. In the east Tatpuruṣa shall be worshipped as carrying Paraśu, bow and Vara-Abhaya gestures, having effulgence of lightnings, four faces and three eyes.
+90 & 91. Lord Aghora shall be worshipped as he is having three eyes, and Akṣamāla Mṛga, Pāśa, Thread, Damaruka, Khatwāṅga, sharp spear, and Kapāla (skull). He is black; He has four faces and fiercy-teeth. He is in south.
+92. Vāmadeva has three eyes, four faces, coloured like kumkum; He has Vara and Abhaya gestures, Akṣamāla Kuṭhāra; He is jolly and smilling faced. He shall be worshipped in north.
+93 & 94. Sadyojāta is to be worshipped in west. He has three eyes, pleased, coloured like camphor, He has four faces, and He is carrying deer, Akṣamāla, Abhaya and Vara gestures and a moon-like crown.
+95. Then Nivṛtti etc. Devatas in sub-directions shall be worshipped. Upon Kesaras six Aṅgadevatas shall be worshipped in the pre-told way.

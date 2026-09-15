@@ -1,0 +1,327 @@
+{
+  "index": 50,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1017,
+    "width": 700
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9012465389999792,
+    "minimumPageConfidenceScore": 0.09804905923918583
+  },
+  "blocks": [
+    {
+      "topLeftX": 252,
+      "topLeftY": 80,
+      "bottomRightX": 348,
+      "bottomRightY": 101,
+      "content": "नवमः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9470732632185355,
+        "minimumContentConfidenceScore": 0.90044889263458,
+        "blockTypeConfidenceScore": 0.9975659339655106
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 523,
+      "topLeftY": 83,
+      "bottomRightX": 556,
+      "bottomRightY": 102,
+      "content": "४४३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9804268244242544,
+        "minimumContentConfidenceScore": 0.9804268244242544,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 55,
+      "topLeftY": 118,
+      "bottomRightX": 233,
+      "bottomRightY": 140,
+      "content": "तत्र पाशसुद्रालक्षणं यथा —",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7548045347698007,
+        "minimumContentConfidenceScore": 0.46535859564520327,
+        "blockTypeConfidenceScore": 0.9854242266406495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 143,
+      "bottomRightX": 413,
+      "bottomRightY": 171,
+      "content": "वामसुद्रिस्त्वतर्जन्मा दचसुद्रिस्त्वतर्जनीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7844855230257167,
+        "minimumContentConfidenceScore": 0.491475775979565,
+        "blockTypeConfidenceScore": 0.9766499996283646
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 172,
+      "bottomRightX": 460,
+      "bottomRightY": 200,
+      "content": "संयोज्याऽङ्गुष्ठकायाभ्यां तज्जैन्यये स्वके चिपेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.856828639901626,
+        "minimumContentConfidenceScore": 0.6567477665210174,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 202,
+      "bottomRightX": 488,
+      "bottomRightY": 227,
+      "content": "एषा पाशस्य सुदेति विद्वद्भिः परिकीर्त्तिता ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9048583466630092,
+        "minimumContentConfidenceScore": 0.6737538801184473,
+        "blockTypeConfidenceScore": 0.9999883176260755
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 229,
+      "bottomRightX": 557,
+      "bottomRightY": 283,
+      "content": "शेषसुद्रालक्षणानि मया पूर्व्यसुतानि । बीजसुद्रा गुरुसुखादवगन्तव्या । अत्र\nस्वपूजासाधनप्रोक्षणमन्त्रोऽयं ज्ञेयः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8562864207600284,
+        "minimumContentConfidenceScore": 0.42012557415836516,
+        "blockTypeConfidenceScore": 0.9998934382484954
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 285,
+      "bottomRightX": 434,
+      "bottomRightY": 313,
+      "content": "प्रणवो वाम्भवो माया श्रीबीजं परमास्तत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8099788189747562,
+        "minimumContentConfidenceScore": 0.6230183074725326,
+        "blockTypeConfidenceScore": 0.9997672384463482
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 160,
+      "topLeftY": 315,
+      "bottomRightX": 423,
+      "bottomRightY": 340,
+      "content": "रूपे भगवति प्रोक्ता चन्द्रमण्डलवासिनि ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9765950434942902,
+        "minimumContentConfidenceScore": 0.953034933696452,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 160,
+      "topLeftY": 343,
+      "bottomRightX": 392,
+      "bottomRightY": 369,
+      "content": "चन्द्रास्तेन पुरयद्वितयं द्रव्यमित्यपि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8692835398575827,
+        "minimumContentConfidenceScore": 0.7391370160026502,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 372,
+      "bottomRightX": 423,
+      "bottomRightY": 397,
+      "content": "इदं पवित्रयद्वन्द्वं श्रीमायावाकद्वितस्ततः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8583606729212542,
+        "minimumContentConfidenceScore": 0.7801275126571309,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 400,
+      "bottomRightX": 472,
+      "bottomRightY": 425,
+      "content": "तेनास्तेन सम्प्रोच्छेदात्मानं साधनानि च । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9560473839819548,
+        "minimumContentConfidenceScore": 0.7099608313671932,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 57,
+      "topLeftY": 428,
+      "bottomRightX": 561,
+      "bottomRightY": 509,
+      "content": "पूजायन्त्रमाह पद्ममिति । षट्कोणमिति जडुर्धोऽयत्रिकोणि परस्परमेदिते ।\nअतिसुन्दरमित्यनेन यथा समं भवति तथा कर्त्तव्यमित्युक्तं भवति । तत्र\nत्रिकोणादीनां समले प्रकार उच्यते—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9275635426303984,
+        "minimumContentConfidenceScore": 0.5623521340196047,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 160,
+      "topLeftY": 511,
+      "bottomRightX": 474,
+      "bottomRightY": 539,
+      "content": "हिला हतप्राग्गुणाङ्गिं तिथ्यगन्धौ तु पार्श्वयोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.763019675337914,
+        "minimumContentConfidenceScore": 0.4665376073917682,
+        "blockTypeConfidenceScore": 0.9992873981859121
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 160,
+      "topLeftY": 541,
+      "bottomRightX": 507,
+      "bottomRightY": 567,
+      "content": "त्वराः षट् त्वन्यतोऽप्येवं हादशारा उदीच्यपि ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8426500971597642,
+        "minimumContentConfidenceScore": 0.4826556572313087,
+        "blockTypeConfidenceScore": 0.9999939203633587
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 59,
+      "topLeftY": 569,
+      "bottomRightX": 564,
+      "bottomRightY": 679,
+      "content": "समं प्राचीसृतं क्त्वा तन्मध्यमालम्बा यथेऽपि हतं क्त्वा तत्र प्राचीसृतं चतुर्धा\nविभजेत् । एकस्मादयात् तुथ्यांशं सन्तज्य एकं तिथ्येकसृतं पातयेत् । पार्श्वयोः\nस्वचयदानात् त्रासम् । एवमन्यतोऽपि क्तते षड्वम् । एवम् उदगदचिणतः\nक्तते हादशास्त्रमित्यर्थः । हतप्रमाणमाचार्यैरुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8672096979081767,
+        "minimumContentConfidenceScore": 0.5096599926631282,
+        "blockTypeConfidenceScore": 0.9999907017622996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 680,
+      "bottomRightX": 415,
+      "bottomRightY": 710,
+      "content": "षड्वगुलप्रमाणेन वर्त्तलं कर्त्तरालि खेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9377110845487465,
+        "minimumContentConfidenceScore": 0.8674438955976581,
+        "blockTypeConfidenceScore": 0.9931783725276333
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 711,
+      "bottomRightX": 413,
+      "bottomRightY": 736,
+      "content": "षड्वगुलावकाशेन तद्विच्य प्रवर्त्तयेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8428883055033008,
+        "minimumContentConfidenceScore": 0.4771762910917651,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 737,
+      "bottomRightX": 417,
+      "bottomRightY": 767,
+      "content": "वर्त्तलं ताम्बा भूयस्तद्विच्य दतीयकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.799027555659487,
+        "minimumContentConfidenceScore": 0.4789242104142573,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 767,
+      "bottomRightX": 424,
+      "bottomRightY": 794,
+      "content": "मध्यवर्त्तलमध्ये तु ह्यलेखाबीजमालिखेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8783776598345591,
+        "minimumContentConfidenceScore": 0.570597410724083,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 794,
+      "bottomRightX": 423,
+      "bottomRightY": 822,
+      "content": "द्वितीय वर्त्तलाञ्जिष्टमीपतञ्जिष्टषड्वकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8241889039458247,
+        "minimumContentConfidenceScore": 0.7331057989338604,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 822,
+      "bottomRightX": 423,
+      "bottomRightY": 850,
+      "content": "पुटितं मण्डलं वक्त्रैरस्तथत् मध्यवर्त्तलम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8392381685184691,
+        "minimumContentConfidenceScore": 0.5220254301742483,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 851,
+      "bottomRightX": 500,
+      "bottomRightY": 879,
+      "content": "इन्द्राग्निरचीवरुण वायुशान्तास्तकं लिखेत् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9047618158163346,
+        "minimumContentConfidenceScore": 0.635608244175693,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 880,
+      "bottomRightX": 567,
+      "bottomRightY": 963,
+      "content": "अतिपरिहतदयमपि षट्कोणसमत्वानयनायैव इति ज्ञेयम् । एतदुपरि\nचतुरस्त्रश्च ज्ञेयम् । अन्ध्यशक्तिमन्त्रपूजायन्ते तथोक्तेः । चतुर्दिरमित्यपि । तस्य\nसाधारणत्वात् अत्र नोकिः । तत इति नित्यजपानन्तरमित्यर्थः । अन्तर्गोमानन्तरं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8702499820509952,
+        "minimumContentConfidenceScore": 0.4935101734913758,
+        "blockTypeConfidenceScore": 0.9999263340864565
+      },
+      "type": "text"
+    }
+  ]
+}

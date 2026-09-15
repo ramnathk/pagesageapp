@@ -1,0 +1,405 @@
+{
+  "index": 22,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 693
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9224659633883505,
+    "minimumPageConfidenceScore": 0.10630685438258743
+  },
+  "blocks": [
+    {
+      "topLeftX": 234,
+      "topLeftY": 63,
+      "bottomRightX": 334,
+      "bottomRightY": 90,
+      "content": "चतुर्थः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.905476781664587,
+        "minimumContentConfidenceScore": 0.8640668371575735,
+        "blockTypeConfidenceScore": 0.9514635074763688
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 511,
+      "topLeftY": 69,
+      "bottomRightX": 547,
+      "bottomRightY": 90,
+      "content": "२७५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9406273062858813,
+        "minimumContentConfidenceScore": 0.9406273062858813,
+        "blockTypeConfidenceScore": 0.9999979092594731
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 101,
+      "bottomRightX": 440,
+      "bottomRightY": 131,
+      "content": "दृश वक्त्रेः कलाः पूर्व्वं द्वादृश द्वादृशात्मनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8445260841613099,
+        "minimumContentConfidenceScore": 0.5733544151801715,
+        "blockTypeConfidenceScore": 0.9971741646929936
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 133,
+      "bottomRightX": 501,
+      "bottomRightY": 165,
+      "content": "कलाः षोडश सोमस्य पश्चात् पञ्चाशतं कलाः ॥ ७६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9247777644855588,
+        "minimumContentConfidenceScore": 0.7340818143035479,
+        "blockTypeConfidenceScore": 0.9999685297375228
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 168,
+      "bottomRightX": 426,
+      "bottomRightY": 201,
+      "content": "जपित्वा प्रतिलोमेन मूलमन्त्रश्च मन्त्रवित् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9381371471614672,
+        "minimumContentConfidenceScore": 0.7601777029841135,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 202,
+      "bottomRightX": 468,
+      "bottomRightY": 231,
+      "content": "समाहितेन मनसा ध्यायन्मन्त्रस्य देवताम् ॥ ७७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9649029861815143,
+        "minimumContentConfidenceScore": 0.8444788250920099,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 234,
+      "bottomRightX": 410,
+      "bottomRightY": 266,
+      "content": "प्राणप्रतिष्ठां कुर्वीत तत्र तत्र विचक्षणः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8399449019697127,
+        "minimumContentConfidenceScore": 0.2944433519315529,
+        "blockTypeConfidenceScore": 0.9999867679437158
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 96,
+      "topLeftY": 268,
+      "bottomRightX": 486,
+      "bottomRightY": 298,
+      "content": "कलात्मकं शङ्खसंस्थं द्वार्यं कुक्षे विनिश्चितम् । ७८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7845058902945397,
+        "minimumContentConfidenceScore": 0.40890699868582053,
+        "blockTypeConfidenceScore": 0.9999464778947144
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 313,
+      "bottomRightX": 549,
+      "bottomRightY": 339,
+      "content": "अत्राट्टविंशकलाः तत एकपञ्चाशकलाः पश्चात् पञ्च गुप्तकलाश्च शङ्खजले",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8080146429430389,
+        "minimumContentConfidenceScore": 0.5019779472661928,
+        "blockTypeConfidenceScore": 0.9988436971276415
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 341,
+      "bottomRightX": 547,
+      "bottomRightY": 368,
+      "content": "पूजनीयाः । तादृश इच्छाच्चानाक्रियाचिदात्मानन्दाभिकाः । एवञ्चाट्टविंशकलाः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8217780479934298,
+        "minimumContentConfidenceScore": 0.5138896814800955,
+        "blockTypeConfidenceScore": 0.9999806884689187
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 370,
+      "bottomRightX": 547,
+      "bottomRightY": 396,
+      "content": "पञ्चाशकलाः एकाधिकाः पञ्च गुप्तकलाशेति चतुर्नवतिदेवतामकलम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9211208620424137,
+        "minimumContentConfidenceScore": 0.7514670228384333,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 398,
+      "bottomRightX": 156,
+      "bottomRightY": 422,
+      "content": "यदाहुराचाय्याः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6093986889521295,
+        "minimumContentConfidenceScore": 0.6093986889521295,
+        "blockTypeConfidenceScore": 0.9960109023016586
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 425,
+      "bottomRightX": 368,
+      "bottomRightY": 451,
+      "content": "प्रथमं प्रकृतेष्टसः प्रतिद्विष्णुरनन्तरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8497879232324561,
+        "minimumContentConfidenceScore": 0.6051612284001544,
+        "blockTypeConfidenceScore": 0.9239179816114772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 453,
+      "bottomRightX": 409,
+      "bottomRightY": 481,
+      "content": "त्रियम्बकस्तृतीयः स्याचतुर्थस्तत्पदादिकः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8828413781700993,
+        "minimumContentConfidenceScore": 0.8193525147552622,
+        "blockTypeConfidenceScore": 0.9999922514562126
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 483,
+      "bottomRightX": 431,
+      "bottomRightY": 508,
+      "content": "विष्णुर्योनिमितीत्यादि पञ्चमः कल्प्यतां मनुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8231174944970021,
+        "minimumContentConfidenceScore": 0.6532281890726203,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 509,
+      "bottomRightX": 427,
+      "bottomRightY": 536,
+      "content": "चतुर्नवतिमन्त्राकदेवमातावाच्च पूज्यताम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8839431711912974,
+        "minimumContentConfidenceScore": 0.6725404076421853,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 539,
+      "bottomRightX": 422,
+      "bottomRightY": 563,
+      "content": "अत्र याः पञ्च संप्रोक्ता ऋचस्तारस्य पञ्चभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9392589695047161,
+        "minimumContentConfidenceScore": 0.7657045499889232,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 565,
+      "bottomRightX": 493,
+      "bottomRightY": 594,
+      "content": "कलाप्रभेद्य मिथो युज्यन्ते ताः पृथक् पृथक् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8571980286136552,
+        "minimumContentConfidenceScore": 0.24775619610998176,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 595,
+      "bottomRightX": 484,
+      "bottomRightY": 621,
+      "content": "अन्धवापि—चतुर्नवति संख्याच्च समावाच्च कलाः क्रमात् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.917838864538072,
+        "minimumContentConfidenceScore": 0.7174132780871435,
+        "blockTypeConfidenceScore": 0.9997792731339699
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 623,
+      "bottomRightX": 547,
+      "bottomRightY": 677,
+      "content": "समाहितेनेति । मन्त्रस्य देवतां समाहितेन मनसा ध्यायन् प्रतिलोमेन मूलमन्त्रं\nजपित्वा तामेवावाच्च पूज्येदिति सम्बन्धः । इदं चकारान्नन्त्रवित्पदाच्च लभ्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.948748595111417,
+        "minimumContentConfidenceScore": 0.6880464687512102,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 77,
+      "topLeftY": 680,
+      "bottomRightX": 409,
+      "bottomRightY": 707,
+      "content": "यदाहुः—मूलमन्त्रं समुच्चार्य्य देवमावाच्च मन्त्रवित् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9620443094582729,
+        "minimumContentConfidenceScore": 0.8494053746860296,
+        "blockTypeConfidenceScore": 0.9999804500586101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 709,
+      "bottomRightX": 474,
+      "bottomRightY": 734,
+      "content": "अन्धर्च शङ्खसलिलं दिव्यकुक्षे विनिश्चितम् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8817263676674919,
+        "minimumContentConfidenceScore": 0.4897185076335364,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 38,
+      "topLeftY": 736,
+      "bottomRightX": 515,
+      "bottomRightY": 762,
+      "content": "समाहितेन मनसेति प्रसङ्गसङ्गत्याऽत्रोक्तं परं सन्नेव ध्याने इदं विशेषणं श्रेयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8502177417675079,
+        "minimumContentConfidenceScore": 0.30626213891112125,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 40,
+      "topLeftY": 765,
+      "bottomRightX": 363,
+      "bottomRightY": 792,
+      "content": "अन्धया ध्यानस्यैव कर्तुमशक्यलात् ॥७५॥७६॥७७॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7618857947852951,
+        "minimumContentConfidenceScore": 0.5485200554141677,
+        "blockTypeConfidenceScore": 0.9998906970290482
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 67,
+      "topLeftY": 794,
+      "bottomRightX": 433,
+      "bottomRightY": 821,
+      "content": "प्राप्येति । प्रतिष्ठाशब्दव्युत्पत्तिरुक्ता महाकपिलपञ्चरात्रे—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8587932144001565,
+        "minimumContentConfidenceScore": 0.7014612255151048,
+        "blockTypeConfidenceScore": 0.9982750419650059
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 823,
+      "bottomRightX": 402,
+      "bottomRightY": 849,
+      "content": "प्रतिष्ठाशब्दसंसिद्धिः प्रतिपूर्व्येत्तु तिष्ठतेः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9264350429415943,
+        "minimumContentConfidenceScore": 0.8298435235176714,
+        "blockTypeConfidenceScore": 0.9998976097084851
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 851,
+      "bottomRightX": 429,
+      "bottomRightY": 875,
+      "content": "वद्ध्यत्वाच्चिपातानां संस्कारादौ प्रतेः स्थितिः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8796017247405707,
+        "minimumContentConfidenceScore": 0.6255832279904834,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 878,
+      "bottomRightX": 388,
+      "bottomRightY": 904,
+      "content": "अर्थस्तदयमेतस्य गौयते शाब्दिकैर्जनैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8226097685750894,
+        "minimumContentConfidenceScore": 0.6364835051125773,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 906,
+      "bottomRightX": 409,
+      "bottomRightY": 933,
+      "content": "विशेषसन्निधिर्या तु क्रियते व्यापकस्य हि ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9475866086961829,
+        "minimumContentConfidenceScore": 0.7142764079891115,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 140,
+      "topLeftY": 935,
+      "bottomRightX": 476,
+      "bottomRightY": 965,
+      "content": "सम्भूत्तौ भावना मन्तैः प्रतिष्ठा साऽभिधीयते । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8027495099999733,
+        "minimumContentConfidenceScore": 0.2391847445548,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    }
+  ]
+}

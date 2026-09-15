@@ -1,0 +1,184 @@
+{
+  "index": 3,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 688
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9480453825577615,
+    "minimumPageConfidenceScore": 0.184348724177111
+  },
+  "blocks": [
+    {
+      "topLeftX": 364,
+      "topLeftY": 155,
+      "bottomRightX": 455,
+      "bottomRightY": 193,
+      "content": "69487",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9169672866758181,
+        "minimumContentConfidenceScore": 0.9169672866758181,
+        "blockTypeConfidenceScore": 0.9734772216240499
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 266,
+      "topLeftY": 178,
+      "bottomRightX": 593,
+      "bottomRightY": 279,
+      "content": "प्रवर्तित संख्या ... दिनांक 16/11/82\nनिर्वेश संख्या ... SALT/SAS/AVA\nनई दिल्ली",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7519987276761088,
+        "minimumContentConfidenceScore": 0.20855269543361907,
+        "blockTypeConfidenceScore": 0.9947969060230031
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 317,
+      "topLeftY": 283,
+      "bottomRightX": 499,
+      "bottomRightY": 309,
+      "content": "केन्द्रीय पुरातत्व पुस्तकालय",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8728747853453721,
+        "minimumContentConfidenceScore": 0.7291852631038632,
+        "blockTypeConfidenceScore": 0.8914456672669107
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 534,
+      "bottomRightX": 443,
+      "bottomRightY": 561,
+      "content": "© MOTILAL BANARSIDASS",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744766742658446,
+        "minimumContentConfidenceScore": 0.9385178824553906,
+        "blockTypeConfidenceScore": 0.7543999372680084
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 553,
+      "bottomRightX": 494,
+      "bottomRightY": 616,
+      "content": "Indological Publishers & Booksellers\nHead Office : 41-U.A. Bungalow Road, Delhi-110 007\nBranches : 1. Chowk, Varanasi-1 (U.P.)\n2. Ashok Rajpath, Patna-4 (BIHAR)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994260834605946,
+        "minimumContentConfidenceScore": 0.9896446835573097,
+        "blockTypeConfidenceScore": 0.8649836647589968
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 631,
+      "bottomRightX": 301,
+      "bottomRightY": 651,
+      "content": "ISBN: 0-89581-962-7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999586112863718,
+        "minimumContentConfidenceScore": 0.9999319190620023,
+        "blockTypeConfidenceScore": 0.9323461166557071
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 660,
+      "bottomRightX": 532,
+      "bottomRightY": 690,
+      "content": "By arrangement with M/s. Ganesh & Co. (Madras) Pvt. Ltd.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998931326470644,
+        "minimumContentConfidenceScore": 0.9994028719536328,
+        "blockTypeConfidenceScore": 0.8797572897182125
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 695,
+      "bottomRightX": 593,
+      "bottomRightY": 732,
+      "content": "First Edition : Calcutta, 1933 (TANTRIK TEXT SERIES. VOL. XVII)\nMLBD Reprint : Delhi, 1982",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9986967874039764,
+        "minimumContentConfidenceScore": 0.9857908178505806,
+        "blockTypeConfidenceScore": 0.7005636607838955
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 171,
+      "topLeftY": 748,
+      "bottomRightX": 554,
+      "bottomRightY": 802,
+      "content": "This book has been published on the paper supplied\nthrough the Govt. of India at concessional rate.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.990821791010048,
+        "minimumContentConfidenceScore": 0.8350205411548364,
+        "blockTypeConfidenceScore": 0.8141783338783699
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 807,
+      "bottomRightX": 271,
+      "bottomRightY": 827,
+      "content": "Printed in India",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999911617057217,
+        "minimumContentConfidenceScore": 0.9999764653443942,
+        "blockTypeConfidenceScore": 0.7239814607606412
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 821,
+      "bottomRightX": 421,
+      "bottomRightY": 849,
+      "content": "By Shantilal Jain, at Shri Jainendra press,",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998558175297118,
+        "minimumContentConfidenceScore": 0.9903845362563347,
+        "blockTypeConfidenceScore": 0.9225839091077391
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 834,
+      "bottomRightX": 525,
+      "bottomRightY": 866,
+      "content": "A-45, Phase I, Industrial Area, Naraina, New Delhi-110 028",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983772647416175,
+        "minimumContentConfidenceScore": 0.9896663265145568,
+        "blockTypeConfidenceScore": 0.9913562791210304
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 173,
+      "topLeftY": 847,
+      "bottomRightX": 536,
+      "bottomRightY": 891,
+      "content": "Published by Narendra Prakash Jain, for Motilal Banarsidass,\nBungalow Road, Jawahar Nagar, Delhi-110 007.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994568203756493,
+        "minimumContentConfidenceScore": 0.9957641545071138,
+        "blockTypeConfidenceScore": 0.9937284029216079
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "index": 42,
+  "dimensions": {
+    "dpi": 117,
+    "height": 1022,
+    "width": 693
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9766916295689959,
+    "minimumPageConfidenceScore": 0.19955112712006293,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 93,
+      "topLeftY": 57,
+      "bottomRightX": 330,
+      "bottomRightY": 83,
+      "content": "Śāradātilakam—IIIrd Paṭala",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8090172659692464,
+        "minimumContentConfidenceScore": 0.7395112721221289,
+        "blockTypeConfidenceScore": 0.999506364433498
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 609,
+      "topLeftY": 61,
+      "bottomRightX": 634,
+      "bottomRightY": 82,
+      "content": "27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997534168000581,
+        "minimumContentConfidenceScore": 0.9997534168000581,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 103,
+      "bottomRightX": 641,
+      "bottomRightY": 876,
+      "content": "5. Basing the A B C D points the E F G H points shall be found. Joining all together results in a perfect square.\n6. Found square shall be divided into sixty four squares.\n7. Yajamīna being attentive take two Karṇasutra (lines) from Ishānya (North-East) i.e. F to G and E to H.\n8. Brahman shall be worshipped in the middle 4 squares. i.e. 1, 2, 3&4. Ārya etc. Devatās shall be worshiped in 5, 6 etc.-squares, Vivaswan in 7, 8, Mitra in 9-10, and\n9. Mahidhara in 11-12 squares. Then, from South-East onwards in twins of half squares.\n10. Sāvitra, Savitar, Śakra, Indrajaya, Rudra, Rudrajaya, Āpa and Āpavatsaka in 13, 14, 15, 16, 17, 18, 19 and 20. in twins of triangles—respectively.\n11 12 Sharva, Guha, Aryaman, Jṛmbhaka, & Pilapichehaka, Charakī, Vidarī, and Pūtana, shall be worshiped in the place of lines-endings-21, 22, 23, 24, 25,26. 27, & 28.\n13. Eight Devatas in each direction shall be worshiped—Those are—29—Iśāna, 30—Parjanya 31—Jayanta 32—Śakra, 33—Bhāskara,\n14-17. 34—Satya, 35—Vṛṣa, 36—Antarikṣa (East direction) 37—Agni, 38—Pūṣān, 39—Vitatha, 40—Yama, 41—Gṛharakṣaka, 42—Gandharva, 43—Bhṛngarāja, 44—Mṛga, (South-direction) 45—Nirṛti, 46—Daurwārika, & 47—Sugrīva, 48—Varuṇa 48—Puṣpadanta, 50—Asura. 51—Śoṣa, 52—Roṣa—(West-direction). 53—Vāya, 54—Nāga, 55—Mukhya, 56—Soma, 57—Bhallāta, 58—Argala, 59—Diti, 60—Aditi, (North Direction).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9913460051243357,
+        "minimumContentConfidenceScore": 0.690576863014579,
+        "blockTypeConfidenceScore": 0.9839836254940388
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 134,
+      "topLeftY": 890,
+      "bottomRightX": 643,
+      "bottomRightY": 992,
+      "content": "These squares shall be coloured properly according to the colour of Devatās and Bali shall be given by Pāyasānna. (Made by boiled milk, rice, and Ghee etc.) to (colours for Devatās will be explained in Sarva to Bhadra Mandala).",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9964552418850207,
+        "minimumContentConfidenceScore": 0.9170942599581808,
+        "blockTypeConfidenceScore": 0.9922912552284393
+      },
+      "type": "text"
+    }
+  ]
+}

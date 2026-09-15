@@ -1,0 +1,340 @@
+{
+  "index": 32,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1022,
+    "width": 701
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9199352840167336,
+    "minimumPageConfidenceScore": 0.16733216272900162
+  },
+  "blocks": [
+    {
+      "topLeftX": 272,
+      "topLeftY": 76,
+      "bottomRightX": 372,
+      "bottomRightY": 102,
+      "content": "चतुर्थः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9635323747281168,
+        "minimumContentConfidenceScore": 0.9306022696874929,
+        "blockTypeConfidenceScore": 0.9455432988349648
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 533,
+      "topLeftY": 82,
+      "bottomRightX": 568,
+      "bottomRightY": 102,
+      "content": "२८५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9138649881831719,
+        "minimumContentConfidenceScore": 0.9138649881831719,
+        "blockTypeConfidenceScore": 0.9999915821019969
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 112,
+      "bottomRightX": 459,
+      "bottomRightY": 147,
+      "content": "मूलमन्त्रं समुच्चार्य्य सुषुमृणावर्त्मना सुधीः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8556032871645938,
+        "minimumContentConfidenceScore": 0.7277086907223148,
+        "blockTypeConfidenceScore": 0.9618180852974402
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 149,
+      "bottomRightX": 507,
+      "bottomRightY": 185,
+      "content": "आनीय तेजः स्वस्थानाद्वासिकारन्धुनिर्गतम् ॥ ८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8417221420606807,
+        "minimumContentConfidenceScore": 0.6649210775501898,
+        "blockTypeConfidenceScore": 0.9993744235857092
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 185,
+      "bottomRightX": 422,
+      "bottomRightY": 218,
+      "content": "करस्थमाल्काभोजे चैतन्यं पुष्पसञ्चये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8827012992714873,
+        "minimumContentConfidenceScore": 0.7171122076917402,
+        "blockTypeConfidenceScore": 0.9999138191081796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 119,
+      "topLeftY": 222,
+      "bottomRightX": 501,
+      "bottomRightY": 257,
+      "content": "संयोज्य ब्रह्मरन्ध्रेण मूर्त्यामावाहयेत् सुधीः ॥ ८९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9323524804979392,
+        "minimumContentConfidenceScore": 0.6362466636201062,
+        "blockTypeConfidenceScore": 0.9996289200283156
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 260,
+      "bottomRightX": 193,
+      "bottomRightY": 283,
+      "content": "अन्यत्र तु विशेषः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8370705364697542,
+        "minimumContentConfidenceScore": 0.7084552143139277,
+        "blockTypeConfidenceScore": 0.991236206497422
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 285,
+      "bottomRightX": 399,
+      "bottomRightY": 312,
+      "content": "षड् लिङ्गहयं नाच्यं गणेशहयमेव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7562881464093668,
+        "minimumContentConfidenceScore": 0.2891524230481233,
+        "blockTypeConfidenceScore": 0.9454330382421398
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 316,
+      "bottomRightX": 433,
+      "bottomRightY": 342,
+      "content": "शक्तिवयं तथा शङ्खं मत्स्यादिदगकाङ्क्षितम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8264167873836261,
+        "minimumContentConfidenceScore": 0.5128618865271483,
+        "blockTypeConfidenceScore": 0.9999911785905904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 343,
+      "bottomRightX": 429,
+      "bottomRightY": 369,
+      "content": "हौ शक्तौ नाचयेचैव शालग्रामशिलाहयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7357433012202169,
+        "minimumContentConfidenceScore": 0.5029610585413018,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 371,
+      "bottomRightX": 420,
+      "bottomRightY": 398,
+      "content": "हे चक्रे हारकायालु तथा सूर्यहयं बुधः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9425648801148274,
+        "minimumContentConfidenceScore": 0.7177324258950809,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 400,
+      "bottomRightX": 509,
+      "bottomRightY": 426,
+      "content": "एतेषामर्चनाब्रित्यसुदेगं प्राप्नुयाद् षड् । इति ॥ ८७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8526247186728938,
+        "minimumContentConfidenceScore": 0.5959672981329973,
+        "blockTypeConfidenceScore": 0.9998330156695097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 430,
+      "bottomRightX": 568,
+      "bottomRightY": 483,
+      "content": "आवाह्य पूजयेदित्युक्तम् । तन्नावाहनप्रकारमाह मूलेति । स्वस्थानाद्\nहृदयकमलात् । अन्ये सूर्यमण्डलादित्याहुः । तदुक्तं वैहायसीमन्त्रकोपे—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8989389835682352,
+        "minimumContentConfidenceScore": 0.5646511285083228,
+        "blockTypeConfidenceScore": 0.9994063327695465
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 128,
+      "topLeftY": 485,
+      "bottomRightX": 515,
+      "bottomRightY": 510,
+      "content": "अथार्कतो वा हृदयारविन्दादावाहयेबन्दसुतं सुवेशम् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8960046757672645,
+        "minimumContentConfidenceScore": 0.5790169404554698,
+        "blockTypeConfidenceScore": 0.9999872447683118
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 514,
+      "bottomRightX": 410,
+      "bottomRightY": 539,
+      "content": "अन्यत्रापि—आवाहयेबहादेवीं हृदयाम्बुजगङ्गारात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8673212492226087,
+        "minimumContentConfidenceScore": 0.7881607022426799,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 541,
+      "bottomRightX": 496,
+      "bottomRightY": 567,
+      "content": "सूर्यमण्डलतो वापि स्त्रियाहा हादशान्ततः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9122079770696753,
+        "minimumContentConfidenceScore": 0.5062910458654974,
+        "blockTypeConfidenceScore": 0.9999821189265068
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 570,
+      "bottomRightX": 568,
+      "bottomRightY": 679,
+      "content": "ब्रह्मरन्ध्रेणेति ब्रह्मरन्ध्रद्वारा । करस्थमाल्काभोजे पुष्पसञ्चये इति व्यधिकरण-\nसप्तमौ । सुधीः मूलमन्त्रमुच्चार्य्य स्वस्थानातेजः सुषुमृणावर्त्मना आनीय ब्रह्मरन्ध्र-\nद्वारा नासिकारन्धुनिर्गतं तन्नैतन्यं करस्थमाल्काभोजे पुष्पसञ्चये संयोज्य मूर्तां-\nवावाहयेदिति सम्बन्धः । तदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9208299104425703,
+        "minimumContentConfidenceScore": 0.5826203336852098,
+        "blockTypeConfidenceScore": 0.9999824765407688
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 681,
+      "bottomRightX": 427,
+      "bottomRightY": 707,
+      "content": "देवं सुषुमृणामार्गेण आनीय ब्रह्मरन्ध्रकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9903208575287048,
+        "minimumContentConfidenceScore": 0.9639412373926457,
+        "blockTypeConfidenceScore": 0.9993943070649548
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 709,
+      "bottomRightX": 465,
+      "bottomRightY": 736,
+      "content": "वामनासापुटे ध्यात्वा निर्यान्तं खाञ्चलिखितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8731386381516362,
+        "minimumContentConfidenceScore": 0.7014027864443354,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 738,
+      "bottomRightX": 497,
+      "bottomRightY": 763,
+      "content": "पुष्पमारोप्य तत् पुष्पं प्रतिमादौ निधापयेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9683738877138429,
+        "minimumContentConfidenceScore": 0.9052999843548958,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 63,
+      "topLeftY": 766,
+      "bottomRightX": 566,
+      "bottomRightY": 848,
+      "content": "अन्नावाहनमाहानम् । तदावाहिन्या । तच्च मूलमन्त्रान्ते आवाहिती भव नमः\nइति प्रकारेण आगमोक्तश्लोकान्ते वा । यदा मूलमन्त्रान्ते आगमश्लोकमुच्चार्य्येति\nसुधीरित्यनेनोक्तम् । अयमेव मुख्यः प्रकारः । संहितायामपि धूपमन्त्रमुच्चा—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9237374689011643,
+        "minimumContentConfidenceScore": 0.6711862868726685,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 850,
+      "bottomRightX": 527,
+      "bottomRightY": 876,
+      "content": "एवमित्यन्तु बीजान्ते धूपमन्त्र उदाहृतः । इत्यादिनोक्तम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.893875731468855,
+        "minimumContentConfidenceScore": 0.5539696803567734,
+        "blockTypeConfidenceScore": 0.9999558945068824
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 879,
+      "bottomRightX": 353,
+      "bottomRightY": 904,
+      "content": "एवमथेऽपि स्थापनादिषुध्यम् । श्लोकसु—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8384635185860299,
+        "minimumContentConfidenceScore": 0.751107943300295,
+        "blockTypeConfidenceScore": 0.9994020463516748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 907,
+      "bottomRightX": 396,
+      "bottomRightY": 932,
+      "content": "आत्मसंख्यमजं शृङ्खं त्वामहं परमेश्वर ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8634048109641895,
+        "minimumContentConfidenceScore": 0.716510370830588,
+        "blockTypeConfidenceScore": 0.999756395574443
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 934,
+      "bottomRightX": 436,
+      "bottomRightY": 960,
+      "content": "अरख्यामिव हव्यागं मूर्तावावाहयाम्यहम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8191219459062373,
+        "minimumContentConfidenceScore": 0.7145433676117895,
+        "blockTypeConfidenceScore": 0.9999876023871354
+      },
+      "type": "text"
+    }
+  ]
+}

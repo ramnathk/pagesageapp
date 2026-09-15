@@ -1,0 +1,67 @@
+{
+  "index": 71,
+  "dimensions": {
+    "dpi": 116,
+    "height": 1016,
+    "width": 675
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9575191373917397,
+    "minimumPageConfidenceScore": 0.2626297519374272,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 57,
+      "topLeftY": 33,
+      "bottomRightX": 82,
+      "bottomRightY": 52,
+      "content": "56",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998566117939461,
+        "minimumContentConfidenceScore": 0.9998566117939461,
+        "blockTypeConfidenceScore": 0.9999984044335105
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 496,
+      "topLeftY": 26,
+      "bottomRightX": 619,
+      "bottomRightY": 52,
+      "content": "Śāradātilakam",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9528424555439157,
+        "minimumContentConfidenceScore": 0.9528424555439157,
+        "blockTypeConfidenceScore": 0.9997924789772662
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 93,
+      "topLeftY": 72,
+      "bottomRightX": 620,
+      "bottomRightY": 142,
+      "content": "is defined equalent to the measure-from the thumb to the end of middle finger when the hand is spread) with Hṛdaya mantra, made of milky-trees.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9981274664355935,
+        "minimumContentConfidenceScore": 0.9664258199028416,
+        "blockTypeConfidenceScore": 0.9999179907332253
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 47,
+      "topLeftY": 161,
+      "bottomRightX": 616,
+      "bottomRightY": 291,
+      "content": "137. Then the student after brushing the teeth shall wash the stick (tooth-brush) and throw it away.\n138. Adhivāsa is defined as when the teacher sleeps in the night with the student, (who has done Ācamana and Śikhābandha) on the Darbha-mat upon the Vedī.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9780881176338373,
+        "minimumContentConfidenceScore": 0.5133967588756979,
+        "blockTypeConfidenceScore": 0.9988048073360096
+      },
+      "type": "list"
+    }
+  ]
+}

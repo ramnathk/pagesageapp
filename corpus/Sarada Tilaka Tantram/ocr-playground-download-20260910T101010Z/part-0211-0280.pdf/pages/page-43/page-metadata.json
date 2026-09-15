@@ -1,0 +1,340 @@
+{
+  "index": 42,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1024,
+    "width": 707
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9127337867175864,
+    "minimumPageConfidenceScore": 0.14811246971055156
+  },
+  "blocks": [
+    {
+      "topLeftX": 241,
+      "topLeftY": 84,
+      "bottomRightX": 342,
+      "bottomRightY": 107,
+      "content": "लतौयः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6720349623320833,
+        "minimumContentConfidenceScore": 0.33396241679835464,
+        "blockTypeConfidenceScore": 0.9390153614214403
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 518,
+      "topLeftY": 88,
+      "bottomRightX": 551,
+      "bottomRightY": 108,
+      "content": "१५५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9744026800237994,
+        "minimumContentConfidenceScore": 0.9744026800237994,
+        "blockTypeConfidenceScore": 0.9999980743173184
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 122,
+      "bottomRightX": 426,
+      "bottomRightY": 147,
+      "content": "तदन्वारूपान्तानि सृजाणि च विनिच्छिपेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7485117635873126,
+        "minimumContentConfidenceScore": 0.48491366916662054,
+        "blockTypeConfidenceScore": 0.999300611768512
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 142,
+      "topLeftY": 150,
+      "bottomRightX": 481,
+      "bottomRightY": 174,
+      "content": "सृजाणि स्वपतिः प्राञ्चः प्रागुत्तरसृजानि च ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8907385595811664,
+        "minimumContentConfidenceScore": 0.49672781585865566,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 41,
+      "topLeftY": 176,
+      "bottomRightX": 445,
+      "bottomRightY": 204,
+      "content": "हयशीर्षपञ्चरालेऽपि—भूमिं तोयसमां कृत्वा दर्पणोदरसन्निभाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8285321424366027,
+        "minimumContentConfidenceScore": 0.48713631846983185,
+        "blockTypeConfidenceScore": 0.9995998553786518
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 208,
+      "bottomRightX": 439,
+      "bottomRightY": 234,
+      "content": "हादशाङ्कुलमानेन तत्र हृतन्तु भ्रामयेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7377760504292181,
+        "minimumContentConfidenceScore": 0.42821280693401953,
+        "blockTypeConfidenceScore": 0.9974893343724054
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 235,
+      "bottomRightX": 484,
+      "bottomRightY": 262,
+      "content": "मध्ये तु निचलं शङ्खुं खाप्य च्छायां निरीचयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8213225700990646,
+        "minimumContentConfidenceScore": 0.6111184404953713,
+        "blockTypeConfidenceScore": 0.9999679337281997
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 264,
+      "bottomRightX": 461,
+      "bottomRightY": 290,
+      "content": "हत्तरेखा तु या बाह्यशङ्खुच्छाया प्रकलिता ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8374973902452956,
+        "minimumContentConfidenceScore": 0.5100756747187236,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 291,
+      "bottomRightX": 447,
+      "bottomRightY": 318,
+      "content": "प्रवेशनिर्गमे तस्यां शङ्खुच्छायां निरूपयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9797238802566588,
+        "minimumContentConfidenceScore": 0.9439672742988977,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 320,
+      "bottomRightX": 484,
+      "bottomRightY": 346,
+      "content": "शङ्खुच्छायाश्चिच्छाभ्यां प्राक्प्रतीच्योः प्रसाधयेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9006671344694047,
+        "minimumContentConfidenceScore": 0.8483609377389402,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 349,
+      "bottomRightX": 469,
+      "bottomRightY": 374,
+      "content": "प्राक्प्रतीचीगते सूर्यं उदग्याम्ये तु साधयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.890821187810172,
+        "minimumContentConfidenceScore": 0.6450799070568809,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 377,
+      "bottomRightX": 469,
+      "bottomRightY": 403,
+      "content": "विषुवे विमलव्योन्नि शङ्खुना साधयेद् दिशम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9518535047973545,
+        "minimumContentConfidenceScore": 0.8563518933864827,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 406,
+      "bottomRightX": 454,
+      "bottomRightY": 431,
+      "content": "शरहसन्तयोरेवमादित्यात् साधयेद् दिशम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9794685075574951,
+        "minimumContentConfidenceScore": 0.922222313946227,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 180,
+      "topLeftY": 434,
+      "bottomRightX": 507,
+      "bottomRightY": 458,
+      "content": "प्राचीं वा पृथ्व्येवेन चित्ताखाल्यन्तरेण वा ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8971430060655757,
+        "minimumContentConfidenceScore": 0.4924627952529967,
+        "blockTypeConfidenceScore": 0.9999909401759619
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 462,
+      "bottomRightX": 465,
+      "bottomRightY": 488,
+      "content": "अन्यलापि—यथैव पूर्वीपरदिग्विभागविशेषविज्ञान मिहोपदिष्टम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8103614593271213,
+        "minimumContentConfidenceScore": 0.6593333637424572,
+        "blockTypeConfidenceScore": 0.9993275160906003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 123,
+      "topLeftY": 491,
+      "bottomRightX": 555,
+      "bottomRightY": 516,
+      "content": "समासतस्तं विषयं विविच्च कार्याणि कथ्याणि यथोपदिष्टम् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8624637655650618,
+        "minimumContentConfidenceScore": 0.5099768779583125,
+        "blockTypeConfidenceScore": 0.9999847414437658
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 521,
+      "bottomRightX": 226,
+      "bottomRightY": 545,
+      "content": "राली तु प्राचीसाधनं यथा—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7909287601076607,
+        "minimumContentConfidenceScore": 0.5208001032029845,
+        "blockTypeConfidenceScore": 0.9995594774054927
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 547,
+      "bottomRightX": 424,
+      "bottomRightY": 574,
+      "content": "कृत्तिका श्रवणः पृथ्व्यचित्ताखाल्योर्दन्तरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8521433134221954,
+        "minimumContentConfidenceScore": 0.7472998152476241,
+        "blockTypeConfidenceScore": 0.9996028332300226
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 577,
+      "bottomRightX": 478,
+      "bottomRightY": 603,
+      "content": "एतत् प्राच्या दिशो रूपं युगमालोदिते पुरे ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9650352235642958,
+        "minimumContentConfidenceScore": 0.8037266246644873,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 605,
+      "bottomRightX": 441,
+      "bottomRightY": 629,
+      "content": "लिकाखमण्डनेऽपि—श्रवणस्योदये प्राची कृत्तिकायास्तथोदये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9012101496473883,
+        "minimumContentConfidenceScore": 0.703378830106484,
+        "blockTypeConfidenceScore": 0.9999793772183819
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 631,
+      "bottomRightX": 527,
+      "bottomRightY": 657,
+      "content": "चित्ताखाल्यन्तरे प्राची न प्राची चन्द्रसूर्ययोः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9686053511702787,
+        "minimumContentConfidenceScore": 0.8482027152155606,
+        "blockTypeConfidenceScore": 0.9999508881865387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 42,
+      "topLeftY": 660,
+      "bottomRightX": 556,
+      "bottomRightY": 800,
+      "content": "सृजपूर्व्येदिगानयनं लैराशिकेन कर्तव्यम् । तद्वयथा । हितीयदिवसेऽपि\nतथैव शङ्खुं संख्याप्य पूर्वीपराक्तयो चिच्छे कुर्यात् । तत्र पूर्वीपरदिवसहयचिच्छ-\nमध्यभुवं तिलादिना विभजेत् । ततखैराशिककल्पना षष्टिघटिकाभिरेतदन्तरश्च\nकल्पते पूर्व्येदिनपूर्वीपरचिच्छयोरन्तरालघटिकाभिस्तदा कियदिति लैराशिकम् ।\nतत्र लैराशिकसृतं यथा—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8713797544162675,
+        "minimumContentConfidenceScore": 0.3438962598042299,
+        "blockTypeConfidenceScore": 0.9996045008585939
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 803,
+      "bottomRightX": 468,
+      "bottomRightY": 827,
+      "content": "ब्रह्मन्तयोस्तिराशावभिज्ञातौ प्रमाण मिच्छा च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8324047985314402,
+        "minimumContentConfidenceScore": 0.5598479683183415,
+        "blockTypeConfidenceScore": 0.9998538707700327
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 830,
+      "bottomRightX": 515,
+      "bottomRightY": 856,
+      "content": "फलमन्त्रजाति मध्ये तदन्त्यगुणमादिना विभजेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.945839491230425,
+        "minimumContentConfidenceScore": 0.8108695751221128,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 858,
+      "bottomRightX": 556,
+      "bottomRightY": 971,
+      "content": "अनेन प्रकारेण या आगता तिलादिप्रमाणिका अन्तरभूस्ताम् उदगयने उत्तरतो\nदक्षिणायने दक्षिणतः प्रागह्य एवं वर्धयेत् । तत्र रेखां कुर्यात् । एषा\nसृज्या प्राचीति । मण्डपं रचयेदित्यनेनोत्तममध्यमकनौयोमेदेन चिचिचोऽपि मण्डप\nउद्दिष्टो भवति । तत्र मण्डपलैविध्य' मन्त्रसृजावल्यासृजम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9185901838647064,
+        "minimumContentConfidenceScore": 0.561028724063329,
+        "blockTypeConfidenceScore": 0.9999547025218425
+      },
+      "type": "text"
+    }
+  ]
+}

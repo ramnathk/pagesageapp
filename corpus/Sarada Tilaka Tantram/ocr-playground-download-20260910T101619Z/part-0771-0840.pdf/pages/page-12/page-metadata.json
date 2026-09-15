@@ -1,0 +1,340 @@
+{
+  "index": 11,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 725
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.8975510766271141,
+    "minimumPageConfidenceScore": 0.10440276982146779
+  },
+  "blocks": [
+    {
+      "topLeftX": 170,
+      "topLeftY": 99,
+      "bottomRightX": 203,
+      "bottomRightY": 121,
+      "content": "६८०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6946477417462631,
+        "minimumContentConfidenceScore": 0.6946477417462631,
+        "blockTypeConfidenceScore": 0.9844849260908477
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 365,
+      "topLeftY": 87,
+      "bottomRightX": 471,
+      "bottomRightY": 112,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8092094129846976,
+        "minimumContentConfidenceScore": 0.796374386636514,
+        "blockTypeConfidenceScore": 0.7851639871442154
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 227,
+      "topLeftY": 124,
+      "bottomRightX": 569,
+      "bottomRightY": 158,
+      "content": "धारितं सप्तकोष्ठं तत् वायते महतो भयात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8499950107077898,
+        "minimumContentConfidenceScore": 0.4267084021656754,
+        "blockTypeConfidenceScore": 0.9632020986070285
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 158,
+      "bottomRightX": 586,
+      "bottomRightY": 200,
+      "content": "दुःखप्रदुर्निमित्तादिशमनं कौर्त्तितं बुधैः ॥ १४२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8926333099430795,
+        "minimumContentConfidenceScore": 0.6539368623571462,
+        "blockTypeConfidenceScore": 0.9998707938307625
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 289,
+      "topLeftY": 200,
+      "bottomRightX": 569,
+      "bottomRightY": 227,
+      "content": "इति श्रीभारदातिकी षोडशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9502768777398256,
+        "minimumContentConfidenceScore": 0.8758775141461531,
+        "blockTypeConfidenceScore": 0.9991345749141544
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 229,
+      "bottomRightX": 611,
+      "bottomRightY": 266,
+      "content": "सप्ताभ्यम् । मध्यस्वकोष्ठे चतुर्थकोष्ठे । सप्ताभ्यं चक्रमनुमित्यतुषज्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8276232261690849,
+        "minimumContentConfidenceScore": 0.30113374563454964,
+        "blockTypeConfidenceScore": 0.9991025641443507
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 178,
+      "topLeftY": 260,
+      "bottomRightX": 658,
+      "bottomRightY": 296,
+      "content": "तदुक्तमाचार्यैः—कोष्ठवयलिखितसाध्य सुदर्शनं च । इति ॥ १२८॥१४०॥१४१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8982098091101456,
+        "minimumContentConfidenceScore": 0.6478880708194008,
+        "blockTypeConfidenceScore": 0.9998359949138526
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 206,
+      "topLeftY": 289,
+      "bottomRightX": 480,
+      "bottomRightY": 321,
+      "content": "धारितमिति । धारणप्रकार उक्त आचार्यैः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8901825724029095,
+        "minimumContentConfidenceScore": 0.5835147142130863,
+        "blockTypeConfidenceScore": 0.9994731342476156
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 242,
+      "topLeftY": 317,
+      "bottomRightX": 546,
+      "bottomRightY": 349,
+      "content": "भूर्जे वा चौमपट्टे तनुमख्यतरे कर्पटे वाऽस्व यन्त्रं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8192582427640039,
+        "minimumContentConfidenceScore": 0.5882104960490008,
+        "blockTypeConfidenceScore": 0.9874353600808642
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 243,
+      "topLeftY": 342,
+      "bottomRightX": 619,
+      "bottomRightY": 377,
+      "content": "मन्त्रो सम्यग् लिखिला पुनरपि गुलिकीक्षत्य लाचाभिवीतम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8153118461664132,
+        "minimumContentConfidenceScore": 0.5080430405923823,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 245,
+      "topLeftY": 375,
+      "bottomRightX": 546,
+      "bottomRightY": 403,
+      "content": "क्षत्वा भस्मादिहोमप्रविष्टितहृतसम्पातपातात्तशक्ति",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5444548944875118,
+        "minimumContentConfidenceScore": 0.372917489218504,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 245,
+      "topLeftY": 400,
+      "bottomRightX": 626,
+      "bottomRightY": 433,
+      "content": "जसं सम्यक् प्रबन्धाग्रतिशमनुपयान्त्येव सर्वे विकाराः ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8624671384943104,
+        "minimumContentConfidenceScore": 0.5216185654027603,
+        "blockTypeConfidenceScore": 0.9999942779868433
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 184,
+      "topLeftY": 429,
+      "bottomRightX": 673,
+      "bottomRightY": 462,
+      "content": "तथ्यन्तमित्यर्थः । नपुंसकलिङ्गेऽपि मन्त्रशब्दस्व बहुषु खलेषु प्रयोगात् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8685756860129463,
+        "minimumContentConfidenceScore": 0.6114227121596605,
+        "blockTypeConfidenceScore": 0.9999326512895288
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 185,
+      "topLeftY": 458,
+      "bottomRightX": 673,
+      "bottomRightY": 491,
+      "content": "तेनायमर्थः । गीतामन्त्रविदर्भितः साष्टाचरचक्रमन्त्रोऽपि जप्त एतत्फलद इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8990357390359864,
+        "minimumContentConfidenceScore": 0.5104671179172116,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 493,
+      "bottomRightX": 288,
+      "bottomRightY": 521,
+      "content": "तदुक्तमाचार्यैः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9991966641315196,
+        "minimumContentConfidenceScore": 0.9991966641315196,
+        "blockTypeConfidenceScore": 0.9988073047189923
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 249,
+      "topLeftY": 515,
+      "bottomRightX": 587,
+      "bottomRightY": 544,
+      "content": "खाने ऋषीकेशविदर्भितं च साष्टाचरं चाप्यभिजप्तमेतत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9454889596065454,
+        "minimumContentConfidenceScore": 0.8556186597673325,
+        "blockTypeConfidenceScore": 0.999835041556443
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 249,
+      "topLeftY": 542,
+      "bottomRightX": 629,
+      "bottomRightY": 574,
+      "content": "रथां ग्रहादेः सततं विधत्ते यन्त्रं सुल्लुमं च मनुषयेय ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8793807731405998,
+        "minimumContentConfidenceScore": 0.3996398911839958,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 572,
+      "bottomRightX": 546,
+      "bottomRightY": 603,
+      "content": "खाने ऋषीकेशेति मन्त्रस्व चतुर्भिखरबैः सर्वेष पश्चाङ्गं क्षत्वा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8231288093745739,
+        "minimumContentConfidenceScore": 0.6196439432248801,
+        "blockTypeConfidenceScore": 0.9999860527077029
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 216,
+      "topLeftY": 600,
+      "bottomRightX": 591,
+      "bottomRightY": 633,
+      "content": "भस्मिर्मूर्धा चक्षुषी चन्द्रसूर्यौ दिशः खीते वाग्विहत्तिख वेदाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7718700829025118,
+        "minimumContentConfidenceScore": 0.3774038914587541,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 216,
+      "topLeftY": 627,
+      "bottomRightX": 619,
+      "bottomRightY": 660,
+      "content": "वायुः प्राप्नो हृदयं विश्वमस्व पद्मां पृथिवी श्लेष सर्वभूतान्तरात्मा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8330487166452997,
+        "minimumContentConfidenceScore": 0.632621711586997,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 655,
+      "bottomRightX": 680,
+      "bottomRightY": 688,
+      "content": "इति ध्वाला कश्चिकायां देवं पत्रेष्वङ्गानि तद्विहीर्णकपालानर्चयेत् । दग्धलचजपः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7281942462678097,
+        "minimumContentConfidenceScore": 0.4207063928254392,
+        "blockTypeConfidenceScore": 0.9999873639751784
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 191,
+      "topLeftY": 682,
+      "bottomRightX": 680,
+      "bottomRightY": 719,
+      "content": "पुरस्वरथम् । दशांशं हतेन होमः । सर्वपापचयसर्वशान्तिसर्वग्रहनिवारण-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8185734488981021,
+        "minimumContentConfidenceScore": 0.5537955120030083,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 719,
+      "bottomRightX": 392,
+      "bottomRightY": 743,
+      "content": "सर्वरचोन्नमिति फलम् ॥ १४२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9292632090755365,
+        "minimumContentConfidenceScore": 0.6487175327049018,
+        "blockTypeConfidenceScore": 0.9999774699527387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 266,
+      "topLeftY": 741,
+      "bottomRightX": 599,
+      "bottomRightY": 769,
+      "content": "इति श्रीभारदातिलकटीकायां सप्तभ्यदायकतव्याख्यायां",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8975812076087144,
+        "minimumContentConfidenceScore": 0.6977415042046438,
+        "blockTypeConfidenceScore": 0.999194199019889
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 301,
+      "topLeftY": 771,
+      "bottomRightX": 569,
+      "bottomRightY": 798,
+      "content": "पदार्थादशोभिख्यायां षोडशः पटलः ॥ ॐ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9593955163100037,
+        "minimumContentConfidenceScore": 0.8228743223814128,
+        "blockTypeConfidenceScore": 0.9988288306331643
+      },
+      "type": "text"
+    }
+  ]
+}

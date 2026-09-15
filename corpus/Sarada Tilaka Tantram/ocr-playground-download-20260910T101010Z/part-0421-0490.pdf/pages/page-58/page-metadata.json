@@ -1,0 +1,353 @@
+{
+  "index": 57,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1020,
+    "width": 716
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9286701043462949,
+    "minimumPageConfidenceScore": 0.15965062247629003
+  },
+  "blocks": [
+    {
+      "topLeftX": 130,
+      "topLeftY": 71,
+      "bottomRightX": 161,
+      "bottomRightY": 90,
+      "content": "३८०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6946365284062795,
+        "minimumContentConfidenceScore": 0.6946365284062795,
+        "blockTypeConfidenceScore": 0.9997991870388273
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 328,
+      "topLeftY": 68,
+      "bottomRightX": 436,
+      "bottomRightY": 92,
+      "content": "शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9007216556182267,
+        "minimumContentConfidenceScore": 0.897642718912614,
+        "blockTypeConfidenceScore": 0.9410736083095268
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 106,
+      "bottomRightX": 487,
+      "bottomRightY": 136,
+      "content": "मन्त्राणामयथाहतिप्रतिपत्तिसमुद्भवान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9528360770087765,
+        "minimumContentConfidenceScore": 0.906781237898306,
+        "blockTypeConfidenceScore": 0.9962869976945934
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 137,
+      "bottomRightX": 570,
+      "bottomRightY": 168,
+      "content": "विकारान् नाशयेदाशु होमोऽयं समुदीरितः ॥ ७५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9787816828196672,
+        "minimumContentConfidenceScore": 0.9459173671956491,
+        "blockTypeConfidenceScore": 0.9998948684630514
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 171,
+      "bottomRightX": 465,
+      "bottomRightY": 204,
+      "content": "एभिस्त्रिमधुरोपैतैर्जुहुयाल्लचमानतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8731047299015817,
+        "minimumContentConfidenceScore": 0.747121293907379,
+        "blockTypeConfidenceScore": 0.9999856950894335
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 205,
+      "bottomRightX": 560,
+      "bottomRightY": 237,
+      "content": "अचिरादेव स भवेत् साचाद् भूमिपुरन्दरः ॥ ७६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9627766100271477,
+        "minimumContentConfidenceScore": 0.855034746093734,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 240,
+      "bottomRightX": 551,
+      "bottomRightY": 271,
+      "content": "अमीभिः साधको हुत्वा वश्यादौनपि साधयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9127861365988345,
+        "minimumContentConfidenceScore": 0.6936518887464078,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 272,
+      "bottomRightX": 548,
+      "bottomRightY": 304,
+      "content": "हुत्वा लचं तिलैः शुचैमुच्यते सर्वपातकैः ॥ ७७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8973131459463429,
+        "minimumContentConfidenceScore": 0.6872301880852144,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 306,
+      "bottomRightX": 474,
+      "bottomRightY": 337,
+      "content": "पायसाञ्चेन जुहुयान्मन्त्रौ सर्वसम्प्रदये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8013407938254912,
+        "minimumContentConfidenceScore": 0.6336236839975656,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 339,
+      "bottomRightX": 544,
+      "bottomRightY": 371,
+      "content": "पद्मानां लचहोमेन महतौ श्रियमाप्नुयात् ॥ ७८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9650306341147274,
+        "minimumContentConfidenceScore": 0.8715402807979461,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 374,
+      "bottomRightX": 520,
+      "bottomRightY": 406,
+      "content": "छूतेन जुहुयाल्लचं प्राप्नुयात् कीर्त्तिमुत्तमाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8597623942105195,
+        "minimumContentConfidenceScore": 0.5963062745401072,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 407,
+      "bottomRightX": 522,
+      "bottomRightY": 438,
+      "content": "जातीकुमुमहोमेन सर्वलोकवशं नयेत् ॥ ७९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.980602766828779,
+        "minimumContentConfidenceScore": 0.9547284191074537,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 440,
+      "bottomRightX": 467,
+      "bottomRightY": 471,
+      "content": "संशोधितैस्त्रिमध्वकैर्लवगैर्लचमानतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9004419478273658,
+        "minimumContentConfidenceScore": 0.8009667392449975,
+        "blockTypeConfidenceScore": 0.9999483850412226
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 187,
+      "topLeftY": 474,
+      "bottomRightX": 575,
+      "bottomRightY": 505,
+      "content": "जुहुयाद् गुलिकाः कृत्वा वशयेत् सर्वमञ्जसा ॥ ८०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.927067817905841,
+        "minimumContentConfidenceScore": 0.6714995473140365,
+        "blockTypeConfidenceScore": 0.9994671800827958
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 125,
+      "topLeftY": 506,
+      "bottomRightX": 626,
+      "bottomRightY": 645,
+      "content": "प्रयोगान्तरमाह मन्त्राणामिति । अयथाहतिर्वर्णानामन्यथोच्चारणम् । अप्रति-\nपत्तिः अयं मन्त्रः कलदो नेति ज्ञानम् । तदुद्भवान् विकारान् । तत्र अयथा-\nहतेर्विकारो वातकुछादिः अप्रतिपत्तेर्विकार उन्माद इति नारसिंहं प्रपञ्चितम् ।\nतेन यथाहतिश्च प्रतिपत्तिश्च यथाहतिप्रतिपत्ती पश्चात्त्वा सम्बन्धः । होमः\nसमुदीरित इति सहस्राहत्येति श्रेयम् । “शमयेदचिरात् सहस्रहत्या” इत्युक्तेः ॥७५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9196973461064007,
+        "minimumContentConfidenceScore": 0.49209652968791656,
+        "blockTypeConfidenceScore": 0.9993341828647627
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 153,
+      "topLeftY": 647,
+      "bottomRightX": 608,
+      "bottomRightY": 675,
+      "content": "त्रिमधुरोपैतैरिति । एभिरष्टभिः । पयोमधुष्टतं त्रिमधुरम् । तदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9758495585334465,
+        "minimumContentConfidenceScore": 0.9053499077180921,
+        "blockTypeConfidenceScore": 0.9999461203042396
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 676,
+      "bottomRightX": 511,
+      "bottomRightY": 702,
+      "content": "भाज्यं चौरं मधु तथा मधुरत्रयमुच्यते । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.935421047808376,
+        "minimumContentConfidenceScore": 0.7277600535327069,
+        "blockTypeConfidenceScore": 0.9998073948925236
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 125,
+      "topLeftY": 703,
+      "bottomRightX": 305,
+      "bottomRightY": 729,
+      "content": "पयःश्वाने शर्करा वा ॥ ७६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9230942806740433,
+        "minimumContentConfidenceScore": 0.6001481106478542,
+        "blockTypeConfidenceScore": 0.9987353603118168
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 153,
+      "topLeftY": 732,
+      "bottomRightX": 621,
+      "bottomRightY": 761,
+      "content": "अमीभिरष्टभिः । साधक इत्यनेन लचाहैमब्दत्रयादवर्गिल्युक्तम् । यदाहुः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9262026503603594,
+        "minimumContentConfidenceScore": 0.6070714297685291,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 762,
+      "bottomRightX": 474,
+      "bottomRightY": 789,
+      "content": "लचं तदहैकं वा मधुरत्रयसंयुते हुनेदेतैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8815709031587929,
+        "minimumContentConfidenceScore": 0.487486173151401,
+        "blockTypeConfidenceScore": 0.9999378958168175
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 790,
+      "bottomRightX": 517,
+      "bottomRightY": 817,
+      "content": "अब्दत्रयादथाऽवाक् त्रिभुवनमखिलं वशीकुहते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8301492613409874,
+        "minimumContentConfidenceScore": 0.6042332449769235,
+        "blockTypeConfidenceScore": 0.9999794964234012
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 818,
+      "bottomRightX": 621,
+      "bottomRightY": 845,
+      "content": "शुचैरिति भवकरं दूरीकृत्व प्रचाल्य संशोधितैरित्यर्थः । जुहुयाल्लचमिति सम्बन्धते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8342421958381236,
+        "minimumContentConfidenceScore": 0.5278865783826243,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 846,
+      "bottomRightX": 621,
+      "bottomRightY": 874,
+      "content": "होमेनेति लचमानत इति सम्बन्धते । संशोधितैस्त्वलावकरैः लवगैः गुलिकाः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9036995444945023,
+        "minimumContentConfidenceScore": 0.6789712674164988,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 120,
+      "topLeftY": 875,
+      "bottomRightX": 537,
+      "bottomRightY": 902,
+      "content": "कृत्वा इति सम्बन्धः । हुत्वा लचमित्यादिका संख्या महति कार्ये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.930640402668218,
+        "minimumContentConfidenceScore": 0.6818142552827133,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 221,
+      "topLeftY": 905,
+      "bottomRightX": 568,
+      "bottomRightY": 931,
+      "content": "जुहुयाच कार्यगुरुतालाववममिवीच्च योग्यपरिमाणम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8965859587601406,
+        "minimumContentConfidenceScore": 0.6888539801356844,
+        "blockTypeConfidenceScore": 0.9998785404885726
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 118,
+      "topLeftY": 932,
+      "bottomRightX": 300,
+      "bottomRightY": 958,
+      "content": "इत्युक्तेः ॥ ७७॥७८॥७९॥८० ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9646163695708891,
+        "minimumContentConfidenceScore": 0.9121636419586285,
+        "blockTypeConfidenceScore": 0.9120894514202168
+      },
+      "type": "text"
+    }
+  ]
+}

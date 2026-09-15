@@ -1,0 +1,353 @@
+{
+  "index": 54,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1020,
+    "width": 724
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9233833837871005,
+    "minimumPageConfidenceScore": 0.15110163711572808
+  },
+  "blocks": [
+    {
+      "topLeftX": 294,
+      "topLeftY": 81,
+      "bottomRightX": 379,
+      "bottomRightY": 100,
+      "content": "पष्ठः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8091868233776953,
+        "minimumContentConfidenceScore": 0.6657923561481329,
+        "blockTypeConfidenceScore": 0.9858771388561269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 563,
+      "topLeftY": 82,
+      "bottomRightX": 598,
+      "bottomRightY": 100,
+      "content": "३७७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.905420620637426,
+        "minimumContentConfidenceScore": 0.905420620637426,
+        "blockTypeConfidenceScore": 0.9999946631371102
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 112,
+      "bottomRightX": 457,
+      "bottomRightY": 144,
+      "content": "# पञ्चभूतमया वर्णा वर्गशः प्रागुदीरिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9330323869418929,
+        "minimumContentConfidenceScore": 0.8574511176376217,
+        "blockTypeConfidenceScore": 0.5310995048394246
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 146,
+      "bottomRightX": 540,
+      "bottomRightY": 176,
+      "content": "तस्माज्ज्ञानिन्द्रियात्मानः प्रपञ्चं तन्मयं विदुः ॥ ६८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9320674623254529,
+        "minimumContentConfidenceScore": 0.7860747110781674,
+        "blockTypeConfidenceScore": 0.7288926336419969
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 90,
+      "topLeftY": 176,
+      "bottomRightX": 596,
+      "bottomRightY": 285,
+      "content": "परिचौयमानम् एतेषां जपेन लभ्यमित्यर्थः । तत्र तारस्य पञ्चावयवस्य प्रलीनाशेष-\nविज्ञतिलात् देवीतारावयवानामपि तदवयवैः अभेदानन्दप्रत्ययार्थे पञ्चवसायि-\nलात् । अजपात्ममन्वोरपि जीवपरमात्मतादार्थ्यैलात् पञ्चदितावयवानामपि\nसत्त्वैतानुगतचिदर्थ्यैलात् । संहितायान्तु—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8602862930003612,
+        "minimumContentConfidenceScore": 0.5379624253195714,
+        "blockTypeConfidenceScore": 0.9997691449163855
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 192,
+      "topLeftY": 288,
+      "bottomRightX": 460,
+      "bottomRightY": 312,
+      "content": "प्रणवचिकला ज्ञेया मायाव्याप्तिस्वरूपिणी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.816928666387666,
+        "minimumContentConfidenceScore": 0.6862017887344175,
+        "blockTypeConfidenceScore": 0.6510421124995693
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 315,
+      "bottomRightX": 449,
+      "bottomRightY": 341,
+      "content": "हंसः पदेन देवेशि साचादात्मस्वरूपिणी ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9294456205643211,
+        "minimumContentConfidenceScore": 0.731801868383931,
+        "blockTypeConfidenceScore": 0.9996515534986358
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 345,
+      "bottomRightX": 470,
+      "bottomRightY": 371,
+      "content": "तत्प्रत्यविन्दुचितयात् सृष्टिस्थितिलयात्मिका ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8629737765526077,
+        "minimumContentConfidenceScore": 0.7802142729709043,
+        "blockTypeConfidenceScore": 0.9999856950894335
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 373,
+      "bottomRightX": 446,
+      "bottomRightY": 398,
+      "content": "प्रसूता विन्दुनाद्येन वामैयं ब्रह्मरूपिणी ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8722223393911948,
+        "minimumContentConfidenceScore": 0.739814347412434,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 400,
+      "bottomRightX": 468,
+      "bottomRightY": 427,
+      "content": "विन्दुनाऽथ द्वितीयेन पालयन्ती जगत्त्रयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9270288707605276,
+        "minimumContentConfidenceScore": 0.8061487837801355,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 429,
+      "bottomRightX": 477,
+      "bottomRightY": 454,
+      "content": "ज्येष्ठेयं वैष्णवी माया चाद्या सत्त्वगुणा प्रिये ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.934597651036338,
+        "minimumContentConfidenceScore": 0.8505739030093694,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 457,
+      "bottomRightX": 458,
+      "bottomRightY": 483,
+      "content": "अन्तेन विन्दुना सत्त्वैः रसन्ता तमसाहता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9244212786074865,
+        "minimumContentConfidenceScore": 0.6812930704801798,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 485,
+      "bottomRightX": 467,
+      "bottomRightY": 512,
+      "content": "रीट्ठी विन्दुत्रयं देवि प्रसूते चाम्बिका तदा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8735562460718729,
+        "minimumContentConfidenceScore": 0.5118746838124021,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 513,
+      "bottomRightX": 456,
+      "bottomRightY": 538,
+      "content": "आत्मानं दर्शयत्येषा हंसाख्या संहतियैदा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8690759036560906,
+        "minimumContentConfidenceScore": 0.6935988207540923,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 540,
+      "bottomRightX": 462,
+      "bottomRightY": 568,
+      "content": "तदेयं दर्पणाकारा ततो ज्योतिर्मयी भवेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9587691216462972,
+        "minimumContentConfidenceScore": 0.8482163412752554,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 570,
+      "bottomRightX": 482,
+      "bottomRightY": 594,
+      "content": "वर्णाभ्यां वाङ्मिजायायाः परं ज्योतिरिति प्रिये ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9626638438962343,
+        "minimumContentConfidenceScore": 0.7895030655990369,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 597,
+      "bottomRightX": 540,
+      "bottomRightY": 624,
+      "content": "एवं विचारयन् मन्त्रौ साचाद् ब्रह्म भवेत्तु सः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9467741414442766,
+        "minimumContentConfidenceScore": 0.6093044102470363,
+        "blockTypeConfidenceScore": 0.9999311017761935
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 626,
+      "bottomRightX": 449,
+      "bottomRightY": 651,
+      "content": "अत्र प्रपञ्चयागमूर्तेः पूजा नोक्ता सा तन्मान्तरोक्ता यथा—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8653858552222832,
+        "minimumContentConfidenceScore": 0.7296200840487324,
+        "blockTypeConfidenceScore": 0.9961501136715305
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 653,
+      "bottomRightX": 441,
+      "bottomRightY": 678,
+      "content": "मालकामन्त्रसम्प्रोक्ते पीठे सन्निपिपहृजे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.785617612892814,
+        "minimumContentConfidenceScore": 0.6436217096714244,
+        "blockTypeConfidenceScore": 0.9979814588401444
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 681,
+      "bottomRightX": 442,
+      "bottomRightY": 708,
+      "content": "प्रपञ्चयागमूर्तिन्तु समावाह्य प्रपूजयेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9272849888794014,
+        "minimumContentConfidenceScore": 0.8345278610482334,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 710,
+      "bottomRightX": 484,
+      "bottomRightY": 735,
+      "content": "स्वरैराद्याहतिः प्रोक्ता द्वितीया कादिमूर्तिभिः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9408374703424819,
+        "minimumContentConfidenceScore": 0.803123962744284,
+        "blockTypeConfidenceScore": 0.9999976158197796
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 738,
+      "bottomRightX": 471,
+      "bottomRightY": 764,
+      "content": "हतौया तु समुदिष्टा भारत्या द्रष्ट्यशक्तिभिः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7749284851756789,
+        "minimumContentConfidenceScore": 0.5891597632544995,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 766,
+      "bottomRightX": 452,
+      "bottomRightY": 791,
+      "content": "चतुर्थी मालभिः साहैमसिताङ्गादिमैरवैः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8961953809797116,
+        "minimumContentConfidenceScore": 0.8212945624186434,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 193,
+      "topLeftY": 793,
+      "bottomRightX": 570,
+      "bottomRightY": 820,
+      "content": "वासवादिदिशां नाथैः पञ्चमी लायुधैः परा ॥ इति ॥ ६७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9464955897144147,
+        "minimumContentConfidenceScore": 0.8028194762673667,
+        "blockTypeConfidenceScore": 0.9999649536978265
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 92,
+      "topLeftY": 824,
+      "bottomRightX": 596,
+      "bottomRightY": 955,
+      "content": "प्रपञ्चयागं वच्चामील्युक्तम् । तत्र प्रपञ्च इज्यते ह्ययते यत्रेति प्रपञ्चयागः ।\nतमेव होमप्रकारं वदन् न्यासान्तरमपि सूचयति पञ्चभूतेति । प्रागिति द्वितीये ।\nज्ञानेन्द्रियात्मान इत्युपलक्षणम् । तेनाकाशवर्णाः । ज्ञानकर्षेन्द्रियात्मानः वायुवर्णाः\nतदर्थरूपाः अभिवर्णाः प्राणादिदगवायुरूपा इत्याद्युक्तम् । तन्मयं पञ्चभूतमयम् ।\n॥ ६८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9068174644633615,
+        "minimumContentConfidenceScore": 0.5211241835169481,
+        "blockTypeConfidenceScore": 0.9990030938377003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 123,
+      "topLeftY": 963,
+      "bottomRightX": 149,
+      "bottomRightY": 980,
+      "content": "३८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.43391705992995044,
+        "minimumContentConfidenceScore": 0.43391705992995044,
+        "blockTypeConfidenceScore": 0.9989762601104466
+      },
+      "type": "footer"
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "index": 59,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 710
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9253900749524991,
+    "minimumPageConfidenceScore": 0.0958594487106122
+  },
+  "blocks": [
+    {
+      "topLeftX": 158,
+      "topLeftY": 78,
+      "bottomRightX": 192,
+      "bottomRightY": 102,
+      "content": "५५८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.25528097959183066,
+        "minimumContentConfidenceScore": 0.25528097959183066,
+        "blockTypeConfidenceScore": 0.9980626091685143
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 355,
+      "topLeftY": 74,
+      "bottomRightX": 461,
+      "bottomRightY": 101,
+      "content": "# भारदातिलकम्।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.897052950803048,
+        "minimumContentConfidenceScore": 0.8475095636280842,
+        "blockTypeConfidenceScore": 0.5266417799993942
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 111,
+      "bottomRightX": 480,
+      "bottomRightY": 137,
+      "content": "असद्भाषणमत्वर्थं वर्जयेदन्यपूजनम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6217692767312162,
+        "minimumContentConfidenceScore": 0.4775222155937682,
+        "blockTypeConfidenceScore": 0.9838173301572086
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 139,
+      "bottomRightX": 527,
+      "bottomRightY": 165,
+      "content": "वाङ्मनः कर्मभिर्नित्यं निस्पृच्छ्रे वतितादिषु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6776804284770417,
+        "minimumContentConfidenceScore": 0.3794090601166402,
+        "blockTypeConfidenceScore": 0.9999450475372202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 167,
+      "bottomRightX": 509,
+      "bottomRightY": 194,
+      "content": "वर्जयेद् गीतवाद्यादिश्रवणं नृत्यवर्धनम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8988541296321154,
+        "minimumContentConfidenceScore": 0.7260852820758281,
+        "blockTypeConfidenceScore": 0.9999952316511552
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 197,
+      "bottomRightX": 493,
+      "bottomRightY": 223,
+      "content": "ताम्बूलं गन्धलेपं च पुष्पधारणमेव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9562906719281196,
+        "minimumContentConfidenceScore": 0.8677448324684844,
+        "blockTypeConfidenceScore": 0.9999707945761903
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 225,
+      "bottomRightX": 518,
+      "bottomRightY": 252,
+      "content": "मैथुनं तत्कथालापं तद्गोष्ठीः परिवर्जयेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9233323057275038,
+        "minimumContentConfidenceScore": 0.8444181644162138,
+        "blockTypeConfidenceScore": 0.9999947548186582
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 255,
+      "bottomRightX": 506,
+      "bottomRightY": 279,
+      "content": "कोटिल्यं चौरमभ्यङ्गमनिवेदितभोजनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9652260700281773,
+        "minimumContentConfidenceScore": 0.9465576669826395,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 282,
+      "bottomRightX": 515,
+      "bottomRightY": 308,
+      "content": "असद्भाषितत्वर्थं च वर्जयेन मर्दनादिकम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8240424723673117,
+        "minimumContentConfidenceScore": 0.5424699289844968,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 312,
+      "bottomRightX": 509,
+      "bottomRightY": 337,
+      "content": "त्वजेदुष्पोदकज्ञानं सुगन्धामलकादिकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8829337717807486,
+        "minimumContentConfidenceScore": 0.7266750409375403,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 340,
+      "bottomRightX": 497,
+      "bottomRightY": 365,
+      "content": "शिरोऽङ्गं पञ्चगव्येन पावयेद्दृष्टिरन्तरम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8543196744895567,
+        "minimumContentConfidenceScore": 0.6846515475582259,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 369,
+      "bottomRightX": 494,
+      "bottomRightY": 392,
+      "content": "श्वायाच्च पञ्चगव्येन केवलामलकेन वा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8709194550964068,
+        "minimumContentConfidenceScore": 0.5073507119838518,
+        "blockTypeConfidenceScore": 0.9999905825550351
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 396,
+      "bottomRightX": 563,
+      "bottomRightY": 422,
+      "content": "शक्तौ त्रिषवणज्ञानमन्यथा सक्तदाचरेत् ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8854818118763449,
+        "minimumContentConfidenceScore": 0.6638345833463455,
+        "blockTypeConfidenceScore": 0.9997907122919097
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 216,
+      "topLeftY": 426,
+      "bottomRightX": 522,
+      "bottomRightY": 450,
+      "content": "तथा—अपविचकरो नमः शिरसि प्राहतोऽपि वा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8851231543561798,
+        "minimumContentConfidenceScore": 0.5057007135822278,
+        "blockTypeConfidenceScore": 0.9964062843775209
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 454,
+      "bottomRightX": 518,
+      "bottomRightY": 479,
+      "content": "प्रलपन् वा जपेद्यावत् तावन्निष्फलमुच्यते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9445218906592651,
+        "minimumContentConfidenceScore": 0.8211358643476605,
+        "blockTypeConfidenceScore": 0.9999803308534772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 483,
+      "bottomRightX": 483,
+      "bottomRightY": 508,
+      "content": "सक्तदुचरिते शब्दे प्रणवं समुदीरयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9563859106552315,
+        "minimumContentConfidenceScore": 0.9067745032633021,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 510,
+      "bottomRightX": 513,
+      "bottomRightY": 535,
+      "content": "प्रोक्ते पामरशब्देऽपि प्राणायामं सक्तचरेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9843175893893846,
+        "minimumContentConfidenceScore": 0.9563366294799626,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 539,
+      "bottomRightX": 532,
+      "bottomRightY": 564,
+      "content": "बहुप्रलापे चावस्थं न्यस्याङ्गानि ततो जपेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8868440321195855,
+        "minimumContentConfidenceScore": 0.5669165942685243,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 567,
+      "bottomRightX": 579,
+      "bottomRightY": 592,
+      "content": "च्युतेऽप्येवं तथाऽस्स्वस्थानानां स्वर्थने तथा ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8438320613723104,
+        "minimumContentConfidenceScore": 0.5181007240591121,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 160,
+      "topLeftY": 596,
+      "bottomRightX": 318,
+      "bottomRightY": 620,
+      "content": "वायवीयसंहितायामपि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9655878590450472,
+        "minimumContentConfidenceScore": 0.9655878590450472,
+        "blockTypeConfidenceScore": 0.5914803511231129
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 624,
+      "bottomRightX": 522,
+      "bottomRightY": 652,
+      "content": "उष्णीषौ कच्चुकी नन्दो मुक्तकेशोऽङ्गनाहतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6910377148481276,
+        "minimumContentConfidenceScore": 0.429570897380354,
+        "blockTypeConfidenceScore": 0.9989438494916435
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 655,
+      "bottomRightX": 517,
+      "bottomRightY": 680,
+      "content": "अपविचकरोऽग्नः प्रलपन् जपेत् क्वचित् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.86567079382421,
+        "minimumContentConfidenceScore": 0.7284724370674304,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 683,
+      "bottomRightX": 526,
+      "bottomRightY": 708,
+      "content": "असंहतौ करौ क्त्वा शिरसा प्राहतोऽपि वा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9322995412629427,
+        "minimumContentConfidenceScore": 0.6971385866373182,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 712,
+      "bottomRightX": 565,
+      "bottomRightY": 739,
+      "content": "चिन्ताव्याकुलचित्तो वा कुहौ भान्तः चुघान्वितः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.775729557252015,
+        "minimumContentConfidenceScore": 0.3482992365407192,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 742,
+      "bottomRightX": 520,
+      "bottomRightY": 769,
+      "content": "अनासनः शयानो वा गच्छबुद्धित एव वा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9077672424006352,
+        "minimumContentConfidenceScore": 0.7115192094126127,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 773,
+      "bottomRightX": 509,
+      "bottomRightY": 798,
+      "content": "रथायामशिवखाने न जपेत्तिमिरान्तरे ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9104847687601798,
+        "minimumContentConfidenceScore": 0.7162602654476286,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 803,
+      "bottomRightX": 509,
+      "bottomRightY": 829,
+      "content": "उपानद्गृद्पादो वा यानशयागतस्तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8531725220185021,
+        "minimumContentConfidenceScore": 0.6296273719527461,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 832,
+      "bottomRightX": 509,
+      "bottomRightY": 858,
+      "content": "प्रसार्थं न जपेत् पादावुक्तटासन एव वा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8956868117905159,
+        "minimumContentConfidenceScore": 0.6248091874546051,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 861,
+      "bottomRightX": 509,
+      "bottomRightY": 887,
+      "content": "पतितानामन्यजानां दर्शने भाषिते श्रुते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.87087926513799,
+        "minimumContentConfidenceScore": 0.6265066209174054,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 890,
+      "bottomRightX": 506,
+      "bottomRightY": 916,
+      "content": "च्युतेऽधोवायुगमने जुग्धषे जपमुत्सृजेत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8187604597274581,
+        "minimumContentConfidenceScore": 0.4224321311297999,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 918,
+      "bottomRightX": 517,
+      "bottomRightY": 945,
+      "content": "प्राप्तावाचस्य चैतेषां प्राणायामं षडङ्गकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8970017305954562,
+        "minimumContentConfidenceScore": 0.6944569115055442,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 257,
+      "topLeftY": 947,
+      "bottomRightX": 538,
+      "bottomRightY": 972,
+      "content": "क्त्वा सम्यग् जपेच्छेद्यं यदा स्रथ्यादिदर्शनम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8066416020522816,
+        "minimumContentConfidenceScore": 0.6664835925018135,
+        "blockTypeConfidenceScore": 0.9999895096921129
+      },
+      "type": "text"
+    }
+  ]
+}

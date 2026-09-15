@@ -1,0 +1,68 @@
+{
+  "index": 52,
+  "dimensions": {
+    "dpi": 117,
+    "height": 1019,
+    "width": 696
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9676590465832027,
+    "minimumPageConfidenceScore": 0.2698064985104024,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 72,
+      "topLeftY": 49,
+      "bottomRightX": 305,
+      "bottomRightY": 73,
+      "content": "Šāradātilakam—IIIrd Paṭala",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9546106659652629,
+        "minimumContentConfidenceScore": 0.9543248369161049,
+        "blockTypeConfidenceScore": 0.9998116688097627
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 592,
+      "topLeftY": 58,
+      "bottomRightX": 614,
+      "bottomRightY": 77,
+      "content": "37",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999878408000585,
+        "minimumContentConfidenceScore": 0.9999878408000585,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 89,
+      "topLeftY": 94,
+      "bottomRightX": 596,
+      "bottomRightY": 605,
+      "content": "![img-16.jpeg](img-16.jpeg)",
+      "imageId": "img-16.jpeg",
+      "confidenceScores": {
+        "averageContentConfidenceScore": null,
+        "minimumContentConfidenceScore": null,
+        "blockTypeConfidenceScore": 0.9998793747507427
+      },
+      "type": "image"
+    },
+    {
+      "topLeftX": 70,
+      "topLeftY": 617,
+      "bottomRightX": 618,
+      "bottomRightY": 961,
+      "content": "66. Digging shall be done of all Kuṇḍas according to the measurement of the area of respective Kuṇḍas.\n67. Sketch of the Mekhalas shall be as the respective Kuṇḍas.\n68. The number of Mekhalas shall be three and the width shall be one Muṣṭi (eg. to a Pala). Suppose the Kuṇḍa is of one Hasta three Mekhalas shall be a height measured by 2, 1 and ½ Aṅgulas. (Inner, middle and outer respectively)\n69. Suppose if, it is an Aratni-Kuṇḍa Mekhalas'—width shall be three, two and one Aṅgulas. For one-Hasta-Kuṇḍa four—three—and two Aṅgula Mekhalas shall be done.\n70. The internal circumference of the Mekhalas shall be one Aṅgula, for One-Hasta Kuṇḍa. In the same way it shall be increased by ½ Aṅgula up to ten—Hasta Kuṇḍa—seperately (i.e. 1½ for two Hasta, 2\" for three Hasta etc)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9910601822172889,
+        "minimumContentConfidenceScore": 0.6653835069892956,
+        "blockTypeConfidenceScore": 0.9992863268235795
+      },
+      "type": "list"
+    }
+  ]
+}

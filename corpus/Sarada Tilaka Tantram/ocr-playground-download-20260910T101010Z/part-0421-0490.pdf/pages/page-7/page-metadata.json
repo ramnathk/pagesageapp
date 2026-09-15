@@ -1,0 +1,418 @@
+{
+  "index": 6,
+  "dimensions": {
+    "dpi": 120,
+    "height": 1020,
+    "width": 746
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9316245385999616,
+    "minimumPageConfidenceScore": 0.146258090616496
+  },
+  "blocks": [
+    {
+      "topLeftX": 313,
+      "topLeftY": 69,
+      "bottomRightX": 411,
+      "bottomRightY": 92,
+      "content": "पञ्चमः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9540170614873812,
+        "minimumContentConfidenceScore": 0.9349564842367801,
+        "blockTypeConfidenceScore": 0.9892950167725911
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 570,
+      "topLeftY": 74,
+      "bottomRightX": 605,
+      "bottomRightY": 94,
+      "content": "३२८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7994469537047563,
+        "minimumContentConfidenceScore": 0.7994469537047563,
+        "blockTypeConfidenceScore": 0.9999996148625269
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 98,
+      "bottomRightX": 531,
+      "bottomRightY": 169,
+      "content": "चौलोपनयने भूयो महानामन्यं महाव्रतम् ।\nअथोपनिषदं पश्चाद् गोदानोद्धाहकी स्तुतिः ॥ ६२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8553589146486623,
+        "minimumContentConfidenceScore": 0.5769185542865318,
+        "blockTypeConfidenceScore": 0.992033676342247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 169,
+      "bottomRightX": 499,
+      "bottomRightY": 204,
+      "content": "शुभेषु स्वुविवाहान्ताः क्रियास्ताः क्रूरकश्चैसु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8647095167236412,
+        "minimumContentConfidenceScore": 0.7042591111837938,
+        "blockTypeConfidenceScore": 0.9998715088924898
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 202,
+      "bottomRightX": 504,
+      "bottomRightY": 235,
+      "content": "मरणान्ताः समुहिष्टा वक्त्रैरागमवेदिभिः ॥ ६३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9169494162335914,
+        "minimumContentConfidenceScore": 0.7687268525096791,
+        "blockTypeConfidenceScore": 0.9999593512842658
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 235,
+      "bottomRightX": 499,
+      "bottomRightY": 270,
+      "content": "ततश्च पितरौ तस्य सम्पूज्यात्मनि योजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9336502254941931,
+        "minimumContentConfidenceScore": 0.8880124669953807,
+        "blockTypeConfidenceScore": 0.999957920890168
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 159,
+      "topLeftY": 270,
+      "bottomRightX": 492,
+      "bottomRightY": 302,
+      "content": "समिधः पञ्च जुहुयान्मूलायष्टतसंमुताः ॥ ६४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9336641279656185,
+        "minimumContentConfidenceScore": 0.6976310777688929,
+        "blockTypeConfidenceScore": 0.9989131593600912
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 300,
+      "bottomRightX": 602,
+      "bottomRightY": 329,
+      "content": "तत्तदेवतानाश्वाऽग्नेर्नामकरणं कुर्यात् । यथा क्रयाम्निर्नारायणाम्निर्दुर्गाम्निरिति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8610256847399068,
+        "minimumContentConfidenceScore": 0.5844849444975624,
+        "blockTypeConfidenceScore": 0.9968907060990736
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 327,
+      "bottomRightX": 602,
+      "bottomRightY": 355,
+      "content": "ततोऽग्ने: पितरावाम्नि संयोज्योपनिष्क्रमणादि संस्कारान् कुर्यात् । आदिशब्द-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9210576704852887,
+        "minimumContentConfidenceScore": 0.745161046204607,
+        "blockTypeConfidenceScore": 0.9999152493809891
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 355,
+      "bottomRightX": 461,
+      "bottomRightY": 384,
+      "content": "कथनार्थमेकप्रक्रमेणोतिः । तदुक्तं वायवीयसंहितायाम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9504778839221892,
+        "minimumContentConfidenceScore": 0.8703688401545946,
+        "blockTypeConfidenceScore": 0.9992918026552542
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 384,
+      "bottomRightX": 461,
+      "bottomRightY": 410,
+      "content": "जातं ध्यात्वैवमाकारं जातकश्चै समाचरेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8867638713440575,
+        "minimumContentConfidenceScore": 0.7185117697532306,
+        "blockTypeConfidenceScore": 0.9806665566348948
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 410,
+      "bottomRightX": 461,
+      "bottomRightY": 439,
+      "content": "नालापनयनं कृत्वा ततः संशोध्य सूतकम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8119488874638104,
+        "minimumContentConfidenceScore": 0.3523255130917689,
+        "blockTypeConfidenceScore": 0.9999935627400018
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 439,
+      "bottomRightX": 477,
+      "bottomRightY": 468,
+      "content": "शिवाम्निरिति नामाऽस्य क्तलाहुतिपुरःसरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9274495955409947,
+        "minimumContentConfidenceScore": 0.7985065183583572,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 468,
+      "bottomRightX": 461,
+      "bottomRightY": 494,
+      "content": "पित्रोविसर्जनं कृत्वा चौलोपनयनादिकम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8267200930863646,
+        "minimumContentConfidenceScore": 0.621178348862562,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 494,
+      "bottomRightX": 511,
+      "bottomRightY": 523,
+      "content": "अथोद्धाहावसानश्च क्तला संस्कारमस्य तु । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9507132257402898,
+        "minimumContentConfidenceScore": 0.8186256000134722,
+        "blockTypeConfidenceScore": 0.9999752050825816
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 523,
+      "bottomRightX": 476,
+      "bottomRightY": 551,
+      "content": "सीतामणितन्त्रेऽपि— गर्भाधानादिकाः क्रियाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8784270979871419,
+        "minimumContentConfidenceScore": 0.6992932087675843,
+        "blockTypeConfidenceScore": 0.9979725541220911
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 551,
+      "bottomRightX": 483,
+      "bottomRightY": 580,
+      "content": "जातकश्चैमन्तिका वक्त्रैर्वाम्भवेन पृथक् पृथक् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8919288772316006,
+        "minimumContentConfidenceScore": 0.7019353695009973,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 580,
+      "bottomRightX": 476,
+      "bottomRightY": 606,
+      "content": "भाज्याहुत्यष्टकैः क्तला वाराह्यग्निर्भवेति च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8707089193873572,
+        "minimumContentConfidenceScore": 0.5744113109828362,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 606,
+      "bottomRightX": 450,
+      "bottomRightY": 635,
+      "content": "नाम क्तला ततो वक्त्रैरत्रप्राशनपूर्व्यकम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9367613437701519,
+        "minimumContentConfidenceScore": 0.7036803125970568,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 635,
+      "bottomRightX": 529,
+      "bottomRightY": 664,
+      "content": "विवाहान्तं वाम्भवेन पूर्वीक्षालाहुतिक्रमात् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.944873195345643,
+        "minimumContentConfidenceScore": 0.6878715738680228,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 664,
+      "bottomRightX": 480,
+      "bottomRightY": 692,
+      "content": "अत्र गोदानानन्तरं समावर्तनमनुक्रमपि कर्तव्यमित्याचाथ्याः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8952045383832795,
+        "minimumContentConfidenceScore": 0.756589075843386,
+        "blockTypeConfidenceScore": 0.9998899819317729
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 692,
+      "bottomRightX": 284,
+      "bottomRightY": 721,
+      "content": "तदुक्तं गणेश्वरविमर्शिन्याम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9017573246141761,
+        "minimumContentConfidenceScore": 0.8063285802572566,
+        "blockTypeConfidenceScore": 0.999020226029575
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 721,
+      "bottomRightX": 492,
+      "bottomRightY": 747,
+      "content": "समावर्तनमुदाहसाधानश्च ततः परम् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9637714284171882,
+        "minimumContentConfidenceScore": 0.7844673635859214,
+        "blockTypeConfidenceScore": 0.9999866487378297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 747,
+      "bottomRightX": 516,
+      "bottomRightY": 776,
+      "content": "अन्यत्रापि—तेनैव समावर्तनविवाहयोराहुतीर्जुह्यात् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9488600839198664,
+        "minimumContentConfidenceScore": 0.8590413269544646,
+        "blockTypeConfidenceScore": 0.9999963045256735
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 122,
+      "topLeftY": 776,
+      "bottomRightX": 511,
+      "bottomRightY": 805,
+      "content": "अन्यत्रापि—कुर्व्यैत समावर्तनमुदाहं तेनैव विधिना । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9726056256435326,
+        "minimumContentConfidenceScore": 0.8477947330333834,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 805,
+      "bottomRightX": 599,
+      "bottomRightY": 833,
+      "content": "केचित् तथोपनिषदं ज्ञानम् इति पठित्वा ज्ञानं समावर्तनमिति व्याख्यान्ति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8803944245515034,
+        "minimumContentConfidenceScore": 0.5826673340423035,
+        "blockTypeConfidenceScore": 0.9998691253359875
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 833,
+      "bottomRightX": 602,
+      "bottomRightY": 862,
+      "content": "तथैते समावर्तनानन्तरं गोदानम् । प्रयोगश्च ॐ अस्याम्नेर्गर्भाधानसंस्कारं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8465319498927872,
+        "minimumContentConfidenceScore": 0.463867934177399,
+        "blockTypeConfidenceScore": 0.9999850990607846
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 862,
+      "bottomRightX": 409,
+      "bottomRightY": 890,
+      "content": "करोमि स्वाहा इत्यादि ॥ ६० ॥ ६१ ॥ ६२ ॥ ६३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9864365490062839,
+        "minimumContentConfidenceScore": 0.8704914057705289,
+        "blockTypeConfidenceScore": 0.999957920890168
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 890,
+      "bottomRightX": 599,
+      "bottomRightY": 919,
+      "content": "तत इति । नामकरणानन्तरं तस्य वक्त्रैः पितरौ पूर्वीक्षौ । समिधः पञ्च",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9807047445083085,
+        "minimumContentConfidenceScore": 0.9144427691216248,
+        "blockTypeConfidenceScore": 0.9991312428561352
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 101,
+      "topLeftY": 919,
+      "bottomRightX": 578,
+      "bottomRightY": 948,
+      "content": "जुह्यादिति । नालापनोदाय जातकश्चैमानन्तरमित्यर्थः । तदुक्तं शैवागमे—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9317364872250017,
+        "minimumContentConfidenceScore": 0.7323618954543124,
+        "blockTypeConfidenceScore": 0.9998985631837561
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 131,
+      "topLeftY": 953,
+      "bottomRightX": 156,
+      "bottomRightY": 971,
+      "content": "४२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9287199344756525,
+        "minimumContentConfidenceScore": 0.9287199344756525,
+        "blockTypeConfidenceScore": 0.9999604433340032
+      },
+      "type": "footer"
+    }
+  ]
+}

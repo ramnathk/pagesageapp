@@ -1,0 +1,392 @@
+{
+  "index": 64,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1023,
+    "width": 742
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9370341799817716,
+    "minimumPageConfidenceScore": 0.19875497730456693
+  },
+  "blocks": [
+    {
+      "topLeftX": 268,
+      "topLeftY": 65,
+      "bottomRightX": 365,
+      "bottomRightY": 84,
+      "content": "नवमः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9527578417639934,
+        "minimumContentConfidenceScore": 0.9280014630227005,
+        "blockTypeConfidenceScore": 0.9921450695217197
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 538,
+      "topLeftY": 65,
+      "bottomRightX": 573,
+      "bottomRightY": 83,
+      "content": "४५७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9050377756803879,
+        "minimumContentConfidenceScore": 0.9050377756803879,
+        "blockTypeConfidenceScore": 0.9999998349410235
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 97,
+      "bottomRightX": 448,
+      "bottomRightY": 131,
+      "content": "हृक्षेखाविहिते पौठे पूजयेत् परमेश्वरीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8250911507994549,
+        "minimumContentConfidenceScore": 0.6158865495688873,
+        "blockTypeConfidenceScore": 0.9905511248820731
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 135,
+      "bottomRightX": 530,
+      "bottomRightY": 167,
+      "content": "मध्यादि पूजयेत् मन्त्री हृक्षेखायाः पुरोदिताः ॥ ७१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9354643830064876,
+        "minimumContentConfidenceScore": 0.7731211543716408,
+        "blockTypeConfidenceScore": 0.9999392069583942
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 170,
+      "bottomRightX": 469,
+      "bottomRightY": 206,
+      "content": "मिथुनानि यजन्मन्त्री षट्कोणेषु यथा पुरा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9087183696544029,
+        "minimumContentConfidenceScore": 0.5588878644339813,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 208,
+      "bottomRightX": 475,
+      "bottomRightY": 240,
+      "content": "अङ्गपूजा कैंसरेषु पूज्याः पत्नेषु मातरः ॥ ७२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8787924347930078,
+        "minimumContentConfidenceScore": 0.5841823463699751,
+        "blockTypeConfidenceScore": 0.9999636424897494
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 242,
+      "bottomRightX": 441,
+      "bottomRightY": 274,
+      "content": "भैरवाङ्कसमारूढाः स्मेरवक्ता मदालसाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8442913303176006,
+        "minimumContentConfidenceScore": 0.5741475626075772,
+        "blockTypeConfidenceScore": 0.9999867679437158
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 281,
+      "bottomRightX": 497,
+      "bottomRightY": 309,
+      "content": "असिताङ्गो रुरुखण्डः क्रोध उन्मत्तसंज्ञकः ॥ ७३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8921885717386288,
+        "minimumContentConfidenceScore": 0.5645620366776253,
+        "blockTypeConfidenceScore": 0.999838020821372
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 313,
+      "bottomRightX": 484,
+      "bottomRightY": 346,
+      "content": "कपाली भीषणः पश्चात् संहारी चाऽष्टभैरवाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9636537876725422,
+        "minimumContentConfidenceScore": 0.9089715934889504,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 351,
+      "bottomRightX": 507,
+      "bottomRightY": 384,
+      "content": "शूलं कपालं प्रेतञ्च विभ्राणाः चुद्रदुन्दुभिम् ॥ ७४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8864747292766507,
+        "minimumContentConfidenceScore": 0.688017869781271,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 387,
+      "bottomRightX": 467,
+      "bottomRightY": 418,
+      "content": "गजत्वगम्बरा भीमाः कुटिलालकशोभिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.938608021044838,
+        "minimumContentConfidenceScore": 0.8279906747651078,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 419,
+      "bottomRightX": 548,
+      "bottomRightY": 452,
+      "content": "दीर्घाया मातरः प्रोक्ता ऋखाया भैरवाः स्मृताः ॥ ७५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9105464490915829,
+        "minimumContentConfidenceScore": 0.5723262168328426,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 455,
+      "bottomRightX": 481,
+      "bottomRightY": 486,
+      "content": "पूज्याः षोडशपत्नेषु कराल्यायाः पुरोदिताः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9853788218895154,
+        "minimumContentConfidenceScore": 0.957718154193049,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 487,
+      "bottomRightX": 512,
+      "bottomRightY": 515,
+      "content": "तदाच्छेदनङ्गरूपायाः लोकैशास्त्राणि तद्दृष्टिः ॥ ७६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.875950655266912,
+        "minimumContentConfidenceScore": 0.6340462147346754,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 518,
+      "bottomRightX": 450,
+      "bottomRightY": 555,
+      "content": "एवमाराधयेद् देवौं शास्त्रोक्तेनैव वर्त्मना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8284969981571304,
+        "minimumContentConfidenceScore": 0.3945199304089168,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 555,
+      "bottomRightX": 489,
+      "bottomRightY": 581,
+      "content": "वर्णं नयति राजानं वनिताश्च मदालसाः ॥ ७७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9659239748109757,
+        "minimumContentConfidenceScore": 0.8568769434280844,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 588,
+      "bottomRightX": 453,
+      "bottomRightY": 619,
+      "content": "मनुनाञ्चेन जुडुयाल्भते वसु वाञ्छितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9118777139395092,
+        "minimumContentConfidenceScore": 0.69226008633039,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 619,
+      "bottomRightX": 528,
+      "bottomRightY": 653,
+      "content": "सुगन्धैः कुसुमैर्हुत्वा श्रियमाप्नोति वाञ्छिताम् ॥ ७८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9626126041865697,
+        "minimumContentConfidenceScore": 0.8420060989673029,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 654,
+      "bottomRightX": 432,
+      "bottomRightY": 684,
+      "content": "मन्त्रेणाऽनेन संजप्तमश्रीयादन्नमन्त्रहम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9255288997563706,
+        "minimumContentConfidenceScore": 0.8145029544853668,
+        "blockTypeConfidenceScore": 0.9999769931373511
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 685,
+      "bottomRightX": 472,
+      "bottomRightY": 717,
+      "content": "भवेदरोगौ नियतं दीर्घमायुरवाप्नुयात् ॥ ७९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.957295129884337,
+        "minimumContentConfidenceScore": 0.808314678106174,
+        "blockTypeConfidenceScore": 0.9999853374722015
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 98,
+      "topLeftY": 720,
+      "bottomRightX": 466,
+      "bottomRightY": 747,
+      "content": "हृक्षेखाविहिते भुवनेशीप्रोक्ते । तदुक्तं भुवनेशीपरिजाते—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.962761757805716,
+        "minimumContentConfidenceScore": 0.9289643340561159,
+        "blockTypeConfidenceScore": 0.9974535150053124
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 172,
+      "topLeftY": 750,
+      "bottomRightX": 414,
+      "bottomRightY": 773,
+      "content": "मायावीजमिदं प्रोक्तं भुवनत्वयमचरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9203389400080451,
+        "minimumContentConfidenceScore": 0.7551318537994812,
+        "blockTypeConfidenceScore": 0.9997637830023131
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 174,
+      "topLeftY": 776,
+      "bottomRightX": 355,
+      "bottomRightY": 800,
+      "content": "हृक्षेखयच्च योगेशी । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9187426922739981,
+        "minimumContentConfidenceScore": 0.6725597019772103,
+        "blockTypeConfidenceScore": 0.9997756984366848
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 72,
+      "topLeftY": 802,
+      "bottomRightX": 573,
+      "bottomRightY": 827,
+      "content": "पुरोदिता इति स्वस्ववीजसंयुक्ताः । यथापुरेति स्वस्वगच्छादिकानि",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9201290249252015,
+        "minimumContentConfidenceScore": 0.7363009434891702,
+        "blockTypeConfidenceScore": 0.9993276351615621
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 832,
+      "bottomRightX": 234,
+      "bottomRightY": 854,
+      "content": "सध्यानानि ॥ ७१ ॥ ७२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9722379897105147,
+        "minimumContentConfidenceScore": 0.8394784042019409,
+        "blockTypeConfidenceScore": 0.9998902202950495
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 100,
+      "topLeftY": 857,
+      "bottomRightX": 574,
+      "bottomRightY": 882,
+      "content": "भैरवाङ्केत्यादिना ध्यानविशेषः उक्तः । अन्यन् माठकापटलीकमनुसन्धेयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9065963854244392,
+        "minimumContentConfidenceScore": 0.7635119202470819,
+        "blockTypeConfidenceScore": 0.9997717663077113
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 884,
+      "bottomRightX": 576,
+      "bottomRightY": 911,
+      "content": "चुद्रदुन्दुभिः डमरुः । भैरवायुधध्यानं तु दचीर्द्वादि दचाधःपथ्यन्तम् । दीर्घा",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9102614981733392,
+        "minimumContentConfidenceScore": 0.7296197104080193,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 913,
+      "bottomRightX": 576,
+      "bottomRightY": 939,
+      "content": "आकाराया अष्टौ तदाया मातरः अष्टौ यथाक्रमम् । अन्यत् चामादिकं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9674230158568492,
+        "minimumContentConfidenceScore": 0.840836713907502,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 946,
+      "bottomRightX": 126,
+      "bottomRightY": 966,
+      "content": "५८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7500306568831253,
+        "minimumContentConfidenceScore": 0.7500306568831253,
+        "blockTypeConfidenceScore": 0.9981065225781915
+      },
+      "type": "footer"
+    }
+  ]
+}

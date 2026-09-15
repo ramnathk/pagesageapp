@@ -1,0 +1,431 @@
+{
+  "index": 0,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1022,
+    "width": 690
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9347074558038957,
+    "minimumPageConfidenceScore": 0.17014381143572005
+  },
+  "blocks": [
+    {
+      "topLeftX": 246,
+      "topLeftY": 68,
+      "bottomRightX": 354,
+      "bottomRightY": 92,
+      "content": "हिंतीयः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7932531419044677,
+        "minimumContentConfidenceScore": 0.5212425049111518,
+        "blockTypeConfidenceScore": 0.9809862156816419
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 526,
+      "topLeftY": 72,
+      "bottomRightX": 557,
+      "bottomRightY": 92,
+      "content": "११३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7194438684555108,
+        "minimumContentConfidenceScore": 0.7194438684555108,
+        "blockTypeConfidenceScore": 0.9999999449803327
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 106,
+      "bottomRightX": 490,
+      "bottomRightY": 139,
+      "content": "# दीपस्थानं समाश्रित्य कृतं कश्चै फलप्रदम् ॥ १३२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.837889305648229,
+        "minimumContentConfidenceScore": 0.4351325318756528,
+        "blockTypeConfidenceScore": 0.9957951243011761
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 159,
+      "bottomRightX": 345,
+      "bottomRightY": 184,
+      "content": "एतदृव्यतिरिलेखावश्यकं गोधनम् । यदुक्तम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8139831537370341,
+        "minimumContentConfidenceScore": 0.6096506704073099,
+        "blockTypeConfidenceScore": 0.9987365493863669
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 191,
+      "bottomRightX": 455,
+      "bottomRightY": 216,
+      "content": "मन्त्रो वा यदि वा विद्या स्तवो वा सूक्ष्मैव वा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.919075410090179,
+        "minimumContentConfidenceScore": 0.572844116564834,
+        "blockTypeConfidenceScore": 0.9887106808684089
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 219,
+      "bottomRightX": 416,
+      "bottomRightY": 246,
+      "content": "अर्थवस्तुशरीरस्य नाशको भवति चणात् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8554280295695198,
+        "minimumContentConfidenceScore": 0.6363660428270778,
+        "blockTypeConfidenceScore": 0.9999907017622996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 248,
+      "bottomRightX": 407,
+      "bottomRightY": 275,
+      "content": "तस्मात् सर्वप्रयत्नेन दुष्टं सर्वत्र वर्जयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9492423799881807,
+        "minimumContentConfidenceScore": 0.89194677189787,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 277,
+      "bottomRightX": 423,
+      "bottomRightY": 303,
+      "content": "न केवलन्तु मन्त्राणां विशेषेण तु देहिनाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9480712132130915,
+        "minimumContentConfidenceScore": 0.7952038138564674,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 306,
+      "bottomRightX": 506,
+      "bottomRightY": 332,
+      "content": "परस्परं समीच्छः स्यात् सम्बन्धो नान्यथा भवेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9298034116929467,
+        "minimumContentConfidenceScore": 0.6170225517480763,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 43,
+      "topLeftY": 339,
+      "bottomRightX": 475,
+      "bottomRightY": 365,
+      "content": "यस्तु सिद्धादिभिर्मन्त्रो न मिलति तत्र प्रकारान्तरसुक्तम् । यदाहुः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.916834884976299,
+        "minimumContentConfidenceScore": 0.747762694163115,
+        "blockTypeConfidenceScore": 0.999629634757054
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 367,
+      "bottomRightX": 412,
+      "bottomRightY": 394,
+      "content": "एषु दोषेषु सर्वत्र मायां काममथापि वा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9852378814801827,
+        "minimumContentConfidenceScore": 0.9546577519937998,
+        "blockTypeConfidenceScore": 0.9996184374861408
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 396,
+      "bottomRightX": 493,
+      "bottomRightY": 423,
+      "content": "जिघ्वा चादौ श्रियं दद्यात् तद्दूषणविमुक्तये ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8535879975260098,
+        "minimumContentConfidenceScore": 0.3862848495050757,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 426,
+      "bottomRightX": 423,
+      "bottomRightY": 452,
+      "content": "तथा—तारसम्पुटितो वापि दुष्टमन्त्रोऽथ सिद्धति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.952103921014286,
+        "minimumContentConfidenceScore": 0.8061978027555902,
+        "blockTypeConfidenceScore": 0.9999864103261001
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 454,
+      "bottomRightX": 512,
+      "bottomRightY": 479,
+      "content": "यस्य यत्र भवेद्भक्तिः सोऽपि मन्त्रोऽस्य सिद्धति ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9660312511027855,
+        "minimumContentConfidenceScore": 0.8587033234834223,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 483,
+      "bottomRightX": 210,
+      "bottomRightY": 508,
+      "content": "तथा भुवनैशीपारिजाते—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9430281342270097,
+        "minimumContentConfidenceScore": 0.8870779443255119,
+        "blockTypeConfidenceScore": 0.9990299821829539
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 512,
+      "bottomRightX": 419,
+      "bottomRightY": 536,
+      "content": "मायावीजसमायुक्तः चित्रं सिद्धिप्रदो भवेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9046556228866868,
+        "minimumContentConfidenceScore": 0.822675322766964,
+        "blockTypeConfidenceScore": 0.9996999210943246
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 538,
+      "bottomRightX": 435,
+      "bottomRightY": 565,
+      "content": "पिण्डस्तु केवली मन्त्रो मायावीजोज्जुलीक्ततः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9497635344825305,
+        "minimumContentConfidenceScore": 0.8371754560145134,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 566,
+      "bottomRightX": 492,
+      "bottomRightY": 592,
+      "content": "मायावीजाद्वैत् प्राणो बीजं चैतन्यवोथैवत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9250252849956918,
+        "minimumContentConfidenceScore": 0.7789657266447682,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 102,
+      "topLeftY": 594,
+      "bottomRightX": 401,
+      "bottomRightY": 623,
+      "content": "तथा—अनुलोमविलोमस्य लुप्तया वर्णमालया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8866276360080702,
+        "minimumContentConfidenceScore": 0.7564228311668505,
+        "blockTypeConfidenceScore": 0.9999858142961154
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 624,
+      "bottomRightX": 440,
+      "bottomRightY": 651,
+      "content": "प्रत्येकवर्णयुद्धमन्त्रा जप्ताः स्युः चित्रसिद्धिदाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8673143540740813,
+        "minimumContentConfidenceScore": 0.728758296595772,
+        "blockTypeConfidenceScore": 0.9999967813595916
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 652,
+      "bottomRightX": 487,
+      "bottomRightY": 682,
+      "content": "वैरिमन्त्रा अपि नृणामन्ये मन्त्राच्च किं पुनः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9285706843334344,
+        "minimumContentConfidenceScore": 0.7276064395315174,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 44,
+      "topLeftY": 682,
+      "bottomRightX": 531,
+      "bottomRightY": 705,
+      "content": "अये व्यवहाराय सिद्धाद्यच्चरणां संज्ञान्तराख्याह सिद्धाणां इति ॥ १२८-१३१ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7544876305308014,
+        "minimumContentConfidenceScore": 0.31253500412084995,
+        "blockTypeConfidenceScore": 0.9991822974223976
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 73,
+      "topLeftY": 707,
+      "bottomRightX": 548,
+      "bottomRightY": 737,
+      "content": "फलस्य पूर्वसुक्तत्वात् मन्त्रजपस्थानमाह दीपेति । दीपशब्दार्थोऽन्यलोकः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9051663153257293,
+        "minimumContentConfidenceScore": 0.7427980961028093,
+        "blockTypeConfidenceScore": 0.9981990167463642
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 738,
+      "bottomRightX": 447,
+      "bottomRightY": 763,
+      "content": "दीप्यते पुरुषो यत्र दीपस्थानं तदुच्यते । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9776244417772346,
+        "minimumContentConfidenceScore": 0.9543827144841039,
+        "blockTypeConfidenceScore": 0.9999794964234012
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 765,
+      "bottomRightX": 398,
+      "bottomRightY": 792,
+      "content": "तथा—दीपौषं सम्प्रवच्छामि यदुक्तं ब्रह्मयामले ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9374307403027358,
+        "minimumContentConfidenceScore": 0.8295088252291393,
+        "blockTypeConfidenceScore": 0.9999920130413283
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 795,
+      "bottomRightX": 412,
+      "bottomRightY": 818,
+      "content": "प्रासादग्रामगीताद्या ज्ञेया येन शुभाशुभाः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8320112612887922,
+        "minimumContentConfidenceScore": 0.6873470585087244,
+        "blockTypeConfidenceScore": 0.9999903441405488
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 823,
+      "bottomRightX": 428,
+      "bottomRightY": 849,
+      "content": "ककारादिचकारान्ता वर्णाः स्युर्दीपसंज्ञकाः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9353193661895832,
+        "minimumContentConfidenceScore": 0.8356761108500607,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 851,
+      "bottomRightX": 495,
+      "bottomRightY": 878,
+      "content": "स्वराः षोडशपीठाख्या ज्ञातव्या मन्त्रिणां वरेः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9461925238368822,
+        "minimumContentConfidenceScore": 0.7276792852855853,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 99,
+      "topLeftY": 880,
+      "bottomRightX": 435,
+      "bottomRightY": 906,
+      "content": "तथा—पीठसंज्ञा स्वराणाच्च दीपाः स्युर्व्यञ्जनानि हि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9466459204265775,
+        "minimumContentConfidenceScore": 0.85530217005755,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 908,
+      "bottomRightX": 439,
+      "bottomRightY": 935,
+      "content": "स्थानं दीपाच्चरं यस्मिन् कोष्ठे तिष्ठति तद्वैत् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8261348147971519,
+        "minimumContentConfidenceScore": 0.6091997570710117,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 146,
+      "topLeftY": 937,
+      "bottomRightX": 490,
+      "bottomRightY": 964,
+      "content": "दीपस्थानं तदेतत् स्यात् कूर्मचक्रे न संशयः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9517008016007851,
+        "minimumContentConfidenceScore": 0.70200664937226,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 74,
+      "topLeftY": 973,
+      "bottomRightX": 95,
+      "bottomRightY": 991,
+      "content": "१५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6914524751742438,
+        "minimumContentConfidenceScore": 0.6914524751742438,
+        "blockTypeConfidenceScore": 0.9999866305029844
+      },
+      "type": "footer"
+    }
+  ]
+}

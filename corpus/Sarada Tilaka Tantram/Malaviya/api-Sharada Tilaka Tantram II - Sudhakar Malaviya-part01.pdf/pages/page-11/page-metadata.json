@@ -1,0 +1,41 @@
+{
+  "index": 10,
+  "dimensions": {
+    "dpi": 119,
+    "height": 1020,
+    "width": 667
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.839654742504416,
+    "minimumPageConfidenceScore": 0.027683800299018593,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 227,
+      "topLeftY": 280,
+      "bottomRightX": 479,
+      "bottomRightY": 324,
+      "content": "# PHARMACEUTICAL",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6366517350337685,
+        "minimumContentConfidenceScore": 0.3408621117599242,
+        "blockTypeConfidenceScore": 0.5359811572636191
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 284,
+      "topLeftY": 339,
+      "bottomRightX": 427,
+      "bottomRightY": 373,
+      "content": "(from the text)",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.1944470526534381,
+        "minimumContentConfidenceScore": 0.07992152738370431,
+        "blockTypeConfidenceScore": 0.8346759847038416
+      },
+      "type": "text"
+    }
+  ]
+}

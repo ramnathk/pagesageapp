@@ -1,0 +1,418 @@
+{
+  "index": 19,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1022,
+    "width": 705
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9207587556868171,
+    "minimumPageConfidenceScore": 0.10262359687521248
+  },
+  "blocks": [
+    {
+      "topLeftX": 146,
+      "topLeftY": 80,
+      "bottomRightX": 181,
+      "bottomRightY": 101,
+      "content": "१४२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.3190223860423932,
+        "minimumContentConfidenceScore": 0.3190223860423932,
+        "blockTypeConfidenceScore": 0.9975650058393241
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 342,
+      "topLeftY": 76,
+      "bottomRightX": 454,
+      "bottomRightY": 101,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9093504520129148,
+        "minimumContentConfidenceScore": 0.8375215046317939,
+        "blockTypeConfidenceScore": 0.9662334113518565
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 113,
+      "bottomRightX": 533,
+      "bottomRightY": 148,
+      "content": "तस्य पादाम्बुजहन्दुं निजमूर्धनि योजयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8092083746537858,
+        "minimumContentConfidenceScore": 0.5640202460430751,
+        "blockTypeConfidenceScore": 0.8335963003305901
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 148,
+      "bottomRightX": 563,
+      "bottomRightY": 180,
+      "content": "शरीरमर्थे प्राणञ्च सत्त्वे तस्मै निवेदयेत् ॥ ११३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8249347977744598,
+        "minimumContentConfidenceScore": 0.3233514351355999,
+        "blockTypeConfidenceScore": 0.9983526233947553
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 192,
+      "bottomRightX": 650,
+      "bottomRightY": 222,
+      "content": "इति मन्त्रं पठन्ति चैतम् । तत्र चष्टाङ्गः पञ्चाङ्गो वा प्रणामः कार्ये इत्यर्थः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8254479925857245,
+        "minimumContentConfidenceScore": 0.35079319857849645,
+        "blockTypeConfidenceScore": 0.9960676702479223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 188,
+      "topLeftY": 224,
+      "bottomRightX": 524,
+      "bottomRightY": 251,
+      "content": "यदाहुः—दोभ्यो पद्माच्च जातुभ्यामुरसा शिरसा हृथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6896029396238523,
+        "minimumContentConfidenceScore": 0.4537458590590076,
+        "blockTypeConfidenceScore": 0.9921927843344722
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 253,
+      "bottomRightX": 514,
+      "bottomRightY": 277,
+      "content": "मनसा वचसा चेति प्रणामोऽष्टाङ्गः हैरितः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9148407686262711,
+        "minimumContentConfidenceScore": 0.6221458010135104,
+        "blockTypeConfidenceScore": 0.9996590585058136
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 279,
+      "bottomRightX": 518,
+      "bottomRightY": 306,
+      "content": "बाहुभ्याच्च सजातुभ्यां शिरसा वचसा धिया ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9541768754831378,
+        "minimumContentConfidenceScore": 0.8038815076296175,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 308,
+      "bottomRightX": 573,
+      "bottomRightY": 334,
+      "content": "पञ्चाङ्गकः प्रणामः स्यात् सत्त्वे च प्रवराविमौ ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8278776256305651,
+        "minimumContentConfidenceScore": 0.20026767860150949,
+        "blockTypeConfidenceScore": 0.9999169180254854
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 336,
+      "bottomRightX": 628,
+      "bottomRightY": 363,
+      "content": "भयै निवेदयेदित्यनेन गुरवे दक्षिणां कुक्षादिकञ्च दद्यादित्युक्तम् । यदाहुः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.81828351058193,
+        "minimumContentConfidenceScore": 0.32869501862917583,
+        "blockTypeConfidenceScore": 0.9999045224793639
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 365,
+      "bottomRightX": 563,
+      "bottomRightY": 391,
+      "content": "द्रव्यार्थे गुरवे दद्याद् दक्षिणां वा तदहैकम् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9300788968708823,
+        "minimumContentConfidenceScore": 0.6367188555399148,
+        "blockTypeConfidenceScore": 0.9999868871505255
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 395,
+      "bottomRightX": 286,
+      "bottomRightY": 419,
+      "content": "मन्त्रतन्त्रप्रकाशेऽपि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7988053196973367,
+        "minimumContentConfidenceScore": 0.7988053196973367,
+        "blockTypeConfidenceScore": 0.9572773480352036
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 423,
+      "bottomRightX": 511,
+      "bottomRightY": 448,
+      "content": "आचार्यैादनभिप्राप्तः प्राप्तचाऽदत्तदक्षिणः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8566973044878033,
+        "minimumContentConfidenceScore": 0.7267224298567581,
+        "blockTypeConfidenceScore": 0.9986551037845717
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 450,
+      "bottomRightX": 529,
+      "bottomRightY": 476,
+      "content": "सततं जप्यमानोऽपि मन्त्रः सिद्धिं न गच्छति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9807619732562503,
+        "minimumContentConfidenceScore": 0.951042512525402,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 478,
+      "bottomRightX": 514,
+      "bottomRightY": 503,
+      "content": "सत्त्वे च वा तदहै वा वित्तशाखाविवर्जितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7722899130462881,
+        "minimumContentConfidenceScore": 0.10262359687521248,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 505,
+      "bottomRightX": 555,
+      "bottomRightY": 533,
+      "content": "गुरवे दक्षिणां दद्या ततो मन्त्रग्रहो मतः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9316821740671263,
+        "minimumContentConfidenceScore": 0.582761705433684,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 536,
+      "bottomRightX": 295,
+      "bottomRightY": 562,
+      "content": "वायवीयसंहितायाम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9767363624224432,
+        "minimumContentConfidenceScore": 0.9767363624224432,
+        "blockTypeConfidenceScore": 0.999911912093075
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 564,
+      "bottomRightX": 540,
+      "bottomRightY": 589,
+      "content": "मण्डपं गुरवे दद्याद् यागोपकरणैः सह । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.95651215784142,
+        "minimumContentConfidenceScore": 0.8530911268054807,
+        "blockTypeConfidenceScore": 0.9999908209686689
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 167,
+      "topLeftY": 592,
+      "bottomRightX": 447,
+      "bottomRightY": 618,
+      "content": "भन्यत्रापि—तां वित्तशाखं परिहृत्य दक्षिणां",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8744967090617551,
+        "minimumContentConfidenceScore": 0.6962636213302972,
+        "blockTypeConfidenceScore": 0.9999769931373511
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 620,
+      "bottomRightX": 501,
+      "bottomRightY": 647,
+      "content": "दद्या तनुं खाच्च समर्पयेत् सुधीः । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9045947946768708,
+        "minimumContentConfidenceScore": 0.6318500652827852,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 172,
+      "topLeftY": 649,
+      "bottomRightX": 517,
+      "bottomRightY": 675,
+      "content": "भन्यत्रापि—क्रतकल्यस्तथा शिवः सत्त्वे तस्मै निवेदयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8665716233674422,
+        "minimumContentConfidenceScore": 0.628061471188239,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 677,
+      "bottomRightX": 489,
+      "bottomRightY": 703,
+      "content": "यच्च यावच्च तदहथा गुरोराकृष्टचेतनः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8131678745864536,
+        "minimumContentConfidenceScore": 0.33214419937587947,
+        "blockTypeConfidenceScore": 0.9999940395710211
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 705,
+      "bottomRightX": 495,
+      "bottomRightY": 730,
+      "content": "गोभूहरिश्चं विपुलं यदहचेतादिकं बहु ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6949657487539973,
+        "minimumContentConfidenceScore": 0.263849088481846,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 732,
+      "bottomRightX": 493,
+      "bottomRightY": 758,
+      "content": "नचेदहै तदहै वा तदशांशमथापि वा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9654096205813731,
+        "minimumContentConfidenceScore": 0.8464198106964951,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 760,
+      "bottomRightX": 557,
+      "bottomRightY": 787,
+      "content": "भक्तेशादवब्रह्मादि दद्याद् वित्तानुसारतः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9095174031302707,
+        "minimumContentConfidenceScore": 0.5350047167484234,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 202,
+      "topLeftY": 789,
+      "bottomRightX": 531,
+      "bottomRightY": 815,
+      "content": "तथा—कुक्षादिकञ्च सकलं गुरवे तु समर्प्य च । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9792433194589643,
+        "minimumContentConfidenceScore": 0.8781786058461879,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 817,
+      "bottomRightX": 564,
+      "bottomRightY": 844,
+      "content": "भन्यत्रापि—विभवानुरूपतोऽसौ दातव्या दक्षिणा च निजगुरवे ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.976264755035504,
+        "minimumContentConfidenceScore": 0.881408550184575,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 846,
+      "bottomRightX": 598,
+      "bottomRightY": 873,
+      "content": "प्राणप्रदानकर्ते न च कार्ये वित्तशाखममलधिया ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9823101947003018,
+        "minimumContentConfidenceScore": 0.88730679639403,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 875,
+      "bottomRightX": 388,
+      "bottomRightY": 900,
+      "content": "ततो गुरोः कृत्यं तन्त्रान्तरोक्तं लिख्यते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8426106461612699,
+        "minimumContentConfidenceScore": 0.3574367730946203,
+        "blockTypeConfidenceScore": 0.9999696025551995
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 902,
+      "bottomRightX": 510,
+      "bottomRightY": 928,
+      "content": "ज्ञानसत्त्वे सदाचारं नित्यं कार्य्यं तथैव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8404973708384957,
+        "minimumContentConfidenceScore": 0.4551415603146969,
+        "blockTypeConfidenceScore": 0.9999907017622996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 248,
+      "topLeftY": 930,
+      "bottomRightX": 524,
+      "bottomRightY": 957,
+      "content": "मन्त्रसिद्धिप्रकारांच्च शिवायाऽभिवदेद् गुरुः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8828622404309378,
+        "minimumContentConfidenceScore": 0.6825543452549959,
+        "blockTypeConfidenceScore": 0.9999806884689187
+      },
+      "type": "text"
+    }
+  ]
+}

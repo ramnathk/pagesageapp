@@ -1,0 +1,67 @@
+{
+  "index": 59,
+  "dimensions": {
+    "dpi": 114,
+    "height": 1022,
+    "width": 687
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9399283924722863,
+    "minimumPageConfidenceScore": 0.2772623090218297,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 74,
+      "topLeftY": 15,
+      "bottomRightX": 100,
+      "bottomRightY": 36,
+      "content": "44",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999864477404056,
+        "minimumContentConfidenceScore": 0.999864477404056,
+        "blockTypeConfidenceScore": 0.9999953233623139
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 506,
+      "topLeftY": 8,
+      "bottomRightX": 628,
+      "bottomRightY": 36,
+      "content": "Śāradātilakam",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9640180645559483,
+        "minimumContentConfidenceScore": 0.9640180645559483,
+        "blockTypeConfidenceScore": 0.9998805748710363
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 51,
+      "bottomRightX": 626,
+      "bottomRightY": 101,
+      "content": "And it shall be filled by white, yellow, black and red, from\nIśaṇya.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9544754794664463,
+        "minimumContentConfidenceScore": 0.5994365655258198,
+        "blockTypeConfidenceScore": 0.999926930045521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 66,
+      "topLeftY": 108,
+      "bottomRightX": 625,
+      "bottomRightY": 264,
+      "content": "134. Agneya etc other matters shall be done according to previous\nsuggestions. This is called Navanābhaṁaṇḍala.\n135. The same without Svastikas is called Pancābīa maṇḍala. Thus\nthe Maṇḍalas have been explained for worship of God in Dīkṣā\nThis is according to all Tantric works and it can prosper any\nthing.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9778415950105188,
+        "minimumContentConfidenceScore": 0.7532764702978542,
+        "blockTypeConfidenceScore": 0.9740071118743976
+      },
+      "type": "list"
+    }
+  ]
+}

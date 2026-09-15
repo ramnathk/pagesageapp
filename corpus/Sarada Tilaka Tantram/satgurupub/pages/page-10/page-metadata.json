@@ -1,0 +1,717 @@
+{
+  "index": 9,
+  "dimensions": {
+    "dpi": 113,
+    "height": 1017,
+    "width": 697
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9752130938394691,
+    "minimumPageConfidenceScore": 0.128250325438731,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 88,
+      "topLeftY": 128,
+      "bottomRightX": 130,
+      "bottomRightY": 148,
+      "content": "Page",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.45937746050596107,
+        "minimumContentConfidenceScore": 0.45937746050596107,
+        "blockTypeConfidenceScore": 0.60273128022912
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 155,
+      "bottomRightX": 118,
+      "bottomRightY": 173,
+      "content": "VII",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9166655351890998,
+        "minimumContentConfidenceScore": 0.9166655351890998,
+        "blockTypeConfidenceScore": 0.9970581310633909
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 183,
+      "bottomRightX": 118,
+      "bottomRightY": 202,
+      "content": "1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5272422731632141,
+        "minimumContentConfidenceScore": 0.5272422731632141,
+        "blockTypeConfidenceScore": 0.9913866229355371
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 206,
+      "bottomRightX": 118,
+      "bottomRightY": 224,
+      "content": "11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6297708385446912,
+        "minimumContentConfidenceScore": 0.6297708385446912,
+        "blockTypeConfidenceScore": 0.9999636424897494
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 229,
+      "bottomRightX": 118,
+      "bottomRightY": 247,
+      "content": "25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.4179384335600696,
+        "minimumContentConfidenceScore": 0.4179384335600696,
+        "blockTypeConfidenceScore": 0.9999849798550975
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 251,
+      "bottomRightX": 118,
+      "bottomRightY": 270,
+      "content": "26",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5927307194329491,
+        "minimumContentConfidenceScore": 0.5927307194329491,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 274,
+      "bottomRightX": 118,
+      "bottomRightY": 292,
+      "content": "27",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7745399711331559,
+        "minimumContentConfidenceScore": 0.7745399711331559,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 296,
+      "bottomRightX": 118,
+      "bottomRightY": 315,
+      "content": "28",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.3285144551658587,
+        "minimumContentConfidenceScore": 0.3285144551658587,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 319,
+      "bottomRightX": 118,
+      "bottomRightY": 337,
+      "content": "29",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7878012698283738,
+        "minimumContentConfidenceScore": 0.7878012698283738,
+        "blockTypeConfidenceScore": 0.9999871255623688
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 341,
+      "bottomRightX": 118,
+      "bottomRightY": 359,
+      "content": "30",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9284103383433935,
+        "minimumContentConfidenceScore": 0.9284103383433935,
+        "blockTypeConfidenceScore": 0.9999827149515604
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 363,
+      "bottomRightX": 118,
+      "bottomRightY": 382,
+      "content": "101",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5112195797067591,
+        "minimumContentConfidenceScore": 0.5112195797067591,
+        "blockTypeConfidenceScore": 0.9999870063564401
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 386,
+      "bottomRightX": 118,
+      "bottomRightY": 404,
+      "content": "111",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7545671349567423,
+        "minimumContentConfidenceScore": 0.7545671349567423,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 408,
+      "bottomRightX": 118,
+      "bottomRightY": 427,
+      "content": "121",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.2294496809973876,
+        "minimumContentConfidenceScore": 0.2294496809973876,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 431,
+      "bottomRightX": 118,
+      "bottomRightY": 449,
+      "content": "130",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.41598063888907627,
+        "minimumContentConfidenceScore": 0.41598063888907627,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 453,
+      "bottomRightX": 118,
+      "bottomRightY": 471,
+      "content": "141",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7044441845542923,
+        "minimumContentConfidenceScore": 0.7044441845542923,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 475,
+      "bottomRightX": 118,
+      "bottomRightY": 494,
+      "content": "152",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6745944269666234,
+        "minimumContentConfidenceScore": 0.6745944269666234,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 498,
+      "bottomRightX": 118,
+      "bottomRightY": 516,
+      "content": "163",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8441902571978485,
+        "minimumContentConfidenceScore": 0.8441902571978485,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 520,
+      "bottomRightX": 118,
+      "bottomRightY": 539,
+      "content": "174",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7520932402384238,
+        "minimumContentConfidenceScore": 0.7520932402384238,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 543,
+      "bottomRightX": 118,
+      "bottomRightY": 561,
+      "content": "185",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8621914455554276,
+        "minimumContentConfidenceScore": 0.8621914455554276,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 565,
+      "bottomRightX": 118,
+      "bottomRightY": 583,
+      "content": "196",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9672774193339119,
+        "minimumContentConfidenceScore": 0.9672774193339119,
+        "blockTypeConfidenceScore": 0.9999955892755635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 587,
+      "bottomRightX": 118,
+      "bottomRightY": 606,
+      "content": "207",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9473794188663532,
+        "minimumContentConfidenceScore": 0.9473794188663532,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 609,
+      "bottomRightX": 118,
+      "bottomRightY": 627,
+      "content": "218",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9594030819903414,
+        "minimumContentConfidenceScore": 0.9594030819903414,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 631,
+      "bottomRightX": 118,
+      "bottomRightY": 649,
+      "content": "229",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8927538495868392,
+        "minimumContentConfidenceScore": 0.8927538495868392,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 654,
+      "bottomRightX": 118,
+      "bottomRightY": 672,
+      "content": "240",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9407699916086552,
+        "minimumContentConfidenceScore": 0.9407699916086552,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 676,
+      "bottomRightX": 118,
+      "bottomRightY": 694,
+      "content": "251",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9856242994555182,
+        "minimumContentConfidenceScore": 0.9856242994555182,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 698,
+      "bottomRightX": 118,
+      "bottomRightY": 717,
+      "content": "262",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9860687330001597,
+        "minimumContentConfidenceScore": 0.9860687330001597,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 88,
+      "topLeftY": 721,
+      "bottomRightX": 118,
+      "bottomRightY": 739,
+      "content": "273",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9801729180544866,
+        "minimumContentConfidenceScore": 0.9801729180544866,
+        "blockTypeConfidenceScore": 0.9999508881865387
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 569,
+      "topLeftY": 122,
+      "bottomRightX": 626,
+      "bottomRightY": 143,
+      "content": "21.10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.21413446540341133,
+        "minimumContentConfidenceScore": 0.21413446540341133,
+        "blockTypeConfidenceScore": 0.939222550653657
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 485,
+      "topLeftY": 148,
+      "bottomRightX": 587,
+      "bottomRightY": 168,
+      "content": "Introduction",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.41550852450970926,
+        "minimumContentConfidenceScore": 0.41550852450970926,
+        "blockTypeConfidenceScore": 0.9824148994283588
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 177,
+      "bottomRightX": 626,
+      "bottomRightY": 195,
+      "content": "1. 1",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.32732277111557206,
+        "minimumContentConfidenceScore": 0.2425750666800266,
+        "blockTypeConfidenceScore": 0.9667024641421355
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 200,
+      "bottomRightX": 626,
+      "bottomRightY": 218,
+      "content": "2. 2",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7731218836904068,
+        "minimumContentConfidenceScore": 0.6865352337879344,
+        "blockTypeConfidenceScore": 0.9999779467683537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 222,
+      "bottomRightX": 626,
+      "bottomRightY": 240,
+      "content": "3. 3",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9648972984118428,
+        "minimumContentConfidenceScore": 0.9520938980535324,
+        "blockTypeConfidenceScore": 0.9999830725678546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 244,
+      "bottomRightX": 626,
+      "bottomRightY": 263,
+      "content": "4. 4",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9921087399160867,
+        "minimumContentConfidenceScore": 0.9905713582549053,
+        "blockTypeConfidenceScore": 0.9999949932351057
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 267,
+      "bottomRightX": 626,
+      "bottomRightY": 285,
+      "content": "5. 5",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9931020038914077,
+        "minimumContentConfidenceScore": 0.9898645102435313,
+        "blockTypeConfidenceScore": 0.9999930859092101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 289,
+      "bottomRightX": 626,
+      "bottomRightY": 307,
+      "content": "6. 6",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9957428487515834,
+        "minimumContentConfidenceScore": 0.9923516906546865,
+        "blockTypeConfidenceScore": 0.9999901057270286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 312,
+      "bottomRightX": 626,
+      "bottomRightY": 330,
+      "content": "7. 7",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998194206024941,
+        "minimumContentConfidenceScore": 0.9972880110377748,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 334,
+      "bottomRightX": 626,
+      "bottomRightY": 352,
+      "content": "8. 8",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9983379467690661,
+        "minimumContentConfidenceScore": 0.9977092033388824,
+        "blockTypeConfidenceScore": 0.9999901057270286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 356,
+      "bottomRightX": 626,
+      "bottomRightY": 375,
+      "content": "9. 9",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9982220908185031,
+        "minimumContentConfidenceScore": 0.9981620839881374,
+        "blockTypeConfidenceScore": 0.9999812844913009
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 379,
+      "bottomRightX": 626,
+      "bottomRightY": 397,
+      "content": "10. 10",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9920115445466575,
+        "minimumContentConfidenceScore": 0.9875228837003169,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 401,
+      "bottomRightX": 626,
+      "bottomRightY": 419,
+      "content": "11. 11",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9990193570817926,
+        "minimumContentConfidenceScore": 0.998551665937912,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 423,
+      "bottomRightX": 626,
+      "bottomRightY": 442,
+      "content": "12. 12",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996886599503139,
+        "minimumContentConfidenceScore": 0.9996838918877065,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 446,
+      "bottomRightX": 626,
+      "bottomRightY": 464,
+      "content": "13. 13",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9988853705935424,
+        "minimumContentConfidenceScore": 0.9987738942407779,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 468,
+      "bottomRightX": 626,
+      "bottomRightY": 487,
+      "content": "14. 14",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995850420470607,
+        "minimumContentConfidenceScore": 0.9992390216296428,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 491,
+      "bottomRightX": 626,
+      "bottomRightY": 509,
+      "content": "15. 15",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997592726668764,
+        "minimumContentConfidenceScore": 0.999569564299709,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 513,
+      "bottomRightX": 626,
+      "bottomRightY": 531,
+      "content": "16. 16",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9996452049208466,
+        "minimumContentConfidenceScore": 0.9993672535973616,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 535,
+      "bottomRightX": 626,
+      "bottomRightY": 554,
+      "content": "17. 17",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998921105908648,
+        "minimumContentConfidenceScore": 0.9998618996144182,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 558,
+      "bottomRightX": 626,
+      "bottomRightY": 576,
+      "content": "18. 18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997082906508035,
+        "minimumContentConfidenceScore": 0.9995551990585092,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 580,
+      "bottomRightX": 626,
+      "bottomRightY": 599,
+      "content": "19. 19",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9993634084635267,
+        "minimumContentConfidenceScore": 0.9989469409358612,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 603,
+      "bottomRightX": 626,
+      "bottomRightY": 621,
+      "content": "20. 20",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997916301289368,
+        "minimumContentConfidenceScore": 0.9997832519855032,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 625,
+      "bottomRightX": 626,
+      "bottomRightY": 643,
+      "content": "21. 21",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998234118121954,
+        "minimumContentConfidenceScore": 0.9997681606040149,
+        "blockTypeConfidenceScore": 1.0
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 647,
+      "bottomRightX": 626,
+      "bottomRightY": 666,
+      "content": "22. 22",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999495376990082,
+        "minimumContentConfidenceScore": 0.9999390484679754,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 670,
+      "bottomRightX": 626,
+      "bottomRightY": 688,
+      "content": "23. 23",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.999902001451962,
+        "minimumContentConfidenceScore": 0.999884222845462,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 692,
+      "bottomRightX": 626,
+      "bottomRightY": 711,
+      "content": "24. 24",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995031455550638,
+        "minimumContentConfidenceScore": 0.9991884486587511,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 447,
+      "topLeftY": 715,
+      "bottomRightX": 626,
+      "bottomRightY": 733,
+      "content": "25. 25",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.99969777115132,
+        "minimumContentConfidenceScore": 0.9995885798545048,
+        "blockTypeConfidenceScore": 0.9999866487378297
+      },
+      "type": "text"
+    }
+  ]
+}

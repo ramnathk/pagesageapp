@@ -1,0 +1,418 @@
+{
+  "index": 8,
+  "dimensions": {
+    "dpi": 121,
+    "height": 1024,
+    "width": 776
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9381334017862748,
+    "minimumPageConfidenceScore": 0.20336831143436518
+  },
+  "blocks": [
+    {
+      "topLeftX": 281,
+      "topLeftY": 55,
+      "bottomRightX": 401,
+      "bottomRightY": 83,
+      "content": "चतुर्विंशः पटलः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8948291021820242,
+        "minimumContentConfidenceScore": 0.8000870285779281,
+        "blockTypeConfidenceScore": 0.9158454037681041
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 560,
+      "topLeftY": 64,
+      "bottomRightX": 597,
+      "bottomRightY": 80,
+      "content": "८८७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9388607707527434,
+        "minimumContentConfidenceScore": 0.9388607707527434,
+        "blockTypeConfidenceScore": 0.9999927925051777
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 96,
+      "bottomRightX": 461,
+      "bottomRightY": 128,
+      "content": "भूमिस्पृष्टं श्वस्सृष्टं दग्धं निर्माल्यसंगतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8881631954138832,
+        "minimumContentConfidenceScore": 0.6526853208491852,
+        "blockTypeConfidenceScore": 0.9952954698822815
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 128,
+      "bottomRightX": 518,
+      "bottomRightY": 161,
+      "content": "विशीर्णं लङ्घितं मन्त्रौ यन्त्रं जातु न धारयेत् ॥ ८५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9408255831313741,
+        "minimumContentConfidenceScore": 0.8201318306910443,
+        "blockTypeConfidenceScore": 0.9999902249342363
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 139,
+      "topLeftY": 164,
+      "bottomRightX": 475,
+      "bottomRightY": 196,
+      "content": "अथानन्दमयो देवौ शब्दब्रह्मस्वरूपिणीम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8326736751223889,
+        "minimumContentConfidenceScore": 0.6475087299144446,
+        "blockTypeConfidenceScore": 0.9999679337281997
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 141,
+      "topLeftY": 196,
+      "bottomRightX": 510,
+      "bottomRightY": 229,
+      "content": "हृडे सकलसम्पत्त्यै जगत्कारणमम्बिकाम् ॥ ८६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8324515142661684,
+        "minimumContentConfidenceScore": 0.624775201794293,
+        "blockTypeConfidenceScore": 0.9999489810279807
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 236,
+      "bottomRightX": 593,
+      "bottomRightY": 265,
+      "content": "त्रेयम् । तत्र कालविधेषोऽपि पूर्वीक्षोऽनुसन्धेयः । अन्यत्राधारविधेषा अप्युक्ताः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8098708960093828,
+        "minimumContentConfidenceScore": 0.5270452279436504,
+        "blockTypeConfidenceScore": 0.9945723381070749
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 265,
+      "bottomRightX": 472,
+      "bottomRightY": 291,
+      "content": "शान्तिके पौष्टिके चैव आयुःकामविधौ तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9916230935531476,
+        "minimumContentConfidenceScore": 0.9728225163906675,
+        "blockTypeConfidenceScore": 0.9769797493654826
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 294,
+      "bottomRightX": 428,
+      "bottomRightY": 319,
+      "content": "सर्पोपशमने चैव जल्पसंस्तम्भने तथा ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9337892025279613,
+        "minimumContentConfidenceScore": 0.8138535158194213,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 323,
+      "bottomRightX": 456,
+      "bottomRightY": 349,
+      "content": "विभ्रमोत्पादने चैव शिलायान्तु प्रशस्तते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9279632775605622,
+        "minimumContentConfidenceScore": 0.6934012175050387,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 352,
+      "bottomRightX": 451,
+      "bottomRightY": 377,
+      "content": "खर्[ज्ञ]चर्मणि विद्वेषे महदुच्चाटनं ध्वजे ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8350779152099452,
+        "minimumContentConfidenceScore": 0.6901475593055018,
+        "blockTypeConfidenceScore": 0.9999921322487634
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 382,
+      "bottomRightX": 444,
+      "bottomRightY": 407,
+      "content": "ज्वरसन्तापशोकश्च शत्रूणां मारणं तथा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9662325664536621,
+        "minimumContentConfidenceScore": 0.9265022160500607,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 410,
+      "bottomRightX": 536,
+      "bottomRightY": 436,
+      "content": "लिखित्वा साधयेत् सर्वे पोतवस्त्रे तु नान्यथा ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9377364839208308,
+        "minimumContentConfidenceScore": 0.6942757884794587,
+        "blockTypeConfidenceScore": 0.9999959469005546
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 439,
+      "bottomRightX": 416,
+      "bottomRightY": 464,
+      "content": "तथा सुहूर्तादि विधेषोऽपि तन्त्रान्तरोक्तो लिख्यते—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9020145630456801,
+        "minimumContentConfidenceScore": 0.6462326558216527,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 467,
+      "bottomRightX": 431,
+      "bottomRightY": 492,
+      "content": "सुदिने श्वभनचन्द्रे सुदेशे शल्यवर्जिते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7678674208109637,
+        "minimumContentConfidenceScore": 0.3561405222591619,
+        "blockTypeConfidenceScore": 0.9998934382484954
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 496,
+      "bottomRightX": 472,
+      "bottomRightY": 520,
+      "content": "सशिष्यस्तत्र आचार्यः शिष्यो वा तदभावतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9547760664545919,
+        "minimumContentConfidenceScore": 0.8485459926875926,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 526,
+      "bottomRightX": 482,
+      "bottomRightY": 550,
+      "content": "उदङ्गसुखः प्राङ्मुखो वा उपविश्य प्रणम्य च ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9024412926994012,
+        "minimumContentConfidenceScore": 0.7008620716727852,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 554,
+      "bottomRightX": 520,
+      "bottomRightY": 579,
+      "content": "गुरुं विश्वेश्वरं देवं ततो यन्त्रं समालिखेत् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9551630864081226,
+        "minimumContentConfidenceScore": 0.7685513602293523,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 584,
+      "bottomRightX": 367,
+      "bottomRightY": 609,
+      "content": "कामनाविधेषे नचत्रविधेषोऽपि तत्रैवोक्तः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.863469683171493,
+        "minimumContentConfidenceScore": 0.7840144988790215,
+        "blockTypeConfidenceScore": 0.9999530337451736
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 612,
+      "bottomRightX": 482,
+      "bottomRightY": 639,
+      "content": "वश्याकष्टौ लिखेत् पुण्येऽहिमे विद्वेषणं स्मृतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8428957977258221,
+        "minimumContentConfidenceScore": 0.5776975700221657,
+        "blockTypeConfidenceScore": 0.9999897481064004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 641,
+      "bottomRightX": 518,
+      "bottomRightY": 666,
+      "content": "आर्द्रायां मारणं प्रोक्तं मघासूच्चाटनं भवेत् ॥ इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9309337134874445,
+        "minimumContentConfidenceScore": 0.7153433874358649,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 670,
+      "bottomRightX": 437,
+      "bottomRightY": 696,
+      "content": "अहिमे अज्ञेयायाम् । तत्रैव धारणे स्थानविधेषोऽपि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9132897660587442,
+        "minimumContentConfidenceScore": 0.7319317096832214,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 698,
+      "bottomRightX": 533,
+      "bottomRightY": 724,
+      "content": "करे कण्ठे शिखायां च यथा सन्निहितं भवेत् । इति ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9708515821297958,
+        "minimumContentConfidenceScore": 0.8609646780803082,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 82,
+      "topLeftY": 726,
+      "bottomRightX": 594,
+      "bottomRightY": 753,
+      "content": "इमानि पूर्वीक्षान्यपि यन्त्राणि यन्त्रे कण्ठे यथाकथंचित्र देयानि । तदुक्तं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8824635241108596,
+        "minimumContentConfidenceScore": 0.466155151392253,
+        "blockTypeConfidenceScore": 0.9999960661089133
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 84,
+      "topLeftY": 757,
+      "bottomRightX": 234,
+      "bottomRightY": 782,
+      "content": "हिरण्यगर्भसंहितायां—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8999436788546683,
+        "minimumContentConfidenceScore": 0.8999436788546683,
+        "blockTypeConfidenceScore": 0.9999493386194785
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 784,
+      "bottomRightX": 444,
+      "bottomRightY": 810,
+      "content": "त्वया पुत्र न दातव्यं यन्त्रमेतन्महीदयम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.945840617114352,
+        "minimumContentConfidenceScore": 0.8843453316179463,
+        "blockTypeConfidenceScore": 0.9997659277557621
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 813,
+      "bottomRightX": 488,
+      "bottomRightY": 837,
+      "content": "नाऽशिष्याय न पापाय नाऽशान्तायाऽप्रियाय च ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.995974312257304,
+        "minimumContentConfidenceScore": 0.9839275855745641,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 842,
+      "bottomRightX": 445,
+      "bottomRightY": 865,
+      "content": "शिष्याय मन्त्रनिष्ठाय श्वभभक्तियुताय च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9731529268729554,
+        "minimumContentConfidenceScore": 0.8797927355156827,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 186,
+      "topLeftY": 869,
+      "bottomRightX": 536,
+      "bottomRightY": 895,
+      "content": "वसुप्रदाय दातव्यमन्यथा नरकं व्रजेत् ॥ इति ॥ ८४ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9877380413847106,
+        "minimumContentConfidenceScore": 0.9357614572497487,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 111,
+      "topLeftY": 902,
+      "bottomRightX": 318,
+      "bottomRightY": 928,
+      "content": "भूमिस्पृष्टमिति साचात् ॥ ८५ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9446717227340897,
+        "minimumContentConfidenceScore": 0.8232374913256691,
+        "blockTypeConfidenceScore": 0.9899508626861855
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 115,
+      "topLeftY": 931,
+      "bottomRightX": 246,
+      "bottomRightY": 955,
+      "content": "हृडे स्त्रीमि ॥ ८६ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9685843928468714,
+        "minimumContentConfidenceScore": 0.855159798792307,
+        "blockTypeConfidenceScore": 0.9995111233826437
+      },
+      "type": "text"
+    }
+  ]
+}

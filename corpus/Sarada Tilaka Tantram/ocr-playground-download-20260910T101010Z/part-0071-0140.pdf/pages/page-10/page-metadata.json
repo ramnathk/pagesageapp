@@ -1,0 +1,821 @@
+{
+  "index": 9,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1021,
+    "width": 720
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9535949448241324,
+    "minimumPageConfidenceScore": 0.09958705249932427
+  },
+  "blocks": [
+    {
+      "topLeftX": 344,
+      "topLeftY": 34,
+      "bottomRightX": 446,
+      "bottomRightY": 58,
+      "content": "# शारदातिलकम्",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9066161930586334,
+        "minimumContentConfidenceScore": 0.8272960057414582,
+        "blockTypeConfidenceScore": 0.897212541816876
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 74,
+      "bottomRightX": 196,
+      "bottomRightY": 95,
+      "content": "विषया:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9673608611817216,
+        "minimumContentConfidenceScore": 0.9673608611817216,
+        "blockTypeConfidenceScore": 0.8706809694286259
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 340,
+      "topLeftY": 75,
+      "bottomRightX": 387,
+      "bottomRightY": 95,
+      "content": "पृष्ठाङ्कः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8966989290786668,
+        "minimumContentConfidenceScore": 0.8966989290786668,
+        "blockTypeConfidenceScore": 0.9997588977517851
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 101,
+      "bottomRightX": 387,
+      "bottomRightY": 126,
+      "content": "* सुषलसुद्रा । योनिसुद्रा २६४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9090384803390135,
+        "minimumContentConfidenceScore": 0.7389792775543668,
+        "blockTypeConfidenceScore": 0.49931930093935767
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 130,
+      "bottomRightX": 387,
+      "bottomRightY": 154,
+      "content": "* चक्रसुद्रा । गालिनीसुद्रा „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8649278063170623,
+        "minimumContentConfidenceScore": 0.6244271047853944,
+        "blockTypeConfidenceScore": 0.9999891520726072
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 160,
+      "bottomRightX": 387,
+      "bottomRightY": 184,
+      "content": "* गद्गदसुद्रा „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8919698884264561,
+        "minimumContentConfidenceScore": 0.6804839534885896,
+        "blockTypeConfidenceScore": 0.9999805692637573
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 186,
+      "bottomRightX": 387,
+      "bottomRightY": 211,
+      "content": "* अर्घ्यपातनियमः „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8646522061372943,
+        "minimumContentConfidenceScore": 0.616306538817258,
+        "blockTypeConfidenceScore": 0.9998728198669931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 216,
+      "bottomRightX": 387,
+      "bottomRightY": 240,
+      "content": "धर्मादिपूजा २६५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9806540853355634,
+        "minimumContentConfidenceScore": 0.9676155551966265,
+        "blockTypeConfidenceScore": 0.9996255846633859
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 244,
+      "bottomRightX": 387,
+      "bottomRightY": 268,
+      "content": "अश्वस्य विधिः २६६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7657015697841336,
+        "minimumContentConfidenceScore": 0.321113857312321,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 272,
+      "bottomRightX": 387,
+      "bottomRightY": 295,
+      "content": "वध्रियागविधिः २६७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7772169643016075,
+        "minimumContentConfidenceScore": 0.5549896932283175,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 299,
+      "bottomRightX": 387,
+      "bottomRightY": 324,
+      "content": "पीठपूजा । आधारशक्तिपूजा २६८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9207629041016346,
+        "minimumContentConfidenceScore": 0.8063564468902429,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 328,
+      "bottomRightX": 387,
+      "bottomRightY": 353,
+      "content": "कूर्मध्यानम् । अनन्तध्यानम् „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9372223866435078,
+        "minimumContentConfidenceScore": 0.8554945775824466,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 359,
+      "bottomRightX": 387,
+      "bottomRightY": 382,
+      "content": "* गुरुपङ्क्तिध्यानम् „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9026155986816926,
+        "minimumContentConfidenceScore": 0.7112566690299144,
+        "blockTypeConfidenceScore": 0.9999854566779314
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 387,
+      "bottomRightX": 387,
+      "bottomRightY": 411,
+      "content": "वसुमत्यादि २६८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9026615740398776,
+        "minimumContentConfidenceScore": 0.8501483213310781,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 415,
+      "bottomRightX": 387,
+      "bottomRightY": 439,
+      "content": "* धर्मादीनां स्वरूपम् „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9909250321258993,
+        "minimumContentConfidenceScore": 0.9794639384082746,
+        "blockTypeConfidenceScore": 0.9999971389852362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 443,
+      "bottomRightX": 387,
+      "bottomRightY": 467,
+      "content": "* देवतापुरोभागस्य पूर्वेलम् „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8735038774281183,
+        "minimumContentConfidenceScore": 0.5935798658236261,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 470,
+      "bottomRightX": 387,
+      "bottomRightY": 495,
+      "content": "कर्षिकापूजा २७१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8905112663127025,
+        "minimumContentConfidenceScore": 0.7836561069961221,
+        "blockTypeConfidenceScore": 0.9999979734461775
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 499,
+      "bottomRightX": 387,
+      "bottomRightY": 522,
+      "content": "तत्र सूर्यंन्दुपावककलापूजा „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8207782681146574,
+        "minimumContentConfidenceScore": 0.6148732618611084,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 524,
+      "bottomRightX": 387,
+      "bottomRightY": 550,
+      "content": "* “होतुः पूर्वं पूर्वभागम्” „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8717683388164659,
+        "minimumContentConfidenceScore": 0.5795616908175385,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 554,
+      "bottomRightX": 387,
+      "bottomRightY": 577,
+      "content": "सत्त्वादिपूजा । चतुरात्मपूजा २७२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9102751905117656,
+        "minimumContentConfidenceScore": 0.7578512979632177,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 582,
+      "bottomRightX": 387,
+      "bottomRightY": 605,
+      "content": "* ब्रह्मविष्णुश्चाद्यां ध्यानानि „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8854995040229288,
+        "minimumContentConfidenceScore": 0.5640417828679034,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 609,
+      "bottomRightX": 387,
+      "bottomRightY": 633,
+      "content": "कुम्भस्थापनविधिस्तच्छोधनश्च २७३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8341756769073008,
+        "minimumContentConfidenceScore": 0.6833670458483359,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 637,
+      "bottomRightX": 387,
+      "bottomRightY": 661,
+      "content": "* कलशशब्दव्युत्पत्तिः । तल्ललचयम् „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8971497703524923,
+        "minimumContentConfidenceScore": 0.5536408535089619,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 665,
+      "bottomRightX": 387,
+      "bottomRightY": 689,
+      "content": "प्राणप्रतिष्ठा २७५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9652114638113674,
+        "minimumContentConfidenceScore": 0.9316764694520011,
+        "blockTypeConfidenceScore": 0.9999945164027223
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 693,
+      "bottomRightX": 387,
+      "bottomRightY": 717,
+      "content": "* प्रतिष्ठाशब्दव्युत्पत्तिः „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.921454760411487,
+        "minimumContentConfidenceScore": 0.776622644926758,
+        "blockTypeConfidenceScore": 0.9999903441405488
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 723,
+      "bottomRightX": 387,
+      "bottomRightY": 746,
+      "content": "गन्धाष्टकम् २७६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.87821827580264,
+        "minimumContentConfidenceScore": 0.7566509532270786,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 750,
+      "bottomRightX": 387,
+      "bottomRightY": 774,
+      "content": "* प्राणप्रतिष्ठाप्रयोगः „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9977027676158677,
+        "minimumContentConfidenceScore": 0.9939037860231875,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 163,
+      "topLeftY": 778,
+      "bottomRightX": 387,
+      "bottomRightY": 801,
+      "content": "प्राणप्रतिष्ठामन्त्रः २७७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9858498584706848,
+        "minimumContentConfidenceScore": 0.9736630947174832,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 805,
+      "bottomRightX": 387,
+      "bottomRightY": 829,
+      "content": "* प्राणप्रतिष्ठावाक्यस्य „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8652269658108117,
+        "minimumContentConfidenceScore": 0.6390972071243795,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 833,
+      "bottomRightX": 387,
+      "bottomRightY": 856,
+      "content": "मन्त्रलविचारः २७८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9684469597873961,
+        "minimumContentConfidenceScore": 0.9373008174767172,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 861,
+      "bottomRightX": 387,
+      "bottomRightY": 884,
+      "content": "* प्रतीकमेदः २८१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9368954412496562,
+        "minimumContentConfidenceScore": 0.8294640065194813,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 145,
+      "topLeftY": 888,
+      "bottomRightX": 387,
+      "bottomRightY": 913,
+      "content": "* पूजाविहती श्विनियमः २८२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7564842941473934,
+        "minimumContentConfidenceScore": 0.5413920556914672,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 74,
+      "bottomRightX": 456,
+      "bottomRightY": 95,
+      "content": "विषया:",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997324736125345,
+        "minimumContentConfidenceScore": 0.9997324736125345,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 603,
+      "topLeftY": 75,
+      "bottomRightX": 650,
+      "bottomRightY": 95,
+      "content": "पृष्ठाङ्कः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9995541679423479,
+        "minimumContentConfidenceScore": 0.9995541679423479,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 101,
+      "bottomRightX": 650,
+      "bottomRightY": 126,
+      "content": "* यन्त्रहीनपूजायां दोषः २८४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9594369262870072,
+        "minimumContentConfidenceScore": 0.8543152571735334,
+        "blockTypeConfidenceScore": 0.9999802116501774
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 130,
+      "bottomRightX": 650,
+      "bottomRightY": 153,
+      "content": "देवावाहनादि २८५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9718855019774048,
+        "minimumContentConfidenceScore": 0.9438670166727441,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 159,
+      "bottomRightX": 650,
+      "bottomRightY": 182,
+      "content": "उपचाराः २८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8562185458556679,
+        "minimumContentConfidenceScore": 0.7209566188995766,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 186,
+      "bottomRightX": 650,
+      "bottomRightY": 212,
+      "content": "* उपचारशब्दव्युत्पत्तिः „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9880027669014227,
+        "minimumContentConfidenceScore": 0.9817313823207439,
+        "blockTypeConfidenceScore": 0.9999953508594287
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 216,
+      "bottomRightX": 650,
+      "bottomRightY": 239,
+      "content": "अङ्गादिपूजा २८२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8889695022541872,
+        "minimumContentConfidenceScore": 0.8110475564125857,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 244,
+      "bottomRightX": 650,
+      "bottomRightY": 268,
+      "content": "पूजापुष्पाणि २८३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9596308383270081,
+        "minimumContentConfidenceScore": 0.9268986109553466,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 274,
+      "bottomRightX": 650,
+      "bottomRightY": 297,
+      "content": "* गन्धसुद्रालचयम् „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9797718627607696,
+        "minimumContentConfidenceScore": 0.9411792037848747,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 299,
+      "bottomRightX": 650,
+      "bottomRightY": 323,
+      "content": "* श्वान्नायाश्वपुष्पनिर्णयः „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8363592188526844,
+        "minimumContentConfidenceScore": 0.5184349793473906,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 328,
+      "bottomRightX": 650,
+      "bottomRightY": 353,
+      "content": "अङ्गदेवताध्यानम् ३०१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9883579747883472,
+        "minimumContentConfidenceScore": 0.9805250930519958,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 357,
+      "bottomRightX": 650,
+      "bottomRightY": 380,
+      "content": "लोकपालपूजा ३०२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998441620258343,
+        "minimumContentConfidenceScore": 0.9983303575650329,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 384,
+      "bottomRightX": 650,
+      "bottomRightY": 408,
+      "content": "तेषां नामादि ३०३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9888663349358214,
+        "minimumContentConfidenceScore": 0.975746858577554,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 413,
+      "bottomRightX": 650,
+      "bottomRightY": 436,
+      "content": "अग्निसंस्कारः ३०४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9773536117856747,
+        "minimumContentConfidenceScore": 0.9548425371627949,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 443,
+      "bottomRightX": 650,
+      "bottomRightY": 466,
+      "content": "* लोकपालसुद्रालचयम् „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9952702768894434,
+        "minimumContentConfidenceScore": 0.9868971615442145,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 469,
+      "bottomRightX": 650,
+      "bottomRightY": 493,
+      "content": "* अपसमर्पणमन्त्रः ३०६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9479922854671096,
+        "minimumContentConfidenceScore": 0.8465073343349099,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 496,
+      "bottomRightX": 650,
+      "bottomRightY": 519,
+      "content": "* श्वान्नायोचेतुः „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8349442841359096,
+        "minimumContentConfidenceScore": 0.5186169288693984,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 523,
+      "bottomRightX": 650,
+      "bottomRightY": 547,
+      "content": "* देवतामेदेन प्रदक्षिणनियमः „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.931103683888121,
+        "minimumContentConfidenceScore": 0.805171883922782,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 552,
+      "bottomRightX": 650,
+      "bottomRightY": 575,
+      "content": "अश्वदेवताध्यानम् । तन्त्रः ३०७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8951291623198818,
+        "minimumContentConfidenceScore": 0.6699697004362467,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 582,
+      "bottomRightX": 650,
+      "bottomRightY": 605,
+      "content": "* चत्पाकः । तत्प्रयोगः „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8994701156782827,
+        "minimumContentConfidenceScore": 0.5628043525184749,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 608,
+      "bottomRightX": 650,
+      "bottomRightY": 632,
+      "content": "* नैवेद्यश्वान्नायाश्वनियमः „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9820079816893722,
+        "minimumContentConfidenceScore": 0.9483202750787625,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 638,
+      "bottomRightX": 650,
+      "bottomRightY": 661,
+      "content": "दन्तकाष्ठम् ३०८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9691406433837089,
+        "minimumContentConfidenceScore": 0.9387872124925385,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 666,
+      "bottomRightX": 650,
+      "bottomRightY": 690,
+      "content": "* दन्तकाष्ठमानम् „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935247883885152,
+        "minimumContentConfidenceScore": 0.9888147552101445,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 695,
+      "bottomRightX": 650,
+      "bottomRightY": 717,
+      "content": "* तालमानलचयम् „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9917669323412942,
+        "minimumContentConfidenceScore": 0.9788884441790289,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 721,
+      "bottomRightX": 650,
+      "bottomRightY": 744,
+      "content": "शिखावन्त्रः । अधिवासः ३१०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8982128139657586,
+        "minimumContentConfidenceScore": 0.6317015484568872,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 423,
+      "topLeftY": 747,
+      "bottomRightX": 650,
+      "bottomRightY": 771,
+      "content": "अनन्तरकर्त्तव्यानि „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.902079764430292,
+        "minimumContentConfidenceScore": 0.8057006719616926,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 404,
+      "topLeftY": 774,
+      "bottomRightX": 650,
+      "bottomRightY": 798,
+      "content": "* अधिवासशब्दार्थः ३१२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9970783545505396,
+        "minimumContentConfidenceScore": 0.9953326068714344,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 466,
+      "topLeftY": 821,
+      "bottomRightX": 570,
+      "bottomRightY": 844,
+      "content": "# पञ्चमः पटलः",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.961820090147221,
+        "minimumContentConfidenceScore": 0.9205775053652104,
+        "blockTypeConfidenceScore": 0.5307806347728673
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 863,
+      "bottomRightX": 644,
+      "bottomRightY": 886,
+      "content": "अथ अग्निजननम् ३१३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.975409266216074,
+        "minimumContentConfidenceScore": 0.9538798178204867,
+        "blockTypeConfidenceScore": 0.9996041435176922
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 420,
+      "topLeftY": 890,
+      "bottomRightX": 644,
+      "bottomRightY": 914,
+      "content": "कुम्भसंस्कारविधिः „",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9491867304231509,
+        "minimumContentConfidenceScore": 0.8996176479526856,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    }
+  ]
+}

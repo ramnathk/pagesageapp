@@ -1,0 +1,353 @@
+{
+  "index": 45,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1017,
+    "width": 728
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9418027398423604,
+    "minimumPageConfidenceScore": 0.1620423734810842
+  },
+  "blocks": [
+    {
+      "topLeftX": 134,
+      "topLeftY": 69,
+      "bottomRightX": 160,
+      "bottomRightY": 87,
+      "content": "८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.6170580102537165,
+        "minimumContentConfidenceScore": 0.6170580102537165,
+        "blockTypeConfidenceScore": 0.9996251534927764
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 328,
+      "topLeftY": 64,
+      "bottomRightX": 436,
+      "bottomRightY": 89,
+      "content": "शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.95385431677554,
+        "minimumContentConfidenceScore": 0.9348763807244095,
+        "blockTypeConfidenceScore": 0.877157135887252
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 100,
+      "bottomRightX": 542,
+      "bottomRightY": 132,
+      "content": "यस्य मध्ये दकारोऽथ क्रोधो वा मूढैनि द्विधा ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9105253679766171,
+        "minimumContentConfidenceScore": 0.6842140802131907,
+        "blockTypeConfidenceScore": 0.9968995911833268
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 138,
+      "bottomRightX": 562,
+      "bottomRightY": 170,
+      "content": "अस्त्रं तिष्ठति मन्त्रः स तिरस्कृत उदाहृतः ॥ ८२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.924370103146786,
+        "minimumContentConfidenceScore": 0.4561393728918257,
+        "blockTypeConfidenceScore": 0.9995730554646082
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 174,
+      "bottomRightX": 517,
+      "bottomRightY": 205,
+      "content": "भ्योदयं ऋदये शीर्षे वषडस्त्रञ्च च मध्यतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8369474071123653,
+        "minimumContentConfidenceScore": 0.45421139452128567,
+        "blockTypeConfidenceScore": 0.9999747282700929
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 210,
+      "bottomRightX": 595,
+      "bottomRightY": 241,
+      "content": "यस्यासी मेदितो मन्त्रस्याज्यः सिद्धिषु सूरिभिः ॥ ८३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8976139960631034,
+        "minimumContentConfidenceScore": 0.7136842249147496,
+        "blockTypeConfidenceScore": 0.9999715097912857
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 189,
+      "topLeftY": 247,
+      "bottomRightX": 547,
+      "bottomRightY": 278,
+      "content": "विवर्णी हंसहीनो यः सुषुप्तः स उदाहृतः ॥ ८४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9576552665184278,
+        "minimumContentConfidenceScore": 0.7249359287869284,
+        "blockTypeConfidenceScore": 0.999782490366635
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 292,
+      "bottomRightX": 635,
+      "bottomRightY": 348,
+      "content": "यस्येति । क्रोधो ऋ$^{०}$ बीजं मध्ये दकारक्रोधयोरविकल्पः । मूढैनि अन्ते ।\nद्विधा अस्तमिति सम्बन्धः । मध्यान्तयोः समुच्चयः । तदुक्तं पिङ्गलामते—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.912871028756962,
+        "minimumContentConfidenceScore": 0.5235881448671602,
+        "blockTypeConfidenceScore": 0.9983634358456369
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 351,
+      "bottomRightX": 513,
+      "bottomRightY": 376,
+      "content": "दकारः क्रोधबीजं वा यस्य मध्ये व्यवस्थितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9899801815352832,
+        "minimumContentConfidenceScore": 0.9490555294880657,
+        "blockTypeConfidenceScore": 0.9987726987655388
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 380,
+      "bottomRightX": 585,
+      "bottomRightY": 405,
+      "content": "फड् दयञ्च स्थितं प्रान्ते यस्याणोः स तिरस्कृतः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9054965972664835,
+        "minimumContentConfidenceScore": 0.5602214120402693,
+        "blockTypeConfidenceScore": 0.9999803308534772
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 161,
+      "topLeftY": 408,
+      "bottomRightX": 509,
+      "bottomRightY": 434,
+      "content": "अन्यत्रापि—यस्य मध्ये दकारस्तु क्रोधबीजं ऋदि स्थितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9649253317598449,
+        "minimumContentConfidenceScore": 0.8850081040628215,
+        "blockTypeConfidenceScore": 0.9994070471937035
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 436,
+      "bottomRightX": 603,
+      "bottomRightY": 463,
+      "content": "द्विधा चान्ते च फट्कारः स्याद् यस्य स तिरस्कृतः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.980151797367629,
+        "minimumContentConfidenceScore": 0.821928909599511,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 464,
+      "bottomRightX": 422,
+      "bottomRightY": 491,
+      "content": "तन्त्रान्तरे “पराभूतास्तिरस्कृताः” इति ॥ ८२ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9582157016695071,
+        "minimumContentConfidenceScore": 0.8451661080804578,
+        "blockTypeConfidenceScore": 0.9993239446663632
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 495,
+      "bottomRightX": 635,
+      "bottomRightY": 551,
+      "content": "भ्योदयं प्रसुखे शीर्षे वषडस्त्रञ्च मध्यत इति । शीर्षे अन्ते वषट् । अस्तं ऋः\nमध्यतः । यन्मन्त्रमुक्तावलयाम्—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9441350453800785,
+        "minimumContentConfidenceScore": 0.4793678873490426,
+        "blockTypeConfidenceScore": 0.999964238492877
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 553,
+      "bottomRightX": 464,
+      "bottomRightY": 578,
+      "content": "अस्त्रवर्णेदयं मध्ये वषडन्ते तथैव च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9668458614318044,
+        "minimumContentConfidenceScore": 0.8278700373161605,
+        "blockTypeConfidenceScore": 0.9997621148606896
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 581,
+      "bottomRightX": 580,
+      "bottomRightY": 608,
+      "content": "यस्य मन्त्रस्य भिन्नोऽसौ विच्छेदः सिद्धिवर्जितः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9088063194157856,
+        "minimumContentConfidenceScore": 0.5947509933084155,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 611,
+      "bottomRightX": 477,
+      "bottomRightY": 636,
+      "content": "पिङ्गलामतेऽपि—अस्त्रवर्णेदयं मध्ये वषडन्ते तथादितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9984658490683417,
+        "minimumContentConfidenceScore": 0.9968385020512266,
+        "blockTypeConfidenceScore": 0.9999914170043662
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 639,
+      "bottomRightX": 571,
+      "bottomRightY": 665,
+      "content": "अउमाः खुरसी मन्त्रो मेदितः परिकीर्तितः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8890924414364489,
+        "minimumContentConfidenceScore": 0.5209242767238209,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 668,
+      "bottomRightX": 635,
+      "bottomRightY": 749,
+      "content": "अथ मन्त्रांशकबीजविवरणमित्युपक्रम्य तत्रैव व्याख्यातम् । अस्तं ऋः । अउमाः\nॐकारः । कैचन “भ्योदयं ऋदये शीर्षे वषडाव् च मध्यतः” इति पठन्ति । अन्ते च\n“वषट् वीषट् च मध्यतः” इति पठन्ति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9440500747704871,
+        "minimumContentConfidenceScore": 0.5388398734101345,
+        "blockTypeConfidenceScore": 0.999910362648254
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 752,
+      "bottomRightX": 464,
+      "bottomRightY": 778,
+      "content": "अन्यत्र—“भिन्नतां नौता मेदिताः” इति ॥ ८३ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9614821944129746,
+        "minimumContentConfidenceScore": 0.793285111783741,
+        "blockTypeConfidenceScore": 0.9998343265353449
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 165,
+      "topLeftY": 784,
+      "bottomRightX": 588,
+      "bottomRightY": 813,
+      "content": "त्रिवर्णे इति । त्रिवर्णत्वं हंसहीनत्वमेकस्वेव । तदुक्तं पिङ्गलामते—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9356752606996753,
+        "minimumContentConfidenceScore": 0.7277472918875202,
+        "blockTypeConfidenceScore": 0.9999548217221015
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 814,
+      "bottomRightX": 477,
+      "bottomRightY": 840,
+      "content": "वर्णत्रयं भवेद् यत्र हंसहीनं स शशुना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8803739827428851,
+        "minimumContentConfidenceScore": 0.5905559298482091,
+        "blockTypeConfidenceScore": 0.9999901057270286
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 843,
+      "bottomRightX": 553,
+      "bottomRightY": 869,
+      "content": "सुषुप्त इति सिद्धान्ते प्रोक्तोऽभीष्टफलापहः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9783699021688079,
+        "minimumContentConfidenceScore": 0.9001549084717007,
+        "blockTypeConfidenceScore": 0.9999985694905718
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 136,
+      "topLeftY": 877,
+      "bottomRightX": 273,
+      "bottomRightY": 901,
+      "content": "मन्त्रमुक्तावलयामपि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.993317697240457,
+        "minimumContentConfidenceScore": 0.993317697240457,
+        "blockTypeConfidenceScore": 0.967586808954913
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 904,
+      "bottomRightX": 488,
+      "bottomRightY": 930,
+      "content": "वर्णत्रयात्मको मन्त्रो यस्तु हंसविवर्जितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8482431418094907,
+        "minimumContentConfidenceScore": 0.5348410961424289,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 235,
+      "topLeftY": 934,
+      "bottomRightX": 547,
+      "bottomRightY": 960,
+      "content": "प्रसुप्तः स तु विच्छेदः सव्यैसिद्धिफलापहः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9706417869373563,
+        "minimumContentConfidenceScore": 0.8017884630822909,
+        "blockTypeConfidenceScore": 0.9999928474936721
+      },
+      "type": "text"
+    }
+  ]
+}

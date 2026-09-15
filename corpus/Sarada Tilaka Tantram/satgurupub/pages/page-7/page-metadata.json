@@ -1,0 +1,106 @@
+{
+  "index": 6,
+  "dimensions": {
+    "dpi": 116,
+    "height": 1018,
+    "width": 681
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9526413878578742,
+    "minimumPageConfidenceScore": 0.2613558957441196,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 187,
+      "topLeftY": 65,
+      "bottomRightX": 533,
+      "bottomRightY": 88,
+      "content": "SRI GARIBDAS ORIENTAL SERIES-82",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999140130652897,
+        "minimumContentConfidenceScore": 0.999769556947737,
+        "blockTypeConfidenceScore": 0.9483776451596136
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 126,
+      "topLeftY": 139,
+      "bottomRightX": 594,
+      "bottomRightY": 223,
+      "content": "# THE\nSARDĀ-TILAKA TANTRAM",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9293968650667743,
+        "minimumContentConfidenceScore": 0.8385734232234194,
+        "blockTypeConfidenceScore": 0.9999486234366107
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 370,
+      "topLeftY": 277,
+      "bottomRightX": 641,
+      "bottomRightY": 405,
+      "content": "WITH BEST COMPLIMENTS\nFrom : Indian Books Centre",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9315057653174184,
+        "minimumContentConfidenceScore": 0.3888503295976013,
+        "blockTypeConfidenceScore": 0.8509044997329918
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 190,
+      "topLeftY": 458,
+      "bottomRightX": 538,
+      "bottomRightY": 510,
+      "content": "ENGLISH TRANSLATION\nWITH NOTES AND YANTRAS",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9994996015804768,
+        "minimumContentConfidenceScore": 0.9974740837015315,
+        "blockTypeConfidenceScore": 0.5621061059737297
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 533,
+      "bottomRightX": 512,
+      "bottomRightY": 578,
+      "content": "By\nA BOARD OF SCHOLARS",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998961646743579,
+        "minimumContentConfidenceScore": 0.9996524466813583,
+        "blockTypeConfidenceScore": 0.9975266983576416
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 196,
+      "topLeftY": 812,
+      "bottomRightX": 547,
+      "bottomRightY": 836,
+      "content": "SRI SATGURU PUBLICATIONS",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9997716484106425,
+        "minimumContentConfidenceScore": 0.9993245399981685,
+        "blockTypeConfidenceScore": 0.9959937546981726
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 245,
+      "topLeftY": 840,
+      "bottomRightX": 483,
+      "bottomRightY": 908,
+      "content": "A Division of\nINDIAN BOOKS CENTRE\nDELHI-INDIA.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9960337676488117,
+        "minimumContentConfidenceScore": 0.964422075834113,
+        "blockTypeConfidenceScore": 0.9987284636608367
+      },
+      "type": "text"
+    }
+  ]
+}

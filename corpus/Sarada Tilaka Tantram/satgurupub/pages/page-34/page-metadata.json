@@ -1,0 +1,106 @@
+{
+  "index": 33,
+  "dimensions": {
+    "dpi": 113,
+    "height": 1018,
+    "width": 697
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9663647973301737,
+    "minimumPageConfidenceScore": 0.22808892266920155,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 113,
+      "topLeftY": 49,
+      "bottomRightX": 136,
+      "bottomRightY": 68,
+      "content": "18",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9998139489254385,
+        "minimumContentConfidenceScore": 0.9998139489254385,
+        "blockTypeConfidenceScore": 0.9999986795306304
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 530,
+      "topLeftY": 39,
+      "bottomRightX": 651,
+      "bottomRightY": 62,
+      "content": "Śāradātilakam",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9756424437638941,
+        "minimumContentConfidenceScore": 0.9756424437638941,
+        "blockTypeConfidenceScore": 0.9999551071380681
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 86,
+      "bottomRightX": 654,
+      "bottomRightY": 156,
+      "content": "70. Sthānabhrasṭha Nisneha\nVikala Pīḍitā (50)\nAtivṛddha",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9648262790851752,
+        "minimumContentConfidenceScore": 0.9122122425128965,
+        "blockTypeConfidenceScore": 0.943095804724872
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 150,
+      "topLeftY": 156,
+      "bottomRightX": 491,
+      "bottomRightY": 184,
+      "content": "One by one the mistakes will be explained.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999750650224619,
+        "minimumContentConfidenceScore": 0.9999167988406579,
+        "blockTypeConfidenceScore": 0.9996391645223985
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 190,
+      "bottomRightX": 657,
+      "bottomRightY": 789,
+      "content": "71. *Chinna* is one which looses or gets addition of letter in the beginning, in the middle or in the ending which results in fourty five divisions.\n72. *Ruddha* is one which has two 'ल', in the face in the middle or in the ending which destabilises the Upāsaka's wealth and welfare.\n73. Śaktihīna is one which does not consists Māyābija (Bhuvaneśvari) Tritatva, (हूं Kāra) शब (फें Kara) in the middle.\n74. *Parāṇmukha* is one which does not consists Kāmabija in the beginning, Māyābija or 'क्रों' कार in the ending and having 'हो'.\n75. *Badhira* is one which does not consists 'सः' in the beginning, in the middle or in the ending.\n76. Netrahīna is one which consists five letters without र, ह, स, resulting in the difficulties and worries for Upāsaka.\n77. Kīlita is one which does not consist the Svarūpa (Original form) हों, ऐं, स हों, फें हूं, शक्तिबीज and the word 'नमामि'.\n78. Stambhita is one which consists one 'फट्' or one 'ल' in the middle and 2 फट् or 2 ल Kāras in the ending, resulting in the obstructions for Siddhi.\n79. *Dagdha* is one which consists र or य in the beginning resulting in 7 kinds.\n80. *Trasta* is one with which 'फट्' Kāra is found 2, 3, 6, 8 letters joined with.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9821509055521985,
+        "minimumContentConfidenceScore": 0.45935514778987746,
+        "blockTypeConfidenceScore": 0.9940432826987379
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 150,
+      "topLeftY": 799,
+      "bottomRightX": 657,
+      "bottomRightY": 844,
+      "content": "*Bhita* is one which does not consist शों or ह or स in the beginning.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9579992326342962,
+        "minimumContentConfidenceScore": 0.6039000878132436,
+        "blockTypeConfidenceScore": 0.9981030515210313
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 113,
+      "topLeftY": 852,
+      "bottomRightX": 657,
+      "bottomRightY": 948,
+      "content": "81. *Malina* is one which consists 4 'म' Kāras in the beginning, middle and ending.\n82. *Tiraskṛta* is one which consists 'द' or हूं in the middle or two 'हः' in the ending.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9906630476982556,
+        "minimumContentConfidenceScore": 0.8566969729903,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "list"
+    }
+  ]
+}

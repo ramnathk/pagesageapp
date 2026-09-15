@@ -1,0 +1,80 @@
+{
+  "index": 85,
+  "dimensions": {
+    "dpi": 118,
+    "height": 1022,
+    "width": 733
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9483391760973389,
+    "minimumPageConfidenceScore": 0.22359890392318835,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 121,
+      "topLeftY": 29,
+      "bottomRightX": 145,
+      "bottomRightY": 49,
+      "content": "70",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999638808887751,
+        "minimumContentConfidenceScore": 0.9999638808887751,
+        "blockTypeConfidenceScore": 0.999893499877126
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 574,
+      "topLeftY": 15,
+      "bottomRightX": 700,
+      "bottomRightY": 45,
+      "content": "Śāradātilakam",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9605568988747089,
+        "minimumContentConfidenceScore": 0.9605568988747089,
+        "blockTypeConfidenceScore": 0.9996193283639787
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 61,
+      "bottomRightX": 700,
+      "bottomRightY": 141,
+      "content": "163. Bad smell coming from the fire will give worries to Hota (Sacrifier) The fire, flaming pieces results in the death and poverty.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9935374785742639,
+        "minimumContentConfidenceScore": 0.8695516403785278,
+        "blockTypeConfidenceScore": 0.7052728877804045
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 151,
+      "bottomRightX": 697,
+      "bottomRightY": 203,
+      "content": "164. The fire colouring like wings of parrot results in a great loss of horses, and cows very soon.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9999255203747556,
+        "minimumContentConfidenceScore": 0.9991674825725222,
+        "blockTypeConfidenceScore": 0.9999763971175267
+      },
+      "type": "list"
+    },
+    {
+      "topLeftX": 121,
+      "topLeftY": 219,
+      "bottomRightX": 697,
+      "bottomRightY": 269,
+      "content": "165. For these drawbacks Deśika shall do the Prāyascitta i.e. twenty five Āhutis by ghee, with Mūlantras.",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9663052072053789,
+        "minimumContentConfidenceScore": 0.6908793813507211,
+        "blockTypeConfidenceScore": 0.9999884368330701
+      },
+      "type": "list"
+    }
+  ]
+}

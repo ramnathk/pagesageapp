@@ -1,0 +1,10 @@
+well-decorated by Ṣatkoṇa under the eternal tree (Kalpa). Dhyāna :—She shall be meditated as seated on two lotuses placed one above the other on a beautiful throne placed on the pericarp, decorated by a Ṣatkoṇa (hexagon). The seat is placed on a jewelled altar under a charming canopy under a Kalpa tree, in the middle of a forest of Pārijāta trees.
+
+91. Meditate on the premordial Śakti. She is golden lotus in colour, leaning forward due to her large breasts. She is adorned with jewelled two-rings, girdles, neckchains, etc. She has a jewelled crown on her head and three eyes. In her lotus hands she has a bow, a noose, two lotuses, a goad, and flowery arrows.
+92. She is surrounded by her maidens, who have large breasts and are carrying fly-whisks, boxes containing betal leaves, and mirrors. Devi is looking at her votary with eyes which are raining, as it were a shower of nectar on him.
+93. Twelve lakhs—Japa, 12000 Ahutis. Homa by Bilva and Aragvadha Samits mixed with sweets.
+94. Japa-flowers also may be used for Homa and teacher shall be pacified by charity of money. Sakti shall be worshipped upon the Pitha of Hillekha.
+95. Laksm etc. shall be worshipped in Agneya etc. directions. She is like gold in colour and she has two lotuses and Vara-Abhaya gestures
+96. (She is with) Hari having wheel, conch, Gada, lotus and golden colour, She has Pasa, Ankusa, Abhaya and Vara, and Japared in colour.
+97. She is with Hara having, Mṛga, Tanka, Abhaya and Vara gestures and golden colour and She carries blue-lotus and ruby-coloured.
+98 & 99. Thus Laksm and Visnu, Gauri and Hara, Rati and Smara are to be worshipped all round her beginning from the south eastern corner and, two games conch and lotus are to be worshipped on either side, and the Lokapalas are to be worshipped in their feminine aspects.

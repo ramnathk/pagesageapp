@@ -1,0 +1,379 @@
+{
+  "index": 33,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 734
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9239832249324169,
+    "minimumPageConfidenceScore": 0.16556094581798744
+  },
+  "blocks": [
+    {
+      "topLeftX": 172,
+      "topLeftY": 75,
+      "bottomRightX": 206,
+      "bottomRightY": 97,
+      "content": "२८६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7720645996790029,
+        "minimumContentConfidenceScore": 0.7720645996790029,
+        "blockTypeConfidenceScore": 0.9988472444559063
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 378,
+      "topLeftY": 72,
+      "bottomRightX": 485,
+      "bottomRightY": 97,
+      "content": "शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8413654248824499,
+        "minimumContentConfidenceScore": 0.7759444409084881,
+        "blockTypeConfidenceScore": 0.9874850545290321
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 229,
+      "topLeftY": 111,
+      "bottomRightX": 534,
+      "bottomRightY": 142,
+      "content": "संख्यापनं सन्निधानं सन्निरोधमनन्तरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8974865185566521,
+        "minimumContentConfidenceScore": 0.7956002449476647,
+        "blockTypeConfidenceScore": 0.9506342878214703
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 231,
+      "topLeftY": 147,
+      "bottomRightX": 587,
+      "bottomRightY": 181,
+      "content": "सकलीकरणं पश्चाद् विदध्यादवगुण्ठनम् ॥ ८०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9076958868337043,
+        "minimumContentConfidenceScore": 0.7886334393430654,
+        "blockTypeConfidenceScore": 0.9999651921008026
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 231,
+      "topLeftY": 183,
+      "bottomRightX": 550,
+      "bottomRightY": 215,
+      "content": "चन्द्रतीकरणं कृत्वा कुर्वीत परमीक्षितम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.785864524451803,
+        "minimumContentConfidenceScore": 0.5446213047237345,
+        "blockTypeConfidenceScore": 0.9999817613105537
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 231,
+      "topLeftY": 219,
+      "bottomRightX": 606,
+      "bottomRightY": 252,
+      "content": "क्रमादितानि कुर्वीत स्वमुद्राभिः समाहितः ॥ ८१",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9331539445789595,
+        "minimumContentConfidenceScore": 0.7385558936159119,
+        "blockTypeConfidenceScore": 0.999960066482082
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 175,
+      "topLeftY": 256,
+      "bottomRightX": 511,
+      "bottomRightY": 280,
+      "content": "इदमावाहनादि शालग्रामादी न काव्यम् । यदाहुः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8698614186431585,
+        "minimumContentConfidenceScore": 0.6773427236422576,
+        "blockTypeConfidenceScore": 0.9988460758849678
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 276,
+      "topLeftY": 283,
+      "bottomRightX": 545,
+      "bottomRightY": 308,
+      "content": "शालग्रामि स्वावरे वाऽऽवाहनं न विसर्जनम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8940593905067175,
+        "minimumContentConfidenceScore": 0.5882297834044775,
+        "blockTypeConfidenceScore": 0.9998166897235152
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 276,
+      "topLeftY": 311,
+      "bottomRightX": 601,
+      "bottomRightY": 336,
+      "content": "शालग्रामशिलादी यन्त्रित्वं सन्निहितो हरिः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9200094598983647,
+        "minimumContentConfidenceScore": 0.5570395172454963,
+        "blockTypeConfidenceScore": 0.9999997615814777
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 197,
+      "topLeftY": 339,
+      "bottomRightX": 528,
+      "bottomRightY": 365,
+      "content": "चन्द्रत्रापि—उदासावाहने न स्तः स्थिरायामुद्रवार्चने ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.805544021835872,
+        "minimumContentConfidenceScore": 0.5258791028433474,
+        "blockTypeConfidenceScore": 0.9999638808887751
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 276,
+      "topLeftY": 368,
+      "bottomRightX": 595,
+      "bottomRightY": 394,
+      "content": "चन्द्रिरायां विकल्पः स्यात् स्वप्निले तु भवेद् हयम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8433938158615639,
+        "minimumContentConfidenceScore": 0.5604079761527704,
+        "blockTypeConfidenceScore": 0.9999983310727032
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 276,
+      "topLeftY": 396,
+      "bottomRightX": 564,
+      "bottomRightY": 421,
+      "content": "शालग्रामार्चने नैव ज्ञावाहनविसर्जने । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9565441944050651,
+        "minimumContentConfidenceScore": 0.8153894133892244,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 175,
+      "topLeftY": 424,
+      "bottomRightX": 674,
+      "bottomRightY": 505,
+      "content": "चन्द्र पञ्चायतनपञ्चे प्रत्येकं देवतानामावाहनं ततः प्रत्येकं देवतानां स्थापनमिति\nपदार्थानुसमयो वा उतावाहनादि नैवेद्यान्तम् एकत्र समाप्य पञ्चादेवमन्यत्रेति\nकाण्डानुसमय इति संशये चन्द्र काण्डानुसमय इति सिद्धान्तः । यतः—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8883285181052022,
+        "minimumContentConfidenceScore": 0.5030565114016362,
+        "blockTypeConfidenceScore": 0.9999716289935482
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 276,
+      "topLeftY": 510,
+      "bottomRightX": 618,
+      "bottomRightY": 535,
+      "content": "सुखे पुष्पाच्छ्रलिं दत्त्वा गणेशाद्यर्चनं भवेत् । इत्युक्तम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8594817648572463,
+        "minimumContentConfidenceScore": 0.4960683302649132,
+        "blockTypeConfidenceScore": 0.9999506497906105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 537,
+      "bottomRightX": 674,
+      "bottomRightY": 591,
+      "content": "तत्रार्चनशब्दः पूजावाचकः सा चाऽऽवाहनादिनैवेद्यान्ता । इदश्च पञ्चमाध्याये\nहितीयचरणे “वचनातु परित्याख्यान्तम्” इत्यधिकरणे सिद्धान्तितम् ॥ ८८ ॥ ८८ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9209225329780373,
+        "minimumContentConfidenceScore": 0.6307248428361347,
+        "blockTypeConfidenceScore": 0.9999970197767496
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 204,
+      "topLeftY": 594,
+      "bottomRightX": 674,
+      "bottomRightY": 620,
+      "content": "सुधोः संख्यापनं विदध्यादिति सम्बन्धः । संख्यापनं स्थापनम् । तत् स्थापित्या ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8857750383776568,
+        "minimumContentConfidenceScore": 0.4321365220533263,
+        "blockTypeConfidenceScore": 0.9998968945989909
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 206,
+      "topLeftY": 624,
+      "bottomRightX": 273,
+      "bottomRightY": 648,
+      "content": "श्लोकसु—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7387264349486102,
+        "minimumContentConfidenceScore": 0.7387264349486102,
+        "blockTypeConfidenceScore": 0.9933527866658095
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 277,
+      "topLeftY": 649,
+      "bottomRightX": 590,
+      "bottomRightY": 675,
+      "content": "तवेद्यं महिमामूर्तिस्तस्यां त्वां सत्वैर्गं प्रभो[विमो] ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7668332738564173,
+        "minimumContentConfidenceScore": 0.5145541490696559,
+        "blockTypeConfidenceScore": 0.999804177492423
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 678,
+      "bottomRightX": 591,
+      "bottomRightY": 703,
+      "content": "भक्तिस्तेहसमाकृष्टं दीपवत् स्थापयाम्यहम् ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.914930543728176,
+        "minimumContentConfidenceScore": 0.5776544425502043,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 177,
+      "topLeftY": 706,
+      "bottomRightX": 641,
+      "bottomRightY": 733,
+      "content": "सुधोरित्यनेनासनोपवेशने कर्तव्ये इत्युक्तं भवति । तद् यथा मूलमन्त्रान्ते—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9570381043952219,
+        "minimumContentConfidenceScore": 0.8003351548291913,
+        "blockTypeConfidenceScore": 0.9999969005680498
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 735,
+      "bottomRightX": 536,
+      "bottomRightY": 760,
+      "content": "सत्वैान्तर्यामिणे देव सत्वैर्वोजमयं शुभम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8665709561745842,
+        "minimumContentConfidenceScore": 0.6983996469317899,
+        "blockTypeConfidenceScore": 0.9999861719135179
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 763,
+      "bottomRightX": 532,
+      "bottomRightY": 788,
+      "content": "स्वात्मस्वाय परं शुद्धमासनं कल्पयाम्यहम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8200904520350244,
+        "minimumContentConfidenceScore": 0.5913909233543426,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 177,
+      "topLeftY": 793,
+      "bottomRightX": 453,
+      "bottomRightY": 816,
+      "content": "शासनं शङ्खाय नमः । ततो मूलमन्त्रान्ते—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.893261108013569,
+        "minimumContentConfidenceScore": 0.42408145719842183,
+        "blockTypeConfidenceScore": 0.9999821189265068
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 819,
+      "bottomRightX": 541,
+      "bottomRightY": 845,
+      "content": "चन्द्रिन् वरासने देव सुखासीनोऽचरात्मक ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8583530804532129,
+        "minimumContentConfidenceScore": 0.5932435604908565,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 278,
+      "topLeftY": 848,
+      "bottomRightX": 507,
+      "bottomRightY": 871,
+      "content": "प्रतिष्ठितो भवेद्यं त्वं प्रसीद परमेश्वर ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9361975438100187,
+        "minimumContentConfidenceScore": 0.7929571948371986,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 176,
+      "topLeftY": 875,
+      "bottomRightX": 674,
+      "bottomRightY": 901,
+      "content": "उपविष्टो भव नमः । सन्निधानं नैकव्यावस्थानप्रार्थनम् । तत् सन्निधापिन्या ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9771708682658898,
+        "minimumContentConfidenceScore": 0.9136791013934016,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 177,
+      "topLeftY": 904,
+      "bottomRightX": 524,
+      "bottomRightY": 929,
+      "content": "श्लोकसु— चनन्या तव देवेश मूर्तिशक्तिरियं प्रभो ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9208712829542032,
+        "minimumContentConfidenceScore": 0.7832728312915811,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 277,
+      "topLeftY": 932,
+      "bottomRightX": 582,
+      "bottomRightY": 957,
+      "content": "साविध्यं कुरु तस्यां त्वं भक्तानुग्रहतत्पर ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8533730757239711,
+        "minimumContentConfidenceScore": 0.482093609514684,
+        "blockTypeConfidenceScore": 0.9999965429424904
+      },
+      "type": "text"
+    }
+  ]
+}

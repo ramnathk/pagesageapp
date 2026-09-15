@@ -1,0 +1,405 @@
+{
+  "index": 25,
+  "dimensions": {
+    "dpi": 123,
+    "height": 1019,
+    "width": 733
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9298796561831276,
+    "minimumPageConfidenceScore": 0.15138080362241088
+  },
+  "blocks": [
+    {
+      "topLeftX": 160,
+      "topLeftY": 82,
+      "bottomRightX": 194,
+      "bottomRightY": 103,
+      "content": "७६४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7169513605622737,
+        "minimumContentConfidenceScore": 0.7169513605622737,
+        "blockTypeConfidenceScore": 0.9980953660002857
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 359,
+      "topLeftY": 79,
+      "bottomRightX": 466,
+      "bottomRightY": 103,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7332774217133993,
+        "minimumContentConfidenceScore": 0.5900394402052503,
+        "blockTypeConfidenceScore": 0.9568814278093776
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 213,
+      "topLeftY": 116,
+      "bottomRightX": 553,
+      "bottomRightY": 150,
+      "content": "राजसं ध्यानमाख्यातं धर्मकामार्थसिद्धिदम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9581950191714901,
+        "minimumContentConfidenceScore": 0.8669717339889464,
+        "blockTypeConfidenceScore": 0.9985950685216209
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 153,
+      "bottomRightX": 548,
+      "bottomRightY": 182,
+      "content": "तामसं शत्रुशमनं कृत्वाभूतग्रहपहम् ॥ ५४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9176948753721078,
+        "minimumContentConfidenceScore": 0.6856092483344751,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 216,
+      "topLeftY": 183,
+      "bottomRightX": 548,
+      "bottomRightY": 211,
+      "content": "वर्णलङ् जपेन्मन्त्रं हविष्याशी जितेन्द्रियः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8656606062858054,
+        "minimumContentConfidenceScore": 0.7216904688035457,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 213,
+      "bottomRightX": 533,
+      "bottomRightY": 244,
+      "content": "तदृशांशं प्रजुहृयात्तिलेर्मधुरसंयुतैः ॥ ५५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8563099314187581,
+        "minimumContentConfidenceScore": 0.7010865342259763,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 246,
+      "bottomRightX": 533,
+      "bottomRightY": 277,
+      "content": "धर्माधर्मादिभिः कृपे पौटे पङ्कजशोभिते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7421331412461913,
+        "minimumContentConfidenceScore": 0.45896013875194974,
+        "blockTypeConfidenceScore": 0.9999988079084972
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 279,
+      "bottomRightX": 564,
+      "bottomRightY": 308,
+      "content": "षट्कोणान्तस्त्रिकोणस्थव्योमपङ्कजसंयुते ॥ ५६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9216569484294236,
+        "minimumContentConfidenceScore": 0.7652665764671488,
+        "blockTypeConfidenceScore": 0.9999961853172863
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 309,
+      "bottomRightX": 514,
+      "bottomRightY": 342,
+      "content": "वटुकं पूजयेदेवं मूर्तिं मूलेन कल्पयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9508604226734237,
+        "minimumContentConfidenceScore": 0.924637062875929,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 343,
+      "bottomRightX": 548,
+      "bottomRightY": 370,
+      "content": "मूलादिसद्योजातेन देवमावाहयेत्ततः ॥ ५७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9493447502832814,
+        "minimumContentConfidenceScore": 0.849622214922276,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 372,
+      "bottomRightX": 503,
+      "bottomRightY": 402,
+      "content": "वामदेवेन मन्त्रेण स्थापयेत्परमेश्वरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9800334203546353,
+        "minimumContentConfidenceScore": 0.9463097873164538,
+        "blockTypeConfidenceScore": 0.9999964237340748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 403,
+      "bottomRightX": 569,
+      "bottomRightY": 434,
+      "content": "मूलमन्त्रेण कर्तव्यं साच्चिध्यं तदनन्तरम् ॥ ५८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9240479360054525,
+        "minimumContentConfidenceScore": 0.5643559522710083,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 436,
+      "bottomRightX": 545,
+      "bottomRightY": 465,
+      "content": "चघोरेण सुधीः कुर्यात् सन्निरोधमनन्तरम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.823488086343042,
+        "minimumContentConfidenceScore": 0.5847047965855149,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 466,
+      "bottomRightX": 571,
+      "bottomRightY": 498,
+      "content": "पुरुषाख्येन मनुना योनिमुद्रां प्रदर्शयेत् ॥ ५९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.965194335042748,
+        "minimumContentConfidenceScore": 0.8896399035739431,
+        "blockTypeConfidenceScore": 0.9999998807907247
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 501,
+      "bottomRightX": 522,
+      "bottomRightY": 531,
+      "content": "देवाय वन्दनं कुर्याद्देशानेन समाहितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9484083813610189,
+        "minimumContentConfidenceScore": 0.7890011084363485,
+        "blockTypeConfidenceScore": 0.9999938011552557
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 215,
+      "topLeftY": 532,
+      "bottomRightX": 566,
+      "bottomRightY": 564,
+      "content": "एतत्सर्वं विधातव्यं तत्तन्मुद्राभिरादरात् ॥ ६०",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9440966649866323,
+        "minimumContentConfidenceScore": 0.8240439222172797,
+        "blockTypeConfidenceScore": 0.999994397195003
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 568,
+      "bottomRightX": 589,
+      "bottomRightY": 597,
+      "content": "स्वयोरन्ये । अत्र ध्यानानन्तरं उमरुकमुद्रां दर्शयेत् । तत्त्वचर्यं तु—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7768826964895753,
+        "minimumContentConfidenceScore": 0.36499404141913233,
+        "blockTypeConfidenceScore": 0.999488139021293
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 255,
+      "topLeftY": 599,
+      "bottomRightX": 533,
+      "bottomRightY": 625,
+      "content": "सृष्टिं सृजियिलां वध्वा द्वैषदुच्छ्रितमध्यमाम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.773147819612069,
+        "minimumContentConfidenceScore": 0.4716747150973715,
+        "blockTypeConfidenceScore": 0.9998502955441295
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 255,
+      "topLeftY": 626,
+      "bottomRightX": 500,
+      "bottomRightY": 655,
+      "content": "दक्षिणादूर्ध्वमुचम्य कर्णदेशे प्रचालयेत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8455550939522726,
+        "minimumContentConfidenceScore": 0.648203197948408,
+        "blockTypeConfidenceScore": 0.9999996423722521
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 255,
+      "topLeftY": 657,
+      "bottomRightX": 635,
+      "bottomRightY": 683,
+      "content": "एषा मुद्रा उमरुका सर्वविघ्नविनाशिनी ॥ इति ॥ ५३॥५४॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9694360201666187,
+        "minimumContentConfidenceScore": 0.8972380716921796,
+        "blockTypeConfidenceScore": 0.9999915362117302
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 183,
+      "topLeftY": 683,
+      "bottomRightX": 400,
+      "bottomRightY": 710,
+      "content": "वर्णलङ् एकविंशतिलचम् ॥ ५५॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.964219696602471,
+        "minimumContentConfidenceScore": 0.921823390856003,
+        "blockTypeConfidenceScore": 0.9973659937810844
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 713,
+      "bottomRightX": 652,
+      "bottomRightY": 740,
+      "content": "कृपे पौटे इति । चतुर्थीक्षप्रकारेण । नलत्र पीठशक्तयः । कीहृथे",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8255927995829445,
+        "minimumContentConfidenceScore": 0.4660534656186987,
+        "blockTypeConfidenceScore": 0.999802390054013
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 741,
+      "bottomRightX": 651,
+      "bottomRightY": 768,
+      "content": "पौटे । षट्कोणान्तस्त्रिकोणस्थव्योमपङ्कजसंयुते । पुनः कीहृथे । पङ्कजशोभिते ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.998525081561622,
+        "minimumContentConfidenceScore": 0.9944534127043686,
+        "blockTypeConfidenceScore": 0.9999948740268748
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 770,
+      "bottomRightX": 652,
+      "bottomRightY": 799,
+      "content": "तेन मादकापक्षं कृत्वातदुपरि त्रिकोणं तदुपरि षट्कोणं तदुपरि षष्टदलं",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8112083609863882,
+        "minimumContentConfidenceScore": 0.45825614531355413,
+        "blockTypeConfidenceScore": 0.9999972581939645
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 157,
+      "topLeftY": 800,
+      "bottomRightX": 612,
+      "bottomRightY": 826,
+      "content": "पक्षं तदुपरि चतुरस्त्रं चतुर्दारमिति पूजायन्तम् । तदुक्तं विश्वसारोद्वारे—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8622770155155768,
+        "minimumContentConfidenceScore": 0.7153700560865693,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 252,
+      "topLeftY": 828,
+      "bottomRightX": 484,
+      "bottomRightY": 854,
+      "content": "चतुरस्त्रासने पञ्चमष्टपतं सकर्षिकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.832487473912209,
+        "minimumContentConfidenceScore": 0.6162842578590149,
+        "blockTypeConfidenceScore": 0.9998513681076482
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 252,
+      "topLeftY": 857,
+      "bottomRightX": 528,
+      "bottomRightY": 882,
+      "content": "तस्य मध्ये च षट्कोणं मण्डलं तु विधीयते ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9232602156793269,
+        "minimumContentConfidenceScore": 0.5549256152285577,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 252,
+      "topLeftY": 885,
+      "bottomRightX": 523,
+      "bottomRightY": 912,
+      "content": "तन्मध्ये च त्रिकोणं च तन्मध्ये व्योमपङ्कजम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9575003479362125,
+        "minimumContentConfidenceScore": 0.7289895002095436,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 252,
+      "topLeftY": 915,
+      "bottomRightX": 433,
+      "bottomRightY": 938,
+      "content": "मध्ये षट्कमावाच्च । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9629330696707029,
+        "minimumContentConfidenceScore": 0.828712210983592,
+        "blockTypeConfidenceScore": 0.9999994039539004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 148,
+      "topLeftY": 940,
+      "bottomRightX": 649,
+      "bottomRightY": 970,
+      "content": "व्योमपङ्कजन्तु मादपटलोलावर्णालम् । मूलादिसद्योजातेनेति । एवं पञ्च",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9079025326070581,
+        "minimumContentConfidenceScore": 0.5502775141453545,
+        "blockTypeConfidenceScore": 0.9922116795202462
+      },
+      "type": "text"
+    }
+  ]
+}

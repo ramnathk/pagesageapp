@@ -1,0 +1,418 @@
+{
+  "index": 19,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1020,
+    "width": 696
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9149838757083762,
+    "minimumPageConfidenceScore": 0.17293878258126322
+  },
+  "blocks": [
+    {
+      "topLeftX": 153,
+      "topLeftY": 86,
+      "bottomRightX": 186,
+      "bottomRightY": 107,
+      "content": "१३२",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.5501063778841389,
+        "minimumContentConfidenceScore": 0.5501063778841389,
+        "blockTypeConfidenceScore": 0.9994575871040989
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 353,
+      "topLeftY": 82,
+      "bottomRightX": 460,
+      "bottomRightY": 106,
+      "content": "भारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8635316602166517,
+        "minimumContentConfidenceScore": 0.7536278967808785,
+        "blockTypeConfidenceScore": 0.9474202937759472
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 210,
+      "topLeftY": 118,
+      "bottomRightX": 544,
+      "bottomRightY": 150,
+      "content": "राजसं वासुनामानं हत्वाऽधिष्ठाय तत्तनुम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8736117515371117,
+        "minimumContentConfidenceScore": 0.7684643117015229,
+        "blockTypeConfidenceScore": 0.7747343320493243
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 210,
+      "topLeftY": 152,
+      "bottomRightX": 578,
+      "bottomRightY": 186,
+      "content": "स्थितास्त्रिपञ्चाश्चैवास्तेभ्यः पूर्वे बलिं हरेत् ॥ २",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7970433356528547,
+        "minimumContentConfidenceScore": 0.5548627663340117,
+        "blockTypeConfidenceScore": 0.9957614359032847
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 181,
+      "topLeftY": 199,
+      "bottomRightX": 543,
+      "bottomRightY": 227,
+      "content": "वासुयागोत्पत्तिमाह राजसमिति । हत्वेति । यदुक्तम्--",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9246927883919019,
+        "minimumContentConfidenceScore": 0.8407638680468426,
+        "blockTypeConfidenceScore": 0.9966152230665454
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 228,
+      "bottomRightX": 606,
+      "bottomRightY": 255,
+      "content": "कश्यपस्य षड्द्विष्णो तु सिंहिका राहुवासुतनयावजीजनत् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7774160883160238,
+        "minimumContentConfidenceScore": 0.4017396616681231,
+        "blockTypeConfidenceScore": 0.9973876947300483
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 255,
+      "bottomRightX": 630,
+      "bottomRightY": 283,
+      "content": "पूर्वजो हरिनिक्तकन्धरो दैवतैरवरजो निपातितः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9337380327987023,
+        "minimumContentConfidenceScore": 0.7290372992352249,
+        "blockTypeConfidenceScore": 0.9998420726341761
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 290,
+      "bottomRightX": 314,
+      "bottomRightY": 314,
+      "content": "महाकपिलपञ्चरात्रेऽपि—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9668340707496389,
+        "minimumContentConfidenceScore": 0.9668340707496389,
+        "blockTypeConfidenceScore": 0.9477995543348929
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 319,
+      "bottomRightX": 486,
+      "bottomRightY": 344,
+      "content": "पूर्वमासीभहानुग्रः सत्त्वभूतभयङ्करः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7064969137794194,
+        "minimumContentConfidenceScore": 0.47627896173619355,
+        "blockTypeConfidenceScore": 0.9952634682173949
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 346,
+      "bottomRightX": 505,
+      "bottomRightY": 374,
+      "content": "सदेवैर्निहतो भूमौ स वासुपुरुषः स्मृतः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9720165511043263,
+        "minimumContentConfidenceScore": 0.9294172540539991,
+        "blockTypeConfidenceScore": 0.9999907017622996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 375,
+      "bottomRightX": 573,
+      "bottomRightY": 401,
+      "content": "यावद् भूमिः स्थिरा लोके तावद् वासुदसुरः स्थितः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9432845263604304,
+        "minimumContentConfidenceScore": 0.653150049174316,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 403,
+      "bottomRightX": 514,
+      "bottomRightY": 429,
+      "content": "संहारे तु लयं याति देवैः सत्त्वैश्चादिभिः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9381870410392884,
+        "minimumContentConfidenceScore": 0.7630577935835222,
+        "blockTypeConfidenceScore": 0.9999973774024795
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 432,
+      "bottomRightX": 528,
+      "bottomRightY": 457,
+      "content": "विस्तारोऽस्य समन्ताच्च शतकीटिसु योजनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9369445640379712,
+        "minimumContentConfidenceScore": 0.7672915171309723,
+        "blockTypeConfidenceScore": 0.9999977350285647
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 459,
+      "bottomRightX": 540,
+      "bottomRightY": 486,
+      "content": "संस्थितोऽसौ धरो व्याप्य प्रोत्तानः कृष्णवर्णकः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.831640982379856,
+        "minimumContentConfidenceScore": 0.5577492727904525,
+        "blockTypeConfidenceScore": 0.9999984502816872
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 488,
+      "bottomRightX": 498,
+      "bottomRightY": 514,
+      "content": "जानुकूपैरकी वास्तोर्वेङ्क्षिवायुप्रकोष्ठगौ ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8447901775975805,
+        "minimumContentConfidenceScore": 0.7465217681780975,
+        "blockTypeConfidenceScore": 0.9999966621509202
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 516,
+      "bottomRightX": 495,
+      "bottomRightY": 541,
+      "content": "पिठपादपुट्यायमीशमृद्दो हृदञ्चलिः ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.742890755434924,
+        "minimumContentConfidenceScore": 0.5175789890614477,
+        "blockTypeConfidenceScore": 0.9999995231630692
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 543,
+      "bottomRightX": 560,
+      "bottomRightY": 570,
+      "content": "जङ्घैकेशः सुपीनश्च वर्तुलाच्चोऽसुराकृतिः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9061771262852787,
+        "minimumContentConfidenceScore": 0.7396177060161877,
+        "blockTypeConfidenceScore": 0.999991059383269
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 156,
+      "topLeftY": 574,
+      "bottomRightX": 286,
+      "bottomRightY": 597,
+      "content": "भन्यवाधोसुखतोक्ता ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7573305698661523,
+        "minimumContentConfidenceScore": 0.5148004759774656,
+        "blockTypeConfidenceScore": 0.9974889785714685
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 600,
+      "bottomRightX": 625,
+      "bottomRightY": 627,
+      "content": "वासुयोजनामा ह्यसुरोऽतिकायो देवैः पुरा दत्तवरोऽभिपूज्यः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8992660111020928,
+        "minimumContentConfidenceScore": 0.6266954220586042,
+        "blockTypeConfidenceScore": 0.999991297797926
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 628,
+      "bottomRightX": 616,
+      "bottomRightY": 654,
+      "content": "शैते स भूय्यां प्रविसायै पादौ हस्तौ तथाऽधोवदनः सदैव ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.855434855975429,
+        "minimumContentConfidenceScore": 0.6443490884092715,
+        "blockTypeConfidenceScore": 0.9999946356109105
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 657,
+      "bottomRightX": 542,
+      "bottomRightY": 682,
+      "content": "हैशानेऽस्य शिरो निवेशितमभूदास्तोष्यते मौहते",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7801616103016191,
+        "minimumContentConfidenceScore": 0.5877368757419559,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 684,
+      "bottomRightX": 596,
+      "bottomRightY": 710,
+      "content": "वङ्गी चापि करहयं पदयुगं नक्तचराशास्थितम् । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8880993820793263,
+        "minimumContentConfidenceScore": 0.5711939255187974,
+        "blockTypeConfidenceScore": 0.9999992847447459
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 156,
+      "topLeftY": 714,
+      "bottomRightX": 301,
+      "bottomRightY": 737,
+      "content": "वासुस्वरूपमाहान्यत्र—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8857283578342494,
+        "minimumContentConfidenceScore": 0.8857283578342494,
+        "blockTypeConfidenceScore": 0.9999567288990747
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 741,
+      "bottomRightX": 495,
+      "bottomRightY": 767,
+      "content": "अभ्यकासुरसंयामे पुरा कुहस्य शूलिनः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.854307533324128,
+        "minimumContentConfidenceScore": 0.6082025557618848,
+        "blockTypeConfidenceScore": 0.9999889136593714
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 769,
+      "bottomRightX": 619,
+      "bottomRightY": 794,
+      "content": "अपतत् स्वेदपानौयं ललाटाद् भुवि भीषणम् ॥ इत्यादिना ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9261404482359193,
+        "minimumContentConfidenceScore": 0.7036083846739573,
+        "blockTypeConfidenceScore": 0.9999990463265931
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 155,
+      "topLeftY": 796,
+      "bottomRightX": 332,
+      "bottomRightY": 822,
+      "content": "सोमशम्भुना तु व्यवस्योक्ता—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.770089388093004,
+        "minimumContentConfidenceScore": 0.650271927161626,
+        "blockTypeConfidenceScore": 0.9999804500586101
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 826,
+      "bottomRightX": 497,
+      "bottomRightY": 852,
+      "content": "आकृच्छ्रितकरं वासुमुत्तानमसुराकृतिम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8949208786799243,
+        "minimumContentConfidenceScore": 0.7517421910198003,
+        "blockTypeConfidenceScore": 0.9999982118638471
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 854,
+      "bottomRightX": 514,
+      "bottomRightY": 879,
+      "content": "स्मरेत् पूजासु कुच्यादिनिवेशे त्वधराननम् ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8577565444613493,
+        "minimumContentConfidenceScore": 0.681156074228116,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 881,
+      "bottomRightX": 505,
+      "bottomRightY": 907,
+      "content": "जानुनौ कूपैरासक्ते दिशि वातहृताशयोः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.846468943694342,
+        "minimumContentConfidenceScore": 0.7350114240857338,
+        "blockTypeConfidenceScore": 1
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 254,
+      "topLeftY": 909,
+      "bottomRightX": 591,
+      "bottomRightY": 934,
+      "content": "पैत्रां पादपुटौ रौद्यां शिरोऽस्य हृदयेऽञ्चलिः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8605231604570687,
+        "minimumContentConfidenceScore": 0.496404157461826,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 153,
+      "topLeftY": 935,
+      "bottomRightX": 532,
+      "bottomRightY": 962,
+      "content": "स्थिता इति पुनरुत्थानशङ्कया । तदुक्तं महाकपिलपञ्चरात्रे—",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9629799476942318,
+        "minimumContentConfidenceScore": 0.8651921466586392,
+        "blockTypeConfidenceScore": 0.9896960149738859
+      },
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "index": 59,
+  "dimensions": {
+    "dpi": 122,
+    "height": 1023,
+    "width": 720
+  },
+  "confidenceScores": {
+    "wordConfidenceScores": [],
+    "averagePageConfidenceScore": 0.9249047880420215,
+    "minimumPageConfidenceScore": 0.12146231882461837
+  },
+  "blocks": [
+    {
+      "topLeftX": 169,
+      "topLeftY": 86,
+      "bottomRightX": 203,
+      "bottomRightY": 108,
+      "content": "५८८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8822446033035451,
+        "minimumContentConfidenceScore": 0.8822446033035451,
+        "blockTypeConfidenceScore": 0.9983098725172737
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 365,
+      "topLeftY": 82,
+      "bottomRightX": 471,
+      "bottomRightY": 105,
+      "content": "शारदातिलकम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9118513040997966,
+        "minimumContentConfidenceScore": 0.892198758779497,
+        "blockTypeConfidenceScore": 0.9481268779028501
+      },
+      "type": "header"
+    },
+    {
+      "topLeftX": 223,
+      "topLeftY": 118,
+      "bottomRightX": 548,
+      "bottomRightY": 151,
+      "content": "पुनः सम्पूज्य गन्धाद्यैर्जानुभ्यामवनिं गतः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9346975985427545,
+        "minimumContentConfidenceScore": 0.7868118287533825,
+        "blockTypeConfidenceScore": 0.9793493449271886
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 148,
+      "bottomRightX": 567,
+      "bottomRightY": 184,
+      "content": "आमस्तकं तदुच्युत्थ व्योमि सावरणे रवौ ॥ ५३",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8603838164835099,
+        "minimumContentConfidenceScore": 0.6116338194797495,
+        "blockTypeConfidenceScore": 0.9999469546810004
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 224,
+      "topLeftY": 186,
+      "bottomRightX": 554,
+      "bottomRightY": 216,
+      "content": "हृष्टिं निधाय स्वेक्येन मूलमन्तं धिया जपन् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9039555423722868,
+        "minimumContentConfidenceScore": 0.6568269143952311,
+        "blockTypeConfidenceScore": 0.9999954700677164
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 217,
+      "bottomRightX": 569,
+      "bottomRightY": 247,
+      "content": "दद्यादध्यै दिनेशाय प्रसन्नेनाऽन्तरात्मना ॥ ५४",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9245924790716172,
+        "minimumContentConfidenceScore": 0.6622301547416263,
+        "blockTypeConfidenceScore": 0.9999986886995842
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 254,
+      "bottomRightX": 551,
+      "bottomRightY": 284,
+      "content": "क्रत्वा पुष्पाञ्जलिं भूयो जपेदृष्टोत्तरं शतम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9125966313507715,
+        "minimumContentConfidenceScore": 0.543051278714726,
+        "blockTypeConfidenceScore": 0.9999878408000585
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 283,
+      "bottomRightX": 590,
+      "bottomRightY": 315,
+      "content": "यावदध्यास्तं भानुः समादत्ते निजैः करैः ॥ ५५",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9126142426155527,
+        "minimumContentConfidenceScore": 0.4835255033117974,
+        "blockTypeConfidenceScore": 0.999998927117538
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 317,
+      "bottomRightX": 535,
+      "bottomRightY": 349,
+      "content": "तेन हतो दिनमगिर्दद्यादध्यै मनोरथान् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8292283175871358,
+        "minimumContentConfidenceScore": 0.36502109518722936,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 350,
+      "bottomRightX": 556,
+      "bottomRightY": 386,
+      "content": "अध्यैदानमिदं पुंसामायुरारोग्यवर्द्धनम् ॥ ५६",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9284255558332446,
+        "minimumContentConfidenceScore": 0.8301803272539585,
+        "blockTypeConfidenceScore": 0.9999957084838798
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 388,
+      "bottomRightX": 489,
+      "bottomRightY": 417,
+      "content": "धनधान्यपशुचेतपुत्रमिचकलवदम् ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9073185970807582,
+        "minimumContentConfidenceScore": 0.8147441134590653,
+        "blockTypeConfidenceScore": 0.9999044032887385
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 419,
+      "bottomRightX": 582,
+      "bottomRightY": 447,
+      "content": "तेजोवीर्ययशःकान्तिविद्याविभवभाग्यदम् ॥ ५७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.966003347028559,
+        "minimumContentConfidenceScore": 0.899035457970866,
+        "blockTypeConfidenceScore": 0.9999907017622996
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 452,
+      "bottomRightX": 525,
+      "bottomRightY": 483,
+      "content": "आकाशमग्निदीर्घेन्दु संयुक्तं भुवनेश्वरी ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.882439733667144,
+        "minimumContentConfidenceScore": 0.6520494962850907,
+        "blockTypeConfidenceScore": 0.9999684105356298
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 484,
+      "bottomRightX": 582,
+      "bottomRightY": 514,
+      "content": "सर्गान्वितो भृगर्भानोऽस्त्राचरो मनुरीरितः ॥ ५८",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.86617085083463,
+        "minimumContentConfidenceScore": 0.5140581276556587,
+        "blockTypeConfidenceScore": 0.9999991655356624
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 515,
+      "bottomRightX": 551,
+      "bottomRightY": 544,
+      "content": "आधारादि पदाग्रान्तं कण्ठादाधारकावधि ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9585125767173923,
+        "minimumContentConfidenceScore": 0.87707550681877,
+        "blockTypeConfidenceScore": 0.999997854237364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 225,
+      "topLeftY": 546,
+      "bottomRightX": 586,
+      "bottomRightY": 577,
+      "content": "मूर्च्छादि कण्ठपर्य्यन्तं क्रमाद्द्विजचयं न्यसित् ॥ ५९",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.853316805394657,
+        "minimumContentConfidenceScore": 0.6817705293257287,
+        "blockTypeConfidenceScore": 0.9999926090786457
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 577,
+      "bottomRightX": 660,
+      "bottomRightY": 602,
+      "content": "व्योमि सूर्यमण्डलेऽपि स्थितमावरणसहितं देवं विलोक्य मनसा सम्पूज्येति च ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8995078020879183,
+        "minimumContentConfidenceScore": 0.6091512641468345,
+        "blockTypeConfidenceScore": 0.9984646802186861
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 604,
+      "bottomRightX": 448,
+      "bottomRightY": 629,
+      "content": "उक्तम्— इद्वा दिनेशमथ पीठगतं तथैव",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.7947629067039728,
+        "minimumContentConfidenceScore": 0.5132527890393456,
+        "blockTypeConfidenceScore": 0.9842642947417856
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 267,
+      "topLeftY": 632,
+      "bottomRightX": 525,
+      "bottomRightY": 655,
+      "content": "व्योमस्थितं परिहतावरणं विलोक्य । इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9761037153733806,
+        "minimumContentConfidenceScore": 0.8781621695387017,
+        "blockTypeConfidenceScore": 0.9997298255404862
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 659,
+      "bottomRightX": 660,
+      "bottomRightY": 686,
+      "content": "विधानवित् तत् पिधायेति सम्बन्धः । विधानविदित्यनेनैतदुक्तं भवति । सीमा-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9398116782143888,
+        "minimumContentConfidenceScore": 0.7870924282317664,
+        "blockTypeConfidenceScore": 0.9997917847333165
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 688,
+      "bottomRightX": 660,
+      "bottomRightY": 713,
+      "content": "काना भावितास्ततवैजयुतेन वामोपष्टव्येन स्वदचिण्डहस्तेनेति । सम्यगिति प्राणा-",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.753116512038157,
+        "minimumContentConfidenceScore": 0.45190035253884214,
+        "blockTypeConfidenceScore": 0.9999870063564401
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 715,
+      "bottomRightX": 660,
+      "bottomRightY": 742,
+      "content": "यामत्ययं षडङ्गन्यासं विधायेत्युक्तम् । पुनः सम्पूज्य । जलमिति शेषः । अर्ध्य",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8387778875047569,
+        "minimumContentConfidenceScore": 0.3645021089280888,
+        "blockTypeConfidenceScore": 0.999993205116773
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 743,
+      "bottomRightX": 660,
+      "bottomRightY": 769,
+      "content": "दद्यादिति । तत्र प्रकारः । मूलान्ते भगवते रवये अर्ध्य कल्पयामि नम",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9253023217092932,
+        "minimumContentConfidenceScore": 0.668723439369733,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 771,
+      "bottomRightX": 606,
+      "bottomRightY": 798,
+      "content": "इत्युच्चार्यति । प्रसन्नेनान्तरात्मनेति भक्त्या दद्यादित्युक्तम् ॥ ५२—५७ ॥",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9173591850907418,
+        "minimumContentConfidenceScore": 0.747812294232676,
+        "blockTypeConfidenceScore": 0.9999974966112362
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 799,
+      "bottomRightX": 660,
+      "bottomRightY": 824,
+      "content": "प्रयोजनतिलकमन्त्रमाह आकाशेति । आकाशो हः अम्नो रेफः दीर्घे आ",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.882396193634353,
+        "minimumContentConfidenceScore": 0.42588697302669676,
+        "blockTypeConfidenceScore": 0.9999604240811819
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 826,
+      "bottomRightX": 660,
+      "bottomRightY": 855,
+      "content": "इन्दुर्विन्दुः एतद्युतः तेन ज्ञामिति । भुवनेश्वरी ज्ञौ । विसर्गान्वितो विसर्गयुक्तः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8918371168101401,
+        "minimumContentConfidenceScore": 0.41523080623637315,
+        "blockTypeConfidenceScore": 0.9999980926550052
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 858,
+      "bottomRightX": 332,
+      "bottomRightY": 883,
+      "content": "ऋगुः सः । ऋगं ज्ञौ सः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9376954351317013,
+        "minimumContentConfidenceScore": 0.6238695400886551,
+        "blockTypeConfidenceScore": 0.9998974905186837
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 887,
+      "bottomRightX": 535,
+      "bottomRightY": 910,
+      "content": "ऋष्यादि यथा—मनोरस्य भवेद् ब्रह्मा सुनिश्चलोऽथवा ऋगुः ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.8702741953041304,
+        "minimumContentConfidenceScore": 0.37472988593454476,
+        "blockTypeConfidenceScore": 0.9999709137801864
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 271,
+      "topLeftY": 913,
+      "bottomRightX": 611,
+      "bottomRightY": 938,
+      "content": "कन्दोऽपि खलु गायत्री देवता तीव्र्यदीधितिः ॥ इति ।",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9251439851226884,
+        "minimumContentConfidenceScore": 0.6583495165789651,
+        "blockTypeConfidenceScore": 0.9999541065280364
+      },
+      "type": "text"
+    },
+    {
+      "topLeftX": 170,
+      "topLeftY": 940,
+      "bottomRightX": 660,
+      "bottomRightY": 966,
+      "content": "बाध्यं बीजं द्वितीयं शक्तिः । प्रणवादिरिति केचित् । प्रयोगविशेषे",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.908190306993589,
+        "minimumContentConfidenceScore": 0.5138713777152313,
+        "blockTypeConfidenceScore": 0.9998607829329756
+      },
+      "type": "text"
+    }
+  ]
+}

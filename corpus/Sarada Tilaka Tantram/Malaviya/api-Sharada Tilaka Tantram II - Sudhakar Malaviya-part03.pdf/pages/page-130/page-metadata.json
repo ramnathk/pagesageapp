@@ -1,0 +1,41 @@
+{
+  "index": 129,
+  "dimensions": {
+    "dpi": 116,
+    "height": 1018,
+    "width": 636
+  },
+  "confidenceScores": {
+    "averagePageConfidenceScore": 0.9269730777025733,
+    "minimumPageConfidenceScore": 0.19254797877419927,
+    "wordConfidenceScores": []
+  },
+  "blocks": [
+    {
+      "topLeftX": 191,
+      "topLeftY": 888,
+      "bottomRightX": 458,
+      "bottomRightY": 928,
+      "content": "# चौखम्बा संस्कृत प्रतिष्ठान",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.9979723681568136,
+        "minimumContentConfidenceScore": 0.9937071444792814,
+        "blockTypeConfidenceScore": 0.480414007892192
+      },
+      "type": "title"
+    },
+    {
+      "topLeftX": 258,
+      "topLeftY": 931,
+      "bottomRightX": 392,
+      "bottomRightY": 961,
+      "content": "दिल्ली-११०००७",
+      "confidenceScores": {
+        "averageContentConfidenceScore": 0.983160429581109,
+        "minimumContentConfidenceScore": 0.983160429581109,
+        "blockTypeConfidenceScore": 0.9066171038094336
+      },
+      "type": "text"
+    }
+  ]
+}
